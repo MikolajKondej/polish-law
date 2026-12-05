@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/1960/168",
+  "adres": "Dz.U. 1960 nr 30 poz. 168",
+  "tytul": "Ustawa z dnia 14 czerwca 1960 r. Kodeks postępowania administracyjnego.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1960-06-14",
+  "data_wejscia_w_zycie": "1961-01-01",
+  "data_ostatniej_zmiany": "2025-12-12T14:35:06",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1691.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19600168Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1960/168/text/U/D19600168Lj.pdf",
+    "sha256": "542cb8ed3ecbf112d602b5cc1416187aab2b30f38f268e7e1765dba58520402e",
+    "strony": 90,
+    "jednostek": 1195
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 497, 621, 622, 769, 820, 1203, 1235, 1414 i 1417."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1691."
+  ]
+}

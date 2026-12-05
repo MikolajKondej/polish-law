@@ -1,0 +1,41 @@
+{
+  "schemat": 1,
+  "wygenerowano": "2026-12-05T19:10:42+00:00",
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "akty": [
+    {
+      "id": "DU/1997/553",
+      "adres": "Dz.U. 1997 nr 88 poz. 553",
+      "tytul": "Ustawa z dnia 6 czerwca 1997 r. - Kodeks karny.",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 1997,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1342, 1466.",
+      "jednostek": 1788,
+      "sha256": "0617da46e796d1a7b12e4e1e9227fce839c58816e75442b0613baa58e87e257d",
+      "katalog": "akty/DU/1997/553",
+      "md": "akty/DU/1997/553/akt.md",
+      "json": "akty/DU/1997/553/akt.json",
+      "jednostki": "akty/DU/1997/553/jednostki.jsonl",
+      "wersji": 1
+    },
+    {
+      "id": "DU/1997/926",
+      "adres": "Dz.U. 1997 nr 137 poz. 926",
+      "tytul": "Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa.",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 1997,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 622, 825, 846, 875, 1098, 1154, 1206.",
+      "jednostek": 4664,
+      "sha256": "c48dd546faa6ceabdc623af85176f476d1ba19babe6372b3ab2babacabf88119",
+      "katalog": "akty/DU/1997/926",
+      "md": "akty/DU/1997/926/akt.md",
+      "json": "akty/DU/1997/926/akt.json",
+      "jednostki": "akty/DU/1997/926/jednostki.jsonl",
+      "wersji": 1
+    }
+  ]
+}

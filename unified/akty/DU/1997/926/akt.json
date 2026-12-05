@@ -1,0 +1,101 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/926",
+  "adres": "Dz.U. 1997 nr 137 poz. 926",
+  "tytul": "Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-08-29",
+  "data_wejscia_w_zycie": "1998-01-01",
+  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 622, 825, 846, 875, 1098, 1154, 1206.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970926Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/926/text/U/D19970926Lj.pdf",
+    "sha256": "c48dd546faa6ceabdc623af85176f476d1ba19babe6372b3ab2babacabf88119",
+    "strony": 368,
+    "jednostek": 4664
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża dyrektywę Rady 2011/16/UE z dnia 15 lutego 2011 r. w sprawie współpracy administracyjnej w dziedzinie opodatkowania i uchylającą dyrektywę 77/799/EWG (Dz. Urz. UE L 64 z 11.03.2011, str. 1, Dz. Urz. UE L 359 z 16.12.2014, str. 1, Dz. Urz. UE L 332 z 18.12.2015, str. 1, Dz. Urz. UE L 146 z 03.06.2016, str. 8, Dz. Urz. UE L 342 z 16.12.2016, str. 1, Dz. Urz. UE L 139 z 05.06.2018, str. 1, Dz. Urz. UE L 204 z 26.06.2020, str. 46, Dz. Urz. UE L 104 z 25.03.2021, str. 1 oraz Dz. Urz. UE L 2023/2226 z 24.10.2023)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 340, 368, 620, 680, 1022, 1180, 1301, 1302, 1366, 1795, 1804, 1817, 1822, 1823, 1838 i 1858 oraz z 2026 r. poz. 203 i 424."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 340, 620, 680, 1022, 1074, 1218, 1301, 1426, 1657, 1658, 1804, 1817 i 1846 oraz z 2026 r. poz. 331."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 894, 896, 1203, 1541 i 1811 oraz z 2026 r. poz. 507."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 769, 794, 1165, 1173 i 1235 oraz z 2026 r. poz. 252."
+    },
+    {
+      "numer": 7,
+      "tekst": "Aktualną wysokość kwoty na dany rok ogłasza, w drodze obwieszczenia w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, minister właściwy do spraw finansów publicznych, w porozumieniu z Prezesem Głównego Urzędu Statystycznego, na podstawie art. 119 § 2 niniejszej ustawy."
+    },
+    {
+      "numer": 8,
+      "tekst": "Z dniem 28 lutego 2015 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 18 lipca 2013 r. sygn. akt SK 18/09 (Dz. U. poz. 985)."
+    },
+    {
+      "numer": 9,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 321, 368, 620 i 769 oraz z 2026 r. poz. 160 i 473."
+    },
+    {
+      "numer": 10,
+      "tekst": "Zmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 50 z 23.02.2012, str. 58, Dz. Urz. UE L 359 z 16.12.2014, str. 1, Dz. Urz. UE L 332 z 18.12.2015, str. 1, Dz. Urz. UE L 146 z 03.06.2016, str. 8, Dz. Urz. UE L 342 z 16.12.2016, str. 1 oraz Dz. Urz. UE L 139 z 05.06.2018, str. 1."
+    },
+    {
+      "numer": 11,
+      "tekst": "Określenie przedmiotu ustawy w brzmieniu ustalonym przez art. 14 pkt 1 ustawy z dnia 16 grudnia 2016 r. – Przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym (Dz. U. poz. 2260, z 2018 r. poz. 1669 i 2159 oraz z 2019 r. poz. 730), która weszła w życie z dniem 1 stycznia 2017 r."
+    },
+    {
+      "numer": 12,
+      "tekst": "Obecnie Krajowy Rejestr Sądowy na podstawie art. 86 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym (Dz. U. z 2025 r. poz. 869, 1556 i 1792 oraz z 2026 r. poz. 119, 176, 252 i 346), która weszła w życie z dniem 1 stycznia 2001 r."
+    },
+    {
+      "numer": 13,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1863, z 2025 r. poz. 146, 820, 923, 1014, 1069, 1216 i 1556 oraz z 2026 r. poz. 176, 340 i 484."
+    },
+    {
+      "numer": 14,
+      "tekst": "Aktualną wysokość kwoty na dany rok ogłasza, w drodze obwieszczenia w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, minister właściwy do spraw finansów publicznych, w porozumieniu z Prezesem Głównego Urzędu Statystycznego, na podstawie art. 262a § 2 niniejszej ustawy."
+    },
+    {
+      "numer": 15,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 321, 368, 620 i 769 oraz z 2026 r. poz. 160 i 473."
+    },
+    {
+      "numer": 16,
+      "tekst": "Ustawa została ogłoszona w dniu 13 listopada 1997 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 622, 825, 846, 875, 1098, 1154, 1206.",
+    "Nowe brzmienia ust. 2 i 3 w art. 13b wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1098).",
+    "Dodane § 3-15 w art. 67a wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 875).",
+    "Nowe brzmienie lit. c w pkt 1 w art. 119zg wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
+    "Nowe brzmienie wprowadz. do wylicz. w § 1 w art. 297 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1098).",
+    "Nowe brzmienie § 4 w art. 297 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1098).",
+    "Dodany pkt 9 w § 1 w art. 297e wejdzie w życie z dn. 2.04.2027 r. (Dz. U. z 2025 r. poz. 1669).",
+    "Nowe brzmienie wprowadz. do wylicz. w art. 298 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1098).",
+    "Nowe brzm. § 1 w art. 299 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1098).",
+    "Nowe brzmienie art. 299c wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1098).",
+    "Nowe brzmienie § 2 w art. 306 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1098)."
+  ]
+}

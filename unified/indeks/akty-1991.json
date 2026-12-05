@@ -1,0 +1,24 @@
+{
+  "schemat": 1,
+  "wygenerowano": "2026-12-05T19:10:42+00:00",
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "akty": [
+    {
+      "id": "DU/1991/350",
+      "adres": "Dz.U. 1991 nr 80 poz. 350",
+      "tytul": "Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych.",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 1991,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 592, 779, 846, 1079, 1098, 1123.",
+      "jednostek": 4154,
+      "sha256": "eb6edc2c839c73ba203214a358ad5691ab2681c39921f03e810f10d6f63d7e93",
+      "katalog": "akty/DU/1991/350",
+      "md": "akty/DU/1991/350/akt.md",
+      "json": "akty/DU/1991/350/akt.json",
+      "jednostki": "akty/DU/1991/350/jednostki.jsonl",
+      "wersji": 1
+    }
+  ]
+}

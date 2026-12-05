@@ -1,0 +1,24 @@
+{
+  "schemat": 1,
+  "wygenerowano": "2026-12-05T19:10:42+00:00",
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "akty": [
+    {
+      "id": "DU/1974/141",
+      "adres": "Dz.U. 1974 nr 24 poz. 141",
+      "tytul": "Ustawa z dnia 26 czerwca 1974 r. Kodeks pracy.",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 1974,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1245.",
+      "jednostek": 2220,
+      "sha256": "4d144f74cc0eef5955de363669f835e03aa85adeded533220beaf104ce11c8e5",
+      "katalog": "akty/DU/1974/141",
+      "md": "akty/DU/1974/141/akt.md",
+      "json": "akty/DU/1974/141/akt.json",
+      "jednostki": "akty/DU/1974/141/jednostki.jsonl",
+      "wersji": 1
+    }
+  ]
+}

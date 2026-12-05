@@ -1,0 +1,24 @@
+{
+  "schemat": 1,
+  "wygenerowano": "2026-12-05T19:10:42+00:00",
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "akty": [
+    {
+      "id": "DU/2004/535",
+      "adres": "Dz.U. 2004 nr 54 poz. 535",
+      "tytul": "Ustawa z dnia 11 marca 2004 r. o podatku od towarów i usług",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 2004,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1263, 1270, 1446, 1509.",
+      "jednostek": 4900,
+      "sha256": "1e5802478818b6d735494ad8dda2c59726e6fb638ba4a3dd8f8ac4bd9710c14e",
+      "katalog": "akty/DU/2004/535",
+      "md": "akty/DU/2004/535/akt.md",
+      "json": "akty/DU/2004/535/akt.json",
+      "jednostki": "akty/DU/2004/535/jednostki.jsonl",
+      "wersji": 1
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# Polskie ustawy: teksty ujednolicone / Polish statutes: consolidated texts
+
+> Teksty ujednolicone polskich aktów prawnych odczytane z plików PDF Sejmu (API ELI), z podziałem na jednostki redakcyjne, wersjami i różnicami między nimi. Consolidated texts of Polish legal acts read from the Sejm's PDFs, split into provisions, with versions and differences between them.
+
+> Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.
+
+## Jak czytać / How to read
+
+- [Indeks aktów](indeks/akty.json): JSON, każdy akt z ścieżkami swoich plików.
+- [Indeks wersji](indeks/wersje.json): JSON, wersje każdego aktu i różnice między nimi.
+- [Opis kluczy](schema.json) i [warunki użycia](DANE.md).
+- Akt: `akty/<publikator>/<rok>/<poz>/akt.md` (do czytania), `jednostki.jsonl` (jedna jednostka w linii), `akt.json` (metadane).
+- Wersje: `wersje/<n>.md`; różnice: `roznice/<od>_<do>.md`.
+- Adres aktu to jego ELI, np. `DU/1992/86` leży w `akty/DU/1992/86/`.
+
+## Akty / Acts
+
+- [Dz.U. 2004 nr 54 poz. 535: Ustawa z dnia 11 marca 2004 r. o podatku od towarów i usług](akty/DU/2004/535/akt.md)
+- [Dz.U. 1997 nr 88 poz. 553: Ustawa z dnia 6 czerwca 1997 r. - Kodeks karny.](akty/DU/1997/553/akt.md)
+- [Dz.U. 1997 nr 137 poz. 926: Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa.](akty/DU/1997/926/akt.md)
+- [Dz.U. 1992 nr 21 poz. 86: Ustawa z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych](akty/DU/1992/86/akt.md)
+- [Dz.U. 1991 nr 80 poz. 350: Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych.](akty/DU/1991/350/akt.md)
+- [Dz.U. 1974 nr 24 poz. 141: Ustawa z dnia 26 czerwca 1974 r. Kodeks pracy.](akty/DU/1974/141/akt.md)
+- [Dz.U. 1964 nr 16 poz. 93: Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny.](akty/DU/1964/93/akt.md)
+- [Dz.U. 1960 nr 30 poz. 168: Ustawa z dnia 14 czerwca 1960 r. Kodeks postępowania administracyjnego.](akty/DU/1960/168/akt.md)

@@ -1,0 +1,24 @@
+{
+  "schemat": 1,
+  "wygenerowano": "2026-12-05T19:10:42+00:00",
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "akty": [
+    {
+      "id": "DU/1992/86",
+      "adres": "Dz.U. 1992 nr 21 poz. 86",
+      "tytul": "Ustawa z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 1992,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 554, 779, 846, 912, 1123, 1287, 1371.",
+      "jednostek": 3699,
+      "sha256": "2cce1b682ed98f79b8242e058b24435bb25ce728ea3f7272e8f0cec4c8049655",
+      "katalog": "akty/DU/1992/86",
+      "md": "akty/DU/1992/86/akt.md",
+      "json": "akty/DU/1992/86/akt.json",
+      "jednostki": "akty/DU/1992/86/jednostki.jsonl",
+      "wersji": 1
+    }
+  ]
+}

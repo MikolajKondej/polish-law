@@ -1,0 +1,51 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/553",
+  "adres": "Dz.U. 1997 nr 88 poz. 553",
+  "tytul": "Ustawa z dnia 6 czerwca 1997 r. - Kodeks karny.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-06-06",
+  "data_wejscia_w_zycie": "1998-09-01",
+  "data_ostatniej_zmiany": "2026-11-23T10:36:06",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1342, 1466.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970553Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/553/text/U/D19970553Lj.pdf",
+    "sha256": "0617da46e796d1a7b12e4e1e9227fce839c58816e75442b0613baa58e87e257d",
+    "strony": 148,
+    "jednostek": 1788
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji realizuje postanowienia: 1) dyrektywy Parlamentu Europejskiego i Rady (UE) 2018/1673 z dnia 23 października 2018 r. w sprawie zwalczania prania pieniędzy za pomocą środków prawnokarnych (Dz. Urz. UE L 284 z 12.11.2018, str. 22); 2) dyrektywy Parlamentu Europejskiego i Rady (UE) 2019/713 z dnia 17 kwietnia 2019 r. w sprawie zwalczania fałszowania i oszustw związanych z bezgotówkowymi środkami płatniczymi, zastępującej decyzję ramową Rady 2001/413/WSiSW (Dz. Urz. UE L 123 z 10.05.2019, str. 18); 3) dyrektywy Parlamentu Europejskiego i Rady 2011/93/UE z dnia 13 grudnia 2011 r. w sprawie zwalczania niegodziwego traktowania w celach seksualnych i wykorzystywania seksualnego dzieci oraz pornografii dziecięcej, zastępującej decyzję ramową Rady 2004/68/WSiSW (Dz. Urz. UE L 335 z 17.12.2011, str. 1 oraz Dz. Urz. UE L 18 z 21.01.2012, str. 7); 4)I) dyrektywy Parlamentu Europejskiego i Rady 2013/40/UE z dnia 12 sierpnia 2013 r. dotyczącej ataków na systemy informatyczne i zastępującej decyzję ramową Rady 2005/222/WSiSW (Dz. Urz. UE L 218 z 14.08.2013, str. 8). I) Dodany przez art. 1 pkt 1 ustawy z dnia 15 maja 2026 r. o zmianie ustawy – Kodeks karny (Dz. U. poz. 902), która weszła w życie z dniem 21 lipca 2026 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1080, 1812 i 1863 oraz z 2026 r. poz. 176, 426, 605, 607, 635, 912, 982 i 1157."
+    },
+    {
+      "numer": 3,
+      "tekst": "Utracił moc z dniem 18 czerwca 2019 r. w zakresie, w jakim nakłada na sąd obowiązek połączenia kar pozbawienia wolności i ograniczenia wolności oraz wymierzenia kary łącznej pozbawienia wolności po dokonaniu zamiany kary ograniczenia wolności na karę pozbawienia wolności, na podstawie wyroku Trybunału Konstytucyjnego z dnia 11 czerwca 2019 r. sygn. akt P 20/17 (Dz. U. poz. 1135)."
+    },
+    {
+      "numer": 4,
+      "tekst": "Z dniem 30 września 2008 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 19 września 2008 r. sygn. akt K 5/07 (Dz. U. poz. 1080)."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 894, 896, 1203, 1541 i 1811 oraz z 2026 r. poz. 507 i 846."
+    },
+    {
+      "numer": 6,
+      "tekst": "Z dniem 31 maja 2012 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 18 listopada 2010 r. sygn. akt P 29/09 (Dz. U. poz. 1474)."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1342, 1466."
+  ]
+}

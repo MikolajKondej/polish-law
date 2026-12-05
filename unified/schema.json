@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "opis": "Klucze są polskie i ASCII. Zmiana nazwy albo znaczenia klucza podnosi `schemat`; dodanie klucza go nie zmienia.",
+  "akt.json": {
+    "id": "adres ELI aktu, np. DU/1992/86",
+    "adres": "adres publikacyjny, np. Dz.U. 1992 nr 21 poz. 86",
+    "tytul": "tytuł",
+    "status": "status w źródle",
+    "w_mocy": "czy akt obowiązuje (wg źródła)",
+    "stan_na": "adnotacja tekstu ujednoliconego: na jakiej podstawie opracowano",
+    "tekst": "plik, adres źródłowy, skrót sha256, liczba stron i jednostek odczytanego tekstu",
+    "przypisy": "przypisy z numerem",
+    "noty_na_marginesie": "noty o zmianach z marginesu druku",
+    "uwaga": "ograniczenia tekstu"
+  },
+  "jednostki.jsonl": {
+    "id": "identyfikator jednostki, np. DU/1992/86#art_1/ust_2",
+    "rodzic": "id jednostki nadrzędnej",
+    "typ": "article, paragraph, point, letter, ...",
+    "cytat": "pełny cytat, np. art. 1 ust. 2",
+    "tekst": "słowa jednostki razem",
+    "brzmienie": "obowiazujace | traci_moc | wejdzie_w_zycie",
+    "zmiana": "wiersz o zmianie z noty na marginesie, jeśli jest",
+    "kolejnosc": "miejsce w czytaniu"
+  },
+  "roznice": {
+    "od, do": "wersje porównywane (numer, daty)",
+    "podsumowanie": "liczby jednostek dodanych, usuniętych, zmienionych",
+    "zmiany": "lista: rodzaj (dodano | usunieto | zmieniono), cytat, przed, po, slowa (zmiana na poziomie słów)"
+  }
+}
