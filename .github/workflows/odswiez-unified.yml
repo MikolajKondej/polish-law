@@ -84,6 +84,11 @@ jobs:
         run: |
           git config user.name "polish-law-bot"
           git config user.email "actions@users.noreply.github.com"
+          # Sama zmiana znacznika «wygenerowano» to nie zmiana danych: bez tego codziennie
+          # powstawałby pusty commit. Wtedy zostawiamy pliki bez zmian (i datę ostatniego przebiegu).
+          if ! git diff -U0 -- unified | grep '^[+-]' | grep -vE '^(\+\+\+|---)' | grep -qv '"wygenerowano"'; then
+            git checkout -- unified ostatni-przebieg.txt 2>/dev/null || git checkout -- unified
+          fi
           git add unified ostatni-przebieg.txt
           if git diff --cached --quiet; then echo "bez zmian"; else
             git commit -m "Odświeżenie unified: $(date -u +%F)"
