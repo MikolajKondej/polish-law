@@ -2,6 +2,11 @@
 name: Odświeżenie unified
 on:
   workflow_dispatch:
+    inputs:
+      pelny:
+        description: "Odśwież wszystkie akty z listy, nie tylko zmienione"
+        type: boolean
+        default: false
   schedule:
     - cron: "17 3 * * *"
   push:
@@ -37,20 +42,49 @@ jobs:
         run: |
           pip install "git+https://github.com/MikolajKondej/polish-law-toolkit@main"
           python -m polish_law_toolkit migrate
+      - name: Stan z poprzedniego przebiegu
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release download stan -p stan.dump -D /tmp 2>/dev/null; then
+            pg_restore --no-owner --clean --if-exists -d "postgresql://postgres:probe@127.0.0.1:5432/sejm" /tmp/stan.dump || true
+            echo "stan przywrócony"
+          else
+            echo "brak stanu: pierwszy przebieg"
+          fi
+      - name: Wybór aktów
+        run: |
+          python scripts/wybierz.py akty-unified.txt unified/indeks/akty.json \
+            "$(cat ostatni-przebieg.txt 2>/dev/null || true)" /tmp/wybrane.txt \
+            ${{ github.event.inputs.pelny == 'true' && '--pelny' || '' }}
+          date -u +%Y-%m-%dT%H:%M:%S > /tmp/teraz.txt
       - name: Import i odczyt
         run: |
-          sed 's/#.*//; s/[[:space:]]*$//' akty-unified.txt | grep . > /tmp/lista.txt
           while IFS= read -r akt; do
             python -m polish_law_toolkit import "$akt" || echo "::warning::import nieudany: $akt"
             python -m polish_law_toolkit ujednolicone sprawdz "$akt" || echo "::warning::sprawdz nieudane: $akt"
-          done < /tmp/lista.txt
+          done < /tmp/wybrane.txt
       - name: Budowa unified/
-        run: python -m polish_law_toolkit dane budowa --lista /tmp/lista.txt --do unified
+        run: |
+          sed 's/#.*//; s/[[:space:]]*$//' akty-unified.txt | grep . > /tmp/lista.txt
+          python -m polish_law_toolkit dane budowa --lista /tmp/lista.txt --do unified
+          # Dane są na licencji CC0 (akty normatywne nie podlegają prawu autorskiemu); generator
+          # domyślnie pisze Apache 2.0 dla układu, więc nadpisujemy.
+          cp LICENSE unified/LICENSE
+          python scripts/cc0.py unified/DANE.md
+      - name: Zapis stanu
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pg_dump "postgresql://postgres:probe@127.0.0.1:5432/sejm" -Fc -f /tmp/stan.dump
+          gh release view stan >/dev/null 2>&1 || gh release create stan --title "stan" --notes "Zrzut bazy między przebiegami (nie do użytku)" --latest=false
+          gh release upload stan /tmp/stan.dump --clobber
+          cp /tmp/teraz.txt ostatni-przebieg.txt
       - name: Commit
         run: |
           git config user.name "polish-law-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add unified
+          git add unified ostatni-przebieg.txt
           if git diff --cached --quiet; then echo "bez zmian"; else
             git commit -m "Odświeżenie unified: $(date -u +%F)"
             git push

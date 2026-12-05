@@ -16,4 +16,4 @@ Kolejne rodzaje tekstów (pierwotne, jednolite) staną obok jako osobne katalogi
 
 **Tekst nie ma mocy urzędowej.** Odczyt może zawierać błędy; wiążący jest tekst w Dzienniku Ustaw.
 
-Licencja danych: do ustalenia.
+Licencja danych: [CC0 1.0](LICENSE). Akty normatywne nie są chronione prawem autorskim (art. 4 pkt 1 i 2 ustawy o prawie autorskim), a układ i indeksy też są oddane do domeny publicznej.
