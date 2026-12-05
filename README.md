@@ -1,9 +1,12 @@
 # polish-law
 
-Teksty polskiego prawa jako pliki do czytania przez ludzi i modele AI, pobierane i odczytywane
-automatycznie z [API ELI Sejmu](https://api.sejm.gov.pl/eli_pl.html) programem
-[polish-law-toolkit](https://github.com/MikolajKondej/polish-law-toolkit). Nikt nie poprawia plików ręcznie:
-powstają w GitHub Actions.
+Dane: teksty polskiego prawa jako pliki do czytania przez ludzi i modele AI. To repozytorium **zawiera tylko dane**.
+Wytwarza je program **[polish-law-toolkit](https://github.com/MikolajKondej/polish-law-toolkit)** (kod, parser,
+dokumentacja), który w GitHub Actions pobiera akty z [API ELI Sejmu](https://api.sejm.gov.pl/eli_pl.html),
+odczytuje je i zapisuje tutaj. Nikt nie poprawia plików ręcznie: następny przebieg by je nadpisał.
+
+* Błąd w tekście albo propozycja nowego aktu: zgłoszenie w tym repo (lista aktów to plik z tabeli niżej).
+* Błąd w sposobie odczytu, nowa funkcja: [polish-law-toolkit](https://github.com/MikolajKondej/polish-law-toolkit).
 
 | Katalog | Rodzaj tekstu | Lista aktów |
 |---|---|---|
