@@ -1,0 +1,57 @@
+# Codziennie: pobiera i odczytuje akty z akty-unified.txt i zapisuje wynik w unified/.
+name: Odświeżenie unified
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * *"
+  push:
+    branches: [claude/project-thread-p0iqkx]
+    paths: [akty-unified.txt, .github/workflows/odswiez-unified.yml]
+permissions:
+  contents: write
+concurrency:
+  group: odswiez-unified
+  cancel-in-progress: false
+jobs:
+  odswiez:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: probe
+          POSTGRES_DB: sejm
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s
+          --health-timeout 5s --health-retries 10
+    env:
+      POLISH_LAW_TOOLKIT_DATABASE_URL: postgresql+psycopg://postgres:probe@127.0.0.1:5432/sejm
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Biblioteka
+        run: |
+          pip install "git+https://github.com/MikolajKondej/polish-law-toolkit@main"
+          python -m polish_law_toolkit migrate
+      - name: Import i odczyt
+        run: |
+          sed 's/#.*//; s/[[:space:]]*$//' akty-unified.txt | grep . > /tmp/lista.txt
+          while IFS= read -r akt; do
+            python -m polish_law_toolkit import "$akt" || echo "::warning::import nieudany: $akt"
+            python -m polish_law_toolkit ujednolicone sprawdz "$akt" || echo "::warning::sprawdz nieudane: $akt"
+          done < /tmp/lista.txt
+      - name: Budowa unified/
+        run: python -m polish_law_toolkit dane budowa --lista /tmp/lista.txt --do unified
+      - name: Commit
+        run: |
+          git config user.name "polish-law-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add unified
+          if git diff --cached --quiet; then echo "bez zmian"; else
+            git commit -m "Odświeżenie unified: $(date -u +%F)"
+            git push
+          fi
