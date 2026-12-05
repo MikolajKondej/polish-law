@@ -1,0 +1,49 @@
+{
+  "schemat": 1,
+  "id": "DU/2010/1591",
+  "adres": "Dz.U. 2010 nr 239 poz. 1591",
+  "tytul": "Ustawa z dnia 25 listopada 2010 r. o Centralnym Ośrodku Badania Odmian Roślin Uprawnych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2010-11-25",
+  "data_wejscia_w_zycie": "2010-12-31",
+  "data_ostatniej_zmiany": "2024-06-18T00:00:00",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20101591Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/1591/text/U/D20101591Lj.pdf",
+    "sha256": "e731a597af4cffe6388991bca3ef958d491dffc4a699dd78c1a8baedf54a63c9",
+    "strony": 9,
+    "jednostek": 126
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2016 r. poz. 1948, 1984 i 2260 oraz z 2017 r. poz. 60, 191, 659, 933, 935, 1089, 1475, 1529 i 1537."
+    },
+    {
+      "numer": 2,
+      "tekst": "Część wspólna w brzmieniu ustalonym przez art. 130 pkt 1 ustawy z dnia 9 listopada 2012 r. o nasiennictwie (Dz. U. poz. 1512), która weszła w życie z dniem 28 stycznia 2013 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "W brzmieniu ustalonym przez art. 130 pkt 2 ustawy, o której mowa w odnośniku 2."
+    },
+    {
+      "numer": 4,
+      "tekst": "Dodany przez art. 130 pkt 3 ustawy, o której mowa w odnośniku 2."
+    },
+    {
+      "numer": 5,
+      "tekst": "Przez art. 80 ustawy z dnia 16 grudnia 2016 r. – Przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym (Dz. U. poz. 2260), która weszła w życie z dniem 1 stycznia 2017 r."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zamieszczony w obwieszczeniu."
+    }
+  ],
+  "noty_na_marginesie": []
+}

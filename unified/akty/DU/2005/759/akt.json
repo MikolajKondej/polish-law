@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2005/759",
+  "adres": "Dz.U. 2005 nr 90 poz. 759",
+  "tytul": "Ustawa z dnia 6 maja 2005 r. o Komisji Wspólnej Rządu i Samorządu Terytorialnego oraz o przedstawicielach Rzeczypospolitej Polskiej w Komitecie Regionów Unii Europejskiej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2005-05-06",
+  "data_wejscia_w_zycie": "2005-06-23",
+  "data_ostatniej_zmiany": "2025-11-21T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 949.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20050759Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/759/text/U/D20050759Lj.pdf",
+    "sha256": "7b2188c3da84b14ad44abadf3d4884b6f0961fbd1c8a9fe28a6517b149d981a2",
+    "strony": 10,
+    "jednostek": 125
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zamieszczony w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 czerwca 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy o Komisji Wspólnej Rządu i Samorządu Terytorialnego oraz o przedstawicielach Rzeczypospolitej Polskiej w Komitecie Regionów Unii Europejskiej (Dz. U. poz. 949)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 23 maja 2005 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 949."
+  ]
+}

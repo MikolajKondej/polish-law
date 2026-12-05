@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2004/1252",
+  "adres": "Dz.U. 2004 nr 120 poz. 1252",
+  "tytul": "Ustawa z dnia 30 kwietnia 2004 r. o świadczeniach przedemerytalnych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2004-04-30",
+  "data_wejscia_w_zycie": "2004-06-01",
+  "data_ostatniej_zmiany": "2026-02-13T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 115.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20041252Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/1252/text/U/D20041252Lj.pdf",
+    "sha256": "5e426e8ff9d4051759fe9f9685d2fff03c57f2eca52d48d03ffca77a5c4df8e2",
+    "strony": 15,
+    "jednostek": 154
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 622, 769, 820, 1083, 1160, 1216, 1409, 1413 i 1423 oraz z 2026 r. poz. 26."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2003 r. poz. 844, 1143, 1176, 1268, 1302, 1380, 1608, 1966, 2036, 2037, 2217 i 2255 oraz z 2004 r. poz. 593, 624 i 959."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 18 zawiera zmiany do ustawy z dnia 8 września 2000 r. o komercjalizacji, restrukturyzacji i prywatyzacji przedsiębiorstwa państwowego „Polskie Koleje Państwowe”."
+    },
+    {
+      "numer": 4,
+      "tekst": "Utracił moc z dniem 12 kwietnia 2005 r. w części obejmującej wyrazy „zarejestrowały się w powiatowym urzędzie pracy i”, na podstawie wyroku Trybunału Konstytucyjnego z dnia 30 marca 2005 r. sygn. akt K 19/02 (Dz. U. poz. 517)."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 115."
+  ]
+}

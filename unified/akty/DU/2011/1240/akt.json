@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2011/1240",
+  "adres": "Dz.U. 2011 nr 208 poz. 1240",
+  "tytul": "Ustawa z dnia 18 sierpnia 2011 r. o bezpieczeństwie osób przebywających na obszarach wodnych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2011-08-18",
+  "data_wejscia_w_zycie": "2012-01-01",
+  "data_ostatniej_zmiany": "2026-07-27T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 714.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20111240Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1240/text/U/D20111240Lj.pdf",
+    "sha256": "cdec342842616a4e9c5f164fa5d9c497e013625ec07317fa8fb3f3f4ec1eeaa6",
+    "strony": 22,
+    "jednostek": 272
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Aktualną maksymalną wysokość opłat za usunięcie i przechowywanie statków lub innych obiektów pływających ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym „Monitor Polski” minister właściwy do spraw finansów publicznych, zgodnie z art. 31 ust. 4 niniejszej ustawy."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 1301, 1692, 1967, 2127, 2180, 2600, 2640 i 2687."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 1002, 1768, 1783, 2589, 2600 i 2642."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 1981, 2052, 2262, 2270, 2289, 2328 i 2459, z 2022 r. poz. 1, 366, 480, 807, 830, 974, 1098, 1301, 1371, 1692, 1855, 1967, 2127, 2140, 2180, 2339, 2436, 2600 i 2687 oraz z 2023 r. poz. 289, 326 i 403."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 714."
+  ]
+}

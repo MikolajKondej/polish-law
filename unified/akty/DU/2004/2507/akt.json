@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2004/2507",
+  "adres": "Dz.U. 2004 nr 251 poz. 2507",
+  "tytul": "Ustawa z dnia 22 października 2004 r. o jednostkach doradztwa rolniczego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2004-10-22",
+  "data_wejscia_w_zycie": "2005-01-01",
+  "data_ostatniej_zmiany": "2024-10-31T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 76.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20042507Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/2507/text/U/D20042507Lj.pdf",
+    "sha256": "8876c155766f996df710f6306c3d1b5170804656ea752f537044468b6ca3ef62",
+    "strony": 16,
+    "jednostek": 247
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie instytuty badawcze na podstawie art. 49 ustawy z dnia 30 kwietnia 2010 r. – Przepisy wprowadzające ustawy reformujące system nauki (Dz. U. poz. 620 i 1036 oraz z 2012 r. poz. 756), która weszła w życie z dniem 1 października 2010 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1273, 1407, 1429, 1641, 1693 i 1872."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 76."
+  ]
+}

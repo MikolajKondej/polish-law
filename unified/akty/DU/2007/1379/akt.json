@@ -1,0 +1,47 @@
+{
+  "schemat": 1,
+  "id": "DU/2007/1379",
+  "adres": "Dz.U. 2007 nr 192 poz. 1379",
+  "tytul": "Ustawa z dnia 7 września 2007 r. o funkcjonowaniu górnictwa węgla kamiennego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2007-09-07",
+  "data_wejscia_w_zycie": "2008-01-01",
+  "data_ostatniej_zmiany": "2026-04-27T10:10:18",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 520.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20071379Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/1379/text/U/D20071379Lj.pdf",
+    "sha256": "85a4b0cfbe52b1edba56d57174e3f6ffd76529cdfdc23f5dbdd4ecd937abe3c9",
+    "strony": 47,
+    "jednostek": 485
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 295 i 1598, z 2024 r. poz. 619, 1685 i 1863, z 2025 r. poz. 1218 oraz z 2026 r. poz. 333."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 340, 620, 680, 1022, 1074, 1218, 1301, 1426, 1657, 1658, 1804, 1817 i 1846 oraz z 2026 r. poz. 331."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 769, 794, 1165, 1173 i 1235 oraz z 2026 r. poz. 252."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 127 z 23.05.2018, str. 2 oraz Dz. Urz. UE L 74 z 04.03.2021, str. 35."
+    },
+    {
+      "numer": 5,
+      "tekst": "Uchylony przez art. 1 pkt 11 lit. b ustawy z dnia 1 października 2021 r. o zmianie ustawy o funkcjonowaniu górnictwa węgla kamiennego oraz niektórych innych ustaw (Dz. U. poz. 2071), która weszła w życie z dniem 1 grudnia 2021 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 520."
+  ]
+}

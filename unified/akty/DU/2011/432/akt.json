@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2011/432",
+  "adres": "Dz.U. 2011 nr 80 poz. 432",
+  "tytul": "Ustawa z dnia 4 lutego 2011 r. Prawo prywatne międzynarodowe",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2011-02-04",
+  "data_wejscia_w_zycie": "2011-05-16",
+  "data_ostatniej_zmiany": "2024-03-14T21:39:17",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 503.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20110432Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/432/text/U/D20110432Lj.pdf",
+    "sha256": "a57ad33a97f699ba77ad91147cfa06a263751267cbddf4728b2aa8c3d0193c87",
+    "strony": 16,
+    "jednostek": 204
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 1981, 2052, 2262, 2270, 2289, 2328 i 2459 oraz z 2022 r. poz. 1, 366, 480, 807, 830, 974, 1098, 1301, 1371, 1692, 1855, 1967, 2127, 2140, 2180, 2339, 2436, 2600 i 2687."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 15 kwietnia 2011 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 503."
+  ]
+}

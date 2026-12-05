@@ -1,0 +1,51 @@
+{
+  "schemat": 1,
+  "id": "DU/2010/992",
+  "adres": "Dz.U. 2010 nr 148 poz. 992",
+  "tytul": "Ustawa z dnia 12 sierpnia 2010 r. o wspieraniu przedsiębiorców dotkniętych skutkami powodzi z 2010 r.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2010-08-12",
+  "data_wejscia_w_zycie": "2010-08-13",
+  "data_ostatniej_zmiany": "2026-07-10T10:59:18",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 238.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20100992Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/992/text/U/D20100992Lj.pdf",
+    "sha256": "eeee417bfa2af680c29a11deacd9a12b38c48b38d07e8c9708f966cb38fa86fe",
+    "strony": 11,
+    "jednostek": 135
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa utraciła moc z dniem 30 kwietnia 2018 r. na podstawie art. 192 ustawy z dnia 6 marca 2018 r. – Przepisy wprowadzające ustawę – Prawo przedsiębiorców oraz inne ustawy dotyczące działalności gospodarczej (Dz. U. poz. 650), która weszła w życie z dniem 30 kwietnia 2018 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1841, z 2025 r. poz. 620, 1172, 1302, 1518 i 1661 oraz z 2026 r. poz. 26."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 497, 621, 622, 769, 820, 1203, 1235, 1414, 1417, 1669, 1804 i 1863."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 340, 620, 680, 1022, 1074, 1218, 1301, 1426, 1657, 1658, 1804, 1817 i 1846."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 340, 368, 620, 680, 1022, 1180, 1301, 1302, 1366, 1795, 1804, 1817, 1822, 1823, 1838 i 1858."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 13 sierpnia 2010 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 238."
+  ]
+}

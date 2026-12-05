@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2004/871",
+  "adres": "Dz.U. 2004 nr 91 poz. 871",
+  "tytul": "Ustawa z dnia 2 kwietnia 2004 r. o niektórych zabezpieczeniach finansowych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2004-04-02",
+  "data_wejscia_w_zycie": "2004-05-01",
+  "data_ostatniej_zmiany": "2024-03-15T09:56:53",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 294.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20040871Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/871/text/U/D20040871Lj.pdf",
+    "sha256": "e5e913bae401e303f9ccd4e6362c1694ed2a143ae11b5e837aa27af916e43f48",
+    "strony": 10,
+    "jednostek": 99
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa wdraża dyrektywę 2002/47/WE z dnia 6 czerwca 2002 r. w sprawie ustanawiania zabezpieczeń finansowych (Dz. Urz. WE L 168 z 27.06.2002)."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 294."
+  ]
+}

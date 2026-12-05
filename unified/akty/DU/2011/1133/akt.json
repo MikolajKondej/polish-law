@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2011/1133",
+  "adres": "Dz.U. 2011 nr 191 poz. 1133",
+  "tytul": "Ustawa z dnia 28 lipca 2011 r. o zalegalizowaniu pobytu niektórych cudzoziemców na terytorium Rzeczypospolitej Polskiej oraz o zmianie ustawy o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej i ustawy o cudzoziemcach",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2011-07-28",
+  "data_wejscia_w_zycie": "2012-01-01",
+  "data_ostatniej_zmiany": "2024-03-14T21:38:44",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2018 r. poz. 1156.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20111133Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1133/text/U/D20111133Lj.pdf",
+    "sha256": "a7b1bc36a94bc884b8a9a0caf3097773b894d8e68633424e6c5e8678387298b0",
+    "strony": 8,
+    "jednostek": 81
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Utraciła moc z dniem 1 maja 2014 r. na podstawie art. 521 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. poz. 1650)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zamieszczony w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 maja 2018 r. w sprawie ogłoszenia jednolitego tekstu ustawy o zalegalizowaniu pobytu niektórych cudzoziemców na terytorium Rzeczypospolitej Polskiej oraz o zmianie ustawy o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej i ustawy o cudzoziemcach (Dz. U. poz. 1156)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2017 r. poz. 2110, 2217, 2361 i 2434 oraz z 2018 r. poz. 107, 138, 650, 697, 730 i 771."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2018 r. poz. 1156."
+  ]
+}

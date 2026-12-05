@@ -1,0 +1,47 @@
+{
+  "schemat": 1,
+  "id": "DU/2011/814",
+  "adres": "Dz.U. 2011 nr 139 poz. 814",
+  "tytul": "Ustawa z dnia 15 kwietnia 2011 r. o systemie informacji oświatowej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2011-04-15",
+  "data_wejscia_w_zycie": "2012-04-30",
+  "data_ostatniej_zmiany": "2026-06-29T09:22:17",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 804.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20110814Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/814/text/U/D20110814Lj.pdf",
+    "sha256": "72f21629925d2d710fd66bc45ca501698ab8ef083ac5a3d7a4b1d20313967ba0",
+    "strony": 86,
+    "jednostek": 1155
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1160 i 1837 oraz z 2026 r. poz. 187, 203, 451 i 504."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1178, 1661, 1814, 1818 i 1872 oraz z 2026 r. poz. 473."
+    },
+    {
+      "numer": 3,
+      "tekst": "Z dniem 1 marca 2021 r. na podstawie art. 132 niniejszej ustawy."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 104 zawiera zmiany do ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego."
+    },
+    {
+      "numer": 5,
+      "tekst": "Ustawa została ogłoszona w dniu 5 lipca 2011 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 804."
+  ]
+}

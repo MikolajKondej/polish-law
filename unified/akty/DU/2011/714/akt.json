@@ -1,0 +1,47 @@
+{
+  "schemat": 1,
+  "id": "DU/2011/714",
+  "adres": "Dz.U. 2011 nr 126 poz. 714",
+  "tytul": "Ustawa z dnia 12 maja 2011 r. o Krajowej Radzie Sądownictwa",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2011-05-12",
+  "data_wejscia_w_zycie": "2011-07-18",
+  "data_ostatniej_zmiany": "2026-05-20T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1186.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20110714Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/714/text/U/D20110714Lj.pdf",
+    "sha256": "bc6d39b4aa7e6eee7836f06427ec81f98e6c4cab888b2a8ea4153b0fa2d86608",
+    "strony": 23,
+    "jednostek": 270
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1273, 1407, 1429, 1641, 1693 i 1872 oraz z 2024 r. poz. 858 i 1089."
+    },
+    {
+      "numer": 3,
+      "tekst": "Z dniem 1 kwietnia 2019 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 25 marca 2019 r. sygn. akt K 12/18 (Dz. U. poz. 609)."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1429, 1606, 1615, 1667, 1860 i 2760 oraz z 2024 r. poz. 858, 859 i 863."
+    },
+    {
+      "numer": 5,
+      "tekst": "Ustawa została ogłoszona w dniu 17 czerwca 2011 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1186."
+  ]
+}

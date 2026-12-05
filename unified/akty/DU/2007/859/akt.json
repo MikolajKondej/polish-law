@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2007/859",
+  "adres": "Dz.U. 2007 nr 124 poz. 859",
+  "tytul": "Ustawa z dnia 29 czerwca 2007 r. o międzynarodowym przemieszczaniu odpadów",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2007-06-29",
+  "data_wejscia_w_zycie": "2007-07-12",
+  "data_ostatniej_zmiany": "2024-05-29T13:50:28",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 746.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20070859Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/859/text/U/D20070859Lj.pdf",
+    "sha256": "33fe074a0216a7dfd018b14bf0b842ad6cedf4ceb942fa42d1c1edf17eb42895",
+    "strony": 19,
+    "jednostek": 218
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 919, 1053, 1088, 1123, 1193, 1234, 1394, 1720, 1723 i 2029."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 746."
+  ]
+}

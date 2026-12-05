@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2003/1143",
+  "adres": "Dz.U. 2003 nr 122 poz. 1143",
+  "tytul": "Ustawa z dnia 13 czerwca 2003 r. o zatrudnieniu socjalnym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2003-06-13",
+  "data_wejscia_w_zycie": "2003-08-14",
+  "data_ostatniej_zmiany": "2025-12-12T11:06:48",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1718.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20031143Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/1143/text/U/D20031143Lj.pdf",
+    "sha256": "a49b9e43332fcfe1898ba4601830c3ea13631c305c2bf21c260595cc90a58f5b",
+    "strony": 25,
+    "jednostek": 334
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 14 lipca 2003 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1718."
+  ]
+}

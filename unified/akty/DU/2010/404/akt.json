@@ -1,0 +1,26 @@
+{
+  "schemat": 1,
+  "id": "DU/2010/404",
+  "adres": "Dz.U. 2010 nr 65 poz. 404",
+  "tytul": "Ustawa z dnia 18 marca 2010 r. o szczególnych uprawnieniach ministra właściwego do spraw aktywów państwowych oraz ich wykonywaniu w niektórych spółkach kapitałowych lub grupach kapitałowych prowadzących działalność w sektorach energii elektrycznej, ropy naftowej oraz paliw gazowych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2010-03-18",
+  "data_wejscia_w_zycie": "2010-04-01",
+  "data_ostatniej_zmiany": "2026-07-07T13:40:11",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 470, z 2026 r. poz. 815.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20100404Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/404/text/U/D20100404Lj.pdf",
+    "sha256": "6ac7b8f01e30ded9e499a8230cad3ca126ffd422018bdbdb360c7def1a6f9c6b",
+    "strony": 9,
+    "jednostek": 92
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 470, z 2026 r. poz. 815."
+  ]
+}

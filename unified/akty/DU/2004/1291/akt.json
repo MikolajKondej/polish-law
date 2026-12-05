@@ -1,0 +1,51 @@
+{
+  "schemat": 1,
+  "id": "DU/2004/1291",
+  "adres": "Dz.U. 2004 nr 123 poz. 1291",
+  "tytul": "Ustawa z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2004-04-30",
+  "data_wejscia_w_zycie": "2004-05-31",
+  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 500.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20041291Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/1291/text/U/D20041291Lj.pdf",
+    "sha256": "71630f8709b9a71934deb6fa15737deffd3fcda04d961e7cd6a4f97cf05fac8f",
+    "strony": 28,
+    "jednostek": 305
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje częściowego wdrożenia dyrektywy Komisji 80/723/EWG z dnia 25 czerwca 1980 r. w sprawie przejrzystości stosunków finansowych między państwami członkowskimi a przedsiębiorstwami publicznymi (Dz. Urz. WE L 195 z 29.07.1980) ostatnio zmieniona przez dyrektywę 2000/52/WE (Dz. Urz. WE L 193 z 29.07.2000). Dane dotyczące ogłoszenia aktów prawa Unii Europejskiej, zamieszczone w niniejszej ustawie – z dniem uzyskania przez Rzeczpospolitą Polską członkostwa w Unii Europejskiej – dotyczą ogłoszenia tych aktów w Dzienniku Urzędowym Unii Europejskiej – wydanie specjalne."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 311 z 07.12.2018, str. 8."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 302 z 01.11.2006, str. 10, Dz. Urz. UE L 407 z 30.12.2006, str. 1, Dz. Urz. UE L 82 z 25.03.2008, str. 1, Dz. Urz. UE L 313 z 22.11.2008, str. 1, Dz. Urz. UE L 81 z 27.03.2009, str. 15, Dz. Urz. UE L 308 z 24.11.2009, str. 5, Dz. Urz. UE L 109 z 12.04.2014, str. 14, Dz. Urz. UE L 325 z 10.12.2015, str. 1, Dz. Urz. UE L 51 z 26.02.2016, str. 1 oraz Dz. Urz. UE L 327 z 02.12.2016, str. 19."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 497, 621, 622, 769, 820, 1203, 1235, 1414, 1417, 1669, 1804 i 1863 oraz z 2026 r. poz. 252 i 347."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1841, z 2025 r. poz. 620, 1172, 1302, 1518 i 1661 oraz z 2026 r. poz. 26."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 31 maja 2004 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 500."
+  ]
+}

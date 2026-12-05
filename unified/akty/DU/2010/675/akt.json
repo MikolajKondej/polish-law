@@ -1,0 +1,59 @@
+{
+  "schemat": 1,
+  "id": "DU/2010/675",
+  "adres": "Dz.U. 2010 nr 106 poz. 675",
+  "tytul": "Ustawa z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2010-05-07",
+  "data_wejscia_w_zycie": "2010-07-17",
+  "data_ostatniej_zmiany": "2026-11-05T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 562, 815.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20100675Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/675/text/U/D20100675Lj.pdf",
+    "sha256": "325191cb7d75e8ede1fbeab0be991d48ba60be4914fb09bea2360cb207bea22b",
+    "strony": 80,
+    "jednostek": 859
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 834, 1222, 1473, 1572 i 1907 oraz z 2025 r. poz. 1795."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 334 z 27.12.2019, str. 164 oraz Dz. Urz. UE L 419 z 11.12.2020, str. 36."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 695, 1086, 1262, 1478, 1747, 2157 i 2255, z 2021 r. poz. 1535 i 2368, z 2022 r. poz. 64, 202, 1561, 1692, 1730, 1967, 2127, 2236 i 2687, z 2023 r. poz. 295, 556, 803, 1641, 1785 i 2760, z 2024 r. poz. 834, 859, 1089 i 1831 oraz z 2026 r. poz. 160."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 769, 794, 1165, 1173 i 1235 oraz z 2026 r. poz. 252."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1907 i 1940, z 2025 r. poz. 527, 680, 1668 i 1847 oraz z 2026 r. poz. 24."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2008 r. poz. 708, 865, 958, 1056, 1227, 1464 i 1505, z 2009 r. poz. 100, 106, 666, 1070 i 1664 oraz z 2010 r. poz. 104, 145, 227 i 489."
+    },
+    {
+      "numer": 7,
+      "tekst": "Artykuł 62 zawiera zmiany do ustawy z dnia 21 marca 1985 r. o drogach publicznych."
+    },
+    {
+      "numer": 8,
+      "tekst": "Ustawa została ogłoszona w dniu 16 czerwca 2010 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 562, 815."
+  ]
+}

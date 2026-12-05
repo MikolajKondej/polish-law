@@ -1,0 +1,59 @@
+{
+  "schemat": 1,
+  "id": "DU/2005/551",
+  "adres": "Dz.U. 2005 nr 62 poz. 551",
+  "tytul": "Ustawa z dnia 4 marca 2005 r. o europejskim zgrupowaniu interesów gospodarczych i spółce europejskiej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2005-03-04",
+  "data_wejscia_w_zycie": "2005-05-19",
+  "data_ostatniej_zmiany": "2026-05-13T09:16:38",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 583.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20050551Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/551/text/U/D20050551Lj.pdf",
+    "sha256": "140db044031874928d53f33c6235e64952ae99552e1b2e4892a51d81b487b272",
+    "strony": 45,
+    "jednostek": 493
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Przepisy ustawy wykonują postanowienia rozporządzenia nr 2137/85/EWG z dnia 25 lipca 1985 r. w sprawie europejskiego zgrupowania interesów gospodarczych (EZIG) (Dz. Urz. WE L 199 z 31.07.1985) i rozporządzenia nr 2157/2001/WE z dnia 8 października 2001 r. w sprawie statutu spółki europejskiej (SE) (Dz. Urz. WE L 294 z 10.11.2001) oraz wdrażają dyrektywę nr 2001/86/WE z dnia 8 października 2001 r. uzupełniającą statut spółki europejskiej w odniesieniu do zaangażowania pracowników (Dz. Urz. WE L 294 z 10.11.2001)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 295 i 1598, z 2024 r. poz. 619, 1685 i 1863, z 2025 r. poz. 1218 oraz z 2026 r. poz. 333."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1863, z 2025 r. poz. 146, 820, 923, 1014, 1069, 1216 i 1556 oraz z 2026 r. poz. 176 i 340."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1841, z 2025 r. poz. 620, 1172, 1302, 1518 i 1661 oraz z 2026 r. poz. 26."
+    },
+    {
+      "numer": 5,
+      "tekst": "Uchylony przez art. 1 pkt 46 ustawy z dnia 30 sierpnia 2019 r. o zmianie ustawy – Kodeks spółek handlowych oraz niektórych innych ustaw (Dz. U. poz. 1798, z 2020 r. poz. 288, 875 i 1086, z 2021 r. poz. 187, 355 i 1090 oraz z 2026 r. poz. 176), która weszła w życie z dniem 1 marca 2021 r."
+    },
+    {
+      "numer": 6,
+      "tekst": "Uchylony przez art. 27 pkt 6 lit. c ustawy z dnia 31 marca 2020 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz niektórych innych ustaw (Dz. U. poz. 568, 695, 1086, 1262, 1478, 1747, 2157 i 2255, z 2021 r. poz. 1535 i 2368, z 2022 r. poz. 64, 202, 1561, 1692, 1730, 1967, 2127, 2236 i 2687, z 2023 r. poz. 295, 556, 803, 1641, 1785 i 2760, 2024 r. poz. 834, 859, 1089 i 1831 oraz z 2026 r. poz. 160), która weszła w życie z dniem 31 marca 2020 r."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 568 i 2157, z 2021 r. poz. 2445, z 2022 r. poz. 2666, z 2023 r. poz. 1586 i 1723, z 2025 r. poz. 39 i 1661 oraz z 2026 r. poz. 426."
+    },
+    {
+      "numer": 8,
+      "tekst": "Ustawa została ogłoszona w dniu 18 kwietnia 2005 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 583."
+  ]
+}

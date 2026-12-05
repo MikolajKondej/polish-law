@@ -1,0 +1,37 @@
+{
+  "schemat": 1,
+  "id": "DU/2003/534",
+  "adres": "Dz.U. 2003 nr 60 poz. 534",
+  "tytul": "Ustawa z dnia 27 lutego 2003 r. o utworzeniu Wojskowej Akademii Technicznej im. Jarosława Dąbrowskiego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2003-02-27",
+  "data_wejscia_w_zycie": "2003-04-24",
+  "data_ostatniej_zmiany": "2024-03-15T09:53:28",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20030534Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/534/text/U/D20030534Lj.pdf",
+    "sha256": "a7f9bdca8a1abc46a82b12610def068ec212aa0ea3de3ef73c6944d32e0b44a4",
+    "strony": 2,
+    "jednostek": 26
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 1996 r. poz. 44, z 1997 r. poz. 590, 688, 741 i 770, z 1998 r. poz. 668, z 2002 r. poz. 676 i 1184, z 2003 r. poz. 1750 oraz z 2005 r. poz. 836."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa utraciła moc na podstawie art. 276 pkt 1 ustawy z dnia 27 lipca 2005 r. – Prawo o szkolnictwie wyższym (Dz. U. poz. 1365 oraz z 2006 r. poz. 328), która weszła w życie z dniem 1 września 2005 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 9 kwietnia 2003 r."
+    }
+  ],
+  "noty_na_marginesie": []
+}

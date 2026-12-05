@@ -1,0 +1,28 @@
+{
+  "schemat": 1,
+  "id": "DU/2006/1635",
+  "adres": "Dz.U. 2006 nr 225 poz. 1635",
+  "tytul": "Ustawa z dnia 16 listopada 2006 r. o opłacie skarbowej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2006-11-16",
+  "data_wejscia_w_zycie": "2007-01-01",
+  "data_ostatniej_zmiany": "2026-11-25T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1395.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20061635Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1635/text/U/D20061635Lj.pdf",
+    "sha256": "e2da598825f1a85181bdaff5e77fa3bfc65e78429633f79c463be71e04f9c7fd",
+    "strony": 48,
+    "jednostek": 114
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1395.",
+    "Dodany ust. 3 w art. 1 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 875).",
+    "Zmiana w pkt 17 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206)."
+  ]
+}

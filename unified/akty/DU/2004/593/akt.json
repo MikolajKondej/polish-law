@@ -1,0 +1,72 @@
+{
+  "schemat": 1,
+  "id": "DU/2004/593",
+  "adres": "Dz.U. 2004 nr 64 poz. 593",
+  "tytul": "Ustawa z dnia 12 marca 2004 r. o pomocy społecznej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2004-03-12",
+  "data_wejscia_w_zycie": "2004-05-01",
+  "data_ostatniej_zmiany": "2026-09-04T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 639, 974, 986.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20040593Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/593/text/U/D20040593Lj.pdf",
+    "sha256": "69a093e6bd4d2c16a479deef9678e997698beb6cc8fc8f59731e9a97231b14fb",
+    "strony": 170,
+    "jednostek": 1978
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Aktualną kwotę ogłasza minister właściwy do spraw zabezpieczenia społecznego na podstawie art. 9 ust. 7 niniejszej ustawy."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1160 i 1837 oraz z 2026 r. poz. 187, 203, 451 i 504."
+    },
+    {
+      "numer": 3,
+      "tekst": "Uchylony przez art. 20 pkt 2 ustawy z dnia 23 stycznia 2009 r. o zmianie niektórych ustaw w związku ze zmianami w organizacji i podziale zadań administracji publicznej w województwie (Dz. U. poz. 753 i 826, z 2011 r. poz. 1707 oraz z 2016 r. poz. 2260), która weszła w życie z dniem 1 sierpnia 2009 r."
+    },
+    {
+      "numer": 4,
+      "tekst": "Uchylona przez art. 1 pkt 11 lit. b tiret trzecie podwójne tiret drugie ustawy z dnia 25 lipca 2025 r. o zmianie ustawy o informatyzacji działalności podmiotów realizujących zadania publiczne oraz niektórych innych ustaw (Dz. U. poz. 1158), która weszła w życie z dniem 6 września 2025 r."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 6,
+      "tekst": "Uchylony przez art. 43 pkt 6 lit. e ustawy z dnia 7 lipca 2023 r. o świadczeniu wspierającym (Dz. U. poz. 1429 i 2760 oraz z 2025 r. poz. 619), która weszła w życie z dniem 1 stycznia 2024 r."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 261 z 22.07.2021, str. 58."
+    },
+    {
+      "numer": 8,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 421 z 26.11.2021, str. 75."
+    },
+    {
+      "numer": 9,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 1998 r. poz. 668, 756, 1118 i 1126, z 1999 r. poz. 170, 885 i 1001, z 2000 r. poz. 136 i 238, z 2001 r. poz. 748, 961, 973, 1194, 1349 i 1792, z 2003 r. poz. 79, 389, 1143, 1176, 1268, 1304, 1966 i 2255 oraz z 2004 r. poz. 593."
+    },
+    {
+      "numer": 10,
+      "tekst": "Ustawa została ogłoszona w dniu 15 kwietnia 2004 r."
+    },
+    {
+      "numer": 11,
+      "tekst": "Rzeczpospolita Polska uzyskała członkostwo w Unii Europejskiej z dniem 1 maja 2004 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 639, 974, 986.",
+    "Nowe brzmienie pkt 5 w ust. 5b w art. 107 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26)."
+  ]
+}

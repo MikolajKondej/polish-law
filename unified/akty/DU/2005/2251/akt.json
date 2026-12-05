@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2005/2251",
+  "adres": "Dz.U. 2005 nr 267 poz. 2251",
+  "tytul": "Ustawa z dnia 16 grudnia 2005 r. o finansowaniu infrastruktury transportu lądowego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2005-12-16",
+  "data_wejscia_w_zycie": "2006-01-01",
+  "data_ostatniej_zmiany": "2024-03-15T10:02:08",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 688.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20052251Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/2251/text/U/D20052251Lj.pdf",
+    "sha256": "e788e1efccb36445ad050b9a2c2dcad964072e76673c354c3c0370368d1a7f99",
+    "strony": 3,
+    "jednostek": 33
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1998 r. poz. 668 i 983, z 2000 r. poz. 136, z 2002 r. poz. 1826 i 2057, z 2003 r. poz. 1953, 1966 i 2124 oraz z 2005 r. poz. 1364 i 1420."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 688."
+  ]
+}

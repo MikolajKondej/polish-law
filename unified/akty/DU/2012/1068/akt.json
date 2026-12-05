@@ -1,0 +1,51 @@
+{
+  "schemat": 1,
+  "id": "DU/2012/1068",
+  "adres": "Dz.U. 2012 poz. 1068",
+  "tytul": "Ustawa z dnia 31 sierpnia 2012 r. o Państwowej Komisji Badania Wypadków Morskich",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2012-08-31",
+  "data_wejscia_w_zycie": "2012-10-27",
+  "data_ostatniej_zmiany": "2026-09-10T13:23:57",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1374, z 2026 r. poz. 1079.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20121068Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2012/1068/text/U/D20121068Lj.pdf",
+    "sha256": "8c425d447619c6cdf2a7be84d3283e2282d2cb9ea6201473e8f35fb03e2a9dc0",
+    "strony": 30,
+    "jednostek": 355
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji transpozycji dyrektywy Parlamentu Europejskiego i Rady 2009/18/WE z dnia 23 kwietnia 2009 r. ustanawiającej podstawowe zasady regulujące dochodzenia w sprawach wypadków w sektorze transportu morskiego i zmieniającej dyrektywę Rady 1999/35/WE oraz dyrektywę 2002/59/WE Parlamentu Europejskiego i Rady (Dz. Urz. UE L 131 z 28.05.2009, str. 114, z późn. zm.)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Rezolucja MSC.255(84) przyjmująca Kodeks międzynarodowych standardów i zalecanych praktyk postępowania w sprawach badania wypadków lub incydentów morskich (Kodeks badania wypadków), przyjęta przez Międzynarodową Organizację Morską (IMO) w dniu 16 maja 2008 r. (Dz. Urz. MI z 2011 r. poz. 44)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2018 r. poz. 2024 i 2245 oraz z 2019 r. poz. 276, 447, 534, 577, 730 i 823."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 5,
+      "tekst": "Dyrektywa Parlamentu Europejskiego i Rady 2009/18/WE z dnia 23 kwietnia 2009 r. ustanawiająca podstawowe zasady regulujące dochodzenia w sprawach wypadków w sektorze transportu morskiego i zmieniająca dyrektywę Rady 1999/35/WE oraz dyrektywę 2002/59/WE Parlamentu Europejskiego i Rady (Dz. Urz. UE L 131 z 28.05.2009, str. 114, z późn. zm.)."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 26 września 2012 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1374, z 2026 r. poz. 1079."
+  ]
+}

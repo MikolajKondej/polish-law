@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2006/1354",
+  "adres": "Dz.U. 2006 nr 183 poz. 1354",
+  "tytul": "Ustawa z dnia 8 września 2006 r. o finansowym wsparciu rodzin i innych osób w nabywaniu własnego mieszkania",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2006-09-08",
+  "data_wejscia_w_zycie": "2006-10-26",
+  "data_ostatniej_zmiany": "2024-03-15T09:58:25",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1296.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20061354Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1354/text/U/D20061354Lj.pdf",
+    "sha256": "a34687c35bc3158db4294c89faeca7db209087467bb8b53434b8a02abf2f247d",
+    "strony": 12,
+    "jednostek": 123
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 2339, 2640 i 2707 oraz z 2023 r. poz. 180, 825, 996 i 1059."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 1726, 1855, 2339 i 2600 oraz z 2023 r. poz. 289, 818 i 852."
+    },
+    {
+      "numer": 3,
+      "tekst": "Z dniem 27 marca 2009 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 24 marca 2009 r. sygn. akt K 53/07 (Dz. U. poz. 403)."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 11 października 2006 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1296."
+  ]
+}

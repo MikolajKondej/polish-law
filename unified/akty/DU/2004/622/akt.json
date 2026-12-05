@@ -1,0 +1,55 @@
+{
+  "schemat": 1,
+  "id": "DU/2004/622",
+  "adres": "Dz.U. 2004 nr 68 poz. 622",
+  "tytul": "Ustawa z dnia 19 marca 2004 r. Prawo celne",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2004-03-19",
+  "data_wejscia_w_zycie": "2004-05-01",
+  "data_ostatniej_zmiany": "2026-10-14T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1373.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20040622Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/622/text/U/D20040622Lj.pdf",
+    "sha256": "c34e49ba1b558a815297971f50c1b6bf05f1116a2b6e429179e7571f6c8990b3",
+    "strony": 42,
+    "jednostek": 522
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 287 z 29.10.2013, str. 90."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 87 z 02.04.2016, str. 35."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 69 z 15.03.2016, str. 1, Dz. Urz. UE L 87 z 02.04.2016, str. 35 oraz Dz. Urz. UE L 111 z 27.04.2016, str. 1."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 7 z 12.01.2010, str. 22, Dz. Urz. UE L 237 z 03.09.2012, str. 1, Dz. Urz. UE L 344 z 14.12.2012, str. 1, Dz. Urz. UE L 18 z 21.01.2014, str. 1 oraz Dz. Urz. UE L 44 z 19.02.2016, str. 20."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 556, 588, 641, 658, 760, 996, 1059, 1193, 1195, 1234, 1598, 1723 i 1860 oraz z 2024 r. poz. 850, 863, 879 i 1222."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. 1088, 1234, 1672, 1872 i 2005 oraz z 2024 r. poz. 124, 227 i 1089."
+    },
+    {
+      "numer": 7,
+      "tekst": "Ustawa weszła w życie z dniem 1 maja 2004 r. na podstawie art. 1 ustawy z dnia 19 marca 2004 r. – Przepisy wprowadzające ustawę – Prawo celne (Dz. U. poz. 623)."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1373."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schemat": 1,
+  "id": "DU/2010/44",
+  "adres": "Dz.U. 2010 nr 7 poz. 44",
+  "tytul": "Ustawa z dnia 17 grudnia 2009 r. o dochodzeniu roszczeń w postępowaniu grupowym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2009-12-17",
+  "data_wejscia_w_zycie": "2010-07-19",
+  "data_ostatniej_zmiany": "2024-10-08T09:46:13",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1212, z 2024 r. poz. 1237.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20100044Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/44/text/U/D20100044Lj.pdf",
+    "sha256": "9586cbcf5293a1722621e63a401597c3696183fb7991476ff98d626cfe4815cc",
+    "strony": 24,
+    "jednostek": 241
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża dyrektywę Parlamentu Europejskiego i Rady (UE) 2020/1828 z dnia 25 listopada 2020 r. w sprawie powództw przedstawicielskich wytaczanych w celu ochrony zbiorowych interesów konsumentów i uchylającą dyrektywę 2009/22/WE (Dz. Urz. UE L 409 z 04.12.2020, str. 1, Dz. Urz. UE L 265 z 12.10.2022, str. 1, Dz. Urz. UE L 277 z 27.10.2022, str. 1, Dz. Urz. UE L 135 z 23.05.2023, str. 1 oraz Dz. Urz. UE L 2023/2854 z 22.12.2023)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 265 z 12.10.2022, str. 1, Dz. Urz. UE L 277 z 27.10.2022, str. 1, Dz. Urz. UE L 135 z 23.05.2023, str. 1 oraz Dz. Urz. UE L 2023/2854 z 22.12.2023."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 1981, 2052, 2262, 2270, 2289, 2328 i 2459, z 2022 r. poz. 1, 366, 480, 807, 830, 974, 1098, 1301, 1371, 1692, 1855, 1967, 2127, 2140, 2180, 2339, 2436, 2600 i 2687 oraz z 2023 r. poz. 289, 326, 403, 535, 556, 614, 739, 803 i 852."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 181, 289, 326, 403, 535 i 614."
+    },
+    {
+      "numer": 5,
+      "tekst": "Ustawa została ogłoszona w dniu 18 stycznia 2010 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1212, z 2024 r. poz. 1237."
+  ]
+}

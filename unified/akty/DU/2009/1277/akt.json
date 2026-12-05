@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2009/1277",
+  "adres": "Dz.U. 2009 nr 161 poz. 1277",
+  "tytul": "Ustawa z dnia 27 sierpnia 2009 r. o Komitecie do Spraw Europejskich",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2009-08-27",
+  "data_wejscia_w_zycie": "2010-01-01",
+  "data_ostatniej_zmiany": "2024-12-23T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 562.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20091277Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/1277/text/U/D20091277Lj.pdf",
+    "sha256": "68542898e30c24fe82ebdc22ec2d9e54d0bfaed20d830a023ab5fcd32104f74a",
+    "strony": 7,
+    "jednostek": 78
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 1998 r. poz. 668 i 717, z 1999 r. poz. 1152, z 2000 r. poz. 239, 489, 1127 i 1268, z 2001 r. poz. 84, 301, 538, 1075, 1194, 1354, 1405 i 1805, z 2002 r. poz. 676, 1146, 1660, 1673 i 1679, z 2003 r. poz. 1608 i 2081, z 2004 r. poz. 959, 1001, 1252 i 2407, z 2005 r. poz. 71, 610, 732 i 1398, z 2006 r. poz. 708, 711, 935, 1587 i 1615, z 2007 r. poz. 426, 589, 1239, 1288 i 1672, z 2008 r. poz. 586, 740, 1460 i 1654 oraz z 2009 r. poz. 33, 458, 485, 817, 825, 958 i 1241."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2004 r. poz. 2703, z 2006 r. poz. 1217, 1218 i 1600, z 2008 r. poz. 1505 oraz z 2009 r. poz. 1277."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 30 września 2009 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 562."
+  ]
+}

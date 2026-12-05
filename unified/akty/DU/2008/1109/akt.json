@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2008/1109",
+  "adres": "Dz.U. 2008 nr 180 poz. 1109",
+  "tytul": "Ustawa z dnia 5 września 2008 r. o komercjalizacji państwowego przedsiębiorstwa użyteczności publicznej \"Poczta Polska\"",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2008-09-05",
+  "data_wejscia_w_zycie": "2008-11-10",
+  "data_ostatniej_zmiany": "2024-03-15T10:05:05",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 2064.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20081109Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/1109/text/U/D20081109Lj.pdf",
+    "sha256": "a55b82160c403273e111fec1319401f0b5e12d2eff6425e708faaeb26810477d",
+    "strony": 10,
+    "jednostek": 117
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2000 r. poz. 1268, z 2002 r. poz. 253, z 2003 r. poz. 1188, z 2004 r. poz. 894, z 2005 r. poz. 1442 i 2258, z 2006 r. poz. 1119, z 2007 r. poz. 1238 oraz z 2008 r. poz. 606."
+    },
+    {
+      "numer": 2,
+      "tekst": "Obecnie tytuł ustawy brzmi – Prawo upadłościowe na podstawie art. 428 pkt 1 ustawy z dnia 15 maja 2015 r. – Prawo restrukturyzacyjne (Dz. U. poz. 978), która weszła w życie z dniem 1 stycznia 2016 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 10 października 2008 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 2064."
+  ]
+}

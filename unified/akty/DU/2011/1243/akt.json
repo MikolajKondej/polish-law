@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2011/1243",
+  "adres": "Dz.U. 2011 nr 209 poz. 1243",
+  "tytul": "Ustawa z dnia 19 sierpnia 2011 r. o języku migowym i innych środkach komunikowania się",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2011-08-19",
+  "data_wejscia_w_zycie": "2012-04-01",
+  "data_ostatniej_zmiany": "2024-03-14T21:39:18",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 20.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20111243Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1243/text/U/D20111243Lj.pdf",
+    "sha256": "4e23b2bbbfe8556dd9029ff51a0c16271d3f7971ac0a2bf7ab4f192e9919a783",
+    "strony": 10,
+    "jednostek": 151
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 3 października 2011 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 20."
+  ]
+}

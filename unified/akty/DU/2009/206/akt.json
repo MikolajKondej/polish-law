@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2009/206",
+  "adres": "Dz.U. 2009 nr 31 poz. 206",
+  "tytul": "Ustawa z dnia 23 stycznia 2009 r. o wojewodzie i administracji rządowej w województwie",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2009-01-23",
+  "data_wejscia_w_zycie": "2009-04-01",
+  "data_ostatniej_zmiany": "2025-04-10T09:56:22",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 428.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20090206Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/206/text/U/D20090206Lj.pdf",
+    "sha256": "1c3d12dcd2290fecc2e95f4fe803ef9b1a38b20ff3a0fecf469ee5ca201038dd",
+    "strony": 15,
+    "jednostek": 203
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2001 r. poz. 1407, z 2002 r. poz. 329, 365, 558, 804 i 1688, z 2003 r. poz. 450, 1302 i 1452, z 2004 r. poz. 287, z 2005 r. poz. 288, 757 i 1462 oraz z 2008 r. poz. 1227."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 428."
+  ]
+}

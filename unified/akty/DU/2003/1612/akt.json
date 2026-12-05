@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2003/1612",
+  "adres": "Dz.U. 2003 nr 166 poz. 1612",
+  "tytul": "Ustawa z dnia 29 sierpnia 2003 r. o urzędowych nazwach miejscowości i obiektów fizjograficznych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2003-08-29",
+  "data_wejscia_w_zycie": "2003-10-07",
+  "data_ostatniej_zmiany": "2025-12-22T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1443.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20031612Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/1612/text/U/D20031612Lj.pdf",
+    "sha256": "26f5f8b19c1d8724983bd55a44bdb002e656dfe89bde8d623839a9481b72b4cd",
+    "strony": 8,
+    "jednostek": 95
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zamieszczony w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 lipca 2019 r. w sprawie ogłoszenia jednolitego tekstu ustawy o urzędowych nazwach miejscowości i obiektów fizjograficznych (Dz. U. z 2019 r. poz. 1443)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 22 września 2003 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1443."
+  ]
+}

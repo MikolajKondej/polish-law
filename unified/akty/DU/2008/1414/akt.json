@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2008/1414",
+  "adres": "Dz.U. 2008 nr 220 poz. 1414",
+  "tytul": "Ustawa z dnia 17 października 2008 r. o zmianie imienia i nazwiska",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2008-10-17",
+  "data_wejscia_w_zycie": "2009-06-13",
+  "data_ostatniej_zmiany": "2024-03-15T10:05:22",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 1988.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20081414Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/1414/text/U/D20081414Lj.pdf",
+    "sha256": "d7a24cb26c86f381b4f79bb3e04c74cd3c806fd59c997305f124f5760a65f5c7",
+    "strony": 6,
+    "jednostek": 71
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 12 grudnia 2008 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 1988."
+  ]
+}

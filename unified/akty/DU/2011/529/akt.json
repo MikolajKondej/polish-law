@@ -1,0 +1,55 @@
+{
+  "schemat": 1,
+  "id": "DU/2011/529",
+  "adres": "Dz.U. 2011 nr 92 poz. 529",
+  "tytul": "Ustawa z dnia 1 kwietnia 2011 r. Prawo probiercze",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2011-04-01",
+  "data_wejscia_w_zycie": "2011-11-07",
+  "data_ostatniej_zmiany": "2024-03-14T21:38:42",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 536.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20110529Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/529/text/U/D20110529Lj.pdf",
+    "sha256": "5118ab4cfb44d310650716a9ff4b5336c4b8cffcf92a9bff98f0bb61aa4b74e9",
+    "strony": 23,
+    "jednostek": 350
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została notyfikowana Komisji Europejskiej w dniu 14 lipca 2010 r., pod numerem 2010/0496/PL, zgodnie z § 4 rozporządzenia Rady Ministrów z dnia 23 grudnia 2002 r. w sprawie sposobu funkcjonowania krajowego systemu notyfikacji norm i aktów prawnych (Dz. U. poz. 2039 oraz z 2004 r. poz. 597), które wdraża postanowienia dyrektywy 98/34/WE z dnia 22 czerwca 1998 r. ustanawiającej procedurę udzielania informacji w zakresie norm i przepisów technicznych oraz zasad dotyczących usług społeczeństwa informacyjnego (Dz. Urz. WE L 204 z 21.07.1998, str. 37; Dz. Urz. Polskie wydanie specjalne, rozdz. 13, t. 20, str. 337, z późn. zm.)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 117 z 03.05.2019, str. 9, Dz. Urz. UE L 334 z 27.12.2019, str. 165, Dz. Urz. UE L 130 z 24.04.2020, str. 18 i Dz. Urz. UE L 241 z 08.07.2021, str. 7."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 117 z 03.05.2019, str. 11, Dz. Urz. UE L 334 z 27.12.2019, str. 167 i Dz. Urz. UE L 233 z 01.07.2021, str. 9."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 1692, 1725, 1747, 1768, 1964 i 2414."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 1998 r. poz. 668 i 717, z 1999 r. poz. 1152, z 2000 r. poz. 239, 489, 1127 i 1268, z 2001 r. poz. 84, 301, 538, 1075, 1194, 1354, 1405 i 1805, z 2002 r. poz. 676, 1146, 1660, 1673 i 1679, z 2003 r. poz. 1608 i 2081, z 2004 r. poz. 959, 1001, 1252 i 2407, z 2005 r. poz. 71, 610, 732 i 1398, z 2006 r. poz. 708, 711, 935, 1587 i 1615, z 2007 r. poz. 426, 589, 1239, 1288 i 1672, z 2008 r. poz. 586, 740, 1460 i 1654, z 2009 r. poz. 33, 458, 485, 817, 825, 958, 1241 i 1704, z 2010 r. poz. 655, 912, 1228, 1459, 1655 i 1700 oraz z 2011 r. poz. 181, 322 i 432."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2000 r. poz. 1268, z 2001 r. poz. 636, 1382 i 1800, z 2003 r. poz. 1664 oraz z 2010 r. poz. 679."
+    },
+    {
+      "numer": 7,
+      "tekst": "Ustawa została ogłoszona w dniu 6 maja 2011 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 536."
+  ]
+}

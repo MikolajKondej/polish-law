@@ -1,0 +1,41 @@
+{
+  "schemat": 1,
+  "id": "DU/2009/504",
+  "adres": "Dz.U. 2009 nr 62 poz. 504",
+  "tytul": "Ustawa z dnia 20 marca 2009 r. o bezpieczeństwie imprez masowych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2009-03-20",
+  "data_wejscia_w_zycie": "2009-08-01",
+  "data_ostatniej_zmiany": "2026-07-23T14:45:24",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 616, z 2026 r. poz. 875.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20090504Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/504/text/U/D20090504Lj.pdf",
+    "sha256": "96a8a143447405d24f745591911aa170b33cb562efad887c38a4fd4cdd226d7c",
+    "strony": 46,
+    "jednostek": 580
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie do spraw szkolnictwa wyższego i nauki, na podstawie art. 4 ust. 1, art. 5 pkt 21 i art. 26 ustawy z dnia 4 września 1997 r. o działach administracji rządowej (Dz. U. z 2022 r. poz. 2512), która weszła w życie z dniem 1 kwietnia 1999 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 88, 1557, 1768, 1783, 1846, 2206 i 2687."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 616, z 2026 r. poz. 875.",
+    "Dodany art. 25a wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 875).",
+    "Zmiana w pkt 7 w ust. 1 w art. 26 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 875).",
+    "Dodany art. 29a wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 875).",
+    "Dodany ust. 1a oraz zmiany w ust. 2a, 3 i 4 w art. 31 wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 875).",
+    "Zmiana w art. 32 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 875).",
+    "Nowe brzmienie ust. 1 w art. 58 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 875)."
+  ]
+}

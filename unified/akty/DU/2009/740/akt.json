@@ -1,0 +1,55 @@
+{
+  "schemat": 1,
+  "id": "DU/2009/740",
+  "adres": "Dz.U. 2009 nr 91 poz. 740",
+  "tytul": "Ustawa z dnia 7 maja 2009 r. o towarach paczkowanych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2009-05-07",
+  "data_wejscia_w_zycie": "2009-06-30",
+  "data_ostatniej_zmiany": "2026-11-05T09:19:40",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1436.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20090740Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/740/text/U/D20090740Lj.pdf",
+    "sha256": "03c7f7e7ceb97cf21efe70c7a6b94cc600b8a7797f2e3f213fcb082e587a5048",
+    "strony": 27,
+    "jednostek": 203
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia: 1) dyrektywy Parlamentu Europejskiego i Rady 2007/45/WE z dnia 5 września 2007 r. ustanawiającej zasady dotyczące nominalnych ilości produktów w opakowaniach jednostkowych, uchylającej dyrektywy Rady 75/106/EWG i 80/232/EWG oraz zmieniającej dyrektywę Rady 76/211/EWG (Dz. Urz. UE L 247 z 21.09.2007, str. 17), 2) dyrektywy Rady 75/107/EWG z dnia 19 grudnia 1974 r. w sprawie zbliżenia ustawodawstw Państw Członkowskich odnoszących się do butelek wykorzystywanych jako pojemniki pomiarowe (Dz. Urz. WE L 42 z 15.02.1975, str. 14; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 13, t. 2, str. 169), 3) dyrektywy Rady 76/211/EWG z dnia 20 stycznia 1976 r. w sprawie zbliżenia ustawodawstw Państw Członkowskich odnoszących się do paczkowania według masy lub objętości niektórych produktów w opakowaniach jednostkowych (Dz. Urz. WE L 46 z 21.02.1976, str. 1; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 13, t. 3, str. 91)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 117 z 03.05.2019, str. 9, Dz. Urz. UE L 334 z 27.12.2019, str. 165, Dz. Urz. UE L 130 z 24.04.2020, str. 18 i Dz. Urz. UE L 241 z 08.07.2021, str. 7."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 117 z 03.05.2019, str. 11, Dz. Urz. UE L 334 z 27.12.2019, str. 167 i Dz. Urz. UE L 233 z 01.07.2021, str. 9."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 2024/2748 z 08.11.2024."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1178, 1661, 1814, 1818 i 1872 oraz z 2026 r. poz. 473."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2004 r. poz. 465, 959 i 1808 oraz z 2009 r. poz. 97."
+    },
+    {
+      "numer": 7,
+      "tekst": "Ustawa została ogłoszona w dniu 15 czerwca 2009 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1436."
+  ]
+}

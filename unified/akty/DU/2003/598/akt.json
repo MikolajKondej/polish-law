@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2003/598",
+  "adres": "Dz.U. 2003 nr 65 poz. 598",
+  "tytul": "Ustawa z dnia 14 marca 2003 r. o dokonywaniu europejskich zgłoszeń patentowych oraz skutkach patentu europejskiego w Rzeczypospolitej Polskiej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2003-03-14",
+  "data_wejscia_w_zycie": "2004-03-01",
+  "data_ostatniej_zmiany": "2024-03-15T09:52:06",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2016 r. poz. 2.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20030598Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/598/text/U/D20030598Lj.pdf",
+    "sha256": "ef13f4dd63481eec000c7c2ccb5f17fb0e3b3bec2933a0881f19e6604d706eb7",
+    "strony": 5,
+    "jednostek": 42
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2015 r. poz. 1266, 1505 i 1615."
+    },
+    {
+      "numer": 2,
+      "tekst": "W stosunku do Rzeczypospolitej Polskiej Konwencja, o której mowa w art. 1 pkt 1 niniejszej ustawy, weszła w życie z dniem 1 marca 2004 r., zgodnie z art. 169 ust. 2 Konwencji."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2016 r. poz. 2."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schemat": 1,
+  "id": "DU/2009/964",
+  "adres": "Dz.U. 2009 nr 115 poz. 964",
+  "tytul": "Ustawa z dnia 19 czerwca 2009 r. o pomocy państwa w spłacie niektórych kredytów mieszkaniowych udzielonych osobom, które utraciły pracę",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2009-06-19",
+  "data_wejscia_w_zycie": "2009-08-05",
+  "data_ostatniej_zmiany": "2026-10-08T16:03:20",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1580, z 2026 r. poz. 1206.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20090964Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/964/text/U/D20090964Lj.pdf",
+    "sha256": "58a2ca58a10471ef445158f1aae7302702b17baa8039c32de0b90007ee289af7",
+    "strony": 10,
+    "jednostek": 116
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1685 i 1863 oraz z 2025 r. poz. 146, 222, 525, 769, 820, 1069, 1170, 1191 i 1216."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2026 r. poz. 176, 331, 340, 644, 846 i 1206."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 497, 621, 622, 769, 820, 1203, 1235, 1414 i 1417."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 21 lipca 2009 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1580, z 2026 r. poz. 1206.",
+    "Nowe brzmienie pkt 3 w ust. 1 w art. 2 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206)."
+  ]
+}

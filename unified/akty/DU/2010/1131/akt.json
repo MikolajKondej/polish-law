@@ -1,0 +1,52 @@
+{
+  "schemat": 1,
+  "id": "DU/2010/1131",
+  "adres": "Dz.U. 2010 nr 167 poz. 1131",
+  "tytul": "Ustawa z dnia 6 sierpnia 2010 r. o dowodach osobistych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2010-08-06",
+  "data_wejscia_w_zycie": "2015-03-01",
+  "data_ostatniej_zmiany": "2026-10-08T10:50:12",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1753, z 2026 r. poz. 1206.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20101131Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/1131/text/U/D20101131Lj.pdf",
+    "sha256": "4d2f5bce7f12fbee8280c44995d983e1564c85b1d92e79259f05f8cbb9c632f7",
+    "strony": 49,
+    "jednostek": 709
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1685 i 1863 oraz z 2025 r. poz. 146, 222, 525, 769, 820, 1069, 1170, 1191 i 1216."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2026 r. poz. 176, 331, 340, 644, 846 i 1206."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1863 oraz z 2025 r. poz. 146, 820, 923, 1014, 1069, 1216 i 1556."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1863 oraz z 2025 r. poz. 146, 820, 935, 1069, 1161, 1216 i 1408."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2006 r. poz. 1043, z 2007 r. poz. 125, z 2008 r. poz. 416, 1056, 1198 i 1414, z 2009 r. poz. 120, 306, 595 i 1777, z 2010 r. poz. 1593, z 2011 r. poz. 1195, z 2012 r. poz. 161, 921 i 1407 oraz z 2013 r. poz. 1650."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1753, z 2026 r. poz. 1206.",
+    "Nowe brzmienie pkt 3 w ust. 1 w art. 68a wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206)."
+  ]
+}

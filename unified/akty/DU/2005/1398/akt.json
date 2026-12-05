@@ -1,0 +1,54 @@
+{
+  "schemat": 1,
+  "id": "DU/2005/1398",
+  "adres": "Dz.U. 2005 nr 167 poz. 1398",
+  "tytul": "Ustawa z dnia 28 lipca 2005 r. o kosztach sądowych w sprawach cywilnych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2005-07-28",
+  "data_wejscia_w_zycie": "2006-03-02",
+  "data_ostatniej_zmiany": "2026-11-09T10:19:03",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1228, z 2026 r. poz. 346, 473, 1003.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20051398Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/1398/text/U/D20051398Lj.pdf",
+    "sha256": "07ec5f942be0e9a979b16751a5127ccf3b6a1213cac5f70d792eb71050c2d1bd",
+    "strony": 46,
+    "jednostek": 674
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża dyrektywę Parlamentu Europejskiego i Rady (UE) 2020/1828 z dnia 25 listopada 2020 r. w sprawie powództw przedstawicielskich wytaczanych w celu ochrony zbiorowych interesów konsumentów i uchylającą dyrektywę 2009/22/WE (Dz. Urz. UE L 409 z 04.12.2020, str. 1, Dz. Urz. UE L 265 z 12.10.2022, str. 1, Dz. Urz. UE L 277 z 27.10.2022, str. 1, Dz. Urz. UE L 135 z 23.05.2023, str. 1 oraz Dz. Urz. UE L 2023/2854 z 22.12.2023)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Z dniem 28 kwietnia 2014 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 15 kwietnia 2014 r. sygn. akt SK 12/13 (Dz. U. poz. 545)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 321, 368, 620 i 769 oraz z 2026 r. poz. 160 i 000."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionej Konwencji zostały ogłoszone w Dz. U. z 1993 r. poz. 285, z 1995 r. poz. 175, 176 i 177, z 1998 r. poz. 962, z 2001 r. poz. 266, z 2003 r. poz. 364, z 2010 r. poz. 587, z 2021 r. poz. 2161 oraz z 2022 r. poz. 643."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2002 r. poz. 1955, z 2003 r. poz. 391, 874 i 1323, z 2004 r. poz. 2135 oraz z 2005 r. poz. 609."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 1 września 2005 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1228, z 2026 r. poz. 346, 473, 1003.",
+    "Nowe brzmienie ust. 2 w art. 52 wejdzie w życie z dn. 30.09.2028 r. (Dz. U. z 2026 r. poz. 346).",
+    "Dodany ust. 3 w art. 53 wejdzie w życie z dn. 30.09.2028 r. (Dz. U. z 2026 r. poz. 346).",
+    "Dodany ust. 3 w art. 55 wejdzie w życie z dn. 30.09.2028 r. (Dz. U. z 2026 r. poz. 346)."
+  ]
+}

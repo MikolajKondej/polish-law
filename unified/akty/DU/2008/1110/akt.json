@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2008/1110",
+  "adres": "Dz.U. 2008 nr 180 poz. 1110",
+  "tytul": "Ustawa z dnia 5 września 2008 r. o utworzeniu Zachodniopomorskiego Uniwersytetu Technologicznego w Szczecinie",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2008-09-05",
+  "data_wejscia_w_zycie": "2008-10-25",
+  "data_ostatniej_zmiany": "2024-03-15T10:05:06",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2019 r. poz. 882.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20081110Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/1110/text/U/D20081110Lj.pdf",
+    "sha256": "0bbcddfc71f86e01a771245d28f18e56fb0d50580dc4f14c60c674d9c47482a7",
+    "strony": 3,
+    "jednostek": 27
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2018 r. poz. 1000, 1076, 1608, 1629, 2215, 2244, 2245, 2377 i 2432."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zamieszczony w obwieszczeniu Marszałka Sejmu RP z dnia 12 kwietnia 2019 r. w sprawie ogłoszenia jednolitego tekstu ustawy o utworzeniu Zachodniopomorskiego Uniwersytetu Technologicznego w Szczecinie (Dz. U. poz. 882)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 10 października 2008 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2019 r. poz. 882."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2011/173",
+  "adres": "Dz.U. 2011 nr 34 poz. 173",
+  "tytul": "Ustawa z dnia 20 stycznia 2011 r. o odpowiedzialności majątkowej funkcjonariuszy publicznych za rażące naruszenie prawa",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2011-01-20",
+  "data_wejscia_w_zycie": "2011-05-17",
+  "data_ostatniej_zmiany": "2025-10-30T10:10:07",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1443.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20110173Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/173/text/U/D20110173Lj.pdf",
+    "sha256": "18117e80d1685cb96b4b07e7262a92630b189375835867131178837f74d6dc06",
+    "strony": 6,
+    "jednostek": 55
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 497, 621, 622, 769, 820, 1203 i 1235."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 16 lutego 2011 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1443."
+  ]
+}

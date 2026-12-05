@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-05T21:25:05+00:00",
+  "wygenerowano": "2026-12-05T22:50:50+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -307,6 +307,57 @@
       "md": "akty/DU/2002/1682/akt.md",
       "json": "akty/DU/2002/1682/akt.json",
       "jednostki": "akty/DU/2002/1682/jednostki.jsonl",
+      "wersji": 1
+    },
+    {
+      "id": "DU/2002/1800",
+      "adres": "Dz.U. 2002 nr 213 poz. 1800",
+      "tytul": "Ustawa z dnia 30 października 2002 r. o pomocy publicznej dla przedsiębiorców o szczególnym znaczeniu dla rynku pracy.",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 2002,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 96, 176.",
+      "jednostek": 409,
+      "sha256": "84a92b26a4235c472009f6ef2d9e263323fe6ca6fbeab0bdba7c73159a6da92c",
+      "katalog": "akty/DU/2002/1800",
+      "md": "akty/DU/2002/1800/akt.md",
+      "json": "akty/DU/2002/1800/akt.json",
+      "jednostki": "akty/DU/2002/1800/jednostki.jsonl",
+      "wersji": 1
+    },
+    {
+      "id": "DU/2002/1922",
+      "adres": "Dz.U. 2002 nr 230 poz. 1922",
+      "tytul": "Ustawa z dnia 5 grudnia 2002 r. o dopłatach do oprocentowania kredytów mieszkaniowych o stałej stopie procentowej.",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 2002,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1224, z 2026 r. poz. 635.",
+      "jednostek": 107,
+      "sha256": "a629cfd74b982a7173f2ddaa63ceba372c510b19e9274b1dbab06bcc3ac1fc3a",
+      "katalog": "akty/DU/2002/1922",
+      "md": "akty/DU/2002/1922/akt.md",
+      "json": "akty/DU/2002/1922/akt.json",
+      "jednostki": "akty/DU/2002/1922/jednostki.jsonl",
+      "wersji": 1
+    },
+    {
+      "id": "DU/2002/1956",
+      "adres": "Dz.U. 2002 nr 233 poz. 1956",
+      "tytul": "Ustawa z dnia 23 listopada 2002 r. o restrukturyzacji zobowiązań koncesyjnych operatorów stacjonarnych publicznych sieci telefonicznych.",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 2002,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 55.",
+      "jednostek": 141,
+      "sha256": "8f2abf3244f0d297d1de02f50a75e2a4e64a3b7f8a7f5bb5a6e3fa25bbadd71e",
+      "katalog": "akty/DU/2002/1956",
+      "md": "akty/DU/2002/1956/akt.md",
+      "json": "akty/DU/2002/1956/akt.json",
+      "jednostki": "akty/DU/2002/1956/jednostki.jsonl",
       "wersji": 1
     },
     {

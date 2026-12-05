@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2011/1060",
+  "adres": "Dz.U. 2011 nr 178 poz. 1060",
+  "tytul": "Ustawa z dnia 15 lipca 2011 r. o krajowym systemie ekozarządzania i audytu (EMAS)",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2011-07-15",
+  "data_wejscia_w_zycie": "2011-09-29",
+  "data_ostatniej_zmiany": "2024-03-14T21:38:19",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2013.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20111060Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1060/text/U/D20111060Lj.pdf",
+    "sha256": "bae6e7258047cd7fcbe7709dd6b6fd6cae80b39a827587107a799c724c11a943",
+    "strony": 7,
+    "jednostek": 105
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa służy stosowaniu rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1221/2009 z dnia 25 listopada 2009 r. w sprawie dobrowolnego udziału organizacji w systemie ekozarządzania i audytu we Wspólnocie (EMAS), uchylającego rozporządzenie (WE) nr 761/2001 oraz decyzje Komisji 2001/681/WE i 2006/193/WE (Dz. Urz. UE L 342 z 22.12.2009, str. 1)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 29 sierpnia 2011 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2013."
+  ]
+}

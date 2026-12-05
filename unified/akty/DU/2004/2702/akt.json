@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2004/2702",
+  "adres": "Dz.U. 2004 nr 273 poz. 2702",
+  "tytul": "Ustawa z dnia 25 listopada 2004 r. o zawodzie tłumacza przysięgłego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2004-11-25",
+  "data_wejscia_w_zycie": "2005-01-27",
+  "data_ostatniej_zmiany": "2024-03-15T09:56:41",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1326.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20042702Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/2702/text/U/D20042702Lj.pdf",
+    "sha256": "050dd83db40ea42b3e7efc09ac03ea407a55a562efd03da5b7bbce4ed68e2912",
+    "strony": 13,
+    "jednostek": 167
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 27 grudnia 2004 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1326."
+  ]
+}

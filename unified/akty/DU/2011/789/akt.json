@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2011/789",
+  "adres": "Dz.U. 2011 nr 135 poz. 789",
+  "tytul": "Ustawa z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2011-06-29",
+  "data_wejscia_w_zycie": "2011-07-01",
+  "data_ostatniej_zmiany": "2026-08-26T15:01:28",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1156, z 2026 r. poz. 1097.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20110789Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/789/text/U/D20110789Lj.pdf",
+    "sha256": "2fdcb68561d3171688cb9ff84051d80b8f1716f5a2ab9a4cb2a6fe655e426353",
+    "strony": 60,
+    "jednostek": 664
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 834, 859, 1847 i 1881 oraz z 2025 r. poz. 303 i 759."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 731 i 1222 oraz z 2025 r. poz. 31, 179, 374 i 769."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1156, z 2026 r. poz. 1097."
+  ]
+}

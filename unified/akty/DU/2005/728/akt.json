@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2005/728",
+  "adres": "Dz.U. 2005 nr 85 poz. 728",
+  "tytul": "Ustawa z dnia 21 kwietnia 2005 r. o opłatach abonamentowych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2005-04-21",
+  "data_wejscia_w_zycie": "2005-06-16",
+  "data_ostatniej_zmiany": "2026-05-21T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1585.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20050728Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/728/text/U/D20050728Lj.pdf",
+    "sha256": "a00d2812928533e89217b5595888242c466f0d242d9b70ae855a418f0dd99713",
+    "strony": 13,
+    "jednostek": 151
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Wysokość miesięcznej opłaty abonamentowej w danym roku kalendarzowym ustalana jest przez Krajową Radę Radiofonii i Telewizji na podstawie art. 3 ust. 2 albo 5 niniejszej ustawy."
+    },
+    {
+      "numer": 2,
+      "tekst": "Na podstawie wyroku Trybunału Konstytucyjnego z dnia 4 listopada 2009 r. sygn. akt Kp 1/08 (M.P. poz. 953)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 497, 621, 622, 769, 820, 1203, 1235, 1414 i 1417."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 16 maja 2005 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1585."
+  ]
+}

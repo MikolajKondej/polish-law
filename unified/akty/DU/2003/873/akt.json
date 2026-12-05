@@ -1,0 +1,64 @@
+{
+  "schemat": 1,
+  "id": "DU/2003/873",
+  "adres": "Dz.U. 2003 nr 96 poz. 873",
+  "tytul": "Ustawa z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2003-04-24",
+  "data_wejscia_w_zycie": "2003-06-29",
+  "data_ostatniej_zmiany": "2026-08-26T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1338, z 2026 r. poz. 1040.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20030873Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/873/text/U/D20030873Lj.pdf",
+    "sha256": "b95ad7c9346adf9b38906bb1abb28c48d03f4227eb2dd74507dc94d789c674c2",
+    "strony": 70,
+    "jednostek": 897
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1572, 1717, 1756 i 1907 oraz z 2025 r. poz. 39 i 1180."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1222 i 1871 oraz z 2025 r. poz. 222, 621, 622, 769 i 1168."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 769, 794, 1165, 1173 i 1235."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 497, 621, 622, 769, 820, 1203 i 1235."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 340, 620, 680, 1022, 1074 i 1218."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1871 i 1897 oraz z 2025 r. poz. 619, 620, 621, 622 i 1162."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 858, 1222, 1593, 1615 i 1915 oraz z 2025 r. poz. 129, 304, 620, 637, 779, 1083, 1192 i 1211."
+    },
+    {
+      "numer": 8,
+      "tekst": "Ustawa weszła w życie z dniem 29 czerwca 2003 r., z wyjątkiem art. 5 ust. 1 pkt 1 i ust. 4, art. 11–34 oraz art. 35 ust. 2 pkt 5, które weszły w życie z dniem 1 stycznia 2004 r., na podstawie art. 1 ustawy z dnia 24 kwietnia 2003 r. – Przepisy wprowadzające ustawę o działalności pożytku publicznego i o wolontariacie (Dz. U. poz. 874, 1956, 1958 i 2262)."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1338, z 2026 r. poz. 1040.",
+    "Zmiana w ust. 6 w art. 22 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1040).",
+    "Zmiany w pkt 1, 8 i 9 oraz nowe brzmienie pkt 2 w ust. 7 w art. 22 wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1040).",
+    "Zmiana w ust. 2b i nowe brzmienie ust. 4 w art. 27 wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1040).",
+    "Zmiany w ust. 3 i nowe brzmienie zd. pierwszego w ust. 4 w art. 27aa oraz przepis uchylający art. 27ab wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1040).",
+    "Dodany art. 27ac wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1040)."
+  ]
+}

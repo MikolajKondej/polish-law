@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2007/1031",
+  "adres": "Dz.U. 2007 nr 147 poz. 1031",
+  "tytul": "Ustawa z dnia 6 lipca 2007 r. o ekwiwalencie pieniężnym z tytułu prawa do bezpłatnego węgla dla osób uprawnionych z przedsiębiorstw robót górniczych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2007-07-06",
+  "data_wejscia_w_zycie": "2007-08-29",
+  "data_ostatniej_zmiany": "2026-01-20T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1376.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20071031Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/1031/text/U/D20071031Lj.pdf",
+    "sha256": "7b649a23cc2e3665f3c2af0502475e6ddb2c12da9bd73de7ef32817d8f6adc38",
+    "strony": 4,
+    "jednostek": 61
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 14 sierpnia 2007 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1376."
+  ]
+}

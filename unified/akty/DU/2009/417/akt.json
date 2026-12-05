@@ -1,0 +1,48 @@
+{
+  "schemat": 1,
+  "id": "DU/2009/417",
+  "adres": "Dz.U. 2009 nr 52 poz. 417",
+  "tytul": "Ustawa z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2008-11-06",
+  "data_wejscia_w_zycie": "2009-05-21",
+  "data_ostatniej_zmiany": "2026-11-27T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 581, z 2026 r. poz. 26, 791.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20090417Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/417/text/U/D20090417Lj.pdf",
+    "sha256": "338b0aea63d5685d589b21439afb79779043e4b6c5c18880d3d7f04c6e77cdf3",
+    "strony": 57,
+    "jednostek": 713
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 117 z 03.05.2019, str. 9, Dz. Urz. UE L 334 z 27.12.2019, str. 165, Dz. Urz. UE L 130 z 24.04.2020, str. 18 i Dz. Urz. UE L 241 z 08.07.2021, str. 7."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1429, 1606, 1615, 1667, 1860 i 2760."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 622, 769, 820, 1083, 1160, 1216, 1409, 1413 i 1423 oraz z 2026 r. poz. 26."
+    },
+    {
+      "numer": 5,
+      "tekst": "Ustawa weszła w życie z dniem 5 czerwca 2009 r., z wyjątkiem art. 41–46 oraz art. 56 i art. 57, które weszły w życie z dniem 21 maja 2009 r., na podstawie art. 1 ust. 1 ustawy z dnia 24 kwietnia 2009 r. – Przepisy wprowadzające ustawę o prawach pacjenta i Rzeczniku Praw Pacjenta, ustawę o akredytacji w ochronie zdrowia oraz ustawę o konsultantach w ochronie zdrowia (Dz. U. poz. 641), która weszła w życie z dniem 5 czerwca 2009 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 581, z 2026 r. poz. 26, 791.",
+    "Nowe brzmienie ust. 2 w art. 28 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26)."
+  ]
+}

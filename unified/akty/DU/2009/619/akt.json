@@ -1,0 +1,40 @@
+{
+  "schemat": 1,
+  "id": "DU/2009/619",
+  "adres": "Dz.U. 2009 nr 72 poz. 619",
+  "tytul": "Ustawa z dnia 3 kwietnia 2009 r. o wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Europejskiego Funduszu Rybackiego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2009-04-03",
+  "data_wejscia_w_zycie": "2009-05-29",
+  "data_ostatniej_zmiany": "2024-03-15T09:54:13",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 664.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20090619Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/619/text/U/D20090619Lj.pdf",
+    "sha256": "91c7bfd66ae24b23fe901858a7f435ae7a6cc15acd6d37545d892448b37099b9",
+    "strony": 19,
+    "jednostek": 246
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 288, 1492, 1517, 2275 i 2320 oraz z 2021 r. poz. 464."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 28 zawiera zmiany do ustawy z dnia 30 czerwca 2005 r. o finansach publicznych."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 14 maja 2009 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 664.",
+    "3)."
+  ]
+}

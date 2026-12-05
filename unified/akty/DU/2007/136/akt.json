@@ -1,0 +1,36 @@
+{
+  "schemat": 1,
+  "id": "DU/2007/136",
+  "adres": "Dz.U. 2007 nr 23 poz. 136",
+  "tytul": "Ustawa z dnia 12 stycznia 2007 r. o drogowych spółkach specjalnego przeznaczenia",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2007-01-12",
+  "data_wejscia_w_zycie": "2007-02-27",
+  "data_ostatniej_zmiany": "2026-03-05T13:42:30",
+  "stan_na": "Opracowano na podstawie t.j.: Dz. U. z 2021 r. poz. 1469, z 2026 r. poz. 176.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20070136Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/136/text/U/D20070136Lj.pdf",
+    "sha256": "f5c7110a2654fb51d46db12a1dae714ec8ddafa8770f3d9234596d53040000e1",
+    "strony": 8,
+    "jednostek": 106
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 471, 1087 i 2338 oraz z 2021 r. poz. 54, 720 i 1005."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 12 lutego 2007 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j.: Dz. U. z 2021 r. poz. 1469, z 2026 r. poz. 176.",
+    "Przepis uchylający ust. 4 w art. 3 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176)."
+  ]
+}

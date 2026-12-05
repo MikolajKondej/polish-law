@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2002/1922",
+  "adres": "Dz.U. 2002 nr 230 poz. 1922",
+  "tytul": "Ustawa z dnia 5 grudnia 2002 r. o dopłatach do oprocentowania kredytów mieszkaniowych o stałej stopie procentowej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2002-12-05",
+  "data_wejscia_w_zycie": "2003-01-08",
+  "data_ostatniej_zmiany": "2026-05-22T15:42:22",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1224, z 2026 r. poz. 635.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20021922Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2002/1922/text/U/D20021922Lj.pdf",
+    "sha256": "a629cfd74b982a7173f2ddaa63ceba372c510b19e9274b1dbab06bcc3ac1fc3a",
+    "strony": 9,
+    "jednostek": 107
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2000 r. poz. 550, z 2001 r. poz. 808 i 1800, z 2002 r. poz. 253, z 2004 r. poz. 1546 i 2157 oraz z 2006 r. poz. 1600."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa utraciła moc z dniem 19 marca 2009 r. na podstawie art. 31 ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów (Dz. U. poz. 1459), która weszła w życie z dniem 19 marca 2009 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 24 grudnia 2002 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1224, z 2026 r. poz. 635."
+  ]
+}

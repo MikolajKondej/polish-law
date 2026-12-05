@@ -1,0 +1,83 @@
+{
+  "schemat": 1,
+  "id": "DU/2010/835",
+  "adres": "Dz.U. 2010 nr 123 poz. 835",
+  "tytul": "Ustawa z dnia 24 czerwca 2010 r. o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi z 2010 r.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2010-06-24",
+  "data_wejscia_w_zycie": "2010-07-09",
+  "data_ostatniej_zmiany": "2026-10-23T09:39:55",
+  "stan_na": "Opracowano na podstawie: Dz. U. z 2010 r. Nr 123, poz. 835, Nr 148, poz. 993, z 2025 r. poz. 680.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20100835Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/835/text/U/D20100835Lj.pdf",
+    "sha256": "058400f118e488e2c681a2839ab9f007ee54575c6d6b92fd526adf592fcb329d",
+    "strony": 25,
+    "jednostek": 208
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejszą ustawą zmienia się ustawy: ustawę z dnia 22 września 2006 r. o uruchamianiu środków pochodzących z budżetu Unii Europejskiej przeznaczonych na finansowanie wspólnej polityki rolnej oraz ustawę z dnia 27 sierpnia 2009 r. o finansach publicznych."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2001 r. Nr 49, poz. 509, z 2002 r. Nr 113, poz. 984, Nr 153, poz. 1271 i Nr 169, poz. 1387, z 2003 r. Nr 130, poz. 1188 i Nr 170, poz. 1660, z 2004 r. Nr 162, poz. 1692, z 2005 r. Nr 64, poz. 565, Nr 78, poz. 682 i Nr 181, poz. 1524, z 2008 r. Nr 229, poz. 1539, z 2009 r. Nr 195, poz. 1501 i Nr 216, poz. 1676 oraz z 2010 r. Nr 40, poz. 230."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2005 r. Nr 267, poz. 2255, z 2006 r. Nr 170, poz. 1217 i Nr 227, poz. 1658, z 2007 r. Nr 21, poz. 125, Nr 64, poz. 427, Nr 75, poz. 493, Nr 88, poz. 587, Nr 147, poz. 1033, Nr 176, poz. 1238, Nr 181, poz. 1286 i Nr 231, poz. 1704, z 2008 r. Nr 199, poz. 1227 i Nr 227, poz. 1505, z 2009 r. Nr 168, poz. 1323 i Nr 215, poz. 1664 oraz z 2010 r. Nr 44, poz. 253 i Nr 96, poz. 620."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2008 r. Nr 227, poz. 1505, z 2009 r. Nr 42, poz. 340, Nr 84, poz. 700 i Nr 157, poz. 1241 oraz z 2010 r. Nr 28, poz. 145, Nr 106, poz. 675 i Nr 119, poz. 804."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2008 r. Nr 223, poz. 1463, Nr 227, poz. 1505 i Nr 237, poz. 1652, z 2009 r. Nr 6, poz. 33, Nr 97, poz. 802, Nr 98, poz. 817, Nr 157, poz. 1241 i Nr 219, poz. 1706 oraz z 2010 r. Nr 28, poz. 146 i Nr 40, poz. 223."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2008 r. Nr 70, poz. 416, Nr 134, poz. 850, Nr 171, poz. 1056, Nr 216, poz. 1367 i Nr 237, poz. 1654, z 2009 r. Nr 6, poz. 33, Nr 69, poz. 595, Nr 91, poz. 742, Nr 97, poz. 800, Nr 115, poz. 964, Nr 125, poz. 1035, Nr 127, poz. 1052, Nr 161, poz. 1278 i Nr 219, poz. 1706 oraz z 2010 r. Nr 28, poz. 146 i Nr 81, poz. 531."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2008 r. Nr 237, poz. 1654, z 2009 r. Nr 6, poz. 33, Nr 125, poz. 1035 i Nr 157, poz. 1241 oraz z 2010 r. Nr 18, poz. 100."
+    },
+    {
+      "numer": 8,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2004 r. Nr 213, poz. 2157, z 2005 r. Nr 94, poz. 786, z 2006 r. Nr 53, poz. 385 i Nr 249, poz. 1828, z 2008 r. Nr 223, poz. 1459 i Nr 237, poz. 1650 oraz z 2009 r. Nr 30, poz. 190, Nr 65, poz. 545, Nr 222, poz. 1752 i Nr 223, poz. 1779."
+    },
+    {
+      "numer": 9,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2000 r. Nr 60, poz. 700 i 703, Nr 86, poz. 958, Nr 103, poz. 1100, Nr 117, poz. 1228 i Nr 122, poz. 1315 i 1324, z 2001 r. Nr 106, poz. 1150, Nr 110, poz. 1190 i Nr 125, poz. 1363, z 2002 r. Nr 25, poz. 253, Nr 74, poz. 676, Nr 93, poz. 820, Nr 141, poz. 1179, Nr 169, poz. 1384, Nr 199, poz. 1672, Nr 200, poz. 1684 i Nr 230, poz. 1922, z 2003 r. Nr 45, poz. 391, Nr 96, poz. 874, Nr 137, poz. 1302, Nr 180, poz. 1759, Nr 202, poz. 1957, Nr 217, poz. 2124 i Nr 223, poz. 2218, z 2004 r. Nr 6, poz. 39, Nr 29, poz. 257, Nr 54, poz. 535, Nr 93, poz. 894, Nr 121, poz. 1262, Nr 123, poz. 1291, Nr 146, poz. 1546, Nr 171, poz. 1800, Nr 210, poz. 2135 i Nr 254, poz. 2533, z 2005 r. Nr 25, poz. 202, Nr 57, poz. 491, Nr 78, poz. 684, Nr 143, poz. 1199, Nr 155, poz. 1298, Nr 169, poz. 1419 i 1420, Nr 179, poz. 1484, Nr 180, poz. 1495 i Nr 183, poz. 1538, z 2006 r. Nr 94, poz. 651, Nr 107, poz. 723, Nr 136, poz. 970, Nr 157, poz. 1119, Nr 183, poz. 1353, Nr 217, poz. 1589 i Nr 251, poz. 1847, z 2007 r. Nr 165, poz. 1169, Nr 171, poz. 1208 i Nr 176, poz. 1238, z 2008 r. Nr 141, poz. 888 i Nr 209, poz. 1316, z 2009 r. Nr 3, poz. 11, Nr 19, poz. 100, Nr 42, poz. 341, Nr 65, poz. 545, Nr 69, poz. 587, Nr 79, poz. 666, Nr 125, poz. 1035, Nr 127, poz. 1052, Nr 157, poz. 1241, Nr 165, poz. 1316 i Nr 215, poz. 1664 oraz z 2010 r. Nr 57, poz. 352, Nr 75, poz. 473 i Nr 96, poz. 620."
+    },
+    {
+      "numer": 10,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2000 r. Nr 104, poz. 1104 i Nr 122, poz. 1324, z 2001 r. Nr 74, poz. 784, Nr 88, poz. 961, Nr 125, poz. 1363 i 1369 i Nr 134, poz. 1509, z 2002 r. Nr 141, poz. 1183, Nr 169, poz. 1384, Nr 172, poz. 1412 i Nr 200, poz. 1679, z 2003 r. Nr 45, poz. 391, Nr 96, poz. 874, Nr 135, poz. 1268, Nr 137, poz. 1302 i Nr 202, poz. 1958, z 2004 r. Nr 210, poz. 2135 i Nr 263, poz. 2619, z 2005 r. Nr 143, poz. 1199, Nr 164, poz. 1366 i Nr 169, poz. 1420, z 2006 r. Nr 183, poz. 1353 i Nr 217, poz. 1588, z 2008 r. Nr 141, poz. 888, Nr 143, poz. 894 i Nr 209, poz. 1316, z 2009 r. Nr 157, poz. 1241 i Nr 201, poz. 1541 oraz z 2010 r. Nr 3, poz. 13, Nr 28, poz. 146 i Nr 75, poz. 473."
+    },
+    {
+      "numer": 11,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2005 r. Nr 85, poz. 727, Nr 86, poz. 732 i Nr 143, poz. 1199, z 2006 r. Nr 66, poz. 470, Nr 104, poz. 708, Nr 143, poz. 1031, Nr 217, poz. 1590 i Nr 225, poz. 1635, z 2007 r. Nr 112, poz. 769, Nr 120, poz. 818, Nr 192, poz. 1378 i Nr 225, poz. 1671, z 2008 r. Nr 118, poz. 745, Nr 141, poz. 888, Nr 180, poz. 1109 i Nr 209, poz. 1316, 1318 i 1320, z 2009 r. Nr 18, poz. 97, Nr 44, poz. 362, Nr 57, poz. 466, Nr 131, poz. 1075, Nr 157, poz. 1241, Nr 166, poz. 1317, Nr 168, poz. 1323, Nr 213, poz. 1652 i Nr 216, poz. 1676 oraz z 2010 r. Nr 40, poz. 230 i Nr 57, poz. 355."
+    },
+    {
+      "numer": 12,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2004 r. Nr 273, poz. 2703, z 2005 r. Nr 155, poz. 1297 i Nr 172, poz. 1440, z 2006 r. Nr 12, poz. 61, z 2007 r. Nr 23, poz. 136 i Nr 99, poz. 666, z 2008 r. Nr 218, poz. 1391 oraz z 2009 r. Nr 3, poz. 11, Nr 19, poz. 101, Nr 86, poz. 720, Nr 105, poz. 877, Nr 115, poz. 966, Nr 143, poz. 1164, Nr 157, poz. 1241 i Nr 223, poz. 1776."
+    },
+    {
+      "numer": 13,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2007 r. Nr 180, poz. 1280, z 2008 r. Nr 70, poz. 416, Nr 116, poz. 732, Nr 141, poz. 888, Nr 171, poz. 1056 i Nr 216, poz. 1367, z 2009 r. Nr 3, poz. 11, Nr 18, poz. 97, Nr 168, poz. 1323 i Nr 201, poz. 1540 oraz z 2010 r. Nr 47, poz. 278 i Nr 107, poz. 679."
+    },
+    {
+      "numer": 14,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2008 r. Nr 52, poz. 304 i Nr 214, poz. 1349, z 2009 r. Nr 157, poz. 1241 oraz z 2010 r. Nr 57, poz. 351."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: Dz. U. z 2010 r. Nr 123, poz. 835, Nr 148, poz. 993, z 2025 r. poz. 680."
+  ]
+}

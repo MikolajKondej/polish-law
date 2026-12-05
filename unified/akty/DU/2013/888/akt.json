@@ -1,0 +1,70 @@
+{
+  "schemat": 1,
+  "id": "DU/2013/888",
+  "adres": "Dz.U. 2013 poz. 888",
+  "tytul": "Ustawa z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2013-06-13",
+  "data_wejscia_w_zycie": "2014-01-01",
+  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 619.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20130888Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2013/888/text/U/D20130888Lj.pdf",
+    "sha256": "ac1aeff7c4eb77e538e4abfa612280c6750baa7ce08a8d326c8bdbaac1ac2987",
+    "strony": 88,
+    "jednostek": 867
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa: 1) dokonuje w zakresie swojej regulacji wdrożenia postanowień: a) dyrektywy 94/62/WE Parlamentu Europejskiego i Rady z dnia 20 grudnia 1994 r. w sprawie opakowań i odpadów opakowaniowych (Dz. Urz. WE L 365 z 31.12.1994, str. 10, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 13, t. 13, str. 349), b) dyrektywy Parlamentu Europejskiego i Rady 2009/128/WE z dnia 21 października 2009 r. ustanawiającej ramy wspólnotowego działania na rzecz zrównoważonego stosowania pestycydów (Tekst mający znaczenie dla EOG) (Dz. Urz. UE L 309 z 24.11.2009, str. 71); 2) została notyfikowana Komisji Europejskiej w dniu 21 stycznia 2012 r. pod numerem 2012/0590/PL zgodnie z art. 16 dyrektywy, o której mowa w pkt 1 lit. a, oraz § 4 rozporządzenia Rady Ministrów z dnia 23 grudnia 2002 r. w sprawie sposobu funkcjonowania krajowego systemu notyfikacji norm i aktów prawnych (Dz. U. poz. 2039 oraz z 2004 r. poz. 597), wdrażającego postanowienia dyrektywy 98/34/WE Parlamentu Europejskiego i Rady z dnia 22 czerwca 1998 r. ustanawiającej procedurę udzielania informacji w dziedzinie norm i przepisów technicznych oraz zasad dotyczących usług społeczeństwa informacyjnego (Dz. Urz. WE L 204 z 21.07.1998, str. 37, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 13, t. 20, str. 337)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1597, 1688, 1852 i 2029, z 2024 r. poz. 1834, 1911 i 1914, z 2025 r. poz. 1812 oraz z 2026 r. poz. 174."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 136 z 29.05.2007, str. 3, Dz. Urz. UE L 304 z 22.11.2007, str. 1, Dz. Urz. UE L 141 z 31.05.2008, str. 22, Dz. Urz. UE L 268 z 09.10.2008, str. 14, Dz. Urz. UE L 353 z 31.12.2008, str. 1, Dz. Urz. UE L 36 z 05.02.2009, str. 84, Dz. Urz. UE L 46 z 17.02.2009, str. 3, Dz. Urz. UE L 164 z 26.06.2009, str. 7, Dz. Urz. UE L 86 z 01.04.2010, str. 7, Dz. Urz. UE L 118 z 12.05.2010, str. 89, Dz. Urz. UE L 133 z 31.05.2010, str. 1, Dz. Urz. UE L 44 z 18.02.2011, str. 2, Dz. Urz. UE L 58 z 03.03.2011, str. 27, Dz. Urz. UE L 69 z 16.03.2011, str. 3 i 7, Dz. Urz. UE L 101 z 15.04.2011, str. 12, Dz. Urz. UE L 134 z 21.05.2011, str. 2, Dz. Urz. UE L 37 z 10.02.2012, str. 1, Dz. Urz. UE L 41 z 15.02.2012, str. 1, Dz. Urz. UE L 128 z 16.05.2012, str. 1, Dz. Urz. UE L 252 z 19.09.2012, str. 1 i 4, Dz. Urz. UE L 253 z 20.09.2012, str. 1, Dz. Urz. UE L 43 z 14.02.2013, str. 24, Dz. Urz. UE L 108 z 18.04.2013, str. 1, Dz. Urz. UE L 158 z 10.06.2013, str. 1, Dz. Urz. UE L 328 z 07.12.2013, str. 69, Dz. Urz. UE L 90 z 26.03.2014, str. 1, Dz. Urz. UE L 93 z 28.03.2014, str. 24, Dz. Urz. UE L 136 z 09.05.2014, str. 19, Dz. Urz. UE L 244 z 19.08.2014, str. 6, Dz. Urz. UE L 50 z 21.02.2015, str. 1, Dz. Urz. UE L 58 z 03.03.2015, str. 43, Dz. Urz. UE L 104 z 23.04.2015, str. 2, Dz. Urz. UE L 132 z 29.05.2015, str. 8, Dz. Urz. UE L 233 z 05.09.2015, str. 2, Dz. Urz. UE L 9 z 14.01.2016, str. 1, Dz. Urz. UE L 40 z 17.02.2016, str. 5, Dz. Urz. UE L 144 z 01.06.2016, str. 27, Dz. Urz. UE L 165 z 23.06.2016, str. 4, Dz. Urz. UE L 166 z 24.06.2016, str. 1, Dz. Urz. UE L 255 z 21.09.2016, str. 14, Dz. Urz. UE L 337 z 13.12.2016, str. 3, Dz. Urz. UE L 35 z 10.02.2017, str. 6, Dz. Urz. UE L 104 z 20.04.2017, str. 8, Dz. Urz. UE L 150 z 14.06.2017, str. 7 i 14."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 158 z 21.06.2015, str. 5, Dz. Urz. UE L 120 z 08.04.2021, str. 1 oraz Dz. Urz. UE L 349 z 05.12.2014, str. 67."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 309 z 27.11.2007, str. 7, Dz. Urz. UE L 188 z 16.07.2008, str. 7, Dz. Urz. UE L 299 z 08.11.2008, str. 50, Dz. Urz. UE L 87 z 31.03.2009, str. 109, Dz. Urz. UE L 97 z 16.04.2009, str. 8, Dz. Urz. UE L 140 z 05.06.2009, str. 114, Dz. Urz. UE L 119 z 13.05.2010, str. 1, Dz. Urz. UE L 182 z 12.07.2011, str. 2, Dz. Urz. UE L 46 z 17.02.2012, str. 30, Dz. Urz. UE L 79 z 21.03.2013, str. 19, Dz. Urz. UE L 330 z 10.12.2013, str. 1, Dz. Urz. UE L 334 z 13.12.2013, str. 46, Dz. Urz. UE L 189 z 27.06.2014, str. 135, Dz. Urz. UE L 332 z 19.11.2014, str. 15, Dz. Urz. UE L 277 z 22.10.2015, str. 61, Dz. Urz. UE L 294 z 11.11.2015, str. 1 oraz Dz. Urz. UE L 433 z 22.12.2020, str. 11."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 497, 621, 622, 769, 820, 1203, 1235, 1414, 1417, 1669, 1804 i 1863 oraz z 2026 r. poz. 252, 347 i 473."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1178, 1661, 1814, 1818 i 1872 oraz z 2026 r. poz. 473."
+    },
+    {
+      "numer": 8,
+      "tekst": "Artykuł 68 zawiera zmiany do ustawy z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej."
+    },
+    {
+      "numer": 9,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2003 r. poz. 78, z 2004 r. poz. 97 i 959, z 2005 r. poz. 1458, z 2011 r. poz. 322 oraz z 2013 r. poz. 21."
+    },
+    {
+      "numer": 10,
+      "tekst": "Ustawa została ogłoszona w dniu 6 sierpnia 2013 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 619.",
+    "Przepis uchylający ust. 5 w art. 29 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. 2026 r. poz. 176).",
+    "Przepis uchylający ust. 7 w art. 40g wejdzie w życie z dn. 18.02.2027 r. (Dz. U. 2026 r. poz. 176).",
+    "/88"
+  ]
+}

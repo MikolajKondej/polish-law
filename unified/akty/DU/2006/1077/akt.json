@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2006/1077",
+  "adres": "Dz.U. 2006 nr 149 poz. 1077",
+  "tytul": "Ustawa z dnia 22 lipca 2006 r. o spółdzielni europejskiej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2006-07-22",
+  "data_wejscia_w_zycie": "2006-08-18",
+  "data_ostatniej_zmiany": "2026-04-02T14:37:15",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 438.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20061077Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1077/text/U/D20061077Lj.pdf",
+    "sha256": "2b3f7b574b285b83b10e868ab44601ed190f3fe6ad23b71b4c3a60c16337bd66",
+    "strony": 36,
+    "jednostek": 390
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Przepisy ustawy wykonują postanowienia rozporządzenia Rady nr 1435/2003/WE z dnia 22 lipca 2003 r. w sprawie statutu spółdzielni europejskiej (SCE) (Dz. Urz. WE L 207 z 18.08.2003, s. 1; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 17, t. 1, s. 280) oraz wdrażają dyrektywę Rady 2003/72/WE z dnia 22 lipca 2003 r. uzupełniającą statut spółdzielni europejskiej w odniesieniu do zaangażowania pracowników (Dz. Urz. WE L 207 z 18.08.2003, s. 25; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 5, t. 4, s. 338)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 295 i 1598, z 2024 r. poz. 619, 1685 i 1863 oraz z 2025 r. poz. 1218."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1841, z 2025 r. poz. 620, 1172, 1302, 1518 i 1661 oraz z 2026 r. poz. 26."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 568 i 2157, z 2021 r. poz. 2445, z 2022 r. poz. 2666, z 2023 r. poz. 1586 i 1723 oraz z 2025 r. poz. 39 i 1661."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 438."
+  ]
+}

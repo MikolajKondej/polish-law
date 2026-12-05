@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2009/799",
+  "adres": "Dz.U. 2009 nr 97 poz. 799",
+  "tytul": "Ustawa z dnia 22 maja 2009 r. o funduszach promocji produktów rolno-spożywczych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2009-05-22",
+  "data_wejscia_w_zycie": "2009-07-01",
+  "data_ostatniej_zmiany": "2026-04-07T09:17:39",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 683.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20090799Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/799/text/U/D20090799Lj.pdf",
+    "sha256": "078ee3439bbcf28616edc230e106ff1264797cb62fa7233028dcdbb10840cf1d",
+    "strony": 28,
+    "jednostek": 380
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 245 z 29.09.2003, str. 4 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 7, str. 614, Dz. Urz. UE L 100 z 08.04.2006, str. 3, Dz. Urz. UE L 179 z 07.07.2007, str. 59, Dz. Urz. UE L 60 z 05.03.2008, str. 17, Dz. Urz. UE L 188 z 18.07.2009, str. 14, Dz. Urz. UE L 189 z 27.06.2014, str. 1, Dz. Urz. UE L 327 z 12.11.2014, str. 9 oraz Dz. Urz. UE L 37 z 13.02.2015, str. 24."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 153 z 12.06.2008, str. 42, Dz. Urz. UE L 277 z 18.10.2008, str. 7, Dz. Urz. UE L 87 z 31.03.2009, str. 109, Dz. Urz. UE L 160 z 12.06.2013, str. 19 oraz Dz. Urz. UE L 222 z 17.08.2016, str. 114."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 16 zawiera zmiany do ustawy z dnia 20 kwietnia 2004 r. o organizacji rynku mleka i przetworów mlecznych."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 683."
+  ]
+}

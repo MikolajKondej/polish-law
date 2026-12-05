@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2012/161",
+  "adres": "Dz.U. 2012 poz. 161",
+  "tytul": "Ustawa z dnia 2 kwietnia 2009 r. o obywatelstwie polskim",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2009-04-02",
+  "data_wejscia_w_zycie": "2012-08-15",
+  "data_ostatniej_zmiany": "2025-11-27T14:42:24",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1611.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20120161Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2012/161/text/U/D20120161Lj.pdf",
+    "sha256": "9ba1e025ac5befa21035f7dcc01c4d76f4c97ccb7d4cc46eacc9f0a52dba4c3a",
+    "strony": 24,
+    "jednostek": 340
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2001 r. poz. 475, z 2003 r. poz. 1175, z 2005 r. poz. 788, z 2006 r. poz. 708, 711 i 1043 oraz z 2007 r. poz. 818."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2001 r. poz. 475, z 2003 r. poz. 1175, z 2005 r. poz. 788, z 2006 r. poz. 708, 711 i 1043 oraz z 2007 r. poz. 818."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 14 lutego 2012 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1611."
+  ]
+}

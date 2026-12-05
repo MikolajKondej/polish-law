@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2012/1512",
+  "adres": "Dz.U. 2012 poz. 1512",
+  "tytul": "Ustawa z dnia 9 listopada 2012 r. o nasiennictwie",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2012-11-09",
+  "data_wejscia_w_zycie": "2013-01-28",
+  "data_ostatniej_zmiany": "2026-08-06T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 129, z 2025 r. poz. 1709.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20121512Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2012/1512/text/U/D20121512Lj.pdf",
+    "sha256": "1751e7a98b706075853703ed11d2c37703ca36a22cf38fa8d66fb06f41724619",
+    "strony": 120,
+    "jednostek": 1535
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Przepisy niniejszej ustawy: 1) wdrażają postanowienia: a) dyrektywy Rady 66/401/WE z dnia 14 czerwca 1966 r. w sprawie obrotu materiałem siewnym roślin pastewnych (Dz. Urz. WE L 125 z 11.07.1966, str. 2298, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 1, str. 55, z późn. zm.), b) dyrektywy Rady 66/402/WE z dnia 14 czerwca 1966 r. w sprawie obrotu materiałem siewnym roślin zbożowych (Dz. Urz. WE L 125 z 11.07.1966, str. 2309, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 1, str. 66, z późn. zm.), c) dyrektywy Rady 68/193/EWG z dnia 9 kwietnia 1968 r. w sprawie wprowadzania do obrotu materiału do wegetatywnego rozmnażania winorośli (Dz. Urz. WE L 93 z 17.04.1968, str. 15, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 1, str. 123, z późn. zm.), d) dyrektywy Rady 98/56/EWG z dnia 20 lipca 1998 r. w sprawie obrotu materiałem rozmnożeniowym roślin ozdobnych (Dz. Urz. WE L 226 z 13.08.1998, str. 16, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 23, str. 363, z późn. zm.), e) dyrektywy Komisji 93/17/EWG z dnia 30 marca 1993 r. określającej wspólnotowe klasy dla elitarnych sadzeniaków ziemniaka, wraz z warunkami oraz oznaczeniami stosowanymi dla tych klas (Dz. Urz. WE L 106 z 30.04.1993, str. 7; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 14, str. 169), f) dyrektywy Komisji 93/48/EWG z dnia 23 czerwca 1993 r. określającej wykaz wskazujący warunki, jakie mają być spełnione przez materiał rozmnożeniowy roślin owocowych i rośliny owocowe przeznaczone do produkcji owoców, zgodnie z dyrektywą Rady 92/34/ EWG (Dz. Urz. WE L 250 z 07.10.1993, str. 1; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 15, str. 83), g) dyrektywy Komisji 93/61/EWG z dnia 2 lipca 1993 r. określającej wykazy wskazujące warunki, jakie mają być spełnione przez materiał rozmnożeniowy i nasadzeniowy warzyw, inny niż nasiona, zgodnie z dyrektywą Rady 92/33/EWG (Dz. Urz. WE L 250 z 07.10.1993, str. 19; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 15, str. 101), h) dyrektywy Komisji 93/62/EWG z dnia 5 lipca 1993 r. ustanawiającej środki wykonawcze dotyczące nadzoru i monitorowania dostawców i zakładów zgodnie z dyrektywą 92/33/EWG w sprawie obrotu materiałem rozmnożeniowym oraz nasadzeniowym warzyw, innym niż materiał siewny (Dz. Urz. WE L 250 z 07.10.1993, str. 29; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 15, str. 111),"
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2007 r. poz. 541 i 1362, z 2009 r. poz. 591, 817, 1241 i 1665, z 2010 r. poz. 1591 oraz z 2011 r. poz. 622 i 1016."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 28 grudnia 2012 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 129, z 2025 r. poz. 1709."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schemat": 1,
+  "id": "DU/2010/857",
+  "adres": "Dz.U. 2010 nr 127 poz. 857",
+  "tytul": "Ustawa z dnia 25 czerwca 2010 r. o sporcie",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2010-06-25",
+  "data_wejscia_w_zycie": "2010-10-16",
+  "data_ostatniej_zmiany": "2026-05-12T12:36:23",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 95, 615.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20100857Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/857/text/U/D20100857Lj.pdf",
+    "sha256": "c920bfc40be27b649f7aaa0d8cbb05b259e8e4031a908e383018b44deeaaff86",
+    "strony": 42,
+    "jednostek": 577
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 622, 769, 820, 1083, 1160, 1216, 1409, 1413 i 1423."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 858, 1572 i 1933 oraz z 2025 r. poz. 1019, 1160 i 1837."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 54 zawiera zmiany do ustawy z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 67 zawiera zmiany do ustawy z dnia 21 grudnia 2000 r. o żegludze śródlądowej."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 53 zawiera zmiany do ustawy z dnia 21 listopada 1967 r. o powszechnym obowiązku obrony Rzeczypospolitej Polskiej."
+    },
+    {
+      "numer": 6,
+      "tekst": "Artykuł 58 zawiera zmiany do ustawy z dnia 7 września 1991 r. o systemie oświaty."
+    },
+    {
+      "numer": 7,
+      "tekst": "Artykuł 74 zawiera zmiany do ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych."
+    },
+    {
+      "numer": 8,
+      "tekst": "Ustawa została ogłoszona w dniu 15 lipca 2010 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 95, 615."
+  ]
+}

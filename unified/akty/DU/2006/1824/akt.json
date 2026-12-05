@@ -1,0 +1,32 @@
+{
+  "schemat": 1,
+  "id": "DU/2006/1824",
+  "adres": "Dz.U. 2006 nr 249 poz. 1824",
+  "tytul": "Ustawa z dnia 16 listopada 2006 r. o świadczeniu pieniężnym i uprawnieniach przysługującym cywilnym niewidomym ofiarom działań wojennych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2006-11-16",
+  "data_wejscia_w_zycie": "2007-01-01",
+  "data_ostatniej_zmiany": "2026-04-17T11:08:20",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 1820, z 2026 r. poz. 26.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20061824Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1824/text/U/D20061824Lj.pdf",
+    "sha256": "d4a733bbab0e9074f7a690fa167cb7ab5edc7044424f2dabfdeebb53c6cea268",
+    "strony": 8,
+    "jednostek": 102
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 622, 769, 820, 1083, 1160, 1216, 1409, 1413 i 1423 oraz z 2026 r. poz. 26."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 1820, z 2026 r. poz. 26.",
+    "Nowe brzmienie ust. 5 w art. 2 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26)."
+  ]
+}

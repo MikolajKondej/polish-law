@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2004/1962",
+  "adres": "Dz.U. 2004 nr 192 poz. 1962",
+  "tytul": "Ustawa z dnia 22 lipca 2004 r. o ustanowieniu programu wieloletniego \"Uniwersytet im. Adama Mickiewicza w Poznaniu 2004-2019\"",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2004-07-22",
+  "data_wejscia_w_zycie": "2004-09-18",
+  "data_ostatniej_zmiany": "2024-03-15T09:57:03",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1137.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20041962Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/1962/text/U/D20041962Lj.pdf",
+    "sha256": "41398fc4b3f37236c7cf8ed3b95340e1a873680693a265c9fdcc827501f45eac",
+    "strony": 1,
+    "jednostek": 8
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 3 września 2004 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1137."
+  ]
+}

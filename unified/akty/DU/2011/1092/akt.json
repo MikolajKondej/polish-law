@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2011/1092",
+  "adres": "Dz.U. 2011 nr 185 poz. 1092",
+  "tytul": "Ustawa z dnia 15 lipca 2011 r. o kontroli w administracji rządowej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2011-07-15",
+  "data_wejscia_w_zycie": "2012-01-01",
+  "data_ostatniej_zmiany": "2026-02-24T13:00:06",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 158.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20111092Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1092/text/U/D20111092Lj.pdf",
+    "sha256": "5fa125bb01f048fa389f41b374aa8ba8c49a89b59cd3fb4b26a46a7d8f4fcc44",
+    "strony": 16,
+    "jednostek": 254
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 6 września 2011 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 158."
+  ]
+}

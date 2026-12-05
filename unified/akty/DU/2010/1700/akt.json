@@ -1,0 +1,47 @@
+{
+  "schemat": 1,
+  "id": "DU/2010/1700",
+  "adres": "Dz.U. 2010 nr 254 poz. 1700",
+  "tytul": "Ustawa z dnia 3 grudnia 2010 r. o wdrożeniu niektórych przepisów Unii Europejskiej w zakresie równego traktowania",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2010-12-03",
+  "data_wejscia_w_zycie": "2011-01-01",
+  "data_ostatniej_zmiany": "2026-09-14T09:09:31",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1196.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20101700Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/1700/text/U/D20101700Lj.pdf",
+    "sha256": "e53dfaf142ec9540976ffc03b24d7d7ab1019ab85cc6d08d91c859141eac0738",
+    "strony": 12,
+    "jednostek": 122
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia następujących dyrektyw: 1) dyrektywy Rady 86/613/EWG z dnia 11 grudnia 1986 r. w sprawie stosowania zasady równego traktowania kobiet i mężczyzn pracujących na własny rachunek, w tym w rolnictwie, oraz w sprawie ochrony kobiet pracujących na własny rachunek w okresie ciąży i macierzyństwa (Dz. Urz. WE L 359 z 19.12.1986, str. 56; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 5, t. 1, str. 330); 2) dyrektywy Rady 2000/43/WE z dnia 29 czerwca 2000 r. wprowadzającej w życie zasadę równego traktowania osób bez względu na pochodzenie rasowe lub etniczne (Dz. Urz. WE L 180 z 19.07.2000, str. 22; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 20, t. 1, str. 23); 3) dyrektywy Rady 2000/78/WE z dnia 27 listopada 2000 r. ustanawiającej ogólne warunki ramowe równego traktowania w zakresie zatrudnienia i pracy (Dz. Urz. WE L 303 z 02.12.2000, str. 16; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 5, t. 4, str. 79); 4) dyrektywy Rady 2004/113/WE z dnia 13 grudnia 2004 r. wprowadzającej w życie zasadę równego traktowania mężczyzn i kobiet w zakresie dostępu do towarów i usług oraz dostarczania towarów i usług (Dz. Urz. UE L 373 z 21.12.2004, str. 37); 5) dyrektywy 2006/54/WE Parlamentu Europejskiego i Rady z dnia 5 lipca 2006 r. w sprawie wprowadzenia w życie zasady równości szans oraz równego traktowania kobiet i mężczyzn w dziedzinie zatrudnienia i pracy (wersja przeredagowana) (Dz. Urz. UE L 204 z 26.07.2006, str. 23); 6) dyrektywy Parlamentu Europejskiego i Rady 2014/54/UE z dnia 16 kwietnia 2014 r. w sprawie środków ułatwiających korzystanie z praw przyznanych pracownikom w kontekście swobodnego przepływu pracowników (Dz. Urz. UE L 128 z 30.04.2014, str. 8); 7) dyrektywy Parlamentu Europejskiego i Rady (UE) 2019/1158 z dnia 20 czerwca 2019 r. w sprawie równowagi między życiem zawodowym a prywatnym rodziców i opiekunów oraz uchylającej dyrektywę Rady 2010/18/UE (Dz. Urz. UE L 188 z 12.07.2019, str. 79); 8) dyrektywy Parlamentu Europejskiego i Rady (UE) 2022/2381 z dnia 23 listopada 2022 r. w sprawie poprawy równowagi płci wśród dyrektorów spółek giełdowych oraz powiązanych środków (Dz. Urz. UE L 315 z 07.12.2022, str. 44)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 807, 1423 i 1661 oraz z 2026 r. poz. 25, 473 i 1046."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1746 i 1794 oraz z 2026 r. poz. 451, 507, 734 i 1123."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1844 i 1846 oraz z 2026 r. poz. 426, 635, 680 i 912."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2003 r. poz. 717, z 2004 r. poz. 2390 i 2703, z 2005 r. poz. 1414 i 2104, z 2006 r. poz. 319, 1217 i 1600, z 2008 r. poz. 1505, z 2009 r. poz. 337, 817, 1241 i 1277 oraz z 2010 r. poz. 354."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1196."
+  ]
+}

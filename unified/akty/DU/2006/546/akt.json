@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2006/546",
+  "adres": "Dz.U. 2006 nr 79 poz. 546",
+  "tytul": "Ustawa z dnia 10 marca 2006 r. o administrowaniu obrotem usługowym z zagranicą",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2006-03-10",
+  "data_wejscia_w_zycie": "2006-07-30",
+  "data_ostatniej_zmiany": "2026-11-02T14:12:13",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2017 r. poz. 1008.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20060546Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/546/text/U/D20060546Lj.pdf",
+    "sha256": "a11faa3b3c06f7b2dbad4c01e18439235e3dc26103de6b4ad6fe2a7c067d5fbc",
+    "strony": 6,
+    "jednostek": 76
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejszą ustawą zmienia się ustawę z dnia 10 września 1999 r. – Kodeks karny skarbowy oraz ustawę z dnia 16 kwietnia 2004 r. o administrowaniu obrotem towarowym z zagranicą. Ustawa w zakresie swojej regulacji umożliwia wykonanie rozporządzenia Rady (WE) nr 1236/2005 z dnia 27 czerwca 2005 r. w sprawie handlu niektórymi towarami, które mogłyby być użyte do wykonywania kary śmierci, tortur lub innego okrutnego, nieludzkiego lub poniżającego traktowania albo karania (Dz. Urz. WE L 200 z 30.07.2005, str. 1)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 287 z 29.10.2013, str. 90."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zamieszczony w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 24 maja 2017 r. w sprawie ogłoszenia jednolitego tekstu ustawy o administrowaniu obrotem usługowym z zagranicą (Dz. U. poz. 1008)."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1999 r. poz. 587 i 1178, z 2000 r. poz. 1250, z 2001 r. poz. 320 i 472, z 2002 r. poz. 804 i 1572 oraz z 2004 r. poz. 1808."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2017 r. poz. 1008."
+  ]
+}

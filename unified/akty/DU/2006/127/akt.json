@@ -1,0 +1,95 @@
+{
+  "schemat": 1,
+  "id": "DU/2006/127",
+  "adres": "Dz.U. 2006 nr 17 poz. 127",
+  "tytul": "Ustawa z dnia 16 grudnia 2005 r. o produktach pochodzenia zwierzęcego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2005-12-16",
+  "data_wejscia_w_zycie": "2006-02-17",
+  "data_ostatniej_zmiany": "2026-07-29T14:39:27",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 981.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20060127Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/127/text/U/D20060127Lj.pdf",
+    "sha256": "e19e6e58397bad9f34011b2c9530678e27eee31ae2c6f0e850cbce41a7f2b240",
+    "strony": 46,
+    "jednostek": 447
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Przepisy niniejszej ustawy: 1) wykonują postanowienia: a) rozporządzenia (WE) nr 853/2004 Parlamentu Europejskiego i Rady z dnia 29 kwietnia 2004 r. ustanawiającego szczególne przepisy dotyczące higieny w odniesieniu do żywności pochodzenia zwierzęcego (Dz. Urz. UE L 139 z 30.04.2004, str. 55), b) (uchylona) c) (uchylona) d) rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/625 z dnia 15 marca 2017 r. w sprawie kontroli urzędowych i innych czynności urzędowych przeprowadzanych w celu zapewnienia stosowania prawa żywnościowego i paszowego oraz zasad dotyczących zdrowia i dobrostanu zwierząt, zdrowia roślin i środków ochrony roślin, zmieniającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 999/2001, (WE) nr 396/2005, (WE) nr 1069/2009, (WE) nr 1107/2009, (UE) nr 1151/2012, (UE) nr 652/2014, (UE) 2016/429 i (UE) 2016/2031, rozporządzenia Rady (WE) nr 1/2005 i (WE) nr 1099/2009 oraz dyrektywy Rady 98/58/WE, 1999/74/WE, 2007/43/WE, 2008/119/WE i 2008/120/WE, oraz uchylającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 854/2004 i (WE) nr 882/2004, dyrektywy Rady 89/608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EWG, 96/23/WE, 96/93/WE i 97/78/WE oraz decyzję Rady 92/438/EWG (rozporządzenie w sprawie kontroli urzędowych) (Dz. Urz. UE L 95 z 07.04.2017, str. 1, Dz. Urz. UE L 137 z 24.05.2017, str. 40, Dz. Urz. UE L 82 z 25.03.2019, str. 4, Dz. Urz. UE L 317 z 09.12.2019, str. 114, Dz. Urz. UE L 321 z 12.12.2019, str. 111 oraz Dz. Urz. UE L 357 z 08.10.2021, str. 27); 2) wdrażają postanowienia: a) (uchylona)I) b) (uchylona)I) c) dyrektywy 2004/41/WE Parlamentu Europejskiego i Rady z dnia 21 kwietnia 2004 r. uchylającej niektóre dyrektywy dotyczące higieny i warunków zdrowia przy produkcji i wprowadzaniu do obrotu niektórych produktów pochodzenia zwierzęcego przeznaczonych do spożycia przez ludzi i zmieniającej dyrektywy Rady 89/662/EWG i 92/118/EWG oraz decyzję Rady 95/408/WE (Dz. Urz. UE L 195 z 30.04.2004, str. 12; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 44, str. 407). d) (uchylona)I) Dane dotyczące ogłoszenia aktów prawa Unii Europejskiej, zamieszczone w niniejszej ustawie, dotyczą ogłoszenia tych aktów w Dzienniku Urzędowym Unii Europejskiej – wydanie specjalne. I) Przez art. 115 pkt 1 ustawy z dnia 21 listopada 2025 r. o zdrowiu zwierząt (Dz. U. poz. 1795), która weszła w życie z dniem 18 marca 2026 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 153 z 12.06.2008, str. 42, Dz. Urz. UE L 277 z 18.10.2008, str. 7, Dz. Urz. UE L 87 z 31.03.2009, str. 109, Dz. Urz. UE L 160 z 12.06.2013, str. 19 oraz Dz. Urz. UE L 222 z 17.08.2016, str. 114."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 320 z 18.11.2006, str. 1, Dz. Urz. UE L 363 z 20.11.2006, str. 1, Dz. Urz. UE L 281 z 25.10.2007, str. 8, Dz. Urz. UE L 277 z 18.10.2008, str. 8, Dz. Urz. UE L 87 z 31.03.2009, str. 109, Dz. Urz. UE L 178 z 09.07.2009, str. 25, Dz. Urz. UE L 314 z 01.12.2009, str. 8, Dz. Urz. UE L 159 z 25.06.2010, str. 18, Dz. Urz. UE L 46 z 19.02.2011, str. 14, Dz. Urz. UE L 327 z 09.12.2011, str. 39, Dz. Urz. UE L 8 z 12.01.2012, str. 29, Dz. Urz. UE L 158 z 10.06.2013, str. 1, Dz. Urz. UE L 160 z 12.06.2013, str. 15, Dz. Urz. UE L 220 z 17.08.2013, str. 14, Dz. Urz. UE L 69 z 08.03.2014, str. 95, Dz. Urz. UE L 175 z 14.06.2014, str. 6, Dz. Urz. UE L 307 z 28.10.2014, str. 28 oraz Dz. Urz. UE L 67 z 12.03.2016, str. 22."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 245 z 29.09.2003, str. 4 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 7, str. 614, Dz. Urz. UE L 100 z 08.04.2006, str. 3, Dz. Urz. UE L 179 z 07.07.2007, str. 59, Dz. Urz. UE L 60 z 05.03.2008, str. 17, Dz. Urz. UE L 188 z 18.07.2009, str. 14, Dz. Urz. UE L 189 z 27.06.2014, str. 1, Dz. Urz. UE L 327 z 12.11.2014, str. 9 oraz Dz. Urz. UE L 37 z 13.02.2015, str. 24."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 137 z 24.05.2017, str. 40, Dz. Urz. UE L 82 z 25.03.2019, str. 4, Dz. Urz. UE L 317 z 09.12.2019, str. 114, Dz. Urz. UE L 321 z 12.12.2019, str. 111 oraz Dz. Urz. UE L 357 z 08.10.2021, str. 27."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 338 z 15.10.2020, str. 7 oraz Dz. Urz. UE L 104 z 25.03.2021, str. 36."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 307 z 01.09.2021, str. 1."
+    },
+    {
+      "numer": 8,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 325 z 16.12.2019, str. 183, Dz. Urz. UE L 427 z 17.12.2020, str. 1 oraz Dz. Urz. UE L 339 z 24.09.2021, str. 84."
+    },
+    {
+      "numer": 9,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 223 z 25.08.2010, str. 37 i 39, Dz. Urz. UE L 224 z 26.08.2010, str. 1, Dz. Urz. UE L 266 z 09.10.2010, str. 1, Dz. Urz. UE L 269 z 13.10.2010, str. 5, Dz. Urz. UE L 293 z 11.11.2010, str. 72, Dz. Urz. UE L 100 z 14.04.2011, str. 26 i 28, Dz. Urz. UE L 30 z 02.02.2012, str. 1, 4 i 6, Dz. Urz. UE L 36 z 09.02.2012, str. 25, Dz. Urz. UE L 40 z 14.02.2012, str. 2 i 4, Dz. Urz. UE L 71 z 09.03.2012, str. 37 i 40, Dz. Urz. UE L 75 z 15.03.2012, str. 7 i 10, Dz. Urz. UE L 134 z 24.05.2012, str. 10, Dz. Urz. UE L 143 z 02.06.2012, str. 2, Dz. Urz. UE L 336 z 08.12.2012, str. 14, Dz. Urz. UE L 338 z 12.12.2012, str. 20, Dz. Urz. UE L 340 z 13.12.2012, str. 35, Dz. Urz. UE L 21 z 24.01.2013, str. 21, Dz. Urz. UE L 38 z 09.02.2013, str. 11 i 14, Dz. Urz. UE L 118 z 30.04.2013, str. 17, Dz. Urz. UE L 121 z 03.05.2013, str. 42, Dz. Urz. UE L 141 z 28.05.2013, str. 4, Dz. Urz. UE L 288 z 30.10.2013, str. 60 i 63, Dz. Urz. UE L 322 z 03.12.2013, str. 21, Dz. Urz. UE L 8 z 11.01.2014, str. 18 i 20, Dz. Urz. UE L 62 z 04.03.2014, str. 8 i 10, Dz. Urz. UE L 124 z 25.04.2014, str. 19, Dz. Urz. UE L 180 z 20.06.2014, str. 5 i 8, Dz. Urz. UE L 182 z 21.06.2014, str. 11, 14 i 17, Dz. Urz. UE L 272 z 13.09.2014, str. 3, Dz. Urz. UE L 346 z 02.12.2014, str. 23, Dz. Urz. UE L 365 z 19.12.2014, str. 103, Dz. Urz. UE L 369 z 24.12.2014, str. 65, Dz. Urz. UE L 26 z 31.01.2015, str. 7, 10, 13 i 16, Dz. Urz. UE L 66 z 11.03.2015, str. 1, Dz. Urz. UE L 74 z 18.03.2015, str. 18, Dz. Urz. UE L 175 z 04.07.2015, str. 5, 8 i 11, Dz. Urz. UE L 200 z 30.07.2015, str. 11, Dz. Urz. UE L 231 z 04.09.2015, str. 7 i 10, Dz. Urz. UE L 265 z 10.10.2015, str. 1, Dz. Urz. UE L 301 z 18.11.2015, str. 7, Dz. Urz. UE L 25 z 02.02.2016, str. 44, Dz. Urz. UE L 58 z 04.03.2016, str. 35, Dz. Urz. UE L 60 z 05.03.2016, str. 3, Dz. Urz. UE L 99 z 15.04.2016, str. 1, Dz. Urz. UE L 125 z 13.05.2016, str. 6, Dz. Urz. UE L 148 z 04.06.2016, str. 1, Dz. Urz. UE L 235 z 01.09.2016, str. 8, Dz. Urz. UE L 280 z 18.10.2016, str. 22, Dz. Urz. UE L 318 z 24.11.2016, str. 3, Dz. Urz. UE L 320 z 26.11.2016, str. 29, Dz. Urz. UE L 32 z 07.02.2017, str. 17, Dz. Urz. UE L 237 z 15.09.2017, str. 67 i 69, Dz. Urz. UE L 87 z 03.04.2018, str. 9, Dz. Urz. UE L 88 z 04.04.2018, str. 1, Dz. Urz. UE L 122 z 17.05.2018, str. 5 i 8, Dz. Urz. UE L 194 z 31.07.2018, str. 41, Dz. Urz. UE L 316 z 13.12.2018, str. 6, Dz. Urz. UE L 39 z 11.02.2019, str. 4, Dz. Urz. UE L 290 z 11.11.2019, str. 8, Dz. Urz. UE L 15 z 20.01.2020, str. 2 i 5, Dz. Urz. UE L 379 z 13.11.2020, str. 44, Dz. Urz. UE L 384, z 17.11.2020, str. 3, Dz. Urz. UE L 131 z 16.04.2021, str. 120, Dz. Urz. UE L 186 z 27.05.2021, str. 32, Dz. Urz. UE L 117 z 19.04.2022, str. 29, Dz. Urz. UE L 67 z 03.03.2023, str. 38, Dz. Urz. UE L 134 z 22.05.2023, str. 36, Dz. Urz. UE L 2023/2194 z 20.10.2023, Dz. Urz. UE L 2023/2203 z 23.10.2023, Dz. Urz. UE L 2024/859 z 19.03.2024 oraz Dz. Urz. UE L 2024/860 z 19.03.2024."
+    },
+    {
+      "numer": 10,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 251 z 29.09.2022, str. 4."
+    },
+    {
+      "numer": 11,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 184 z 21.07.2023, str. 21, Dz. Urz. UE L 2024/1002 z 05.04.2024, Dz. Urz. UE L 2024/1022 z 09.04.2024, Dz. Urz. UE L 2024/1038 z 10.04.2024, Dz. Urz. UE L 2024/1683 z 18.06.2024, Dz. Urz. UE L 2024/1756 z 26.06.2024 oraz Dz. Urz. UE L 2024/1808 z 02.07.2024."
+    },
+    {
+      "numer": 12,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 178 z 10.07.2012, str. 1 oraz Dz. Urz. UE L 109 z 07.04.2020, str. 1."
+    },
+    {
+      "numer": 13,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 268 z 22.10.2019, str. 6, Dz. Urz. UE L 141 z 20.05.2022, str. 15 oraz Dz. Urz. UE L 2024/2391 z 11.09.2024."
+    },
+    {
+      "numer": 14,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 176 z 05.06.2020, str. 15 oraz Dz. Urz. UE L 120 z 08.04.2021, str. 6."
+    },
+    {
+      "numer": 15,
+      "tekst": "Artykuł 34 zawiera zmiany do ustawy z dnia 11 marca 2004 r. o ochronie zdrowia zwierząt oraz zwalczaniu chorób zakaźnych zwierząt."
+    },
+    {
+      "numer": 16,
+      "tekst": "Wdrożenie art. 4 w związku z art. 8 dyrektywy 2004/41/WE Parlamentu Europejskiego i Rady z dnia 21 kwietnia 2004 r. uchylającej niektóre dyrektywy dotyczące higieny i warunków zdrowia przy produkcji i wprowadzaniu do obrotu niektórych produktów pochodzenia zwierzęcego przeznaczonych do spożycia przez ludzi i zmieniającej dyrektywy Rady 89/662/EWG i 92/118/EWG oraz decyzję Rady 95/408/WE (Dz. Urz. UE L 195 z 30.04.2004, str. 12; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 44, str. 407)."
+    },
+    {
+      "numer": 17,
+      "tekst": "Ustawa została ogłoszona w dniu 2 lutego 2006 r. (pominięty)"
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 981."
+  ]
+}

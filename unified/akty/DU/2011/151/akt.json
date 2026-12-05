@@ -1,0 +1,163 @@
+{
+  "schemat": 1,
+  "id": "DU/2011/151",
+  "adres": "Dz.U. 2011 nr 30 poz. 151",
+  "tytul": "Ustawa z dnia 5 stycznia 2011 r. o kierujących pojazdami",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2011-01-05",
+  "data_wejscia_w_zycie": "2013-01-19",
+  "data_ostatniej_zmiany": "2026-11-20T14:52:14",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1226, 1676, 1872, z 2026 r. poz. 180, 187, 982, 1466.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20110151Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/151/text/U/D20110151Lj.pdf",
+    "sha256": "0fcda2e5b294755b502d537b143f11fdf8f475e8a2223cf822db3462fba53f40",
+    "strony": 176,
+    "jednostek": 2387
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia dyrektywy nr 2006/126/WE Parlamentu Europejskiego i Rady z dnia 20 grudnia 2006 r. w sprawie praw jazdy (przekształcenie) (Dz. Urz. UE L 403 z 30.12.2006, str. 18) oraz częściowo dyrektywy 2003/59/WE Parlamentu Europejskiego i Rady z dnia 15 lipca 2003 r. w sprawie wstępnej kwalifikacji i okresowego szkolenia kierowców niektórych pojazdów drogowych do przewozu rzeczy lub osób, zmieniającej rozporządzenie Rady (EWG) nr 3820/85 oraz dyrektywę Rady 91/439/EWG i uchylającej dyrektywę Rady 76/914/EWG (Dz. Urz. UE L 226 z 10.09.2003, str. 4, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne rozdz. 7, t. 7, str. 441, z późn. zm.)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Utracił moc z dniem 10 lipca 2023 r. w związku z art. 12 ust. 1 pkt 2 w zakresie, w jakim pozbawia osoby posiadające uprawnienia do kierowania pojazdami mechanicznymi określonych kategorii prawa jazdy prawa do odzyskania dokumentu potwierdzającego posiadanie tego rodzaju uprawnień odnośnie do pojazdów mechanicznych, co do których nie orzeczono wobec nich środka karnego w postaci zakazu ich prowadzenia, na podstawie wyroku Trybunału Konstytucyjnego z dnia 4 lipca 2023 r. sygn. akt SK 23/21 (Dz. U. poz. 1312)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Na podstawie art. 14 ust. 1 ustawy z dnia 9 maja 2018 r. o zmianie ustawy – Prawo o ruchu drogowym oraz niektórych innych ustaw (Dz. U. poz. 957 oraz z 2021 r. poz. 1997 i 2328), przepisu nie stosuje się do czasu wdrożenia rozwiązań technicznych umożliwiających przekazywanie danych na zasadach określonych w art. 100aa–100aq ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2024 r. poz. 1251 oraz z 2025 r. poz. 820 i 1006). Na podstawie art. 14 ust. 2 ustawy, o której mowa w zdaniu pierwszym, minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej komunikat określający termin wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 4,
+      "tekst": "Nowe brzmienie ust. 1 i 2 oraz przepis uchylający ust. 3–6 w art. 16a wejdą w życie z dniem wdrożenia rozwiązań technicznych umożliwiających organom właściwym do wydawania dokumentów stwierdzających uprawnienia do kierowania pojazdami realizację zadań, o których mowa w art. 122 ust. 1 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami (Dz. U. z 2025 r. poz. 1226), w systemie teleinformatycznym obsługującym centralną ewidencję kierowców. Minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej komunikat określający termin oraz zakres wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 5,
+      "tekst": "Dodany ust. 3 w art. 17 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających świadczenie usługi określonej w art. 17 ust. 3 ustawy wymienionej w odnośniku 4. Minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu oraz ministrem właściwym do spraw oświaty i wychowania ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający dzień wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 6,
+      "tekst": "Utracił moc z dniem 22 grudnia 2017 r. w zakresie, w jakim przewiduje pobranie opłaty ewidencyjnej i opłaty za wydanie nowego dokumentu prawa jazdy z powodu konieczności zmiany zawartych w nim danych, wynikającej ze zmiany stanu faktycznego spowodowanej działaniem organów władzy samorządowej, na podstawie wyroku Trybunału Konstytucyjnego z dnia 14 grudnia 2017 r. sygn. akt K 36/15 (Dz. U. poz. 2418)."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1222 i 1871 oraz z 2025 r. poz. 222, 621, 622, 769 i 1168."
+    },
+    {
+      "numer": 8,
+      "tekst": "Dodany ust. 3a w art. 28 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających prowadzenie ewidencji i rejestrów, o których mowa: 1) w art. 28 ust. 1 art. 30 ust. 1, art. 33 ust. 2, art. 38 ust. 2, art. 58 ust. 2, art. 77 ust. 2, art. 85 ust. 1, art. 86 ust. 4, art. 87 ust. 3, art. 114 ust. 1, art. 116 ust. 4 i art. 117 ust. 3 ustawy wymienionej w odnośniku 4, 2) w art. 39g ust. 3 ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2024 r. poz. 1539, 1544 i 1855) ‒ w systemie teleinformatycznym obsługującym centralną ewidencję kierowców oraz gromadzenie w centralnej ewidencji kierowców danych, o których mowa w art. 100aa ust. 1 pkt 5‒15 ustawy wymienionej jako druga w odnośniku 3. Na podstawie art. 18 ust. 1 ustawy, o której mowa w zdaniu pierwszym, minister właściwy do spraw informatyzacji ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający termin oraz zakres wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 9,
+      "tekst": "Dodany ust. 10a w art. 28 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających prowadzenie ewidencji i rejestrów, o których mowa: 1) w art. 28 ust. 1 art. 30 ust. 1, art. 33 ust. 2, art. 38 ust. 2, art. 58 ust. 2, art. 77 ust. 2, art. 85 ust. 1, art. 86 ust. 4, art. 87 ust. 3, art. 114 ust. 1, art. 116 ust. 4 i art. 117 ust. 3 ustawy wymienionej w odnośniku 4, 2) w art. 39g ust. 3 ustawy wymienionej jako druga w odnośniku 8 ‒ w systemie teleinformatycznym obsługującym centralną ewidencję kierowców oraz gromadzenie w centralnej ewidencji kierowców danych, o których mowa w art. 100aa ust. 1 pkt 5‒15 ustawy wymienionej jako druga w odnośniku 3. Na podstawie art. 18 ust. 1 ustawy, o której mowa w odnośniku 8, minister właściwy do spraw informatyzacji ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający termin oraz zakres wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 10,
+      "tekst": "Dodany ust. 1a w art. 30 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających prowadzenie ewidencji i rejestrów, o których mowa: 1) w art. 28 ust. 1 art. 30 ust. 1, art. 33 ust. 2, art. 38 ust. 2, art. 58 ust. 2, art. 77 ust. 2, art. 85 ust. 1, art. 86 ust. 4, art. 87 ust. 3, art. 114 ust. 1, art. 116 ust. 4 i art. 117 ust. 3 ustawy wymienionej w odnośniku 4, 2) w art. 39g ust. 3 ustawy wymienionej jako druga w odnośniku 8 ‒ w systemie teleinformatycznym obsługującym centralną ewidencję kierowców oraz gromadzenie w centralnej ewidencji kierowców danych, o których mowa w art. 100aa ust. 1 pkt 5‒15 ustawy wymienionej jako druga w odnośniku 3. Na podstawie art. 18 ust. 1 ustawy, o której mowa w odnośniku 8, minister właściwy do spraw informatyzacji ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający termin oraz zakres wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 11,
+      "tekst": "Dodany ust. 2a w art. 33 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających prowadzenie ewidencji i rejestrów, o których mowa: 1) w art. 28 ust. 1 art. 30 ust. 1, art. 33 ust. 2, art. 38 ust. 2, art. 58 ust. 2, art. 77 ust. 2, art. 85 ust. 1, art. 86 ust. 4, art. 87 ust. 3, art. 114 ust. 1, art. 116 ust. 4 i art. 117 ust. 3 ustawy wymienionej w odnośniku 4, 2) w art. 39g ust. 3 ustawy wymienionej jako druga w odnośniku 8 ‒ w systemie teleinformatycznym obsługującym centralną ewidencję kierowców oraz gromadzenie w centralnej ewidencji kierowców danych, o których mowa w art. 100aa ust. 1 pkt 5‒15 ustawy wymienionej jako druga w odnośniku 3. Minister właściwy do spraw informatyzacji ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający termin oraz zakres wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 12,
+      "tekst": "Dodany ust. 2a w art. 38 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających prowadzenie ewidencji i rejestrów, o których mowa: 1) w art. 28 ust. 1 art. 30 ust. 1, art. 33 ust. 2, art. 38 ust. 2, art. 58 ust. 2, art. 77 ust. 2, art. 85 ust. 1, art. 86 ust. 4, art. 87 ust. 3, art. 114 ust. 1, art. 116 ust. 4 i art. 117 ust. 3 ustawy wymienionej w odnośniku 4, 2) w art. 39g ust. 3 ustawy wymienionej jako druga w odnośniku 8 ‒ w systemie teleinformatycznym obsługującym centralną ewidencję kierowców oraz gromadzenie w centralnej ewidencji kierowców danych, o których mowa w art. 100aa ust. 1 pkt 5‒15 ustawy wymienionej jako druga w odnośniku 3. Na podstawie art. 18 ust. 1 ustawy, o której mowa w odnośniku 8, minister właściwy do spraw informatyzacji ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający termin oraz zakres wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 13,
+      "tekst": "Zmiana w pkt 1 w ust. 2a w art. 51 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających organom właściwym do wydawania dokumentów stwierdzających uprawnienia do kierowania pojazdami realizację zadań, o których mowa w art. 122 ust. 1 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, w systemie teleinformatycznym obsługującym centralną ewidencję kierowców. Minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej komunikat określający termin oraz zakres wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 14,
+      "tekst": "Dodany ust. 2a w art. 58 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających prowadzenie ewidencji i rejestrów, o których mowa: 1) w art. 28 ust. 1 art. 30 ust. 1, art. 33 ust. 2, art. 38 ust. 2, art. 58 ust. 2, art. 77 ust. 2, art. 85 ust. 1, art. 86 ust. 4, art. 87 ust. 3, art. 114 ust. 1, art. 116 ust. 4 i art. 117 ust. 3 ustawy wymienionej w odnośniku 4, 2) w art. 39g ust. 3 ustawy wymienionej jako druga w odnośniku 8 ‒ w systemie teleinformatycznym obsługującym centralną ewidencję kierowców oraz gromadzenie w centralnej ewidencji kierowców danych, o których mowa w art. 100aa ust. 1 pkt 5‒15 ustawy wymienionej jako druga w odnośniku 3. Minister właściwy do spraw informatyzacji ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający termin oraz zakres wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 15,
+      "tekst": "Dodany pkt 1a w ust. 2 w art. 77 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych o lekarzach i psychologach oraz wydawanych przez nich orzeczeń lekarskich i psychologicznych. Minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej komunikat określający termin wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 16,
+      "tekst": "Dodany ust. 2a w art. 77 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających prowadzenie ewidencji i rejestrów, o których mowa: 1) w art. 28 ust. 1 art. 30 ust. 1, art. 33 ust. 2, art. 38 ust. 2, art. 58 ust. 2, art. 77 ust. 2, art. 85 ust. 1, art. 86 ust. 4, art. 87 ust. 3, art. 114 ust. 1, art. 116 ust. 4 i art. 117 ust. 3 ustawy wymienionej w odnośniku 4, 2) w art. 39g ust. 3 ustawy wymienionej jako druga w odnośniku 8 ‒ w systemie teleinformatycznym obsługującym centralną ewidencję kierowców oraz gromadzenie w centralnej ewidencji kierowców danych, o których mowa w art. 100aa ust. 1 pkt 5‒15 ustawy wymienionej jako druga w odnośniku 3. Minister właściwy do spraw informatyzacji ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający termin oraz zakres wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 17,
+      "tekst": "Dodany ust. 3b w art. 77 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających prowadzenie ewidencji i rejestrów, o których mowa: 1) w art. 28 ust. 1 art. 30 ust. 1, art. 33 ust. 2, art. 38 ust. 2, art. 58 ust. 2, art. 77 ust. 2, art. 85 ust. 1, art. 86 ust. 4, art. 87 ust. 3, art. 114 ust. 1, art. 116 ust. 4 i art. 117 ust. 3 ustawy wymienionej w odnośniku 4, 2) w art. 39g ust. 3 ustawy wymienionej jako druga w odnośniku 8 ‒ w systemie teleinformatycznym obsługującym centralną ewidencję kierowców oraz gromadzenie w centralnej ewidencji kierowców danych, o których mowa w art. 100aa ust. 1 pkt 5‒15 ustawy wymienionej jako druga w odnośniku 3. Minister właściwy do spraw informatyzacji ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający termin oraz zakres wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 18,
+      "tekst": "Nowe brzmienie ust. 2 w art. 79 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych o lekarzach i psychologach oraz wydawanych przez nich orzeczeń lekarskich i psychologicznych. Minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej komunikat określający termin wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 19,
+      "tekst": "Nowe brzmienie ust. 1 w art. 84 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych o lekarzach i psychologach oraz wydawanych przez nich orzeczeń lekarskich i psychologicznych. Minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej komunikat określający termin wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 20,
+      "tekst": "Dodany ust. 3a w art. 85 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających prowadzenie ewidencji i rejestrów, o których mowa: 1) w art. 28 ust. 1 art. 30 ust. 1, art. 33 ust. 2, art. 38 ust. 2, art. 58 ust. 2, art. 77 ust. 2, art. 85 ust. 1, art. 86 ust. 4, art. 87 ust. 3, art. 114 ust. 1, art. 116 ust. 4 i art. 117 ust. 3 ustawy wymienionej w odnośniku 4, 2) w art. 39g ust. 3 ustawy wymienionej jako druga w odnośniku 8 ‒ w systemie teleinformatycznym obsługującym centralną ewidencję kierowców oraz gromadzenie w centralnej ewidencji kierowców danych, o których mowa w art. 100aa ust. 1 pkt 5‒15 ustawy wymienionej jako druga w odnośniku 3. Minister właściwy do spraw informatyzacji ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający termin oraz zakres wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 21,
+      "tekst": "Dodany ust. 4a w art. 88 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających prowadzenie ewidencji i rejestrów, o których mowa: 1) w art. 28 ust. 1 art. 30 ust. 1, art. 33 ust. 2, art. 38 ust. 2, art. 58 ust. 2, art. 77 ust. 2, art. 85 ust. 1, art. 86 ust. 4, art. 87 ust. 3, art. 114 ust. 1, art. 116 ust. 4 i art. 117 ust. 3 ustawy wymienionej w odnośniku 4, 2) w art. 39g ust. 3 ustawy wymienionej jako druga w odnośniku 8 ‒ w systemie teleinformatycznym obsługującym centralną ewidencję kierowców oraz gromadzenie w centralnej ewidencji kierowców danych, o których mowa w art. 100aa ust. 1 pkt 5‒15 ustawy wymienionej jako druga w odnośniku 3. Minister właściwy do spraw informatyzacji ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający termin oraz zakres wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 22,
+      "tekst": "Dodany pkt 1a w ust. 3 w art. 87 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych o lekarzach i psychologach oraz wydawanych przez nich orzeczeń lekarskich i psychologicznych. Minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej komunikat określający termin wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 23,
+      "tekst": "Dodany ust. 3a w art. 87 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających prowadzenie ewidencji i rejestrów, o których mowa: 1) w art. 28 ust. 1 art. 30 ust. 1, art. 33 ust. 2, art. 38 ust. 2, art. 58 ust. 2, art. 77 ust. 2, art. 85 ust. 1, art. 86 ust. 4, art. 87 ust. 3, art. 114 ust. 1, art. 116 ust. 4 i art. 117 ust. 3 ustawy wymienionej w odnośniku 4, 2) w art. 39g ust. 3 ustawy wymienionej jako druga w odnośniku 8 ‒ w systemie teleinformatycznym obsługującym centralną ewidencję kierowców oraz gromadzenie w centralnej ewidencji kierowców danych, o których mowa w art. 100aa ust. 1 pkt 5‒15 ustawy wymienionej jako druga w odnośniku 3. Minister właściwy do spraw informatyzacji ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający termin oraz zakres wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 24,
+      "tekst": "Na podstawie art. 14 ust. 1 ustawy wymienionej jako pierwsza w odnośniku 3 przepisów rozdziału nie stosuje się do czasu wdrożenia rozwiązań technicznych umożliwiających przekazywanie danych na zasadach określonych w art. 100aa–100aq ustawy wymienionej jako druga w odnośniku 3. Na podstawie art. 14 ust. 2 ustawy wymienionej jako pierwsza w odnośniku 3 minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej komunikat określający termin wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 25,
+      "tekst": "Wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających przekazywanie danych na zasadach określonych w art. 100aa–100aq ustawy wymienionej jako druga w odnośniku 3. Na podstawie art. 14 ust. 2 ustawy wymienionej jako pierwsza w odnośniku 3 minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej komunikat określający termin wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 26,
+      "tekst": "Na podstawie art. 14 ust. 1 ustawy z dnia 9 maja 2018 r. o zmianie ustawy – Prawo o ruchu drogowym oraz niektórych innych ustaw (Dz. U. poz. 957) przepisu nie stosuje się do czasu wdrożenia rozwiązań technicznych umożliwiających przekazywanie danych na zasadach określonych w art. 100aa–100aq ustawy wymienionej jako druga w odnośniku 3. Na podstawie art. 14 ust. 2 ustawy z dnia 9 maja 2018 r. o zmianie ustawy – Prawo o ruchu drogowym oraz niektórych innych ustaw (Dz. U. poz. 957 oraz z 2021 r. poz. 1997 i 2328) minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej komunikat określający termin wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 27,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 51 z 26.02.2008, str. 27, Dz. Urz. UE L 300 z 14.11.2009, str. 88, Dz. Urz. UE L 48 z 23.02.2011, str. 19, Dz. Urz. UE L 60 z 28.02.2014, str. 1, Dz. Urz. UE L 293 z 09.10.2014, str. 60, Dz. Urz. UE L 195 z 20.07.2016, str. 83 oraz Dz. Urz. UE L 249 z 31.07.2020, str. 1."
+    },
+    {
+      "numer": 29,
+      "tekst": "Dodany ust. 1a w art. 115 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających prowadzenie ewidencji i rejestrów, o których mowa: 1) w art. 28 ust. 1 art. 30 ust. 1, art. 33 ust. 2, art. 38 ust. 2, art. 58 ust. 2, art. 77 ust. 2, art. 85 ust. 1, art. 86 ust. 4, art. 87 ust. 3, art. 114 ust. 1, art. 116 ust. 4 i art. 117 ust. 3 ustawy wymienionej w odnośniku 4, 2) w art. 39g ust. 3 ustawy wymienionej jako druga w odnośniku 8 ‒ w systemie teleinformatycznym obsługującym centralną ewidencję kierowców oraz gromadzenie w centralnej ewidencji kierowców danych, o których mowa w art. 100aa ust. 1 pkt 5‒15 ustawy wymienionej jako druga w odnośniku 3. Minister właściwy do spraw informatyzacji ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający termin oraz zakres wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 30,
+      "tekst": "Dodany ust. 4a w art. 116 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających prowadzenie ewidencji i rejestrów, o których mowa: 1) w art. 28 ust. 1 art. 30 ust. 1, art. 33 ust. 2, art. 38 ust. 2, art. 58 ust. 2, art. 77 ust. 2, art. 85 ust. 1, art. 86 ust. 4, art. 87 ust. 3, art. 114 ust. 1, art. 116 ust. 4 i art. 117 ust. 3 ustawy wymienionej w odnośniku 4, 2) w art. 39g ust. 3 ustawy wymienionej jako druga w odnośniku 8 ‒ w systemie teleinformatycznym obsługującym centralną ewidencję kierowców oraz gromadzenie w centralnej ewidencji kierowców danych, o których mowa w art. 100aa ust. 1 pkt 5‒15 ustawy wymienionej jako druga w odnośniku 3. Minister właściwy do spraw informatyzacji ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający termin oraz zakres wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 31,
+      "tekst": "Dodany ust. 3a w art. 117 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających prowadzenie ewidencji i rejestrów, o których mowa: 1) w art. 28 ust. 1 art. 30 ust. 1, art. 33 ust. 2, art. 38 ust. 2, art. 58 ust. 2, art. 77 ust. 2, art. 85 ust. 1, art. 86 ust. 4, art. 87 ust. 3, art. 114 ust. 1, art. 116 ust. 4 i art. 117 ust. 3 ustawy wymienionej w odnośniku 4, 2) w art. 39g ust. 3 ustawy wymienionej jako druga w odnośniku 8 ‒ w systemie teleinformatycznym obsługującym centralną ewidencję kierowców oraz gromadzenie w centralnej ewidencji kierowców danych, o których mowa w art. 100aa ust. 1 pkt 5‒15 ustawy wymienionej jako druga w odnośniku 3. Minister właściwy do spraw informatyzacji ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający termin oraz zakres wdrożenia rozwiązań technicznych, o których mowa w zdaniu pierwszym."
+    },
+    {
+      "numer": 32,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 858, 1222, 1593, 1615 i 1915 oraz z 2025 r. poz. 129, 304, 620, 637, 779 i 1083."
+    },
+    {
+      "numer": 33,
+      "tekst": "Ustawa została ogłoszona w dniu 10 lutego 2011 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1226, 1676, 1872, z 2026 r. poz. 180, 187, 982, 1466.",
+    "Nowe brzmienie pkt 1 i 3 w ust. 3a w art. 3 wejdzie w życie z dn. 3.06.2026 r. (Dz. U. z 2025 r. poz. 1676).",
+    "Nowe brzmienie pkt 2 i dodane pkt 3-5 w ust. 1 w art. 9 wejdą w życie z dn. 3.09.2026 r. (Dz. U. z 2025 r. poz. 1676).",
+    "Nowe brzmienie wprow. do wyliczenia w pkt 5 w ust. 1 w art. 11 wejdzie w życie z dn. 3.09.2026 r. (Dz. U. z 2025 r. poz. 1676).",
+    "Dodany ust. 1a i 1b w art. 11 wejdzie w życie z dn. 3.09.2026 r. (Dz. U. z 2025 r. poz. 1676).",
+    "Nowe brzmienie art. 78 wejdzie w życie z dn. 3.06.2026 r. (Dz. U. z 2025 r. poz. 1676).",
+    "Nowe brzmienie pkt 1 w ust. 2 w art. 87 wejdzie w życie z dn. 19.05.2028 r. (Dz. U. z 2026 r. poz. 187).",
+    "Nowe brzmienie lit. d w pkt 4 w ust. 3 w art. 87 wejdzie w życie z dn. 19.05.2028 r. (Dz. U. z 2026 r. poz. 187).",
+    "Nowe brzmienie pkt 5 w ust. 6 w art. 88 wejdzie w życie z dn. 19.05.2028 r. (Dz. U. z 2026 r. poz. 187)."
+  ]
+}

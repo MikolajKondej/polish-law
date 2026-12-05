@@ -1,0 +1,26 @@
+{
+  "schemat": 1,
+  "id": "DU/2013/1160",
+  "adres": "Dz.U. 2013 poz. 1160",
+  "tytul": "Ustawa z dnia 30 sierpnia 2013 r. o dotacji przeznaczonej dla niektórych podmiotów",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2013-08-30",
+  "data_wejscia_w_zycie": "2014-01-01",
+  "data_ostatniej_zmiany": "2025-01-24T09:32:05",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 74.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20131160Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2013/1160/text/U/D20131160Lj.pdf",
+    "sha256": "5a65eec6773f9c7ef7eb96fb9c057676e25aa6c6abe18cb650591cb497dae0f9",
+    "strony": 7,
+    "jednostek": 104
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 74."
+  ]
+}

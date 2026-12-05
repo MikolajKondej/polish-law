@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2006/1381",
+  "adres": "Dz.U. 2006 nr 187 poz. 1381",
+  "tytul": "Ustawa z dnia 22 września 2006 r. o uruchamianiu środków pochodzących z budżetu Unii Europejskiej przeznaczonych na finansowanie wspólnej polityki rolnej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2006-09-22",
+  "data_wejscia_w_zycie": "2006-10-16",
+  "data_ostatniej_zmiany": "2024-03-15T09:57:30",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2018 r. poz. 221.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20061381Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1381/text/U/D20061381Lj.pdf",
+    "sha256": "ba2d29272348cc590b9086503ce37b4545ef1ee7dd7b99d11a0b6842e7b4c089",
+    "strony": 13,
+    "jednostek": 152
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2016 r. poz. 2255 oraz z 2017 r. poz. 88, 244, 379, 708, 768, 1086, 1321, 2409 i 2491."
+    },
+    {
+      "numer": 2,
+      "tekst": "Obecnie minister właściwy do spraw finansów publicznych, na podstawie art. 4 ust. 1, art. 5 pkt 3 i art. 8 ustawy z dnia 4 września 1997 r. o działach administracji rządowej (Dz. U. z 2017 r. poz. 888, 1086, 1566, 1909, 2180 i 2494), która weszła w życie z dniem 1 kwietnia 1999 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2008 r. poz. 634, 1349 i 1655, z 2009 r. poz. 105, z 2010 r. poz. 490 i 993, z 2011 r. poz. 1202 oraz z 2012 r. poz. 243."
+    },
+    {
+      "numer": 4,
+      "tekst": "Obecnie ustawa z dnia 7 marca 2007 r. o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2007–2013 (Dz. U. z 2017 r. poz. 1856) na podstawie art. 69 ustawy z dnia 20 lutego 2015 r. o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014–2020 (Dz. U. z 2017 r. poz. 562, 624, 892, 935 i 1475), która weszła w życie z dniem 15 marca 2015 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2018 r. poz. 221."
+  ]
+}

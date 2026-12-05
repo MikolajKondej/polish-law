@@ -1,0 +1,47 @@
+{
+  "schemat": 1,
+  "id": "DU/2005/114",
+  "adres": "Dz.U. 2005 nr 14 poz. 114",
+  "tytul": "Ustawa z dnia 17 grudnia 2004 r. o odpowiedzialności za naruszenie dyscypliny finansów publicznych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2004-12-17",
+  "data_wejscia_w_zycie": "2005-07-01",
+  "data_ostatniej_zmiany": "2025-10-31T14:00:46",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1484.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20050114Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/114/text/U/D20050114Lj.pdf",
+    "sha256": "2f82714c619ffa5f1e3e1f1b712b06ccca72be36bfbe1d1680381ffb205d5ba9",
+    "strony": 91,
+    "jednostek": 1269
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1572, 1717, 1756 i 1907 oraz z 2025 r. poz. 39 i 1180."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 497, 621, 622, 769, 820, 1203 i 1235."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 340, 368, 620, 680, 1022, 1180, 1301 i 1302."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 295 i 1598, z 2024 r. poz. 619, 1685 i 1863 oraz z 2025 r. poz. 1218."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1484."
+  ]
+}

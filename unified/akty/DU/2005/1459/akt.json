@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2005/1459",
+  "adres": "Dz.U. 2005 nr 175 poz. 1459",
+  "tytul": "Ustawa z dnia 29 lipca 2005 r. o przekształceniu prawa użytkowania wieczystego w prawo własności nieruchomości",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2005-07-29",
+  "data_wejscia_w_zycie": "2005-10-13",
+  "data_ostatniej_zmiany": "2024-06-28T10:13:39",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 900.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20051459Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/1459/text/U/D20051459Lj.pdf",
+    "sha256": "7f4bba4196014d19431b64c80f4088da9a7ed26391c95dcd36f5427dfbffa0dd",
+    "strony": 7,
+    "jednostek": 68
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1113, 1463, 1506, 1688, 1762, 1906 i 2029."
+    },
+    {
+      "numer": 2,
+      "tekst": "Uznany za niezgodny z Konstytucją z dniem 20 grudnia 2011 r. w zakresie, w jakim nakazuje stosowanie tej ustawy w brzmieniu sprzed wejścia w życie ustawy z dnia 28 lipca 2011 r. o zmianie ustawy o gospodarce nieruchomościami oraz niektórych innych ustaw (Dz. U. poz. 1110) do spraw wszczętych na podstawie ustawy z dnia 4 września 1997 r. o przekształceniu prawa użytkowania wieczystego przysługującego osobom fizycznym w prawo własności (Dz. U. z 2001 r. poz. 1299 oraz z 2002 r. poz. 984) dotyczących nieruchomości zabudowanej budynkiem biurowowarsztatowym niewymienionej w art. 1 ust. 1 ustawy z dnia 29 lipca 2005 r. w pierwotnym brzmieniu i zakończonych ostateczną decyzją przed dniem wejścia w życie ustawy z dnia 28 lipca 2011 r., na podstawie wyroku Trybunału Konstytucyjnego z dnia 8 grudnia 2011 r. sygn. akt P 31/10 (Dz. U. poz. 1614)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 12 września 2005 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 900."
+  ]
+}

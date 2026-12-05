@@ -1,0 +1,99 @@
+{
+  "schemat": 1,
+  "id": "DU/2011/1368",
+  "adres": "Dz.U. 2011 nr 228 poz. 1368",
+  "tytul": "Ustawa z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2011-08-18",
+  "data_wejscia_w_zycie": "2012-01-25",
+  "data_ostatniej_zmiany": "2026-11-17T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 529.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20111368Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1368/text/U/D20111368Lj.pdf",
+    "sha256": "991fdc83879b9300387f14717feea42bec748b5aed44960ddb19c262020e5e85",
+    "strony": 149,
+    "jednostek": 1544
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji transpozycji następujących dyrektyw Unii Europejskiej: 1) dyrektywy 92/29/EWG z dnia 31 marca 1992 r. dotyczącej minimalnych wymagań w dziedzinie bezpieczeństwa i ochrony zdrowia w celu poprawy opieki medycznej na statkach (Dz. Urz. WE L 113 z 30.04.1992, str. 19–36, z późn. zm.); 2) dyrektywy 96/98/WE z dnia 20 grudnia 1996 r. w sprawie wyposażenia statków (Dz. Urz. WE L 46 z 17.02.1997, str. 25, z późn. zm.); 3) dyrektywy 97/70/WE z dnia 11 grudnia 1997 r. ustanawiającej zharmonizowany system bezpieczeństwa dla statków rybackich o długości 24 metrów i większej (Dz. Urz. WE L 34 z 09.02.1998, str. 1, z późn. zm.); 4) dyrektywy 98/41/WE z dnia 18 czerwca 1998 r. w sprawie rejestracji osób podróżujących na pokładzie statków pasażerskich płynących do portów państw członkowskich Wspólnoty lub z portów państw członkowskich Wspólnoty (Dz. Urz. WE L 188 z 02.07.1998, str. 35, z późn. zm.); 5) dyrektywy 99/35/WE z dnia 29 kwietnia 1999 r. w sprawie systemu obowiązkowych przeglądów dla bezpiecznej, regularnej żeglugi promów typu ro-ro i szybkich statków pasażerskich (Dz. Urz. WE L 138 z 01.06.1999, str. 1, z późn. zm.); 6) dyrektywy 2002/59/WE z dnia 27 czerwca 2002 r. ustanawiającej wspólnotowy system monitorowania i informacji o ruchu statków i uchylającej dyrektywę 93/75/EWG (Dz. Urz. WE L 208 z 05.08.2002, str. 10); 7) dyrektywy 2003/25/WE z dnia 14 kwietnia 2003 r. w sprawie szczególnych wymogów statecznościowych dotyczących statków pasażerskich typu ro-ro (Dz. Urz. UE L 123/22 z 17.05.2003, str. 286); 8) dyrektywy 2008/106/WE z dnia 19 listopada 2008 r. w sprawie minimalnego poziomu wyszkolenia marynarzy (Dz. Urz. UE L 323 z 03.12.2008, str. 33); 9) dyrektywy 2009/15/WE z dnia 23 kwietnia 2009 r. w sprawie wspólnych reguł i norm dotyczących organizacji dokonujących inspekcji i przeglądów na statkach oraz odpowiednich działań administracji morskich (Dz. Urz. UE L 131 z 28.05.2009, str. 47); 10) dyrektywy 2009/16/WE z dnia 23 kwietnia 2009 r. w sprawie kontroli przeprowadzanej przez państwo portu (Dz. Urz. UE L 131 z 28.05.2009, str. 57); 11) dyrektywy 2009/17/WE z dnia 23 kwietnia 2009 r. zmieniającej dyrektywę 2002/59/WE ustanawiającą wspólnotowy system monitorowania i informacji o ruchu statków (Dz. Urz. UE L 131 z 28.05.2009, str. 101); 12) dyrektywy 2009/21/WE z dnia 23 kwietnia 2009 r. w sprawie zgodności z wymaganiami dotyczącymi państwa bandery (Dz. Urz. UE L 131 z 28.05.2009, str. 132); 13) dyrektywy 2009/42/WE z dnia 6 maja 2009 r. w sprawie sprawozdań statystycznych w odniesieniu do przewozu rzeczy i osób drogą morską (Dz. Urz. UE L 141 z 06.06.2009, str. 29, z późn. zm.); 14) dyrektywy 2009/45/WE z dnia 6 maja 2009 r. w sprawie reguł i norm bezpieczeństwa statków pasażerskich (Dz. Urz. UE L 163 z 25.06.2009, str. 1); 15) dyrektywy 2010/36/UE z dnia 1 czerwca 2010 r. zmieniającej dyrektywę Parlamentu Europejskiego i Rady 2009/45/WE w sprawie reguł i norm bezpieczeństwa statków pasażerskich (Dz. Urz. UE L 162 z 29.06.2010, str. 1); 16) dyrektywy 2010/65/UE z dnia 20 października 2010 r. w sprawie formalności sprawozdawczych dla statków wchodzących do portów lub wychodzących z portów państw członkowskich i uchylającej dyrektywę 2002/6/WE (Dz. Urz. UE L 283/1 z 29.10.2010, str. 1); 17) dyrektywy 2011/15/UE z dnia 23 lutego 2011 r. zmieniającej dyrektywę 2002/59/WE Parlamentu Europejskiego i Rady ustanawiającą wspólnotowy system monitorowania i informacji o ruchu statków (Dz. Urz. UE L 49 z 24.02.2011, str. 33); 18) dyrektywy Parlamentu Europejskiego i Rady (UE) 2017/2109 z dnia 15 listopada 2017 r. zmieniającej dyrektywę Rady 98/41/WE w sprawie rejestracji osób podróżujących na pokładzie statków pasażerskich płynących do portów państw członkowskich Wspólnoty lub z portów państw członkowskich Wspólnoty oraz dyrektywę Parlamentu Europejskiego i Rady 2010/65/UE w sprawie formalności sprawozdawczych dla statków wchodzących do lub wychodzących z portów państw członkowskich (Dz. Urz. UE L 315 z 30.11.2017, str. 52); 19) dyrektywy Parlamentu Europejskiego i Rady (UE) 2017/2110 z dnia 15 listopada 2017 r. w sprawie systemu inspekcji na potrzeby bezpiecznej eksploatacji statków pasażerskich typu ro-ro i szybkich jednostek pasażerskich uprawiających żeglugę na linii regularnej oraz zmieniającej dyrektywę 2009/16/WE i uchylającej dyrektywę Rady 1999/35/WE (Dz. Urz. UE L 315 z 30.11.2017, str. 61)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej umowy zostały ogłoszone w Dz. U. z 1987 r. poz. 102, z 2016 r. poz. 1979, z 2017 r. poz. 1449, z 2018 r. poz. 1714 i 1970, z 2020 r. poz. 2118, z 2021 r. poz. 1905, z 2022 r. poz. 842, 2211 i 2537, z 2023 r. poz. 2033 oraz z 2025 r. poz. 634."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionej umowy zostały ogłoszone w Dz. U. z 1984 r. poz. 202, z 1999 r. poz. 286, z 2013 r. poz. 1092 i 1093, z 2018 r. poz. 1866 i 2088, z 2019 r. poz. 103, z 2025 r. poz. 1039 oraz z 2026 r. poz. 108."
+    },
+    {
+      "numer": 4,
+      "tekst": "Rezolucja IMO A.739(18) z dnia 4 listopada 1993 r. – Wytyczne do upoważniania uznanych organizacji działających w imieniu administracji (Dz. Urz. MIiR z 2014 r. poz. 62)."
+    },
+    {
+      "numer": 5,
+      "tekst": "Rezolucja IMO MSC.349(92) z dnia 21 czerwca 2013 r. – Kodeks dla uznanych organizacji (Kodeks RO) (Dz. Urz. MIiR z 2015 r. poz. 25)."
+    },
+    {
+      "numer": 6,
+      "tekst": "Rezolucja IMO A.1070(28) – Kodeks wdrażania instrumentów prawnych IMO, przyjęty przez Zgromadzenie Ogólne IMO w dniu 4 grudnia 2013 r. (Dz. Urz. MIiR z 2014 r. poz. 76)."
+    },
+    {
+      "numer": 7,
+      "tekst": "Rezolucja IMO A.1049(27) – Międzynarodowy kodeks rozszerzonego programu inspekcji podczas przeglądów masowców i zbiornikowców olejowych, 2011 (Kodeks ESP, 2011), przyjęta przez Zgromadzenie IMO w dniu 30 października 2011 r. (Dz. Urz. MIiR z 2014 r. poz. 76)."
+    },
+    {
+      "numer": 8,
+      "tekst": "Rezolucja IMO MSC.527(106) z dnia 10 listopada 2022 r. – Międzynarodowy kodeks bezpieczeństwa statków przewożących personel przemysłowy (Dz. Urz. Min. In. z 2024 r. poz. 38)."
+    },
+    {
+      "numer": 9,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1871 i 1897, z 2025 r. poz. 619, 620, 621, 622, 1162, 1794, 1837 i 1864 oraz z 2026 r. poz. 187, 203 i 328."
+    },
+    {
+      "numer": 10,
+      "tekst": "Rezolucja IMO A.894(21) – Międzynarodowy lotniczy i morski poradnik poszukiwania i ratownictwa (IAMSAR) (Dz. Urz. MI z 2011 r. poz. 35)."
+    },
+    {
+      "numer": 11,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 820, 1006, 1676, 1734, 1843 i 1872 oraz z 2026 r. poz. 180."
+    },
+    {
+      "numer": 12,
+      "tekst": "Rezolucja IMO MSC.286(86) z dnia 5 czerwca 2009 r. – Zalecenia IMO dotyczące Karty Danych Bezpieczeństwa (MSDS) (Dz. Urz. MTBiGM z 2011 r. poz. 9)."
+    },
+    {
+      "numer": 13,
+      "tekst": "Okólnik MSC.1/Circ.1475 – Wytyczne IMO dotyczące weryfikowanej masy brutto kontenera przewożącego ładunek (Dz. Urz. Min. Gosp. Mors. i Żegl. Śródl. z 2016 r. poz. 19)."
+    },
+    {
+      "numer": 14,
+      "tekst": "Okólnik MSC.1/Circ.1497 – Kodeks praktyki IMO/ILO/UNECE dotyczący pakowania jednostek transportowo-ładunkowych (Kodeks CTU) (Dz. Urz. Min. Gosp. Mors. i Żegl. Śródl. z 2016 r. poz. 19)."
+    },
+    {
+      "numer": 15,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 287 z 29.10.2013, str. 90, Dz. Urz. UE L 267 z 30.09.2016, str. 2 oraz Dz. Urz. UE L 354 z 23.12.2016, str. 32."
+    },
+    {
+      "numer": 16,
+      "tekst": "Artykuł 135 zawiera zmiany do ustawy z dnia 16 marca 1995 r. o zapobieganiu zanieczyszczaniu morza przez statki."
+    },
+    {
+      "numer": 17,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2007 r. poz. 732 i 1238, z 2008 r. poz. 1055, z 2009 r. poz. 519, 753 i 817 oraz z 2010 r. poz. 857."
+    },
+    {
+      "numer": 18,
+      "tekst": "Ustawa została ogłoszona w dniu 24 października 2011 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 529."
+  ]
+}

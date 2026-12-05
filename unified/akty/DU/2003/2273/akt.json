@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2003/2273",
+  "adres": "Dz.U. 2003 nr 229 poz. 2273",
+  "tytul": "Ustawa z dnia 28 listopada 2003 r. o wspieraniu rozwoju obszarów wiejskich ze środków pochodzących z Sekcji Gwarancji Europejskiego Funduszu Orientacji i Gwarancji Rolnej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2003-11-28",
+  "data_wejscia_w_zycie": "2004-05-01",
+  "data_ostatniej_zmiany": "2026-04-17T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 922.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20032273Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/2273/text/U/D20032273Lj.pdf",
+    "sha256": "eccb76549d18e6cfc1ca576ba35a86853605acbee921a2dcda452b7851c8b710",
+    "strony": 7,
+    "jednostek": 82
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Rozporządzenie Rady (WE) nr 1257/1999 z dnia 17 maja 1999 r. w sprawie wsparcia rozwoju wsi przez Europejski Fundusz Orientacji i Gwarancji Rolnej (EFOiGR) oraz rozporządzenie Komisji (WE) nr 445/2002 z dnia 26 lutego 2002 r. ustanawiające szczegółowe zasady stosowania rozporządzenia Rady (WE) nr 1257/1999 z dnia 17 maja 1999 r. w sprawie wsparcia rozwoju wsi przez Europejski Fundusz Orientacji i Gwarancji Rolnej (EFOiGR)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 12 zawiera zmiany do ustawy z dnia 15 września 2000 r. o grupach producentów rolnych i ich związkach oraz o zmianie innych ustaw."
+    },
+    {
+      "numer": 3,
+      "tekst": "Rzeczpospolita Polska uzyskała członkostwo w Unii Europejskiej z dniem 1 maja 2004 r."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 31 grudnia 2003 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 922."
+  ]
+}

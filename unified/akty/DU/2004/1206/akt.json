@@ -1,0 +1,51 @@
+{
+  "schemat": 1,
+  "id": "DU/2004/1206",
+  "adres": "Dz.U. 2004 nr 116 poz. 1206",
+  "tytul": "Ustawa z dnia 20 kwietnia 2004 r. o Narodowym Planie Rozwoju",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2004-04-20",
+  "data_wejscia_w_zycie": "2004-06-08",
+  "data_ostatniej_zmiany": "2024-03-15T09:57:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 260.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20041206Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/1206/text/U/D20041206Lj.pdf",
+    "sha256": "e0cfbe797ed6a59532d7625feada02bc8408b89256d0a759aa7a96adab42bedb",
+    "strony": 39,
+    "jednostek": 554
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2005 r. poz. 1420, z 2006 r. poz. 319, 708, 1217, 1218, 1381 i 1832, z 2007 r. poz. 560, 587, 791 i 984, z 2008 r. poz. 1112, 1317, 1370 i 1505 oraz z 2009 r. poz. 100, 504, 619 i 666."
+    },
+    {
+      "numer": 2,
+      "tekst": "Utraciła moc z dniem 1 stycznia 2010 r. na podstawie art. 85 ustawy z dnia 27 sierpnia 2009 r. – Przepisy wprowadzające ustawę o finansach publicznych (Dz. U. poz. 1241), która weszła w życie z dniem 1 stycznia 2010 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Utraciła moc z dniem 1 stycznia 2006 r. na podstawie art. 244 ust. 1 ustawy z dnia 30 czerwca 2005 r. o finansach publicznych (Dz. U. poz. 2104), która weszła w życie z dniem 1 stycznia 2006 r."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2001 r. poz. 1229, z 2002 r. poz. 676, 984, 1271 i 1957, z 2003 r. poz. 392, 717, 721, 1568, 1693, 1865 i 2124 oraz z 2004 r. poz. 177, 464, 631, 875, 880 i 959."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2000 r. poz. 1041 i 1158, z 2001 r. poz. 497, 1085, 1197 i 1800, z 2002 r. poz. 253, 596 i 1921, z 2003 r. poz. 774 oraz z 2004 r. poz. 386."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 24 maja 2004 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 260."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2013/628",
+  "adres": "Dz.U. 2013 poz. 628",
+  "tytul": "Ustawa z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2013-05-24",
+  "data_wejscia_w_zycie": "2013-06-05",
+  "data_ostatniej_zmiany": "2026-07-07T13:48:40",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 244, 737, 815.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20130628Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2013/628/text/U/D20130628Lj.pdf",
+    "sha256": "63f325c6c0e4d49060749c52fa27402d7c7cc4be5c45787e8c0b4752c7b6539f",
+    "strony": 34,
+    "jednostek": 524
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 820, 1006, 1676, 1734, 1843 i 1872 oraz z 2026 r. poz. 180."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 73 zawiera zmiany do ustawy z dnia 28 marca 2003 r. o transporcie kolejowym."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 244, 737, 815."
+  ]
+}

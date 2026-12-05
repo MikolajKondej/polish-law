@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2008/730",
+  "adres": "Dz.U. 2008 nr 116 poz. 730",
+  "tytul": "Ustawa z dnia 30 maja 2008 r. o niektórych formach wspierania działalności innowacyjnej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2008-05-30",
+  "data_wejscia_w_zycie": "2008-07-17",
+  "data_ostatniej_zmiany": "2026-10-14T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2474.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20080730Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/730/text/U/D20080730Lj.pdf",
+    "sha256": "1b90eecc8446d529d928ae5b8213353a50921e27ece1b75b75e6992767c34f97",
+    "strony": 23,
+    "jednostek": 286
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 583, 655, 682, 807, 1010, 1079, 1117 i 1459."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 2447 oraz z 2022 r. poz. 830, 872, 1358, 1488, 1692 i 1933."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 2 lipca 2008 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2474."
+  ]
+}

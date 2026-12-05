@@ -1,0 +1,55 @@
+{
+  "schemat": 1,
+  "id": "DU/2009/157",
+  "adres": "Dz.U. 2009 nr 26 poz. 157",
+  "tytul": "Ustawa z dnia 23 stycznia 2009 r. o Krajowej Szkole Sądownictwa i Prokuratury",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2009-01-23",
+  "data_wejscia_w_zycie": "2009-03-04",
+  "data_ostatniej_zmiany": "2026-04-09T12:28:42",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 217, 2695, z 2026 r. poz. 370, 444.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20090157Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/157/text/U/D20090157Lj.pdf",
+    "sha256": "4da5172331bc775c9a86423351d7d51f217c4b954649cec0d451b648d3845d3c",
+    "strony": 57,
+    "jednostek": 695
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Utracił moc z dniem 21 grudnia 2022 r. na podstawie wyroku TK z dnia 13.12.22 r., sygn. akt K 3/22 (Dz. U. poz. 2695)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Utracił moc z dniem 21 grudnia 2022 r. na podstawie wyroku TK z dnia 13.12.22 r., sygn. akt K 3/22 (Dz. U. poz. 2695)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 1236, 1535, 1773, 1927, 1981 i 2054."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 1163, 1243, 1551, 1574, 1834, 1981, 2071, 2105 i 2133."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 57 zawiera zmiany do ustawy z dnia 20 czerwca 1985 r. o prokuraturze."
+    },
+    {
+      "numer": 6,
+      "tekst": "Artykuł 62 zawiera zmiany do ustawy z dnia 11 września 2003 r. o służbie wojskowej żołnierzy zawodowych."
+    },
+    {
+      "numer": 7,
+      "tekst": "Ustawa została ogłoszona w dniu 17 lutego 2009 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 217, 2695, z 2026 r. poz. 370, 444."
+  ]
+}

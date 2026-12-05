@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2005/67",
+  "adres": "Dz.U. 2005 nr 10 poz. 67",
+  "tytul": "Ustawa z dnia 17 grudnia 2004 r. o prawie pomocy w postępowaniu w sprawach cywilnych prowadzonym w państwach członkowskich Unii Europejskiej oraz o prawie pomocy w celu ugodowego załatwienia sporu przed wszczęciem takiego postępowania",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2004-12-17",
+  "data_wejscia_w_zycie": "2005-02-01",
+  "data_ostatniej_zmiany": "2024-03-15T10:01:49",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 284.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20050067Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/67/text/U/D20050067Lj.pdf",
+    "sha256": "0f9e3793805236d1b601c659e2ae5ab6dea1c63cbab7e73a1450b29a6941689a",
+    "strony": 12,
+    "jednostek": 113
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Przepisy niniejszej ustawy wdrażają dyrektywę 2003/8/WE z dnia 27 stycznia 2003 r. przyjętą w celu usprawnienia dostępu do wymiaru sprawiedliwości w sporach transgranicznych poprzez ustanowienie minimalnych wspólnych zasad odnoszących się do pomocy prawnej w sporach o tym charakterze (Dz. Urz. WE L 26 z 31.01.2003)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ogólne określenie przedmiotu ustawy w brzmieniu ustalonym przez art. 1 pkt 1 ustawy z dnia 27 kwietnia 2006 r. o zmianie ustawy o prawie pomocy w postępowaniu w sprawach cywilnych prowadzonym w państwach członkowskich Unii Europejskiej (Dz. U. poz. 824), która weszła w życie z dniem 21 lipca 2006 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 1981, 2052, 2262, 2270, 2289 i 2328."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 17 stycznia 2005 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 284."
+  ]
+}

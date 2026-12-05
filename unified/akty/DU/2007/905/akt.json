@@ -1,0 +1,40 @@
+{
+  "schemat": 1,
+  "id": "DU/2007/905",
+  "adres": "Dz.U. 2007 nr 130 poz. 905",
+  "tytul": "Ustawa z dnia 29 czerwca 2007 r. o zasadach pokrywania kosztów powstałych u wytwórców w związku z przedterminowym rozwiązaniem umów długoterminowych sprzedaży mocy i energii elektrycznej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2007-06-29",
+  "data_wejscia_w_zycie": "2007-08-04",
+  "data_ostatniej_zmiany": "2026-03-05T13:50:22",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 311, z 2026 r. poz. 176.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20070905Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/905/text/U/D20070905Lj.pdf",
+    "sha256": "f58ac523143785b2cb19f568400cffec873b54564be85bdc087fdff0d1cf9ce5",
+    "strony": 58,
+    "jednostek": 428
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 694, 802, 1163, 1243, 1598, 1626, 2076 i 2105."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 1492 i 2320 oraz z 2021 r. poz. 11, 41, 802, 1005, 1177, 1236, 1666, 1927, 1981, 2052 i 2105."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 20 lipca 2007 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 311, z 2026 r. poz. 176.",
+    "Przepis uchylający ust. 3 i zmiana w ust. 4 w art. 50 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176)."
+  ]
+}

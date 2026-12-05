@@ -1,0 +1,26 @@
+{
+  "schemat": 1,
+  "id": "DU/1991/17",
+  "adres": "Dz.U. 1991 nr 4 poz. 17",
+  "tytul": "Ustawa z dnia 25 października 1990 r. o zwrocie majątku utraconego przez związki zawodowe i organizacje społeczne w wyniku wprowadzenia stanu wojennego.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1990-10-25",
+  "data_wejscia_w_zycie": "1991-01-31",
+  "data_ostatniej_zmiany": "2024-03-15T11:31:55",
+  "stan_na": "Opracowano na podstawie: tj. Dz.U. z 1996 r. Nr 143, poz. 661, z 1997 r. Nr 82, poz. 518, z 1998 r. Nr 162, poz. 1113, z 2002 r. Nr 153, poz. 1271, z 2009 r. Nr 165, poz. 1316.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19910017Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1991/17/text/U/D19910017Lj.pdf",
+    "sha256": "52f86203c4665c85c9875e8c4f3b51b980b5ec36e18d323231b6a88a1db49ce3",
+    "strony": 10,
+    "jednostek": 118
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: tj. Dz.U. z 1996 r. Nr 143, poz. 661, z 1997 r. Nr 82, poz. 518, z 1998 r. Nr 162, poz. 1113, z 2002 r. Nr 153, poz. 1271, z 2009 r. Nr 165, poz. 1316."
+  ]
+}

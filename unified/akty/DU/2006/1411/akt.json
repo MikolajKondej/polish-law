@@ -1,0 +1,49 @@
+{
+  "schemat": 1,
+  "id": "DU/2006/1411",
+  "adres": "Dz.U. 2006 nr 191 poz. 1411",
+  "tytul": "Ustawa z dnia 22 września 2006 r. o przejrzystości stosunków finansowych pomiędzy organami publicznymi a przedsiębiorcami publicznymi oraz o przejrzystości finansowej niektórych przedsiębiorców",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2006-09-22",
+  "data_wejscia_w_zycie": "2007-04-21",
+  "data_ostatniej_zmiany": "2024-03-15T09:58:15",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20061411Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1411/text/U/D20061411Lj.pdf",
+    "sha256": "dfead94224ea866a78b73e2324712b70d66765626e8da7a80140729108fccfcf",
+    "strony": 9,
+    "jednostek": 119
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa: 1) zmienia ustawę z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej; 2) dokonuje wdrożenia dyrektywy Komisji 80/723/EWG z dnia 25 czerwca 1980 r. w sprawie przejrzystości stosunków finansowych między państwami członkowskimi a przedsiębiorstwami publicznymi (Dz. Urz. WE L 195 z 29.07.1980, s. 35, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 8, t. 1, s. 23, z późn. zm.)."
+    },
+    {
+      "numer": 2,
+      "tekst": "W brzmieniu ustalonym przez art. 20 pkt 1 ustawy z dnia 19 lipca 2019 r. o zmianie ustawy – Kodeks spółek handlowych oraz niektórych innych ustaw (Dz. U. poz. 1655, z 2020 r. poz. 288 oraz z 2021 r. poz. 187), która weszła w życie z dniem 1 lipca 2021 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "W brzmieniu ustalonym przez art. 20 pkt 2 ustawy, o której mowa w odnośniku 2."
+    },
+    {
+      "numer": 4,
+      "tekst": "Dodany przez art. 25 ustawy z dnia 7 listopada 2014 r. o ułatwieniu wykonywania działalności gospodarczej (Dz. U. poz. 1662), która weszła w życie z dniem 1 stycznia 2015 r."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zamieszczony w obwieszczeniu."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 20 października 2006 r."
+    }
+  ],
+  "noty_na_marginesie": []
+}

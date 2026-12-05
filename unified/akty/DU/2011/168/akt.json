@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2011/168",
+  "adres": "Dz.U. 2011 nr 34 poz. 168",
+  "tytul": "Ustawa z dnia 5 grudnia 2008 r. o organizacji rynku rybnego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2008-12-05",
+  "data_wejscia_w_zycie": "2011-03-19",
+  "data_ostatniej_zmiany": "2024-03-14T21:39:10",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 2045.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20110168Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/168/text/U/D20110168Lj.pdf",
+    "sha256": "9a1fb8950f38d391ac12c547488501ba9df44368cf30314754da09bbcd6394a4",
+    "strony": 38,
+    "jednostek": 485
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 2707 oraz z 2023 r. poz. 180, 326, 511, 556, 614, 1059, 1193, 1234, 1450 i 1598."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 16 lutego 2011 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 2045."
+  ]
+}

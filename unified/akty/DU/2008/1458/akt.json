@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2008/1458",
+  "adres": "Dz.U. 2008 nr 223 poz. 1458",
+  "tytul": "Ustawa z dnia 21 listopada 2008 r. o pracownikach samorządowych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2008-11-21",
+  "data_wejscia_w_zycie": "2009-01-01",
+  "data_ostatniej_zmiany": "2026-03-02T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1135.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20081458Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/1458/text/U/D20081458Lj.pdf",
+    "sha256": "983708f361311da2b601266ff4d8fab3e05cec43d15758a71b6cec2d6c3263c9",
+    "strony": 24,
+    "jednostek": 303
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2002 r. poz. 984 i 1806, z 2005 r. poz. 71, 192 i 1020 oraz z 2006 r. poz. 549, 1201 i 1218."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1135."
+  ]
+}

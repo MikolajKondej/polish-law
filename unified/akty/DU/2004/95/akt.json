@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2004/95",
+  "adres": "Dz.U. 2004 nr 11 poz. 95",
+  "tytul": "Ustawa z dnia 18 grudnia 2003 r. o zakładach leczniczych dla zwierząt",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2003-12-18",
+  "data_wejscia_w_zycie": "2004-02-11",
+  "data_ostatniej_zmiany": "2026-11-18T08:41:38",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1458.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20040095Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/95/text/U/D20040095Lj.pdf",
+    "sha256": "98ee83a3c76a3bead268ce3a3ee8b859b9ce4095d5a19d30195e879e9258dce2",
+    "strony": 15,
+    "jednostek": 232
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 27 stycznia 2004 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1458."
+  ]
+}

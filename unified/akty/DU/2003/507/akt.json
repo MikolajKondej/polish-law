@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2003/507",
+  "adres": "Dz.U. 2003 nr 57 poz. 507",
+  "tytul": "Ustawa z dnia 14 marca 2003 r. o referendum ogólnokrajowym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2003-03-14",
+  "data_wejscia_w_zycie": "2003-04-17",
+  "data_ostatniej_zmiany": "2025-03-17T12:50:50",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 300.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20030507Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/507/text/U/D20030507Lj.pdf",
+    "sha256": "935a2ee6a4e7fc6852f5211c186ab0c15e45f4b990ff0048963bdbe2c6745710",
+    "strony": 36,
+    "jednostek": 483
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 2 kwietnia 2003 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 300."
+  ]
+}

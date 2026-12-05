@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2011/1203",
+  "adres": "Dz.U. 2011 nr 205 poz. 1203",
+  "tytul": "Ustawa z dnia 19 sierpnia 2011 r. o weteranach działań poza granicami państwa",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2011-08-19",
+  "data_wejscia_w_zycie": "2012-03-30",
+  "data_ostatniej_zmiany": "2026-02-10T11:54:40",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 111.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20111203Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1203/text/U/D20111203Lj.pdf",
+    "sha256": "8b485761521e8f845deffcb081e038a85e36b64bbdfb967da9bec0fa8e06b1b4",
+    "strony": 43,
+    "jednostek": 531
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa utraciła moc z dniem 1 lutego 2018 r. na podstawie art. 391 ustawy z dnia 8 grudnia 2017 r. o Służbie Ochrony Państwa (Dz. U. z 2023 r. poz. 66, z 2022 r. poz. 2600 oraz z 2023 r. poz. 240, 347 i 641)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1243, 1562 i 1871, z 2025 r. poz. 1366, 1820 i 1823 oraz z 2026 r. poz. 26."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 29 września 2011 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 111."
+  ]
+}

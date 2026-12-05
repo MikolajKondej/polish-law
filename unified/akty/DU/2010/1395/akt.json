@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2010/1395",
+  "adres": "Dz.U. 2010 nr 213 poz. 1395",
+  "tytul": "Ustawa z dnia 8 października 2010 r. o współpracy Rady Ministrów z Prezydentem Rzeczypospolitej Polskiej oraz Sejmem i Senatem w sprawach związanych z członkostwem Rzeczypospolitej Polskiej w Unii Europejskiej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2010-10-08",
+  "data_wejscia_w_zycie": "2011-02-13",
+  "data_ostatniej_zmiany": "2024-10-08T09:19:30",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1379.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20101395Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/1395/text/U/D20101395Lj.pdf",
+    "sha256": "46265a80825a29a89c56b4866291b143497bb27738fad44a7d1e802c6ad1c793",
+    "strony": 11,
+    "jednostek": 114
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zamieszczony w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 września 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy o współpracy Rady Ministrów z Prezydentem Rzeczypospolitej Polskiej oraz Sejmem i Senatem w sprawach związanych z członkostwem Rzeczypospolitej Polskiej w Unii Europejskiej (Dz. U. poz. 1379)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 12 listopada 2010 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1379."
+  ]
+}

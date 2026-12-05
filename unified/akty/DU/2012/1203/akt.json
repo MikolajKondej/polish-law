@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2012/1203",
+  "adres": "Dz.U. 2012 poz. 1203",
+  "tytul": "Ustawa z dnia 14 września 2012 r. o etykietowaniu energetycznym produktów związanych z energią",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2012-09-14",
+  "data_wejscia_w_zycie": "2013-02-01",
+  "data_ostatniej_zmiany": "2024-03-14T21:02:43",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2020 r. poz. 378.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20121203Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2012/1203/text/U/D20121203Lj.pdf",
+    "sha256": "04c6f41cc0db430f4f518bdfd7892ad5e94c38ab9a10116f695e84ee64b60584",
+    "strony": 9,
+    "jednostek": 125
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża dyrektywę Parlamentu Europejskiego i Rady 2010/30/UE z dnia 19 maja 2010 r. w sprawie wskazania poprzez etykietowanie oraz standardowe informacje o produkcie, zużycia energii oraz innych zasobów przez produkty związane z energią (Dz. Urz. UE L 153 z 18.06.2010, str. 1)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2019 r. poz. 924, 1018, 1495, 1520, 1553, 1556, 1649, 1655, 1667, 1751, 1818, 1978, 2020 i 2200."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 31 października 2012 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2020 r. poz. 378."
+  ]
+}

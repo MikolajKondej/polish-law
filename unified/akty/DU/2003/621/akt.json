@@ -1,0 +1,33 @@
+{
+  "schemat": 1,
+  "id": "DU/2003/621",
+  "adres": "Dz.U. 2003 nr 67 poz. 621",
+  "tytul": "Ustawa z dnia 28 marca 2003 r. o ustanowieniu programu wieloletniego \"Program ochrony brzegów morskich\"",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2003-03-28",
+  "data_wejscia_w_zycie": "2003-05-03",
+  "data_ostatniej_zmiany": "2024-03-15T09:52:37",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20030621Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/621/text/U/D20030621Lj.pdf",
+    "sha256": "d14121266250a93ee1189250ea31e7d0a4db94764f006aed4f73c3c5d4869d7d",
+    "strony": 8,
+    "jednostek": 53
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Na podstawie art. 110 ustawy z dnia 27 sierpnia 2009 r. – Przepisy wprowadzające ustawę o finansach publicznych (Dz. U. poz. 1241), która weszła w życie z dniem 1 stycznia 2010 r., programy wieloletnie w rozumieniu art. 80 ustawy z dnia 26 listopada 1998 r. o finansach publicznych (Dz. U. z 2003 r. poz. 148, 391, 594 i 874) ustanowione przed dniem 1 stycznia 2006 r. są realizowane zgodnie z dotychczasowymi przepisami."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 18 kwietnia 2003 r."
+    }
+  ],
+  "noty_na_marginesie": []
+}

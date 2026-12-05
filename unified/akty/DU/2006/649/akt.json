@@ -1,0 +1,24 @@
+{
+  "schemat": 1,
+  "id": "DU/2006/649",
+  "adres": "Dz.U. 2006 nr 94 poz. 649",
+  "tytul": "Ustawa z dnia 5 kwietnia 2006 r. o finansowaniu Papieskiego Wydziału Teologicznego we Wrocławiu z budżetu państwa",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2006-04-05",
+  "data_wejscia_w_zycie": "2006-10-01",
+  "data_ostatniej_zmiany": "2024-06-28T10:08:17",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20060649Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/649/text/U/D20060649Lj.pdf",
+    "sha256": "6e59e5a201692f6581454555ef2c617bc2f591cb7403ec193f451f93c6813d5a",
+    "strony": 1,
+    "jednostek": 2
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": []
+}

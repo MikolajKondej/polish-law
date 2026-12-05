@@ -1,0 +1,33 @@
+{
+  "schemat": 1,
+  "id": "DU/2005/141",
+  "adres": "Dz.U. 2005 nr 17 poz. 141",
+  "tytul": "Ustawa z dnia 6 stycznia 2005 r. o mniejszościach narodowych i etnicznych oraz o języku regionalnym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2005-01-06",
+  "data_wejscia_w_zycie": "2005-05-01",
+  "data_ostatniej_zmiany": "2026-06-22T11:52:33",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 75, 780.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20050141Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/141/text/U/D20050141Lj.pdf",
+    "sha256": "a4887b23d2287fba77a1d1de4dda5e7b11c0e4937485c8d71583bcdc6dbd0e39",
+    "strony": 20,
+    "jednostek": 269
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 31 stycznia 2005 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 75, 780.",
+    "Dodany pkt 2a w ust. 2 w art. 2 wejdzie w życie z dn. 16.12.2026 r. (Dz. U. z 2026 r. poz. 780),",
+    "Dodana lit. a w pkt 2 w ust. 1 w art. 24 wejdzie w życie z dn. 16.12.2026 r. (Dz. U. z 2026 r. poz. 780),"
+  ]
+}

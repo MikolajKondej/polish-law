@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2006/61",
+  "adres": "Dz.U. 2006 nr 12 poz. 61",
+  "tytul": "Ustawa z dnia 16 grudnia 2005 r. o Funduszu Kolejowym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2005-12-16",
+  "data_wejscia_w_zycie": "2006-02-09",
+  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1133, z 2026 r. poz. 635.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20060061Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/61/text/U/D20060061Lj.pdf",
+    "sha256": "e7408a7566db91aeaa20e67009ce92ed638c39c630708150bc542ac0ccc92616",
+    "strony": 12,
+    "jednostek": 145
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1273, 1407, 1429, 1641, 1693 i 1872 oraz z 2024 r. poz. 858 i 1089."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 25 stycznia 2006 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1133, z 2026 r. poz. 635."
+  ]
+}

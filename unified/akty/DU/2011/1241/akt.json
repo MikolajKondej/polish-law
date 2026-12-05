@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2011/1241",
+  "adres": "Dz.U. 2011 nr 208 poz. 1241",
+  "tytul": "Ustawa z dnia 18 sierpnia 2011 r. o bezpieczeństwie i ratownictwie w górach i na zorganizowanych terenach narciarskich",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2011-08-18",
+  "data_wejscia_w_zycie": "2011-12-31",
+  "data_ostatniej_zmiany": "2024-03-14T21:39:03",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1154.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20111241Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1241/text/U/D20111241Lj.pdf",
+    "sha256": "ac619f02a33f8ce21dbf4886a10f932df05d6b336b0c59103e7c0ef9d10155d2",
+    "strony": 29,
+    "jednostek": 345
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 30 września 2011 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1154."
+  ]
+}

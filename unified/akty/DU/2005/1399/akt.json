@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2005/1399",
+  "adres": "Dz.U. 2005 nr 167 poz. 1399",
+  "tytul": "Ustawa z dnia 28 lipca 2005 r. o lecznictwie uzdrowiskowym, uzdrowiskach i obszarach ochrony uzdrowiskowej oraz o gminach uzdrowiskowych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2005-07-28",
+  "data_wejscia_w_zycie": "2005-10-02",
+  "data_ostatniej_zmiany": "2026-02-24T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1135.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20051399Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/1399/text/U/D20051399Lj.pdf",
+    "sha256": "da020fe315c531c380edd77c38955c1aac584b3c81fdaad468148942b8b482cb",
+    "strony": 30,
+    "jednostek": 421
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 858, 1222, 1593, 1615 i 1915 oraz z 2025 r. poz. 129, 304, 620, 637 i 779."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2006 r. poz. 934, 1217, 1399 i 1834, z 2007 r. poz. 125 i 556, z 2008 r. poz. 865, 958, 1227 i 1505, z 2009 r. poz. 97, z 2010 r. poz. 278 i 489 oraz z 2011 r. poz. 622 i 766."
+    },
+    {
+      "numer": 3,
+      "tekst": "Obecnie ustawa z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze (Dz. U. z 2024 r. poz. 1290 oraz z 2025 r. poz. 769 i 1023) na podstawie art. 225 tej ustawy."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 1 września 2005 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1135."
+  ]
+}

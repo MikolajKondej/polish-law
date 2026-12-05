@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2004/963",
+  "adres": "Dz.U. 2004 nr 97 poz. 963",
+  "tytul": "Ustawa z dnia 16 kwietnia 2004 r. o administrowaniu obrotem towarowym z zagranicą",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2004-04-16",
+  "data_wejscia_w_zycie": "2004-05-01",
+  "data_ostatniej_zmiany": "2024-04-25T09:55:09",
+  "stan_na": "Opracowano na podstawie Dz. U. z 2019 r. poz. 1606.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20040963Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/963/text/U/D20040963Lj.pdf",
+    "sha256": "8daf0340a45111450adc014e09350fc01c01d699f6b34d40fb88f59acffd2221",
+    "strony": 22,
+    "jednostek": 255
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Dane dotyczące ogłoszenia aktów prawa Unii Europejskiej, zamieszczone w niniejszej ustawie – z dniem uzyskania przez Rzeczpospolitą Polską członkostwa w Unii Europejskiej – dotyczą ogłoszenia tych aktów w Dzienniku Urzędowym Unii Europejskiej – wydanie specjalne."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 287 z 29.10.2013, str. 90."
+    },
+    {
+      "numer": 3,
+      "tekst": "Rzeczpospolita Polska uzyskała członkostwo w Unii Europejskiej w dniu 1 maja 2004 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie Dz. U. z 2019 r. poz. 1606."
+  ]
+}

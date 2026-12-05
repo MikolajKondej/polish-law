@@ -1,8 +1,3595 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-05T21:25:05+00:00",
+  "wygenerowano": "2026-12-05T22:50:50+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": {
+    "DU/2013/1289": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:50:19+00:00",
+        "do": "2026-12-05T22:50:23+00:00",
+        "sha256": "ff68f641ed2dccdcdcb561abd54a351bf83cec83939d79ee0ec2465f36af7db8",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2013/1289/text/U/D20131289Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-04-09T11:08:53",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 2009.",
+        "jednostek": 435,
+        "md": "akty/DU/2013/1289/akt.md",
+        "jsonl": "akty/DU/2013/1289/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2013/1160": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:50:04+00:00",
+        "do": "2026-12-05T22:50:08+00:00",
+        "sha256": "5a65eec6773f9c7ef7eb96fb9c057676e25aa6c6abe18cb650591cb497dae0f9",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2013/1160/text/U/D20131160Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-01-24T09:32:05",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 74.",
+        "jednostek": 104,
+        "md": "akty/DU/2013/1160/akt.md",
+        "jsonl": "akty/DU/2013/1160/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2013/888": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:49:53+00:00",
+        "do": "2026-12-05T22:49:57+00:00",
+        "sha256": "ac1aeff7c4eb77e538e4abfa612280c6750baa7ce08a8d326c8bdbaac1ac2987",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2013/888/text/U/D20130888Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 619.",
+        "jednostek": 867,
+        "md": "akty/DU/2013/888/akt.md",
+        "jsonl": "akty/DU/2013/888/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2013/628": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:49:23+00:00",
+        "do": "2026-12-05T22:49:28+00:00",
+        "sha256": "63f325c6c0e4d49060749c52fa27402d7c7cc4be5c45787e8c0b4752c7b6539f",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2013/628/text/U/D20130628Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-07-07T13:48:40",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 244, 737, 815.",
+        "jednostek": 524,
+        "md": "akty/DU/2013/628/akt.md",
+        "jsonl": "akty/DU/2013/628/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2013/455": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:49:07+00:00",
+        "do": "2026-12-05T22:49:13+00:00",
+        "sha256": "572400f8c6a9ffe067bbc82872d1f7224bd0549f42c1c34b010c14e24dc7cfdc",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2013/455/text/U/D20130455Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-05-26T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 624.",
+        "jednostek": 1471,
+        "md": "akty/DU/2013/455/akt.md",
+        "jsonl": "akty/DU/2013/455/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2013/403": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:48:36+00:00",
+        "do": "2026-12-05T22:48:42+00:00",
+        "sha256": "a8710e17fcb4838a929ed222a8995e9caab8ccaa1ecacc4622d9e2aa29e8c5da",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2013/403/text/U/D20130403Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-06-26T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1790",
+        "jednostek": 280,
+        "md": "akty/DU/2013/403/akt.md",
+        "jsonl": "akty/DU/2013/403/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2013/21": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:48:18+00:00",
+        "do": "2026-12-05T22:48:27+00:00",
+        "sha256": "bd8ee72c6aaa0b891f89cf91cca6b65a97539e30b5db1a5b842a5d1f993f73a6",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2013/21/text/U/D20130021Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1328.",
+        "jednostek": 2848,
+        "md": "akty/DU/2013/21/akt.md",
+        "jsonl": "akty/DU/2013/21/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2012/1529": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:47:13+00:00",
+        "do": "2026-12-05T22:47:17+00:00",
+        "sha256": "9c014fb0a78e0cc0d0d7674e293f4e1ef41cc79d1247517ca7346b976a9874ae",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2012/1529/text/U/D20121529Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-27T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 558.",
+        "jednostek": 1082,
+        "md": "akty/DU/2012/1529/akt.md",
+        "jsonl": "akty/DU/2012/1529/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2012/1512": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:46:49+00:00",
+        "do": "2026-12-05T22:46:54+00:00",
+        "sha256": "1751e7a98b706075853703ed11d2c37703ca36a22cf38fa8d66fb06f41724619",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2012/1512/text/U/D20121512Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-08-06T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 129, z 2025 r. poz. 1709.",
+        "jednostek": 1535,
+        "md": "akty/DU/2012/1512/akt.md",
+        "jsonl": "akty/DU/2012/1512/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2012/1203": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:46:19+00:00",
+        "do": "2026-12-05T22:46:24+00:00",
+        "sha256": "04c6f41cc0db430f4f518bdfd7892ad5e94c38ab9a10116f695e84ee64b60584",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2012/1203/text/U/D20121203Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-14T21:02:43",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2020 r. poz. 378.",
+        "jednostek": 125,
+        "md": "akty/DU/2012/1203/akt.md",
+        "jsonl": "akty/DU/2012/1203/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2012/1068": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:46:07+00:00",
+        "do": "2026-12-05T22:46:11+00:00",
+        "sha256": "8c425d447619c6cdf2a7be84d3283e2282d2cb9ea6201473e8f35fb03e2a9dc0",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2012/1068/text/U/D20121068Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-09-10T13:23:57",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1374, z 2026 r. poz. 1079.",
+        "jednostek": 355,
+        "md": "akty/DU/2012/1068/akt.md",
+        "jsonl": "akty/DU/2012/1068/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2012/891": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:45:51+00:00",
+        "do": "2026-12-05T22:45:56+00:00",
+        "sha256": "4b1b6fcb6a5ec8c857e2e2e7591af714da10a6ccffbdc6dcad85e14dc5b2441c",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2012/891/text/U/D20120891Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-14T20:59:27",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 227.",
+        "jednostek": 61,
+        "md": "akty/DU/2012/891/akt.md",
+        "jsonl": "akty/DU/2012/891/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2012/855": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:45:40+00:00",
+        "do": "2026-12-05T22:45:44+00:00",
+        "sha256": "df3da68109e8a5a5c50310b7d160ede2d6176fb6387c5c48a8b655a90bbcf3b7",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2012/855/text/U/D20120855Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-08T10:46:52",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 595, 846.",
+        "jednostek": 1046,
+        "md": "akty/DU/2012/855/akt.md",
+        "jsonl": "akty/DU/2012/855/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2012/769": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:45:17+00:00",
+        "do": "2026-12-05T22:45:21+00:00",
+        "sha256": "bf178d3435f1a7fbc2c47774264b8334a033f12aab6f0058ce8dfd4c459e1372",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2012/769/text/U/D20120769Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-11-18T14:17:10",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 1745, z 2025 r. poz. 621.",
+        "jednostek": 64,
+        "md": "akty/DU/2012/769/akt.md",
+        "jsonl": "akty/DU/2012/769/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2012/362": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:45:06+00:00",
+        "do": "2026-12-05T22:45:10+00:00",
+        "sha256": "0cccf4dccda1c60c2e61f2c679f700fe4585144aef70722bd08347665c9f9a46",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2012/362/text/U/D20120362Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-12T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 454.",
+        "jednostek": 227,
+        "md": "akty/DU/2012/362/akt.md",
+        "jsonl": "akty/DU/2012/362/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2012/161": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:44:52+00:00",
+        "do": "2026-12-05T22:44:57+00:00",
+        "sha256": "9ba1e025ac5befa21035f7dcc01c4d76f4c97ccb7d4cc46eacc9f0a52dba4c3a",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2012/161/text/U/D20120161Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-11-27T14:42:24",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1611.",
+        "jednostek": 340,
+        "md": "akty/DU/2012/161/akt.md",
+        "jsonl": "akty/DU/2012/161/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/1386": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:44:40+00:00",
+        "do": "2026-12-05T22:44:43+00:00",
+        "sha256": "cdec53ca60d5555e64e674b0720b198a67a2788bb8747d76e6dc1a6592e031e5",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1386/text/U/D20111386Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-24T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1460.",
+        "jednostek": 188,
+        "md": "akty/DU/2011/1386/akt.md",
+        "jsonl": "akty/DU/2011/1386/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/1385": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:44:28+00:00",
+        "do": "2026-12-05T22:44:32+00:00",
+        "sha256": "3b72349d385747993b44934f9c909db6437b6b147776fad722409c332763686c",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1385/text/U/D20111385Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1429.",
+        "jednostek": 1220,
+        "md": "akty/DU/2011/1385/akt.md",
+        "jsonl": "akty/DU/2011/1385/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/1371": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:43:49+00:00",
+        "do": "2026-12-05T22:43:53+00:00",
+        "sha256": "48c479bce2bfc6f29432e8e5b021cad23d2fa71de02280c2f4904cfb727e1015",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1371/text/U/D20111371Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-06-22T11:08:04",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 230, 760.",
+        "jednostek": 380,
+        "md": "akty/DU/2011/1371/akt.md",
+        "jsonl": "akty/DU/2011/1371/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/1368": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:43:34+00:00",
+        "do": "2026-12-05T22:43:39+00:00",
+        "sha256": "991fdc83879b9300387f14717feea42bec748b5aed44960ddb19c262020e5e85",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1368/text/U/D20111368Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-17T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 529.",
+        "jednostek": 1544,
+        "md": "akty/DU/2011/1368/akt.md",
+        "jsonl": "akty/DU/2011/1368/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/1367": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:42:51+00:00",
+        "do": "2026-12-05T22:42:56+00:00",
+        "sha256": "ce405c641d5737566f3a96b83a5ce3e9a0ec6ee63454e3ad98c98d5d541adb4a",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1367/text/U/D20111367Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-06-10T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 643.",
+        "jednostek": 898,
+        "md": "akty/DU/2011/1367/akt.md",
+        "jsonl": "akty/DU/2011/1367/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/1243": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:42:24+00:00",
+        "do": "2026-12-05T22:42:29+00:00",
+        "sha256": "4e23b2bbbfe8556dd9029ff51a0c16271d3f7971ac0a2bf7ab4f192e9919a783",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1243/text/U/D20111243Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-14T21:39:18",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 20.",
+        "jednostek": 151,
+        "md": "akty/DU/2011/1243/akt.md",
+        "jsonl": "akty/DU/2011/1243/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/1241": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:42:13+00:00",
+        "do": "2026-12-05T22:42:18+00:00",
+        "sha256": "ac619f02a33f8ce21dbf4886a10f932df05d6b336b0c59103e7c0ef9d10155d2",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1241/text/U/D20111241Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-14T21:39:03",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1154.",
+        "jednostek": 345,
+        "md": "akty/DU/2011/1241/akt.md",
+        "jsonl": "akty/DU/2011/1241/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/1240": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:41:56+00:00",
+        "do": "2026-12-05T22:42:01+00:00",
+        "sha256": "cdec342842616a4e9c5f164fa5d9c497e013625ec07317fa8fb3f3f4ec1eeaa6",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1240/text/U/D20111240Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-07-27T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 714.",
+        "jednostek": 272,
+        "md": "akty/DU/2011/1240/akt.md",
+        "jsonl": "akty/DU/2011/1240/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/1203": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:41:40+00:00",
+        "do": "2026-12-05T22:41:45+00:00",
+        "sha256": "8b485761521e8f845deffcb081e038a85e36b64bbdfb967da9bec0fa8e06b1b4",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1203/text/U/D20111203Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-02-10T11:54:40",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 111.",
+        "jednostek": 531,
+        "md": "akty/DU/2011/1203/akt.md",
+        "jsonl": "akty/DU/2011/1203/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/1175": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:41:21+00:00",
+        "do": "2026-12-05T22:41:26+00:00",
+        "sha256": "721be4c0b1ac353d2afffba2165a0e07f894600a3a2a908d88aeb1461397c2ff",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1175/text/U/D20111175Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-12T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 623, 875, 1074, 1206.",
+        "jednostek": 2626,
+        "md": "akty/DU/2011/1175/akt.md",
+        "jsonl": "akty/DU/2011/1175/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/1133": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:40:29+00:00",
+        "do": "2026-12-05T22:40:33+00:00",
+        "sha256": "a7b1bc36a94bc884b8a9a0caf3097773b894d8e68633424e6c5e8678387298b0",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1133/text/U/D20111133Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-14T21:38:44",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2018 r. poz. 1156.",
+        "jednostek": 81,
+        "md": "akty/DU/2011/1133/akt.md",
+        "jsonl": "akty/DU/2011/1133/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/1092": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:40:17+00:00",
+        "do": "2026-12-05T22:40:22+00:00",
+        "sha256": "5fa125bb01f048fa389f41b374aa8ba8c49a89b59cd3fb4b26a46a7d8f4fcc44",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1092/text/U/D20111092Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-02-24T13:00:06",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 158.",
+        "jednostek": 254,
+        "md": "akty/DU/2011/1092/akt.md",
+        "jsonl": "akty/DU/2011/1092/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/1060": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:40:06+00:00",
+        "do": "2026-12-05T22:40:10+00:00",
+        "sha256": "bae6e7258047cd7fcbe7709dd6b6fd6cae80b39a827587107a799c724c11a943",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1060/text/U/D20111060Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-14T21:38:19",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2013.",
+        "jednostek": 105,
+        "md": "akty/DU/2011/1060/akt.md",
+        "jsonl": "akty/DU/2011/1060/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/1039": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:39:56+00:00",
+        "do": "2026-12-05T22:40:00+00:00",
+        "sha256": "2b26a950ac8d70fe9907412c82dccc66b1faaae4a2bc1891e67998eec74e3b12",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1039/text/U/D20111039Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-05T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 15, 26, 203, 986, 1123.",
+        "jednostek": 1186,
+        "md": "akty/DU/2011/1039/akt.md",
+        "jsonl": "akty/DU/2011/1039/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/1038": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:39:28+00:00",
+        "do": "2026-12-05T22:39:32+00:00",
+        "sha256": "12b795399f3148f07bf16fc23a32061fe16f8618cc6d6908393122f2a6cad21e",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1038/text/U/D20111038Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-12-22T12:54:48",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1760.",
+        "jednostek": 609,
+        "md": "akty/DU/2011/1038/akt.md",
+        "jsonl": "akty/DU/2011/1038/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/981": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:39:12+00:00",
+        "do": "2026-12-05T22:39:19+00:00",
+        "sha256": "858ce88f0915c71687f0d1b9387d3fddfddb970f10417aedd87068b4590ebbc3",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/981/text/U/D20110981Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-16T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 69.",
+        "jednostek": 3261,
+        "md": "akty/DU/2011/981/akt.md",
+        "jsonl": "akty/DU/2011/981/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/903": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:38:04+00:00",
+        "do": "2026-12-05T22:38:09+00:00",
+        "sha256": "0cf045b9a4253b8c5e78be1393a02e90f69304268d8e0fc059e46f46e66b18d1",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/903/text/U/D20110903Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-12-13T10:13:43",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1772.",
+        "jednostek": 113,
+        "md": "akty/DU/2011/903/akt.md",
+        "jsonl": "akty/DU/2011/903/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/887": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:37:49+00:00",
+        "do": "2026-12-05T22:37:55+00:00",
+        "sha256": "5622c8ce9d64d8d7e5d7362403866f7939f6a94083a54968c200a075664d73ef",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/887/text/U/D20110887Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-27T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 980.",
+        "jednostek": 2324,
+        "md": "akty/DU/2011/887/akt.md",
+        "jsonl": "akty/DU/2011/887/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/814": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:37:00+00:00",
+        "do": "2026-12-05T22:37:03+00:00",
+        "sha256": "72f21629925d2d710fd66bc45ca501698ab8ef083ac5a3d7a4b1d20313967ba0",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/814/text/U/D20110814Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-06-29T09:22:17",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 804.",
+        "jednostek": 1155,
+        "md": "akty/DU/2011/814/akt.md",
+        "jsonl": "akty/DU/2011/814/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/789": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:36:37+00:00",
+        "do": "2026-12-05T22:36:41+00:00",
+        "sha256": "2fdcb68561d3171688cb9ff84051d80b8f1716f5a2ab9a4cb2a6fe655e426353",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/789/text/U/D20110789Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-08-26T15:01:28",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1156, z 2026 r. poz. 1097.",
+        "jednostek": 664,
+        "md": "akty/DU/2011/789/akt.md",
+        "jsonl": "akty/DU/2011/789/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/715": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:36:18+00:00",
+        "do": "2026-12-05T22:36:22+00:00",
+        "sha256": "78c75a20ba7581059affac83f5ac46eda25c06f888e23e62b70eac22d968f83e",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/715/text/U/D20110715Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-08T10:47:49",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1362, z 2026 r. poz. 1206.",
+        "jednostek": 600,
+        "md": "akty/DU/2011/715/akt.md",
+        "jsonl": "akty/DU/2011/715/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/714": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:35:58+00:00",
+        "do": "2026-12-05T22:36:02+00:00",
+        "sha256": "bc6d39b4aa7e6eee7836f06427ec81f98e6c4cab888b2a8ea4153b0fa2d86608",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/714/text/U/D20110714Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-05-20T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1186.",
+        "jednostek": 270,
+        "md": "akty/DU/2011/714/akt.md",
+        "jsonl": "akty/DU/2011/714/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/696": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:35:43+00:00",
+        "do": "2026-12-05T22:35:49+00:00",
+        "sha256": "bd6a7dffd4f2bf3cfc16a423636fa678b2244bf9a140800872e4c44d1d35e59c",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/696/text/U/D20110696Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-07-02T09:57:29",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 253, 791.",
+        "jednostek": 1407,
+        "md": "akty/DU/2011/696/akt.md",
+        "jsonl": "akty/DU/2011/696/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/657": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:35:08+00:00",
+        "do": "2026-12-05T22:35:14+00:00",
+        "sha256": "be6d14273002891a62be9399c2240cee6ce9f7b453d5105107598d9952fae067",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/657/text/U/D20110657Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1304.",
+        "jednostek": 1169,
+        "md": "akty/DU/2011/657/akt.md",
+        "jsonl": "akty/DU/2011/657/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/654": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:34:39+00:00",
+        "do": "2026-12-05T22:34:43+00:00",
+        "sha256": "9234a8bb08a08d6bfeb755c9bf1768cdeebe97727b179fbffc2385feb7a75fd1",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/654/text/U/D20110654Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 156, 972.",
+        "jednostek": 1497,
+        "md": "akty/DU/2011/654/akt.md",
+        "jsonl": "akty/DU/2011/654/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/529": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:34:07+00:00",
+        "do": "2026-12-05T22:34:10+00:00",
+        "sha256": "5118ab4cfb44d310650716a9ff4b5336c4b8cffcf92a9bff98f0bb61aa4b74e9",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/529/text/U/D20110529Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-14T21:38:42",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 536.",
+        "jednostek": 350,
+        "md": "akty/DU/2011/529/akt.md",
+        "jsonl": "akty/DU/2011/529/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/451": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:33:53+00:00",
+        "do": "2026-12-05T22:33:58+00:00",
+        "sha256": "f16f409b20042eb45cb87e5b2f2b9b1ac40702e6e331b62616c2fd5e7dc88c35",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/451/text/U/D20110451Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-09T09:58:23",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1223, z 2026 r. poz. 1003.",
+        "jednostek": 311,
+        "md": "akty/DU/2011/451/akt.md",
+        "jsonl": "akty/DU/2011/451/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/432": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:33:39+00:00",
+        "do": "2026-12-05T22:33:42+00:00",
+        "sha256": "a57ad33a97f699ba77ad91147cfa06a263751267cbddf4728b2aa8c3d0193c87",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/432/text/U/D20110432Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-14T21:39:17",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 503.",
+        "jednostek": 204,
+        "md": "akty/DU/2011/432/akt.md",
+        "jsonl": "akty/DU/2011/432/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/408": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:33:24+00:00",
+        "do": "2026-12-05T22:33:29+00:00",
+        "sha256": "ec468812db7f7c308cbcc47188b9dfc158f603dbc2f05a880af431bac051e4f9",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/408/text/U/D20110408Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-04-08T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1374.",
+        "jednostek": 229,
+        "md": "akty/DU/2011/408/akt.md",
+        "jsonl": "akty/DU/2011/408/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/322": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:33:10+00:00",
+        "do": "2026-12-05T22:33:15+00:00",
+        "sha256": "d2aab030d9938bce5251fe5398b03d798e79fb139961648504329f5f8fcd1e7c",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/322/text/U/D20110322Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-26T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1816.",
+        "jednostek": 337,
+        "md": "akty/DU/2011/322/akt.md",
+        "jsonl": "akty/DU/2011/322/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/235": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:32:56+00:00",
+        "do": "2026-12-05T22:33:00+00:00",
+        "sha256": "7ec4a4a2cfcf09eb4465f54b59370cd9e0bce46ae02eaddaa1e3b36ae95c96be",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/235/text/U/D20110235Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-09-16T09:34:55",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 798, z 2026 r. poz. 1123.",
+        "jednostek": 1325,
+        "md": "akty/DU/2011/235/akt.md",
+        "jsonl": "akty/DU/2011/235/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/173": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:32:26+00:00",
+        "do": "2026-12-05T22:32:30+00:00",
+        "sha256": "18117e80d1685cb96b4b07e7262a92630b189375835867131178837f74d6dc06",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/173/text/U/D20110173Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-10-30T10:10:07",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1443.",
+        "jednostek": 55,
+        "md": "akty/DU/2011/173/akt.md",
+        "jsonl": "akty/DU/2011/173/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/168": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:32:13+00:00",
+        "do": "2026-12-05T22:32:20+00:00",
+        "sha256": "9a1fb8950f38d391ac12c547488501ba9df44368cf30314754da09bbcd6394a4",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/168/text/U/D20110168Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-14T21:39:10",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 2045.",
+        "jednostek": 485,
+        "md": "akty/DU/2011/168/akt.md",
+        "jsonl": "akty/DU/2011/168/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/151": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:31:57+00:00",
+        "do": "2026-12-05T22:32:02+00:00",
+        "sha256": "0fcda2e5b294755b502d537b143f11fdf8f475e8a2223cf822db3462fba53f40",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/151/text/U/D20110151Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-20T14:52:14",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1226, 1676, 1872, z 2026 r. poz. 180, 187, 982, 1466.",
+        "jednostek": 2387,
+        "md": "akty/DU/2011/151/akt.md",
+        "jsonl": "akty/DU/2011/151/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/112": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:31:17+00:00",
+        "do": "2026-12-05T22:31:22+00:00",
+        "sha256": "1d11fa82ff6c3301911d77bb179acfb32473f5391d64f499084ff6d4ac0a396d",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/112/text/U/D20110112Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-26T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1261.",
+        "jednostek": 3263,
+        "md": "akty/DU/2011/112/akt.md",
+        "jsonl": "akty/DU/2011/112/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2011/13": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:30:22+00:00",
+        "do": "2026-12-05T22:30:26+00:00",
+        "sha256": "948ba936b43046d9c4a94693b34a3c0561a40a3b068799a3f9056d71bcd752e1",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/13/text/U/D20110013Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-16T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1231.",
+        "jednostek": 601,
+        "md": "akty/DU/2011/13/akt.md",
+        "jsonl": "akty/DU/2011/13/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/1700": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:30:01+00:00",
+        "do": "2026-12-05T22:30:06+00:00",
+        "sha256": "e53dfaf142ec9540976ffc03b24d7d7ab1019ab85cc6d08d91c859141eac0738",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/1700/text/U/D20101700Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-09-14T09:09:31",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1196.",
+        "jednostek": 122,
+        "md": "akty/DU/2010/1700/akt.md",
+        "jsonl": "akty/DU/2010/1700/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/1591": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:29:48+00:00",
+        "do": "2026-12-05T22:29:53+00:00",
+        "sha256": "e731a597af4cffe6388991bca3ef958d491dffc4a699dd78c1a8baedf54a63c9",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/1591/text/U/D20101591Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-06-18T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": null,
+        "jednostek": 126,
+        "md": "akty/DU/2010/1591/akt.md",
+        "jsonl": "akty/DU/2010/1591/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/1427": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:29:34+00:00",
+        "do": "2026-12-05T22:29:39+00:00",
+        "sha256": "e2343c188ebf997f0ed4277a75d0c445ef3e879b80cadc5caf65186acd5e17ec",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/1427/text/U/D20101427Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-22T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 384, 1206.",
+        "jednostek": 835,
+        "md": "akty/DU/2010/1427/akt.md",
+        "jsonl": "akty/DU/2010/1427/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/1395": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:29:12+00:00",
+        "do": "2026-12-05T22:29:17+00:00",
+        "sha256": "46265a80825a29a89c56b4866291b143497bb27738fad44a7d1e802c6ad1c793",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/1395/text/U/D20101395Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-10-08T09:19:30",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1379.",
+        "jednostek": 114,
+        "md": "akty/DU/2010/1395/akt.md",
+        "jsonl": "akty/DU/2010/1395/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/1131": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:28:15+00:00",
+        "do": "2026-12-05T22:28:19+00:00",
+        "sha256": "4d2f5bce7f12fbee8280c44995d983e1564c85b1d92e79259f05f8cbb9c632f7",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/1131/text/U/D20101131Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-08T10:50:12",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1753, z 2026 r. poz. 1206.",
+        "jednostek": 709,
+        "md": "akty/DU/2010/1131/akt.md",
+        "jsonl": "akty/DU/2010/1131/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/992": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:27:58+00:00",
+        "do": "2026-12-05T22:28:02+00:00",
+        "sha256": "eeee417bfa2af680c29a11deacd9a12b38c48b38d07e8c9708f966cb38fa86fe",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/992/text/U/D20100992Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-07-10T10:59:18",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 238.",
+        "jednostek": 135,
+        "md": "akty/DU/2010/992/akt.md",
+        "jsonl": "akty/DU/2010/992/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/963": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:27:48+00:00",
+        "do": "2026-12-05T22:27:52+00:00",
+        "sha256": "695523030ab3a0212f4ae8d74d99809be024e4e1d5f2bc5c2162393e96816a98",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/963/text/U/D20100963Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-05-05T11:51:39",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 104, 436.",
+        "jednostek": 268,
+        "md": "akty/DU/2010/963/akt.md",
+        "jsonl": "akty/DU/2010/963/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/857": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:27:35+00:00",
+        "do": "2026-12-05T22:27:39+00:00",
+        "sha256": "c920bfc40be27b649f7aaa0d8cbb05b259e8e4031a908e383018b44deeaaff86",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/857/text/U/D20100857Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-05-12T12:36:23",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 95, 615.",
+        "jednostek": 577,
+        "md": "akty/DU/2010/857/akt.md",
+        "jsonl": "akty/DU/2010/857/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/835": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:27:19+00:00",
+        "do": "2026-12-05T22:27:23+00:00",
+        "sha256": "058400f118e488e2c681a2839ab9f007ee54575c6d6b92fd526adf592fcb329d",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/835/text/U/D20100835Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-23T09:39:55",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: Dz. U. z 2010 r. Nr 123, poz. 835, Nr 148, poz. 993, z 2025 r. poz. 680.",
+        "jednostek": 208,
+        "md": "akty/DU/2010/835/akt.md",
+        "jsonl": "akty/DU/2010/835/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/675": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:27:05+00:00",
+        "do": "2026-12-05T22:27:09+00:00",
+        "sha256": "325191cb7d75e8ede1fbeab0be991d48ba60be4914fb09bea2360cb207bea22b",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/675/text/U/D20100675Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-05T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 562, 815.",
+        "jednostek": 859,
+        "md": "akty/DU/2010/675/akt.md",
+        "jsonl": "akty/DU/2010/675/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/619": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:26:41+00:00",
+        "do": "2026-12-05T22:26:46+00:00",
+        "sha256": "05eeedc12acc29c49088e6b811ef349c86b2d7fdb550520c60ef86a1c5c97855",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/619/text/U/D20100619Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-05-29T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 168.",
+        "jednostek": 847,
+        "md": "akty/DU/2010/619/akt.md",
+        "jsonl": "akty/DU/2010/619/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/618": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:26:20+00:00",
+        "do": "2026-12-05T22:26:25+00:00",
+        "sha256": "a4a3524626bf231a137f027b6db8764238833751a398f59aafcbe9fcb0d03e53",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/618/text/U/D20100618Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-06-15T11:51:15",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 741.",
+        "jednostek": 602,
+        "md": "akty/DU/2010/618/akt.md",
+        "jsonl": "akty/DU/2010/618/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/617": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:26:02+00:00",
+        "do": "2026-12-05T22:26:07+00:00",
+        "sha256": "20da320c00af10c252eea79d9260143882ee7bce08f4fbff2c5747603f5db5f0",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/617/text/U/D20100617Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-02-05T11:14:32",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 101.",
+        "jednostek": 372,
+        "md": "akty/DU/2010/617/akt.md",
+        "jsonl": "akty/DU/2010/617/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/616": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:25:46+00:00",
+        "do": "2026-12-05T22:25:51+00:00",
+        "sha256": "a1551358f1abf5e902e588e75d08f71e48ea55001791d1c87aba22989ac0bc65",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/616/text/U/D20100616Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-02-27T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1170.",
+        "jednostek": 439,
+        "md": "akty/DU/2010/616/akt.md",
+        "jsonl": "akty/DU/2010/616/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/530": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:25:29+00:00",
+        "do": "2026-12-05T22:25:32+00:00",
+        "sha256": "286229d0fd2c23b7d28bc02728ddca128b788c7b6a958b15ebe396b6eb98161b",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/530/text/U/D20100530Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-03-05T14:46:19",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 85, z 2026 r. poz. 176.",
+        "jednostek": 530,
+        "md": "akty/DU/2010/530/akt.md",
+        "jsonl": "akty/DU/2010/530/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/523": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:25:07+00:00",
+        "do": "2026-12-05T22:25:14+00:00",
+        "sha256": "17a111087e24355ad369089e4150178925f0718e091751a7b9d01d01bd9a8825",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/523/text/U/D20100523Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-24T09:41:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1504.",
+        "jednostek": 3228,
+        "md": "akty/DU/2010/523/akt.md",
+        "jsonl": "akty/DU/2010/523/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/489": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:24:20+00:00",
+        "do": "2026-12-05T22:24:23+00:00",
+        "sha256": "39356519dba0f308e02da24e2c4f8a2641af0cc4d9f5fb793cbf2729c0d5474e",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/489/text/U/D20100489Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-03-06T10:44:16",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 242.",
+        "jednostek": 190,
+        "md": "akty/DU/2010/489/akt.md",
+        "jsonl": "akty/DU/2010/489/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/404": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:24:08+00:00",
+        "do": "2026-12-05T22:24:12+00:00",
+        "sha256": "6ac7b8f01e30ded9e499a8230cad3ca126ffd422018bdbdb360c7def1a6f9c6b",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/404/text/U/D20100404Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-07-07T13:40:11",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 470, z 2026 r. poz. 815.",
+        "jednostek": 92,
+        "md": "akty/DU/2010/404/akt.md",
+        "jsonl": "akty/DU/2010/404/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/226": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:23:58+00:00",
+        "do": "2026-12-05T22:24:02+00:00",
+        "sha256": "31b105ddc9ddee5224ef7365a369c702007cffc8180c02bdce961bc68c410316",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/226/text/U/D20100226Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 505, z 2026 r. poz. 176.",
+        "jednostek": 251,
+        "md": "akty/DU/2010/226/akt.md",
+        "jsonl": "akty/DU/2010/226/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/44": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:23:45+00:00",
+        "do": "2026-12-05T22:23:49+00:00",
+        "sha256": "9586cbcf5293a1722621e63a401597c3696183fb7991476ff98d626cfe4815cc",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/44/text/U/D20100044Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-10-08T09:46:13",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1212, z 2024 r. poz. 1237.",
+        "jednostek": 241,
+        "md": "akty/DU/2010/44/akt.md",
+        "jsonl": "akty/DU/2010/44/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/1708": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:23:29+00:00",
+        "do": "2026-12-05T22:23:34+00:00",
+        "sha256": "21178d22fb7274858c43fbf4c8d7fe67ca1ff63704f4f6698f11f9e81e398934",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/1708/text/U/D20091708Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:54:42",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 1342, z 2023 r. poz. 1234.",
+        "jednostek": 815,
+        "md": "akty/DU/2009/1708/akt.md",
+        "jsonl": "akty/DU/2009/1708/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/1540": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:23:09+00:00",
+        "do": "2026-12-05T22:23:14+00:00",
+        "sha256": "bded69500186f20c47ac3f77f0879c15cbf15a53c6026983cda7e05539986073",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/1540/text/U/D20091540Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-08T16:21:24",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 595, z 2026 r. poz. 176, 1040, 1206.",
+        "jednostek": 1170,
+        "md": "akty/DU/2009/1540/akt.md",
+        "jsonl": "akty/DU/2009/1540/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/1277": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:22:40+00:00",
+        "do": "2026-12-05T22:22:44+00:00",
+        "sha256": "68542898e30c24fe82ebdc22ec2d9e54d0bfaed20d830a023ab5fcd32104f74a",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/1277/text/U/D20091277Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-12-23T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 562.",
+        "jednostek": 78,
+        "md": "akty/DU/2009/1277/akt.md",
+        "jsonl": "akty/DU/2009/1277/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/1240": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:22:28+00:00",
+        "do": "2026-12-05T22:22:34+00:00",
+        "sha256": "3beebf864211b617cd788126b11f93c86800fb562e5aa25bcfc2157146f7f9b9",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/1240/text/U/D20091240Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1447.",
+        "jednostek": 3096,
+        "md": "akty/DU/2009/1240/akt.md",
+        "jsonl": "akty/DU/2009/1240/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/1070": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:21:30+00:00",
+        "do": "2026-12-05T22:21:35+00:00",
+        "sha256": "1c3e6ae86576ef2dfc00069147b62b7f668d92da9fd2c5e6e96f1078edec157f",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/1070/text/U/D20091070Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-09-11T08:50:09",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 526, 1157.",
+        "jednostek": 957,
+        "md": "akty/DU/2009/1070/akt.md",
+        "jsonl": "akty/DU/2009/1070/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/1052": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:21:03+00:00",
+        "do": "2026-12-05T22:21:08+00:00",
+        "sha256": "8ab7b29ec0d60096aa961206f209bd70d0ca92a5cf5785cb6262ca1a42ce4a31",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/1052/text/U/D20091052Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-11-26T11:13:17",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1578.",
+        "jednostek": 44,
+        "md": "akty/DU/2009/1052/akt.md",
+        "jsonl": "akty/DU/2009/1052/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/964": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:20:51+00:00",
+        "do": "2026-12-05T22:20:56+00:00",
+        "sha256": "58a2ca58a10471ef445158f1aae7302702b17baa8039c32de0b90007ee289af7",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/964/text/U/D20090964Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-08T16:03:20",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1580, z 2026 r. poz. 1206.",
+        "jednostek": 116,
+        "md": "akty/DU/2009/964/akt.md",
+        "jsonl": "akty/DU/2009/964/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/800": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:20:41+00:00",
+        "do": "2026-12-05T22:20:45+00:00",
+        "sha256": "5247736811877bd88153a29622a94f77870eb977eedbd4115d0ab16203d6fffc",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/800/text/U/D20090800Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-02-05T10:27:53",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 86.",
+        "jednostek": 97,
+        "md": "akty/DU/2009/800/akt.md",
+        "jsonl": "akty/DU/2009/800/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/799": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:20:31+00:00",
+        "do": "2026-12-05T22:20:35+00:00",
+        "sha256": "078ee3439bbcf28616edc230e106ff1264797cb62fa7233028dcdbb10840cf1d",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/799/text/U/D20090799Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-04-07T09:17:39",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 683.",
+        "jednostek": 380,
+        "md": "akty/DU/2009/799/akt.md",
+        "jsonl": "akty/DU/2009/799/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/741": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:20:16+00:00",
+        "do": "2026-12-05T22:20:20+00:00",
+        "sha256": "26b54f033731cfe78a105d09df3e398fee3ea45f6d29098635978ef57b6c4132",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/741/text/U/D20090741Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:54:58",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2020 r. poz. 678.",
+        "jednostek": 40,
+        "md": "akty/DU/2009/741/akt.md",
+        "jsonl": "akty/DU/2009/741/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/740": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:20:06+00:00",
+        "do": "2026-12-05T22:20:11+00:00",
+        "sha256": "03c7f7e7ceb97cf21efe70c7a6b94cc600b8a7797f2e3f213fcb082e587a5048",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/740/text/U/D20090740Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-05T09:19:40",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1436.",
+        "jednostek": 203,
+        "md": "akty/DU/2009/740/akt.md",
+        "jsonl": "akty/DU/2009/740/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/700": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:19:52+00:00",
+        "do": "2026-12-05T22:19:56+00:00",
+        "sha256": "034dfc44481d54eba571bbcfdc6085a6e71e41ea7d014563a613dbee66d16042",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/700/text/U/D20090700Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-09-10T13:49:51",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1222.",
+        "jednostek": 552,
+        "md": "akty/DU/2009/700/akt.md",
+        "jsonl": "akty/DU/2009/700/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/666": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:19:30+00:00",
+        "do": "2026-12-05T22:19:35+00:00",
+        "sha256": "2226ee49e7d524612223f0dddf1f10b1ce130d39a6833735c2dd53a18db0979b",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/666/text/U/D20090666Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 809.",
+        "jednostek": 542,
+        "md": "akty/DU/2009/666/akt.md",
+        "jsonl": "akty/DU/2009/666/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/619": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:19:09+00:00",
+        "do": "2026-12-05T22:19:15+00:00",
+        "sha256": "91c7bfd66ae24b23fe901858a7f435ae7a6cc15acd6d37545d892448b37099b9",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/619/text/U/D20090619Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:54:13",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 664.",
+        "jednostek": 246,
+        "md": "akty/DU/2009/619/akt.md",
+        "jsonl": "akty/DU/2009/619/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/504": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:18:57+00:00",
+        "do": "2026-12-05T22:19:01+00:00",
+        "sha256": "96a8a143447405d24f745591911aa170b33cb562efad887c38a4fd4cdd226d7c",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/504/text/U/D20090504Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-07-23T14:45:24",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 616, z 2026 r. poz. 875.",
+        "jednostek": 580,
+        "md": "akty/DU/2009/504/akt.md",
+        "jsonl": "akty/DU/2009/504/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/419": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:18:41+00:00",
+        "do": "2026-12-05T22:18:44+00:00",
+        "sha256": "4be73ad5abe9d4e9285a281db0f2678684df0da7ae27d80080cc8a923de611c1",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/419/text/U/D20090419Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-03-10T09:19:56",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 254.",
+        "jednostek": 164,
+        "md": "akty/DU/2009/419/akt.md",
+        "jsonl": "akty/DU/2009/419/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/417": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:18:28+00:00",
+        "do": "2026-12-05T22:18:33+00:00",
+        "sha256": "338b0aea63d5685d589b21439afb79779043e4b6c5c18880d3d7f04c6e77cdf3",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/417/text/U/D20090417Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-27T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 581, z 2026 r. poz. 26, 791.",
+        "jednostek": 713,
+        "md": "akty/DU/2009/417/akt.md",
+        "jsonl": "akty/DU/2009/417/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/340": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:18:08+00:00",
+        "do": "2026-12-05T22:18:12+00:00",
+        "sha256": "4e59cc078c45ea765fd7246509f8f1a687050a9fc99c99c2d2a9dd80c80ccac6",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/340/text/U/D20090340Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-10-09T10:17:41",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1464.",
+        "jednostek": 178,
+        "md": "akty/DU/2009/340/akt.md",
+        "jsonl": "akty/DU/2009/340/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/308": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:17:53+00:00",
+        "do": "2026-12-05T22:17:59+00:00",
+        "sha256": "7f790648b44bea0f6020a2b03b3208e71e7b3209847d7c41d9ce858ea4236438",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/308/text/U/D20090308Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:53:37",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 776.",
+        "jednostek": 121,
+        "md": "akty/DU/2009/308/akt.md",
+        "jsonl": "akty/DU/2009/308/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/206": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:17:39+00:00",
+        "do": "2026-12-05T22:17:45+00:00",
+        "sha256": "1c3d12dcd2290fecc2e95f4fe803ef9b1a38b20ff3a0fecf469ee5ca201038dd",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/206/text/U/D20090206Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-04-10T09:56:22",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 428.",
+        "jednostek": 203,
+        "md": "akty/DU/2009/206/akt.md",
+        "jsonl": "akty/DU/2009/206/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/157": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:17:27+00:00",
+        "do": "2026-12-05T22:17:31+00:00",
+        "sha256": "4da5172331bc775c9a86423351d7d51f217c4b954649cec0d451b648d3845d3c",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/157/text/U/D20090157Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-04-09T12:28:42",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 217, 2695, z 2026 r. poz. 370, 444.",
+        "jednostek": 695,
+        "md": "akty/DU/2009/157/akt.md",
+        "jsonl": "akty/DU/2009/157/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/100": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:17:03+00:00",
+        "do": "2026-12-05T22:17:09+00:00",
+        "sha256": "c85ba71256fa77586aae4ccf02a1826ca18f161326bd637aa771710b81f8365d",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/100/text/U/D20090100Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-04-07T09:13:59",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1637, z 2026 r. poz. 426.",
+        "jednostek": 184,
+        "md": "akty/DU/2009/100/akt.md",
+        "jsonl": "akty/DU/2009/100/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2009/11": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:16:46+00:00",
+        "do": "2026-12-05T22:16:53+00:00",
+        "sha256": "0f93b0d6867a7195f6dff769c24f0bdafb0ae6a34931dca90065f88e2ea4f762",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/11/text/U/D20090011Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-02T11:16:04",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 412, 414, 846, 1206, 1398, 1540.",
+        "jednostek": 4003,
+        "md": "akty/DU/2009/11/akt.md",
+        "jsonl": "akty/DU/2009/11/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2008/1656": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:15:15+00:00",
+        "do": "2026-12-05T22:15:20+00:00",
+        "sha256": "ab5abbc91fd2c9295efb50b71058296a0a9cfd0149a493034935750ed7e42164",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/1656/text/U/D20081656Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-01-21T13:44:33",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1696.",
+        "jednostek": 286,
+        "md": "akty/DU/2008/1656/akt.md",
+        "jsonl": "akty/DU/2008/1656/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2008/1570": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:15:00+00:00",
+        "do": "2026-12-05T22:15:05+00:00",
+        "sha256": "f07ffb82a77b6dc87f5bafa2647090c004324482d3aefeaf664c2061718bc7bf",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/1570/text/U/D20081570Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-02T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1675, z 2026 r. poz. 26, 791.",
+        "jednostek": 1075,
+        "md": "akty/DU/2008/1570/akt.md",
+        "jsonl": "akty/DU/2008/1570/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2008/1569": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:14:30+00:00",
+        "do": "2026-12-05T22:14:36+00:00",
+        "sha256": "07aa790f5e6c495b2b8020afa45589d11be35c13d9d95d4910599f558ffd6962",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/1569/text/U/D20081569Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-24T11:54:31",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1776.",
+        "jednostek": 631,
+        "md": "akty/DU/2008/1569/akt.md",
+        "jsonl": "akty/DU/2008/1569/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2008/1507": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:14:09+00:00",
+        "do": "2026-12-05T22:14:13+00:00",
+        "sha256": "a860998bf6c8e92d2d7aa5bb58c7e167c8c56d5e5fc4becdaff3da1573aa2178",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/1507/text/U/D20081507Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T10:04:47",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz.U. z 2018 r. poz. 926",
+        "jednostek": 115,
+        "md": "akty/DU/2008/1507/akt.md",
+        "jsonl": "akty/DU/2008/1507/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2008/1505": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:13:57+00:00",
+        "do": "2026-12-05T22:14:02+00:00",
+        "sha256": "97e3dbaa80146e481843f3da0a12f742de64359e021fda8efa6432747c7f61a8",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/1505/text/U/D20081505Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-05-12T15:01:13",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 590.",
+        "jednostek": 964,
+        "md": "akty/DU/2008/1505/akt.md",
+        "jsonl": "akty/DU/2008/1505/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2008/1459": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:13:35+00:00",
+        "do": "2026-12-05T22:13:39+00:00",
+        "sha256": "67a3e2de9b732d0c1e4ccca40ad9a2be7c46cb641ceed27758a7356f8df18d7c",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/1459/text/U/D20081459Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 920.",
+        "jednostek": 795,
+        "md": "akty/DU/2008/1459/akt.md",
+        "jsonl": "akty/DU/2008/1459/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2008/1458": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:13:12+00:00",
+        "do": "2026-12-05T22:13:16+00:00",
+        "sha256": "983708f361311da2b601266ff4d8fab3e05cec43d15758a71b6cec2d6c3263c9",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/1458/text/U/D20081458Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-03-02T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1135.",
+        "jednostek": 303,
+        "md": "akty/DU/2008/1458/akt.md",
+        "jsonl": "akty/DU/2008/1458/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2008/1414": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:12:59+00:00",
+        "do": "2026-12-05T22:13:03+00:00",
+        "sha256": "d7a24cb26c86f381b4f79bb3e04c74cd3c806fd59c997305f124f5760a65f5c7",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/1414/text/U/D20081414Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T10:05:22",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 1988.",
+        "jednostek": 71,
+        "md": "akty/DU/2008/1414/akt.md",
+        "jsonl": "akty/DU/2008/1414/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2008/1390": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:12:49+00:00",
+        "do": "2026-12-05T22:12:53+00:00",
+        "sha256": "9f4985e4d75ddee668c19c51864d5ad72e2d00c906c082a6f89403ebaec53e0f",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/1390/text/U/D20081390Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T10:05:04",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j Dz. U. z 2021 r. poz. 1219.",
+        "jednostek": 102,
+        "md": "akty/DU/2008/1390/akt.md",
+        "jsonl": "akty/DU/2008/1390/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2008/1227": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:12:39+00:00",
+        "do": "2026-12-05T22:12:44+00:00",
+        "sha256": "0d228d3b7476fc7e5c2547d11939b8edf00a4cb39bb989d3593350dd1cae4dc5",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/1227/text/U/D20081227Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 670, 875, 1097, 1157.",
+        "jednostek": 1836,
+        "md": "akty/DU/2008/1227/akt.md",
+        "jsonl": "akty/DU/2008/1227/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2008/1110": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:11:58+00:00",
+        "do": "2026-12-05T22:12:02+00:00",
+        "sha256": "0bbcddfc71f86e01a771245d28f18e56fb0d50580dc4f14c60c674d9c47482a7",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/1110/text/U/D20081110Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T10:05:06",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2019 r. poz. 882.",
+        "jednostek": 27,
+        "md": "akty/DU/2008/1110/akt.md",
+        "jsonl": "akty/DU/2008/1110/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2008/1109": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:11:48+00:00",
+        "do": "2026-12-05T22:11:52+00:00",
+        "sha256": "a55b82160c403273e111fec1319401f0b5e12d2eff6425e708faaeb26810477d",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/1109/text/U/D20081109Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T10:05:05",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 2064.",
+        "jednostek": 117,
+        "md": "akty/DU/2008/1109/akt.md",
+        "jsonl": "akty/DU/2008/1109/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2008/1055": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:11:38+00:00",
+        "do": "2026-12-05T22:11:42+00:00",
+        "sha256": "010c42ddceb08b7ad6ad26e9125354c0493d01af7f1529e31c0b7abf682f2aea",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/1055/text/U/D20081055Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-07-07T13:45:23",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 597, z 2026 r. poz. 815.",
+        "jednostek": 665,
+        "md": "akty/DU/2008/1055/akt.md",
+        "jsonl": "akty/DU/2008/1055/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2008/865": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:11:21+00:00",
+        "do": "2026-12-05T22:11:25+00:00",
+        "sha256": "06a2ac56243c6997c36480a24688f3d3c3267b0e5c71bdd22c471d3feb1ac1f6",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/865/text/U/D20080865Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T10:04:30",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2336.",
+        "jednostek": 520,
+        "md": "akty/DU/2008/865/akt.md",
+        "jsonl": "akty/DU/2008/865/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2008/730": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:11:02+00:00",
+        "do": "2026-12-05T22:11:06+00:00",
+        "sha256": "1b90eecc8446d529d928ae5b8213353a50921e27ece1b75b75e6992767c34f97",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/730/text/U/D20080730Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-14T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2474.",
+        "jednostek": 286,
+        "md": "akty/DU/2008/730/akt.md",
+        "jsonl": "akty/DU/2008/730/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2008/634": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:10:49+00:00",
+        "do": "2026-12-05T22:10:53+00:00",
+        "sha256": "9469ea922388bd2ee37d7193ac4021cada522e71fe355d64f034e59fa4f19cb9",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/634/text/U/D20080634Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 942.",
+        "jednostek": 527,
+        "md": "akty/DU/2008/634/akt.md",
+        "jsonl": "akty/DU/2008/634/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/1379": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:10:33+00:00",
+        "do": "2026-12-05T22:10:37+00:00",
+        "sha256": "85a4b0cfbe52b1edba56d57174e3f6ffd76529cdfdc23f5dbdd4ecd937abe3c9",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/1379/text/U/D20071379Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-04-27T10:10:18",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 520.",
+        "jednostek": 485,
+        "md": "akty/DU/2007/1379/akt.md",
+        "jsonl": "akty/DU/2007/1379/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/1378": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:10:11+00:00",
+        "do": "2026-12-05T22:10:17+00:00",
+        "sha256": "9be1e6c9d59d2efcb5434149054684b724a9d3d294a458ad9ed67f5689bba551",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/1378/text/U/D20071378Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-02-03T09:59:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 79.",
+        "jednostek": 475,
+        "md": "akty/DU/2007/1378/akt.md",
+        "jsonl": "akty/DU/2007/1378/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/1367": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:09:53+00:00",
+        "do": "2026-12-05T22:09:57+00:00",
+        "sha256": "872f6eca93c32c156f80296238138f6bdbb4616d0fb65b4b6eacea3bc47b8117",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/1367/text/U/D20071367Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:50:40",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 116.",
+        "jednostek": 50,
+        "md": "akty/DU/2007/1367/akt.md",
+        "jsonl": "akty/DU/2007/1367/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/1365": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:09:43+00:00",
+        "do": "2026-12-05T22:09:46+00:00",
+        "sha256": "bb0e782669aa3ff21e5d22bcc9175d8359090fe35816c5bb430f1a2a14d98c3a",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/1365/text/U/D20071365Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:50:41",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2012 r. poz. 1460.",
+        "jednostek": 49,
+        "md": "akty/DU/2007/1365/akt.md",
+        "jsonl": "akty/DU/2007/1365/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/1280": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:09:32+00:00",
+        "do": "2026-12-05T22:09:37+00:00",
+        "sha256": "806c38d544f224bfaf5dd4e17a20ebde02575e624753b98a2bc0bbce52cf7f7c",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/1280/text/U/D20071280Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-01-30T14:13:36",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 76.",
+        "jednostek": 224,
+        "md": "akty/DU/2007/1280/akt.md",
+        "jsonl": "akty/DU/2007/1280/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/1219": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:09:21+00:00",
+        "do": "2026-12-05T22:09:24+00:00",
+        "sha256": "234b9b16d85b99bcc80f3e631edf88ce8aa190c19135f9bf78049088b4beebe5",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/1219/text/U/D20071219Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-02-27T14:57:38",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 2008, z 2026 r. poz. 160.",
+        "jednostek": 266,
+        "md": "akty/DU/2007/1219/akt.md",
+        "jsonl": "akty/DU/2007/1219/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/1206": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:09:08+00:00",
+        "do": "2026-12-05T22:09:12+00:00",
+        "sha256": "23998b7864bb6258bd0c47448aac599575187115b316297a80e68b8f321d643f",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/1206/text/U/D20071206Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-29T14:37:10",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 845, z 2026 r. 1353.",
+        "jednostek": 178,
+        "md": "akty/DU/2007/1206/akt.md",
+        "jsonl": "akty/DU/2007/1206/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/1170": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:08:53+00:00",
+        "do": "2026-12-05T22:08:58+00:00",
+        "sha256": "4298dc7ad3e3f01d6967873edae757f4aadec48b026b2856131d3808bc49ec61",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/1170/text/U/D20071170Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-08-20T09:05:10",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1061.",
+        "jednostek": 407,
+        "md": "akty/DU/2007/1170/akt.md",
+        "jsonl": "akty/DU/2007/1170/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/1033": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:08:33+00:00",
+        "do": "2026-12-05T22:08:38+00:00",
+        "sha256": "a379c8e5ca24e8490ca62b60237f3bd9365ff3cd4864d58a08a44c0ad53ece9e",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/1033/text/U/D20071033Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-03-30T16:11:19",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 105, z 2025 r. poz. 1795.",
+        "jednostek": 536,
+        "md": "akty/DU/2007/1033/akt.md",
+        "jsonl": "akty/DU/2007/1033/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/1031": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:08:16+00:00",
+        "do": "2026-12-05T22:08:21+00:00",
+        "sha256": "7b649a23cc2e3665f3c2af0502475e6ddb2c12da9bd73de7ef32817d8f6adc38",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/1031/text/U/D20071031Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-01-20T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1376.",
+        "jednostek": 61,
+        "md": "akty/DU/2007/1031/akt.md",
+        "jsonl": "akty/DU/2007/1031/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/905": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:08:05+00:00",
+        "do": "2026-12-05T22:08:11+00:00",
+        "sha256": "f58ac523143785b2cb19f568400cffec873b54564be85bdc087fdff0d1cf9ce5",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/905/text/U/D20070905Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-03-05T13:50:22",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 311, z 2026 r. poz. 176.",
+        "jednostek": 428,
+        "md": "akty/DU/2007/905/akt.md",
+        "jsonl": "akty/DU/2007/905/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/859": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:07:41+00:00",
+        "do": "2026-12-05T22:07:45+00:00",
+        "sha256": "33fe074a0216a7dfd018b14bf0b842ad6cedf4ceb942fa42d1c1edf17eb42895",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/859/text/U/D20070859Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-05-29T13:50:28",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 746.",
+        "jednostek": 218,
+        "md": "akty/DU/2007/859/akt.md",
+        "jsonl": "akty/DU/2007/859/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/850": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:07:29+00:00",
+        "do": "2026-12-05T22:07:33+00:00",
+        "sha256": "92ca44a725f7e5e0fb130a081fb5abf172bd2bcc2aaa356bc4b722e471655c01",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/850/text/U/D20070850Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-08-10T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1007.",
+        "jednostek": 195,
+        "md": "akty/DU/2007/850/akt.md",
+        "jsonl": "akty/DU/2007/850/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/590": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:07:14+00:00",
+        "do": "2026-12-05T22:07:19+00:00",
+        "sha256": "5ddfa38fef66c1d78ad4b7a175597a533cc66794ea2037068678a0a191a40200",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/590/text/U/D20070590Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-08T16:04:12",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 574, 815, 1206.",
+        "jednostek": 1421,
+        "md": "akty/DU/2007/590/akt.md",
+        "jsonl": "akty/DU/2007/590/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/589": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:06:44+00:00",
+        "do": "2026-12-05T22:06:49+00:00",
+        "sha256": "13cd59b679dd884ee02b995968f2d737561ea15b9a07b03b1ee81c8eb82316d9",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/589/text/U/D20070589Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-09-24T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1712, z 2025 r. poz. 321, 368, 620, 769, z 2026 r. poz. 160, 473.",
+        "jednostek": 815,
+        "md": "akty/DU/2007/589/akt.md",
+        "jsonl": "akty/DU/2007/589/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/556": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:06:22+00:00",
+        "do": "2026-12-05T22:06:26+00:00",
+        "sha256": "1639c5807773b7381d2cfb940e75c6cc43778f2a935d7b88fe79c60360180e35",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/556/text/U/D20070556Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-02-25T11:27:23",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 180.",
+        "jednostek": 157,
+        "md": "akty/DU/2007/556/akt.md",
+        "jsonl": "akty/DU/2007/556/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/493": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:06:10+00:00",
+        "do": "2026-12-05T22:06:14+00:00",
+        "sha256": "eb3ba33ab6ae4d7a40694f326df1fdeabc7461c374508b5dead17fbbfae06f42",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/493/text/U/D20070493Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:50:41",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 2187.",
+        "jednostek": 356,
+        "md": "akty/DU/2007/493/akt.md",
+        "jsonl": "akty/DU/2007/493/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/427": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:05:55+00:00",
+        "do": "2026-12-05T22:05:59+00:00",
+        "sha256": "83e5b0220b9730510abe949643e77fa9cabad354fcc74ec7464755921ef33074",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/427/text/U/D20070427Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-03-04T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1105.",
+        "jednostek": 359,
+        "md": "akty/DU/2007/427/akt.md",
+        "jsonl": "akty/DU/2007/427/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/343": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:05:38+00:00",
+        "do": "2026-12-05T22:05:43+00:00",
+        "sha256": "5d530c7587dca8ff0115c389c8eddb5acea3cf94868e11e5358d7d266b779bc4",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/343/text/U/D20070343Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 599, 900.",
+        "jednostek": 1248,
+        "md": "akty/DU/2007/343/akt.md",
+        "jsonl": "akty/DU/2007/343/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/331": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:05:10+00:00",
+        "do": "2026-12-05T22:05:14+00:00",
+        "sha256": "59e7116a2b8952f6b523d21c35cfa6a79554c624d8eada69be06f273044484e2",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/331/text/U/D20070331Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-16T12:13:56",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1714, z 2026 r. poz. 1296.",
+        "jednostek": 1504,
+        "md": "akty/DU/2007/331/akt.md",
+        "jsonl": "akty/DU/2007/331/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2007/136": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:04:38+00:00",
+        "do": "2026-12-05T22:04:43+00:00",
+        "sha256": "f5c7110a2654fb51d46db12a1dae714ec8ddafa8770f3d9234596d53040000e1",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/136/text/U/D20070136Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-03-05T13:42:30",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie t.j.: Dz. U. z 2021 r. poz. 1469, z 2026 r. poz. 176.",
+        "jednostek": 106,
+        "md": "akty/DU/2007/136/akt.md",
+        "jsonl": "akty/DU/2007/136/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1844": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:04:26+00:00",
+        "do": "2026-12-05T22:04:31+00:00",
+        "sha256": "148b7810a360a8cecbf01faed8fb6c862908234d2214a07d3c30034d9560e34f",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1844/text/U/D20061844Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-07-29T09:33:41",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 511, 986.",
+        "jednostek": 555,
+        "md": "akty/DU/2006/1844/akt.md",
+        "jsonl": "akty/DU/2006/1844/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1829": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:04:02+00:00",
+        "do": "2026-12-05T22:04:08+00:00",
+        "sha256": "a5a32e444a36f4cf9e453731c54ee6eddcfd9cf82c2c6802e211c6af1bb74594",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1829/text/U/D20061829Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-09-30T11:10:40",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1267.",
+        "jednostek": 211,
+        "md": "akty/DU/2006/1829/akt.md",
+        "jsonl": "akty/DU/2006/1829/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1824": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:03:52+00:00",
+        "do": "2026-12-05T22:03:55+00:00",
+        "sha256": "d4a733bbab0e9074f7a690fa167cb7ab5edc7044424f2dabfdeebb53c6cea268",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1824/text/U/D20061824Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-04-17T11:08:20",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 1820, z 2026 r. poz. 26.",
+        "jednostek": 102,
+        "md": "akty/DU/2006/1824/akt.md",
+        "jsonl": "akty/DU/2006/1824/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1700": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:03:40+00:00",
+        "do": "2026-12-05T22:03:44+00:00",
+        "sha256": "171a6ad071de8efe9d1b4446c61d3a419036a0bce3dec8e55952a45b859dc961",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1700/text/U/D20061700Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-08-28T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 747.",
+        "jednostek": 260,
+        "md": "akty/DU/2006/1700/akt.md",
+        "jsonl": "akty/DU/2006/1700/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1658": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:03:29+00:00",
+        "do": "2026-12-05T22:03:33+00:00",
+        "sha256": "e62c032b3d363a6ae9bb497aff44c099dbe9e925683872b05d943113cb86e558",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1658/text/U/D20061658Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-27T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1366.",
+        "jednostek": 1412,
+        "md": "akty/DU/2006/1658/akt.md",
+        "jsonl": "akty/DU/2006/1658/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1635": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:03:02+00:00",
+        "do": "2026-12-05T22:03:06+00:00",
+        "sha256": "e2da598825f1a85181bdaff5e77fa3bfc65e78429633f79c463be71e04f9c7fd",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1635/text/U/D20061635Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-25T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1395.",
+        "jednostek": 114,
+        "md": "akty/DU/2006/1635/akt.md",
+        "jsonl": "akty/DU/2006/1635/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1592": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:02:44+00:00",
+        "do": "2026-12-05T22:02:48+00:00",
+        "sha256": "530ae0906ab3c5401f132726552c2b3fa7f855130df4cbcf0c20370bb4b7a096",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1592/text/U/D20061592Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-11-14T14:14:47",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1519.",
+        "jednostek": 488,
+        "md": "akty/DU/2006/1592/akt.md",
+        "jsonl": "akty/DU/2006/1592/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1539": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:02:21+00:00",
+        "do": "2026-12-05T22:02:27+00:00",
+        "sha256": "43d50b95c7f9bddbaade9cc37df6c9cbb44580ca3c0902afa4a4292697654467",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1539/text/U/D20061539Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-12-17T15:35:32",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1756.",
+        "jednostek": 272,
+        "md": "akty/DU/2006/1539/akt.md",
+        "jsonl": "akty/DU/2006/1539/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1411": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:02:08+00:00",
+        "do": "2026-12-05T22:02:13+00:00",
+        "sha256": "dfead94224ea866a78b73e2324712b70d66765626e8da7a80140729108fccfcf",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1411/text/U/D20061411Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:58:15",
+        "daty_szacowane": false,
+        "stan_na": null,
+        "jednostek": 119,
+        "md": "akty/DU/2006/1411/akt.md",
+        "jsonl": "akty/DU/2006/1411/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1410": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:01:56+00:00",
+        "do": "2026-12-05T22:02:01+00:00",
+        "sha256": "3bd96f5cf93f07a89c472f8a2eed31af1bfd235a32099bc0e410724783c1c8d4",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1410/text/U/D20061410Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-29T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 141.",
+        "jednostek": 1171,
+        "md": "akty/DU/2006/1410/akt.md",
+        "jsonl": "akty/DU/2006/1410/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1381": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:01:33+00:00",
+        "do": "2026-12-05T22:01:37+00:00",
+        "sha256": "ba2d29272348cc590b9086503ce37b4545ef1ee7dd7b99d11a0b6842e7b4c089",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1381/text/U/D20061381Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:57:30",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2018 r. poz. 221.",
+        "jednostek": 152,
+        "md": "akty/DU/2006/1381/akt.md",
+        "jsonl": "akty/DU/2006/1381/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1354": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:01:22+00:00",
+        "do": "2026-12-05T22:01:26+00:00",
+        "sha256": "a34687c35bc3158db4294c89faeca7db209087467bb8b53434b8a02abf2f247d",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1354/text/U/D20061354Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:58:25",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1296.",
+        "jednostek": 123,
+        "md": "akty/DU/2006/1354/akt.md",
+        "jsonl": "akty/DU/2006/1354/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1353": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:01:09+00:00",
+        "do": "2026-12-05T22:01:14+00:00",
+        "sha256": "db00bc21ac1495079820b4a2ffa66efabd5002aed3225ea52722a5bba8ceefc5",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1353/text/U/D20061353Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-09-10T13:22:55",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 985, z 2026 r. poz. 1079.",
+        "jednostek": 161,
+        "md": "akty/DU/2006/1353/akt.md",
+        "jsonl": "akty/DU/2006/1353/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1225": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:00:55+00:00",
+        "do": "2026-12-05T22:00:59+00:00",
+        "sha256": "f3cf2238164486fa75520744a7dad67f90d45bb9c0a00510ca8803fc92a821ba",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1225/text/U/D20061225Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-02T09:56:55",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1399.",
+        "jednostek": 982,
+        "md": "akty/DU/2006/1225/akt.md",
+        "jsonl": "akty/DU/2006/1225/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1200": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:00:28+00:00",
+        "do": "2026-12-05T22:00:33+00:00",
+        "sha256": "a4b6f51d270cf96c7d910cf92903d8366f99ce6486e094c77cce8ca7401e865c",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1200/text/U/D20061200Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-02-26T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1529.",
+        "jednostek": 604,
+        "md": "akty/DU/2006/1200/akt.md",
+        "jsonl": "akty/DU/2006/1200/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1199": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:00:07+00:00",
+        "do": "2026-12-05T22:00:14+00:00",
+        "sha256": "ffb03b72ca4bfa34e4300196ee31d76150665cd3ffaf4e3a3ba10d717e55b052",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1199/text/U/D20061199Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-01T11:26:56",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 901, z 2026 r. poz. 607, 1347.",
+        "jednostek": 269,
+        "md": "akty/DU/2006/1199/akt.md",
+        "jsonl": "akty/DU/2006/1199/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1121": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:59:31+00:00",
+        "do": "2026-12-05T21:59:35+00:00",
+        "sha256": "d5ab7388fb71a1b5cbdf537b29985899878440827f06ee43bae6433cebfc049a",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1121/text/U/D20061121Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 186, 1206.",
+        "jednostek": 318,
+        "md": "akty/DU/2006/1121/akt.md",
+        "jsonl": "akty/DU/2006/1121/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1119": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:59:14+00:00",
+        "do": "2026-12-05T21:59:19+00:00",
+        "sha256": "0f6262c53c76465174cdbc2dd8ded84e675bca38769221d1a23b94106ef85d5b",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1119/text/U/D20061119Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-09T09:50:25",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 935, 1003, 1098, 1206.",
+        "jednostek": 1152,
+        "md": "akty/DU/2006/1119/akt.md",
+        "jsonl": "akty/DU/2006/1119/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1077": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:58:39+00:00",
+        "do": "2026-12-05T21:58:44+00:00",
+        "sha256": "2b3f7b574b285b83b10e868ab44601ed190f3fe6ad23b71b4c3a60c16337bd66",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1077/text/U/D20061077Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-04-02T14:37:15",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 438.",
+        "jednostek": 390,
+        "md": "akty/DU/2006/1077/akt.md",
+        "jsonl": "akty/DU/2006/1077/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1045": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:58:24+00:00",
+        "do": "2026-12-05T21:58:29+00:00",
+        "sha256": "d0542c5d5b2af33a9e620eb70b6fc300599e0993c2cca91f6328ce3cffe1dd10",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1045/text/U/D20061045Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-04-09T10:10:41",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 320.",
+        "jednostek": 433,
+        "md": "akty/DU/2006/1045/akt.md",
+        "jsonl": "akty/DU/2006/1045/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/1043": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:58:07+00:00",
+        "do": "2026-12-05T21:58:11+00:00",
+        "sha256": "f51cbf885ac015bb00ad6bd16c48ced052c092f96f03357a771f8bf1c5b6e3c8",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1043/text/U/D20061043Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-08-21T08:33:16",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1065.",
+        "jednostek": 1009,
+        "md": "akty/DU/2006/1043/akt.md",
+        "jsonl": "akty/DU/2006/1043/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/710": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:57:42+00:00",
+        "do": "2026-12-05T21:57:47+00:00",
+        "sha256": "b19c06d90f966d8b52b142ba5ff238c87211aa7d56d10a95ea6c0f6a368b8bae",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/710/text/U/D20060710Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-14T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 694, 718, 1366, z 2026 r. poz. 1123.",
+        "jednostek": 1199,
+        "md": "akty/DU/2006/710/akt.md",
+        "jsonl": "akty/DU/2006/710/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/709": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:57:19+00:00",
+        "do": "2026-12-05T21:57:23+00:00",
+        "sha256": "92580b11105bab6adcecbdeb99d606b40fe386fd82ee07a451227051e00b91bd",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/709/text/U/D20060709Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-02T14:31:43",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 157, 1281.",
+        "jednostek": 436,
+        "md": "akty/DU/2006/709/akt.md",
+        "jsonl": "akty/DU/2006/709/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/708": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:57:03+00:00",
+        "do": "2026-12-05T21:57:08+00:00",
+        "sha256": "0743101ed94beaa91076e6ad6672d450dd845f337b20bfcca45c619116f177a2",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/708/text/U/D20060708Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 712, 718, z 2026 r. poz. 1123, 1281.",
+        "jednostek": 1392,
+        "md": "akty/DU/2006/708/akt.md",
+        "jsonl": "akty/DU/2006/708/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/651": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:56:29+00:00",
+        "do": "2026-12-05T21:56:32+00:00",
+        "sha256": "13d39c869a95891009fa97b22b2ca713053ec211cc352efe10fdb28b8376d6ab",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/651/text/U/D20060651Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-07-29T09:29:50",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 48, 986.",
+        "jednostek": 170,
+        "md": "akty/DU/2006/651/akt.md",
+        "jsonl": "akty/DU/2006/651/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/650": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:56:16+00:00",
+        "do": "2026-12-05T21:56:20+00:00",
+        "sha256": "232f660f45a16f88dc093c2a691e6d4ff37c7b955f760296b2dd874122d782f7",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/650/text/U/D20060650Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-07-12T12:02:55",
+        "daty_szacowane": false,
+        "stan_na": null,
+        "jednostek": 2,
+        "md": "akty/DU/2006/650/akt.md",
+        "jsonl": "akty/DU/2006/650/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/649": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:56:06+00:00",
+        "do": "2026-12-05T21:56:10+00:00",
+        "sha256": "6e59e5a201692f6581454555ef2c617bc2f591cb7403ec193f451f93c6813d5a",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/649/text/U/D20060649Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-06-28T10:08:17",
+        "daty_szacowane": false,
+        "stan_na": null,
+        "jednostek": 2,
+        "md": "akty/DU/2006/649/akt.md",
+        "jsonl": "akty/DU/2006/649/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/648": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:55:56+00:00",
+        "do": "2026-12-05T21:56:01+00:00",
+        "sha256": "2a586a63d688266508cea80f34ac3f7b457976e44b57b27e6f4edf1568686b4d",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/648/text/U/D20060648Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-07-18T10:40:51",
+        "daty_szacowane": false,
+        "stan_na": null,
+        "jednostek": 2,
+        "md": "akty/DU/2006/648/akt.md",
+        "jsonl": "akty/DU/2006/648/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/546": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:55:46+00:00",
+        "do": "2026-12-05T21:55:50+00:00",
+        "sha256": "a11faa3b3c06f7b2dbad4c01e18439235e3dc26103de6b4ad6fe2a7c067d5fbc",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/546/text/U/D20060546Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-02T14:12:13",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2017 r. poz. 1008.",
+        "jednostek": 76,
+        "md": "akty/DU/2006/546/akt.md",
+        "jsonl": "akty/DU/2006/546/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/379": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:55:37+00:00",
+        "do": "2026-12-05T21:55:40+00:00",
+        "sha256": "ea9189b8375facc7bb7a210ffe9f5641b3ce32d0bc6e8fb340d14a68e5b4c315",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/379/text/U/D20060379Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-04-29T13:32:54",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 546.",
+        "jednostek": 88,
+        "md": "akty/DU/2006/379/akt.md",
+        "jsonl": "akty/DU/2006/379/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/127": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:55:25+00:00",
+        "do": "2026-12-05T21:55:31+00:00",
+        "sha256": "e19e6e58397bad9f34011b2c9530678e27eee31ae2c6f0e850cbce41a7f2b240",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/127/text/U/D20060127Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-07-29T14:39:27",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 981.",
+        "jednostek": 447,
+        "md": "akty/DU/2006/127/akt.md",
+        "jsonl": "akty/DU/2006/127/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2006/61": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:55:06+00:00",
+        "do": "2026-12-05T21:55:10+00:00",
+        "sha256": "e7408a7566db91aeaa20e67009ce92ed638c39c630708150bc542ac0ccc92616",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/61/text/U/D20060061Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1133, z 2026 r. poz. 635.",
+        "jednostek": 145,
+        "md": "akty/DU/2006/61/akt.md",
+        "jsonl": "akty/DU/2006/61/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/2251": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:54:53+00:00",
+        "do": "2026-12-05T21:54:59+00:00",
+        "sha256": "e788e1efccb36445ad050b9a2c2dcad964072e76673c354c3c0370368d1a7f99",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/2251/text/U/D20052251Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T10:02:08",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 688.",
+        "jednostek": 33,
+        "md": "akty/DU/2005/2251/akt.md",
+        "jsonl": "akty/DU/2005/2251/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/1539": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:54:41+00:00",
+        "do": "2026-12-05T21:54:48+00:00",
+        "sha256": "2e0f237352fcbc53744fda50b36fefb94b5eee101282f85404469387f83ae633",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/1539/text/U/D20051539Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-09T09:22:24",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 592, z 2026 r. poz. 176, 644, 1034, 1074, 1206.",
+        "jednostek": 1447,
+        "md": "akty/DU/2005/1539/akt.md",
+        "jsonl": "akty/DU/2005/1539/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/1538": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:53:59+00:00",
+        "do": "2026-12-05T21:54:10+00:00",
+        "sha256": "140d3449993624f40ac0fe2653192de63916b022e133049a68ebc02f212b0cd7",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/1538/text/U/D20051538Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-08T15:49:53",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 722, 1863, z 2025 r. poz. 146, 820, 923, 1014, 1069, 1216, 1556, z 2026 r. poz. 176, 340, 484, 644, 846, 1074, 1098, 1206.",
+        "jednostek": 5019,
+        "md": "akty/DU/2005/1538/akt.md",
+        "jsonl": "akty/DU/2005/1538/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/1537": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:51:51+00:00",
+        "do": "2026-12-05T21:51:57+00:00",
+        "sha256": "2c4ca384031acf615d62ba20151d991d7dbf27da2066b6b0cac1f64184b285bf",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/1537/text/U/D20051537Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-09T09:23:12",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1161, 1222, z 2025 r. poz. 146, 1069, z 2026 r. poz. 340, 644, 1206.",
+        "jednostek": 584,
+        "md": "akty/DU/2005/1537/akt.md",
+        "jsonl": "akty/DU/2005/1537/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/1493": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:51:33+00:00",
+        "do": "2026-12-05T21:51:37+00:00",
+        "sha256": "b48f9f65b4dc3dc0014a80bfb1c4f91594126ff853ab6f417d8edcc86c34a791",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/1493/text/U/D20051493Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-09-16T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1673, z 2026 r. poz. 160.",
+        "jednostek": 386,
+        "md": "akty/DU/2005/1493/akt.md",
+        "jsonl": "akty/DU/2005/1493/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/1485": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:51:17+00:00",
+        "do": "2026-12-05T21:51:22+00:00",
+        "sha256": "0b52ccc55bccaa11c627d25c2e709384923fac594f3359719c6cabfe91cd6307",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/1485/text/U/D20051485Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-18T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1939, z 2026 r. poz. 1004.",
+        "jednostek": 1180,
+        "md": "akty/DU/2005/1485/akt.md",
+        "jsonl": "akty/DU/2005/1485/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/1459": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:50:46+00:00",
+        "do": "2026-12-05T21:50:50+00:00",
+        "sha256": "7f4bba4196014d19431b64c80f4088da9a7ed26391c95dcd36f5427dfbffa0dd",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/1459/text/U/D20051459Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-06-28T10:13:39",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 900.",
+        "jednostek": 68,
+        "md": "akty/DU/2005/1459/akt.md",
+        "jsonl": "akty/DU/2005/1459/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/1418": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:50:36+00:00",
+        "do": "2026-12-05T21:50:40+00:00",
+        "sha256": "d31ee45f60dce78c955001db17dd210520e06c35b8e19f2367888228537ff9c7",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/1418/text/U/D20051418Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T10:02:19",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2017 r. poz. 2097.",
+        "jednostek": 154,
+        "md": "akty/DU/2005/1418/akt.md",
+        "jsonl": "akty/DU/2005/1418/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/1415": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:50:24+00:00",
+        "do": "2026-12-05T21:50:27+00:00",
+        "sha256": "f2b34edd5aadc33d43fc1adba5fa738128327ec315ccdddea49fa15b9bb98030",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/1415/text/U/D20051415Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T10:02:20",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2016 r. poz. 325.",
+        "jednostek": 88,
+        "md": "akty/DU/2005/1415/akt.md",
+        "jsonl": "akty/DU/2005/1415/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/1414": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:50:14+00:00",
+        "do": "2026-12-05T21:50:18+00:00",
+        "sha256": "5ce5e492861af84cf520f79992acad2c0317cf4f636d017e1cc7d6b19a53e28e",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/1414/text/U/D20051414Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-23T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 936.",
+        "jednostek": 125,
+        "md": "akty/DU/2005/1414/akt.md",
+        "jsonl": "akty/DU/2005/1414/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/1411": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:50:04+00:00",
+        "do": "2026-12-05T21:50:09+00:00",
+        "sha256": "b4b05f593372366b4f1cbbee7cc3254c45f1396e48d61e335ef87f5cd51d4d5d",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/1411/text/U/D20051411Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T10:02:18",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1185.",
+        "jednostek": 898,
+        "md": "akty/DU/2005/1411/akt.md",
+        "jsonl": "akty/DU/2005/1411/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/1399": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:49:44+00:00",
+        "do": "2026-12-05T21:49:47+00:00",
+        "sha256": "da020fe315c531c380edd77c38955c1aac584b3c81fdaad468148942b8b482cb",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/1399/text/U/D20051399Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-02-24T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1135.",
+        "jednostek": 421,
+        "md": "akty/DU/2005/1399/akt.md",
+        "jsonl": "akty/DU/2005/1399/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/1398": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:49:28+00:00",
+        "do": "2026-12-05T21:49:32+00:00",
+        "sha256": "07ec5f942be0e9a979b16751a5127ccf3b6a1213cac5f70d792eb71050c2d1bd",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/1398/text/U/D20051398Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-09T10:19:03",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1228, z 2026 r. poz. 346, 473, 1003.",
+        "jednostek": 674,
+        "md": "akty/DU/2005/1398/akt.md",
+        "jsonl": "akty/DU/2005/1398/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/1249": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:49:12+00:00",
+        "do": "2026-12-05T21:49:16+00:00",
+        "sha256": "ab5701138fe5c001ab5228559d19cfd7445be8a92d9e6523ef2981d67eae3978",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/1249/text/U/D20051249Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-27T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 251 z 2026 r. poz. 965",
+        "jednostek": 220,
+        "md": "akty/DU/2005/1249/akt.md",
+        "jsonl": "akty/DU/2005/1249/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/1111": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:48:59+00:00",
+        "do": "2026-12-05T21:49:03+00:00",
+        "sha256": "a4615193415a1799d4ffa5e0cb410d16c6582bc087721468bfc2ace509dc4092",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/1111/text/U/D20051111Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-18T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 130.",
+        "jednostek": 286,
+        "md": "akty/DU/2005/1111/akt.md",
+        "jsonl": "akty/DU/2005/1111/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/759": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:48:45+00:00",
+        "do": "2026-12-05T21:48:49+00:00",
+        "sha256": "7b2188c3da84b14ad44abadf3d4884b6f0961fbd1c8a9fe28a6517b149d981a2",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/759/text/U/D20050759Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-11-21T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 949.",
+        "jednostek": 125,
+        "md": "akty/DU/2005/759/akt.md",
+        "jsonl": "akty/DU/2005/759/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/755": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:48:34+00:00",
+        "do": "2026-12-05T21:48:38+00:00",
+        "sha256": "0881363dc9aec3967ae64a8697e7959f1c50907647616e17a5c95181664c06c2",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/755/text/U/D20050755Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T10:01:12",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2019 r. poz. 1463.",
+        "jednostek": 24,
+        "md": "akty/DU/2005/755/akt.md",
+        "jsonl": "akty/DU/2005/755/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/728": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:48:22+00:00",
+        "do": "2026-12-05T21:48:27+00:00",
+        "sha256": "a00d2812928533e89217b5595888242c466f0d242d9b70ae855a418f0dd99713",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/728/text/U/D20050728Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-05-21T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1585.",
+        "jednostek": 151,
+        "md": "akty/DU/2005/728/akt.md",
+        "jsonl": "akty/DU/2005/728/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/719": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:48:08+00:00",
+        "do": "2026-12-05T21:48:13+00:00",
+        "sha256": "7f1d44929018f817816c50e6b6ac19f33e8336401f8950cc30caeeccaedc3d71",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/719/text/U/D20050719Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-06-03T14:58:52",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2020 r. poz. 1413, z 2026 r. poz. 644.",
+        "jednostek": 320,
+        "md": "akty/DU/2005/719/akt.md",
+        "jsonl": "akty/DU/2005/719/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/684": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:47:51+00:00",
+        "do": "2026-12-05T21:47:57+00:00",
+        "sha256": "27783facf0b87bb5c22a9e373edb7896757c3d7307cfc60a3fa77174315d6954",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/684/text/U/D20050684Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T10:01:27",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2018 r. poz. 164.",
+        "jednostek": 456,
+        "md": "akty/DU/2005/684/akt.md",
+        "jsonl": "akty/DU/2005/684/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/565": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:47:36+00:00",
+        "do": "2026-12-05T21:47:40+00:00",
+        "sha256": "13fb0cbe452f000f0b1fba0b8b94a75ab564e3711482b579ec648d0cc9b857d0",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/565/text/U/D20050565Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-12T10:40:53",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1241.",
+        "jednostek": 881,
+        "md": "akty/DU/2005/565/akt.md",
+        "jsonl": "akty/DU/2005/565/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/551": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:47:16+00:00",
+        "do": "2026-12-05T21:47:20+00:00",
+        "sha256": "140db044031874928d53f33c6235e64952ae99552e1b2e4892a51d81b487b272",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/551/text/U/D20050551Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-05-13T09:16:38",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 583.",
+        "jednostek": 493,
+        "md": "akty/DU/2005/551/akt.md",
+        "jsonl": "akty/DU/2005/551/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/202": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:47:01+00:00",
+        "do": "2026-12-05T21:47:05+00:00",
+        "sha256": "b1cca94a403a1d57c464b3fd9903c0cf1466374c6173c3b9f257ffe0ab6c9f12",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/202/text/U/D20050202Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-06-29T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 2056.",
+        "jednostek": 328,
+        "md": "akty/DU/2005/202/akt.md",
+        "jsonl": "akty/DU/2005/202/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/141": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:46:44+00:00",
+        "do": "2026-12-05T21:46:48+00:00",
+        "sha256": "a4887b23d2287fba77a1d1de4dda5e7b11c0e4937485c8d71583bcdc6dbd0e39",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/141/text/U/D20050141Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-06-22T11:52:33",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 75, 780.",
+        "jednostek": 269,
+        "md": "akty/DU/2005/141/akt.md",
+        "jsonl": "akty/DU/2005/141/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/114": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:46:30+00:00",
+        "do": "2026-12-05T21:46:36+00:00",
+        "sha256": "2f82714c619ffa5f1e3e1f1b712b06ccca72be36bfbe1d1680381ffb205d5ba9",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/114/text/U/D20050114Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-10-31T14:00:46",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1484.",
+        "jednostek": 1269,
+        "md": "akty/DU/2005/114/akt.md",
+        "jsonl": "akty/DU/2005/114/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2005/67": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:46:08+00:00",
+        "do": "2026-12-05T21:46:12+00:00",
+        "sha256": "0f9e3793805236d1b601c659e2ae5ab6dea1c63cbab7e73a1450b29a6941689a",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/67/text/U/D20050067Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T10:01:49",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 284.",
+        "jednostek": 113,
+        "md": "akty/DU/2005/67/akt.md",
+        "jsonl": "akty/DU/2005/67/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/2702": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:45:54+00:00",
+        "do": "2026-12-05T21:45:59+00:00",
+        "sha256": "050dd83db40ea42b3e7efc09ac03ea407a55a562efd03da5b7bbce4ed68e2912",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/2702/text/U/D20042702Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:56:41",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1326.",
+        "jednostek": 167,
+        "md": "akty/DU/2004/2702/akt.md",
+        "jsonl": "akty/DU/2004/2702/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/2507": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:45:43+00:00",
+        "do": "2026-12-05T21:45:47+00:00",
+        "sha256": "8876c155766f996df710f6306c3d1b5170804656ea752f537044468b6ca3ef62",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/2507/text/U/D20042507Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-10-31T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 76.",
+        "jednostek": 247,
+        "md": "akty/DU/2004/2507/akt.md",
+        "jsonl": "akty/DU/2004/2507/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/2414": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:45:31+00:00",
+        "do": "2026-12-05T21:45:35+00:00",
+        "sha256": "0123c25afa55200bf73bd341d63d8d2ce3d722db85a2f09b13d76050f12d2947",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/2414/text/U/D20042414Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:57:11",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2019 r. poz. 1013.",
+        "jednostek": 29,
+        "md": "akty/DU/2004/2414/akt.md",
+        "jsonl": "akty/DU/2004/2414/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/2135": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:45:18+00:00",
+        "do": "2026-12-05T21:45:24+00:00",
+        "sha256": "bbd8951df737ba966210b64ed317b2ba4e246f1e02a4dc7b9f9e1b6bb5335ba5",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/2135/text/U/D20042135Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-25T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1461, 1537, 1739, z 2026 r. poz. 26, 203, 791, 972, 986, 1007.",
+        "jednostek": 4902,
+        "md": "akty/DU/2004/2135/akt.md",
+        "jsonl": "akty/DU/2004/2135/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/1962": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:43:54+00:00",
+        "do": "2026-12-05T21:44:00+00:00",
+        "sha256": "41398fc4b3f37236c7cf8ed3b95340e1a873680693a265c9fdcc827501f45eac",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/1962/text/U/D20041962Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:57:03",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1137.",
+        "jednostek": 8,
+        "md": "akty/DU/2004/1962/akt.md",
+        "jsonl": "akty/DU/2004/1962/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/1843": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:43:39+00:00",
+        "do": "2026-12-05T21:43:45+00:00",
+        "sha256": "ef9fdd5489adbd1a93be992d66e83b5f39cf31518c8a8cb67911724eb4a70af7",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/1843/text/U/D20041843Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:56:03",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1725.",
+        "jednostek": 83,
+        "md": "akty/DU/2004/1843/akt.md",
+        "jsonl": "akty/DU/2004/1843/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/1546": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:43:23+00:00",
+        "do": "2026-12-05T21:43:33+00:00",
+        "sha256": "9962f238f873d73222fd42b9649770e3a2828269974033f8d204d951e297ede6",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/1546/text/U/D20041546Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-16T12:10:29",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 60, 176, 484, 644, 846, 1074, 1098, 1206.",
+        "jednostek": 5707,
+        "md": "akty/DU/2004/1546/akt.md",
+        "jsonl": "akty/DU/2004/1546/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/1291": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:41:39+00:00",
+        "do": "2026-12-05T21:41:44+00:00",
+        "sha256": "71630f8709b9a71934deb6fa15737deffd3fcda04d961e7cd6a4f97cf05fac8f",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/1291/text/U/D20041291Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 500.",
+        "jednostek": 305,
+        "md": "akty/DU/2004/1291/akt.md",
+        "jsonl": "akty/DU/2004/1291/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/1252": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:41:23+00:00",
+        "do": "2026-12-05T21:41:26+00:00",
+        "sha256": "5e426e8ff9d4051759fe9f9685d2fff03c57f2eca52d48d03ffca77a5c4df8e2",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/1252/text/U/D20041252Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-02-13T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 115.",
+        "jednostek": 154,
+        "md": "akty/DU/2004/1252/akt.md",
+        "jsonl": "akty/DU/2004/1252/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/1207": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:41:12+00:00",
+        "do": "2026-12-05T21:41:16+00:00",
+        "sha256": "41fa860899fe3d1246653375477a21396de93ad201c4b7b0dec54e69ce818893",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/1207/text/U/D20041207Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-29T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 777.",
+        "jednostek": 566,
+        "md": "akty/DU/2004/1207/akt.md",
+        "jsonl": "akty/DU/2004/1207/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/1206": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:40:54+00:00",
+        "do": "2026-12-05T21:40:58+00:00",
+        "sha256": "e0cfbe797ed6a59532d7625feada02bc8408b89256d0a759aa7a96adab42bedb",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/1206/text/U/D20041206Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:57:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 260.",
+        "jednostek": 554,
+        "md": "akty/DU/2004/1206/akt.md",
+        "jsonl": "akty/DU/2004/1206/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/1205": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:40:37+00:00",
+        "do": "2026-12-05T21:40:41+00:00",
+        "sha256": "64231d86e8929a81e2ddb78ca48b0289722ff6b1f13abcb34e0f24f2aae39602",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/1205/text/U/D20041205Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 91.",
+        "jednostek": 321,
+        "md": "akty/DU/2004/1205/akt.md",
+        "jsonl": "akty/DU/2004/1205/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/963": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:40:21+00:00",
+        "do": "2026-12-05T21:40:25+00:00",
+        "sha256": "8daf0340a45111450adc014e09350fc01c01d699f6b34d40fb88f59acffd2221",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/963/text/U/D20040963Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-04-25T09:55:09",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie Dz. U. z 2019 r. poz. 1606.",
+        "jednostek": 255,
+        "md": "akty/DU/2004/963/akt.md",
+        "jsonl": "akty/DU/2004/963/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/897": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:40:08+00:00",
+        "do": "2026-12-05T21:40:13+00:00",
+        "sha256": "8d24a93c3a0df3e71e8304050835643a728acd038f01b6fbf6bd5df7dbe02e58",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/897/text/U/D20040897Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:56:48",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1228.",
+        "jednostek": 209,
+        "md": "akty/DU/2004/897/akt.md",
+        "jsonl": "akty/DU/2004/897/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/881": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:39:54+00:00",
+        "do": "2026-12-05T21:39:58+00:00",
+        "sha256": "359ee21eba6447203cc9514e6be7745598ce924c501d91eaf4c5362bf6990a7b",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/881/text/U/D20040881Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:56:26",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 1213.",
+        "jednostek": 428,
+        "md": "akty/DU/2004/881/akt.md",
+        "jsonl": "akty/DU/2004/881/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/880": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:39:36+00:00",
+        "do": "2026-12-05T21:39:42+00:00",
+        "sha256": "a24cfdd81697f6b1e3c4d7de5c6c941ef134f4939437365bdeb88b111fdb0cd6",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/880/text/U/D20040880Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-25T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1315.",
+        "jednostek": 2273,
+        "md": "akty/DU/2004/880/akt.md",
+        "jsonl": "akty/DU/2004/880/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/879": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:39:00+00:00",
+        "do": "2026-12-05T21:39:04+00:00",
+        "sha256": "1383539ea00a20f51d1b26628a27c19c6f1b0cfec394b08b15a658557053462f",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/879/text/U/D20040879Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-01T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 477.",
+        "jednostek": 241,
+        "md": "akty/DU/2004/879/akt.md",
+        "jsonl": "akty/DU/2004/879/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/871": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:38:48+00:00",
+        "do": "2026-12-05T21:38:52+00:00",
+        "sha256": "e5e913bae401e303f9ccd4e6362c1694ed2a143ae11b5e837aa27af916e43f48",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/871/text/U/D20040871Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:56:53",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 294.",
+        "jednostek": 99,
+        "md": "akty/DU/2004/871/akt.md",
+        "jsonl": "akty/DU/2004/871/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/625": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:38:38+00:00",
+        "do": "2026-12-05T21:38:42+00:00",
+        "sha256": "216e7a1accc7f99e86383084e54096af60301b290fc1dd1d90da8151e6d1dd93",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/625/text/U/D20040625Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-03-30T16:08:16",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1075, z 2025 r. poz. 1795.",
+        "jednostek": 446,
+        "md": "akty/DU/2004/625/akt.md",
+        "jsonl": "akty/DU/2004/625/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/622": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:38:24+00:00",
+        "do": "2026-12-05T21:38:28+00:00",
+        "sha256": "c34e49ba1b558a815297971f50c1b6bf05f1116a2b6e429179e7571f6c8990b3",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/622/text/U/D20040622Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-14T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1373.",
+        "jednostek": 522,
+        "md": "akty/DU/2004/622/akt.md",
+        "jsonl": "akty/DU/2004/622/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/593": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:38:08+00:00",
+        "do": "2026-12-05T21:38:14+00:00",
+        "sha256": "69a093e6bd4d2c16a479deef9678e997698beb6cc8fc8f59731e9a97231b14fb",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/593/text/U/D20040593Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-09-04T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 639, 974, 986.",
+        "jednostek": 1978,
+        "md": "akty/DU/2004/593/akt.md",
+        "jsonl": "akty/DU/2004/593/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
     "DU/2004/535": [
       {
         "wersja": 1,
@@ -17,6 +3604,584 @@
         "jednostek": 4900,
         "md": "akty/DU/2004/535/akt.md",
         "jsonl": "akty/DU/2004/535/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/386": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:37:26+00:00",
+        "do": "2026-12-05T21:37:30+00:00",
+        "sha256": "4d766b1b0ff466b012b113d5e1dab33b3994a9aa4a74db1cc177cc82371ae6ce",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/386/text/U/D20040386Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-08-12T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1502.",
+        "jednostek": 526,
+        "md": "akty/DU/2004/386/akt.md",
+        "jsonl": "akty/DU/2004/386/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/287": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:37:09+00:00",
+        "do": "2026-12-05T21:37:13+00:00",
+        "sha256": "e23d808b296b1329987a2205d43d0b71f8cdf2b28b264feb43de203594944c75",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/287/text/U/D20040287Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-04-07T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 12, z 2025 r. poz. 1795.",
+        "jednostek": 844,
+        "md": "akty/DU/2004/287/akt.md",
+        "jsonl": "akty/DU/2004/287/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/95": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:36:48+00:00",
+        "do": "2026-12-05T21:36:51+00:00",
+        "sha256": "98ee83a3c76a3bead268ce3a3ee8b859b9ce4095d5a19d30195e879e9258dce2",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/95/text/U/D20040095Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-18T08:41:38",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1458.",
+        "jednostek": 232,
+        "md": "akty/DU/2004/95/akt.md",
+        "jsonl": "akty/DU/2004/95/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2004/76": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:36:36+00:00",
+        "do": "2026-12-05T21:36:40+00:00",
+        "sha256": "0ad4dd64268ce32b3a122917829dd63f3183fb7e32a856e19ee905c0411a33df",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/76/text/U/D20040076Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-05-15T13:58:51",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 610.",
+        "jednostek": 201,
+        "md": "akty/DU/2004/76/akt.md",
+        "jsonl": "akty/DU/2004/76/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/2273": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:36:24+00:00",
+        "do": "2026-12-05T21:36:28+00:00",
+        "sha256": "eccb76549d18e6cfc1ca576ba35a86853605acbee921a2dcda452b7851c8b710",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/2273/text/U/D20032273Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-04-17T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 922.",
+        "jednostek": 82,
+        "md": "akty/DU/2003/2273/akt.md",
+        "jsonl": "akty/DU/2003/2273/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/2255": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:36:13+00:00",
+        "do": "2026-12-05T21:36:18+00:00",
+        "sha256": "5efe263acfe12181bf3b5940750d05771d43e3e1dc288a64f8f4382df560b106",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/2255/text/U/D20032255Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-23T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1240.",
+        "jednostek": 857,
+        "md": "akty/DU/2003/2255/akt.md",
+        "jsonl": "akty/DU/2003/2255/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/2221": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:35:49+00:00",
+        "do": "2026-12-05T21:35:55+00:00",
+        "sha256": "ba09c2e2d234c53c1a8fb148bb2e9fac0440513c0e940cca6128f051f17f5915",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/2221/text/U/D20032221Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-09-09T11:50:13",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1318, z 2026 r. poz. 1154.",
+        "jednostek": 455,
+        "md": "akty/DU/2003/2221/akt.md",
+        "jsonl": "akty/DU/2003/2221/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/1936": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:35:35+00:00",
+        "do": "2026-12-05T21:35:39+00:00",
+        "sha256": "a700771dfe984989f6e0e1ec913e2c181665affef51a7ac8a96c3433f047af11",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/1936/text/U/D20031936Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-04-15T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2021 r. poz. 612.",
+        "jednostek": 245,
+        "md": "akty/DU/2003/1936/akt.md",
+        "jsonl": "akty/DU/2003/1936/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/1612": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:35:23+00:00",
+        "do": "2026-12-05T21:35:27+00:00",
+        "sha256": "26f5f8b19c1d8724983bd55a44bdb002e656dfe89bde8d623839a9481b72b4cd",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/1612/text/U/D20031612Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-12-22T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1443.",
+        "jednostek": 95,
+        "md": "akty/DU/2003/1612/akt.md",
+        "jsonl": "akty/DU/2003/1612/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/1608": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:35:13+00:00",
+        "do": "2026-12-05T21:35:17+00:00",
+        "sha256": "62b05de56366e7a41a3fd0bbd7e17f534866f650f5151597e1f37dcd79f36d69",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/1608/text/U/D20031608Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-03-24T12:46:04",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 236.",
+        "jednostek": 179,
+        "md": "akty/DU/2003/1608/akt.md",
+        "jsonl": "akty/DU/2003/1608/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/1568": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:35:01+00:00",
+        "do": "2026-12-05T21:35:05+00:00",
+        "sha256": "dfcfbe53b6ee7734b256e8de51af5a82bbcea13390e20f2596d57295070bdc73",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/1568/text/U/D20031568Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-14T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1292, 1907, z 2025 r. poz. 537, 1168, 1673, z 2026 r. poz. 483, 875.",
+        "jednostek": 1150,
+        "md": "akty/DU/2003/1568/akt.md",
+        "jsonl": "akty/DU/2003/1568/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/1300": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:34:36+00:00",
+        "do": "2026-12-05T21:34:39+00:00",
+        "sha256": "ad1b5bdf51afba974df42a72a9da24a8c3d5a2ddb6bab106feeaf383805a6de9",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/1300/text/U/D20031300Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-01-30T10:46:02",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2021 r. poz. 213, z 2025 r. poz. 1709.",
+        "jednostek": 431,
+        "md": "akty/DU/2003/1300/akt.md",
+        "jsonl": "akty/DU/2003/1300/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/1268": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:34:24+00:00",
+        "do": "2026-12-05T21:34:28+00:00",
+        "sha256": "216fb4eef4f3fe404cd4dbc71ff1c874232d36f769d3a09727e692e2638dcc69",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/1268/text/U/D20031268Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-04-17T11:12:44",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 377.",
+        "jednostek": 136,
+        "md": "akty/DU/2003/1268/akt.md",
+        "jsonl": "akty/DU/2003/1268/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/1176": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:34:12+00:00",
+        "do": "2026-12-05T21:34:17+00:00",
+        "sha256": "ea791f94815c1406c58ef1bb236f7243b543514ee1da03b33235498255380ec4",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/1176/text/U/D20031176Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-11-16T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 862.",
+        "jednostek": 1675,
+        "md": "akty/DU/2003/1176/akt.md",
+        "jsonl": "akty/DU/2003/1176/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/1153": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:33:41+00:00",
+        "do": "2026-12-05T21:33:45+00:00",
+        "sha256": "ced55c680ee8c8182e915279c887503b4f58096b6a20bdbb8ec18a532b0366aa",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/1153/text/U/D20031153Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-11-27T14:43:45",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1591.",
+        "jednostek": 60,
+        "md": "akty/DU/2003/1153/akt.md",
+        "jsonl": "akty/DU/2003/1153/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/1152": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:33:31+00:00",
+        "do": "2026-12-05T21:33:35+00:00",
+        "sha256": "09bd1936915a23865b4752f1480e8a99967f335a5d23e343f1ca1c9a0a314949",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/1152/text/U/D20031152Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-07-28T15:47:02",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 783.",
+        "jednostek": 1208,
+        "md": "akty/DU/2003/1152/akt.md",
+        "jsonl": "akty/DU/2003/1152/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/1143": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:32:59+00:00",
+        "do": "2026-12-05T21:33:03+00:00",
+        "sha256": "a49b9e43332fcfe1898ba4601830c3ea13631c305c2bf21c260595cc90a58f5b",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/1143/text/U/D20031143Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-12-12T11:06:48",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1718.",
+        "jednostek": 334,
+        "md": "akty/DU/2003/1143/akt.md",
+        "jsonl": "akty/DU/2003/1143/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/873": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:32:45+00:00",
+        "do": "2026-12-05T21:32:49+00:00",
+        "sha256": "b95ad7c9346adf9b38906bb1abb28c48d03f4227eb2dd74507dc94d789c674c2",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/873/text/U/D20030873Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-08-26T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1338, z 2026 r. poz. 1040.",
+        "jednostek": 897,
+        "md": "akty/DU/2003/873/akt.md",
+        "jsonl": "akty/DU/2003/873/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/844": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:32:21+00:00",
+        "do": "2026-12-05T21:32:25+00:00",
+        "sha256": "d24cedfc509c57d7afc5614166f37cfd6de3c389844149d4fef14d4903aa57ad",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/844/text/U/D20030844Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-09-14T09:00:28",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1195.",
+        "jednostek": 78,
+        "md": "akty/DU/2003/844/akt.md",
+        "jsonl": "akty/DU/2003/844/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/789": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:32:07+00:00",
+        "do": "2026-12-05T21:32:13+00:00",
+        "sha256": "60e097845e62fd0e131bccd8bbfde30e618598a72127b3523265e52973075754",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/789/text/U/D20030789Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1324.",
+        "jednostek": 3066,
+        "md": "akty/DU/2003/789/akt.md",
+        "jsonl": "akty/DU/2003/789/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/721": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:31:04+00:00",
+        "do": "2026-12-05T21:31:08+00:00",
+        "sha256": "fd226c16bff23449e35caadc8c41202c7e6509d1ac27a4d51131a3abebcf9c77",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/721/text/U/D20030721Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-22T11:31:42",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 311.",
+        "jednostek": 319,
+        "md": "akty/DU/2003/721/akt.md",
+        "jsonl": "akty/DU/2003/721/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/717": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:30:50+00:00",
+        "do": "2026-12-05T21:30:55+00:00",
+        "sha256": "e6333d63df28143727747895a49c162ca0c4b9b4e2b91169c0fe8312e4ed4bfa",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/717/text/U/D20030717Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-16T11:44:34",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 538, 781, 864, 912.",
+        "jednostek": 1441,
+        "md": "akty/DU/2003/717/akt.md",
+        "jsonl": "akty/DU/2003/717/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/621": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:30:16+00:00",
+        "do": "2026-12-05T21:30:21+00:00",
+        "sha256": "d14121266250a93ee1189250ea31e7d0a4db94764f006aed4f73c3c5d4869d7d",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/621/text/U/D20030621Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:52:37",
+        "daty_szacowane": false,
+        "stan_na": null,
+        "jednostek": 53,
+        "md": "akty/DU/2003/621/akt.md",
+        "jsonl": "akty/DU/2003/621/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/598": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:30:05+00:00",
+        "do": "2026-12-05T21:30:08+00:00",
+        "sha256": "ef13f4dd63481eec000c7c2ccb5f17fb0e3b3bec2933a0881f19e6604d706eb7",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/598/text/U/D20030598Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:52:06",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2016 r. poz. 2.",
+        "jednostek": 42,
+        "md": "akty/DU/2003/598/akt.md",
+        "jsonl": "akty/DU/2003/598/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/594": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:29:56+00:00",
+        "do": "2026-12-05T21:29:59+00:00",
+        "sha256": "07f65e817eea217a3898fbc31b8d1627a0ead4fc929839f168792c2b7e4e0743",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/594/text/U/D20030594Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 195.",
+        "jednostek": 231,
+        "md": "akty/DU/2003/594/akt.md",
+        "jsonl": "akty/DU/2003/594/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/592": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:29:44+00:00",
+        "do": "2026-12-05T21:29:47+00:00",
+        "sha256": "cf84e7c58bf4606323541fa990734a183215cebd4a418a734c3a1dcad25e7957",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/592/text/U/D20030592Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-07-17T13:58:27",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 941.",
+        "jednostek": 428,
+        "md": "akty/DU/2003/592/akt.md",
+        "jsonl": "akty/DU/2003/592/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/535": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:29:26+00:00",
+        "do": "2026-12-05T21:29:30+00:00",
+        "sha256": "6004e6df174f2320c2bda0ac34353ec33740720442228c71fdbe46f885c7264a",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/535/text/U/D20030535Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-10-09T08:53:27",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 913, 1206.",
+        "jednostek": 2466,
+        "md": "akty/DU/2003/535/akt.md",
+        "jsonl": "akty/DU/2003/535/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/534": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:28:28+00:00",
+        "do": "2026-12-05T21:28:31+00:00",
+        "sha256": "a7f9bdca8a1abc46a82b12610def068ec212aa0ea3de3ef73c6944d32e0b44a4",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/534/text/U/D20030534Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:53:28",
+        "daty_szacowane": false,
+        "stan_na": null,
+        "jednostek": 26,
+        "md": "akty/DU/2003/534/akt.md",
+        "jsonl": "akty/DU/2003/534/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/533": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:28:18+00:00",
+        "do": "2026-12-05T21:28:22+00:00",
+        "sha256": "6aef9df8af2b028ddb0defa467d57160516550b8f447eafd0863a8c4fe8f7367",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/533/text/U/D20030533Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T09:53:28",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1370.",
+        "jednostek": 27,
+        "md": "akty/DU/2003/533/akt.md",
+        "jsonl": "akty/DU/2003/533/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/507": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:28:08+00:00",
+        "do": "2026-12-05T21:28:12+00:00",
+        "sha256": "935a2ee6a4e7fc6852f5211c186ab0c15e45f4b990ff0048963bdbe2c6745710",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/507/text/U/D20030507Lj.pdf",
+        "data_zmiany_w_zrodle": "2025-03-17T12:50:50",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 300.",
+        "jednostek": 483,
+        "md": "akty/DU/2003/507/akt.md",
+        "jsonl": "akty/DU/2003/507/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2003/449": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:27:51+00:00",
+        "do": "2026-12-05T21:27:55+00:00",
+        "sha256": "b25bca596779df4a35e8d659da4da7d214d3edc53d6f130cf29cfc1beb434a05",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/449/text/U/D20030449Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-07-19T09:35:41",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1049.",
+        "jednostek": 93,
+        "md": "akty/DU/2003/449/akt.md",
+        "jsonl": "akty/DU/2003/449/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2002/1956": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:27:39+00:00",
+        "do": "2026-12-05T21:27:44+00:00",
+        "sha256": "8f2abf3244f0d297d1de02f50a75e2a4e64a3b7f8a7f5bb5a6e3fa25bbadd71e",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2002/1956/text/U/D20021956Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-01-30T12:40:16",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 55.",
+        "jednostek": 141,
+        "md": "akty/DU/2002/1956/akt.md",
+        "jsonl": "akty/DU/2002/1956/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2002/1922": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:27:25+00:00",
+        "do": "2026-12-05T21:27:30+00:00",
+        "sha256": "a629cfd74b982a7173f2ddaa63ceba372c510b19e9274b1dbab06bcc3ac1fc3a",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2002/1922/text/U/D20021922Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-05-22T15:42:22",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1224, z 2026 r. poz. 635.",
+        "jednostek": 107,
+        "md": "akty/DU/2002/1922/akt.md",
+        "jsonl": "akty/DU/2002/1922/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2002/1800": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:27:11+00:00",
+        "do": "2026-12-05T21:27:16+00:00",
+        "sha256": "84a92b26a4235c472009f6ef2d9e263323fe6ca6fbeab0bdba7c73159a6da92c",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2002/1800/text/U/D20021800Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-03-05T15:04:34",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 96, 176.",
+        "jednostek": 409,
+        "md": "akty/DU/2002/1800/akt.md",
+        "jsonl": "akty/DU/2002/1800/jednostki.jsonl",
         "roznice": null
       }
     ],
@@ -3927,6 +8092,23 @@
         "jednostek": 1009,
         "md": "akty/DU/1991/24/akt.md",
         "jsonl": "akty/DU/1991/24/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/1991/17": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T21:26:56+00:00",
+        "do": "2026-12-05T21:27:01+00:00",
+        "sha256": "52f86203c4665c85c9875e8c4f3b51b980b5ec36e18d323231b6a88a1db49ce3",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1991/17/text/U/D19910017Lj.pdf",
+        "data_zmiany_w_zrodle": "2024-03-15T11:31:55",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: tj. Dz.U. z 1996 r. Nr 143, poz. 661, z 1997 r. Nr 82, poz. 518, z 1998 r. Nr 162, poz. 1113, z 2002 r. Nr 153, poz. 1271, z 2009 r. Nr 165, poz. 1316.",
+        "jednostek": 118,
+        "md": "akty/DU/1991/17/akt.md",
+        "jsonl": "akty/DU/1991/17/jednostki.jsonl",
         "roznice": null
       }
     ],

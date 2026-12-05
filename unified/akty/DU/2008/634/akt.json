@@ -1,0 +1,63 @@
+{
+  "schemat": 1,
+  "id": "DU/2008/634",
+  "adres": "Dz.U. 2008 nr 98 poz. 634",
+  "tytul": "Ustawa z dnia 9 maja 2008 r. o Agencji Restrukturyzacji i Modernizacji Rolnictwa",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2008-05-09",
+  "data_wejscia_w_zycie": "2008-06-24",
+  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 942.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20080634Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/634/text/U/D20080634Lj.pdf",
+    "sha256": "9469ea922388bd2ee37d7193ac4021cada522e71fe355d64f034e59fa4f19cb9",
+    "strony": 45,
+    "jednostek": 527
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 894, 896, 1203, 1541 i 1811 oraz z 2026 r. poz. 507 i 846."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 27 z 03.02.2015, str. 7 oraz Dz. Urz. UE L 5 z 10.01.2017, str. 11."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 86 z 01.04.2010, str. 15, Dz. Urz. UE L 310 z 26.11.2010, str. 1, Dz. Urz. UE L 49 z 24.02.2011, str. 16, Dz. Urz. UE L 158 z 10.06.2013, str. 74 i Dz. Urz. UE L 255 z 28.08.2014, str. 18."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 347 z 20.12.2013, str. 865, Dz. Urz. UE L 189 z 27.06.2014, str. 261, Dz. Urz. UE L 130 z 19.05.2016, str. 20, Dz. Urz. UE L 135 z 24.05.2016, str. 1, Dz. Urz. UE L 193 z 19.07.2016, str. 17 i Dz. Urz. UE L 202 z 28.07.2016, str. 5."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 51 z 22.02.2019, str. 1."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2005 r. poz. 1420, z 2006 r. poz. 319, 708, 1217, 1218, 1381 i 1832, z 2007 r. poz. 560, 587, 791 i 984, z 2008 r. poz. 1112, 1317, 1370 i 1505 oraz z 2009 r. poz. 100, 504, 619 i 666."
+    },
+    {
+      "numer": 7,
+      "tekst": "Ustawa utraciła moc na podstawie art. 85 ustawy z dnia 27 sierpnia 2009 r. – Przepisy wprowadzające ustawę o finansach publicznych (Dz. U. poz. 1241 i 1706, z 2010 r. poz. 620, 685, 1020, 1078, 1475 i 1578, z 2011 r. poz. 1016, 1061 i 1170, z 2012 r. poz. 986, 1456 i 1548 oraz z 2014 r. poz. 1457), która weszła w życie z dniem 1 stycznia 2010 r."
+    },
+    {
+      "numer": 8,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2005 r. poz. 1110, 1259, 1362 i 1539, z 2006 r. poz. 638, 1040, 1217, 1381, 1541 i 1832 oraz z 2007 r. poz. 217."
+    },
+    {
+      "numer": 9,
+      "tekst": "Ustawa została ogłoszona w dniu 9 czerwca 2008 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 942."
+  ]
+}

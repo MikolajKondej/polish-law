@@ -1,0 +1,47 @@
+{
+  "schemat": 1,
+  "id": "DU/2012/891",
+  "adres": "Dz.U. 2012 poz. 891",
+  "tytul": "Ustawa z dnia 28 czerwca 2012 r. o spłacie niektórych niezaspokojonych należności przedsiębiorców, wynikających z realizacji udzielonych zamówień publicznych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2012-06-28",
+  "data_wejscia_w_zycie": "2012-08-03",
+  "data_ostatniej_zmiany": "2024-03-14T20:59:27",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 227.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20120891Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2012/891/text/U/D20120891Lj.pdf",
+    "sha256": "4b1b6fcb6a5ec8c857e2e2e7591af714da10a6ccffbdc6dcad85e14dc5b2441c",
+    "strony": 7,
+    "jednostek": 61
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2019 r. poz. 1309, 1524, 1696, 1712, 1815, 2166 i 2170."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2019 r. poz. 912, 1495, 1655, 1802, 2089 i 2217."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2019 r. poz. 326, 912, 1655, 1802, 2089 i 2217."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 5,
+      "tekst": "Ustawa została ogłoszona w dniu 3 sierpnia 2012 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 227."
+  ]
+}

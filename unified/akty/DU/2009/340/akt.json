@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2009/340",
+  "adres": "Dz.U. 2009 nr 42 poz. 340",
+  "tytul": "Ustawa z dnia 12 lutego 2009 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie lotnisk użytku publicznego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2009-02-12",
+  "data_wejscia_w_zycie": "2009-04-17",
+  "data_ostatniej_zmiany": "2024-10-09T10:17:41",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1464.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20090340Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/340/text/U/D20090340Lj.pdf",
+    "sha256": "4e59cc078c45ea765fd7246509f8f1a687050a9fc99c99c2d2a9dd80c80ccac6",
+    "strony": 18,
+    "jednostek": 178
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 17 marca 2009 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1464."
+  ]
+}

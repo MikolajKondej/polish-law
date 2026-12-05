@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2003/844",
+  "adres": "Dz.U. 2003 nr 90 poz. 844",
+  "tytul": "Ustawa z dnia 13 marca 2003 r. o szczególnych zasadach rozwiązywania z pracownikami stosunków pracy z przyczyn niedotyczących pracowników.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2003-03-13",
+  "data_wejscia_w_zycie": "2004-01-01",
+  "data_ostatniej_zmiany": "2026-09-14T09:00:28",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1195.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20030844Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/844/text/U/D20030844Lj.pdf",
+    "sha256": "d24cedfc509c57d7afc5614166f37cfd6de3c389844149d4fef14d4903aa57ad",
+    "strony": 9,
+    "jednostek": 78
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa wdraża w zakresie swojej regulacji następujące dyrektywy: 1) dyrektywę Rady 98/59/WE z dnia 20 lipca 1998 r. w sprawie zbliżenia ustawodawstw państw członkowskich odnoszących się do zwolnień grupowych (Dz. Urz. WE L 225 z 12.08.1998, str. 16; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 5, t. 3, str. 327); 2) dyrektywę Parlamentu Europejskiego i Rady (UE) 2019/1158 z dnia 20 czerwca 2019 r. w sprawie równowagi między życiem zawodowym a prywatnym rodziców i opiekunów oraz uchylającą dyrektywę Rady 2010/18/UE (Dz. Urz. UE L 188 z 12.07.2019, str. 79)."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1195."
+  ]
+}

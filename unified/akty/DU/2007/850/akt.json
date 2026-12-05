@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2007/850",
+  "adres": "Dz.U. 2007 nr 123 poz. 850",
+  "tytul": "Ustawa z dnia 15 czerwca 2007 r. o licencji doradcy restrukturyzacyjnego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2007-06-15",
+  "data_wejscia_w_zycie": "2007-10-10",
+  "data_ostatniej_zmiany": "2026-08-10T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1007.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20070850Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/850/text/U/D20070850Lj.pdf",
+    "sha256": "92ca44a725f7e5e0fb130a081fb5abf172bd2bcc2aaa356bc4b722e471655c01",
+    "strony": 19,
+    "jednostek": 195
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1080, 1177, 1598 i 2140 oraz z 2022 r. poz. 655 i 807."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 1981, 2052, 2262, 2270, 2289, 2328 i 2459 oraz z 2022 r. poz. 1, 366, 480, 807 i 830."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 9 lipca 2007 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1007."
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schemat": 1,
+  "id": "DU/2005/1537",
+  "adres": "Dz.U. 2005 nr 183 poz. 1537",
+  "tytul": "Ustawa z dnia 29 lipca 2005 r. o nadzorze nad rynkiem kapitałowym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2005-07-29",
+  "data_wejscia_w_zycie": "2005-10-24",
+  "data_ostatniej_zmiany": "2026-10-09T09:23:12",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1161, 1222, z 2025 r. poz. 146, 1069, z 2026 r. poz. 340, 644, 1206.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20051537Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2005/1537/text/U/D20051537Lj.pdf",
+    "sha256": "2c4ca384031acf615d62ba20151d991d7dbf27da2066b6b0cac1f64184b285bf",
+    "strony": 53,
+    "jednostek": 584
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia następujących dyrektyw: 1) dyrektywy Rady 93/6/EWG z dnia 15 marca 1993 r. w sprawie adekwatności kapitałowej przedsiębiorstw inwestycyjnych i instytucji kredytowych (Dz. Urz. WE L 141 z 11.06.1993); 2) dyrektywy Rady 93/22/EWG z dnia 10 maja 1993 r. w sprawie usług inwestycyjnych w zakresie papierów wartościowych (Dz. Urz. WE L 141 z 11.06.1993, L 168 z 18.07.1995, L 290 z 17.11.2000 i L 35 z 11.02.2003); 3) dyrektywy 2000/64/WE Parlamentu Europejskiego i Rady z dnia 7 listopada 2000 r. zmieniającej dyrektywy 85/611/EWG, 92/49/EWG, 92/96/EWG oraz 93/22/EWG w odniesieniu do wymiany informacji z państwami trzecimi (Dz. Urz. WE L 290 z 17.11.2000); 4) dyrektywy 2003/6/WE Parlamentu Europejskiego i Rady z dnia 28 stycznia 2003 r. w sprawie wykorzystywania poufnych informacji i manipulacji na rynku (nadużyć na rynku) (Dz. Urz. WE L 96 z 12.04.2003); 5) dyrektywy 2002/87/WE Parlamentu Europejskiego i Rady z dnia 16 grudnia 2002 r. w sprawie dodatkowego nadzoru nad instytucjami kredytowymi, zakładami ubezpieczeń oraz przedsiębiorstwami inwestycyjnymi konglomeratu finansowego i zmieniającej dyrektywy Rady 73/239/EWG, 79/267/EWG, 92/49/EWG, 92/96/EWG, 93/6/EWG i 93/22/EWG oraz dyrektywy 98/78/WE i 2000/12/WE Parlamentu Europejskiego i Rady (Dz. Urz. WE L 35 z 11.02.2003); 6) dyrektywy 2003/71/WE Parlamentu Europejskiego i Rady z dnia 4 listopada 2003 r. w sprawie prospektu emisyjnego publikowanego w związku z publiczną ofertą lub dopuszczeniem do obrotu papierów wartościowych i zmieniającej dyrektywę 2001/34/WE (Dz. Urz. WE L 345 z 31.12.2003); 7) dyrektywy Komisji 2004/72/WE z dnia 29 kwietnia 2004 r. wykonującej dyrektywę 2003/6/WE Parlamentu Europejskiego i Rady w zakresie dopuszczalnych praktyk rynkowych, definicji informacji wewnętrznej w odniesieniu do towarowych instrumentów pochodnych, sporządzania list osób mających dostęp do informacji wewnętrznych, powiadamiania o transakcjach związanych z zarządem oraz powiadamiania o podejrzanych transakcjach (Dz. Urz. WE L 162 z 30.04.2004). Dane dotyczące ogłoszenia aktów prawa Unii Europejskiej, zamieszczone w niniejszej ustawie – z dniem uzyskania przez Rzeczpospolitą Polską członkostwa w Unii Europejskiej – dotyczą ogłoszenia tych aktów w Dzienniku Urzędowym Unii Europejskiej – wydanie specjalne."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 208 z 02.08.2013, str. 68, Dz. Urz. UE L 321 z 30.11.2013, str. 6, Dz. Urz. UE L 11 z 17.01.2015, str. 37, Dz. Urz. UE L 171 z 29.06.2016, str. 153, Dz. Urz. UE L 20 z 25.01.2017, str. 4, Dz. Urz. UE L 310 z 25.11.2017, str. 1, Dz. Urz. UE L 345 z 27.12.2017, str. 27, Dz. Urz. UE L 347 z 28.12.2017, str. 1, Dz. Urz. UE L 111 z 25.04.2019, str. 4, Dz. Urz. UE L 150 z 07.06.2019, str. 1, Dz. Urz. UE L 183 z 09.07.2019, str. 14, Dz. Urz. UE L 314 z 05.12.2019, str. 1, Dz. Urz. UE L 328 z 18.12.2019, str. 1, Dz. Urz. UE L 204 z 26.06.2020, str. 4, Dz. Urz. UE L 84 z 11.03.2021, str. 1 oraz Dz. Urz. UE L 116 z 06.04.2021, str. 25."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 171 z 29.06.2016, str. 1, Dz. Urz. UE L 175 z 30.06.2016, str. 1 oraz Dz. Urz. UE L 287 z 21.10.2016, str. 320."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 270 z 15.10.2015, str. 4 oraz Dz. Urz. UE L 175 z 30.06.2016, str. 1."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 268 z 15.10.2015, str. 1 oraz Dz. Urz. UE L 17 z 21.01.2017, str. 52."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 246 z 26.09.2017, str. 12."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 20 z 24.01.2020, str. 26 oraz Dz. Urz. UE L 405 z 02.12.2020, str. 79."
+    },
+    {
+      "numer": 8,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 2023/2869 z 20.12.2023."
+    },
+    {
+      "numer": 9,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 2024/1760 z 05.07.2024 oraz Dz. Urz. UE L 2024/3005 z 12.12.2024."
+    },
+    {
+      "numer": 10,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1429, 1606, 1615, 1667, 1860 i 2760 oraz z 2024 r. poz. 858, 859 i 863."
+    },
+    {
+      "numer": 11,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 153 z 22.05.2014, str. 1 oraz Dz. Urz. UE L 334 z 27.12.2019, str. 1."
+    },
+    {
+      "numer": 12,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 287 z 29.10.2013, str. 5, Dz. Urz. UE L 60 z 28.02.2014, str. 34, Dz. Urz. UE L 173 z 12.06.2014, str. 190, Dz. Urz. UE L 225 z 30.07.2014, str. 1, Dz. Urz. UE L 337 z 23.12.2015, str. 35, Dz. Urz. UE L 291 z 16.11.2018, str. 1, Dz. Urz. UE L 314 z 05.12.2019, str. 1 oraz Dz. Urz. UE L 334 z 27.12.2019, str. 1."
+    },
+    {
+      "numer": 13,
+      "tekst": "Zmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 257 z 28.08.2014, str. 1, Dz. Urz. UE L 175 z 30.06.2016, str. 8, Dz. Urz. UE L 188 z 13.07.2016, str. 28, Dz. Urz. UE L 273 z 08.10.2016, str. 35 oraz Dz. Urz. UE L 64 z 10.03.2017, str. 116."
+    },
+    {
+      "numer": 14,
+      "tekst": "Ustawa została ogłoszona w dniu 23 września 2005 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1161, 1222, z 2025 r. poz. 146, 1069, z 2026 r. poz. 340, 644, 1206.",
+    "Dodany pkt 5o w art. 2 wejdzie w życie z dn. 10.01.2030 r. (Dz. U. z 2026 r. poz. 644).",
+    "Dodane ust. 2e i 2f w art. 25 wejdą w życie z dn. 10.01.2030 r. (Dz. U. z 2026 r. poz. 644)."
+  ]
+}

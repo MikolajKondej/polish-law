@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2004/879",
+  "adres": "Dz.U. 2004 nr 92 poz. 879",
+  "tytul": "Ustawa z dnia 16 kwietnia 2004 r. o czasie pracy kierowców",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2004-04-16",
+  "data_wejscia_w_zycie": "2004-05-01",
+  "data_ostatniej_zmiany": "2026-12-01T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 477.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20040879Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/879/text/U/D20040879Lj.pdf",
+    "sha256": "1383539ea00a20f51d1b26628a27c19c6f1b0cfec394b08b15a658557053462f",
+    "strony": 20,
+    "jednostek": 241
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa wdraża dyrektywę 2002/15/WE Parlamentu Europejskiego i Rady z dnia 11 marca 2002 r. w sprawie organizacji czasu pracy osób wykonujących czynności w trasie w zakresie transportu drogowego (Dz. Urz. WE L 80 z 23.03.2002, str. 35)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 51 z 26.02.2008, str. 27, Dz. Urz. UE L 300 z 14.11.2009, str. 88, Dz. Urz. UE L 48 z 23.02.2011, str. 19, Dz. Urz. UE L 60 z 28.02.2014, str. 1, Dz. Urz. UE L 293 z 09.10.2014, str. 60 oraz Dz. Urz. UE L 195 z 20.07.2016, str. 83."
+    },
+    {
+      "numer": 3,
+      "tekst": "Rzeczpospolita Polska uzyskała członkostwo w Unii Europejskiej z dniem 1 maja 2004 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 477."
+  ]
+}

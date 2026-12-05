@@ -1,0 +1,51 @@
+{
+  "schemat": 1,
+  "id": "DU/2007/589",
+  "adres": "Dz.U. 2007 nr 89 poz. 589",
+  "tytul": "Ustawa z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2007-04-13",
+  "data_wejscia_w_zycie": "2007-07-01",
+  "data_ostatniej_zmiany": "2026-09-24T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1712, z 2025 r. poz. 321, 368, 620, 769, z 2026 r. poz. 160, 473.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20070589Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/589/text/U/D20070589Lj.pdf",
+    "sha256": "13cd59b679dd884ee02b995968f2d737561ea15b9a07b03b1ee81c8eb82316d9",
+    "strony": 60,
+    "jednostek": 815
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża dyrektywę Parlamentu Europejskiego i Rady 2014/54/UE z dnia 16 kwietnia 2014 r. w sprawie środków ułatwiających korzystanie z praw przyznanych pracownikom w kontekście swobodnego przepływu pracowników (Dz. Urz. UE L 128 z 30.04.2014, str. 8)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 568 i 2157, z 2021 r. poz. 2445, z 2022 r. poz. 2666 oraz z 2023 r. poz. 1586 i 1723."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1222 i 1871 oraz z 2025 r. poz. 222, 621, 622 i 769."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 103 zawiera zmiany do ustawy z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 94 zawiera zmiany do ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2001 r. poz. 1405 i 1800, z 2002 r. poz. 1360, z 2003 r. poz. 1652 i 2081, z 2004 r. poz. 1808 oraz z 2005 r. poz. 564, 926 i 1399."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1712, z 2025 r. poz. 321, 368, 620, 769, z 2026 r. poz. 160, 473."
+  ]
+}

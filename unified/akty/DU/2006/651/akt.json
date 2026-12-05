@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2006/651",
+  "adres": "Dz.U. 2006 nr 94 poz. 651",
+  "tytul": "Ustawa z dnia 27 kwietnia 2006 r. o spółdzielniach socjalnych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2006-04-27",
+  "data_wejscia_w_zycie": "2006-07-06",
+  "data_ostatniej_zmiany": "2026-07-29T09:29:50",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 48, 986.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20060651Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/651/text/U/D20060651Lj.pdf",
+    "sha256": "13d39c869a95891009fa97b22b2ca713053ec211cc352efe10fdb28b8376d6ab",
+    "strony": 14,
+    "jednostek": 170
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 769, 794, 1165, 1173 i 1235."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 5 czerwca 2006 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 48, 986."
+  ]
+}

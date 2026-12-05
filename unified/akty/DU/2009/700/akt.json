@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2009/700",
+  "adres": "Dz.U. 2009 nr 84 poz. 700",
+  "tytul": "Ustawa z dnia 24 kwietnia 2009 r. o inwestycjach w zakresie terminalu regazyfikacyjnego skroplonego gazu ziemnego w Świnoujściu",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2009-04-24",
+  "data_wejscia_w_zycie": "2009-06-04",
+  "data_ostatniej_zmiany": "2025-09-10T13:49:51",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1222.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20090700Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/700/text/U/D20090700Lj.pdf",
+    "sha256": "034dfc44481d54eba571bbcfdc6085a6e71e41ea7d014563a613dbee66d16042",
+    "strony": 56,
+    "jednostek": 552
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 731 i 1222 oraz z 2025 r. poz. 31, 179, 374 i 769."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 834, 859, 1847 i 1881 oraz z 2025 r. poz. 303 i 759."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 4 czerwca 2009 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1222."
+  ]
+}

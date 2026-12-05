@@ -1,0 +1,55 @@
+{
+  "schemat": 1,
+  "id": "DU/2004/386",
+  "adres": "Dz.U. 2004 nr 42 poz. 386",
+  "tytul": "Ustawa z dnia 11 marca 2004 r. o organizacji niektórych rynków rolnych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2004-03-11",
+  "data_wejscia_w_zycie": "2004-05-01",
+  "data_ostatniej_zmiany": "2026-08-12T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1502.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20040386Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/386/text/U/D20040386Lj.pdf",
+    "sha256": "4d766b1b0ff466b012b113d5e1dab33b3994a9aa4a74db1cc177cc82371ae6ce",
+    "strony": 44,
+    "jednostek": 526
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 556, 588, 641, 658, 760, 996, 1059, 1193 i 1195."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 119 z 21.04.2022, str. 1, Dz. Urz. UE L 181 z 07.07.2022, str. 35 oraz Dz. Urz. UE L 227 z 01.09.2022, str. 136."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 974, 1137, 1301, 1488, 1561, 2180 i 2707 oraz z 2023 r. poz. 535, 556, 996 i 1059."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 43 zawiera zmiany do ustawy z dnia 30 maja 1996 r. o rezerwach państwowych oraz zapasach obowiązkowych paliw."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2000 r. poz. 550, z 2001 r. poz. 320, 875 i 1446, z 2002 r. poz. 1085 i 2059 oraz z 2004 r. poz. 40."
+    },
+    {
+      "numer": 6,
+      "tekst": "Rzeczpospolita Polska uzyskała członkostwo w Unii Europejskiej z dniem 1 maja 2004 r."
+    },
+    {
+      "numer": 7,
+      "tekst": "Ustawa została ogłoszona w dniu 15 marca 2004 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1502."
+  ]
+}

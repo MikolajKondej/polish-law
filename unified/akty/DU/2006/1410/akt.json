@@ -1,0 +1,56 @@
+{
+  "schemat": 1,
+  "id": "DU/2006/1410",
+  "adres": "Dz.U. 2006 nr 191 poz. 1410",
+  "tytul": "Ustawa z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2006-09-08",
+  "data_wejscia_w_zycie": "2007-01-01",
+  "data_ostatniej_zmiany": "2026-10-29T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 141.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20061410Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1410/text/U/D20061410Lj.pdf",
+    "sha256": "3bd96f5cf93f07a89c472f8a2eed31af1bfd235a32099bc0e410724783c1c8d4",
+    "strony": 88,
+    "jednostek": 1171
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 117 z 03.05.2019, str. 9, Dz. Urz. UE L 334 z 27.12.2019, str. 165, Dz. Urz. UE L 130 z 24.04.2020, str. 18, Dz. Urz. UE L 241 z 08.07.2021, str. 7, Dz. Urz. UE L 70 z 08.03.2023, str. 1, Dz. Urz. UE L 80 z 20.03.2023, str. 24, Dz. Urz. UE L 2023/2197 z 20.10.2023, Dz. Urz. UE L 2024/568 z 14.02.2024 oraz Dz. Urz. UE L 2024/1860 z 09.07.2024."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1871 oraz z 2025 r. poz. 620, 1019, 1160, 1188, 1189, 1661, 1792 i 1849."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 769, 794, 1165, 1173 i 1235."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 834, 1222, 1473, 1572 i 1907 oraz z 2025 r. poz. 1795."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2001 r. poz. 1801, z 2002 r. poz. 2073, z 2003 r. poz. 391 i 1152, z 2004 r. poz. 2135 oraz z 2005 r. poz. 1365 i 2256."
+    },
+    {
+      "numer": 7,
+      "tekst": "Ustawa została ogłoszona w dniu 20 października 2006 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 141.",
+    "Dodany ust. 13 w art. 33a wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2019 r. poz. 399)."
+  ]
+}

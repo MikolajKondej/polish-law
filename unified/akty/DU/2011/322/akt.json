@@ -1,0 +1,55 @@
+{
+  "schemat": 1,
+  "id": "DU/2011/322",
+  "adres": "Dz.U. 2011 nr 63 poz. 322",
+  "tytul": "Ustawa z dnia 25 lutego 2011 r. o substancjach chemicznych i ich mieszaninach",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2011-02-25",
+  "data_wejscia_w_zycie": "2011-04-08",
+  "data_ostatniej_zmiany": "2026-10-26T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1816.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20110322Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/322/text/U/D20110322Lj.pdf",
+    "sha256": "d2aab030d9938bce5251fe5398b03d798e79fb139961648504329f5f8fcd1e7c",
+    "strony": 33,
+    "jednostek": 337
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia następujących dyrektyw: 1) dyrektywy 67/548/EWG z dnia 27 czerwca 1967 r. w sprawie zbliżenia przepisów ustawowych, wykonawczych i administracyjnych odnoszących się do klasyfikacji, pakowania i etykietowania substancji niebezpiecznych (Dz. Urz. WE L 196 z 16.08.1967, str. 1, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 13, t. 1, str. 27); 2) dyrektywy 92/58/EWG z dnia 24 czerwca 1992 r. w sprawie minimalnych wymagań dotyczących znaków bezpieczeństwa i/lub zdrowia w miejscu pracy (dziewiąta dyrektywa szczegółowa w rozumieniu art. 16 ust. 1 dyrektywy 89/391/EWG) (Dz. Urz. WE L 245 z 26.08.1992, str. 23, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 5, t. 2, str. 89); 3) dyrektywy 1999/45/WE z dnia 31 maja 1999 r. w sprawie zbliżenia przepisów ustawowych, wykonawczych i administracyjnych Państw Członkowskich odnoszących się do klasyfikacji, pakowania i etykietowania preparatów niebezpiecznych (Dz. Urz. WE L 200 z 30.07.1999, str. 1, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 13, t. 24, str. 109); 4) dyrektywy 2004/9/WE z dnia 11 lutego 2004 r. w sprawie kontroli i weryfikacji dobrej praktyki laboratoryjnej (DPL) (Dz. Urz. UE L 50 z 20.02.2004, str. 28, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 8, str. 65); 5) dyrektywy 2004/10/WE z dnia 11 lutego 2004 r. w sprawie harmonizacji przepisów ustawowych, wykonawczych i administracyjnych odnoszących się do stosowania zasad dobrej praktyki laboratoryjnej i weryfikacji jej stosowania na potrzeby badań substancji chemicznych (Dz. Urz. UE L 50 z 20.02.2004, str. 44, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 8, str. 82); 6) dyrektywy 2008/112/WE z dnia 16 grudnia 2008 r. zmieniającej dyrektywy Rady 76/768/EWG, 88/378/EWG, 1999/13/WE oraz dyrektywy 2000/53/WE, 2002/96/WE i 2004/42/WE Parlamentu Europejskiego i Rady w celu dostosowania ich do rozporządzenia (WE) nr 1272/2008 w sprawie klasyfikacji, oznakowania i pakowania substancji i mieszanin (Dz. Urz. UE L 345 z 23.12.2008, str. 68)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 87 z 31.03.2009, str. 109, Dz. Urz. UE L 330 z 10.12.2013, str. 21, Dz. Urz. UE L 235 z 01.09.2016, str. 6 oraz Dz. Urz. UE L 123 z 18.05.2018, str. 4."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 330 z 10.12.2013, str. 30, Dz. Urz. UE L 235 z 01.09.2016, str. 6 oraz Dz. Urz. UE L 123 z 18.05.2018, str. 4."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 115 z 29.04.2008, str. 1 oraz Dz. Urz. UE L 286 z 01.11.2017, str. 9."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 66 zawiera zmiany do ustawy z dnia 14 marca 1985 r. o Państwowej Inspekcji Sanitarnej."
+    },
+    {
+      "numer": 6,
+      "tekst": "Artykuł 65 zawiera zmiany do ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy."
+    },
+    {
+      "numer": 7,
+      "tekst": "Ustawa została ogłoszona w dniu 24 marca 2011 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1816."
+  ]
+}

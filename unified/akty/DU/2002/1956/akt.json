@@ -1,0 +1,59 @@
+{
+  "schemat": 1,
+  "id": "DU/2002/1956",
+  "adres": "Dz.U. 2002 nr 233 poz. 1956",
+  "tytul": "Ustawa z dnia 23 listopada 2002 r. o restrukturyzacji zobowiązań koncesyjnych operatorów stacjonarnych publicznych sieci telefonicznych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2002-11-23",
+  "data_wejscia_w_zycie": "2002-12-28",
+  "data_ostatniej_zmiany": "2026-01-30T12:40:16",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 55.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20021956Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2002/1956/text/U/D20021956Lj.pdf",
+    "sha256": "8f2abf3244f0d297d1de02f50a75e2a4e64a3b7f8a7f5bb5a6e3fa25bbadd71e",
+    "strony": 15,
+    "jednostek": 141
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2001 r. poz. 1321, 1800 i 1802, z 2002 r. poz. 253, 676 i 1360 oraz z 2003 r. poz. 424, 1070, 1188 i 1652."
+    },
+    {
+      "numer": 2,
+      "tekst": "Utraciła moc z dniem 3 września 2004 r. na podstawie art. 234 ustawy z dnia 16 lipca 2004 r. – Prawo telekomunikacyjne (Dz. U. poz. 1800), która weszła w życie z dniem 3 września 2004 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 295 i 1598, z 2024 r. poz. 619, 1685 i 1863 oraz z 2025 r. poz. 1218."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 497, 621, 622, 769, 820, 1203, 1235, 1414, 1417, 1669, 1804 i 1863."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. U. z 1950 r. poz. 349, z 1990 r. poz. 320, z 1996 r. poz. 43 i 189 oraz z 1997 r. poz. 592, 770 i 885."
+    },
+    {
+      "numer": 6,
+      "tekst": "Utraciło moc z dniem 1 października 2003 r. na podstawie art. 545 pkt 3 ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe i naprawcze (Dz. U. poz. 535), która weszła w życie z dniem 1 października 2003 r."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 340, 620, 680, 1022, 1074, 1218, 1301, 1426, 1657, 1658, 1804, 1817 i 1846."
+    },
+    {
+      "numer": 8,
+      "tekst": "Ustawa została ogłoszona w dniu 28 grudnia 2002 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 55."
+  ]
+}

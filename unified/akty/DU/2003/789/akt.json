@@ -1,0 +1,111 @@
+{
+  "schemat": 1,
+  "id": "DU/2003/789",
+  "adres": "Dz.U. 2003 nr 86 poz. 789",
+  "tytul": "Ustawa z dnia 28 marca 2003 r. o transporcie kolejowym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2003-03-28",
+  "data_wejscia_w_zycie": "2003-06-01",
+  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1324.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20030789Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/789/text/U/D20030789Lj.pdf",
+    "sha256": "60e097845e62fd0e131bccd8bbfde30e618598a72127b3523265e52973075754",
+    "strony": 250,
+    "jednostek": 3066
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża: 1) dyrektywę Rady 92/106/EWG z dnia 7 grudnia 1992 r. w sprawie ustanowienia wspólnych zasad dla niektórych typów transportu kombinowanego towarów między państwami członkowskimi (Dz. Urz. WE L 368 z 17.12.1992, str. 38); 2) dyrektywę Rady 2005/47/WE z dnia 18 lipca 2005 r. w sprawie umowy między Stowarzyszeniem Kolei Europejskich (CER) a Europejską Federacją Pracowników Transportu (ETF) w sprawie niektórych aspektów warunków pracy pracowników wykonujących pracę w trasie uczestniczących w świadczeniu interoperacyjnych usług transgranicznych w sektorze kolejowym (Dz. Urz. UE L 195 z 27.07.2005, str. 15); 3) dyrektywę 2007/59/WE Parlamentu Europejskiego i Rady z dnia 23 października 2007 r. w sprawie przyznawania uprawnień maszynistom prowadzącym lokomotywy i pociągi w obrębie systemu kolejowego Wspólnoty (Dz. Urz. UE L 315 z 03.12.2007, str. 51, Dz. Urz. UE L 184 z 25.06.2014, str. 11, Dz. Urz. UE L 146 z 03.06.2016, str. 22 oraz Dz. Urz. UE L 97 z 08.04.2019, str. 1); 4) dyrektywę Parlamentu Europejskiego i Rady 2012/34/UE z dnia 21 listopada 2012 r. w sprawie utworzenia jednolitego europejskiego obszaru kolejowego (Dz. Urz. UE L 343 z 14.12.2012, str. 32, Dz. Urz. UE L 67 z 12.03.2015, str. 32, Dz. Urz. UE L 159 z 16.06.2016, str. 23, Dz. Urz. UE L 352 z 23.12.2016, str. 1 oraz Dz. Urz. UE L 295 z 14.11.2017, str. 69); 5) dyrektywę Parlamentu Europejskiego i Rady (UE) 2016/797 z dnia 11 maja 2016 r. w sprawie interoperacyjności systemu kolei w Unii Europejskiej (Dz. Urz. UE L 138 z 26.05.2016, str. 44 oraz Dz. Urz. UE L 165 z 27.05.2020, str. 27); 6) dyrektywę Parlamentu Europejskiego i Rady (UE) 2016/798 z dnia 11 maja 2016 r. w sprawie bezpieczeństwa kolei (Dz. Urz. UE L 138 z 26.05.2016, str. 102, Dz. Urz. UE L 59 z 07.03.2017, str. 41, Dz. Urz. UE L 317 z 09.12.2019, str. 115, Dz. Urz. UE L 165 z 27.05.2020, str. 27 oraz Dz. Urz. UE L 352 z 22.10.2020, str. 1)."
+    },
+    {
+      "numer": 2,
+      "tekst": "ECM – Entity in Charge of Maintenance."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 241 z 17.09.2015, str. 1."
+    },
+    {
+      "numer": 4,
+      "tekst": "Przepisy rozdziału 2b tracą moc z dniem 31 grudnia 2030 r. na podstawie art. 77a niniejszej ustawy."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1080, 1812 i 1863 oraz z 2026 r. poz. 176, 426, 605, 607, 635, 912 i 982."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 266 z 30.09.2016, str. 8."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 240 z 16.09.2015, str. 65 oraz Dz. Urz. UE L 354 z 23.12.2016, str. 22."
+    },
+    {
+      "numer": 8,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 188 z 15.06.2020, str. 8."
+    },
+    {
+      "numer": 9,
+      "tekst": "VKM – Vehicle Keeper Marking."
+    },
+    {
+      "numer": 10,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 11,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 188 z 15.06.2020, str. 14."
+    },
+    {
+      "numer": 12,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 185 z 14.07.2015, str. 6."
+    },
+    {
+      "numer": 13,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 188 z 15.06.2020, str. 14."
+    },
+    {
+      "numer": 14,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 188 z 15.06.2020, str. 1."
+    },
+    {
+      "numer": 15,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 807, 1423 i 1661 oraz z 2026 r. poz. 25, 473 i 1046."
+    },
+    {
+      "numer": 16,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 188 z 15.06.2020, str. 11."
+    },
+    {
+      "numer": 17,
+      "tekst": "Zmiana wymienionej decyzji została ogłoszona w Dz. Urz. UE L 68 z 07.03.2012, str. 42."
+    },
+    {
+      "numer": 18,
+      "tekst": "Uchylony przez art. 3 ustawy z dnia 15 stycznia 2015 r. o zmianie ustawy o transporcie kolejowym oraz niektórych innych ustaw (Dz. U. poz. 200), która weszła w życie z dniem 25 lutego 2015 r."
+    },
+    {
+      "numer": 19,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1844 i 1846 oraz z 2026 r. poz. 426, 635, 680 i 912."
+    },
+    {
+      "numer": 20,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1998 r. poz. 668, z 1999 r. poz. 934, z 2000 r. poz. 948, 1268 i 1314 oraz z 2001 r. poz. 1800."
+    },
+    {
+      "numer": 21,
+      "tekst": "Ustawa została ogłoszona w dniu 17 maja 2003 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1324."
+  ]
+}

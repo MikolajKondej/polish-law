@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2004/1843",
+  "adres": "Dz.U. 2004 nr 179 poz. 1843",
+  "tytul": "Ustawa z dnia 17 czerwca 2004 r. o skardze na naruszenie prawa strony do rozpoznania sprawy w postępowaniu przygotowawczym prowadzonym lub nadzorowanym przez prokuratora i postępowaniu sądowym bez nieuzasadnionej zwłoki",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2004-06-17",
+  "data_wejscia_w_zycie": "2004-09-17",
+  "data_ostatniej_zmiany": "2024-03-15T09:56:03",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1725.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20041843Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/1843/text/U/D20041843Lj.pdf",
+    "sha256": "ef9fdd5489adbd1a93be992d66e83b5f39cf31518c8a8cb67911724eb4a70af7",
+    "strony": 8,
+    "jednostek": 83
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Uznany za niezgodny z Konstytucją Rzeczypospolitej Polskiej z dniem 19 lipca 2019 r. w zakresie, w jakim nie dotyczy postępowania o nadanie klauzuli wykonalności orzeczeniu wydanemu w sprawie prowadzonej w trybie ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2018 r. poz. 1360, ze zm.), na podstawie wyroku Trybunału Konstytucyjnego z dnia 3 lipca 2019 r. sygn. akt SK 14/18 (Dz. U. poz. 1349)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej Konwencji zostały ogłoszone w Dz. U. z 1995 r. poz. 175, 176 i 177, z 1998 r. poz. 962, z 2001 r. poz. 266, z 2003 r. poz. 364, z 2010 r. poz. 587, z 2014 r. poz. 1155, z 2021 r. poz. 2161 oraz z 2022 r. poz. 643."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 16 sierpnia 2004 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1725."
+  ]
+}

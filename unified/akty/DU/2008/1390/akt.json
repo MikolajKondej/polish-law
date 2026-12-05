@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2008/1390",
+  "adres": "Dz.U. 2008 nr 218 poz. 1390",
+  "tytul": "Ustawa z dnia 7 listopada 2008 r. o europejskim ugrupowaniu współpracy terytorialnej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2008-11-07",
+  "data_wejscia_w_zycie": "2009-01-09",
+  "data_ostatniej_zmiany": "2024-03-15T10:05:04",
+  "stan_na": "Opracowano na podstawie: t.j Dz. U. z 2021 r. poz. 1219.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20081390Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/1390/text/U/D20081390Lj.pdf",
+    "sha256": "9f4985e4d75ddee668c19c51864d5ad72e2d00c906c082a6f89403ebaec53e0f",
+    "strony": 9,
+    "jednostek": 102
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Przepisy ustawy wykonują postanowienia rozporządzenia (WE) nr 1082/2006 Parlamentu Europejskiego i Rady z dnia 5 lipca 2006 r. w sprawie europejskiego ugrupowania współpracy terytorialnej (EUWT) (Dz. Urz. UE L 210 z 31.07.2006, str. 19)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 288, 1492, 1517, 2275 i 2320 oraz z 2021 r. poz. 464."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 9 grudnia 2008 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j Dz. U. z 2021 r. poz. 1219."
+  ]
+}

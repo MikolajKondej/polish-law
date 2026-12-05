@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2003/1153",
+  "adres": "Dz.U. 2003 nr 124 poz. 1153",
+  "tytul": "Ustawa z dnia 22 maja 2003 r. o nadzorze ubezpieczeniowym i emerytalnym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2003-05-22",
+  "data_wejscia_w_zycie": "2004-01-01",
+  "data_ostatniej_zmiany": "2025-11-27T14:43:45",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1591.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20031153Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/1153/text/U/D20031153Lj.pdf",
+    "sha256": "ced55c680ee8c8182e915279c887503b4f58096b6a20bdbb8ec18a532b0366aa",
+    "strony": 5,
+    "jednostek": 60
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia następujących dyrektyw Wspólnot Europejskich: 1) dyrektywy 92/49/EWG z dnia 18 lipca 1992 r. w sprawie koordynacji przepisów ustawowych, wykonawczych i administracyjnych odnoszących się do ubezpieczeń bezpośrednich innych niż ubezpieczenia na życie oraz zmieniająca dyrektywy 73/239/EWG i 88/357/EWG (trzecia dyrektywa w sprawie ubezpieczeń innych niż ubezpieczenia na życie) (Dz. Urz. WE L 228 z 11.08.1992); 2) dyrektywy 98/78/WE z dnia 27 października 1998 r. w sprawie dodatkowego nadzoru nad zakładami ubezpieczeń w grupach ubezpieczeniowych (Dz. Urz. WE L 230 z 05.12.1998); 3) dyrektywy 2002/83/WE z dnia 5 listopada 2002 r. dotyczącej ubezpieczeń na życie (Dz. Urz. WE L 345 z 19.12.2002). Dane dotyczące ogłoszenia aktów prawa Unii Europejskiej, zamieszczone w niniejszej ustawie – z dniem uzyskania przez Rzeczpospolitą Polską członkostwa w Unii Europejskiej – dotyczą ogłoszenia tych aktów w Dzienniku Urzędowym Unii Europejskiej – wydanie specjalne."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1591."
+  ]
+}

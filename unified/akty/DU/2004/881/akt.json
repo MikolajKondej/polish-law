@@ -1,0 +1,47 @@
+{
+  "schemat": 1,
+  "id": "DU/2004/881",
+  "adres": "Dz.U. 2004 nr 92 poz. 881",
+  "tytul": "Ustawa z dnia 16 kwietnia 2004 r. o wyrobach budowlanych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2004-04-16",
+  "data_wejscia_w_zycie": "2004-05-01",
+  "data_ostatniej_zmiany": "2024-03-15T09:56:26",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 1213.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20040881Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/881/text/U/D20040881Lj.pdf",
+    "sha256": "359ee21eba6447203cc9514e6be7745598ce924c501d91eaf4c5362bf6990a7b",
+    "strony": 38,
+    "jednostek": 428
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa wdraża postanowienia dyrektywy 89/106/EWG z dnia 21 grudnia 1988 r. w sprawie zbliżenia ustaw i aktów wykonawczych Państw Członkowskich dotyczących wyrobów budowlanych. Niniejszą ustawą zmienia się ustawy: ustawę z dnia 7 lipca 1994 r. – Prawo budowlane, ustawę z dnia 30 sierpnia 2002 r. o systemie oceny zgodności."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 2127 i 2320 oraz z 2021 r. poz. 11, 234, 282 i 784."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 1423, 2122, 2123 i 2320 oraz z 2021 r. poz. 72, 694, 802 i 1005."
+    },
+    {
+      "numer": 5,
+      "tekst": "Rzeczpospolita Polska uzyskała członkostwo w Unii Europejskiej z dniem 1 maja 2004 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 1213."
+  ]
+}
