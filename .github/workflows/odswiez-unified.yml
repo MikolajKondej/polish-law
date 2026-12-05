@@ -7,6 +7,9 @@ on:
         description: "Odśwież wszystkie akty z listy, nie tylko zmienione"
         type: boolean
         default: false
+      limit:
+        description: "Ile aktów najwyżej w tym przebiegu (0 = bez limitu); reszta w kolejnych przebiegach"
+        default: "250"
   schedule:
     - cron: "17 3 * * *"
   push:
@@ -14,13 +17,14 @@ on:
     paths: [akty-unified.txt, .github/workflows/odswiez-unified.yml]
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: odswiez-unified
   cancel-in-progress: false
 jobs:
   odswiez:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 350
     services:
       postgres:
         image: postgres:16
@@ -56,9 +60,13 @@ jobs:
         run: |
           python scripts/wybierz.py akty-unified.txt unified/indeks/akty.json \
             "$(cat ostatni-przebieg.txt 2>/dev/null || true)" /tmp/wybrane.txt \
+            --limit "${{ github.event.inputs.limit || '250' }}" \\
             ${{ github.event.inputs.pelny == 'true' && '--pelny' || '' }}
           date -u +%Y-%m-%dT%H:%M:%S > /tmp/teraz.txt
       - name: Import i odczyt
+        # Limit czasu kroku, żeby po nim zdążyły się wykonać budowa i zapis stanu (zrobione akty nie przepadną).
+        timeout-minutes: 300
+        continue-on-error: true
         run: |
           while IFS= read -r akt; do
             python -m polish_law_toolkit import "$akt" || echo "::warning::import nieudany: $akt"
@@ -93,4 +101,12 @@ jobs:
           if git diff --cached --quiet; then echo "bez zmian"; else
             git commit -m "Odświeżenie unified: $(date -u +%F)"
             git push
+          fi
+      - name: Kolejny przebieg, jeśli zostały akty
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(cat /tmp/wybrane.txt.zostalo)" != "0" ]; then
+            echo "zostało $(cat /tmp/wybrane.txt.zostalo) aktów: uruchamiam kolejny przebieg"
+            gh workflow run odswiez-unified.yml --ref "${{ github.ref_name }}" -f limit="${{ github.event.inputs.limit || '250' }}"
           fi

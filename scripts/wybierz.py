@@ -1,7 +1,10 @@
 """Wybiera akty do odświeżenia: te z listy, których nie ma jeszcze w unified/indeks/akty.json,
 oraz te, którym ELI od ostatniego przebiegu zgłosiło zmianę (`/eli/changes/acts?since=`).
 
-Użycie: wybierz.py LISTA INDEKS OSTATNI_PRZEBIEG_ISO WYJSCIE [--pelny]
+Użycie: wybierz.py LISTA INDEKS OSTATNI_PRZEBIEG_ISO WYJSCIE [--pelny] [--limit N]
+
+`--limit N` bierze najwyżej N aktów (kolejne przebiegi biorą następne: nowe akty nie są jeszcze w indeksie);
+na stderr podaje, ile zostało.
 Bez `--pelny` i bez daty ostatniego przebiegu odświeża wszystko z listy.
 """
 import json, re, sys, urllib.request
@@ -10,6 +13,8 @@ API = "https://api.sejm.gov.pl/eli/changes/acts"
 
 
 def key(ref):
+    if re.match(r"^[A-Z]+/\d{4}/\d+$", ref):
+        return ref
     m = re.search(r"(\d{4})\s+nr\s+\d+\s+poz\.\s*(\d+)", ref)
     return f"DU/{m.group(1)}/{m.group(2)}" if m else None
 
@@ -29,6 +34,7 @@ def changed_since(since):
 
 lista, indeks, since, wyjscie = sys.argv[1:5]
 pelny = "--pelny" in sys.argv
+limit = int(sys.argv[sys.argv.index("--limit") + 1]) if "--limit" in sys.argv else 0
 refs = [l.split("#")[0].strip() for l in open(lista, encoding="utf-8")]
 refs = [r for r in refs if r]
 try:
@@ -41,5 +47,9 @@ else:
     ch = changed_since(since)
     chosen = [r for r in refs if key(r) not in have or key(r) in ch]
     print(f"zmienionych w ELI od {since}: {len(ch)}", file=sys.stderr)
+zostalo = max(0, len(chosen) - limit) if limit else 0
+chosen = chosen[:limit] if limit else chosen
+print(f"zostalo: {zostalo}", file=sys.stderr)
+open(wyjscie + ".zostalo", "w").write(str(zostalo))
 open(wyjscie, "w", encoding="utf-8").write("\n".join(chosen) + ("\n" if chosen else ""))
 print(f"do odświeżenia: {len(chosen)} z {len(refs)}", file=sys.stderr)
