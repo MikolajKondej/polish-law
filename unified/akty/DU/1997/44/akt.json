@@ -1,0 +1,44 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/44",
+  "adres": "Dz.U. 1997 nr 9 poz. 44",
+  "tytul": "Ustawa z dnia 20 grudnia 1996 r. o portach i przystaniach morskich.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1996-12-20",
+  "data_wejscia_w_zycie": "1997-08-06",
+  "data_ostatniej_zmiany": "2026-11-20T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1796, z 2026 r. poz. 176.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970044Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/44/text/U/D19970044Lj.pdf",
+    "sha256": "802418d6fc1b44569bfb86f38b9a6a1cd131853516ec7212681e520c1b77606c",
+    "strony": 29,
+    "jednostek": 310
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 136 z 09.05.2014, str. 10, Dz. Urz. UE L 126 z 14.05.2016, str. 3, Dz. Urz. UE L 128 z 19.05.2017, str. 1 oraz Dz. Urz. UE L 43 z 14.02.2019, str. 1."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 1723, 2127, 2243, 2370 i 2687 oraz z 2023 r. poz. 295."
+    },
+    {
+      "numer": 3,
+      "tekst": "Obecnie ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2022 r. poz. 1467, 1488, 2280 i 2436 oraz z 2023 r. poz. 739 i 825), która weszła w życie z dniem 1 stycznia 2001 r., na podstawie art. 629 tej ustawy."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 5 lutego 1997 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1796, z 2026 r. poz. 176.",
+    "Nowe brzmienie ust. 4 w art. 13 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176)."
+  ]
+}

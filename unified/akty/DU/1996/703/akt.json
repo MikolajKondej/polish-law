@@ -1,0 +1,52 @@
+{
+  "schemat": 1,
+  "id": "DU/1996/703",
+  "adres": "Dz.U. 1996 nr 149 poz. 703",
+  "tytul": "Ustawa z dnia 6 grudnia 1996 r. o zastawie rejestrowym i rejestrze zastawów.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1996-12-06",
+  "data_wejscia_w_zycie": "1998-01-01",
+  "data_ostatniej_zmiany": "2026-08-18T09:10:39",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2018 r. poz. 2017, z 2025 r. poz. 1792, z 2026 r. poz. 1073.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19960703Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1996/703/text/U/D19960703Lj.pdf",
+    "sha256": "247fb0f50a7708efaccc43186fdd67b1a892232bd8e651889b3edaf006e145cb",
+    "strony": 20,
+    "jednostek": 230
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2017 r. poz. 2486 i 2491 oraz z 2018 r. poz. 106, 138, 650, 685, 723, 771 i 1669."
+    },
+    {
+      "numer": 2,
+      "tekst": "Obecnie minister właściwy do spraw finansów publicznych, na podstawie art. 4 ust. 1, art. 5 pkt 3 i art. 8 ustawy z dnia 4 września 1997 r. o działach administracji rządowej (Dz. U. z 2018 r. poz. 762, 810, 1090, 1467, 1544, 1560, 1669 i 1693), która weszła w życie z dniem 1 kwietnia 1999 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 19 grudnia 1996 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2018 r. poz. 2017, z 2025 r. poz. 1792, z 2026 r. poz. 1073.",
+    "Nowe brzmienie pkt 2 w ust. 2 w art. 3 wejdzie w życie z dn. 11.05.2027 r. (Dz. U. z 2026 r. poz. 1073).",
+    "Nowe brzmienie art. 18a wejdzie w życie z dn. 11.05.2027 r. (Dz. U. z 2026 r. poz. 1073).",
+    "Nowe brzmienie pkt ust. 1 w art. 19 wejdzie w życie z dn. 11.05.2027 r. (Dz. U. z 2026 r. poz. 1073).",
+    "Nowe brzmienia ust. 2 i 4 w art. 36 wejdą w życie z dn. 11.05.2027 r. (Dz. U. z 2026 r. poz. 1073).",
+    "Dodany ust. 1a w art. 37 wejdzie w życie z dn. 11.05.2027 r. (Dz. U. z 2026 r. poz. 1073).",
+    "Dodane ust. 2b i 2c w art. 39 wejdą w życie z dn. 11.05.2027 r. (Dz. U. z 2026 r. poz. 1073).",
+    "Nowe brzmienie pkt 2 w ust. 1 w art. 40 wejdzie w życie z dn. 11.05.2027 r. (Dz. U. z 2026 r. poz. 1073).",
+    "Dodany ust. 4 w art. 40 wejdzie w życie z dn. 17.06.2027 r. (Dz. U. z 2025 r. poz. 1792).",
+    "Dodane ust. 2aa i 2ab w art. 41 wejdą w życie z dn. 11.05.2027 r. (Dz. U. z 2026 r. poz. 1073).",
+    "Ozn. ust. 1 oraz dodany ust. 2 w art. 41a wejdą w życie z dn. 11.05.2027 r. (Dz. U. z 2026 r. poz. 1073).",
+    "Nowe brzmienia ust. 2 i 2a w art. 42 wejdą w życie z dn. 11.05.2027 r. (Dz. U. z 2026 r. poz. 1073).",
+    "Dodany ust. 2b oraz nowe brzmienie ust. 3 w art. 42 wejdą w życie z dn. 11.05.2027 r. (Dz. U. z 2026 r. poz. 1073).",
+    "Nowe brzmienie art. 43 wejdzie w życie z dn. 11.05.2027 r. (Dz. U. z 2026 r. poz. 1073)."
+  ]
+}

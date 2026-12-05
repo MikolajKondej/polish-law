@@ -1,0 +1,55 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/1196",
+  "adres": "Dz.U. 2001 nr 111 poz. 1196",
+  "tytul": "Ustawa z dnia 24 sierpnia 2001 r. o restrukturyzacji hutnictwa żelaza i stali.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-08-24",
+  "data_wejscia_w_zycie": "2001-10-21",
+  "data_ostatniej_zmiany": "2024-03-15T09:59:47",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 2216.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20011196Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/1196/text/U/D20011196Lj.pdf",
+    "sha256": "de8faefa7ef9901ef1e78fccc983ebcabd8192f2ede9c257027a8dd2543dc798",
+    "strony": 14,
+    "jednostek": 187
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie tytuł ustawy brzmi: o komercjalizacji i niektórych uprawnieniach pracowników, na podstawie art. 14 pkt 1 ustawy z dnia 16 grudnia 2016 r. – Przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym (Dz. U. poz. 2260), która weszła w życie z dniem 1 stycznia 2017 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Dział administracji rządowej – Skarb Państwa został zniesiony na podstawie art. 23 pkt 1 ustawy z dnia 16 grudnia 2016 r. – Przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym (Dz. U. poz. 2260), która weszła w życie z dniem 1 stycznia 2017 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa utraciła moc z dniem 1 lipca 2015 r. na podstawie art. 111 ustawy z dnia 15 stycznia 2015 r. o obligacjach (Dz. U. poz. 238), która weszła w życie z dniem 1 lipca 2015 r."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa utraciła moc z dniem 2 marca 2004 r. na podstawie art. 225 ustawy z dnia 29 stycznia 2004 r. – Prawo zamówień publicznych (Dz. U. poz. 177), która weszła w życie z dniem 2 marca 2004 r."
+    },
+    {
+      "numer": 5,
+      "tekst": "Obecnie instytut badawczy na podstawie art. 49 ustawy z dnia 30 kwietnia 2010 r. – Przepisy wprowadzające ustawy reformujące system nauki (Dz. U. poz. 620), która weszła w życie z dniem 1 października 2010 r."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa utraciła moc z dniem 1 października 2010 r. na podstawie art. 8 ustawy z dnia 30 kwietnia 2010 r. – Przepisy wprowadzające ustawy reformujące system nauki (Dz. U. poz. 620), która weszła w życie z dniem 1 października 2010 r."
+    },
+    {
+      "numer": 7,
+      "tekst": "Ustawa została ogłoszona w dniu 6 października 2001 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 2216."
+  ]
+}

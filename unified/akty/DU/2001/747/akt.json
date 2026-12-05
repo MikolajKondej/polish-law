@@ -1,0 +1,51 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/747",
+  "adres": "Dz.U. 2001 nr 72 poz. 747",
+  "tytul": "Ustawa z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-06-07",
+  "data_wejscia_w_zycie": "2002-01-14",
+  "data_ostatniej_zmiany": "2026-06-09T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 757, z 2026 r. poz. 605.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20010747Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/747/text/U/D20010747Lj.pdf",
+    "sha256": "1e96255a49473308fc5ddb26969809426e26f745a7f08e3e67e9c792df623b5a",
+    "strony": 86,
+    "jednostek": 972
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża: 1) dyrektywę Rady 91/271/EWG z dnia 21 maja 1991 r. dotyczącą oczyszczania ścieków komunalnych (Dz. Urz. WE L 135 z 30.05.1991, str. 40 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 2, str. 26, Dz. Urz. WE L 67 z 07.03.1998, str. 29 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 4, str. 27, Dz. Urz. UE L 284 z 31.10.2003, str. 1 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 1, t. 4, str. 447, Dz. Urz. UE L 311 z 21.11.2008, str. 1 oraz Dz. Urz. UE L 353 z 28.12.2013, str. 8); 2) dyrektywę 2000/60/WE Parlamentu Europejskiego i Rady z dnia 23 października 2000 r. ustanawiającą ramy wspólnotowego działania w dziedzinie polityki wodnej (Dz. Urz. WE L 327 z 22.12.2000, str. 1 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 5, str. 275, Dz. Urz. WE L 331 z 15.12.2001, str. 1 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 6, str. 358, Dz. Urz. UE L 81 z 20.03.2008, str. 60, Dz. Urz. UE L 348 z 24.12.2008, str. 84, Dz. Urz. UE L 140 z 05.06.2009, str. 114, Dz. Urz. UE L 226 z 24.08.2013, str. 1, Dz. Urz. UE L 353 z 28.12.2013, str. 8, Dz. Urz. UE L 311 z 31.10.2014, str. 32 oraz Dz. Urz. UE L 158 z 06.05.2021, str. 23); 3) dyrektywę Rady 2013/51/EURATOM z dnia 22 października 2013 r. określającą wymogi dotyczące ochrony zdrowia ludności w odniesieniu do substancji promieniotwórczych w wodzie przeznaczonej do spożycia przez ludzi (Dz. Urz. UE L 296 z 07.11.2013, str. 12); 4) dyrektywę Parlamentu Europejskiego i Rady (UE) 2020/2184 z dnia 16 grudnia 2020 r. w sprawie jakości wody przeznaczonej do spożycia przez ludzi (Dz. Urz. UE L 435 z 23.12.2020, str. 1)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 245 z 29.09.2003, str. 4 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 7, str. 614, Dz. Urz. UE L 100 z 08.04.2006, str. 3, Dz. Urz. UE L 179 z 07.07.2007, str. 59, Dz. Urz. UE L 60 z 05.03.2008, str. 17, Dz. Urz. UE L 188 z 18.07.2009, str. 14, Dz. Urz. UE L 189 z 27.06.2014, str. 1, Dz. Urz. UE L 327 z 12.11.2014, str. 9, Dz. Urz. UE L 37 z 13.02.2015, str. 24, Dz. Urz. UE L 35 z 10.02.2017, str. 10, Dz. Urz. UE L 117 z 05.05.2017, str. 1, Dz. Urz. UE L 198 z 25.07.2019, str. 241, Dz. Urz. UE L 231 z 06.09.2019, str. 1 oraz Dz. Urz. UE L 2024/908 z 20.03.2024."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 153 z 12.06.2008, str. 42, Dz. Urz. UE L 277 z 18.10.2008, str. 7, Dz. Urz. UE L 87 z 31.03.2009, str. 109, Dz. Urz. UE L 160 z 12.06.2013, str. 19, Dz. Urz. UE L 222 z 17.08.2016, str. 114 oraz Dz. Urz. UE L 74 z 04.03.2021, str. 3."
+    },
+    {
+      "numer": 4,
+      "tekst": "Aktualną wysokość stawki opłaty za wydanie decyzji zatwierdzającej taryfę ogłasza minister właściwy do spraw gospodarki wodnej, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, nie później niż do dnia 1 sierpnia każdego roku, na rok następny, na podstawie art. 24d ust. 3 i 4."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1429, 1606, 1615, 1667, 1860 i 2760."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 13 lipca 2001 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 757, z 2026 r. poz. 605."
+  ]
+}

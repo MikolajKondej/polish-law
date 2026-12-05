@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1999/548",
+  "adres": "Dz.U. 1999 nr 53 poz. 548",
+  "tytul": "Ustawa z dnia 7 maja 1999 r. o odpowiedzialności majątkowej funkcjonariuszy Policji, Straży Granicznej, Straży Marszałkowskiej, Służby Celno-Skarbowej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Więziennej, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego i Centralnego Biura Antykorupcyjnego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1999-05-07",
+  "data_wejscia_w_zycie": "1999-09-20",
+  "data_ostatniej_zmiany": "2024-03-15T11:34:13",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2018 r. poz. 2349.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19990548Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1999/548/text/U/D19990548Lj.pdf",
+    "sha256": "0e2500abdb5672405a9b8c179509202320a0af43a1594e8ff400ef5cca7c77cf",
+    "strony": 6,
+    "jednostek": 64
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 19 czerwca 1999 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2018 r. poz. 2349."
+  ]
+}

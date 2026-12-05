@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2002/1069",
+  "adres": "Dz.U. 2002 nr 126 poz. 1069",
+  "tytul": "Ustawa z dnia 5 lipca 2002 r. o świadczeniu przez prawników zagranicznych pomocy prawnej w Rzeczypospolitej Polskiej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2002-07-05",
+  "data_wejscia_w_zycie": "2003-02-10",
+  "data_ostatniej_zmiany": "2026-10-19T13:16:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 823, z 2026 r. poz. 1290.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20021069Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2002/1069/text/U/D20021069Lj.pdf",
+    "sha256": "9a080ea06899587d72c27dabe8c3366e50004c4b852ef56f2cb497bb54bb32c0",
+    "strony": 23,
+    "jednostek": 200
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia dyrektywy Rady 77/249/EWG z dnia 22 marca 1977 r. mającej na celu ułatwienie skutecznego korzystania przez prawników ze swobody świadczenia usług (Dz. Urz. WE L 78 z 26.03.1977, str. 17, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 6, tom 1, str. 52, z późn. zm.) oraz dyrektywy Parlamentu Europejskiego i Rady 98/5/WE z dnia 16 lutego 1998 r. mającej na celu ułatwienie stałego wykonywania zawodu prawnika w państwie członkowskim innym niż państwo uzyskania kwalifikacji zawodowych (Dz. Urz. WE L 77 z 14.03.1998, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 6, tom 3, str. 83, z późn. zm.)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 9 sierpnia 2002 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Rzeczpospolita Polska uzyskała członkostwo w Unii Europejskiej w dniu 1 maja 2004 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 823, z 2026 r. poz. 1290."
+  ]
+}

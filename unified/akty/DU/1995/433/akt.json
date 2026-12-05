@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/1995/433",
+  "adres": "Dz.U. 1995 nr 86 poz. 433",
+  "tytul": "Ustawa z dnia 22 czerwca 1995 r. o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1995-06-22",
+  "data_wejscia_w_zycie": "1995-08-09",
+  "data_ostatniej_zmiany": "2026-02-05T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1270.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19950433Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1995/433/text/U/D19950433Lj.pdf",
+    "sha256": "2716e8199483e508bedcfe8023cf65039171814e8729174cb36e541c26c2c84f",
+    "strony": 44,
+    "jednostek": 506
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1429, 1606, 1615, 1667, 1860 i 2760 oraz z 2024 r. poz. 858, 859, 863 i 1222."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 26 lipca 1995 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1270."
+  ]
+}

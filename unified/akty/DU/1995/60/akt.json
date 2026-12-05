@@ -1,0 +1,26 @@
+{
+  "schemat": 1,
+  "id": "DU/1995/60",
+  "adres": "Dz.U. 1995 nr 13 poz. 60",
+  "tytul": "Ustawa z dnia 5 stycznia 1995 r. o dopłatach do oprocentowania niektórych kredytów bankowych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1995-01-05",
+  "data_wejscia_w_zycie": "1995-03-02",
+  "data_ostatniej_zmiany": "2024-03-15T11:31:28",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2013 r. poz. 370.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19950060Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1995/60/text/U/D19950060Lj.pdf",
+    "sha256": "6bda514661b3822e2a7405ca2d8e26b3c4e894e6bb3ea20cea5a2ab1d7d43471",
+    "strony": 6,
+    "jednostek": 69
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2013 r. poz. 370."
+  ]
+}

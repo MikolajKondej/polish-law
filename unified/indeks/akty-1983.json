@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-05T19:55:34+00:00",
+  "wygenerowano": "2026-12-05T21:25:05+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -35,6 +35,23 @@
       "md": "akty/DU/1983/173/akt.md",
       "json": "akty/DU/1983/173/akt.json",
       "jednostki": "akty/DU/1983/173/jednostki.jsonl",
+      "wersji": 1
+    },
+    {
+      "id": "DU/1983/207",
+      "adres": "Dz.U. 1983 nr 45 poz. 207",
+      "tytul": "Ustawa z dnia 28 lipca 1983 r. o podatku od spadków i darowizn.",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 1983,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 478, 775.",
+      "jednostek": 236,
+      "sha256": "2aaad85242d272ca2bd61995cd3cac1422046efb34ed63045a3d88accb41973c",
+      "katalog": "akty/DU/1983/207",
+      "md": "akty/DU/1983/207/akt.md",
+      "json": "akty/DU/1983/207/akt.json",
+      "jednostki": "akty/DU/1983/207/jednostki.jsonl",
       "wersji": 1
     }
   ]

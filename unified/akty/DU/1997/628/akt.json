@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/628",
+  "adres": "Dz.U. 1997 nr 101 poz. 628",
+  "tytul": "Ustawa z dnia 19 czerwca 1997 r. o zakazie stosowania wyrobów zawierających azbest.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-06-19",
+  "data_wejscia_w_zycie": "1997-09-28",
+  "data_ostatniej_zmiany": "2025-12-11T13:32:08",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1708.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970628Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/628/text/U/D19970628Lj.pdf",
+    "sha256": "c021a6127c8b4ddabfb202c45b827b69fbc8bc2c3f121e7594e8f18866d5e6e3",
+    "strony": 10,
+    "jednostek": 58
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia następujących dyrektyw Wspólnot Europejskich: 1) dyrektywy Rady 76/769/EWG z dnia 27 lipca 1976 r. w sprawie zbliżenia przepisów ustawowych, wykonawczych i administracyjnych Państw Członkowskich odnoszących się do ograniczeń we wprowadzaniu do obrotu i stosowaniu niektórych substancji i preparatów niebezpiecznych (Dz. Urz. WE L 262 z 27.09.1976), 2) dyrektywy Komisji 1999/77/WE z dnia 26 lipca 1999 r. dostosowującej po raz szósty do postępu technicznego załącznik I do dyrektywy 76/769/EWG w sprawie zbliżenia przepisów ustawowych, wykonawczych i administracyjnych Państw Członkowskich odnoszących się do ograniczeń we wprowadzaniu do obrotu i stosowaniu niektórych substancji i preparatów niebezpiecznych (azbest) (Dz. Urz. WE L 207 z 06.08.1999; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 13, t. 24, str. 193–195). Dane dotyczące aktów prawa Unii Europejskiej ogłoszonych przed dniem 1 maja 2004 r., zamieszczone w niniejszej ustawie, dotyczą ogłoszenia tych aktów w Dzienniku Urzędowym Unii Europejskiej – wydanie specjalne."
+    },
+    {
+      "numer": 2,
+      "tekst": "Nr CAS to numer w rejestrze Chemical Abstracts Service."
+    },
+    {
+      "numer": 3,
+      "tekst": "Obecnie Narodowego Funduszu Zdrowia na podstawie art. 195 pkt 1 ustawy z dnia 23 stycznia 2003 r. o powszechnym ubezpieczeniu w Narodowym Funduszu Zdrowia (Dz. U. poz. 391), która weszła w życie z dniem 1 kwietnia 2003 r.; zgodnie z art. 229 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. poz. 2135), która weszła w życie z dniem 1 października 2004 r."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 28 sierpnia 1997 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1708."
+  ]
+}

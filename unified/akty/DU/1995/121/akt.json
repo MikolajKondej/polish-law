@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1995/121",
+  "adres": "Dz.U. 1995 nr 23 poz. 121",
+  "tytul": "Ustawa z dnia 5 stycznia 1995 r. o fundacji - Zakład Narodowy imienia Ossolińskich.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1995-01-05",
+  "data_wejscia_w_zycie": "1995-06-09",
+  "data_ostatniej_zmiany": "2024-03-15T11:31:23",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2017 r. poz. 1881.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19950121Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1995/121/text/U/D19950121Lj.pdf",
+    "sha256": "9fe99efae569a424fe2812968a7162224eb34d25a3b6eae67515574931091bc0",
+    "strony": 6,
+    "jednostek": 66
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 9 marca 1995 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2017 r. poz. 1881."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/1353",
+  "adres": "Dz.U. 2001 nr 123 poz. 1353",
+  "tytul": "Ustawa z dnia 24 sierpnia 2001 r. o Żandarmerii Wojskowej i wojskowych organach porządkowych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-08-24",
+  "data_wejscia_w_zycie": "2002-01-01",
+  "data_ostatniej_zmiany": "2026-11-02T14:31:03",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 159, 815, 1281.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20011353Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/1353/text/U/D20011353Lj.pdf",
+    "sha256": "7e2986ce63b645659502841c6da94c5cc6633442700b489503387ea461cffeb7",
+    "strony": 74,
+    "jednostek": 744
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 622, 769, 820, 1083, 1160, 1216, 1409, 1413 i 1423 oraz z 2026 r. poz. 26."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1863 oraz z 2025 r. poz. 146, 820, 923, 1014, 1069, 1216 i 1556."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 497, 621, 622, 769, 820, 1203, 1235, 1414, 1417, 1669, 1804 i 1863."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 159, 815, 1281."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schemat": 1,
+  "id": "DU/2000/440",
+  "adres": "Dz.U. 2000 nr 39 poz. 440",
+  "tytul": "Ustawa z dnia 16 marca 2000 r. o Chrześcijańskiej Akademii Teologicznej w Warszawie.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2000-03-16",
+  "data_wejscia_w_zycie": "2000-06-01",
+  "data_ostatniej_zmiany": "2024-03-15T09:49:37",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20000440Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2000/440/text/U/D20000440Lj.pdf",
+    "sha256": "1a4183e7aad2e5b2f72f5445a85a560152c4b016c8ae5e7f2fa16e495bb33172",
+    "strony": 2,
+    "jednostek": 14
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 17 maja 2000 r."
+    }
+  ],
+  "noty_na_marginesie": []
+}

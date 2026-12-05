@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2002/1301",
+  "adres": "Dz.U. 2002 nr 156 poz. 1301",
+  "tytul": "Ustawa z dnia 29 sierpnia 2002 r. o stanie wojennym oraz o kompetencjach Naczelnego Dowódcy Sił Zbrojnych i zasadach jego podległości konstytucyjnym organom Rzeczypospolitej Polskiej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2002-08-29",
+  "data_wejscia_w_zycie": "2002-10-26",
+  "data_ostatniej_zmiany": "2026-11-26T15:13:19",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1543.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20021301Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2002/1301/text/U/D20021301Lj.pdf",
+    "sha256": "f9d7f9eced5b51861327933326124cb2ac1ac682d2888cf8d007e8b9cab2e18b",
+    "strony": 21,
+    "jednostek": 232
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Uchylony przez art. 736 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. poz. 655), która weszła w życie z dniem 23 kwietnia 2022 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 25 września 2002 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1543."
+  ]
+}

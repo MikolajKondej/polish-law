@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/24",
+  "adres": "Dz.U. 2001 nr 4 poz. 24",
+  "tytul": "Ustawa z dnia 15 grudnia 2000 r. o zasadach zbywania mieszkań będących własnością przedsiębiorstw państwowych, niektórych spółek handlowych z udziałem Skarbu Państwa, państwowych osób prawnych oraz niektórych mieszkań będących własnością Skarbu Państwa.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2000-12-15",
+  "data_wejscia_w_zycie": "2001-02-07",
+  "data_ostatniej_zmiany": "2024-03-15T10:00:36",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2016 r. poz. 52.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20010024Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/24/text/U/D20010024Lj.pdf",
+    "sha256": "e1f1bb676cba7eb931bd31efd7d8edb27f7d30a4747c3009f9044491ca86d80d",
+    "strony": 4,
+    "jednostek": 45
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2015 r. poz. 978, 1260 i 1844."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 16 grudnia 2015 r. w sprawie ogłoszenia jednolitego tekstu ustawy o zasadach zbywania mieszkań będących własnością przedsiębiorstw państwowych, niektórych spółek handlowych z udziałem Skarbu Państwa, państwowych osób prawnych oraz niektórych mieszkań będących własnością Skarbu Państwa (Dz. U. z 2016 r. poz. 52)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 23 stycznia 2001 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2016 r. poz. 52."
+  ]
+}

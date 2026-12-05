@@ -1,0 +1,119 @@
+{
+  "schemat": 1,
+  "id": "DU/1989/154",
+  "adres": "Dz.U. 1989 nr 29 poz. 154",
+  "tytul": "Ustawa z dnia 17 maja 1989 r. o stosunku Państwa do Kościoła Katolickiego w Rzeczypospolitej Polskiej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1989-05-17",
+  "data_wejscia_w_zycie": "1989-05-23",
+  "data_ostatniej_zmiany": "2026-05-12T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1966.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19890154Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1989/154/text/U/D19890154Lj.pdf",
+    "sha256": "6329185cbe098abbe450279390a79941296823b15f25d05adfb2880eb97311d9",
+    "strony": 31,
+    "jednostek": 415
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie Rzeczypospolitej Polskiej, na podstawie art. 1 pkt 8 ustawy z dnia 29 grudnia 1989 r. o zmianie Konstytucji Polskiej Rzeczypospolitej Ludowej (Dz. U. poz. 444), która weszła w życie z dniem 31 grudnia 1989 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Obecnie Konstytucji Rzeczypospolitej Polskiej z dnia 2 kwietnia 1997 r. (Dz. U. poz. 483, z 2001 r. poz. 319, z 2006 r. poz. 1471 oraz z 2009 r. poz. 946), która weszła w życie z dniem 17 października 1997 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Obecnie Rzeczypospolitej Polskiej, na podstawie art. 1 pkt 4 ustawy, o której mowa w odnośniku 1."
+    },
+    {
+      "numer": 4,
+      "tekst": "Obecnie Konferencja Wyższych Przełożonych Zakonów Męskich w Polsce, na podstawie obwieszczenia Ministra Spraw Wewnętrznych i Administracji z dnia 8 marca 2017 r. w sprawie zmiany nazwy Konferencji Wyższych Przełożonych Zakonnych Męskich na Konferencję Wyższych Przełożonych Zakonów Męskich w Polsce (M.P. poz. 278)."
+    },
+    {
+      "numer": 5,
+      "tekst": "Obecnie Konferencja Wyższych Przełożonych Żeńskich Zgromadzeń Zakonnych w Polsce, na podstawie obwieszczenia Ministra Spraw Wewnętrznych i Administracji z dnia 24 sierpnia 2016 r. w sprawie zmiany nazwy Konferencji Wyższych Przełożonych Zakonnych Żeńskich na Konferencję Wyższych Przełożonych Żeńskich Zgromadzeń Zakonnych w Polsce (M.P. poz. 896)."
+    },
+    {
+      "numer": 6,
+      "tekst": "Obecnie Akademia Katolicka w Warszawie oraz jej dwie sekcje: Collegium Joanneum i Collegium Bobolanum, na podstawie obwieszczenia Ministra Spraw Wewnętrznych i Administracji z dnia 20 stycznia 2021 r. w sprawie zmiany nazwy Papieskiego Wydziału Teologicznego w Warszawie oraz jego dwóch sekcji: św. Jana Chrzciciela i św. Andrzeja Boboli „Bobolanum” na Akademia Katolicka w Warszawie oraz jej dwie sekcje: Collegium Joanneum i Collegium Bobolanum (M.P. poz. 113)."
+    },
+    {
+      "numer": 7,
+      "tekst": "Obecnie ministra właściwego do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych, na podstawie art. 4 ust. 1, art. 5 pkt 25 i art. 30 pkt 1 ustawy z dnia 4 września 1997 r. o działach administracji rządowej (Dz. U. z 2022 r. poz. 2512), która weszła w życie z dniem 1 kwietnia 1999 r."
+    },
+    {
+      "numer": 8,
+      "tekst": "Obecnie minister właściwy do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych, na podstawie art. 4 ust. 1, art. 5 pkt 25 i art. 30 pkt 1 ustawy, o której mowa w odnośniku 7."
+    },
+    {
+      "numer": 9,
+      "tekst": "Obecnie ministrem właściwym do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych, na podstawie art. 4 ust. 1, art. 5 pkt 25 i art. 30 pkt 1 ustawy, o której mowa w odnośniku 7."
+    },
+    {
+      "numer": 10,
+      "tekst": "Obecnie ministra właściwego do spraw oświaty i wychowania, na podstawie art. 4 ust. 1, art. 5 pkt 15 i art. 20 ust. 1 ustawy, o której mowa w odnośniku 7."
+    },
+    {
+      "numer": 11,
+      "tekst": "Utracił moc z dniem 1 stycznia 1999 r., na podstawie art. 170 pkt 12 ustawy z dnia 6 lutego 1997 r. o powszechnym ubezpieczeniu zdrowotnym (Dz. U. poz. 153), która weszła w życie z dniem 1 stycznia 1999 r., w zakresie uregulowanym w wymienionej ustawie."
+    },
+    {
+      "numer": 12,
+      "tekst": "Ustawa utraciła moc z dniem 1 września 2005 r. na podstawie art. 276 pkt 3 ustawy z dnia 27 lipca 2005 r. – Prawo o szkolnictwie wyższym (Dz. U. poz. 1365), która weszła w życie z dniem 1 września 2005 r.; ustawa ta utraciła moc z dniem 1 października 2018 r. na podstawie art. 169 pkt 3 ustawy z dnia 3 lipca 2018 r. – Przepisy wprowadzające ustawę – Prawo o szkolnictwie wyższym i nauce (Dz. U. poz. 1669), która weszła w życie z dniem 1 października 2018 r."
+    },
+    {
+      "numer": 13,
+      "tekst": "Obecnie minister właściwy do spraw oświaty i wychowania, na podstawie art. 4 ust. 1, art. 5 pkt 15 i art. 20 ust. 1 ustawy, o której mowa w odnośniku 7."
+    },
+    {
+      "numer": 14,
+      "tekst": "Obecnie minister właściwy do spraw zdrowia, na podstawie art. 4 ust. 1, art. 5 pkt 28 i art. 33 ust. 1 ustawy, o której mowa w odnośniku 7."
+    },
+    {
+      "numer": 15,
+      "tekst": "Obecnie zakładach leczniczych podmiotów leczniczych, na podstawie art. 40 ustawy z dnia 10 czerwca 2016 r. o zmianie ustawy o działalności leczniczej oraz niektórych innych ustaw (Dz. U. poz. 960), która weszła w życie z dniem 15 lipca 2016 r."
+    },
+    {
+      "numer": 16,
+      "tekst": "Utracił moc z dniem 1 września 1998 r., na podstawie art. 257 § 2 pkt 2 lit. b ustawy z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. poz. 557 i 1083), która weszła w życie z dniem 1 września 1998 r."
+    },
+    {
+      "numer": 17,
+      "tekst": "Narodowe plany społeczno-gospodarcze obowiązywały na podstawie ustawy z dnia 26 lutego 1982 r. o planowaniu społeczno-gospodarczym (Dz. U. z 1987 r. poz. 26 i 181, z 1988 r. poz. 134 i 327 oraz z 1989 r. poz. 22, 192 i 439), która została uchylona z dniem 17 grudnia 1990 r. na podstawie art. 1 ustawy z dnia 30 listopada 1990 r. o uchyleniu ustawy o planowaniu społeczno-gospodarczym oraz o zmianie niektórych ustaw (Dz. U. poz. 505 oraz z 1991 r. poz. 56), która weszła w życie z dniem 17 grudnia 1990 r."
+    },
+    {
+      "numer": 18,
+      "tekst": "Fundusz gminny i fundusz miejski zostały zniesione z dniem 1 stycznia 1991 r., na podstawie art. 1 ust. 1 pkt 12 ustawy z dnia 14 grudnia 1990 r. o zniesieniu i likwidacji niektórych funduszy (Dz. U. poz. 517), która weszła w życie z dniem 1 stycznia 1991 r."
+    },
+    {
+      "numer": 19,
+      "tekst": "Podatek wyrównawczy obowiązywał na podstawie ustawy z dnia 28 lipca 1983 r. o podatku wyrównawczym (Dz. U. poz. 188, z 1984 r. poz. 268, z 1988 r. poz. 254, z 1989 r. poz. 192 oraz z 1991 r. poz. 345), która została uchylona z dniem 1 stycznia 1992 r., na podstawie art. 54 ust. 1 pkt 3 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. poz. 350), która weszła w życie z dniem 1 stycznia 1992 r."
+    },
+    {
+      "numer": 20,
+      "tekst": "Z dniem 21 czerwca 2011 r., na podstawie wyroku Trybunału Konstytucyjnego z dnia 8 czerwca 2011 r. sygn. akt K 3/09 (Dz. U. poz. 748)."
+    },
+    {
+      "numer": 21,
+      "tekst": "Od dnia 1 stycznia 1990 r. w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”."
+    },
+    {
+      "numer": 22,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. U. z 1946 r. poz. 30, z 1949 r. poz. 293 i 335, z 1950 r. poz. 401 i 489, z 1964 r. poz. 276 oraz z 1985 r. poz. 167."
+    },
+    {
+      "numer": 23,
+      "tekst": "Ustawa została ogłoszona w dniu 23 maja 1989 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1966."
+  ]
+}

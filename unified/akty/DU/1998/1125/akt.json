@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/1998/1125",
+  "adres": "Dz.U. 1998 nr 162 poz. 1125",
+  "tytul": "Ustawa z dnia 18 grudnia 1998 r. o pracownikach sądów i prokuratury.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1998-12-18",
+  "data_wejscia_w_zycie": "1998-12-30",
+  "data_ostatniej_zmiany": "2026-03-25T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1332.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19981125Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1998/1125/text/U/D19981125Lj.pdf",
+    "sha256": "3ed8900614d4add33edd020bcecf59bc4f17e514c9eff723eec648ede89f0c1d",
+    "strony": 12,
+    "jednostek": 147
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji służy stosowaniu rozporządzenia Rady (UE) 2017/1939 z dnia 12 października 2017 r. wdrażającego wzmocnioną współpracę w zakresie ustanowienia Prokuratury Europejskiej (Dz. Urz. UE L 283 z 31.10.2017, str. 1 oraz Dz. Urz. UE L 431 z 21.12.2020, str. 1)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 30 grudnia 1998 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1332."
+  ]
+}

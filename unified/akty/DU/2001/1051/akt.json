@@ -1,0 +1,37 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/1051",
+  "adres": "Dz.U. 2001 nr 97 poz. 1051",
+  "tytul": "Ustawa z dnia 6 lipca 2001 r. o zachowaniu narodowego charakteru strategicznych zasobów naturalnych kraju.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-07-06",
+  "data_wejscia_w_zycie": "2001-09-11",
+  "data_ostatniej_zmiany": "2024-03-15T09:59:54",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20011051Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/1051/text/U/D20011051Lj.pdf",
+    "sha256": "a4e119a6953b59203d8c82d26972c61ffaa61048146f898db11469e0cacdf523",
+    "strony": 2,
+    "jednostek": 19
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2006 r. poz. 934, 1217, 1399 i 1834, z 2007 r. poz. 125 i 556, z 2008 r. poz. 865, 958, 1227 i 1505, z 2009 r. poz. 97, z 2010 r. poz. 278 i 489 oraz z 2011 r. poz. 622 i 766."
+    },
+    {
+      "numer": 2,
+      "tekst": "Obecnie ustawa z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze (Dz. U. z 2017 r. poz. 2126 oraz z 2018 r. poz. 650 i 723), która weszła w życie z dniem 1 stycznia 2012 r. na podstawie art. 225 tej ustawy."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 11 września 2001 r."
+    }
+  ],
+  "noty_na_marginesie": []
+}

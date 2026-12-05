@@ -1,0 +1,47 @@
+{
+  "schemat": 1,
+  "id": "DU/1990/95",
+  "adres": "Dz.U. 1990 nr 16 poz. 95",
+  "tytul": "Ustawa z dnia 8 marca 1990 r. o samorządzie gminnym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1990-03-08",
+  "data_wejscia_w_zycie": "1990-05-27",
+  "data_ostatniej_zmiany": "2026-10-29T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 662, 912, 1273.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19900095Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1990/95/text/U/D19900095Lj.pdf",
+    "sha256": "0d6a0df5cbd6e9a95d0b7da3588633bb70006f47958d8735d768863c33b42d57",
+    "strony": 71,
+    "jednostek": 946
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Z dniem 6 października 2006 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 26 września 2006 r. sygn. akt K 1/06 (Dz. U. poz. 1337)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1080, 1812 i 1863 oraz z 2026 r. poz. 176, 426, 605, 607 i 635."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa weszła w życie z dniem 27 maja 1990 r. na podstawie art. 1 ustawy z dnia 10 maja 1990 r. – Przepisy wprowadzające ustawę o samorządzie terytorialnym i ustawę o pracownikach samorządowych (Dz. U. poz. 191, 253 i 541, z 1991 r. poz. 151, z 1992 r. poz. 20, z 1993 r. poz. 180, z 1994 r. poz. 3 i 285, z 1996 r. poz. 102 i 496, z 1997 r. poz. 43, z 2002 r. poz. 1271, z 2004 r. poz. 1492, z 2017 r. poz. 653 oraz z 2020 r. poz. 462), która weszła w życie z dniem 27 maja 1990 r."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 19 marca 1990 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 662, 912, 1273.",
+    "Nowe brzmienie ust. 1 i dodany ust. 1a w art. 10e wejdą w życie z dn. 1.09.2026 r. (Dz. U. z 2023 r. poz. 1688, z 2024 r. poz. 1824 oraz z 2025 r. poz. 527, z 2026 r. poz. 781).",
+    "Nowe brzmienie ust. 2 w art. 36 oraz dodane zd. drugie w ust. 2 w art. 37 wejdą w życie z dn. 30.03.2027 r. (Dz. U. z 2026 r. poz. 1273).",
+    "Przepis uchylający zd. drugie w ust. 4 oraz dodany ust. 5 w art. 37 wejdą w życie z dn. 30.03.2027 r. (Dz. U. z 2026 r. poz. 1273).",
+    "Dodany art. 37e wejdzie w życie z dn. 30.03.2027 r. (Dz. U. z 2026 r. poz. 1273)."
+  ]
+}

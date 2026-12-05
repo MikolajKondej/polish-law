@@ -1,0 +1,59 @@
+{
+  "schemat": 1,
+  "id": "DU/1993/82",
+  "adres": "Dz.U. 1993 nr 18 poz. 82",
+  "tytul": "Ustawa z dnia 3 lutego 1993 r. o restrukturyzacji finansowej przedsiębiorstw i banków oraz o zmianie niektórych ustaw.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1993-02-03",
+  "data_wejscia_w_zycie": "1993-03-17",
+  "data_ostatniej_zmiany": "2024-03-15T11:33:46",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2018 r. poz. 1439.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19930082Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1993/82/text/U/D19930082Lj.pdf",
+    "sha256": "364d30f22fb8203a4a881315054d753090ed0001b0f16d13b0c6565690b144f1",
+    "strony": 17,
+    "jednostek": 218
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Z uwzględnieniem przepisów ustawy z dnia 7 lipca 1994 r. o denominacji złotego (Dz. U. poz. 386 oraz z 1995 r. poz. 79), która weszła w życie z dniem 1 stycznia 1995 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1982 r. poz. 289, z 1984 r. poz. 268, z 1985 r. poz. 50, z 1988 r. poz. 325, z 1989 r. poz. 23, 176, 192 i 443, z 1990 r. poz. 198, z 1991 r. poz. 442 i 475 oraz z 1992 r. poz. 86 i 251."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2017 r. poz. 2494 oraz z 2018 r. poz. 106, 138, 317, 398, 650, 685, 858, 912, 1076 i 1162."
+    },
+    {
+      "numer": 4,
+      "tekst": "Z dniem 7 maja 1996 r., tj. z dniem ogłoszenia obwieszczenia Prezesa Trybunału Konstytucyjnego z dnia 23 kwietnia 1996 r. o utracie mocy obowiązującej art. 24 ust. 3 i art. 28 w zakresie dotyczącym art. 24 ust. 3 ustawy o restrukturyzacji finansowej przedsiębiorstw i banków oraz o zmianie niektórych ustaw (Dz. U. poz. 235), wydanego w wykonaniu orzeczenia Trybunału Konstytucyjnego z dnia 27 czerwca 1995 r. sygn. K 4/94."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2017 r. poz. 1475, 1954 i 2491 oraz z 2018 r. poz. 138, 398, 1000, 1009 i 1104."
+    },
+    {
+      "numer": 6,
+      "tekst": "Utracił moc w zakresie dotyczącym art. 24 ust. 3 z dniem 7 maja 1996 r., tj. z dniem ogłoszenia obwieszczenia Prezesa Trybunału Konstytucyjnego, o którym mowa w odnośniku 4, wydanego w wykonaniu orzeczenia Trybunału Konstytucyjnego z dnia 27 czerwca 1995 r. sygn. K 4/94."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zamieszczony w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 lipca 2018 r. w sprawie ogłoszenia jednolitego tekstu ustawy o restrukturyzacji finansowej przedsiębiorstw i banków oraz o zmianie niektórych ustaw (Dz. U. poz. 1439)."
+    },
+    {
+      "numer": 8,
+      "tekst": "Ustawa została ogłoszona w dniu 4 marca 1993 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2018 r. poz. 1439."
+  ]
+}

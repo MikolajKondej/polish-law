@@ -1,0 +1,67 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/251",
+  "adres": "Dz.U. 1997 nr 41 poz. 251",
+  "tytul": "Ustawa z dnia 20 lutego 1997 r. o stosunku Państwa do gmin wyznaniowych żydowskich w Rzeczypospolitej Polskiej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-02-20",
+  "data_wejscia_w_zycie": "1997-05-11",
+  "data_ostatniej_zmiany": "2025-12-08T00:00:00",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2014 r. poz. 1798.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970251Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/251/text/U/D19970251Lj.pdf",
+    "sha256": "4767c549d750c226919a76ea992924e84e356f902f17aa79fc9fb7385a371172",
+    "strony": 13,
+    "jednostek": 148
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie: ministra właściwego do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych, na podstawie art. 4 ust 1, art. 5 pkt 25 i art. 30 pkt 1 ustawy z dnia 4 września 1997 r. o działach administracji rządowej (Dz. U. z 2013 r. poz. 743 i 984 oraz z 2014 r. poz. 496, 829, 915, 932 i 1533), która weszła w życie z dniem 1 kwietnia 1999 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Obecnie: ministra właściwego do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych"
+    },
+    {
+      "numer": 3,
+      "tekst": "Z dniem 1 września 1998 r. utraciły moc przepisy o stosunku Państwa do Kościołów, dotyczące wykonywania praktyk religijnych osób skazanych i tymczasowo aresztowanych, na podstawie art. 257 § 2 pkt 2 lit. b ustawy z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. Nr 90, poz. 557 i Nr 160, poz. 1083)."
+    },
+    {
+      "numer": 4,
+      "tekst": "Obecnie: przedsiębiorstwach podmiotów leczniczych, stosownie do art. 218 ust. 2 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2013 r. poz. 217), która weszła w życie z dniem 1 lipca 2011 r."
+    },
+    {
+      "numer": 5,
+      "tekst": "Obecnie: przedsiębiorstwa podmiotów leczniczych."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1990 r. Nr 43, poz. 253 i Nr 92, poz. 541, z 1991 r. Nr 34, poz. 151, z 1992 r. Nr 6, poz. 20, z 1993 r. Nr 40, poz. 180, z 1994 r. Nr 1, poz. 3 i Nr 65, poz. 285, z 1996 r. Nr 23, poz. 102 i Nr 106, poz. 496 oraz z 1997 r. Nr 9, poz. 43."
+    },
+    {
+      "numer": 7,
+      "tekst": "Obecnie: ministra właściwego do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych."
+    },
+    {
+      "numer": 8,
+      "tekst": "Obecnie: ministra właściwego do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych."
+    },
+    {
+      "numer": 9,
+      "tekst": "Obecnie: minister właściwy do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych."
+    },
+    {
+      "numer": 10,
+      "tekst": "Ustawa została ogłoszona w dniu 26 kwietnia 1997 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2014 r. poz. 1798."
+  ]
+}

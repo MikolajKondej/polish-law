@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/1545",
+  "adres": "Dz.U. 2001 nr 138 poz. 1545",
+  "tytul": "Ustawa z dnia 18 września 2001 r. Kodeks morski.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-09-18",
+  "data_wejscia_w_zycie": "2002-06-05",
+  "data_ostatniej_zmiany": "2026-10-15T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1309, z 2026 r. poz. 1004.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20011545Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/1545/text/U/D20011545Lj.pdf",
+    "sha256": "855cf2159e4134270ad8231dfdec2c82823254bd3c0ac82228e462bb46baa2b9",
+    "strony": 112,
+    "jednostek": 1391
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa weszła w życie z dniem 5 czerwca 2002 r., na podstawie art. 1 ustawy z dnia 18 września 2001 r. – Przepisy wprowadzające ustawę – Kodeks morski (Dz. U. poz. 1546), która weszła w życie z dniem 5 czerwca 2002 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1309, z 2026 r. poz. 1004."
+  ]
+}

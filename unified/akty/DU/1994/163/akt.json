@@ -1,0 +1,52 @@
+{
+  "schemat": 1,
+  "id": "DU/1994/163",
+  "adres": "Dz.U. 1994 nr 43 poz. 163",
+  "tytul": "Ustawa z dnia 4 marca 1994 r. o zakładowym funduszu świadczeń socjalnych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1994-03-04",
+  "data_wejscia_w_zycie": "1994-03-30",
+  "data_ostatniej_zmiany": "2026-09-16T12:00:02",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 288, z 2026 r. poz. 25, 1123.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19940163Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1994/163/text/U/D19940163Lj.pdf",
+    "sha256": "1850f1cbb205e51a5ec899909b952095f8046fe2a3f0bf10e518bee1f424fd48",
+    "strony": 13,
+    "jednostek": 129
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie ministrem właściwym do spraw pracy i ministrem właściwym do spraw zabezpieczenia społecznego, na podstawie art. 4 ust. 1, art. 5 pkt 16 i 26 oraz art. 21 i art. 31 ustawy z dnia 4 września 1997 r. o działach administracji rządowej (Dz. U. z 2022 r. poz. 2512 oraz z 2023 r. poz. 2029), która weszła w życie z dniem 1 kwietnia 1999 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Obecnie ministrem właściwym do spraw finansów publicznych, na podstawie art. 4 ust. 1, art. 5 pkt 3 i art. 8 ustawy, o której mowa w odnośniku 1."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 13 zawiera zmiany do ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 14 zawiera zmiany do ustawy z dnia 12 września 1990 r. o szkolnictwie wyższym."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 30 marca 1994 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 288, z 2026 r. poz. 25, 1123.",
+    "Nowe brzmienie pkt 1 w art. 2 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1123)."
+  ]
+}

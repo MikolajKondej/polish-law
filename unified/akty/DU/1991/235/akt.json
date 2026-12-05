@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/1991/235",
+  "adres": "Dz.U. 1991 nr 55 poz. 235",
+  "tytul": "Ustawa z dnia 23 maja 1991 r. o organizacjach pracodawców.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1991-05-23",
+  "data_wejscia_w_zycie": "1991-07-27",
+  "data_ostatniej_zmiany": "2025-04-09T09:20:10",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 423.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19910235Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1991/235/text/U/D19910235Lj.pdf",
+    "sha256": "1a4c91ba92da87b9042e5785fb2bacef6df628b731584bd2e6849ad55c6a21a9",
+    "strony": 7,
+    "jednostek": 90
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 568 i 2157, z 2021 r. poz. 2445, z 2022 r. poz. 2666, z 2023 r. poz. 1586 i 1723 oraz z 2025 r. poz. 39."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 26 czerwca 1991 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 423."
+  ]
+}

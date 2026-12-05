@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1985/91",
+  "adres": "Dz.U. 1985 nr 21 poz. 91",
+  "tytul": "Ustawa z dnia 18 kwietnia 1985 r. o rybactwie śródlądowym.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1985-04-18",
+  "data_wejscia_w_zycie": "1985-07-01",
+  "data_ostatniej_zmiany": "2026-04-21T13:28:19",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 883, 1795.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19850091Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1985/91/text/U/D19850091Lj.pdf",
+    "sha256": "9d9cf80969337b7dd04932a63a1e75f1011f9c9704536e77fcecc2da2cd074bc",
+    "strony": 39,
+    "jednostek": 513
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 317 z 23.11.2016, str. 4."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 883, 1795."
+  ]
+}

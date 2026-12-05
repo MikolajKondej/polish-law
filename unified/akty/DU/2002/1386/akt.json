@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2002/1386",
+  "adres": "Dz.U. 2002 nr 169 poz. 1386",
+  "tytul": "Ustawa z dnia 12 września 2002 r. o normalizacji.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2002-09-12",
+  "data_wejscia_w_zycie": "2003-01-01",
+  "data_ostatniej_zmiany": "2026-03-12T00:00:00",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2015 r. poz. 1483.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20021386Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2002/1386/text/U/D20021386Lj.pdf",
+    "sha256": "baa59b6d72b75a9eae89e53fdde6c3794ed417e0d0a39160a51c38637178e2a3",
+    "strony": 15,
+    "jednostek": 222
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2013 r. poz. 1645, z 2014 r. poz. 1877 oraz z 2015 r. poz. 1322."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1995 r. Nr 95, poz. 471, z 1997 r. Nr 121, poz. 770, z 2000 r. Nr 43, poz. 489 i Nr 110, poz. 1166 oraz z 2002 r. Nr 135, poz. 1145."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2015 r. poz. 1483."
+  ]
+}

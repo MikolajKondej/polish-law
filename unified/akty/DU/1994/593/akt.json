@@ -1,0 +1,51 @@
+{
+  "schemat": 1,
+  "id": "DU/1994/593",
+  "adres": "Dz.U. 1994 nr 122 poz. 593",
+  "tytul": "Ustawa z dnia 12 października 1994 r. o samorządowych kolegiach odwoławczych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1994-10-12",
+  "data_wejscia_w_zycie": "1994-12-05",
+  "data_ostatniej_zmiany": "2026-03-27T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2018 r. poz. 570.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19940593Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1994/593/text/U/D19940593Lj.pdf",
+    "sha256": "c90e5e21bb347c00778102022b6783f321ef2bd48ad2a59362957cf209681edb",
+    "strony": 14,
+    "jednostek": 217
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2017 r. poz. 648, 768, 935, 1428, 1537, 2169 i 2491 oraz z 2018 r. poz. 106, 138 i 398."
+    },
+    {
+      "numer": 2,
+      "tekst": "Obecnie renta z tytułu niezdolności do pracy, na podstawie art. 10 ust. 3 ustawy z dnia 28 czerwca 1996 r. o zmianie niektórych ustaw o zaopatrzeniu emerytalnym i o ubezpieczeniu społecznym (Dz. U. poz. 461), która weszła w życie z dniem 1 września 1997 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Obecnie niezdolność do pracy, na podstawie art. 10 ust. 2 pkt 4 ustawy, o której mowa w odnośniku 2."
+    },
+    {
+      "numer": 4,
+      "tekst": "Obecnie całkowita niezdolność do pracy oraz niezdolność do samodzielnej egzystencji, na podstawie art. 10 ust. 2 pkt 1 ustawy, o której mowa w odnośniku 2."
+    },
+    {
+      "numer": 5,
+      "tekst": "Obecnie całkowita niezdolność do pracy, na podstawie art. 10 ust. 2 pkt 2 ustawy, o której mowa w odnośniku 2."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 21 listopada 1994 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2018 r. poz. 570."
+  ]
+}

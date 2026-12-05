@@ -1,0 +1,26 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/164",
+  "adres": "Dz.U. 1997 nr 30 poz. 164",
+  "tytul": "Ustawa z dnia 6 marca 1997 r. o zrekompensowaniu okresowego niepodwyższania płac w sferze budżetowej oraz utraty niektórych wzrostów lub dodatków do emerytur i rent.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-03-06",
+  "data_wejscia_w_zycie": "1997-04-12",
+  "data_ostatniej_zmiany": "2024-03-15T11:36:13",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2000 r. Nr 23, poz. 294, z 2008 r. Nr 171, poz. 1056.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970164Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/164/text/U/D19970164Lj.pdf",
+    "sha256": "d463f801cd8ade700842afef375f59bbbfa2481e99adabacf5007da4f3e9e537",
+    "strony": 11,
+    "jednostek": 89
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2000 r. Nr 23, poz. 294, z 2008 r. Nr 171, poz. 1056."
+  ]
+}

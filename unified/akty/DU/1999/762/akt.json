@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/1999/762",
+  "adres": "Dz.U. 1999 nr 69 poz. 762",
+  "tytul": "Ustawa z dnia 9 lipca 1999 r. o utworzeniu Uniwersytetu Warmińsko-Mazurskiego w Olsztynie.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1999-07-09",
+  "data_wejscia_w_zycie": "1999-09-04",
+  "data_ostatniej_zmiany": "2024-03-15T11:34:27",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2019 r. poz. 1284.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19990762Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1999/762/text/U/D19990762Lj.pdf",
+    "sha256": "0dd6a4ac16b8f45641d4c6d7247c60c3bc77ee4e3d497d45e90a9607b12f14dd",
+    "strony": 3,
+    "jednostek": 32
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1992 r. poz. 254 i 314, z 1994 r. poz. 3, 163, 509 i 591, z 1996 r. poz. 34 i 110, z 1997 r. poz. 153, 590, 661, 770 i 943, z 1998 r. poz. 310, 668, 1115 i 1118, z 2000 r. poz. 1268 i 1314, z 2001 r. poz. 924, 1129, 1193, 1194 i 1383, z 2002 r. poz. 33, 34, 1239, 1271 i 1683, z 2003 r. poz. 595, 1176, 1304 i 2081, z 2004 r. poz. 959, 1206, 1598 i 1845 oraz z 2005 r. poz. 71, 187 i 788."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa utraciła moc z dniem 1 września 2005 r. na podstawie art. 276 pkt 2 ustawy z dnia 27 lipca 2005 r. – Prawo o szkolnictwie wyższym (Dz. U. poz. 1365), która weszła w życie z dniem 1 września 2005 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 20 sierpnia 1999 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2019 r. poz. 1284."
+  ]
+}

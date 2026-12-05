@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/812",
+  "adres": "Dz.U. 2001 nr 76 poz. 812",
+  "tytul": "Ustawa z dnia 22 czerwca 2001 r. o wykonywaniu Konwencji o zakazie prowadzenia badań, produkcji, składowania i użycia broni chemicznej oraz o zniszczeniu jej zapasów.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-06-22",
+  "data_wejscia_w_zycie": "2001-10-26",
+  "data_ostatniej_zmiany": "2024-03-15T10:00:48",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2018 r. 359.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20010812Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/812/text/U/D20010812Lj.pdf",
+    "sha256": "e27aa59b3ba455696a11c3495719005dbd63fc80f4136bf645b57ce593587037",
+    "strony": 15,
+    "jednostek": 163
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie ustawa z dnia 2 lipca 2004 r. o swobodzie działalności gospodarczej (Dz. U. z 2017 r. poz. 2168 i 2290) na podstawie art. 86 ustawy z dnia 2 lipca 2004 r. – Przepisy wprowadzające ustawę o swobodzie działalności gospodarczej (Dz. U. poz. 1808, z 2006 r. poz. 1636, z 2008 r. poz. 888, z 2009 r. poz. 97 oraz z 2011 r. poz. 764), która weszła w życie z dniem 21 sierpnia 2004 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2016 r. poz. 2255, z 2017 r. poz. 88, 244, 379, 708, 768, 1086, 1321, 2409 i 2491 oraz z 2018 r. poz. 106 i 138."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 25 lipca 2001 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2018 r. 359."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/1989/106",
+  "adres": "Dz.U. 1989 nr 20 poz. 106",
+  "tytul": "Ustawa z dnia 7 kwietnia 1989 r. o związkach zawodowych rolników indywidualnych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1989-04-07",
+  "data_wejscia_w_zycie": "1989-04-10",
+  "data_ostatniej_zmiany": "2024-07-15T11:02:14",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 908.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19890106Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1989/106/text/U/D19890106Lj.pdf",
+    "sha256": "81354167dfc0f3066b42b1de9e5d9feed74307c5eb4b833bca131c36cf43c90f",
+    "strony": 5,
+    "jednostek": 62
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie w Rzeczypospolitej Polskiej jest 16 województw utworzonych na podstawie art. 2 ust. 1 ustawy z dnia 24 lipca 1998 r. o wprowadzeniu zasadniczego trójstopniowego podziału terytorialnego państwa (Dz. U. poz. 603 i 656, z 1999 r. poz. 1182 oraz z 2001 r. poz. 497), która weszła w życie z dniem 28 lipca 1998 r.; województwa zostały utworzone z dniem 1 stycznia 1999 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1273, 1407, 1429, 1641, 1693 i 1872 oraz z 2024 r. poz. 858."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 10 kwietnia 1989 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 908."
+  ]
+}

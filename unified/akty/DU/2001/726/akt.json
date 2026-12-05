@@ -1,0 +1,29 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/726",
+  "adres": "Dz.U. 2001 nr 70 poz. 726",
+  "tytul": "Ustawa z dnia 7 czerwca 2001 r. o ustanowieniu Medalu za Zasługi dla Policji oraz Medalu imienia podkomisarza Policji Andrzeja Struja",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-06-07",
+  "data_wejscia_w_zycie": "2001-08-07",
+  "data_ostatniej_zmiany": "2024-09-05T10:33:08",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20010726Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/726/text/U/D20010726Lj.pdf",
+    "sha256": "a48d406e2a4e4cd2ed106fcf8b07a5ccf665f7aa25770b110ab2cd631e835aaa",
+    "strony": 8,
+    "jednostek": 61
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 7 lipca 2001 r."
+    }
+  ],
+  "noty_na_marginesie": []
+}

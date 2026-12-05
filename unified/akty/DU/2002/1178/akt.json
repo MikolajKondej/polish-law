@@ -1,0 +1,38 @@
+{
+  "schemat": 1,
+  "id": "DU/2002/1178",
+  "adres": "Dz.U. 2002 nr 141 poz. 1178",
+  "tytul": "Ustawa z dnia 27 lipca 2002 r. Prawo dewizowe.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2002-07-27",
+  "data_wejscia_w_zycie": "2002-10-01",
+  "data_ostatniej_zmiany": "2026-10-08T16:02:47",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1131, z 2026 r. poz. 1206.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20021178Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2002/1178/text/U/D20021178Lj.pdf",
+    "sha256": "3ae82d39552f5eb7addcaf3eca5a6b40d80cb6dae087e414e2185b214bcfa186",
+    "strony": 23,
+    "jednostek": 295
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Utracił moc z dniem 1 maja 2004 r. w zakresie, w jakim dotyczy art. 10 ust. 1 pkt 2, na podstawie art. 62 pkt 1 niniejszej ustawy."
+    },
+    {
+      "numer": 2,
+      "tekst": "Utracił moc z dniem 1 maja 2004 r. w zakresie, w jakim dotyczy art. 10 ust. 1 pkt 4, na podstawie art. 62 pkt 2 niniejszej ustawy."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1131, z 2026 r. poz. 1206.",
+    "Nowe brzmienie lit. b w pkt 20 w ust. 1 w art. 2 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
+    "Zmiana w ust. 2 w art. 11 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
+    "Zmiana w ust. 2 w art. 30 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206)."
+  ]
+}

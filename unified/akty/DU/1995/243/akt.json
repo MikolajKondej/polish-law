@@ -1,0 +1,47 @@
+{
+  "schemat": 1,
+  "id": "DU/1995/243",
+  "adres": "Dz.U. 1995 nr 47 poz. 243",
+  "tytul": "Ustawa z dnia 16 marca 1995 r. o zapobieganiu zanieczyszczaniu morza przez statki.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1995-03-16",
+  "data_wejscia_w_zycie": "1995-08-10",
+  "data_ostatniej_zmiany": "2024-12-13T10:18:56",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1786.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19950243Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1995/243/text/U/D19950243Lj.pdf",
+    "sha256": "ffce06093728c53c8b871dd59efcd1fc1055847bc85d1c18d979b0279447e06c",
+    "strony": 66,
+    "jednostek": 671
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża dyrektywy: 1) dyrektywę Rady 1999/32/WE z dnia 26 kwietnia 1999 r. odnoszącą się do redukcji zawartości siarki w niektórych paliwach ciekłych oraz zmieniającą dyrektywę 93/12/EWG (Dz. Urz. WE L 121 z 11.05.1999, str. 13, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 13, t. 24, str. 17); 2) dyrektywę Parlamentu Europejskiego i Rady (UE) 2019/883 z dnia 17 kwietnia 2019 r. w sprawie portowych urządzeń do odbioru odpadów ze statków, zmieniającą dyrektywę 2010/65/UE i uchylającą dyrektywę 2000/59/WE (Dz. Urz. UE L 151 z 07.06.2019, str. 116); 3) dyrektywę Parlamentu Europejskiego i Rady 2009/15/WE z dnia 23 kwietnia 2009 r. w sprawie wspólnych reguł i norm dotyczących organizacji dokonujących inspekcji i przeglądów na statkach oraz odpowiednich działań administracji morskich (Dz. Urz. UE L 131 z 28.05.2009, str. 47); 4) dyrektywę Parlamentu Europejskiego i Rady 2009/16/WE z dnia 23 kwietnia 2009 r. w sprawie kontroli przeprowadzanej przez państwo portu (Dz. Urz. UE L 131 z 28.05.2009, str. 57, z późn. zm.); 5) dyrektywę Parlamentu Europejskiego i Rady 2012/33/UE z dnia 21 listopada 2012 r. zmieniającą dyrektywę Rady 1999/32/WE w zakresie zawartości siarki w paliwach żeglugowych (Dz. Urz. UE L 327 z 27.11.2012, str. 1)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej konwencji zostały ogłoszone w Dz. U. z 1987 r. poz. 102, z 2016 r. poz. 1979, z 2017 r. poz. 1449, z 2018 r. poz. 1714 i 1970, z 2020 r. poz. 2118, z 2021 r. poz. 1905, z 2022 r. poz. 842, 2211 i 2537 oraz z 2023 r. poz. 2033."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 297 z 15.10.2014, str. 42."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 320 z 26.11.2016, str. 1."
+    },
+    {
+      "numer": 5,
+      "tekst": "Ustawa została ogłoszona w dniu 9 maja 1995 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1786."
+  ]
+}

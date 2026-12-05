@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1991/351",
+  "adres": "Dz.U. 1991 nr 81 poz. 351",
+  "tytul": "Ustawa z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1991-08-24",
+  "data_wejscia_w_zycie": "1991-09-25",
+  "data_ostatniej_zmiany": "2026-09-29T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 188, z 2026 r. poz. 815.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19910351Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1991/351/text/U/D19910351Lj.pdf",
+    "sha256": "a950ec23ef1b44025680d0f4ef8a0c05fd1bad8588337affc531f298e0685f97",
+    "strony": 49,
+    "jednostek": 617
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 11 września 1991 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 188, z 2026 r. poz. 815."
+  ]
+}

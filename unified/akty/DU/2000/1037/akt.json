@@ -1,0 +1,119 @@
+{
+  "schemat": 1,
+  "id": "DU/2000/1037",
+  "adres": "Dz.U. 2000 nr 94 poz. 1037",
+  "tytul": "Ustawa z dnia 15 września 2000 r. Kodeks spółek handlowych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2000-09-15",
+  "data_wejscia_w_zycie": "2001-01-01",
+  "data_ostatniej_zmiany": "2026-11-05T09:12:15",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 18, 96, z 2026 r. poz. 176, 187, 644, 1440.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20001037Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf",
+    "sha256": "d8cc6a72ef1028ee7a76cc17ac265e42b9454ff007cdf166affb97daaf510e28",
+    "strony": 345,
+    "jednostek": 4273
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji transpozycji następujących dyrektyw Wspólnot Europejskich: 1) pierwszej dyrektywy Rady 68/151/EWG z dnia 9 marca 1968 r. w sprawie koordynacji gwarancji, jakie są wymagane w Państwach Członkowskich od spółek w rozumieniu art. 58 akapit drugi Traktatu, w celu uzyskania ich równoważności w całej Wspólnocie, dla zapewnienia ochrony interesów zarówno wspólników, jak i osób trzecich (Dz. Urz. WE L 65 z 14.03.1968, str. 8, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 17, t. 1, str. 3, z późn. zm.); 2) drugiej dyrektywy Rady 77/91/EWG z dnia 13 grudnia 1976 r. w sprawie koordynacji gwarancji, jakie są wymagane w Państwach Członkowskich od spółek w rozumieniu art. 58 akapit drugi Traktatu, w celu uzyskania ich równoważności, dla ochrony interesów zarówno wspólników, jak i osób trzecich w zakresie tworzenia spółki akcyjnej, jak również utrzymania i zmian jej kapitału (Dz. Urz. WE L 26 z 31.01.1977, str. 1, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 17, t. 1, str. 8, z późn. zm.); 3) trzeciej dyrektywy Rady 78/855/EWG z dnia 9 października 1978 r. wydanej na podstawie art. 54 ust. 3 lit. g Traktatu, dotyczącej łączenia się spółek akcyjnych (Dz. Urz. WE L 295 z 20.10.1978, str. 36, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 17, t. 1, str. 42, z późn. zm.); 4) szóstej dyrektywy Rady 82/891/EWG z dnia 17 grudnia 1982 r. wydanej na podstawie art. 54 ust. 3 lit. g Traktatu, dotyczącej podziału spółek akcyjnych (Dz. Urz. WE L 378 z 31.12.1982, str. 47, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 17, t. 1, str. 50, z późn. zm.); 5) jedenastej dyrektywy Rady 89/666/EWG z dnia 21 grudnia 1989 r. dotyczącej wymogów ujawniania informacji odnośnie do oddziałów utworzonych w Państwie Członkowskim przez niektóre rodzaje spółek podlegających prawu innego państwa (Dz. Urz. WE L 395 z 30.12.1989, str. 36, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 17, t. 1, str. 100, z późn. zm.); 6) dwunastej dyrektywy Rady 89/667/EWG w sprawie prawa spółek z dnia 21 grudnia 1989 r. dotyczącej jednoosobowych spółek z ograniczoną odpowiedzialnością (Dz. Urz. WE L 395 z 30.12.1989, str. 40, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 17, t. 1, str. 104, z późn. zm.); 7) dyrektywy Parlamentu Europejskiego i Rady 2001/17/WE z dnia 19 marca 2001 r. w sprawie reorganizacji i likwidacji zakładów ubezpieczeń (Dz. Urz. WE L 110 z 20.04.2001, str. 28; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 6, t. 4, str. 3); 8) dyrektywy Parlamentu Europejskiego i Rady 2001/24/WE z dnia 4 kwietnia 2001 r. w sprawie reorganizacji i likwidacji instytucji kredytowych (Dz. Urz. WE L 125 z 05.05.2001, str. 15; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 6, t. 4, str. 15)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 2642 oraz z 2023 r. poz. 289, 614, 1030, 1429, 1606, 1615 i 1860."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 1726, 1855, 2339 i 2600 oraz z 2023 r. poz. 289, 818, 852, 1234, 1834, 1860 i 1963."
+    },
+    {
+      "numer": 4,
+      "tekst": "Uznany za niezgodny z Konstytucją z dniem 19 kwietnia 2023 r. w zakresie, w jakim nie przewiduje możliwości, aby pozwany były członek zarządu spółki z ograniczoną odpowiedzialnością uwolnił się od odpowiedzialności poprzez wykazanie, że wierzytelność, stwierdzona orzeczeniem, na podstawie którego wszczęto przeciwko spółce bezskuteczną egzekucję, nie istnieje, w sytuacji, w której orzeczenie zapadło w postępowaniu wszczętym po dacie utraty przez pozwanego statusu członka zarządu spółki, na podstawie wyroku Trybunału Konstytucyjnego z dnia 12 kwietnia 2023 r. sygn. akt P 5/19 (Dz. U. poz. 739)."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 497, 621, 622, 769, 820, 1203, 1235, 1414, 1417, 1669, 1804 i 1863."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 173 z 12.06.2014, str. 190, Dz. Urz. UE L 132 z 20.05.2017, str. 1, Dz. Urz. UE L 22 z 22.01.2021, str. 1, Dz. Urz. UE L 2023/2864 z 20.12.2023 oraz Dz. Urz. UE L 2025/1 z 08.01.2025."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 2024/1760 z 05.07.2024 oraz Dz. Urz. UE L 2024/3005 z 12.12.2024."
+    },
+    {
+      "numer": 8,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 208 z 02.08.2013, str. 68, Dz. Urz. UE L 321 z 30.11.2013, str. 6, Dz. Urz. UE L 11 z 17.01.2015, str. 37, Dz. Urz. UE L 171 z 29.06.2016, str. 153, Dz. Urz. UE L 20 z 25.01.2017, str. 2, Dz. Urz. UE L 310 z 25.11.2017, str. 1, Dz. Urz. UE L 345 z 27.12.2017, str. 27, Dz. Urz. UE L 347 z 28.12.2017, str. 1, Dz. Urz. UE L 74 z 16.03.2018, str. 3, Dz. Urz. UE L 111 z 25.04.2019, str. 4, Dz. Urz. UE L 150 z 07.06.2019, str. 1, Dz. Urz. UE L 314 z 05.12.2019, str. 1, Dz. Urz. UE L 328 z 18.12.2019, str. 1, Dz. Urz. UE L 204 z 26.06.2020, str. 4, Dz. Urz. UE L 335 z 13.10.2020, str. 20, Dz. Urz. UE L 405 z 02.12.2020, str. 79, Dz. Urz. UE L 84 z 11.03.2021, str. 1, Dz. Urz. UE L 116 z 06.04.2021, str. 25 oraz Dz. Urz. UE L 275 z 25.10.2022, str. 1."
+    },
+    {
+      "numer": 9,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 85 z 01.04.2016, str. 6, Dz. Urz. UE L 346 z 20.12.2016, str. 111, Dz. Urz. UE L 236 z 14.09.2017, str. 14, Dz. Urz. UE L 227 z 10.09.2018, str. 1, Dz. Urz. UE L 161 z 18.06.2019, str. 1, Dz. Urz. UE L 289 z 08.11.2019, str. 3, Dz. Urz. UE L 92 z 26.03.2020, str. 1, Dz. Urz. UE L 277 z 02.08.2021, str. 14 oraz Dz. Urz. UE L 2 z 06.01.2022, str. 8."
+    },
+    {
+      "numer": 10,
+      "tekst": "Utracił moc z dniem 26 stycznia 2024 r. rozumiany w ten sposób, że swoim zakresem regulacyjnym, z mocy samej ustawy – Kodeks spółek handlowych, obejmują także jednostki publicznej radiofonii i telewizji, w rozumieniu ustawy o radiofonii i telewizji, na podstawie wyroku Trybunału Konstytucyjnego z dnia 18 stycznia 2024 r. sygn. akt K 29/23 (Dz. U. poz. 96). Wyrok Trybunału Konstytucyjnego został opublikowany w Dz. U. z adnotacją: „Zgodnie z wyrokami Europejskiego Trybunału Praw Człowieka w sprawach: Xero Flor w Polsce Sp. z o.o. p. Polsce z dn. 7.05.2021 r., skarga nr 4907/18; Wałęsa p. Polsce z dn. 23.11.2023 r., skarga nr 50849/21; M.L. p. Polsce z dn. 14.12.2023 r., skarga nr 40119/21, Trybunał Konstytucyjny jest pozbawiony cech trybunału powołanego ustawą, gdy w jego składzie zasiada osoba nieuprawniona. Zgodnie z tymi orzeczeniami, publikowany wyrok wydany został w składzie ustalonym z naruszeniem podstawowej zasady mającej zastosowanie do wyboru sędziów Trybunału Konstytucyjnego i w konsekwencji naruszającym istotę prawa do sądu ustanowionego na mocy ustawy.”"
+    },
+    {
+      "numer": 11,
+      "tekst": "Zmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 172 z 26.06.2019, str. 18, Dz. Urz. UE L 186 z 11.07.2019, str. 80, Dz. Urz. UE L 321 z 12.12.2019, str. 1, Dz. Urz. UE L 20 z 24.01.2020, str. 24, Dz. Urz. UE L 317 z 01.10.2020, str. 39, Dz. Urz. UE L 22 z 22.01.2021, str. 1, Dz. Urz. UE L 137 z 22.04.2021, str. 20 oraz Dz. Urz. UE L 43 z 24.02.2022, str. 93."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 18, 96, z 2026 r. poz. 176, 187, 644, 1440.",
+    "Nowe brzmienie art. 88 wejdzie w życie z dn. 19.05.2028 r. (Dz. U. z 2026 r. poz. 187).",
+    "Nowe brzmienie pkt 5 w art. 130 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Nowe brzmienie § 1 w art. 238 wejdzie w życie z dn. 3.12.2026 r. (Dz. U. z 2026 r. poz. 1440).",
+    "Nowe brzmienie zdania pierwszego w § 2 w art. 243 wejdzie w życie z dn. 3.12.2026 r. (Dz. U. z 2026 r. poz. 1440).",
+    "Dodane § 1[1]–1[3] w art. 300[32] wejdą w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Dodany § 3 w art. 300[32] wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz.",
+    "Nowe brzmienie pkt 5 i 6 w § 1 w art. 300[33] wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Dodany § 3 w art. 300[33] i zmiana w § 1 w art. 300[34] wejdą w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Dodane zdanie drugie w § 3 w art. 300[34] wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Dodany § 9 w art. 300[34] wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Dodane § 1[1] i 4 w art. 300[34] wejdą w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Nowe brzmienie § 2 w art. 300[37] wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Nowe brzmienie § 2 w art. 300[95] wejdzie w życie z dn. 3.12.2026 r. (Dz. U. z 2026 r. poz. 1440).",
+    "119.",
+    "Nowe brzmienie pkt 5 w § 1 w art. 304 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Dodane § 1[1]–1[3] i 2[1] w art. 328[2] wejdą w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Nowe brzmienie pkt 5 i 6 w § 1 w art. 328[3] wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Dodany § 4 w art. 328[3] wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Dodane zdanie drugie w § 3 w art. 328[4] wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Dodany § 8 w art. 328[4] wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Dodane § 1[1] i 4 w art. 328[5] wejdą w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Dodany pkt 2[1] w §1 w art. 328[8] wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Nowe brzmienie § 2 w art. 328[9] wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Dodany § 3 w art. 328[11] wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Nowe brzmienie pkt 2 w § 1 w art. 328[13] wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Dodane zdanie drugie w § 3 w art. 328[13] wejdą w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Dodane § 5 i 6 w art. 328[13] wejdą w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Przepis uchylający art. 334 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Nowe brzmienie § 2 i dodany § 2[1] w art. 337 wejdą w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Zmiana w § 4 w art. 337 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Nowe brzmienie § 1 i dodany § 5 w art. 351 wejdą w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Nowe brzmienie zdania drugiego w art. 352 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Nowe brzmienie § 1 w art. 356 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Zmiana w art. 361 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Zmiana w pkt 3 w art. 402[2] wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Dodany art. 402[7] wejdzie w życie z dn. 10.01.2030 r. (Dz. U. z 2026 r. poz. 644).",
+    "Przepis uchylający § 2 w art. 406[1] wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Dodany art. 421[1] wejdzie w życie z dn. 10.01.2030 r. (Dz. U. z 2026 r. poz. 644).",
+    "Przepis uchylający pkt 2 w § 1 w art. 432 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Nowe brzmienie zdania pierwszego w § 3 w art. 434 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Zmiana w § 2 w art. 453 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Dodany § 1[1] i 2[1] w art. 476 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176 i 1440).",
+    "8",
+    "6",
+    "Przepis uchylający § 1 w art. 592 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Nowe brzmienie § 2 w art. 592 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Zmiana w art. 593 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Zmiana w pkt 2 i dodany pkt 2[1] w § 1 w art. 594 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176)."
+  ]
+}

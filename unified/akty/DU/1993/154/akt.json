@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/1993/154",
+  "adres": "Dz.U. 1993 nr 34 poz. 154",
+  "tytul": "Ustawa z dnia 19 lutego 1993 r. o znakach Sił Zbrojnych Rzeczypospolitej Polskiej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1993-02-19",
+  "data_wejscia_w_zycie": "1993-04-30",
+  "data_ostatniej_zmiany": "2025-07-04T12:13:48",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 816.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19930154Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1993/154/text/U/D19930154Lj.pdf",
+    "sha256": "e1ff1032a007f2788038f4ba321c0ade3e42a1f2932b054888d7275f61771b20",
+    "strony": 30,
+    "jednostek": 127
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 30 kwietnia 1993 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 816.",
+    "Załącznik nr 3a",
+    "Załącznik nr 3b",
+    "Załącznik nr 5a",
+    "Załącznik nr 6a",
+    "Załącznik nr 8",
+    "Załącznik nr 10",
+    "Załącznik nr 11",
+    "Załącznik nr 12",
+    "Załącznik nr 13",
+    "Załącznik nr 14",
+    "Załącznik nr 15",
+    "Załącznik nr 16"
+  ]
+}

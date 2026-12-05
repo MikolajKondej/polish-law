@@ -1,0 +1,44 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/938",
+  "adres": "Dz.U. 1997 nr 140 poz. 938",
+  "tytul": "Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Polskim.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-08-29",
+  "data_wejscia_w_zycie": "1998-01-01",
+  "data_ostatniej_zmiany": "2026-11-23T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2025, z 2026 r. poz. 340, 1098.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970938Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/938/text/U/D19970938Lj.pdf",
+    "sha256": "d007bf2c382a95a787a169e3c98a863bd039e5a5242ee105cad9ed5e39f39e82",
+    "strony": 28,
+    "jednostek": 384
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża dyrektywę Parlamentu Europejskiego i Rady (UE) 2015/2366 z dnia 25 listopada 2015 r. w sprawie usług płatniczych w ramach rynku wewnętrznego, zmieniającą dyrektywy 2002/65/WE, 2009/110/WE, 2013/36/UE i rozporządzenie (UE) nr 1093/2010 oraz uchylającą dyrektywę 2007/64/WE (Dz. Urz. WE L 337 z 23.12.2015, str. 35, Dz. Urz. UE L 102 z 23.04.2018, str. 97, Dz. Urz. UE L 333 z 27.12.2022, str. 153 oraz Dz. Urz. UE L 2024/886 z 19.03.2024)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 2447 oraz z 2022 r. poz. 830, 872, 1358, 1488 i 1692."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 1993 r. poz. 29, z 1994 r. poz. 2, 369, 591 i 703, z 1996 r. poz. 496 oraz z 1997 r. poz. 484, 740 i 770."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2025, z 2026 r. poz. 340, 1098.",
+    "Dodany pkt 6 w ust. 2 w art. 38 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1098)."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/254",
+  "adres": "Dz.U. 1997 nr 41 poz. 254",
+  "tytul": "Ustawa z dnia 20 lutego 1997 r. o stosunku Państwa do Kościoła Zielonoświątkowego w Rzeczypospolitej Polskiej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-02-20",
+  "data_wejscia_w_zycie": "1997-05-11",
+  "data_ostatniej_zmiany": "2024-03-15T11:35:40",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2015 r. poz. 13.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970254Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/254/text/U/D19970254Lj.pdf",
+    "sha256": "d17b7d22d31a712ebc6111fdee679ffb1da6ec4cfdb98e52fe3e6b16f299d97c",
+    "strony": 20,
+    "jednostek": 162
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie: minister właściwy do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych, na podstawie art. 4 ust. 1, art. 5 pkt 25 i art. 30 pkt 1 ustawy z dnia 4 września 1997 r. o działach administracji rządowej (Dz. U. z 2013 r. poz. 743 i 984 oraz z 2014 r. poz. 496, 829, 915, 932 i 1533), która weszła w życie z dniem 1 kwietnia 1999 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Obecnie: ministra właściwego do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych."
+    },
+    {
+      "numer": 3,
+      "tekst": "Obecnie: minister właściwy do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych."
+    },
+    {
+      "numer": 4,
+      "tekst": "Obecnie: ministra właściwego do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych."
+    },
+    {
+      "numer": 5,
+      "tekst": "Obecnie: minister właściwy do spraw szkolnictwa wyższego na podstawie art. 4 ust. 1 i art. 5 pkt 21 ustawy, o której mowa w odnośniku 1."
+    },
+    {
+      "numer": 6,
+      "tekst": "Utracił moc z dniem 1 stycznia 1999 r., na podstawie art. 170 pkt 39 ustawy z dnia 6 lutego 1997 r. o powszechnym ubezpieczeniu zdrowotnym (Dz. U. Nr 28, poz. 153 oraz z 1998 r. Nr 117, poz. 756), w zakresie uregulowanym tą ustawą."
+    },
+    {
+      "numer": 7,
+      "tekst": "Utracił moc w zakresie, o którym mowa w odnośniku do ust. 2."
+    },
+    {
+      "numer": 8,
+      "tekst": "Obecnie: emerytury i renty z Funduszu Ubezpieczeń Społecznych, na podstawie art. 192 i art. 195 pkt 5 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2013 r. poz. 1440, 1717 i 1734 oraz z 2014 r. poz. 496, 567, 683, 684 i 1682)."
+    },
+    {
+      "numer": 9,
+      "tekst": "Ustawa została ogłoszona w dniu 26 kwietnia 1997 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2015 r. poz. 13."
+  ]
+}

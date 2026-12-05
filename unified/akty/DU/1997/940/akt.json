@@ -1,0 +1,48 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/940",
+  "adres": "Dz.U. 1997 nr 140 poz. 940",
+  "tytul": "Ustawa z dnia 29 sierpnia 1997 r. o listach zastawnych i bankach hipotecznych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-08-29",
+  "data_wejscia_w_zycie": "1998-01-01",
+  "data_ostatniej_zmiany": "2026-06-03T14:46:10",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 110, z 2026 r. poz. 644.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970940Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/940/text/U/D19970940Lj.pdf",
+    "sha256": "ad2fdc37eabd9f4f590ffd8404c679b5de3c351709f5cf16060e1eb32a164ce7",
+    "strony": 34,
+    "jednostek": 398
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 28 z 04.02.2016, str. 18 oraz Dz. Urz. UE L 271 z 30.10.2018, str. 10."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 1692, 1725, 1747, 1768, 1964 i 2414."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 208 z 02.08.2013, str. 68, Dz. Urz. UE L 321 z 30.11.2013, str. 6, Dz. Urz. UE L 11 z 17.01.2015, str. 37, Dz. Urz. UE L 171 z 29.06.2016, str. 153, Dz. Urz. UE L 20 z 25.01.2017, str. 4, Dz. Urz. UE L 310 z 25.11.2017, str. 1, Dz. Urz. UE L 345 z 27.12.2017, str. 27, Dz. Urz. UE L 347 z 28.12.2017, str. 1, Dz. Urz. UE L 111 z 25.04.2019, str. 4, Dz. Urz. UE L 150 z 07.06.2019, str. 1, Dz. Urz. UE L 183 z 09.07.2019, str. 14, Dz. Urz. UE L 314 z 05.12.2019, str. 1, Dz. Urz. UE L 328 z 18.12.2019, str. 1, Dz. Urz. UE L 204 z 26.06.2020, str. 4, Dz. Urz. UE L 84 z 11.03.2021, str. 1 oraz Dz. Urz. UE L 116 z 06.04.2021, str. 25."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiana wymienionej dyrektywy została ogłoszona w Dz. Urz. UE L 2023/2864 z 20.12.2023."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 110, z 2026 r. poz. 644.",
+    "Dodane pkt 4a i 4b w art. 2 wejdą w życie z dn. 10.01.2030 r. (Dz. U. z 2026 r. poz. 644).",
+    "Dodany pkt 5a i 8a w art. 2 wejdzie w życie z dn. 10.01.2030 r. (Dz. U. z 2026 r. poz. 644).",
+    "Dodane ust. 1a-1d w art. 33d wejdą w życie z dn. 10.01.2030 r. (Dz. U. z 2026 r. poz. 644).",
+    "Dodany pkt 6a w ust. 2 w art. 33e wejdzie w życie z dn. 10.01.2030 r. (Dz. U. z 2026 r. poz. 644).",
+    "Dodany art. 33j wejdzie w życie z dn. 10.01.2030 r. (Dz. U. z 2026 r. poz. 644)."
+  ]
+}

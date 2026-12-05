@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/1984/24",
+  "adres": "Dz.U. 1984 nr 5 poz. 24",
+  "tytul": "Ustawa z dnia 26 stycznia 1984 r. Prawo prasowe.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1984-01-26",
+  "data_wejscia_w_zycie": "1984-07-01",
+  "data_ostatniej_zmiany": "2024-03-15T11:18:34",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2018 r. poz. 1914.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19840024Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1984/24/text/U/D19840024Lj.pdf",
+    "sha256": "3f35b79f03382aa69273ec60a0d1ca838c9aba0b853416c94b1c2331851ef83f",
+    "strony": 19,
+    "jednostek": 238
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Z dniem 14 czerwca 2012 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 1 grudnia 2010 r. sygn. akt K 41/07 (Dz. U. poz. 1551)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zamieszczony w obwieszczeniu Marszała Sejmu Rzeczypospolitej Polskiej z dnia 14 września 2018 r. w sprawie ogłoszenia jednolitego tekstu ustawy – Prawo prasowe (Dz. U. poz. 1914)."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2018 r. poz. 1914."
+  ]
+}

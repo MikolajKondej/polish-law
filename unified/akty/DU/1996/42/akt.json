@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1996/42",
+  "adres": "Dz.U. 1996 nr 6 poz. 42",
+  "tytul": "Ustawa z dnia 22 grudnia 1995 r. o wydawaniu Monitora Sądowego i Gospodarczego.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1995-12-22",
+  "data_wejscia_w_zycie": "1996-04-24",
+  "data_ostatniej_zmiany": "2026-05-05T11:24:35",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 547.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19960042Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1996/42/text/U/D19960042Lj.pdf",
+    "sha256": "fbaf6d4c8cd74d3a1398d810b9ed288920f1d3142a3c87bc0925b9ab9f47b59a",
+    "strony": 3,
+    "jednostek": 33
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 23 stycznia 1996 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 547."
+  ]
+}

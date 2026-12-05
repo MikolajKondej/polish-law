@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/1080",
+  "adres": "Dz.U. 1997 nr 160 poz. 1080",
+  "tytul": "Ustawa z dnia 12 grudnia 1997 r. o dodatkowym wynagrodzeniu rocznym dla pracowników jednostek sfery budżetowej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-12-12",
+  "data_wejscia_w_zycie": "1998-01-01",
+  "data_ostatniej_zmiany": "2025-05-06T10:38:28",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 560.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19971080Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/1080/text/U/D19971080Lj.pdf",
+    "sha256": "f20b367b176ba3f07cfb014fd179f45f8ac4b03ace8785baffe7f0d4eb639265",
+    "strony": 4,
+    "jednostek": 60
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa wdraża w zakresie swojej regulacji dyrektywę Parlamentu Europejskiego i Rady (UE) 2019/1158 z dnia 20 czerwca 2019 r. w sprawie równowagi między życiem zawodowym a prywatnym rodziców i opiekunów oraz uchylającą dyrektywę Rady 2010/18/UE (Dz. Urz. UE L 188 z 12.07.2019, str. 79)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Z dniem 1 marca 2006 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 21 lutego 2006 r. sygn. akt K 1/05 (Dz. U. poz. 243)."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 560."
+  ]
+}

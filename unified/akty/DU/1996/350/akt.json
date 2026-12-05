@@ -1,0 +1,55 @@
+{
+  "schemat": 1,
+  "id": "DU/1996/350",
+  "adres": "Dz.U. 1996 nr 73 poz. 350",
+  "tytul": "Ustawa z dnia 9 maja 1996 r. o wykonywaniu mandatu posła i senatora.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1996-05-09",
+  "data_wejscia_w_zycie": "1996-07-01",
+  "data_ostatniej_zmiany": "2026-10-27T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1282.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19960350Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1996/350/text/U/D19960350Lj.pdf",
+    "sha256": "f3768aa57c57426b6358b37cbd94f2c6d4efde354d37fb666a1101c248fab38e",
+    "strony": 32,
+    "jednostek": 347
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1178, 1661, 1814, 1818 i 1872 oraz z 2026 r. poz. 473."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa utraciła moc na podstawie art. 10 pkt 3 ustawy z dnia 5 stycznia 2011 r. – Przepisy wprowadzające ustawę – Kodeks wyborczy (Dz. U. poz. 113, 588, 881 i 889, z 2012 r. poz. 1399 oraz z 2014 r. poz. 1072), która weszła w życie z dniem 1 sierpnia 2011 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Obecnie art. 180 § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2026 r. poz. 490, 421, 638, 760, 882 i 901), która weszła w życie z dniem 1 września 1998 r., na podstawie art. 4 ustawy z dnia 6 czerwca 1997 r. – Przepisy wprowadzające Kodeks postępowania karnego (Dz. U. poz. 556 i 1083, z 2000 r. poz. 717, z 2001 r. poz. 1149, z 2002 r. poz. 1801, z 2003 r. poz. 155 oraz z 2007 r. poz. 766 i 1823), która weszła w życie z dniem 1 września 1998 r."
+    },
+    {
+      "numer": 4,
+      "tekst": "Obecnie miasto stołeczne Warszawa jest gminą mającą status miasta na prawach powiatu na podstawie art. 1 ust. 1 ustawy z dnia 15 marca 2002 r. o ustroju miasta stołecznego Warszawy (Dz. U. z 2018 r. poz. 1817), która weszła w życie w dniu 27 października 2002 r."
+    },
+    {
+      "numer": 5,
+      "tekst": "Obecnie oznacza to kwotę wskazaną w art. 25 ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773), która weszła w życie z dniem 1 stycznia 2003 r."
+    },
+    {
+      "numer": 6,
+      "tekst": "Uchylony przez art. 3 pkt 3 ustawy z dnia 4 marca 2004 r. o zmianie ustawy o dodatkowym wynagrodzeniu rocznym dla pracowników jednostek sfery budżetowej oraz niektórych innych ustaw (Dz. U. poz. 1202), która weszła w życie z dniem 1 stycznia 2005 r."
+    },
+    {
+      "numer": 7,
+      "tekst": "Ustawa została ogłoszona w dniu 29 czerwca 1996 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1282."
+  ]
+}

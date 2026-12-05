@@ -1,0 +1,47 @@
+{
+  "schemat": 1,
+  "id": "DU/2000/580",
+  "adres": "Dz.U. 2000 nr 50 poz. 580",
+  "tytul": "Ustawa z dnia 24 maja 2000 r. o Krajowym Rejestrze Karnym.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2000-05-24",
+  "data_wejscia_w_zycie": "2001-06-22",
+  "data_ostatniej_zmiany": "2026-07-28T15:44:54",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 276, z 2025 r. poz. 1235, z 2026 r. poz. 252, 421, 760.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20000580Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2000/580/text/U/D20000580Lj.pdf",
+    "sha256": "542299cc6a3b0f0366b0bb4081bce19f78cd01c9d530cefc747a90bfebaff7c2",
+    "strony": 33,
+    "jednostek": 380
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa: 1) w zakresie swojej regulacji wdraża decyzję ramową Rady 2009/315/WSiSW z dnia 26 lutego 2009 r. w sprawie organizacji wymiany informacji pochodzących z rejestru karnego pomiędzy państwami członkowskimi oraz treści tych informacji (Dz. Urz. UE L 93 z 07.04.2009, str. 23); 2) w zakresie swojej regulacji wdraża dyrektywę Parlamentu Europejskiego i Rady (UE) 2019/884 z dnia 17 kwietnia 2019 r. zmieniającą decyzję ramową Rady 2009/315/WSiSW w odniesieniu do wymiany informacji dotyczących obywateli państw trzecich oraz w odniesieniu do europejskiego systemu przekazywania informacji z rejestrów karnych (ECRIS) i zastępującą decyzję Rady 2009/316/WSiSW (Dz. Urz. UE L 151 z 07.06.2019, str. 143); 3) służy stosowaniu rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/816 z dnia 17 kwietnia 2019 r. ustanawiającego scentralizowany system służący do ustalania państw członkowskich posiadających informacje o wyrokach skazujących wydanych wobec obywateli państw trzecich i bezpaństwowców (ECRIS-TCN) na potrzeby uzupełnienia europejskiego systemu przekazywania informacji z rejestrów karnych oraz zmieniającego rozporządzenie (UE) 2018/1726 (Dz. Urz. UE L 135 z 22.05.2019, str. 1 i 85, Dz. Urz. UE L 248 z 13.07.2021, str. 1, Dz. Urz. UE L 249 z 14.07.2021, str. 7 oraz Dz. Urz. UE L 2024/1352 z 22.05.2024)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 135 z 22.05.2019, str. 85, Dz. Urz. UE L 248 z 13.07.2021, str. 1, Dz. Urz. UE L 249 z 14.07.2021, str. 7 oraz Dz. Urz. UE L 2024/1352 z 22.05.2024."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 718 i 1366 oraz z 2026 r. poz. 187, 421, 646 i 760."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 21 czerwca 2000 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 276, z 2025 r. poz. 1235, z 2026 r. poz. 252, 421, 760.",
+    "Dodane pkt 5b i 5c w ust. 1 w art. 4 wejdą w życie z dniem uruchomienia systemu ECRIS-TCN określonym w decyzji Komisji Europejskiej zgodnie z art. 35 ust. 4 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/816 z dnia 17 kwietnia 2019 r. ustanawiającego scentralizowany system służący do ustalania państw członkowskich posiadających informacje o wyrokach skazujących wydanych wobec obywateli państw trzecich i bezpaństwowcó w (ECRIS-TCN) na potrzeby uzupełnienia europejskiego systemu przekazywania informacji z rejestrów karnych oraz zmieniającego rozporządzenie (UE) 2018/1726 (Dz. Urz. UE L 135 z 22.05.2019, str. 1, Dz. Urz. UE L 135 z 22.05.2019, str. 85, Dz. Urz. UE L 248 z 13.07.2021, str. 1, Dz. Urz. UE L 249 z 14.07.2021, str. 7 oraz Dz. Urz. UE L 2024/1352 z 22.05.2024) (Dz. U. z 2026 r. poz. 421).",
+    "Dodane ust. 1aa, 1c oraz 1d w art. 4 wejdą w życie z dniem uruchomienia systemu ECRIS-TCN określonym w decyzji Komisji Europejskiej zgodnie z art. 35 ust. 4 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/816 z dnia 17 kwietnia 2019 r. ustanawiającego scentralizowany system służący do ustalania państw członkowskich posiadających informacje o wyrokach skazujących wydanych wobec obywateli państw trzecich i bezpaństwowcó w (ECRIS-TCN) na potrzeby uzupełnienia europejskiego systemu przekazywania informacji z rejestrów karnych oraz zmieniającego rozporządzenie (UE) 2018/1726 (Dz. Urz. UE L 135 z 22.05.2019, str. 1, Dz. Urz. UE L 135 z 22.05.2019, str.",
+    "Nowe brzmienie ust. 1aa w art. 19 wejdą w życie z dniem uruchomienia systemu ECRIS-TCN określonym w decyzji Komisji Europejskiej zgodnie z art. 35 ust. 4 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/816 z dnia 17 kwietnia 2019 r. ustanawiającego scentralizowany system służący do ustalania państw członkowskich posiadających informacje o wyrokach skazujących wydanych wobec obywateli państw trzecich i bezpaństwowcó w (ECRIS-TCN) na potrzeby uzupełnienia europejskiego systemu przekazywania informacji z rejestrów karnych oraz zmieniającego rozporządzenie (UE) 2018/1726 (Dz. Urz. UE L 135 z 22.05.2019, str. 1, Dz. Urz. UE L 135 z 22.05.2019, str. 85, Dz. Urz. UE L 248 z 13.07.2021, str. 1, Dz. Urz. UE L 249 z 14.07.2021, str. 7 oraz Dz. Urz. UE L 2024/1352 z 22.05.2024) (Dz. U. z 2026 r. poz. 421).",
+    "Dodane ust. 1da i 1dbw art. 20 wejdą w życie z dniem uruchomienia systemu ECRIS-TCN określonym w decyzji Komisji Europejskiej zgodnie z art. 35 ust. 4 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/816 z dnia 17 kwietnia 2019 r. ustanawiającego scentralizowany system służący do ustalania państw członkowskich posiadających informacje o wyrokach skazujących wydanych wobec obywateli państw trzecich i bezpaństwowcó w (ECRIS-TCN) na potrzeby uzupełnienia europejskiego systemu przekazywania informacji z rejestrów karnych oraz zmieniającego rozporządzenie (UE) 2018/1726 (Dz. Urz. UE L 135 z 22.05.2019, str. 1, Dz. Urz. UE L 135 z 22.05.2019, str. 85, Dz. Urz. UE L 248 z 13.07.2021, str. 1, Dz. Urz. UE L 249 z 14.07.2021, str. 7 oraz Dz. Urz. UE L 2024/1352 z 22.05.2024) (Dz. U. z 2026 r. poz. 421)."
+  ]
+}

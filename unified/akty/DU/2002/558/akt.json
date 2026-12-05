@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2002/558",
+  "adres": "Dz.U. 2002 nr 62 poz. 558",
+  "tytul": "Ustawa z dnia 18 kwietnia 2002 r. o stanie klęski żywiołowej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2002-04-18",
+  "data_wejscia_w_zycie": "2002-06-22",
+  "data_ostatniej_zmiany": "2025-02-04T10:31:03",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 112.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20020558Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2002/558/text/U/D20020558Lj.pdf",
+    "sha256": "e72cb1ae467f3921144795abb6aa352719b3ce8a70c9ba811ac88891d652b0e0",
+    "strony": 16,
+    "jednostek": 186
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 22 maja 2002 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 112."
+  ]
+}

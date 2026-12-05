@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2000/985",
+  "adres": "Dz.U. 2000 nr 88 poz. 985",
+  "tytul": "Ustawa z dnia 15 września 2000 r. o referendum lokalnym.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2000-09-15",
+  "data_wejscia_w_zycie": "2000-11-04",
+  "data_ostatniej_zmiany": "2025-04-17T09:23:29",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 472.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20000985Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2000/985/text/U/D20000985Lj.pdf",
+    "sha256": "360891e648c0581d7552c9fe049506c1d683efbe1d969086d1833054422f3334",
+    "strony": 26,
+    "jednostek": 317
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 20 października 2000 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 472."
+  ]
+}

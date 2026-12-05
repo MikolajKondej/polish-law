@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1996/777",
+  "adres": "Dz.U. 1996 nr 156 poz. 777",
+  "tytul": "Ustawa z dnia 20 grudnia 1996 r. o Polskim Instytucie Spraw Międzynarodowych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1996-12-20",
+  "data_wejscia_w_zycie": "1997-01-01",
+  "data_ostatniej_zmiany": "2026-02-04T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 720.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19960777Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1996/777/text/U/D19960777Lj.pdf",
+    "sha256": "7729e89933ed2beb31992b74e28205976d5d524b2929703a1952cb23f4cbb982",
+    "strony": 5,
+    "jednostek": 69
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2019 r. poz. 1622, 1649, 2020 i 2473 oraz z 2020 r. poz. 284, 374 i 568."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 720."
+  ]
+}

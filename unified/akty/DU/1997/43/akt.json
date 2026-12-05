@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/43",
+  "adres": "Dz.U. 1997 nr 9 poz. 43",
+  "tytul": "Ustawa z dnia 20 grudnia 1996 r. o gospodarce komunalnej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1996-12-20",
+  "data_wejscia_w_zycie": "1997-02-20",
+  "data_ostatniej_zmiany": "2024-03-15T11:35:47",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 679.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970043Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/43/text/U/D19970043Lj.pdf",
+    "sha256": "fd5d4e5d288ac52402ae2e52469412893a3022e2797063e99dbfaafecb575db4",
+    "strony": 10,
+    "jednostek": 109
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 1492, 1493, 1578, 1875, 2112, 2345 i 2401 oraz z 2021 r. poz. 97 i 159."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 288, 1492, 1517, 2275 i 2320 oraz z 2021 r. poz. 464."
+    },
+    {
+      "numer": 3,
+      "tekst": "Obecnie Krajowego Rejestru Sądowego, na podstawie art. 86 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym (Dz. U. z 2021 r. poz. 112 oraz z 2020 r. poz. 2320), która weszła w życie z dniem 1 stycznia 2001 r."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 5 lutego 1997 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 679."
+  ]
+}

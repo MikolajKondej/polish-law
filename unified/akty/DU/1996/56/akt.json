@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1996/56",
+  "adres": "Dz.U. 1996 nr 10 poz. 56",
+  "tytul": "Ustawa z dnia 14 grudnia 1995 r. o urzędzie Ministra Obrony Narodowej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1995-12-14",
+  "data_wejscia_w_zycie": "1996-02-14",
+  "data_ostatniej_zmiany": "2026-01-28T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 445.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19960056Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1996/56/text/U/D19960056Lj.pdf",
+    "sha256": "8882b0933c654ae435a1ba88efffe48f226012de3a9d64f610de44009985f802",
+    "strony": 7,
+    "jednostek": 94
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 30 stycznia 1996 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 445."
+  ]
+}

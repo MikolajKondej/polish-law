@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/1998/576",
+  "adres": "Dz.U. 1998 nr 91 poz. 576",
+  "tytul": "Ustawa z dnia 5 czerwca 1998 r. o samorządzie województwa.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1998-06-05",
+  "data_wejscia_w_zycie": "1999-01-01",
+  "data_ostatniej_zmiany": "2026-07-28T15:42:05",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 720.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19980576Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1998/576/text/U/D19980576Lj.pdf",
+    "sha256": "e9a66536198d53877305a46a968d5f749e799f37c959430a6dfd9002350c24d9",
+    "strony": 50,
+    "jednostek": 672
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Na podstawie art. 31 ust. 1 ustawy z dnia 15 lipca 2020 r. o zmianie ustawy o zasadach prowadzenia polityki rozwoju oraz niektórych innych ustaw (Dz. U. poz. 1378, z 2024 r. poz. 862 oraz z 2026 r. poz. 451) strategie rozwoju województwa tracą moc z dniem 31 grudnia 2027 r., jeżeli do tego dnia nie zostaną dostosowane do wymogów określonych w art. 11 ust. 1aa, 1c i 1ca ustawy."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1080, 1812 i 1863 oraz z 2026 r. poz. 176, 426, 605, 607 i 635."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa weszła w życie: – z dniem 1 stycznia 1999 r., z wyjątkiem art. 2 ust. 1, art. 7, art. 8, art. 9, art. 15, art. 16 ust. 1, art. 18 pkt 1 lit. a, pkt 15, 17, 20 i 21, art. 19 ust. 1 i 2, art. 20, art. 21 ust. 1 i 2, art. 22, art. 23, art. 24 ust. 1, 2 i 5, art. 25, art. 27, art. 28, art. 29, art. 30 ust. 1 i 2, art. 31, art. 32, art. 41 ust. 2 pkt 1, 6 i 7 oraz ust. 3, art. 43 ust. 1, art. 44, art. 46 ust. 4, art. 73 ust. 1 i 2, art. 78, art. 79, art. 80, art. 81, art. 82, art. 83 oraz art. 89 ust. 1, 2 i 4, które weszły w życie z dniem ogłoszenia w Dzienniku Ustaw Rzeczypospolitej Polskiej przez Państwową Komisję Wyborczą zbiorczych wyników wyborów do sejmików województw, na podstawie art. 2 ustawy z dnia 24 lipca 1998 r. o wejściu w życie ustawy o samorządzie powiatowym, ustawy o samorządzie województwa oraz ustawy o administracji rządowej w województwie (Dz. U. poz. 631); obwieszczenie Państwowej Komisji Wyborczej z dnia 23 października 1998 r. o zbiorczych wynikach wyborów do sejmików województw zostało ogłoszone dnia 27 października 1998 r.; – na zasadach określonych w ustawie z dnia 13 października 1998 r. – Przepisy wprowadzające ustawy reformujące administrację publiczną (Dz. U. poz. 872 i 1126, z 2000 r. poz. 70, 136, 228, 239, 632, 1041 i 1312, z 2001 r. poz. 497, 1084, 1194 i 1623, z 2009 r. poz. 206, z 2016 r. poz. 2260 oraz z 2024 r. poz. 1572)."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 720."
+  ]
+}

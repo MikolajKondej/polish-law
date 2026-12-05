@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1992/450",
+  "adres": "Dz.U. 1992 nr 90 poz. 450",
+  "tytul": "Ustawa z dnia 16 października 1992 r. o orderach i odznaczeniach.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1992-10-16",
+  "data_wejscia_w_zycie": "1992-12-23",
+  "data_ostatniej_zmiany": "2024-03-15T11:30:48",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 2053.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19920450Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1992/450/text/U/D19920450Lj.pdf",
+    "sha256": "66684305205f7f02d8fcde4302bb5fb0fba502836b72ec768091735b977c5006",
+    "strony": 18,
+    "jednostek": 248
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa weszła w życie z dniem 23 grudnia 1992 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 2053."
+  ]
+}

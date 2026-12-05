@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/1088",
+  "adres": "Dz.U. 2001 nr 101 poz. 1088",
+  "tytul": "Ustawa z dnia 19 lipca 2001 r. o utworzeniu Akademii Techniczno-Humanistycznej w Bielsku - Białej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-07-19",
+  "data_wejscia_w_zycie": "2001-10-05",
+  "data_ostatniej_zmiany": "2024-03-15T09:59:37",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1276.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20011088Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/1088/text/U/D20011088Lj.pdf",
+    "sha256": "cdc6f572fc8f30e05894b5da5283b8555b7f681eefa0030aa0e0f6198b0f73e3",
+    "strony": 2,
+    "jednostek": 25
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 20 września 2001 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1276."
+  ]
+}

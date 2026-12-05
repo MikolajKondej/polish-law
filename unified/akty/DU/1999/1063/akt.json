@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1999/1063",
+  "adres": "Dz.U. 1999 nr 93 poz. 1063",
+  "tytul": "Ustawa z dnia 23 września 1999 r. o zasadach pobytu wojsk obcych na terytorium Rzeczypospolitej Polskiej, zasadach ich przemieszczania się przez to terytorium oraz zasadach udzielania pomocy wojskom sojuszniczym i organizacjom międzynarodowym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1999-09-23",
+  "data_wejscia_w_zycie": "1999-12-21",
+  "data_ostatniej_zmiany": "2025-06-30T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1770.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19991063Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1999/1063/text/U/D19991063Lj.pdf",
+    "sha256": "04aba5d39e077d37efc2f4386ab215d7000074d40ca136175a2a5e48b8c5fdfa",
+    "strony": 16,
+    "jednostek": 189
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 20 listopada 1999 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1770."
+  ]
+}

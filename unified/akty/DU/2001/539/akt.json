@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/539",
+  "adres": "Dz.U. 2001 nr 52 poz. 539",
+  "tytul": "Ustawa z dnia 26 kwietnia 2001 r. o rentach strukturalnych w rolnictwie.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-04-26",
+  "data_wejscia_w_zycie": "2002-01-01",
+  "data_ostatniej_zmiany": "2024-03-15T09:59:31",
+  "stan_na": "Opracowano na podstawie: tj. Dz. U. z 2018 r. poz. 872",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20010539Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/539/text/U/D20010539Lj.pdf",
+    "sha256": "246c5b2f100449799f9898632b17ddc9ad445824063701f7ea15eb3ed870cdab",
+    "strony": 8,
+    "jednostek": 113
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie Dyrektora Generalnego Krajowego Ośrodka Wsparcia Rolnictwa, na podstawie art. 55 pkt 2 ustawy z dnia 10 lutego 2017 r. – Przepisy wprowadzające ustawę o Krajowym Ośrodku Wsparcia Rolnictwa (Dz. U. poz. 624 i 1503), która weszła w życie z dniem 1 września 2017 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Obecnie Krajowy Ośrodek Wsparcia Rolnictwa, na podstawie art. 55 pkt 1 ustawy, o której mowa w odnośniku 1."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zamieszczony w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 13 kwietnia 2018 r. w sprawie ogłoszenia jednolitego tekstu ustawy o rentach strukturalnych w rolnictwie (Dz. U. poz. 872)."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: tj. Dz. U. z 2018 r. poz. 872"
+  ]
+}

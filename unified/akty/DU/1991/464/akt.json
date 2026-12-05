@@ -1,0 +1,63 @@
+{
+  "schemat": 1,
+  "id": "DU/1991/464",
+  "adres": "Dz.U. 1991 nr 107 poz. 464",
+  "tytul": "Ustawa z dnia 19 października 1991 r. o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1991-10-19",
+  "data_wejscia_w_zycie": "1992-01-01",
+  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 826, z 2026 r. poz. 318, 815.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19910464Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1991/464/text/U/D19910464Lj.pdf",
+    "sha256": "d621131fbd082034da519291d33608faf1dc5fee249f72b368fdf3fa3d38393a",
+    "strony": 58,
+    "jednostek": 674
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie Krajowego Rejestru Sądowego, na podstawie art. 86 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym (Dz. U. poz. 769), która weszła w życie z dniem 1 stycznia 2001 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 51I z 22.02.2019, str. 1, Dz. Urz. UE L 275 z 25.10.2022 oraz Dz. Urz. UE L 2023/2391 z 05.10.2023."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1991 r. poz. 253 i 480, z 1994 r. poz. 591 i 685 oraz z 1996 r. poz. 405 i 496."
+    },
+    {
+      "numer": 4,
+      "tekst": "Obecnie przepisy ustawy o komercjalizacji i niektórych uprawnieniach pracowników na podstawie art. 75 ustawy z dnia 30 sierpnia 1996 r. o komercjalizacji i prywatyzacji przedsiębiorstw państwowych (Dz. U. poz. 561), która weszła w życie z dniem 8 kwietnia 1997 r., w związku z art. 14 pkt 1 ustawy z dnia 16 grudnia 2016 r. – Przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym (Dz. U. poz. 2260), która weszła w życie z dniem 1 stycznia 2017 r."
+    },
+    {
+      "numer": 5,
+      "tekst": "Z dniem 29 marca 2010 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 18 marca 2010 r. sygn. akt K 8/08 (Dz. U. poz. 287)."
+    },
+    {
+      "numer": 6,
+      "tekst": "Obecnie przepisami ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego (Dz. U. poz. 733), która weszła w życie z dniem 10 lipca 2001 r., na podstawie art. 38 tej ustawy."
+    },
+    {
+      "numer": 7,
+      "tekst": "Obecnie Krajowego Ośrodka Wsparcia Rolnictwa, na podstawie art. 45, art. 46 i art. 55 pkt 1 ustawy z dnia 10 lutego 2017 r. – Przepisy wprowadzające ustawę o Krajowym Ośrodku Wsparcia Rolnictwa (Dz. U. poz. 624), która weszła w życie z dniem 1 września 2017 r.; art. 45 i art. 46 weszły w życie z dniem 24 marca 2017 r."
+    },
+    {
+      "numer": 8,
+      "tekst": "Obecnie Krajowy Ośrodek Wsparcia Rolnictwa, na podstawie art. 45, art. 46 i art. 55 pkt 1 ustawy z dnia 10 lutego 2017 r. – Przepisy wprowadzające ustawę o Krajowym Ośrodku Wsparcia Rolnictwa (Dz. U. poz. 624), która weszła w życie z dniem 1 września 2017 r.; art. 45 i art. 46 weszły w życie z dniem 24 marca 2017 r."
+    },
+    {
+      "numer": 9,
+      "tekst": "Ustawa została ogłoszona w dniu 22 listopada 1991 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 826, z 2026 r. poz. 318, 815."
+  ]
+}

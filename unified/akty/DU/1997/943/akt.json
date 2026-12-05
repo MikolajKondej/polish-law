@@ -1,0 +1,32 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/943",
+  "adres": "Dz.U. 1997 nr 141 poz. 943",
+  "tytul": "Ustawa z dnia 4 września 1997 r. o działach administracji rządowej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-09-04",
+  "data_wejscia_w_zycie": "1999-04-01",
+  "data_ostatniej_zmiany": "2026-09-25T10:32:50",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1226.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970943Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/943/text/U/D19970943Lj.pdf",
+    "sha256": "ad39bdb0c7f4c231596fc3f63a8ecc0f36907eac9376c480fb8806f2f351a675",
+    "strony": 33,
+    "jednostek": 562
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie Państwowa Inspekcja Ochrony Roślin i Nasiennictwa na podstawie art. 112 ustawy z dnia 18 grudnia 2003 r. o ochronie roślin (Dz. U. z 2019 r. poz. 972 i 2020), która weszła w życie z dniem 1 maja 2004 r., oraz art. 1 ustawy z dnia 13 lutego 2020 r. o Państwowej Inspekcji Ochrony Roślin i Nasiennictwa (Dz. U. z 2023 r. poz. 1992 oraz z 2025 r. poz. 1709), która weszła w życie z dniem 14 marca 2020 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1226.",
+    "Dodany pkt 6 w ust. 1 w art. 21 wejdzie w życie z dn. 19.05.2028 r. (Dz. U. z 2026 r. poz. 187)."
+  ]
+}

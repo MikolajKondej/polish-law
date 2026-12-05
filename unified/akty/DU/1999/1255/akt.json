@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/1999/1255",
+  "adres": "Dz.U. 1999 nr 110 poz. 1255",
+  "tytul": "Ustawa z dnia 23 grudnia 1999 r. o kształtowaniu wynagrodzeń w państwowej sferze budżetowej oraz o zmianie niektórych ustaw.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1999-12-23",
+  "data_wejscia_w_zycie": "2000-01-01",
+  "data_ostatniej_zmiany": "2024-09-20T12:40:53",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1356.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19991255Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1999/1255/text/U/D19991255Lj.pdf",
+    "sha256": "59adc823d58a072210f37a550834d1e239a85bd21b7c1dc3068636cfc871a78a",
+    "strony": 6,
+    "jednostek": 68
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1273, 1407, 1429, 1641, 1693 i 1872 oraz z 2024 r. poz. 858."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 568 i 2157, z 2021 r. poz. 2445, z 2022 r. poz. 2666 oraz z 2023 r. poz. 1586 i 1723."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1996 r. poz. 496 i 647, z 1997 r. poz. 883, z 1998 r. poz. 756, 1014, 1016 i 1059 oraz z 1999 r. poz. 684 i 802."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1356."
+  ]
+}

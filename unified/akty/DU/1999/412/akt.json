@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/1999/412",
+  "adres": "Dz.U. 1999 nr 41 poz. 412",
+  "tytul": "Ustawa z dnia 7 maja 1999 r. o ochronie terenów byłych hitlerowskich obozów zagłady.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1999-05-07",
+  "data_wejscia_w_zycie": "1999-05-25",
+  "data_ostatniej_zmiany": "2024-03-15T11:34:37",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2015 r. poz. 2120.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19990412Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1999/412/text/U/D19990412Lj.pdf",
+    "sha256": "3c975f6fc6e2165c81cda1e39878c4b43c0533280615bac15fbdd1ff138dd4e5",
+    "strony": 11,
+    "jednostek": 129
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2015 r. poz. 443, 774, 1265, 1434, 1713, 1777, 1830 i 1890."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2015 r. poz. 529, 1045, 1066, 1217, 1268, 1890 i 2023."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zamieszczone w obwieszczeniu w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 listopada 2015 r. w sprawie ogłoszenia jednolitego tekstu ustawy o ochronie terenów byłych hitlerowskich obozów zagłady (Dz. U. poz. 2120)."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 10 maja 1999 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2015 r. poz. 2120."
+  ]
+}

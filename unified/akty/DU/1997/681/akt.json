@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/681",
+  "adres": "Dz.U. 1997 nr 106 poz. 681",
+  "tytul": "Ustawa z dnia 22 sierpnia 1997 r. o publicznej służbie krwi.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-08-22",
+  "data_wejscia_w_zycie": "1999-01-01",
+  "data_ostatniej_zmiany": "2026-11-16T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1782.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970681Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/681/text/U/D19970681Lj.pdf",
+    "sha256": "008afb57c8e8abfe8925661cdc47cfcc3c5cec429e22ab906d4e7002498ece5c",
+    "strony": 41,
+    "jednostek": 479
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża: 1) dyrektywę 2002/98/WE Parlamentu Europejskiego i Rady z dnia 27 stycznia 2003 r. ustanawiającą normy jakości i bezpiecznego pobierania, badania, preparatyki, przechowywania, wydawania krwi ludzkiej i składników krwi oraz zmieniającą dyrektywę 2001/83/WE (Dz. Urz. UE L 33 z 08.02.2003, str. 30 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 7, str. 346, Dz. Urz. UE L 230 z 04.08.2006, str. 12, Dz. Urz. UE L 188 z 18.07.2009, str. 14 oraz Dz. Urz. UE L 98 z 15.04.2015, str. 11); 2) dyrektywę Komisji 2004/33/WE z dnia 22 marca 2004 r. wykonującą dyrektywę 2002/98/WE Parlamentu Europejskiego i Rady w zakresie niektórych wymagań technicznych dotyczących krwi i składników krwi (Dz. Urz. UE L 91 z 30.03.2004, str. 25 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 8, str. 272, Dz. Urz. UE L 288 z 04.11.2009, str. 7, Dz. Urz. UE L 97 z 12.04.2011, str. 28 oraz Dz. Urz. UE L 366 z 20.12.2014, str. 81); 3) dyrektywę Komisji 2005/61/WE z dnia 30 września 2005 r. wykonującą dyrektywę 2002/98/WE Parlamentu Europejskiego i Rady w zakresie wymogów dotyczących śledzenia losów krwi oraz powiadamiania o poważnych, niepożądanych reakcjach i zdarzeniach (Dz. Urz. UE L 256 z 01.10.2005, str. 32); 4) dyrektywę Komisji 2005/62/WE z dnia 30 września 2005 r. wykonującą dyrektywę 2002/98/WE Parlamentu Europejskiego i Rady w zakresie norm i specyfikacji wspólnotowych odnoszących się do systemu jakości obowiązującego w placówkach służby krwi (Dz. Urz. UE L 256 z 01.10.2005, str. 41 oraz Dz. Urz. UE L 199 z 26.07.2016, str. 14)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 117 z 03.05.2019, str. 9, Dz. Urz. UE L 334 z 27.12.2019, str. 165, Dz. Urz. UE L 130 z 24.04.2020, str. 18 i Dz. Urz. UE L 241 z 08.07.2021, str. 7."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 117 z 03.05.2019, str. 11, Dz. Urz. UE L 334 z 27.12.2019, str. 167 i Dz. Urz. UE L 233 z 01.07.2021, str. 9."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 11 września 1997 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1782."
+  ]
+}

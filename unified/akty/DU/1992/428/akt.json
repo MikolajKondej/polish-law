@@ -1,0 +1,26 @@
+{
+  "schemat": 1,
+  "id": "DU/1992/428",
+  "adres": "Dz.U. 1992 nr 85 poz. 428",
+  "tytul": "Ustawa z dnia 7 października 1992 r. o regionalnych izbach obrachunkowych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1992-10-07",
+  "data_wejscia_w_zycie": "1993-01-01",
+  "data_ostatniej_zmiany": "2026-03-27T00:00:00",
+  "stan_na": "Opracowano na podstawie: tj. Dz. U. z 2025 r. poz. 7.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19920428Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1992/428/text/U/D19920428Lj.pdf",
+    "sha256": "529fa3e1d8103b7876b8748b2b65274e3b80dcb786aa991236e836abed26e3cc",
+    "strony": 19,
+    "jednostek": 262
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: tj. Dz. U. z 2025 r. poz. 7."
+  ]
+}

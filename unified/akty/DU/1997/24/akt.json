@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/24",
+  "adres": "Dz.U. 1997 nr 5 poz. 24",
+  "tytul": "Ustawa z dnia 21 listopada 1996 r. o muzeach.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1996-11-21",
+  "data_wejscia_w_zycie": "1997-02-04",
+  "data_ostatniej_zmiany": "2024-03-15T11:35:09",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 385.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970024Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/24/text/U/D19970024Lj.pdf",
+    "sha256": "f044b3369475d5bba682562c57e2dd6b371cd0297de09f94b09167017c61ec4e",
+    "strony": 30,
+    "jednostek": 393
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa utraciła moc z dniem 1 października 2010 r. na podstawie art. 8 ustawy z dnia 30 kwietnia 2010 r. – Przepisy wprowadzające ustawy reformujące system nauki (Dz. U. poz. 620), która weszła w życie z dniem 1 października 2010 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 20 stycznia 1997 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 385."
+  ]
+}

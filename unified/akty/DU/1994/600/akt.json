@@ -1,0 +1,47 @@
+{
+  "schemat": 1,
+  "id": "DU/1994/600",
+  "adres": "Dz.U. 1994 nr 123 poz. 600",
+  "tytul": "Ustawa z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1994-10-20",
+  "data_wejscia_w_zycie": "1994-12-23",
+  "data_ostatniej_zmiany": "2026-11-24T10:38:58",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1604, z 2025 r. poz. 1173.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19940600Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1994/600/text/U/D19940600Lj.pdf",
+    "sha256": "8e0d45bb0777be5cd36937560cd198ff1746343436346aa7c8c7beb2892ebb45",
+    "strony": 15,
+    "jednostek": 169
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 2640 i 2745 oraz z 2023 r. poz. 185, 326, 412, 825, 1059 i 1130."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 2687 i 2745 oraz z 2023 r. poz. 28, 185, 326, 605, 641, 658, 825, 1059, 1114 i 1130."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1990 r. poz. 498, z 1991 r. poz. 253 i 480, z 1994 r. poz. 591 i 685 oraz z 1996 r. poz. 405 i 496."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa utraciła moc z dniem 8 kwietnia 1997 r. na podstawie art. 74 ustawy z dnia 30 sierpnia 1996 r. o komercjalizacji i prywatyzacji przedsiębiorstw państwowych (Dz. U. poz. 561 i 775), która weszła w życie z dniem 8 kwietnia 1997 r."
+    },
+    {
+      "numer": 5,
+      "tekst": "Ustawa została ogłoszona w dniu 23 listopada 1994 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1604, z 2025 r. poz. 1173."
+  ]
+}

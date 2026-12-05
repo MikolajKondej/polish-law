@@ -1,0 +1,32 @@
+{
+  "schemat": 1,
+  "id": "DU/2002/1674",
+  "adres": "Dz.U. 2002 nr 199 poz. 1674",
+  "tytul": "Ustawa z dnia 30 października 2002 r. o zaopatrzeniu z tytułu wypadków lub chorób zawodowych powstałych w szczególnych okolicznościach.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2002-10-30",
+  "data_wejscia_w_zycie": "2003-01-01",
+  "data_ostatniej_zmiany": "2026-04-17T11:16:49",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1565, z 2026 r. poz. 26.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20021674Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2002/1674/text/U/D20021674Lj.pdf",
+    "sha256": "a3499c38666637185d1cb1dfccbf0dfe25a9e28b8943cb3c877da3cebc32e86c",
+    "strony": 7,
+    "jednostek": 84
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 622, 769, 820, 1083, 1160, 1216, 1409, 1413 i 1423 oraz z 2026 r. poz. 26."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1565, z 2026 r. poz. 26.",
+    "Nowe brzmienie art. 10 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26)."
+  ]
+}

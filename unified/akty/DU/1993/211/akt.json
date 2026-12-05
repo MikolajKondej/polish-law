@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/1993/211",
+  "adres": "Dz.U. 1993 nr 47 poz. 211",
+  "tytul": "Ustawa z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1993-04-16",
+  "data_wejscia_w_zycie": "1993-12-08",
+  "data_ostatniej_zmiany": "2026-01-30T14:33:13",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 85.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19930211Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1993/211/text/U/D19930211Lj.pdf",
+    "sha256": "0680f7c99fd84cb16a7f911527c57631575853c3d4b2eb4df58eee278c4aabee",
+    "strony": 19,
+    "jednostek": 231
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa: 1) wdraża dyrektywę 2006/114/WE Parlamentu Europejskiego i Rady z dnia 12 grudnia 2006 r. dotyczącą reklamy wprowadzającej w błąd i reklamy porównawczej (Dz. Urz. UE L 376 z 27.12.2006, str. 21); 2) służy stosowaniu rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/1150 z dnia 20 czerwca 2019 r. w sprawie propagowania sprawiedliwości i przejrzystości dla użytkowników biznesowych korzystających z usług pośrednictwa internetowego (Dz. Urz. UE L 186 z 11.07.2019, str. 57)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2000 r. poz. 958 i 1193, z 2001 r. poz. 509, 679, 1115 i 1643, z 2002 r. poz. 2, 995 i 1112, z 2003 r. poz. 789, 1176 i 2125 oraz z 2004 r. poz. 535 i 870."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa utraciła moc z dniem 21 sierpnia 2004 r., z wyjątkiem art. 53–56, które utraciły moc z dniem 31 grudnia 2004 r., art. 7, który utracił moc z dniem 31 marca 2009 r., art. 7b ust. 10 oraz art. 7i, które utraciły moc z dniem 1 lipca 2011 r., art. 7a, art. 7b ust. 1–9, art. 7ba, art. 7c, art. 7d, art. 7e, art. 7f, art. 7g, art. 7h, które utraciły moc z dniem 31 grudnia 2011 r., na podstawie art. 66 ustawy z dnia 2 lipca 2004 r. – Przepisy wprowadzające ustawę o swobodzie działalności gospodarczej (Dz. U. poz. 1808, z 2006 r. poz. 1636, z 2008 r. poz. 888, z 2009 r. poz. 97 oraz z 2011 r. poz. 764), która weszła w życie z dniem 21 sierpnia 2004 r."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 8 czerwca 1993 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 85."
+  ]
+}

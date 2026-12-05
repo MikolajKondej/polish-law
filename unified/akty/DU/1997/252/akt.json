@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/252",
+  "adres": "Dz.U. 1997 nr 41 poz. 252",
+  "tytul": "Ustawa z dnia 20 lutego 1997 r. o stosunku Państwa do Kościoła Katolickiego Mariawitów w Rzeczypospolitej Polskiej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-02-20",
+  "data_wejscia_w_zycie": "1997-05-11",
+  "data_ostatniej_zmiany": "2024-03-15T11:35:41",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 8.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970252Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/252/text/U/D19970252Lj.pdf",
+    "sha256": "127c201bb492d11eba44110b3eeee3b48df8a74f1bebaf9f5e4e3c06b5f55c53",
+    "strony": 10,
+    "jednostek": 134
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie minister właściwy do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych na podstawie art. 4 ust. 1, art. 5 pkt 25 i art. 30 pkt 1 ustawy z dnia 4 września 1997 r. o działach administracji rządowej (Dz. U. z 2021 r. poz. 1893, 2368 i 2469 oraz z 2022 r. poz. 350, 807, 847, 1390 i 1933), która weszła w życie z dniem 1 kwietnia 1999 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Obecnie ministra właściwego do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych na podstawie art. 4 ust. 1, art. 5 pkt 25 i art. 30 pkt 1 ustawy, o której mowa w odnośniku 1."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 26 kwietnia 1997 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 8."
+  ]
+}

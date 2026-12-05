@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/1995/654",
+  "adres": "Dz.U. 1995 nr 133 poz. 654",
+  "tytul": "Ustawa z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1995-10-26",
+  "data_wejscia_w_zycie": "1995-12-28",
+  "data_ostatniej_zmiany": "2026-11-20T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1242.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19950654Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1995/654/text/U/D19950654Lj.pdf",
+    "sha256": "e18cffb8518483a5b344f4c8e3000fa1e8e489151bfa11b1b8b7cab92f1205ca",
+    "strony": 46,
+    "jednostek": 474
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2026 r. poz. 176, 484, 644, 846, 1074 i 1098."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 894, 896, 1203, 1541 i 1811 oraz z 2026 r. poz. 507 i 846."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 27 listopada 1995 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1242."
+  ]
+}

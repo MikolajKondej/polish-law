@@ -1,0 +1,51 @@
+{
+  "schemat": 1,
+  "id": "DU/1995/481",
+  "adres": "Dz.U. 1995 nr 97 poz. 481",
+  "tytul": "Ustawa z dnia 30 czerwca 1995 r. o stosunku Państwa do Kościoła Adwentystów Dnia Siódmego w Rzeczypospolitej Polskiej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1995-06-30",
+  "data_wejscia_w_zycie": "1995-09-06",
+  "data_ostatniej_zmiany": "2025-07-03T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2616.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19950481Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1995/481/text/U/D19950481Lj.pdf",
+    "sha256": "fc854f10cc710b6c33721376039a59c384726bb0e102a6bb3b951a4146af780b",
+    "strony": 15,
+    "jednostek": 172
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie minister właściwy do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych na podstawie art. 4 ust 1, art. 5 pkt 25 i art. 30 pkt 1 ustawy z dnia 4 września 1997 r. o działach administracji rządowej (Dz. U. z 2021 r. poz. 1893, 2368 i 2469 oraz z 2022 r. poz. 350, 807, 847, 1390 i 1933), która weszła w życie z dniem 1 kwietnia 1999 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Obecnie ministra właściwego do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych na podstawie art. 4 ust 1, art. 5 pkt 25 i art. 30 pkt 1 ustawy, o której mowa w odnośniku 1."
+    },
+    {
+      "numer": 3,
+      "tekst": "Obecnie ministrem właściwym do spraw szkolnictwa wyższego i nauki na podstawie art. 4 ust. 1, art. 5 pkt 21 i art. 26 ustawy, o której mowa w odnośniku 1."
+    },
+    {
+      "numer": 4,
+      "tekst": "Obecnie emerytury i renty z Funduszu Ubezpieczeń Społecznych na podstawie art. 192 i art. 195 pkt 5 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2022 r. poz. 504 i 1504)."
+    },
+    {
+      "numer": 5,
+      "tekst": "Z dniem 1 września 1998 r. utraciły moc przepisy o stosunku Państwa do Kościołów, dotyczące wykonywania praktyk religijnych osób skazanych i tymczasowo aresztowanych na podstawie art. 257 § 2 pkt 2 lit. b ustawy z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. poz. 557 i 1083)."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 23 sierpnia 1995 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2616."
+  ]
+}

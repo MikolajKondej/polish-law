@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1999/689",
+  "adres": "Dz.U. 1999 nr 62 poz. 689",
+  "tytul": "Ustawa z dnia 25 czerwca 1999 r. o Polskiej Organizacji Turystycznej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1999-06-25",
+  "data_wejscia_w_zycie": "2000-01-01",
+  "data_ostatniej_zmiany": "2026-05-12T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1541.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19990689Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1999/689/text/U/D19990689Lj.pdf",
+    "sha256": "fe3a19f0677e7548051d702b98d6945b340c811753659eb8d9486324255afa6b",
+    "strony": 14,
+    "jednostek": 204
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 23 lipca 1999 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1541."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/906",
+  "adres": "Dz.U. 2001 nr 84 poz. 906",
+  "tytul": "Ustawa z dnia 11 sierpnia 2001 r. o szczególnych zasadach odbudowy, remontów, przebudowy i rozbiórek obiektów budowlanych zniszczonych lub uszkodzonych w wyniku działania żywiołu",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-08-11",
+  "data_wejscia_w_zycie": "2001-08-14",
+  "data_ostatniej_zmiany": "2025-08-25T09:51:04",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1094.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20010906Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/906/text/U/D20010906Lj.pdf",
+    "sha256": "fce681e350b7ffb64d51bddfdc8a7842dcaf8a9407828ccd8880bd4fb66b3ee9",
+    "strony": 20,
+    "jednostek": 219
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie Państwowej Inspekcji Sanitarnej na podstawie art. 1 pkt 1 ustawy z dnia 1 marca 2002 r. o zmianie ustawy o Inspekcji Sanitarnej oraz zmianie innych ustaw (Dz. U. poz. 329), która weszła w życie z dniem 27 kwietnia 2002 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 14 sierpnia 2001 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1094."
+  ]
+}

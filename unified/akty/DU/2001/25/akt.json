@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/25",
+  "adres": "Dz.U. 2001 nr 4 poz. 25",
+  "tytul": "Ustawa z dnia 15 grudnia 2000 r. o Inspekcji Handlowej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2000-12-15",
+  "data_wejscia_w_zycie": "2001-04-01",
+  "data_ostatniej_zmiany": "2026-05-25T15:05:39",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 656",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20010025Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/25/text/U/D20010025Lj.pdf",
+    "sha256": "1b932537635fdd1edc9e7ba9ef124f61f11643b0da2fedb333674dd502c5eb1e",
+    "strony": 25,
+    "jednostek": 345
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Uchylony przez art. 72 pkt 6 ustawy z dnia 14 kwietnia 2023 r. o systemach homologacji pojazdów oraz ich wyposażenia (Dz. U. poz. 919), która weszła w życie z dniem 1 lipca 2023 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 820, 1006, 1676, 1734, 1843 i 1872 oraz z 2026 r. poz. 180."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1080, 1812 i 1863 oraz z 2026 r. poz. 176, 426, 605, 607 i 635."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 656"
+  ]
+}

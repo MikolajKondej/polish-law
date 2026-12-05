@@ -1,0 +1,55 @@
+{
+  "schemat": 1,
+  "id": "DU/1999/932",
+  "adres": "Dz.U. 1999 nr 83 poz. 932",
+  "tytul": "Ustawa z dnia 7 października 1999 r. o wspieraniu restrukturyzacji przemysłowego potencjału obronnego i modernizacji technicznej Sił Zbrojnych Rzeczypospolitej Polskiej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1999-10-07",
+  "data_wejscia_w_zycie": "1999-10-30",
+  "data_ostatniej_zmiany": "2024-03-15T11:34:46",
+  "stan_na": "Opracowano na podstawie: t. j. Dz. U. z 2020 r. poz. 1663.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19990932Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1999/932/text/U/D19990932Lj.pdf",
+    "sha256": "78addb29550ad288a8d1b42113f8c09abf0ea3c18b30f2d625f55d7a3c6c0bea",
+    "strony": 13,
+    "jednostek": 148
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa utraciła moc z dniem 30 lipca 2014 r. na podstawie art. 37 ustawy z dnia 26 czerwca 2014 r. o niektórych umowach zawieranych w związku z realizacją zamówień o podstawowym znaczeniu dla bezpieczeństwa państwa (Dz. U. poz. 932), która weszła w życie z dniem 30 lipca 2014 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Obecnie ministra właściwego do spraw pracy na podstawie art. 63 pkt 2 ustawy z dnia 1 marca 2002 r. o zmianach w organizacji i funkcjonowaniu centralnych organów administracji rządowej i jednostek im podporządkowanych oraz o zmianie niektórych ustaw (Dz. U. poz. 253), która weszła w życie z dniem 1 kwietnia 2002 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1995 r. poz. 221, z 1997 r. poz. 770, z 1998 r. poz. 1112, z 2001 r. poz. 45 i 1080, z 2003 r. poz. 63 oraz z 2004 r. poz. 226 i 2407."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa uchylona z dniem 1 stycznia 2010 r. na podstawie art. 1 ustawy z dnia 19 listopada 2009 r. o uchyleniu ustawy o negocjacyjnym systemie kształtowania przyrostu przeciętnych wynagrodzeń u przedsiębiorców oraz o zmianie niektórych ustaw (Dz. U. poz. 1707), która weszła w życie z dniem 1 stycznia 2010 r."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionego rozporządzenia zostały ogłoszone w Dz. U. z 1994 r. poz. 1, z 1995 r. poz. 426, z 1996 r. poz. 43, 189, 496 i 703, z 1997 r. poz. 153, 349, 751, 770 i 940, z 1998 r. poz. 756, z 2000 r. poz. 306, 948, 1037 i 1193 oraz z 2001 r. poz. 18."
+    },
+    {
+      "numer": 6,
+      "tekst": "Rozporządzenie utraciło moc z dniem 1 października 2003 r. na podstawie art. 545 pkt 1 ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe i naprawcze (Dz. U. poz. 535), która weszła w życie z dniem 1 października 2003 r."
+    },
+    {
+      "numer": 7,
+      "tekst": "Ustawa została ogłoszona w dniu 15 października 1999 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t. j. Dz. U. z 2020 r. poz. 1663."
+  ]
+}

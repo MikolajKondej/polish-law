@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/779",
+  "adres": "Dz.U. 1997 nr 123 poz. 779",
+  "tytul": "Ustawa z dnia 29 sierpnia 1997 r. o strażach gminnych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-08-29",
+  "data_wejscia_w_zycie": "1998-01-01",
+  "data_ostatniej_zmiany": "2024-03-15T11:36:10",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 1763.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970779Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/779/text/U/D19970779Lj.pdf",
+    "sha256": "f7cebdf58e8d2cc64427f6a2e98d7ed07bfb4941aae80af0ed147a24c8faa655",
+    "strony": 20,
+    "jednostek": 262
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Kadencja rady gminy trwała 4 lata licząc od dnia wyboru, na podstawie art. 16 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. poz. 95)."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 1763."
+  ]
+}

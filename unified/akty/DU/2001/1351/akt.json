@@ -1,0 +1,44 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/1351",
+  "adres": "Dz.U. 2001 nr 123 poz. 1351",
+  "tytul": "Ustawa z dnia 24 sierpnia 2001 r. o ostateczności rozrachunku w systemach płatności i systemach rozrachunku papierów wartościowych oraz zasadach nadzoru nad tymi systemami.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-08-24",
+  "data_wejscia_w_zycie": "2002-01-01",
+  "data_ostatniej_zmiany": "2026-10-09T09:24:36",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 585, z 2026 r. poz. 340, 1206.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20011351Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/1351/text/U/D20011351Lj.pdf",
+    "sha256": "cda3668edff60d6a973d31a6d57bf94b6db81c13df67f61c87e2df138a1e56ec",
+    "strony": 20,
+    "jednostek": 193
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża dyrektywę 98/26/WE Parlamentu Europejskiego i Rady z dnia 19 maja 1998 r. w sprawie zamknięcia rozliczeń w systemach płatności i rozrachunku papierów wartościowych (Dz. Urz. WE L 166 z 11.06.1998, str. 45, Dz. Urz. UE L 146 z 10.06.2009, str. 37, Dz. Urz. UE L 331 z 15.12.2010, str. 120, Dz. Urz. UE L 201 z 27.07.2012, str. 1, Dz. Urz. UE L 257 z 28.08.2014, str. 1, Dz. Urz. UE L 150 z 07.06.2019, str. 296 oraz Dz. Urz. UE L 2024/886 z 19.03.2024). Dane dotyczące ogłoszenia aktów prawa Unii Europejskiej, zamieszczone w niniejszej ustawie – z dniem uzyskania przez Rzeczpospolitą Polską członkostwa w Unii Europejskiej – dotyczą ogłoszenia tych aktów w Dzienniku Urzędowym Unii Europejskiej – wydanie specjalne."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2026 r. poz. 176, 331, 340, 644, 846 i 1206."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 176 z 27.06.2013, str. 1, Dz. Urz. UE L 173 z 12.06.2014, str. 84, Dz. Urz. UE L 141 z 05.06.2015, str. 73, Dz. Urz. UE L 337 z 23.12.2015, str. 1, Dz. Urz. UE L 347 z 28.12.2017, str. 35, Dz. Urz. UE L 141 z 28.05.2019, str. 42, Dz. Urz. UE L 150 z 07.06.2019, str. 1, Dz. Urz. UE L 322 z 12.12.2019, str. 1, Dz. Urz. UE L 22 z 22.01.2021, str. 1 oraz Dz. Urz. UE L 49 z 12.02.2021, str. 6."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 175 z 01.07.2016, str. 1 oraz Dz. Urz. UE L 349 z 21.12.2016, str. 8."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 585, z 2026 r. poz. 340, 1206.",
+    "Nowe brzmienie lit. c w pkt 5 w art. 1 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206)."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/1984/272",
+  "adres": "Dz.U. 1984 nr 53 poz. 272",
+  "tytul": "Ustawa z dnia 15 listopada 1984 r. Prawo przewozowe.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1984-11-15",
+  "data_wejscia_w_zycie": "1985-07-01",
+  "data_ostatniej_zmiany": "2026-08-03T10:25:16",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1262, z 2026 r. poz. 912.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19840272Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1984/272/text/U/D19840272Lj.pdf",
+    "sha256": "b8d56366cbc1eaf7b72d3f2dbc4487f000ecf8dfa567cc59eb75902bcc3c37fc",
+    "strony": 31,
+    "jednostek": 437
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji transpozycji dyrektywy Rady 96/75/WE z dnia 19 listopada 1996 r. w sprawie systemów czarterowania i wyznaczania stawek przewozowych w krajowej i międzynarodowej żegludze śródlądowej we Wspólnocie (Dz. Urz. WE L 304 z 27.11.1996, str. 12, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 7, t. 2, str. 508, z późn. zm.)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Dyrektywa Rady 96/75/WE, o której mowa w odnośniku 1."
+    },
+    {
+      "numer": 3,
+      "tekst": "Utracił moc z dniem 11 grudnia 2008 r. w części obejmującej zwrot „jeżeli szkoda wynikła z winy umyślnej lub rażącego niedbalstwa przewoźnika”, na podstawie wyroku Trybunału Konstytucyjnego z dnia 2 grudnia 2008 r. sygn. akt K 37/07 (Dz. U. poz. 1408)."
+    },
+    {
+      "numer": 4,
+      "tekst": "Z dniem 6 sierpnia 2014 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 28 lipca 2014 r. sygn. akt K 16/12 (Dz. U. poz. 1051)."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1262, z 2026 r. poz. 912."
+  ]
+}

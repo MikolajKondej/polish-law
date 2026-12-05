@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/1189",
+  "adres": "Dz.U. 2001 nr 110 poz. 1189",
+  "tytul": "Ustawa z dnia 6 lipca 2001 r. o przetwarzaniu informacji kryminalnych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-07-06",
+  "data_wejscia_w_zycie": "2003-01-01",
+  "data_ostatniej_zmiany": "2025-12-22T12:51:24",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1759.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20011189Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/1189/text/U/D20011189Lj.pdf",
+    "sha256": "250d990c650d32ad7b5c266452973d667bd2a61ab5d6361fa15181ca51cc948b",
+    "strony": 14,
+    "jednostek": 202
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie ogólne określenie przedmiotu ustawy brzmi: o wymianie informacji z organami ścigania państw członkowskich Unii Europejskiej, państw trzecich, agencjami Unii Europejskiej oraz organizacjami międzynarodowymi, na podstawie art. 85 pkt 1 ustawy z dnia 14 grudnia 2018 r. o ochronie danych osobowych przetwarzanych w związku z zapobieganiem i zwalczaniem przestępczości (Dz. U. z 2019 r. poz. 125), która weszła w życie z dniem 6 lutego 2019 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1759."
+  ]
+}

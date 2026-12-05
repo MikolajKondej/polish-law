@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/1991/131",
+  "adres": "Dz.U. 1991 nr 32 poz. 131",
+  "tytul": "Ustawa z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1991-03-21",
+  "data_wejscia_w_zycie": "1991-07-01",
+  "data_ostatniej_zmiany": "2026-12-02T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1305.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19910131Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1991/131/text/U/D19910131Lj.pdf",
+    "sha256": "d6fb8531396582a64d5b6fd921459c7b33ac4ea267b713306a92b3d02c542c7d",
+    "strony": 90,
+    "jednostek": 1019
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia dyrektywy Parlamentu Europejskiego i Rady 2008/56/WE z dnia 17 czerwca 2008 r. ustanawiającej ramy działań Wspólnoty w dziedzinie polityki środowiska morskiego (dyrektywa ramowa w sprawie strategii morskiej) (Dz. Urz. UE L 164 z 25.06.2008, str. 19)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1535 oraz z 2026 r. poz. 445, 605, 815, 1033 i 1156."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1178, 1661, 1814, 1818 i 1872 oraz z 2026 r. poz. 473."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1305."
+  ]
+}

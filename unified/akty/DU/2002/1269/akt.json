@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2002/1269",
+  "adres": "Dz.U. 2002 nr 153 poz. 1269",
+  "tytul": "Ustawa z dnia 25 lipca 2002 r. Prawo o ustroju sądów administracyjnych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2002-07-25",
+  "data_wejscia_w_zycie": "2004-01-01",
+  "data_ostatniej_zmiany": "2026-09-09T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1267.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20021269Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2002/1269/text/U/D20021269Lj.pdf",
+    "sha256": "c00837317a61eb852a37960f2d914d7d3286e18e211ae81f396d9faee419b253",
+    "strony": 21,
+    "jednostek": 249
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa weszła w życie z dniem 1 stycznia 2004 r. na podstawie art. 1 ustawy z dnia 30 sierpnia 2002 r. – Przepisy wprowadzające ustawę – Prawo o ustroju sądów administracyjnych i ustawę – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. poz. 1271), która weszła w życie z dniem 1 stycznia 2004 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2002 r. poz. 2052, z 2003 r. poz. 1153, 1663, 1873, 2256 i 2261 oraz z 2007 r. poz. 1650."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1267."
+  ]
+}

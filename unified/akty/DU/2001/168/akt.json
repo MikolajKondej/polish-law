@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/168",
+  "adres": "Dz.U. 2001 nr 16 poz. 168",
+  "tytul": "Ustawa z dnia 3 lutego 2001 r. o ochronie dziedzictwa Fryderyka Chopina.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-02-03",
+  "data_wejscia_w_zycie": "2001-03-24",
+  "data_ostatniej_zmiany": "2025-09-30T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 1578.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20010168Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/168/text/U/D20010168Lj.pdf",
+    "sha256": "65218592ccbb3aa7b9a71a36d9231aa83d84a9308904a2a6e066893993e45f00",
+    "strony": 5,
+    "jednostek": 72
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 9 marca 2001 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 1578."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/1999/884",
+  "adres": "Dz.U. 1999 nr 79 poz. 884",
+  "tytul": "Ustawa z dnia 3 września 1999 r. o utworzeniu Uniwersytetu Kardynała Stefana Wyszyńskiego w Warszawie.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1999-09-03",
+  "data_wejscia_w_zycie": "1999-10-16",
+  "data_ostatniej_zmiany": "2024-03-15T11:34:20",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1012.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19990884Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1999/884/text/U/D19990884Lj.pdf",
+    "sha256": "a2309bee9d0a4d03ce1c9068e5f01e135d7b2a66905b0ef56a0cb731ab168919",
+    "strony": 2,
+    "jednostek": 26
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2017 r. poz. 2201 oraz z 2018 r. poz. 138, 398, 650, 730, 912, 1000 i 1115."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa utraciła moc z dniem 1 października 2018 r. na podstawie art. 169 pkt 3 ustawy z dnia 3 lipca 2018 r. – Przepisy wprowadzające ustawę – Prawo o szkolnictwie wyższym i nauce (Dz. U. poz. 1669), która weszła w życie z dniem 1 października 2018 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 1 października 1999 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1012."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2002/556",
+  "adres": "Dz.U. 2002 nr 62 poz. 556",
+  "tytul": "Ustawa z dnia 5 kwietnia 2002 r. o europejskich radach zakładowych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2002-04-05",
+  "data_wejscia_w_zycie": "2004-05-01",
+  "data_ostatniej_zmiany": "2024-03-15T10:06:25",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1832.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20020556Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2002/556/text/U/D20020556Lj.pdf",
+    "sha256": "c4a74bc33b657b06d9ac63bad723a443ddcbd65a849f2bc725223724e5e7e177",
+    "strony": 24,
+    "jednostek": 235
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia następujących dyrektyw Wspólnot Europejskich: 1) dyrektywy 94/45/WE z dnia 22 września 1994 r. w sprawie ustanowienia Europejskiej Rady Zakładowej lub trybu informowania i konsultowania pracowników w przedsiębiorstwach lub w grupach przedsiębiorstw o zasięgu wspólnotowym (Dz. Urz. WE L 254 z 30.09.1994, str. 64, z późn. zm.); 2) dyrektywy 97/74/WE z dnia 15 grudnia 1997 r. rozszerzającej na Zjednoczone Królestwo Wielkiej Brytanii i Irlandii Północnej dyrektywę 94/45/WE w sprawie ustanowienia Europejskiej Rady Zakładowej lub trybu informowania i konsultowania pracowników w przedsiębiorstwach lub w grupach przedsiębiorstw o zasięgu wspólnotowym (Dz. Urz. WE L 10 z 16.01.1998, str. 22). Dane dotyczące ogłoszenia aktów prawa Unii Europejskiej, zamieszczone w niniejszej ustawie – z dniem uzyskania przez Rzeczpospolitą Polską członkostwa w Unii Europejskiej – dotyczą ogłoszenia tych aktów w Dzienniku Urzędowym Unii Europejskiej – wydanie specjalne."
+    },
+    {
+      "numer": 2,
+      "tekst": "Rzeczpospolita Polska uzyskała członkostwo w Unii Europejskiej z dniem 1 maja 2004 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1832."
+  ]
+}

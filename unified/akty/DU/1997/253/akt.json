@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/253",
+  "adres": "Dz.U. 1997 nr 41 poz. 253",
+  "tytul": "Ustawa z dnia 20 lutego 1997 r. o stosunku Państwa do Kościoła Starokatolickiego Mariawitów w Rzeczypospolitej Polskiej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-02-20",
+  "data_wejscia_w_zycie": "1997-05-11",
+  "data_ostatniej_zmiany": "2024-03-15T11:35:41",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 47.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970253Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/253/text/U/D19970253Lj.pdf",
+    "sha256": "353ed3f181ce1e6969cad1497aa5afc9ed1a420f12bc36d1cca191ae0b9cebca",
+    "strony": 13,
+    "jednostek": 136
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie minister właściwy do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych na podstawie art. 4 ust. 1, art. 5 pkt 25 i art. 30 pkt 1 ustawy z dnia 4 września 1997 r. o działach administracji rządowej (Dz. U. z 2022 r. poz. 2512), która weszła w życie z dniem 1 kwietnia 1999 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Obecnie ministra właściwego do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych na podstawie art. 4 ust. 1, art. 5 pkt 25 i art. 30 pkt 1 ustawy, o której mowa w odnośniku 1."
+    },
+    {
+      "numer": 3,
+      "tekst": "Z dniem 1 września 1998 r. utraciły moc przepisy o stosunku Państwa do Kościołów, dotyczące wykonywania praktyk religijnych osób skazanych i tymczasowo aresztowanych na podstawie art. 257 § 2 pkt 2 lit. b ustawy z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. poz. 557 i 1083)."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 26 kwietnia 1997 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 47."
+  ]
+}

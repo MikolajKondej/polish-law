@@ -1,0 +1,51 @@
+{
+  "schemat": 1,
+  "id": "DU/1996/561",
+  "adres": "Dz.U. 1996 nr 118 poz. 561",
+  "tytul": "Ustawa z dnia 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1996-08-30",
+  "data_wejscia_w_zycie": "1997-01-08",
+  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 809.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19960561Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1996/561/text/U/D19960561Lj.pdf",
+    "sha256": "f0e170405ff6d5e823a7a8b242448b7d73c778419fe96cc415a4a8bf48a2ba57",
+    "strony": 26,
+    "jednostek": 308
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Uchylony przez art. 3 pkt 1 ustawy z dnia 11 maja 2001 r. o zmianie ustawy o restrukturyzacji finansowej przedsiębiorstw i banków oraz o zmianie niektórych ustaw, ustawy o narodowych funduszach inwestycyjnych i ich prywatyzacji oraz ustawy o komercjalizacji i prywatyzacji przedsiębiorstw państwowych (Dz. U. poz. 637), która weszła w życie z dniem 1 maja 2004 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Uchylony przez art. 14 pkt 13 ustawy z dnia 16 grudnia 2016 r. – Przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym (Dz. U. poz. 2260, z 2018 r. poz. 1669 i 2159 oraz z 2019 r. poz. 730), która weszła w życie z dniem 1 stycznia 2017 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Obecnie minister właściwy do spraw rolnictwa, do spraw rozwoju wsi i do spraw rybołówstwa, na podstawie art. 4 ust. 1, art. 5 pkt 17, 18 i 18c oraz art. 22, art. 23 i art. 23c ustawy z dnia 4 września 1997 r. o działach administracji rządowej (Dz. U. z 2025 r. poz. 1275 i 1846 oraz z 2026 r. poz. 160 i 187), która weszła w życie z dniem 1 kwietnia 1999 r."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2002 r. poz. 820, 1689, 1923 i 2055, z 2003 r. poz. 594, z 2004 r. poz. 1492 i 2703, z 2006 r. poz. 1592, z 2012 r. poz. 951 oraz z 2016 r. poz. 1250."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1990 r. poz. 498, z 1991 r. poz. 253 i 480, z 1994 r. poz. 591 i 685 oraz z 1996 r. poz. 405 i 496."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 7 października 1996 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 809."
+  ]
+}

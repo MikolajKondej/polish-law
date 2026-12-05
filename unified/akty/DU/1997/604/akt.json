@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/604",
+  "adres": "Dz.U. 1997 nr 98 poz. 604",
+  "tytul": "Ustawa z dnia 27 czerwca 1997 r. o partiach politycznych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-06-27",
+  "data_wejscia_w_zycie": "1997-09-19",
+  "data_ostatniej_zmiany": "2024-03-15T11:35:32",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1215.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970604Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/604/text/U/D19970604Lj.pdf",
+    "sha256": "5e9fbc9ae2857027b8c37d57e5e4e05e8cd948235fd9ea33248b8312b3d3465d",
+    "strony": 24,
+    "jednostek": 336
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 19 sierpnia 1997 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1215."
+  ]
+}

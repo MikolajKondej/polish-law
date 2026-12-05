@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/1989/195",
+  "adres": "Dz.U. 1989 nr 35 poz. 195",
+  "tytul": "Ustawa z dnia 30 maja 1989 r. o izbach gospodarczych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1989-05-30",
+  "data_wejscia_w_zycie": "1989-06-08",
+  "data_ostatniej_zmiany": "2024-03-15T11:17:47",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2019 r. poz. 579.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19890195Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1989/195/text/U/D19890195Lj.pdf",
+    "sha256": "e2f9dffb5402813ef75f1cf8e5ee30567ead60b4ea5b85a01e0a65ad822ee854",
+    "strony": 7,
+    "jednostek": 88
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2018 r. poz. 1544, 1669, 1697, 2227 i 2244 oraz z 2019 r. poz. 60."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 8 czerwca 1989 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2019 r. poz. 579."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2000/69",
+  "adres": "Dz.U. 2000 nr 6 poz. 69",
+  "tytul": "Ustawa z dnia 6 stycznia 2000 r. o Rzeczniku Praw Dziecka.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2000-01-06",
+  "data_wejscia_w_zycie": "2000-01-01",
+  "data_ostatniej_zmiany": "2024-03-15T09:49:25",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 292.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20000069Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2000/69/text/U/D20000069Lj.pdf",
+    "sha256": "312b80431cb18719e0d48d901dc88398db356318ee3bf7551fad054484a8b953",
+    "strony": 10,
+    "jednostek": 144
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 292."
+  ]
+}

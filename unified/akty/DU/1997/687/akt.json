@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/687",
+  "adres": "Dz.U. 1997 nr 107 poz. 687",
+  "tytul": "Ustawa z dnia 31 lipca 1997 r. o Polskiej Agencji Prasowej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-07-31",
+  "data_wejscia_w_zycie": "1997-09-29",
+  "data_ostatniej_zmiany": "2024-03-15T11:35:25",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2019 r. poz. 1595.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970687Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/687/text/U/D19970687Lj.pdf",
+    "sha256": "3a270400574b63c710c6b81178f2c2ec216b1bd7e0b4be7cc6154ef298bcf5fc",
+    "strony": 5,
+    "jednostek": 67
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 15 września 1997 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2019 r. poz. 1595."
+  ]
+}

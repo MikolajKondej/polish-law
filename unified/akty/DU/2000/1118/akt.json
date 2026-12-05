@@ -1,0 +1,37 @@
+{
+  "schemat": 1,
+  "id": "DU/2000/1118",
+  "adres": "Dz.U. 2000 nr 106 poz. 1118",
+  "tytul": "Ustawa z dnia 9 listopada 2000 r. o repatriacji.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2000-11-09",
+  "data_wejscia_w_zycie": "2001-01-01",
+  "data_ostatniej_zmiany": "2026-04-22T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 90.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20001118Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2000/1118/text/U/D20001118Lj.pdf",
+    "sha256": "7b8c7028501db50ac646d87fed75d05fa534956cabf1015fa576209cf1d991f8",
+    "strony": 52,
+    "jednostek": 886
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 622, 769, 820, 1083, 1160, 1216, 1409, 1413 i 1423 oraz z 2026 r. poz. 26."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 5 grudnia 2000 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 90.",
+    "Dodane ust. 3a i 3b w art. 12d wejdą w życie z dniem określonym w komunikacie, o którym mowa w art. 17 ustawy z dnia 21.11.2025 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych osób (Dz. U. z 2025 r. poz. 1794).",
+    "Nowe brzmienie ust. 6 oraz dodane ust. 7 i 8 w art. 12d wejdą w życie z dniem określonym w komunikacie, o którym mowa w art. 17 ustawy z dnia 21.11.2025 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych osób (Dz."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/763",
+  "adres": "Dz.U. 2001 nr 73 poz. 763",
+  "tytul": "Ustawa z dnia 8 czerwca 2001 r. o zawodzie psychologa i samorządzie zawodowym psychologów.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-06-08",
+  "data_wejscia_w_zycie": "2002-01-01",
+  "data_ostatniej_zmiany": "2026-03-12T10:18:07",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2019 r. poz. 1026, z 2026 r. poz. 187.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20010763Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/763/text/U/D20010763Lj.pdf",
+    "sha256": "0da666c1a2399e134e2aabbc23968c3e005850f8ffd9bdb898242c507f71b47f",
+    "strony": 17,
+    "jednostek": 299
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 18 lipca 2001 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2019 r. poz. 1026, z 2026 r. poz. 187."
+  ]
+}

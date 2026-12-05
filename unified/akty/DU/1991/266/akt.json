@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/1991/266",
+  "adres": "Dz.U. 1991 nr 63 poz. 266",
+  "tytul": "Ustawa z dnia 14 czerwca 1991 r. o Krajowej Szkole Administracji Publicznej im. Prezydenta Rzeczypospolitej Polskiej Lecha Kaczyńskiego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1991-06-14",
+  "data_wejscia_w_zycie": "1991-07-15",
+  "data_ostatniej_zmiany": "2026-11-17T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1952, z 2026 r. poz. 635.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19910266Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1991/266/text/U/D19910266Lj.pdf",
+    "sha256": "24783fbfd73c191b6fb994cffe450fd841f9278c06a235f74dcf126f110ad5de",
+    "strony": 8,
+    "jednostek": 108
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Utracił moc na podstawie art. 170 pkt 23 ustawy z dnia 6 lutego 1997 r. o powszechnym ubezpieczeniu zdrowotnym (Dz. U. poz. 153), która weszła w życie z dniem 1 stycznia 1999 r., w zakresie uregulowanym tą ustawą."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 1301, 1692, 1967, 2127, 2180, 2600, 2640 i 2687 oraz z 2023 r. poz. 556, 614, 852, 1059, 1130, 1193, 1369, 1429 i 1523."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 15 lipca 1991 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1952, z 2026 r. poz. 635."
+  ]
+}

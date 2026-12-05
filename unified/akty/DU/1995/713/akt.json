@@ -1,0 +1,51 @@
+{
+  "schemat": 1,
+  "id": "DU/1995/713",
+  "adres": "Dz.U. 1995 nr 147 poz. 713",
+  "tytul": "Ustawa z dnia 13 października 1995 r. Prawo łowieckie.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1995-10-13",
+  "data_wejscia_w_zycie": "1996-02-17",
+  "data_ostatniej_zmiany": "2026-03-30T16:01:52",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 539, 1795.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19950713Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1995/713/text/U/D19950713Lj.pdf",
+    "sha256": "ea139fb8d9b7f1915881dc972747ebb81c4489c4e1c4f3aabd78fbb574edea02",
+    "strony": 73,
+    "jednostek": 1027
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 317 z 23.11.2016, str. 4."
+    },
+    {
+      "numer": 2,
+      "tekst": "Obecnie Inspekcji Weterynaryjnej, na podstawie art. 1 pkt 1 ustawy z dnia 29 stycznia 2004 r. o Inspekcji Weterynaryjnej (Dz. U. z 2024 r. poz. 12), która weszła w życie z dniem 1 maja 2004 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa z dnia 20 maja 1971 r. o ustroju kolegiów do spraw wykroczeń utraciła moc na podstawie art. 2 § 2 pkt 3 ustawy z dnia 24 sierpnia 2001 r. – Przepisy wprowadzające Kodeks postępowania w sprawach o wykroczenia (Dz. U. poz. 1149), która weszła w życie z dniem 17 października 2001 r."
+    },
+    {
+      "numer": 4,
+      "tekst": "Obecnie właściwość postępowania w sprawach o wykroczenia reguluje ustawa z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2024 r. poz. 977 i 1544), która weszła w życie z dniem 17 października 2001 r."
+    },
+    {
+      "numer": 5,
+      "tekst": "Przepisy regulujące organizację Straży Ochrony Przyrody wygasły w związku z ustawą z dnia 7 grudnia 2000 r. o zmianie ustawy o ochronie przyrody (Dz. U. z 2001 r. poz. 21), która weszła w życie z dniem 2 lutego 2001 r."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 18 grudnia 1995 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 539, 1795."
+  ]
+}

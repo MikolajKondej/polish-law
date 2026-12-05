@@ -1,0 +1,79 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/27",
+  "adres": "Dz.U. 2001 nr 4 poz. 27",
+  "tytul": "Ustawa z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2000-12-15",
+  "data_wejscia_w_zycie": "2001-04-24",
+  "data_ostatniej_zmiany": "2026-07-13T10:10:59",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 889.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20010027Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/27/text/U/D20010027Lj.pdf",
+    "sha256": "567e543b7bfd6cd792d369a09da0d0420670f43d95f8926b1d406172bfcf8c49",
+    "strony": 45,
+    "jednostek": 442
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zdanie drugie utraciło moc z dniem 27 lipca 2009 r. w zakresie, w jakim dotyczy opłat niezależnych od spółdzielni mieszkaniowej, na podstawie wyroku Trybunału Konstytucyjnego z dnia 15 lipca 2009 r. sygn. akt K 64/07 (Dz. U. poz. 988)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Utracił moc z dniem 16 lipca 2013 r. w zakresie, w jakim upoważnia spółdzielnię mieszkaniową do uregulowania w statucie zasad rozliczenia z tytułu zwrotu wkładu mieszkaniowego, będącego ekwiwalentem spółdzielczego lokatorskiego prawa do lokalu, w sytuacjach, gdy sam lokal mieszkalny nie podlega zbyciu w drodze przetargu, na podstawie wyroku Trybunału Konstytucyjnego z dnia 27 czerwca 2013 r. sygn. akt K 36/12 (Dz. U. poz. 814)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Uznany za niezgodny z Konstytucją z dniem 26 czerwca 2018 r. w zakresie, w jakim dotyczy sytuacji, w której wygaśnięcie prawa do lokalu nastąpiło przed dniem wejścia w życie ustawy z dnia 14 czerwca 2007 r. o zmianie ustawy o spółdzielniach mieszkaniowych oraz o zmianie niektórych innych ustaw (Dz. U. poz. 873), na podstawie wyroku Trybunału Konstytucyjnego z dnia 19 czerwca 2018 r. sygn. akt SK 34/14 (Dz. U. poz. 1230)."
+    },
+    {
+      "numer": 4,
+      "tekst": "Utracił moc z dniem 28 kwietnia 2005 r. w zakresie, w jakim pomija możliwość uregulowania w statucie korzystniejszych dla członków spółdzielni mieszkaniowej zasad rozliczeń z tytułu nabycia własności lokalu, na podstawie wyroku Trybunału Konstytucyjnego z dnia 20 kwietnia 2005 r. sygn. akt K 42/02 (Dz. U. poz. 643)."
+    },
+    {
+      "numer": 5,
+      "tekst": "Z dniem 31 grudnia 2009 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 17 grudnia 2008 r. sygn. akt P 16/08 (Dz. U. poz. 1617)."
+    },
+    {
+      "numer": 6,
+      "tekst": "Z dniem 15 kwietnia 2004 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 30 marca 2004 r. sygn. akt K 32/03 (Dz. U. poz. 591)."
+    },
+    {
+      "numer": 7,
+      "tekst": "Z dniem 30 grudnia 2008 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 17 grudnia 2008 r. sygn. akt P 16/08 (Dz. U. poz. 1617)."
+    },
+    {
+      "numer": 8,
+      "tekst": "Z dniem 27 lipca 2009 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 15 lipca 2009 r. sygn. akt K 64/07 (Dz. U. poz. 988)."
+    },
+    {
+      "numer": 9,
+      "tekst": "Z dniem 4 listopada 2010 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 29 października 2010 r. sygn. akt P 34/08 (Dz. U. poz. 1373)."
+    },
+    {
+      "numer": 10,
+      "tekst": "Utracił moc z dniem 29 kwietnia 2006 r. w zakresie, w jakim wyznacza początek biegu terminu realizacji przewidzianego w nim obowiązku spółdzielni mieszkaniowej, na podstawie wyroku Trybunału Konstytucyjnego z dnia 20 kwietnia 2005 r. sygn. akt K 42/02 (Dz. U. poz. 643)."
+    },
+    {
+      "numer": 11,
+      "tekst": "Z dniem 31 grudnia 2006 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 21 grudnia 2005 r. sygn. akt SK 10/05 (Dz. U. poz. 2184)."
+    },
+    {
+      "numer": 12,
+      "tekst": "Z dniem 27 lipca 2009 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 15 lipca 2009 r. sygn. akt K 64/07 (Dz. U. poz. 988)."
+    },
+    {
+      "numer": 13,
+      "tekst": "Ustawa została ogłoszona w dniu 23 stycznia 2001 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 889."
+  ]
+}

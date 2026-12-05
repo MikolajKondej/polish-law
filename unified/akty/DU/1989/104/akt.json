@@ -1,0 +1,49 @@
+{
+  "schemat": 1,
+  "id": "DU/1989/104",
+  "adres": "Dz.U. 1989 nr 20 poz. 104",
+  "tytul": "Ustawa z dnia 7 kwietnia 1989 r. Prawo o stowarzyszeniach.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1989-04-07",
+  "data_wejscia_w_zycie": "1989-04-10",
+  "data_ostatniej_zmiany": "2026-03-25T11:10:12",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 2261, z 2026 r. poz. 316, 346.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19890104Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1989/104/text/U/D19890104Lj.pdf",
+    "sha256": "de0cca209c8a29a29a6455c48b86609412b2ccad795f65a0400389a16b6b79aa",
+    "strony": 23,
+    "jednostek": 315
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1556 i 1792 oraz z 2026 r. poz. 119, 176, 252 i 346."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1907, z 2025 r. poz. 526, 820, 1172, 1178 i 1609 oraz z 2026 r. poz. 26."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. U. z 1946 r. poz. 30, z 1949 r. poz. 293 i 335, z 1950 r. poz. 401 i 489, z 1964 r. poz. 276 oraz z 1985 r. poz. 167."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. U. z 1946 r. poz. 30, z 1949 r. poz. 293 i 335, z 1950 r. poz. 401 i 489, z 1964 r. poz. 276 oraz z 1985 r. poz. 167."
+    },
+    {
+      "numer": 5,
+      "tekst": "Ustawa została ogłoszona w dniu 10 kwietnia 1989 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 2261, z 2026 r. poz. 316, 346.",
+    "Dodany art. 9a wejdzie w życie z dn. 30.09.2028 r. (Dz. U. z 2026 r. poz. 346).",
+    "Nowe brzmienie art. 12 wejdzie w życie z dn. 30.09.2028 r. (Dz. U. z 2026 r. poz. 346)."
+  ]
+}

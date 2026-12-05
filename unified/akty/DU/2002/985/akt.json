@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2002/985",
+  "adres": "Dz.U. 2002 nr 113 poz. 985",
+  "tytul": "Ustawa z dnia 21 czerwca 2002 r. o stanie wyjątkowym.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2002-06-21",
+  "data_wejscia_w_zycie": "2003-01-21",
+  "data_ostatniej_zmiany": "2024-03-15T10:06:33",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2017 r. poz. 1928.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20020985Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2002/985/text/U/D20020985Lj.pdf",
+    "sha256": "4a8e06032c3d1f6e212f073c2785b3294cc73fdddd4d4e5c7c0d8ddfbfea00d6",
+    "strony": 16,
+    "jednostek": 168
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2016 r. poz. 1948 i 1955 oraz z 2017 r. poz. 60, 244, 708, 768, 1086 i 1321."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1988 r. poz. 324, z 1989 r. poz. 187, z 1990 r. poz. 173, z 1991 r. poz. 442, z 1996 r. poz. 542, z 1997 r. poz. 554 i 770, z 1999 r. poz. 999, z 2001 r. poz. 1198, z 2002 r. poz. 1271, z 2004 r. poz. 1181, z 2005 r. poz. 377, z 2007 r. poz. 590, z 2010 r. poz. 1228 i 1551, z 2011 r. poz. 459, 934, 1204 i 1660, z 2012 r. poz. 1136 oraz z 2013 r. poz. 771."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 20 lipca 2002 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2017 r. poz. 1928."
+  ]
+}

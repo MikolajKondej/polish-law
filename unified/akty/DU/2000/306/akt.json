@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2000/306",
+  "adres": "Dz.U. 2000 nr 26 poz. 306",
+  "tytul": "Ustawa z dnia 3 marca 2000 r. o wynagradzaniu osób kierujących niektórymi podmiotami prawnymi.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2000-03-03",
+  "data_wejscia_w_zycie": "2000-06-01",
+  "data_ostatniej_zmiany": "2026-11-19T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 2136.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20000306Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2000/306/text/U/D20000306Lj.pdf",
+    "sha256": "d8e2c74fe82706413fc84d9c40042571aa662c9fbb2a76c53d9ccd88c77b3456",
+    "strony": 11,
+    "jednostek": 126
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 10 kwietnia 2000 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 2136."
+  ]
+}

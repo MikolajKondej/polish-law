@@ -1,0 +1,166 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/1371",
+  "adres": "Dz.U. 2001 nr 125 poz. 1371",
+  "tytul": "Ustawa z dnia 6 września 2001 r. o transporcie drogowym.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-09-06",
+  "data_wejscia_w_zycie": "2002-01-01",
+  "data_ostatniej_zmiany": "2026-10-19T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1490, 1676, 1795, 1843, z 2026 r. poz. 875, 982.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20011371Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/1371/text/U/D20011371Lj.pdf",
+    "sha256": "e6615db1c472bf244d4007c50da188dac6aa6f975408fcfab021862007795591",
+    "strony": 216,
+    "jednostek": 2436
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia następujących dyrektyw Wspólnot Europejskich: 1) dyrektywy 76/914/EWG z dnia 16 grudnia 1976 r. w sprawie minimalnego poziomu wyszkolenia kierowców w transporcie drogowym (Dz. Urz. WE L 357 z 29.12.1976); 2) dyrektywy 84/647/EWG z dnia 19 grudnia 1984 r. w sprawie użytkowania pojazdów najmowanych bez kierowców w celu przewozu drogowego rzeczy (Dz. Urz. WE L 335 z 22.12.1984); 3) dyrektywy 88/599/EWG z dnia 23 listopada 1988 r. w sprawie standardowych procedur sprawdzających przy wykonaniu rozporządzenia (EWG) nr 3820/85 w sprawie harmonizacji niektórych przepisów socjalnych odnoszących się do transportu drogowego oraz rozporządzenia (EWG) nr 3821/85 w sprawie urządzeń rejestrujących stosowanych w transporcie drogowym (Dz. Urz. WE L 325 z 29.11.1988); 4) dyrektywy 90/398/EWG z dnia 24 lipca 1990 r. zmieniającej dyrektywę 84/647/EWG w sprawie użytkowania pojazdów najmowanych bez kierowców w celu drogowego przewozu rzeczy (Dz. Urz. WE L 202 z 31.07.1990); 5) dyrektywy 92/106/EWG z dnia 7 grudnia 1992 r. w sprawie ustanowienia wspólnych zasad dla niektórych typów transportu kombinowanego towarów między państwami członkowskimi (Dz. Urz. WE L 368 z 17.12.1992); 6) dyrektywy 98/76/WE z dnia 1 października 1998 r. zmieniającej dyrektywę 96/26/WE w sprawie dostępu do zawodu przewoźnika drogowego transportu rzeczy i przewoźnika drogowego transportu osób oraz wzajemnego uznawania dyplomów, świadectw i innych dokumentów potwierdzających posiadanie kwalifikacji, mająca na celu ułatwienie im korzystania z prawa swobody przedsiębiorczości w dziedzinie transportu krajowego i międzynarodowego (Dz. Urz. WE L 277 z 14.10.1998); 7) dyrektywy 1999/62/WE z dnia 17 czerwca 1999 r. w sprawie pobierania opłat za użytkowanie niektórych typów infrastruktury przez pojazdy ciężarowe (Dz. Urz. WE L 187 z 20.07.1999); 7a) dyrektywy 2006/22/WE Parlamentu Europejskiego i Rady z dnia 15 marca 2006 r. w sprawie minimalnych warunków wykonania rozporządzeń (WE) nr 561/2006 i (UE) nr 165/2014 oraz dyrektywy 2002/15/WE w odniesieniu do przepisów socjalnych dotyczących działalności w transporcie drogowym oraz uchylającej dyrektywę Rady 88/599/EWG (Dz. Urz. UE L 102 z 11.04.2006, str. 35, Dz. Urz. UE L 21 z 24.01.2009, str. 39, Dz. Urz. UE L 29 z 31.01.2009, str. 45, Dz. Urz. UE L 256 z 29.09.2009, str. 38 oraz Dz. Urz. UE L 74 z 19.03.2016, str. 8); 8) (uchylony) 9) dyrektywy Parlamentu Europejskiego i Rady 2014/47/UE z dnia 3 kwietnia 2014 r. w sprawie drogowej kontroli technicznej dotyczącej zdatności do ruchu drogowego pojazdów użytkowych poruszających się w Unii oraz uchylającej dyrektywę 2000/30/WE (Dz. Urz. UE L 127 z 29.04.2014, str. 134 oraz Dz. Urz. UE L 197 z 04.07.2014, str. 87); 10) dyrektywy delegowanej Komisji (UE) 2021/1716 z dnia 29 czerwca 2021 r. zmieniającej dyrektywę Parlamentu Europejskiego i Rady 2014/47/UE w odniesieniu do zmian w oznaczeniach kategorii pojazdów wynikających ze zmian w prawodawstwie dotyczącym homologacji typu (Dz. Urz. UE L 342 z 27.09.2021, str. 45); 11) dyrektywy Parlamentu Europejskiego i Rady (UE) 2022/738 z dnia 6 kwietnia 2022 r. dotyczącej zmiany dyrektywy 2006/1/WE w sprawie użytkowania pojazdów najmowanych bez kierowców w celu przewozu drogowego rzeczy (Dz. Urz. UE L 137 z 16.05.2022, str. 1). Dane dotyczące ogłoszenia aktów prawa Unii Europejskiej, zamieszczone w niniejszej ustawie – z dniem uzyskania przez Rzeczpospolitą Polską członkostwa w Unii Europejskiej – dotyczą ogłoszenia tych aktów w Dzienniku Urzędowym Unii Europejskiej – wydanie specjalne."
+    },
+    {
+      "numer": 2,
+      "tekst": "Niniejsza ustawa służy stosowaniu: 1) rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1071/2009 z dnia 21 października 2009 r. ustanawiającego wspólne zasady dotyczące warunków wykonywania zawodu przewoźnika drogowego i uchylającego dyrektywę Rady 96/26/WE (Dz. Urz. UE L 300 z 14.11.2009, str. 51, z późn. zm.); 2) rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1072/2009 z dnia 21 października 2009 r. dotyczącego wspólnych zasad dostępu do rynku międzynarodowych przewozów drogowych (Dz. Urz. UE L 300 z 14.11.2009, str. 72, z późn. zm.); 3) rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1073/2009 z dnia 21 października 2009 r. w sprawie wspólnych zasad dostępu do międzynarodowego rynku usług autokarowych i autobusowych i zmieniającego rozporządzenie (WE) nr 561/2006 (Dz. Urz. UE L 300 z 14.11.2009, str. 88, z późn. zm.); 4) decyzji Komisji z dnia 17 grudnia 2009 r. w sprawie minimalnych wymogów dotyczących danych, które mają być wprowadzane do krajowego rejestru elektronicznego przedsiębiorców transportu drogowego (Dz. Urz. UE L 339 z 22.12.2009, str. 36); 5) (uchylony) 6) rozporządzenia Komisji (UE) nr 2016/403 z dnia 18 marca 2016 r. uzupełniającego rozporządzenie Parlamentu Europejskiego i Rady (WE) nr 1071/2009 w odniesieniu do klasyfikacji poważnych naruszeń przepisów unijnych, które mogą prowadzić do utraty dobrej reputacji przez przewoźnika drogowego, oraz zmieniającego załącznik III do dyrektywy 2006/22/WE Parlamentu Europejskiego i Rady (Dz. Urz. UE L 74 z 19.03.2016, str. 8); 7) rozporządzenia wykonawczego Komisji (UE) 2016/480 z dnia 1 kwietnia 2016 r. ustanawiającego wspólne zasady dotyczące połączenia krajowych rejestrów elektronicznych przedsiębiorców transportu drogowego i uchylającego rozporządzenie (UE) nr 1213/2010 (Dz. Urz. UE L 87 z 02.04.2016, str. 4 oraz Dz. Urz. UE L 206 z 09.08.2017, str. 3); 8) rozporządzenia wykonawczego Komisji (UE) 2017/2205 z dnia 29 listopada 2017 r. w sprawie szczegółowych zasad dotyczących procedur zgłaszania pojazdów użytkowych wykazujących poważne lub niebezpieczne usterki stwierdzone podczas drogowej kontroli technicznej (Dz. Urz. UE L 314 z 30.11.2017, str. 3); 9) rozporządzenia Parlamentu Europejskiego i Rady (UE) 2020/1054 z dnia 15 lipca 2020 r. zmieniającego rozporządzenie (WE) nr 561/2006 w odniesieniu do minimalnych wymogów dotyczących maksymalnego dziennego i tygodniowego czasu prowadzenia pojazdu, minimalnych przerw oraz dziennego i tygodniowego okresu odpoczynku oraz zmieniającego rozporządzenie (UE) nr 165/2014 w odniesieniu do określania położenia za pomocą tachografów (Dz. Urz. UE L 249 z 31.07.2020, str. 1); 10) rozporządzenia Parlamentu Europejskiego i Rady (UE) 2020/1055 z dnia 15 lipca 2020 r. zmieniającego rozporządzenia (WE) nr 1071/2009, (WE) nr 1072/2009 i (UE) nr 1024/2012 w celu dostosowania ich do zmian w transporcie drogowym (Dz. Urz. UE L 249 z 31.07.2020, str. 17)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 178 z 10.07.2012, str. 5, Dz. Urz. UE L 158 z 10.06.2013, str. 1 oraz Dz. Urz. UE L 249 z 31.07.2020, str. 17."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 48 z 23.02.2011, str. 19, Dz. Urz. UE L 178 z 10.07.2012, str. 4, Dz. Urz. UE L 158 z 10.06.2013, str. 1, Dz. Urz. UE L 293 z 09.10.2014, str. 60 oraz Dz. Urz. UE L 272 z 16.10.2015, str. 15."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 294 z 25.10.2006, str. 25, Dz. Urz. UE L 363 z 20.12.2006, str. 1, Dz. Urz. UE L 180 z 09.07.2008, str. 5, Dz. Urz. UE L 28 z 02.02.2011, str. 17, Dz. Urz. UE L 76 z 22.03.2011, str. 13, Dz. Urz. UE L 136 z 24.05.2011, str. 48, Dz. Urz. UE L 161 z 21.06.2011, str. 1, Dz. Urz. UE L 265 z 11.10.2011, str. 6 i 8, Dz. Urz. UE L 335 z 17.12.2011, str. 15, Dz. Urz. UE L 38 z 11.02.2012, str. 3, Dz. Urz. UE L 55 z 29.02.2012, str. 1, Dz. Urz. UE L 87 z 24.03.2012, str. 37, Dz. Urz. UE L 113 z 25.04.2012, str. 1, Dz. Urz. UE L 307 z 07.11.2012, str. 1 i 7, Dz. Urz. UE L 143 z 30.05.2013, str. 1, Dz. Urz. UE L 158 z 10.06.2013, str. 1, Dz. Urz. UE L 288 z 30.10.2013, str. 1, Dz. Urz. UE L 16 z 21.01.2014, str. 3, Dz. Urz. UE L 200 z 09.07.2014, str. 1, Dz. Urz. UE L 311 z 31.10.2014, str. 2, Dz. Urz. UE L 185 z 14.07.2015, str. 1, Dz. Urz. UE L 206 z 01.08.2015, str. 16, Dz. Urz. UE L 284 z 30.10.2015, str. 62 i 71, Dz. Urz. UE L 52 z 27.02.2016, str. 19 i 22, Dz. Urz. UE L 50 z 28.02.2017, str. 9, Dz. Urz. UE L 54 z 24.02.2018, str. 1, Dz. Urz. UE L 182 z 08.07.2019, str. 33, Dz. Urz. UE L 319 I z 02.10.2020, str. 1, Dz. Urz. UE L 370 I z 06.11.2020, str. 1, Dz. Urz. UE L 426 I z 17.12.2020, str. 1, Dz. Urz. UE L 68 z 26.02.2021, str. 29, Dz. Urz. UE L 197 I z 04.06.2021, str. 1, Dz. Urz. UE L 219 I z 21.06.2021, str. 1, 3 i 55, Dz. Urz. UE L 224 I z 24.06.2021, str. 1, Dz. Urz. UE L 405 z 16.11.2021, str. 1 i 3, Dz. Urz. UE L 430 I z 02.12.2021, str. 1, Dz. Urz. UE L 37 z 18.02.2022, str. 4, Dz. Urz. UE L 46 z 25.02.2022, str. 3, Dz. Urz. UE L 67 z 02.03.2022, str. 1, Dz. Urz. UE L 82 z 09.03.2022, str. 1, Dz. Urz. UE L 111 z 08.04.2022, str. 67, Dz. Urz. UE L 114 z 12.04.2022, str. 60, Dz. Urz. UE L 153 z 03.06.2022, str. 1 i 11, Dz. Urz. UE L 190 z 19.07.2022, str. 5 oraz Dz. Urz. UE L 61 z 27.02.2023, str. 20."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 246 z 21.08.2014, str. 59, Dz. Urz. UE L 271 z 12.09.2014, str. 3, Dz. Urz. UE L 349 z 05.12.2014, str. 20, Dz. Urz. UE L 263 z 08.10.2015, str. 10, Dz. Urz. UE L 316 z 01.12.2017, str. 15, Dz. Urz. UE L 182 z 08.07.2019, str. 33, Dz. Urz. UE LI 42 z 23.02.2022, str. 74, Dz. Urz. UE L 49 z 25.02.2022, str. 1, Dz. Urz. UE L 55 z 28.02.2022, str. 78, Dz. Urz. UE L 57 z 28.02.2022, str. 1, Dz. Urz. UE L 63 z 02.03.2022, str. 1, Dz. Urz. UE L 65 z 02.03.2022, str. 1, Dz. Urz. UE L 81 z 09.03.2022, str. 1, Dz. Urz. UE LI 87 z 15.03.2022, str. 13, Dz. Urz. UE L 111 z 08.04.2022, str. 1, Dz. Urz. UE L 114 z 12.04.2022, str. 60, Dz. Urz. UE L z 12.04.2022, str. 214, Dz. Urz. UE L 153 z 03.06.2022, str. 53, Dz. Urz. UE L 167 I z 24.06.2022, str. 1, Dz. Urz. UE L 193 z 21.07.2022, str. 1, Dz. Urz. UE L 259 I z 06.10.2022, str. 3, Dz. Urz. UE L 311 I z 03.12.2022, str. 1 i 5, Dz. Urz. UE L 322 I z 16.12.2022, str. 1, Dz. Urz. UE L 26 z 30.01.2023, str. 1, Dz. Urz. UE L 32 I z 04.02.2023, str. 1 i 4, Dz. Urz. UE L 59 I z 25.02.2023, str. 6 oraz Dz. Urz. UE L 94 z 03.04.2023, str. 19."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 73 z 15.03.2008, str. 35, Dz. Urz. UE L 336 z 20.12.2011, str. 86 oraz Dz. Urz. UE L 226 z 01.09.2017, str. 31."
+    },
+    {
+      "numer": 8,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 309 z 27.11.2007, str. 7, Dz. Urz. UE L 188 z 16.07.2008, str. 7, Dz. Urz. UE L 299 z 08.11.2008, str. 50, Dz. Urz. UE L 87 z 31.03.2009, str. 109, Dz. Urz. UE L 97 z 16.04.2009, str. 8, Dz. Urz. UE L 140 z 05.06.2009, str. 114, Dz. Urz. UE L 119 z 13.05.2010, str. 1, Dz. Urz. UE L 182 z 12.07.2011, str. 2, Dz. Urz. UE L 46 z 17.02.2012, str. 30, Dz. Urz. UE L 79 z 21.03.2013, str. 19, Dz. Urz. UE L 330 z 10.12.2013, str. 1, Dz. Urz. UE L 334 z 13.12.2013, str. 46, Dz. Urz. UE L 189 z 27.06.2014, str. 135, Dz. Urz. UE L 332 z 19.11.2014, str. 15, Dz. Urz. UE L 277 z 22.10.2015, str. 61 oraz Dz. Urz. UE L 294 z 11.11.2015, str. 1."
+    },
+    {
+      "numer": 9,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 178 z 10.07.2012, str. 6, Dz. Urz. UE L 4 z 09.01.2013, str. 46 oraz Dz. Urz. UE L 158 z 10.06.2013, str. 1."
+    },
+    {
+      "numer": 10,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 146 z 03.06.2016, str. 31 oraz Dz. Urz. UE L 27 z 01.02.2017, str. 169."
+    },
+    {
+      "numer": 11,
+      "tekst": "Zgodnie z art. 1 ust. 3 wymienionego rozporządzenia tachografy inne niż tachografy inteligentne muszą nadal spełniać, jeśli chodzi o ich budowę, sprawdzanie, instalację, kontrolę, użytkowanie i naprawę, wymogi zawarte w załączniku 1 do tego rozporządzenia albo w załączniku 1B do rozporządzenia Rady (EWG) nr 3821/85 z dnia 20 grudnia 1985 r. w sprawie urządzeń rejestrujących stosowanych w transporcie drogowym (Dz. Urz. WE L 370 z 31.12.1985, str. 8), stosownie do przypadku."
+    },
+    {
+      "numer": 12,
+      "tekst": "Zmiany wymienionej decyzji zostały ogłoszone w Dz. Urz. UE L 101 z 11.04.2008, str. 11, Dz. Urz. UE L 330 z 16.12.2009, str. 80 oraz Dz. Urz. UE L 63 z 12.03.2010, str. 31."
+    },
+    {
+      "numer": 13,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1597, 1688, 1852 i 2029 oraz z 2024 r. poz. 1834, 1911 i 1914."
+    },
+    {
+      "numer": 14,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1222 i 1871 oraz z 2025 r. poz. 222, 621, 622, 769 i 1168."
+    },
+    {
+      "numer": 15,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 295 i 1598, z 2024 r. poz. 619, 1685 i 1863 oraz z 2025 r. poz. 1218."
+    },
+    {
+      "numer": 16,
+      "tekst": "Od dnia 1 maja 2004 r. nie stosuje się do przedsiębiorców zagranicznych z państw członkowskich Unii Europejskiej oraz państw członkowskich Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stron umowy o Europejskim Obszarze Gospodarczym zgodnie z art. 107 ustawy."
+    },
+    {
+      "numer": 17,
+      "tekst": "Wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych dotyczących nabywania uprawnień przez kierowców zawodowych określonym w komunikacie, o którym mowa w art. 21 ustawy z dnia 14 października 2021 r. o zmianie ustawy o transporcie drogowym oraz niektórych innych ustaw (Dz. U. poz. 1997). Na podstawie art. 21 tej ustawy minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej komunikat określający dzień wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych dotyczących nabywania uprawnień przez kierowców zawodowych."
+    },
+    {
+      "numer": 18,
+      "tekst": "Dodany ust. 1a wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych dotyczących nabywania uprawnień przez kierowców zawodowych określonym w komunikacie, o którym mowa w art. 21 ustawy, o której mowa w odnośniku 17. Na podstawie art. 21 tej ustawy minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej komunikat określający dzień wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych dotyczących nabywania uprawnień przez kierowców zawodowych."
+    },
+    {
+      "numer": 19,
+      "tekst": "W tym brzmieniu obowiązuje do wejścia w życie zmiany, o której mowa w odnośniku 20."
+    },
+    {
+      "numer": 20,
+      "tekst": "Nowe brzmienie pkt 1 w ust. 2 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych dotyczących nabywania uprawnień przez kierowców zawodowych określonym w komunikacie, o którym mowa w art. 21 ustawy, o której mowa w odnośniku 17. Na podstawie art. 21 tej ustawy minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej komunikat określający dzień wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych dotyczących nabywania uprawnień przez kierowców zawodowych."
+    },
+    {
+      "numer": 21,
+      "tekst": "W tym brzmieniu obowiązuje do wejścia w życie zmiany, o której mowa w odnośniku 22."
+    },
+    {
+      "numer": 22,
+      "tekst": "Nowe brzmienie pkt 3 w ust. 2 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych dotyczących nabywania uprawnień przez kierowców zawodowych określonym w komunikacie, o którym mowa w art. 21 ustawy, o której mowa w odnośniku 17. Na podstawie art. 21 tej ustawy minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej komunikat określający dzień wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych dotyczących nabywania uprawnień przez kierowców zawodowych."
+    },
+    {
+      "numer": 23,
+      "tekst": "Dodany ust. 2a wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych dotyczących nabywania uprawnień przez kierowców zawodowych określonym w komunikacie, o którym mowa w art. 21 ustawy, o której mowa w odnośniku 17. Na podstawie art. 21 tej ustawy minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej komunikat określający dzień wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych dotyczących nabywania uprawnień przez kierowców zawodowych."
+    },
+    {
+      "numer": 24,
+      "tekst": "Obowiązuje do wejścia w życie zmiany, o której mowa w odnośniku 25."
+    },
+    {
+      "numer": 25,
+      "tekst": "Przepis uchylający ust. 3 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych dotyczących nabywania uprawnień przez kierowców zawodowych określonym w komunikacie, o którym mowa w art. 21 ustawy, o której mowa w odnośniku 17. Na podstawie art. 21 tej ustawy minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej komunikat określający dzień wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych dotyczących nabywania uprawnień przez kierowców zawodowych."
+    },
+    {
+      "numer": 26,
+      "tekst": "W tym brzmieniu obowiązuje do wejścia w życie zmiany, o której mowa w odnośniku 27."
+    },
+    {
+      "numer": 27,
+      "tekst": "Nowe brzmienie ust. 3 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających prowadzenie ewidencji i rejestrów określonych w komunikacie, o którym mowa w art. 18 ustawy z dnia 26 maja 2023 r. o zmianie ustawy – Prawo o ruchu drogowym oraz niektórych innych ustaw (Dz. U. poz. 1123). Na podstawie art. 18 tej ustawy minister właściwy do spraw informatyzacji ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikaty określające termin oraz zakres wdrożenia rozwiązań technicznych umożliwiających prowadzenie ewidencji i rejestrów."
+    },
+    {
+      "numer": 28,
+      "tekst": "Dodany ust. 7 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych o lekarzach i psychologach oraz wydawanych przez nich orzeczeniach lekarskich i psychologicznych określonym w komunikacie, o którym mowa w art. 22 ustawy, o której mowa w odnośniku 17. Na podstawie art. 22 tej ustawy minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej komunikat określający dzień wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych o lekarzach i psychologach oraz wydawanych przez nich orzeczeniach lekarskich i psychologicznych."
+    },
+    {
+      "numer": 29,
+      "tekst": "Dodany ust. 5 wejdzie w życie z dniem wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych o lekarzach i psychologach oraz wydawanych przez nich orzeczeniach lekarskich i psychologicznych określonym w komunikacie, o którym mowa w art. 22 ustawy, o której mowa w odnośniku 17. Na podstawie art. 22 tej ustawy minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej komunikat określający dzień wdrożenia rozwiązań technicznych umożliwiających wprowadzanie, przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych o lekarzach i psychologach oraz wydawanych przez nich orzeczeniach lekarskich i psychologicznych."
+    },
+    {
+      "numer": 30,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 354 z 28.12.2013, str. 132, Dz. Urz. UE L 159 z 28.05.2014, str. 1 i 11, Dz. Urz. UE L 200 z 26.07.2016, str. 1, Dz. Urz. UE L 252 z 16.09.2016, str. 53, Dz. Urz. UE L 295 z 21.11.2018, str. 1 oraz Dz. Urz. UE L 231 z 06.09.2019, str. 29."
+    },
+    {
+      "numer": 31,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 32,
+      "tekst": "Obecnie Umowa o międzynarodowych przewozach szybko psujących się artykułów żywnościowych i o specjalnych środkach transportu do tych przewozów (ATP), sporządzona w Genewie dnia 1 września 1970 r. (Dz. U. z 2022 r. poz. 1824)."
+    },
+    {
+      "numer": 33,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 497, 621, 622, 769, 820, 1203 i 1235."
+    },
+    {
+      "numer": 34,
+      "tekst": "Ustawa została ogłoszona w dniu 30 października 2001 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1490, 1676, 1795, 1843, z 2026 r. poz. 875, 982.",
+    "Dodany ust. 1c w art. 18 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 875).",
+    "Dodany tiret trzeci i czwarty w pkt 1 w ust. 1 w art. 39a wejdzie w życie z dn. 3.09.2026 r. (Dz. U. z 2025 r. poz. 1676).",
+    "Dodana lit. aa w pkt 1 w ust. 1 w art. 39a wejdzie w życie z dn. 3.09.2026 r. (Dz. U. z 2025 r. poz. 1676)."
+  ]
+}

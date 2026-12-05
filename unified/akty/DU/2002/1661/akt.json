@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2002/1661",
+  "adres": "Dz.U. 2002 nr 197 poz. 1661",
+  "tytul": "Ustawa z dnia 28 października 2002 r. o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2002-10-28",
+  "data_wejscia_w_zycie": "2003-11-28",
+  "data_ostatniej_zmiany": "2026-05-08T09:12:19",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1822, z 2026 r. poz. 516.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20021661Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2002/1661/text/U/D20021661Lj.pdf",
+    "sha256": "043d12e5926aebf491fd026c688712313b51595b920c71a1645ec3e3e097c323",
+    "strony": 16,
+    "jednostek": 175
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 2760 oraz z 2024 r. poz. 858, 859, 1222, 1473, 1572 i 1615."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 27 listopada 2002 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1822, z 2026 r. poz. 516."
+  ]
+}

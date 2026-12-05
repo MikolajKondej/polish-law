@@ -1,0 +1,48 @@
+{
+  "schemat": 1,
+  "id": "DU/1994/83",
+  "adres": "Dz.U. 1994 nr 24 poz. 83",
+  "tytul": "Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1994-02-04",
+  "data_wejscia_w_zycie": "1994-05-23",
+  "data_ostatniej_zmiany": "2026-11-09T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 24, z 2026 r. poz. 1296.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19940083Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf",
+    "sha256": "ec39b5ec512a6bb746c43f3067e1a60c650f68c3699c47d5e0b004d8156e05d0",
+    "strony": 82,
+    "jednostek": 918
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia następujących dyrektyw Wspólnot Europejskich: 1) dyrektywy 91/250/WE z dnia 14 maja 1991 r. w sprawie ochrony prawnej programów komputerowych (Dz. Urz. WE L 122 z 17.05.1991), 2) dyrektywy 92/100/WE z dnia 19 listopada 1992 r. w sprawie prawa najmu i użyczenia oraz niektórych praw pokrewnych prawu autorskiemu w zakresie własności intelektualnej (Dz. Urz. WE L 346 z 27.11.1992), 3) dyrektywy 93/83/WE z dnia 27 września 1993 r. w sprawie koordynacji niektórych zasad dotyczących prawa autorskiego oraz praw pokrewnych stosowanych w odniesieniu do przekazu satelitarnego oraz retransmisji drogą kablową (Dz. Urz. WE L 248 z 06.10.1993), 4) dyrektywy 93/98/WE z dnia 29 października 1993 r. w sprawie harmonizacji czasu ochrony prawa autorskiego i niektórych praw pokrewnych (Dz. Urz. WE L 290 z 24.11.1993), 5) dyrektywy 96/9/WE z dnia 11 marca 1996 r. w sprawie ochrony prawnej baz danych (Dz. Urz. WE L 77 z 27.03.1996). Dane dotyczące ogłoszenia aktów prawa Unii Europejskiej, zamieszczone w niniejszej ustawie – z dniem uzyskania przez Rzeczpospolitą Polską członkostwa w Unii Europejskiej – dotyczą ogłoszenia tych aktów w Dzienniku Urzędowym Unii Europejskiej – wydanie specjalne."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 27 z 03.02.2016, str. 14 oraz Dz. Urz. UE L 321 z 17.12.2018, str. 1."
+    },
+    {
+      "numer": 3,
+      "tekst": "Z dniem 6 czerwca 2007 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 24 maja 2006 r. sygn. akt K 5/05 (Dz. U. poz. 658)."
+    },
+    {
+      "numer": 4,
+      "tekst": "Utracił moc z dniem 1 lipca 2015 r. w zakresie, w jakim uprawniony, którego autorskie prawa majątkowe zostały naruszone, może żądać od osoby, która naruszyła te prawa, naprawienia wyrządzonej szkody poprzez zapłatę sumy pieniężnej w wysokości odpowiadającej – w przypadku gdy naruszenie jest zawinione – trzykrotności stosownego wynagrodzenia, które w chwili jego dochodzenia byłoby należne tytułem udzielenia przez uprawnionego zgody na korzystanie z utworu, na podstawie wyroku Trybunału Konstytucyjnego z dnia 23 czerwca 2015 r. sygn. akt SK 32/14 (Dz. U. poz. 932)."
+    },
+    {
+      "numer": 5,
+      "tekst": "Ustawa została ogłoszona w dniu 23 lutego 1994 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 24, z 2026 r. poz. 1296.",
+    "Nowe brzmienie ust. 3 w art. 22[1] wejdzie w życie z dn. 6.11.2026 r. (Dz. U. z 2026 r. poz. 1296)."
+  ]
+}

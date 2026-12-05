@@ -1,0 +1,26 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/777",
+  "adres": "Dz.U. 1997 nr 123 poz. 777",
+  "tytul": "Ustawa z dnia 28 sierpnia 1997 r. o zatrudnianiu osób pozbawionych wolności.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-08-28",
+  "data_wejscia_w_zycie": "1998-01-01",
+  "data_ostatniej_zmiany": "2024-11-25T09:48:05",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1559.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970777Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/777/text/U/D19970777Lj.pdf",
+    "sha256": "b6f7d2a7cb2212ca5d2801612e55f7453d5ab478a39c5ee07da94fca9790af23",
+    "strony": 6,
+    "jednostek": 75
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1559."
+  ]
+}

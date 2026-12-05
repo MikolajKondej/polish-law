@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/1991/335",
+  "adres": "Dz.U. 1991 nr 77 poz. 335",
+  "tytul": "Ustawa z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1991-07-20",
+  "data_wejscia_w_zycie": "1991-10-29",
+  "data_ostatniej_zmiany": "2026-09-11T09:16:55",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 425, z 2025 r. poz. 1863, z 2026 r. poz. 1157.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19910335Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1991/335/text/U/D19910335Lj.pdf",
+    "sha256": "d231661ecc7fd0f5ed59a6bc4fd3ab6c1adf9fce09163c0f02e8d726ad35e669",
+    "strony": 41,
+    "jednostek": 533
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1113, 1501, 1506, 1688, 1719, 1890, 1906 i 2029."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 29 sierpnia 1991 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 425, z 2025 r. poz. 1863, z 2026 r. poz. 1157."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/508",
+  "adres": "Dz.U. 2001 nr 49 poz. 508",
+  "tytul": "Ustawa z dnia 30 czerwca 2000 r. Prawo własności przemysłowej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2000-06-30",
+  "data_wejscia_w_zycie": "2001-08-22",
+  "data_ostatniej_zmiany": "2026-10-16T12:03:12",
+  "stan_na": "Opracowano na podstawie: t.j. Dz.U. z 2023 r. poz. 1170, z 2026 r. poz. 1296.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20010508Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/508/text/U/D20010508Lj.pdf",
+    "sha256": "798a2b2117c910fe7cf20e6488210601b425457437e5667da9186b6cf6dd1d06",
+    "strony": 143,
+    "jednostek": 1724
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 1981, 2052, 2262, 2270, 2289, 2328 i 2459, z 2022 r. poz. 1, 366, 480, 807, 830, 974, 1098, 1301, 1371, 1692, 1855, 1967, 2127, 2140, 2180, 2339, 2436, 2600 i 2687 oraz z 2023 r. poz. 289, 326, 403, 535, 556, 614, 739 i 803."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 95 z 07.04.2017, str. 1, Dz. Urz. UE L 137 z 24.05.2017, str. 40 oraz Dz. Urz. UE L 435 z 06.12.2021, str. 262."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 347 z 20.12.2013, str. 865, Dz. Urz. UE L 189 z 27.06.2014, str. 261, Dz. Urz. UE L 130 z 19.05.2016, str. 20, Dz. Urz. UE L 193 z 19.07.2016, str. 17, Dz. Urz. UE L 202 z 28.07.2016, str. 5, Dz. Urz. UE L 91 z 05.04.2017, str. 44, Dz. Urz. UE L 350 z 29.12.2017, str. 15, Dz. Urz. UE L 114 z 04.05.2018, str. 39, Dz. Urz. UE L 437 z 28.12.2020, str. 1 oraz Dz. Urz. UE L 435 z 06.12.2021, str. 262."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 316I z 06.12.2019, str. 3, Dz. Urz. UE L 178 z 20.05.2021, str. 4, Dz. Urz. UE L 238 z 06.07.2021, str. 1, Dz. Urz. UE L 289 z 12.08.2021, str. 1 i 4, Dz. Urz. UE L 321 z 13.09.2021, str. 12 oraz Dz. Urz. UE L 382 z 28.10.2021, str. 59."
+    },
+    {
+      "numer": 5,
+      "tekst": "Jako niezgodny z art. 2 Konstytucji Rzeczypospolitej Polskiej, na podstawie wyroku Trybunału Konstytucyjnego z dnia 21 marca 2001 r. sygn. akt K. 24/2000 (M.P. poz. 160)."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 21 maja 2001 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz.U. z 2023 r. poz. 1170, z 2026 r. poz. 1296.",
+    "Nowe brzmienie zdania drugiego w ust. 3 w art. 296 wejdzie w życie z dn. 6.11.2026 r. (Dz. U. z 2026 r. poz. 1296)."
+  ]
+}

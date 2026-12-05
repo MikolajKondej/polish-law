@@ -1,0 +1,99 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/44",
+  "adres": "Dz.U. 2001 nr 5 poz. 44",
+  "tytul": "Ustawa z dnia 21 grudnia 2000 r. o jakości handlowej artykułów rolno-spożywczych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2000-12-21",
+  "data_wejscia_w_zycie": "2003-01-01",
+  "data_ostatniej_zmiany": "2026-11-19T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1980, z 2026 r. poz. 1154.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20010044Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/44/text/U/D20010044Lj.pdf",
+    "sha256": "87ec06bc682a15be0b923d16804588957df633368823c180f886c445120df7c3",
+    "strony": 82,
+    "jednostek": 908
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa: 1) służy stosowaniu: a) (uchylona) b) rozporządzenia Rady (WE) nr 2406/96 z dnia 26 listopada 1996 r. ustanawiającego wspólne normy handlowe w odniesieniu do niektórych produktów rybołówstwa (Dz. Urz. WE L 334 z 23.12.1996, str. 1, Dz. Urz. WE L 52 z 22.02.1997, str. 8, Dz. Urz. WE L 298 z 25.11.2000, str. 1, Dz. Urz. WE L 337 z 20.12.2001, str. 23, Dz. Urz. UE L 132 z 26.05.2005, str. 15 oraz Dz. Urz. UE L 236 z 23.09.2003, str. 33), c) rozporządzenia (WE) nr 1760/2000 Parlamentu Europejskiego i Rady z dnia 17 lipca 2000 r. ustanawiającego system identyfikacji i rejestracji bydła i dotyczącego etykietowania mięsa wołowego i produktów z mięsa wołowego oraz uchylającego rozporządzenie Rady (WE) nr 820/97 (Dz. Urz. WE L 204 z 11.08.2000, str. 1, Dz. Urz. UE L 236 z 23.09.2003, str. 33, Dz. Urz. UE L 363 z 20.12.2006, str. 1, Dz. Urz. UE L 158 z 10.06.2013, str. 1 oraz Dz. Urz. UE L 189 z 27.06.2014, str. 33), d) rozporządzenia Komisji (WE) nr 1825/2000 z dnia 25 sierpnia 2000 r. określającego szczegółowe przepisy stosowania rozporządzenia (WE) nr 1760/2000 Parlamentu Europejskiego i Rady w odniesieniu do etykietowania wołowiny i produktów z wołowiny (Dz. Urz. WE L 216 z 26.08.2000, str. 8 oraz Dz. Urz. UE L 76 z 16.03.2007, str. 12), e) rozporządzenia (WE) nr 178/2002 Parlamentu Europejskiego i Rady z dnia 28 stycznia 2002 r. ustanawiającego ogólne zasady i wymagania prawa żywnościowego, powołującego Europejski Urząd ds. Bezpieczeństwa Żywności oraz ustanawiającego procedury w zakresie bezpieczeństwa żywności (Dz. Urz. WE L 31 z 01.02.2002, str. 1, Dz. Urz. UE L 245 z 29.09.2003, str. 4, Dz. Urz. UE L 100 z 08.04.2006, str. 3, Dz. Urz. UE L 179 z 07.07.2007, str. 59, Dz. Urz. UE L 60 z 05.03.2008, str. 17, Dz. Urz. UE L 188 z 18.07.2009, str. 14, Dz. Urz. UE L 189 z 27.06.2014, str. 1, Dz. Urz. UE L 327 z 12.11.2014, str. 9, Dz. Urz. UE L"
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 137 z 24.05.2017, str. 40, Dz. Urz. UE L 82 z 25.03.2019, str. 4, Dz. Urz. UE L 317 z 09.12.2019, str. 114, Dz. Urz. UE L 321 z 12.12.2019, str. 111 oraz Dz. Urz. UE L 357 z 08.10.2021, str. 27."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 2025/2652 z 23.12.2025."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 153 z 12.06.2008, str. 42, Dz. Urz. UE L 277 z 18.10.2008, str. 7, Dz. Urz. UE L 87 z 31.03.2009, str. 109, Dz. Urz. UE L 160 z 12.06.2013, str. 19 oraz Dz. Urz. UE L 222 z 17.08.2016, str. 114."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 556, 588, 641, 658, 760, 996, 1059, 1193, 1195 i 1234."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 270 z 29.10.2018, str. 37, Dz. Urz. UE L 305 z 26.11.2019, str. 59, Dz. Urz. UE L 87 z 23.03.2020, str. 1, Dz. Urz. UE L 381 z 13.11.2020, str. 1, Dz. Urz. UE L 402 z 01.12.2020, str. 23, Dz. Urz. UE L 439 z 29.12.2020, str. 32, Dz. Urz. UE L 7 z 11.01.2021, str. 53, Dz. Urz. UE L 60 z 22.02.2021, str. 24, Dz. Urz. UE L 133 z 20.04.2021, str. 1, Dz. Urz. UE L 151 z 03.05.2021, str. 1 i 5, Dz. Urz. UE L 204 z 10.06.2021, str. 47, Dz. Urz. UE L 222 z 22.06.2021, str. 3, Dz. Urz. UE L 318 z 09.09.2021, str. 5, Dz. Urz. UE L 334 z 22.09.2021, str. 1, Dz. Urz. UE L 336 z 23.09.2021, str. 3, Dz. Urz. UE L 98 z 25.03.2022, str. 1, Dz. Urz. UE L 187 z 14.07.2022, str. 60, Dz. Urz. UE L 321 z 15.12.2022, str. 74, Dz. Urz. UE L 29 z 01.02.2023, str. 6, Dz. Urz. UE L 171 z 06.07.2023, str. 43, Dz. Urz. UE L 204 z 17.08.2023, str. 66, Dz. Urz. UE L 2024/2867 z 11.11.2024, Dz. Urz. UE L 2024/90732 z 15.11.2024 oraz Dz. Urz. UE L 2025/405 z 26.02.2025."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 268 z 22.10.2019, str. 6, Dz. Urz. UE L 141 z 20.05.2022, str. 15 oraz Dz. Urz. UE L 2024/2391 z 11.09.2024."
+    },
+    {
+      "numer": 8,
+      "tekst": "1) rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1308/2013 z dnia 17 grudnia 2013 r. ustanawiające wspólną organizację rynków produktów rolnych oraz uchylające rozporządzenia Rady (EWG) nr 922/72, (EWG) nr 234/79, (WE) nr 1037/2001 i (WE) nr 1234/2007 (Dz. Urz. UE L 347 z 20.12.2013, str. 671, Dz. Urz. UE L 347 z 20.12.2013, str. 865, Dz. Urz. UE L 189 z 27.06.2014, str. 261, Dz. Urz. UE L 130 z 19.05.2016, str. 20, Dz. Urz. UE L 135 z 24.05.2016, str. 1, Dz. Urz. UE L 193 z 19.07.2016, str. 17, Dz. Urz. UE L 202 z 28.07.2016, str. 5, Dz. Urz. UE L 91 z 05.04.2017, str. 44, Dz. Urz. UE L 350 z 29.12.2017, str. 15 i Dz. Urz. UE L 114 z 04.05.2018, str. 39); 2) rozporządzenie delegowane Komisji (UE) 2017/1182 z dnia 20 kwietnia 2017 r. uzupełniające rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1308/2013 w odniesieniu do unijnych skal klasyfikacji tusz wołowych, wieprzowych i baranich oraz raportowania cen rynkowych niektórych kategorii tusz i żywych zwierząt (Dz. Urz. UE L 171 z 04.07.2017, str. 74); 3) rozporządzenie wykonawcze Komisji (UE) 2017/1184 z dnia 20 kwietnia 2017 r. ustanawiające zasady stosowania rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1308/2013 w odniesieniu do unijnych skal klasyfikacji tusz wołowych, wieprzowych i baranich oraz raportowania cen rynkowych niektórych kategorii tusz i żywych zwierząt (Dz. Urz. UE L 171 z 04.07.2017, str. 103); 4) decyzja wykonawcza Komisji (UE) 2024/1434 z dnia 24 maja 2024 r. zatwierdzająca techniki klasyfikacji tusz wieprzowych w Polsce i uchylająca decyzję 2005/240/WE (Dz. Urz. UE L 2024/1434 z 28.05.2024 oraz Dz. Urz. UE L 2024/90432 z 25.07.2024)."
+    },
+    {
+      "numer": 9,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 368 z 23.12.2006, str. 99, Dz. Urz. UE L 211 z 11.08.2007, str. 40, Dz. Urz. UE L 97 z 09.04.2008, str. 64 oraz Dz. Urz. UE L 231 z 06.09.2019, str. 1."
+    },
+    {
+      "numer": 10,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 311 z 21.11.2008, str. 1 oraz Dz. Urz. UE L 198 z 25.07.2019, str. 241."
+    },
+    {
+      "numer": 11,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 347 z 20.12.2013, str. 865, Dz. Urz. UE L 189 z 27.06.2014, str. 261, Dz. Urz. UE L 130 z 19.05.2016, str. 20, Dz. Urz. UE L 135 z 24.05.2016, str. 1, Dz. Urz. UE L 193 z 19.07.2016, str. 17, Dz. Urz. UE L 202 z 28.07.2016, str. 5, Dz. Urz. UE L 91 z 05.04.2017, str. 44, Dz. Urz. UE L 350 z 29.12.2017, str. 15, Dz. Urz. UE L 114 z 04.05.2018, str. 39, Dz. Urz. UE L 437 z 28.12.2020, str. 1, Dz. Urz. UE L 435 z 06.12.2021, str. 262, Dz. Urz. UE L 2023/2464 z 08.11.2023, Dz. Urz. UE L 2024/1143 z 23.04.2024, Dz. Urz. UE L 2024/90616 z 09.10.2024 oraz Dz. Urz. UE L 2026/471 z 26.02.2026."
+    },
+    {
+      "numer": 12,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 2024/90278 z 03.05.2024, Dz. Urz. UE L 2024/2506 z 24.09.2024 oraz Dz. Urz. UE L 2025/90097 z 03.02.2025."
+    },
+    {
+      "numer": 13,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 119 z 21.04.2022, str. 1, Dz. Urz. UE L 181 z 07.07.2022, str. 35, Dz. Urz. UE L 227 z 01.09.2022, str. 136, Dz. Urz. UE L 102 z 17.04.2023, str. 1, Dz. Urz. UE L 148 z 08.06.2023, str. 130, Dz. Urz. UE L 2024/946 z 26.03.2024, Dz. Urz. UE L 2024/1468 z 24.05.2024, Dz. Urz. UE L 2025/2649 z 31.12.2025, Dz. Urz. UE L 2026/1 z 06.02.2026 oraz Dz. Urz. UE L 2026/471 z 26.02.2026."
+    },
+    {
+      "numer": 14,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 894, 896, 1203, 1541 i 1811 oraz z 2026 r. poz. 507 i 846."
+    },
+    {
+      "numer": 15,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 311 z 02.12.2022, str. 199, Dz. Urz. UE L 2024/2707 z 22.10.2024 oraz Dz. Urz. UE L 2025/90911 z 14.11.2025."
+    },
+    {
+      "numer": 16,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 188 z 18.07.2009, str. 14."
+    },
+    {
+      "numer": 17,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 2707 oraz z 2023 r. poz. 180, 326, 511, 556, 614, 1059, 1193 i 1234."
+    },
+    {
+      "numer": 18,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 2024/1270 z 08.05.2024."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1980, z 2026 r. poz. 1154."
+  ]
+}

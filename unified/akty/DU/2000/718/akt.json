@@ -1,0 +1,26 @@
+{
+  "schemat": 1,
+  "id": "DU/2000/718",
+  "adres": "Dz.U. 2000 nr 62 poz. 718",
+  "tytul": "Ustawa z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2000-07-20",
+  "data_wejscia_w_zycie": "2001-01-01",
+  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1461, z 2026 r. poz. 912.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20000718Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2000/718/text/U/D20000718Lj.pdf",
+    "sha256": "41fef0c1036bbfe32afe574ba5043f702ff2140e48d28c838e1550f953182114",
+    "strony": 17,
+    "jednostek": 267
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1461, z 2026 r. poz. 912."
+  ]
+}

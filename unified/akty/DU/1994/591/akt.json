@@ -1,0 +1,79 @@
+{
+  "schemat": 1,
+  "id": "DU/1994/591",
+  "adres": "Dz.U. 1994 nr 121 poz. 591",
+  "tytul": "Ustawa z dnia 29 września 1994 r. o rachunkowości.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1994-09-29",
+  "data_wejscia_w_zycie": "1995-01-01",
+  "data_ostatniej_zmiany": "2026-10-08T16:08:51",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 522, 640, 644, 1206.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19940591Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1994/591/text/U/D19940591Lj.pdf",
+    "sha256": "04fab8f5a79ce60ec00c46fc69ca6a5ec5f07f2d3310e33b65dfcdb0dcd04d22",
+    "strony": 197,
+    "jednostek": 1626
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia następujących dyrektyw Wspólnot Europejskich: 1) dyrektywy 2001/65/WE z dnia 27 września 2001 r. zmieniającej dyrektywy 78/660/EWG, 83/349/EWG oraz 86/635/EWG w zakresie zasad oceny rocznych i skonsolidowanych sprawozdań finansowych niektórych rodzajów spółek, a także banków oraz innych instytucji finansowych (Dz. Urz. WE L 283 z 27.10.2001); 2) dyrektywy 2003/38/WE z dnia 13 maja 2003 r. zmieniającej dyrektywę 78/660/EWG w sprawie rocznych sprawozdań finansowych niektórych rodzajów spółek w odniesieniu do kwot wyrażonych w euro (Dz. Urz. WE L 120 z 15.05.2003); 3) dyrektywy 2003/51/WE z dnia 18 czerwca 2003 r. zmieniającej dyrektywy 78/660/EWG, 83/349/EWG, 86/635/EWG oraz 91/674/EWG w sprawie rocznych i skonsolidowanych sprawozdań finansowych niektórych rodzajów spółek, banków i innych instytucji finansowych oraz zakładów ubezpieczeń (Dz. Urz. WE L 178 z 17.07.2003). Dane dotyczące ogłoszenia aktów prawa Unii Europejskiej, zamieszczone w niniejszej ustawie – z dniem uzyskania przez Rzeczpospolitą Polską członkostwa w Unii Europejskiej – dotyczą ogłoszenia tych aktów w Dzienniku Urzędowym Unii Europejskiej – wydanie specjalne."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 145 z 04.06.2019, str. 85, Dz. Urz. UE L 233 z 10.09.2019, str. 26, Dz. Urz. UE L 326 z 16.12.2019, str. 1 oraz Dz. Urz. UE L 429 z 18.12.2020, str. 1."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionych konkluzji zostały ogłoszone w Dz. Urz. UE C 29 z 26.01.2018, str. 2, Dz. Urz. UE C 100 z 16.03.2018, str. 4, Dz. Urz. UE C 191 z 05.06.2018, str. 1, Dz. Urz. UE C 359 z 05.10.2018, str. 3, Dz. Urz. UE C 403 z 09.11.2018, str. 4, Dz. Urz. UE C 441 z 07.12.2018, str. 3, Dz. Urz. UE C 114 z 26.03.2019, str. 2, Dz. Urz. UE C 176 z 22.05.2019, str. 2, Dz. Urz. UE C 210 z 21.06.2019, str. 8, Dz. Urz. UE C 351 z 17.10.2019, str. 7, Dz. Urz. UE C 386 z 14.11.2019, str. 2, Dz. Urz. UE C 416 z 11.12.2019, str. 9, Dz. Urz. UE C 64 z 27.02.2020, str. 8, Dz. Urz. UE C 331 z 07.10.2020, str. 3, Dz. Urz. UE C 66 z 26.02.2021, str. 40, Dz. Urz. UE C 413I z 12.10.2021, str. 1, Dz. Urz. UE C 103 z 03.03.2022, str. 1, Dz. Urz. UE C 391 z 12.10.2022, str. 2, Dz. Urz. UE C 64 z 21.02.2023, str. 17 oraz Dz. Urz. UE C C/2023/437 z 23.10.2023."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 172 z 26.06.2019, str. 18, Dz. Urz. UE L 186 z 11.07.2019, str. 80, Dz. Urz. UE L 321 z 12.12.2019, str. 1 oraz Dz. Urz. UE L 22 z 22.01.2021, str. 1."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 330 z 15.11.2014, str. 1, Dz. Urz. UE L 334 z 21.11.2014, str. 86, Dz. Urz. UE L 429 z 01.12.2021, str. 1, Dz. Urz. UE L 322 z 16.12.2022, str. 15, Dz. Urz. UE L 2023/2864 z 20.12.2023 oraz Dz. Urz. UE L 2023/2775 z 21.12.2023."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 48 z 11.02.2021, str. 10, Dz. Urz. UE L 198 z 22.06.2020, str. 13 oraz Dz. Urz. UE L 2023/2869 z 20.12.2023."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 330 z 15.11.2014, str. 1, Dz. Urz. UE L 334 z 21.11.2014, str. 86, Dz. Urz. UE L 429 z 01.12.2021, str. 1, Dz. Urz. UE L 322 z 16.12.2022, str. 15, Dz. Urz. UE L 2023/2864 z 20.12.2023, Dz. Urz. UE L 2023/2775 z 21.12.2023 oraz Dz. Urz. UE L 2024/1306 z 08.05.2024."
+    },
+    {
+      "numer": 8,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 208 z 02.08.2013, str. 68, Dz. Urz. UE L 321 z 30.11.2013, str. 6, Dz. Urz. UE L 11 z 17.01.2015, str. 37, Dz. Urz. UE L 171 z 29.06.2016, str. 153, Dz. Urz. UE L 20 z 25.01.2017, str. 4, Dz. Urz. UE L 310 z 25.11.2017, str. 1, Dz. Urz. UE L 345 z 27.12.2017, str. 27, Dz. Urz. UE L 347 z 28.12.2017, str. 1, Dz. Urz. UE L 111 z 25.04.2019, str. 4, Dz. Urz. UE L 150 z 07.06.2019, str. 1, Dz. Urz. UE L 183 z 09.07.2019, str. 14, Dz. Urz. UE L 314 z 05.12.2019, str. 1, Dz. Urz. UE L 328 z 18.12.2019, str. 1, Dz. Urz. UE L 204 z 26.06.2020, str. 4, Dz. Urz. UE L 84 z 11.03.2021, str. 1, Dz. Urz. UE L 116 z 06.04.2021, str. 25, Dz. Urz. UE L 275 z 25.10.2022, str. 1, Dz. Urz. UE L 92 z 30.03.2023, str. 29, Dz. Urz. UE L 2023/2869 z 20.12.2023 oraz Dz. Urz. UE L 2024/1623 z 19.06.2024."
+    },
+    {
+      "numer": 9,
+      "tekst": "Zmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 390 z 31.12.2004, str. 38, Dz. Urz. UE L 76 z 19.03.2008, str. 50, Dz. Urz. UE L 327 z 11.12.2010, str. 1, Dz. Urz. UE L 331 z 15.12.2010, str. 120, Dz. Urz. UE L 294 z 06.11.2013, str. 13, Dz. Urz. UE L 68 z 26.02.2021, str. 1, Dz. Urz. UE L 322 z 16.12.2022, str. 15, Dz. Urz. UE L 181 z 05.07.2019, str. 124 oraz Dz. Urz. UE L 2023/2864 z 20.12.2023."
+    },
+    {
+      "numer": 10,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 156 z 09.06.2022, str. 159."
+    },
+    {
+      "numer": 11,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 2024/1760 z 05.07.2024 oraz Dz. Urz. UE L 2024/3005 z 12.12.2024."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 522, 640, 644, 1206.",
+    "Zmiana w lit. d w pkt 30a w ust. 1 w art. 3 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
+    "Dodany rozdz. 6d wejdzie w życie z dn. 10.01.2028 r. (Dz. U. z 2026 r. poz. 644).",
+    "Zmiana w pkt 1 w art. 64 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
+    "Nowe brzmienie ust. 1c w art. 69 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
+    "Zmiana w ust. 1e, we wprowadzeniu do wyliczania i w pkt 1 w ust. 1f w art. 69 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
+    "Nowe brzmienie pkt 2 w ust. 1f w art. 69 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
+    "Zmiana we wprowadzeniu do wyliczenia i nowe brzmienie części wspólnej w ust. 4 w art. 69 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
+    ") – w przypadku podatników"
+  ]
+}

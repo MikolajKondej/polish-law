@@ -1,0 +1,47 @@
+{
+  "schemat": 1,
+  "id": "DU/1995/792",
+  "adres": "Dz.U. 1995 nr 154 poz. 792",
+  "tytul": "Ustawa z dnia 1 grudnia 1995 r. o wpłatach z zysku przez jednoosobowe spółki Skarbu Państwa.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1995-12-01",
+  "data_wejscia_w_zycie": "1996-01-01",
+  "data_ostatniej_zmiany": "2026-08-05T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1458.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19950792Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1995/792/text/U/D19950792Lj.pdf",
+    "sha256": "ff579fcd3a2b45382581ab39f431ded40bb63a720deec130b88f141a042536f4",
+    "strony": 3,
+    "jednostek": 29
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie minister właściwy do spraw finansów publicznych na podstawie art. 4 ust. 1, art. 5 pkt 3 i art. 8 ustawy z dnia 4 września 1997 r. o działach administracji rządowej (Dz. U. z 2025 r. poz. 1275), która weszła w życie z dniem 1 kwietnia 1999 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Obecnie przepisów ustawy o komercjalizacji i niektórych uprawnieniach pracowników na podstawie art. 75 ustawy z dnia 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników (Dz. U. z 2024 r. poz. 1198 i 1925), która weszła w życie z dniem 8 kwietnia 1997 r., w związku z art. 14 pkt 1 ustawy z dnia 16 grudnia 2016 r. – Przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym (Dz. U. poz. 2260)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 1993 r. poz. 29, 127 i 646, z 1994 r. poz. 369 i 591, z 1995 r. poz. 18 i 654, z 1996 r. poz. 61, 357, 406, 496 i 703 oraz z 1997 r. poz. 117, 119, 449, 554, 769, 770 i 926."
+    },
+    {
+      "numer": 4,
+      "tekst": "Utraciła moc, z wyjątkiem przepisów art. 121 ust. 2 i 3, z dniem 1 stycznia 1998 r. na podstawie art. 193 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. poz. 939), która weszła w życie z tym dniem."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1565 i 1863 oraz z 2025 r. poz. 146, 820, 1069 i 1216."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1458."
+  ]
+}

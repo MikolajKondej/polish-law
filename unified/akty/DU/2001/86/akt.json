@@ -1,0 +1,32 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/86",
+  "adres": "Dz.U. 2001 nr 11 poz. 86",
+  "tytul": "Ustawa z dnia 18 stycznia 2001 r. o wyścigach konnych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-01-18",
+  "data_wejscia_w_zycie": "2001-03-01",
+  "data_ostatniej_zmiany": "2025-05-14T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 1354.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20010086Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/86/text/U/D20010086Lj.pdf",
+    "sha256": "54b2227a2c9466a666adfe277a3a9b1932a4faf8f183e78f0f8128e2772a5ae3",
+    "strony": 19,
+    "jednostek": 324
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 14 lutego 2001 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 1354.",
+    "1)."
+  ]
+}

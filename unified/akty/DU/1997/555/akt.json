@@ -1,0 +1,106 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/555",
+  "adres": "Dz.U. 1997 nr 89 poz. 555",
+  "tytul": "Ustawa z dnia 6 czerwca 1997 r. - Kodeks postępowania karnego.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-06-06",
+  "data_wejscia_w_zycie": "1998-09-01",
+  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 490, 421, 638, 760, 882, 901.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970555Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/555/text/U/D19970555Lj.pdf",
+    "sha256": "011ddd5b0e0276c808bda12e0f3247d4eecdbe24bad3216cc43e613593e2934b",
+    "strony": 357,
+    "jednostek": 4144
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji realizuje postanowienia: 1) dyrektywy Parlamentu Europejskiego i Rady 2013/48/UE z dnia 22 października 2013 r. w sprawie prawa dostępu do adwokata w postępowaniu karnym i w postępowaniu dotyczącym europejskiego nakazu aresztowania oraz w sprawie prawa do poinformowania osoby trzeciej o pozbawieniu wolności i prawa do porozumiewania się z osobami trzecimi i organami konsularnymi w czasie pozbawienia wolności (Dz. Urz. UE L 294 z 06.11.2013, str. 1); 2) dyrektywy Parlamentu Europejskiego i Rady (UE) 2016/343 z dnia 9 marca 2016 r. w sprawie wzmocnienia niektórych aspektów domniemania niewinności i prawa do obecności na rozprawie w postępowaniu karnym (Dz. Urz. UE L 65 z 11.03.2016, str. 1); 3) dyrektywy Parlamentu Europejskiego i Rady (UE) 2016/1919 z dnia 26 października 2016 r. w sprawie pomocy prawnej z urzędu dla podejrzanych i oskarżonych w postępowaniu karnym oraz dla osób, których dotyczy wniosek w postępowaniu dotyczącym europejskiego nakazu aresztowania (Dz. Urz. UE L 297 z 04.11.2016, str. 1 oraz Dz. Urz. UE L 91 z 05.04.2017, str. 40); 4) dyrektywy Parlamentu Europejskiego i Rady (UE) 2016/800 z dnia 11 maja 2016 r. w sprawie gwarancji procesowych dla dzieci będących podejrzanymi lub oskarżonymi w postępowaniu karnym (Dz. Urz. UE L 132 z 21.05.2016, str. 1)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji służy stosowaniu rozporządzenia Rady (UE) 2017/1939 z dnia 12 października 2017 r. wdrażającego wzmocnioną współpracę w zakresie ustanowienia Prokuratury Europejskiej (Dz. Urz. UE L 283 z 31.10.2017, str. 1 oraz Dz. Urz. UE L 431 z 21.12.2020, str. 1)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Uznany za niezgodny z Konstytucją z dniem 19 lipca 2018 r. w zakresie, w jakim nie czyni aktu abolicji indywidualnej negatywną przesłanką prowadzenia postępowania karnego, na podstawie wyroku Trybunału Konstytucyjnego z dnia 17 lipca 2018 r. sygn. akt K 9/17 (Dz. U. poz. 1387)."
+    },
+    {
+      "numer": 4,
+      "tekst": "Utracił moc z dniem 12 marca 2020 r. w związku z art. 42 § 1, stosowany odpowiednio na podstawie art. 74¹ pkt 1 ustawy z dnia 6 lipca 1982 r. o radcach prawnych, w zakresie, w jakim dopuszcza rozpoznanie wniosku o wyłączenie sędziego z powodu wadliwości powołania sędziego przez Prezydenta Rzeczypospolitej Polskiej na wniosek Krajowej Rady Sądownictwa, w skład której wchodzą sędziowie wybrani na podstawie art. 9a ustawy z dnia 12 maja 2011 r. o Krajowej Radzie Sądownictwa, na podstawie wyroku Trybunału Konstytucyjnego z dnia 4 marca 2020 r. sygn. akt P 22/19 (Dz. U. poz. 413)."
+    },
+    {
+      "numer": 5,
+      "tekst": "Uznany za niezgodny z Konstytucją z dniem 6 maja 2022 r. w związku z art. 85 § 3 w zakresie, w jakim nie przewidują możliwości wniesienia zażalenia na zarządzenie prezesa sądu, w którym stwierdza się, że interesy kilku podejrzanych, reprezentowanych przez tego samego obrońcę, nie pozostają w sprzeczności, na podstawie wyroku Trybunału Konstytucyjnego z dnia 27 kwietnia 2022 r. sygn. akt SK 53/20 (Dz. U. poz. 958)."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1907, z 2025 r. poz. 526, 820, 1172, 1178 i 1609 oraz z 2026 r. poz. 26."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zdanie pierwsze uznane za niezgodne z Konstytucją z dniem 26 sierpnia 2020 r. w związku z art. 380 w związku z art. 354 pkt 2 w zakresie, w jakim nie przewiduje obowiązkowej obecności podejrzanego, o którym mowa w art. 380, na rozprawie w sprawie wniosku prokuratora o umorzenie postępowania z powodu niepoczytalności sprawcy i o zastosowanie środków zabezpieczających, na podstawie wyroku Trybunału Konstytucyjnego z dnia 19 sierpnia 2020 r. sygn. akt K 46/15 (Dz. U. poz. 1458)."
+    },
+    {
+      "numer": 8,
+      "tekst": "Utracił moc z dniem 8 lipca 2019 r. w zakresie, w jakim dopuszcza możliwość wniesienia kasacji na niekorzyść oskarżonego w razie umorzenia postępowania z powodu zastosowania aktu łaski przez Prezydenta Rzeczypospolitej Polskiej, na podstawie wyroku Trybunału Konstytucyjnego z dnia 26 czerwca 2019 r. sygn. akt K 8/17 (Dz. U. poz. 1255)."
+    },
+    {
+      "numer": 9,
+      "tekst": "Utracił moc z dniem 8 lipca 2019 r. w zakresie, w jakim dopuszcza wniesienie i rozpoznanie kasacji na niekorzyść oskarżonego w sytuacji, gdy w kasacji zakwestionowano prawidłowość zastosowania aktu łaski przez Prezydenta Rzeczypospolitej, na podstawie wyroku Trybunału Konstytucyjnego, o którym mowa w odnośniku 8."
+    },
+    {
+      "numer": 10,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 431 z 21.12.2020, str. 1."
+    },
+    {
+      "numer": 11,
+      "tekst": "Obecnie minister właściwy do spraw zagranicznych na podstawie art. 4 ust. 1, art. 5 pkt 27 i art. 32 ustawy z dnia 4 września 1997 r. o działach administracji rządowej (Dz. U. z 2025 r. poz. 1275 i 1846 oraz z 2026 r. poz. 160 i 187), która weszła w życie z dniem 1 kwietnia 1999 r."
+    },
+    {
+      "numer": 12,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 2025/90629 z 01.08.2025."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 490, 421, 638, 760, 882, 901.",
+    "Zmiana w zd. pierwszym w § 1 w art. 55 wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Dodany art. 100a wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Dodany art. 100b wejdzie w życie z dn. 1.10.2028 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Nowe brzmienie w art. 116 wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Nowe brzmienie pkt 2 w § 1 w art. 119 wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Nowe brzmienie § 1 i dodany § 1a w art. 120 wejdą w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Nowe brzmienie art. 124 wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r.",
+    "Nowe brzmienie § 1 oraz dodany § 1a i 1b w art. 128 wejdą w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Nowe brzmienie zd. drugiego w art. 130 wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Nowe brzmienie § 1 i dodany § 1a w art. 131 oraz dodany art. 131a wejdą w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Nowe brzmienie § 1 i nowe brzmienie zd. drugiego w § 1a w art. 132 wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Nowe brzmienie § 1 w art. 133 wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Dodany § 2 w art. 138 i nowe brzmienie zd. drugiego w § 1 w art. 139 wejdą w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Zmiana w art. 140 i nowe brzmienie art. 141 wejdą w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Nowe brzmienie § 1 i 3 w art. 148a wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Nowe brzmienie § 4 w art. 148a wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Nowe brzmienie § 1 i 2 w art. 157 wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Zmiana w zd. pierwszym w § 2 w art. 180 wejdzie w życie z dn. 19.05.2028 r. (Dz. U. z 2026 r. poz. 187).",
+    "Nowe brzmienie § 2 w art. 213 wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Zmiana w § 2 w art. 299a wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Dodane art. 300a i 302a wejdą w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Dodany pkt 1a w § 1 w art. 332 wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Nowe brzmienie zd. drugiego w § 3 w art. 333 wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Zmiana w pkt 2 w § 2 w art. 334 wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Zmiany w § 1, 1b i w zd. pierwszym w § 3 w art. 338 wejdą w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Zmiana w zd. pierwszym w § 1 w art. 338b wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Zmiany w § 1 i w zd. pierwszym w § 2 w art. 505 wejdą w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Zmiana w zd. pierwszym w § 1a w art. 517d wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Zmiana w zd. pierwszym w § 1 i w zd. drugim w § 1a w art. 517e wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Zmiana w zd. trzecim w § 3 w art. 589s wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860).",
+    "Zmiana w § 5 w art. 611tj wejdzie w życie z dn. 1.10.2029 r. (Dz. U. z 2020 r. poz. 2320, z 2021 r. poz. 1135, z 2022 r. poz. 1002 i 2754 oraz z 2023 r. poz. 1860)."
+  ]
+}

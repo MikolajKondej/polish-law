@@ -1,0 +1,63 @@
+{
+  "schemat": 1,
+  "id": "DU/1994/324",
+  "adres": "Dz.U. 1994 nr 73 poz. 324",
+  "tytul": "Ustawa z dnia 13 maja 1994 r. o stosunku Państwa do Kościoła Ewangelicko-Reformowanego w Rzeczypospolitej Polskiej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1994-05-13",
+  "data_wejscia_w_zycie": "1994-07-11",
+  "data_ostatniej_zmiany": "2025-01-23T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2015 r. poz. 483",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19940324Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1994/324/text/U/D19940324Lj.pdf",
+    "sha256": "cbfd376025ffaf85a213a0c9cb56043f13fc2776ad0f441a1605de323526eecc",
+    "strony": 11,
+    "jednostek": 108
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie: minister właściwy do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych na podstawie art. 4 ust. 1, art. 5 pkt 25 i art. 30 pkt 1 ustawy z dnia 4 września 1997 r. o działach administracji rządowej (Dz. U. z 2013 r. poz. 743 i 984, z 2014 r. poz. 496, 829, 915, 932 i 1533 oraz z 2015 r. poz. 277), która weszła w życie z dniem 1 kwietnia 1999 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Z dniem 1 września 1998 r. utraciły moc przepisy o stosunku Państwa do Kościołów dotyczące wykonywania praktyk religijnych osób skazanych i tymczasowo aresztowanych na podstawie art. 257 § 2 pkt 2 lit. b ustawy z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. Nr 90, poz. 557 i Nr 160, poz. 1083)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2009 r. Nr 98, poz. 817, z 2010 r. Nr 106, poz. 673 oraz z 2011 r. Nr 112, poz. 654."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2014 r. poz. 915, 1138, 1146, 1215, 1328, 1457, 1563 i 1662 oraz z 2015 r. poz. 73, 211 i 226."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 1991 r. Nr 103, poz. 446 i Nr 107, poz. 464, z 1993 r. Nr 47, poz. 212 i Nr 131, poz. 629 oraz z 1994 r. Nr 27, poz. 96 i Nr 31, poz. 118."
+    },
+    {
+      "numer": 6,
+      "tekst": "Utraciła moc na podstawie art. 241 pkt 1 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. Nr 115, poz. 741), która weszła w życie z dniem 1 stycznia 1998 r."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1990 r. Nr 43, poz. 253 i Nr 92, poz. 541, z 1991 r. Nr 34, poz. 151, z 1992 r. Nr 6, poz. 20, z 1993 r. Nr 40, poz. 180 oraz z 1994 r. Nr 1, poz. 3 i Nr 65, poz. 285."
+    },
+    {
+      "numer": 8,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1990 r. Nr 51, poz. 297, Nr 55, poz. 321 i Nr 86, poz. 504, z 1991 r. Nr 95, poz. 425, z 1993 r. Nr 7, poz. 34 oraz z 1998 r. Nr 59, poz. 375."
+    },
+    {
+      "numer": 9,
+      "tekst": "Ustawa została ogłoszona w dniu 27 czerwca 1994 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2015 r. poz. 483"
+  ]
+}

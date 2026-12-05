@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/1198",
+  "adres": "Dz.U. 2001 nr 112 poz. 1198",
+  "tytul": "Ustawa z dnia 6 września 2001 r. o dostępie do informacji publicznej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-09-06",
+  "data_wejscia_w_zycie": "2002-01-01",
+  "data_ostatniej_zmiany": "2026-07-28T15:40:56",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 902, z 2025 r. poz. 1844.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20011198Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/1198/text/U/D20011198Lj.pdf",
+    "sha256": "5c18b680a2937e39e2a80443ba6e5e76098fad434d9f1b2a5b5133806125a216",
+    "strony": 11,
+    "jednostek": 168
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Z dniem 30 kwietnia 2012 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 18 kwietnia 2012 r., sygn. akt K 33/11 (Dz. U. poz. 473)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Obecnie nie ma kas chorych; ustawa z dnia 6 lutego 1997 r. o powszechnym ubezpieczeniu zdrowotnym (Dz. U. poz. 153 i 468, z 1998 r. poz. 756, 887, 929 i 1116, z 1999 r. poz. 439, 483, 700, 777, 802, 1236, 1255 i 1256, z 2000 r. poz. 136, 230, 1041, 1311 i 1324, z 2001 r. poz. 64, 539, 961, 1050, 1382, 1384, 1796 i 1801 oraz z 2002 r. poz. 676, 749, 1271, 1689, 1920 i 2074) – regulująca działalność kas chorych utraciła moc na podstawie art. 222 ustawy z dnia 23 stycznia 2003 r. o powszechnym ubezpieczeniu w Narodowym Funduszu Zdrowia (Dz. U. poz. 391), która weszła w życie z dniem 1 kwietnia 2003 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 902, z 2025 r. poz. 1844."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/1987/123",
+  "adres": "Dz.U. 1987 nr 21 poz. 123",
+  "tytul": "Ustawa z dnia 15 lipca 1987 r. o Rzeczniku Praw Obywatelskich.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1987-07-15",
+  "data_wejscia_w_zycie": "1988-01-01",
+  "data_ostatniej_zmiany": "2026-07-28T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1264.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19870123Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1987/123/text/U/D19870123Lj.pdf",
+    "sha256": "7c56ecffd941aedff94a9eca97e3254197d1e40fe4195fe341641bc7d465f4de",
+    "strony": 12,
+    "jednostek": 163
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia następujących dyrektyw Wspólnot Europejskich: 1) dyrektywy Rady 2000/43/WE z dnia 29 czerwca 2000 r. wprowadzającej w życie zasadę równego traktowania osób bez względu na pochodzenie rasowe lub etniczne (Dz. Urz. WE L 180 z 19.07.2000, str. 22; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 20, t. 1, str. 23); 2) dyrektywy Rady 2004/113/WE z dnia 13 grudnia 2004 r. wprowadzającej w życie zasadę równego traktowania mężczyzn i kobiet w zakresie dostępu do towarów i usług oraz dostarczania towarów i usług (Dz. Urz. UE L 373 z 21.12.2004, str. 37); 3) dyrektywy 2006/54/WE Parlamentu Europejskiego i Rady z dnia 5 lipca 2006 r. w sprawie wprowadzenia w życie zasady równości szans oraz równego traktowania kobiet i mężczyzn w dziedzinie zatrudnienia i pracy (wersja przeredagowana) (Dz. Urz. UE L 204 z 26.07.2006, str. 23); 4) dyrektywy Parlamentu Europejskiego i Rady (UE) 2019/1158 z dnia 20 czerwca 2019 r. w sprawie równowagi między życiem zawodowym a prywatnym rodziców i opiekunów oraz uchylającej dyrektywę Rady 2010/18/UE (Dz. Urz. UE L 188 z 12.07.2019, str. 79)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Z dniem 16 lipca 2021 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 15 kwietnia 2021 r. sygn. akt K 20/20 (Dz. U. poz. 696)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 25 lipca 1987 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1264."
+  ]
+}

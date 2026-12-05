@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/785",
+  "adres": "Dz.U. 2001 nr 74 poz. 785",
+  "tytul": "Ustawa z dnia 7 czerwca 2001 r. o utworzeniu Uniwersytetu Zielonogórskiego w Zielonej Górze.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-06-07",
+  "data_wejscia_w_zycie": "2001-08-04",
+  "data_ostatniej_zmiany": "2024-03-15T10:00:12",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1269.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20010785Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/785/text/U/D20010785Lj.pdf",
+    "sha256": "5a5fc467e398ff131118ffd362480b5184edfd3c9434c057119d2bedba3729f3",
+    "strony": 3,
+    "jednostek": 26
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 20 lipca 2001 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1269."
+  ]
+}

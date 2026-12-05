@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/1989/10",
+  "adres": "Dz.U. 1989 nr 3 poz. 10",
+  "tytul": "Ustawa z dnia 31 stycznia 1989 r. o gospodarce finansowej przedsiębiorstw państwowych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1989-01-31",
+  "data_wejscia_w_zycie": "1989-02-07",
+  "data_ostatniej_zmiany": "2024-03-15T11:17:22",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1439.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19890010Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1989/10/text/U/D19890010Lj.pdf",
+    "sha256": "456f6669a7b23974fd4a6cdf83d64a56cad61b850e7d0b2394ae1072117cf0dd",
+    "strony": 7,
+    "jednostek": 84
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie Krajowy Rejestr Sądowy na podstawie art. 86 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym (Dz. U. z 2021 r. poz. 112, z 2020 r. poz. 2320, z 2021 r. poz. 1598, 1641 i 2106 oraz z 2022 r. poz. 807 i 984), która weszła w życie z dniem 1 stycznia 2001 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 1991 r. poz. 446 i 464, z 1993 r. poz. 212 i 629, z 1994 r. poz. 96, 118, 384, 388, 415 i 601, z 1995 r. poz. 486, z 1996 r. poz. 33, 405, 496 i 775 oraz z 1997 r. poz. 24, 44, 348 i 435."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa utraciła moc z dniem 1 stycznia 1998 r. na podstawie art. 241 pkt 1 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2021 r. poz. 1899), która weszła w życie z dniem 1 stycznia 1998 r."
+    },
+    {
+      "numer": 4,
+      "tekst": "Obecnie przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2021 r. poz. 1540, 1598, 2076, 2105, 2262 i 2328 oraz z 2022 r. poz. 835, 974 i 1265), która weszła w życie z dniem 1 stycznia 1998 r., zgodnie z art. 341 tej ustawy."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1439."
+  ]
+}

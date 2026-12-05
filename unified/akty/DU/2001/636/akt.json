@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/636",
+  "adres": "Dz.U. 2001 nr 63 poz. 636",
+  "tytul": "Ustawa z dnia 11 maja 2001 r. Prawo o miarach.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-05-11",
+  "data_wejscia_w_zycie": "2003-01-01",
+  "data_ostatniej_zmiany": "2024-03-15T09:59:25",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2063.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20010636Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/636/text/U/D20010636Lj.pdf",
+    "sha256": "1e48c59701d9b97fb6750aff76807f1c91d80ea67216586a58c4b052cd38e486",
+    "strony": 41,
+    "jednostek": 587
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 583, 655, 682, 807, 1010, 1079, 1117 i 1459."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 22 czerwca 2001 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2063."
+  ]
+}

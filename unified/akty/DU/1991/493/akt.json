@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/1991/493",
+  "adres": "Dz.U. 1991 nr 114 poz. 493",
+  "tytul": "Ustawa z dnia 25 października 1991 r. o organizowaniu i prowadzeniu działalności kulturalnej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1991-10-25",
+  "data_wejscia_w_zycie": "1991-12-27",
+  "data_ostatniej_zmiany": "2026-08-03T10:26:10",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 457, 912.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19910493Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1991/493/text/U/D19910493Lj.pdf",
+    "sha256": "a4ac6102132ef8c03e46c84b34d435c86ab13b0caab47c53c56f464d665f5cb1",
+    "strony": 36,
+    "jednostek": 433
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 769, 794, 1165, 1173 i 1235 oraz z 2026 r. poz. 252."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1991 r. poz. 373, z 1992 r. poz. 455, z 1994 r. poz. 201, 369, 384 i 601, z 1996 r. poz. 33 oraz z 1997 r. poz. 675."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa utraciła moc na podstawie art. 66 ustawy z dnia 18 stycznia 1996 r. o kulturze fizycznej (Dz. U. poz. 113), która weszła w życie z dniem 6 kwietnia 1996 r."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 12 grudnia 1991 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 457, 912."
+  ]
+}

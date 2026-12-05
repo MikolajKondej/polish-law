@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/677",
+  "adres": "Dz.U. 2001 nr 67 poz. 677",
+  "tytul": "Ustawa z dnia 23 maja 2001 r. o ustanowieniu programu wieloletniego \"Budowa Kampusu 600-lecia Odnowienia Uniwersytetu Jagiellońskiego\".",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-05-23",
+  "data_wejscia_w_zycie": "2001-07-14",
+  "data_ostatniej_zmiany": "2024-03-15T10:00:33",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1130.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20010677Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/677/text/U/D20010677Lj.pdf",
+    "sha256": "9b5926079a3a37635be107bf7bd5ddd888edbc5aa28569267d394cd98994714f",
+    "strony": 1,
+    "jednostek": 8
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 29 czerwca 2001 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1130."
+  ]
+}

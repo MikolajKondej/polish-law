@@ -1,0 +1,37 @@
+{
+  "schemat": 1,
+  "id": "DU/1995/59",
+  "adres": "Dz.U. 1995 nr 13 poz. 59",
+  "tytul": "Ustawa z dnia 23 grudnia 1994 r. o Najwyższej Izbie Kontroli.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1994-12-23",
+  "data_wejscia_w_zycie": "1995-08-16",
+  "data_ostatniej_zmiany": "2026-04-21T13:12:54",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 623, z 2026 r. poz. 26.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19950059Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1995/59/text/U/D19950059Lj.pdf",
+    "sha256": "2a16b85a3383cf84a6637d6eac45c0741a6d0aae03b0cd48836eef04cdeaf0a1",
+    "strony": 50,
+    "jednostek": 746
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 622, 769, 820, 1083, 1160, 1216, 1409, 1413 i 1423 oraz z 2026 r. poz. 26."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 16 lutego 1995 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 623, z 2026 r. poz. 26.",
+    "Nowe brzmienie ust. 3 w art. 92 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26).",
+    "Dodany ust. 1a w art. 93 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26)."
+  ]
+}

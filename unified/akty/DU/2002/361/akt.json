@@ -1,0 +1,47 @@
+{
+  "schemat": 1,
+  "id": "DU/2002/361",
+  "adres": "Dz.U. 2002 nr 41 poz. 361",
+  "tytul": "Ustawa z dnia 15 marca 2002 r. o ustroju miasta stołecznego Warszawy.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2002-03-15",
+  "data_wejscia_w_zycie": "2002-10-27",
+  "data_ostatniej_zmiany": "2024-04-05T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dy. U. z 2018 r. poz. 1817.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20020361Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2002/361/text/U/D20020361Lj.pdf",
+    "sha256": "272b19cf0123e5a2cc54630fba2664cc2494de48b88a5f3e4b93a5381a142c00",
+    "strony": 12,
+    "jednostek": 152
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1994 r. poz. 396, z 1995 r. poz. 601, z 1998 r. poz. 847, z 1999 r. poz. 1044, z 2000 r. poz. 306 oraz z 2001 r. poz. 497."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1998 r. poz. 1119, z 2000 r. poz. 1041, z 2001 r. poz. 459, 574 i 1623, z 2002 r. poz. 1826 oraz z 2003 r. poz. 1725 i 1966."
+    },
+    {
+      "numer": 3,
+      "tekst": "Obowiązywała w latach 1999–2003 na podstawie art. 1 pkt 2 ustawy z dnia 23 listopada 2002 r. o zmianie ustawy o dochodach jednostek samorządu terytorialnego w latach 1999–2002 oraz niektórych innych ustaw (Dz. U. poz. 1826), która weszła w życie z dniem 1 stycznia 2003 r."
+    },
+    {
+      "numer": 4,
+      "tekst": "Wybory, o których mowa w art. 28 tej ustawy, odbyły się w dniu 27 października 2002 r."
+    },
+    {
+      "numer": 5,
+      "tekst": "Ustawa została ogłoszona w dniu 19 kwietnia 2002 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dy. U. z 2018 r. poz. 1817."
+  ]
+}

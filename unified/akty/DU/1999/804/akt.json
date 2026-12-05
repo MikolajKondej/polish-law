@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1999/804",
+  "adres": "Dz.U. 1999 nr 72 poz. 804",
+  "tytul": "Ustawa z dnia 24 lipca 1999 r. o szczególnych zasadach, warunkach i trybie mianowania na wyższe stopnie wojskowe żołnierzy uczestniczących w walkach o wolność i niepodległość Polski podczas II wojny światowej i w okresie powojennym.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1999-07-24",
+  "data_wejscia_w_zycie": "1999-09-15",
+  "data_ostatniej_zmiany": "2026-05-05T11:19:06",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 563.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19990804Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1999/804/text/U/D19990804Lj.pdf",
+    "sha256": "7470b67aa240e603f61ec8b731c543a490a4394ba5787e911490eb8db7b1a000",
+    "strony": 4,
+    "jednostek": 26
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona 31 sierpnia 1999 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 563."
+  ]
+}

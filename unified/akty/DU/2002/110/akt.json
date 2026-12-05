@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2002/110",
+  "adres": "Dz.U. 2002 nr 12 poz. 110",
+  "tytul": "Ustawa z dnia 6 lipca 2001 r. o usługach detektywistycznych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-07-06",
+  "data_wejscia_w_zycie": "2002-03-02",
+  "data_ostatniej_zmiany": "2024-03-15T10:06:42",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 129.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20020110Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2002/110/text/U/D20020110Lj.pdf",
+    "sha256": "2445b91576b004f4f788237a1eeac89ba272eebcda8de63762c75a561e5cabe4",
+    "strony": 19,
+    "jednostek": 263
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 2,
+      "tekst": "Jako niezgodny z art. 2 i art. 42 ust. 1 zdanie pierwsze Konstytucji Rzeczypospolitej Polskiej na podstawie wyroku Trybunału Konstytucyjnego z dnia 3 października 2001 r. sygn. akt K. 27/2001 (M.P. poz. 739). Ustawa weszła w życie – zgodnie z art. 4 ust. 1 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. poz. 718 oraz z 2001 r. poz. 499) – po upływie 14 dni od dnia ogłoszenia, które miało miejsce w dniu 15 lutego 2002 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 129."
+  ]
+}

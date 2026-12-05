@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/674",
+  "adres": "Dz.U. 1997 nr 106 poz. 674",
+  "tytul": "Ustawa z dnia 26 czerwca 1997 r. o Międzynarodowym Instytucie Biologii Molekularnej i Komórkowej w Warszawie.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-06-26",
+  "data_wejscia_w_zycie": "1997-09-26",
+  "data_ostatniej_zmiany": "2024-03-15T11:35:14",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2020 r. poz. 982.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970674Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/674/text/U/D19970674Lj.pdf",
+    "sha256": "8d8519ddb1da42d5b6ea6b4b7183d7646781a46f895d32c597fcc79fc85b7d81",
+    "strony": 5,
+    "jednostek": 89
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 11 września 1997 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2020 r. poz. 982."
+  ]
+}

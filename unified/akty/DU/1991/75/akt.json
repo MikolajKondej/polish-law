@@ -1,0 +1,60 @@
+{
+  "schemat": 1,
+  "id": "DU/1991/75",
+  "adres": "Dz.U. 1991 nr 17 poz. 75",
+  "tytul": "Ustawa z dnia 24 stycznia 1991 r. o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1991-01-24",
+  "data_wejscia_w_zycie": "1991-01-01",
+  "data_ostatniej_zmiany": "2026-04-21T13:04:23",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2039, z 2026 r. poz. 26.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19910075Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1991/75/text/U/D19910075Lj.pdf",
+    "sha256": "e573e95d1ec83be76ddd637b86571b1ff424b40c898289300705af9868d56924",
+    "strony": 30,
+    "jednostek": 357
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 622, 769, 820, 1083, 1160, 1216, 1409, 1413 i 1423 oraz z 2026 r. poz. 26."
+    },
+    {
+      "numer": 2,
+      "tekst": "Aktualną kwotę dodatku kombatanckiego ogłasza, w formie komunikatu, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, Prezes Zakładu Ubezpieczeń Społecznych, na podstawie art. 15 ust. 6 niniejszej ustawy."
+    },
+    {
+      "numer": 3,
+      "tekst": "Z dniem 22 marca 2004 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 9 marca 2004 r. sygn. akt K 12/02 (Dz. U. poz. 444)."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 2270 oraz z 2022 r. poz. 1, 66, 1079, 1692, 1700 i 1812."
+    },
+    {
+      "numer": 5,
+      "tekst": "Aktualną kwotę ryczałtu energetycznego ogłasza, w formie komunikatu, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, Szef Urzędu do Spraw Kombatantów i Osób Represjonowanych, na podstawie art. 20 ust. 3d niniejszej ustawy."
+    },
+    {
+      "numer": 6,
+      "tekst": "Z dniem 29 kwietnia 2003 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 15 kwietnia 2003 r. sygn. akt SK 4/02 (Dz. U. poz. 658)."
+    },
+    {
+      "numer": 7,
+      "tekst": "Obecnie renty z tytułu niezdolności do pracy na podstawie art. 10 pkt 3 ustawy z dnia 11 października 2002 r. o zmianie ustawy o zaopatrzeniu inwalidów wojennych i wojskowych oraz ich rodzin, ustawy o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego, ustawy o podatku dochodowym od osób fizycznych oraz ustawy o zasiłkach rodzinnych, pielęgnacyjnych i wychowawczych (Dz. U. poz. 1515), która weszła w życie z dniem 15 listopada 2002 r."
+    },
+    {
+      "numer": 8,
+      "tekst": "Obecnie o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych na podstawie art. 192 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2022 r. poz. 504 i 1504), która weszła w życie z dniem 1 stycznia 1999 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2039, z 2026 r. poz. 26.",
+    "Nowe brzmienie ust. 4 w art. 12 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26)."
+  ]
+}

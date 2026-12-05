@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/1991/149",
+  "adres": "Dz.U. 1991 nr 34 poz. 149",
+  "tytul": "Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne orzeczeń wydanych wobec osób represjonowanych za działalność na rzecz niepodległego bytu Państwa Polskiego.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1991-02-23",
+  "data_wejscia_w_zycie": "1991-05-22",
+  "data_ostatniej_zmiany": "2024-04-03T14:34:12",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 442.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19910149Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1991/149/text/U/D19910149Lj.pdf",
+    "sha256": "cbebbdc2b718b8d63b51d26f85b8d2cf79c2becea8d95832725e6ca148e3e1bd",
+    "strony": 7,
+    "jednostek": 56
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Z dniem 10 marca 2011 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 1 marca 2011 r. sygn. akt P 21/09 (Dz. U. poz. 277)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 23 kwietnia 1991 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 442."
+  ]
+}

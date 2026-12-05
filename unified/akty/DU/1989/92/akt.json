@@ -1,0 +1,26 @@
+{
+  "schemat": 1,
+  "id": "DU/1989/92",
+  "adres": "Dz.U. 1989 nr 17 poz. 92",
+  "tytul": "Ustawa z dnia 22 marca 1989 r. o rzemiośle.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1989-03-22",
+  "data_wejscia_w_zycie": "1989-05-01",
+  "data_ostatniej_zmiany": "2026-01-27T09:20:59",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 46.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19890092Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1989/92/text/U/D19890092Lj.pdf",
+    "sha256": "60b152ddc5fb6930fe5ea80225c4872e6ee9fca630ff0e8c0c5500c1c8e178cb",
+    "strony": 13,
+    "jednostek": 152
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 46."
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schemat": 1,
+  "id": "DU/1989/155",
+  "adres": "Dz.U. 1989 nr 29 poz. 155",
+  "tytul": "Ustawa z dnia 17 maja 1989 r. o gwarancjach wolności sumienia i wyznania.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1989-05-17",
+  "data_wejscia_w_zycie": "1989-05-23",
+  "data_ostatniej_zmiany": "2025-12-08T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 265.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19890155Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1989/155/text/U/D19890155Lj.pdf",
+    "sha256": "225e48ccd42b92d716583e83fe471f3d515cbd013775c007b9850c5aa293b156",
+    "strony": 21,
+    "jednostek": 271
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie zakładach leczniczych podmiotów leczniczych, na podstawie art. 40 ustawy z dnia 10 czerwca 2016 r. o zmianie ustawy o działalności leczniczej oraz niektórych innych ustaw (Dz. U. poz. 960), która weszła w życie z dniem 15 lipca 2016 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Obecnie odpowiednich jednostkach organizacyjnych pomocy społecznej, o których mowa w ustawie z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2021 r. poz. 2268 i 2270 oraz z 2022 r. poz. 1, 66, 1079, 1692, 1700, 1812, 1967, 2127, 2140 i 2754), która weszła w życie z dniem 1 maja 2004 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zniesiony z dniem 1 stycznia 1991 r. na podstawie art. 1 ust. 1 pkt 12 ustawy z dnia 14 grudnia 1990 r. o zniesieniu i likwidacji niektórych funduszy (Dz. U. poz. 517, z 1995 r. poz. 654 oraz z 1999 r. poz. 1226), która weszła w życie z dniem 1 stycznia 1991 r."
+    },
+    {
+      "numer": 4,
+      "tekst": "Obecnie ministra właściwego do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych, na podstawie art. 4 ust. 1, art. 5 pkt 25 i art. 30 ustawy z dnia 4 września 1997 r. o działach administracji rządowej (Dz. U. z 2022 r. poz. 2512), która weszła w życie z dniem 1 kwietnia 1999 r."
+    },
+    {
+      "numer": 5,
+      "tekst": "Obecnie ministrem właściwym do spraw szkolnictwa wyższego i nauki, na podstawie art. 4 ust. 1, art. 5 pkt 21 i art. 26 ustawy, o której mowa w odnośniku 4."
+    },
+    {
+      "numer": 6,
+      "tekst": "Obecnie przepisów ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2021 r. poz. 1899 oraz z 2022 r. poz. 1846 i 2185), która weszła w życie z dniem 1 stycznia 1998 r."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1990 r. poz. 253 i 541, z 1991 r. poz. 151, z 1992 r. poz. 20, z 1993 r. poz. 180, z 1994 r. poz. 3 i 285, z 1996 r. poz. 102 i 496, z 1997 r. poz. 43, z 2002 r. poz. 1271, z 2004 r. poz. 1492, z 2017 r. poz. 653 oraz z 2020 r. poz. 462."
+    },
+    {
+      "numer": 8,
+      "tekst": "Ustawa została ogłoszona w dniu 23 maja 1989 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 265.",
+    "6)."
+  ]
+}

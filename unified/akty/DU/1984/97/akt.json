@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1984/97",
+  "adres": "Dz.U. 1984 nr 21 poz. 97",
+  "tytul": "Ustawa z dnia 6 kwietnia 1984 r. o fundacjach.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1984-04-06",
+  "data_wejscia_w_zycie": "1984-04-14",
+  "data_ostatniej_zmiany": "2026-03-25T11:44:37",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 166, z 2026 r. poz. 316.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19840097Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1984/97/text/U/D19840097Lj.pdf",
+    "sha256": "4742412ac6b60365d08563be5cde5f0cef1418ab10af8e317484a318eec58dfb",
+    "strony": 6,
+    "jednostek": 71
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Wartość pieniężna podana została z uwzględnieniem art. 4 ust. 6 ustawy z dnia 7 lipca 1994 r. o denominacji złotego (Dz. U. poz. 386), która weszła w życie z dniem 1 stycznia 1995 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 166, z 2026 r. poz. 316."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1999/688",
+  "adres": "Dz.U. 1999 nr 62 poz. 688",
+  "tytul": "Ustawa z dnia 24 czerwca 1999 r. o wykonywaniu inicjatywy ustawodawczej przez obywateli.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1999-06-24",
+  "data_wejscia_w_zycie": "1999-08-24",
+  "data_ostatniej_zmiany": "2024-03-15T11:34:14",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2018 r. poz. 2120.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19990688Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1999/688/text/U/D19990688Lj.pdf",
+    "sha256": "b61d68c8292c7ccefc62aad94feb027d3b28c03139de14d2b1b4d6232a40fe0c",
+    "strony": 7,
+    "jednostek": 84
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 23 lipca 1999 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2018 r. poz. 2120."
+  ]
+}

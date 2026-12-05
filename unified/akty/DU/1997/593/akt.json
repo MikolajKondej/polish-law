@@ -1,0 +1,60 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/593",
+  "adres": "Dz.U. 1997 nr 96 poz. 593",
+  "tytul": "Ustawa z dnia 27 czerwca 1997 r. o służbie medycyny pracy.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-06-27",
+  "data_wejscia_w_zycie": "1998-01-01",
+  "data_ostatniej_zmiany": "2026-05-04T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 437, z 2026 r. poz. 187.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970593Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/593/text/U/D19970593Lj.pdf",
+    "sha256": "bd69369ca091c59eb78b737a46d08b2869eab2acf2a46b3941965e5637a9a1ce",
+    "strony": 19,
+    "jednostek": 216
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie instytuty badawcze na podstawie art. 49 ustawy z dnia 30 kwietnia 2010 r. – Przepisy wprowadzające ustawy reformujące system nauki (Dz. U. poz. 620), która weszła w życie z dniem 1 października 2010 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1996 r. poz. 110 i 410, z 1998 r. poz. 668, z 2000 r. poz. 1268, z 2002 r. poz. 559, 1271 i 2052, z 2004 r. poz. 885, z 2007 r. poz. 1237, z 2010 r. poz. 1326 oraz z 2011 r. poz. 654, 657, 1016 i 1038."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa utraciła moc z dniem 1 stycznia 2012 r. na podstawie art. 99 ustawy z dnia 1 lipca 2011 r. o samorządzie pielęgniarek i położnych (Dz. U. poz. 1038), która weszła w życie z dniem 1 stycznia 2012 r."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1990 r. poz. 120, z 1996 r. poz. 496, z 1997 r. poz. 152, z 1998 r. poz. 668, z 2001 r. poz. 1383, z 2002 r. poz. 1271 i 2052, z 2004 r. poz. 885 oraz z 2007 r. poz. 1238."
+    },
+    {
+      "numer": 5,
+      "tekst": "Ustawa utraciła moc z dniem 1 stycznia 2010 r. na podstawie art. 122 ustawy z dnia 2 grudnia 2009 r. o izbach lekarskich (Dz. U. poz. 1708), która weszła w życie z dniem 1 stycznia 2010 r."
+    },
+    {
+      "numer": 6,
+      "tekst": "Z dniem 9 lutego 2008 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 25 lipca 2006 r. sygn. akt K 30/04 (Dz. U. poz. 1011)."
+    },
+    {
+      "numer": 7,
+      "tekst": "Obecnie przedsiębiorstwo podmiotu leczniczego na podstawie art. 218 ust. 2 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2021 r. poz. 711, 1773 i 2120), która weszła w życie z dniem 1 lipca 2011 r."
+    },
+    {
+      "numer": 8,
+      "tekst": "Ustawa utraciła moc z dniem 1 lipca 2011 r. na podstawie art. 220 pkt 1 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. poz. 654), która weszła w życie z dniem 1 lipca 2011 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 437, z 2026 r. poz. 187.",
+    "Nowe brzmienie pkt 3 w ust. 3 w art. 5 wejdzie w życie z dn. 19.05.2028 r. (Dz. U. z 2026 r. poz. 187)."
+  ]
+}

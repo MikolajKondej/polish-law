@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/1990/461",
+  "adres": "Dz.U. 1990 nr 78 poz. 461",
+  "tytul": "Ustawa z dnia 12 października 1990 r. o ochronie granicy państwowej.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1990-10-12",
+  "data_wejscia_w_zycie": "1990-11-19",
+  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 919.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19900461Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1990/461/text/U/D19900461Lj.pdf",
+    "sha256": "6a6711452b1a7d7b22730ebb461d413f061b06173ba50babe9dacaeb976391f3",
+    "strony": 34,
+    "jednostek": 319
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Decyzja Rady z dnia 6 grudnia 2007 r. w sprawie pełnego stosowania przepisów dorobku Schengen w Republice Czeskiej, Republice Estońskiej, Republice Łotewskiej, Republice Litewskiej, Republice Węgierskiej, Republice Malty, Rzeczypospolitej Polskiej, Republice Słowenii i Republice Słowackiej (Dz. Urz. UE L 323 z 08.12.2007, str. 34), weszła w życie z dniem 8 grudnia 2007 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 19 listopada 1990 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 919."
+  ]
+}

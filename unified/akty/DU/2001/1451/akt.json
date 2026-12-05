@@ -1,0 +1,26 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/1451",
+  "adres": "Dz.U. 2001 nr 130 poz. 1451",
+  "tytul": "Ustawa z dnia 18 września 2001 r. o fundacji - Zakłady Kórnickie.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2001-09-18",
+  "data_wejscia_w_zycie": "2002-02-16",
+  "data_ostatniej_zmiany": "2024-03-15T09:59:45",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 1705.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20011451Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/1451/text/U/D20011451Lj.pdf",
+    "sha256": "f148a4291cb0e0ee7234cac2b273f349bfd1b45898a5ef681eba4159e1a3b309",
+    "strony": 16,
+    "jednostek": 62
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 1705."
+  ]
+}

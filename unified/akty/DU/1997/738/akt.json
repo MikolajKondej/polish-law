@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/738",
+  "adres": "Dz.U. 1997 nr 114 poz. 738",
+  "tytul": "Ustawa z dnia 25 czerwca 1997 r. o świadku koronnym.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1997-06-25",
+  "data_wejscia_w_zycie": "1998-09-01",
+  "data_ostatniej_zmiany": "2024-03-15T11:35:37",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2016 r. poz. 1197.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19970738Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/738/text/U/D19970738Lj.pdf",
+    "sha256": "6a826600e3072623e05a7cc33c61f7d35fc1bfe7097e77b5ff2b65a51b390d3d",
+    "strony": 9,
+    "jednostek": 113
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2015 r. poz. 1240, 1269, 1365, 1569, 1692, 1735, 1830, 1844, 1893, 1916, 1991 i 1994 oraz z 2016 r. poz. 65, 652 i 960."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2016 r. poz. 1197."
+  ]
+}
