@@ -12,9 +12,6 @@ on:
         default: "250"
   schedule:
     - cron: "17 3 * * *"
-  push:
-    branches: [claude/project-thread-p0iqkx]
-    paths: [akty-unified.txt, .github/workflows/odswiez-unified.yml]
 permissions:
   contents: write
   actions: write
@@ -60,7 +57,7 @@ jobs:
         run: |
           python scripts/wybierz.py akty-unified.txt unified/indeks/akty.json \
             "$(cat ostatni-przebieg.txt 2>/dev/null || true)" /tmp/wybrane.txt \
-            --limit "${{ github.event.inputs.limit || '250' }}" \\
+            --limit "${{ github.event.inputs.limit || '250' }}" \
             ${{ github.event.inputs.pelny == 'true' && '--pelny' || '' }}
           date -u +%Y-%m-%dT%H:%M:%S > /tmp/teraz.txt
       - name: Import i odczyt
