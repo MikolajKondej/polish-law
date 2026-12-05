@@ -1,0 +1,37 @@
+{
+  "schemat": 1,
+  "id": "DU/1982/147",
+  "adres": "Dz.U. 1982 nr 19 poz. 147",
+  "tytul": "Ustawa z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1982-07-06",
+  "data_wejscia_w_zycie": "1983-01-01",
+  "data_ostatniej_zmiany": "2026-08-21T08:42:52",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1066.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19820147Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1982/147/text/U/D19820147Lj.pdf",
+    "sha256": "f3beff55660fa8d571c44472e0f024953f666500bd65114e7d782203acc83cfe",
+    "strony": 33,
+    "jednostek": 408
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Do czasu przekształcenia ewidencji gruntów i budynków w kataster nieruchomości, przez użyte w niniejszej ustawie pojęcie „kataster nieruchomości” rozumie się tę ewidencję na podstawie art. 25 ustawy z dnia 14 lutego 2003 r. o przenoszeniu treści księgi wieczystej do struktury księgi wieczystej prowadzonej w systemie informatycznym (Dz. U. poz. 363 oraz z 2015 r. poz. 218), która weszła w życie z dniem 1 lipca 2003 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zdanie drugie utraciło moc z dniem 19 lipca 2012 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 10 lipca 2012 r. sygn. akt P 15/12 (Dz. U. poz. 827)."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1066.",
+    "Dodany ust. 4w art. 26 wejdzie w życie z dn. 17.06.2027 r. (Dz. U. z 2025 r. poz.",
+    "Nowe brzmienie pkt 25 w ust. 8 w art. 36[4] wejdzie w życie z dn. 2.04.2027 r. (Dz. U. z 2025 r. poz. 1669)."
+  ]
+}

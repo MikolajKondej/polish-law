@@ -1,0 +1,41 @@
+{
+  "schemat": 1,
+  "wygenerowano": "2026-12-05T19:55:34+00:00",
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "akty": [
+    {
+      "id": "DU/1936/282",
+      "adres": "Dz.U. 1936 nr 37 poz. 282",
+      "tytul": "Ustawa z dnia 28 kwietnia 1936 r. - Prawo wekslowe.",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 1936,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 282.",
+      "jednostek": 168,
+      "sha256": "9c312510467c3ba2da355488e2e4f5475deb72ea2ce06e6369758b7d46257a14",
+      "katalog": "akty/DU/1936/282",
+      "md": "akty/DU/1936/282/akt.md",
+      "json": "akty/DU/1936/282/akt.json",
+      "jednostki": "akty/DU/1936/282/jednostki.jsonl",
+      "wersji": 1
+    },
+    {
+      "id": "DU/1936/283",
+      "adres": "Dz.U. 1936 nr 37 poz. 283",
+      "tytul": "Ustawa z dnia 28 kwietnia 1936 r. - Prawo czekowe.",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 1936,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2016 r. poz. 462.",
+      "jednostek": 138,
+      "sha256": "bb5a520476d0fb3d55219b31a18967a46db3cee0735734092103c9e2626151fa",
+      "katalog": "akty/DU/1936/283",
+      "md": "akty/DU/1936/283/akt.md",
+      "json": "akty/DU/1936/283/akt.json",
+      "jednostki": "akty/DU/1936/283/jednostki.jsonl",
+      "wersji": 1
+    }
+  ]
+}

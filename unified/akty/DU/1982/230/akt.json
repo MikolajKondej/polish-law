@@ -1,0 +1,68 @@
+{
+  "schemat": 1,
+  "id": "DU/1982/230",
+  "adres": "Dz.U. 1982 nr 35 poz. 230",
+  "tytul": "Ustawa z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1982-10-26",
+  "data_wejscia_w_zycie": "1983-05-13",
+  "data_ostatniej_zmiany": "2026-07-23T14:43:49",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 2151, z 2026 r. poz. 875.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19820230Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1982/230/text/U/D19820230Lj.pdf",
+    "sha256": "1fb404a94b3fb2839d70cd6271e19eb7e23a9bb4f5fead74941c6652b1402675",
+    "strony": 58,
+    "jednostek": 757
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 1488, 2280 i 2436 oraz z 2023 r. poz. 739, 825 i 1705."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 1301, 1692, 1967, 2127, 2180, 2600, 2640 i 2687 oraz z 2023 r. poz. 556, 614, 852, 1059, 1130, 1193, 1369, 1429, 1523 i 1681."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 2707 oraz z 2023 r. poz. 180, 326, 511, 556, 614, 1059, 1193, 1234, 1450, 1598, 1705 i 1723."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 2674 i 2770 oraz z 2023 r. poz. 605, 650, 658, 1234, 1429, 1675, 1692 i 1733."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 2640 i 2745 oraz z 2023 r. poz. 185, 326, 412, 825, 1059, 1130, 1414, 1705 i 1723."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 2687 i 2745 oraz z 2023 r. poz. 28, 185, 326, 605, 641, 658, 825, 1059, 1114, 1130, 1407, 1414, 1429, 1523, 1617, 1667, 1675, 1705 i 1723."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 1855, 2582 i 2600 oraz z 2023 r. poz. 289, 535, 818 i 1606."
+    },
+    {
+      "numer": 8,
+      "tekst": "Treść przepisu ustalona z uwzględnieniem wyroku Trybunału Konstytucyjnego z dnia 24 lipca 2013 r. sygn. akt Kp 1/13 (M.P. poz. 690), uznającego art. 1 pkt 6 ustawy z dnia 4 stycznia 2013 r. o zmianie ustawy o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi, w części dotyczącej art. 42 ust. 8 pkt 2 ustawy z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi (Dz. U. z 2012 r. poz. 1356), w zakresie, w jakim umożliwia stosowanie przymusu bezpośredniego w formie unieruchomienia z użyciem „innych urządzeń technicznych”, za niezgodny z art. 41 ust. 1 w związku z art. 31 ust. 3 i z zasadą poprawnej legislacji wywodzoną z art. 2 Konstytucji Rzeczypospolitej Polskiej."
+    },
+    {
+      "numer": 9,
+      "tekst": "Maksymalną wysokość opłaty za pobyt w izbie wytrzeźwień, placówce lub jednostce Policji ogłasza, w drodze obwieszczenia w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, minister właściwy do spraw zdrowia, w terminie do dnia 15 lutego, na podstawie art. 42² ust. 9 niniejszej ustawy."
+    },
+    {
+      "numer": 10,
+      "tekst": "Ustawa została ogłoszona w dniu 12 listopada 1982 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 2151, z 2026 r. poz. 875.",
+    "Dodany ust. 3aa w art. 18 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 875)."
+  ]
+}

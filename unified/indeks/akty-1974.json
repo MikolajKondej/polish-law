@@ -1,8 +1,25 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-05T19:40:25+00:00",
+  "wygenerowano": "2026-12-05T19:55:34+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
+    {
+      "id": "DU/1974/117",
+      "adres": "Dz.U. 1974 nr 21 poz. 117",
+      "tytul": "Ustawa z dnia 29 maja 1974 r. o zaopatrzeniu inwalidów wojennych i wojskowych oraz ich rodzin.",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 1974,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 195, z 2026 r. poz. 26.",
+      "jednostek": 283,
+      "sha256": "09145acba5b2cc954ee9eba2451cb2120140b19ea9254b6561d0e117db104d61",
+      "katalog": "akty/DU/1974/117",
+      "md": "akty/DU/1974/117/akt.md",
+      "json": "akty/DU/1974/117/akt.json",
+      "jednostki": "akty/DU/1974/117/jednostki.jsonl",
+      "wersji": 1
+    },
     {
       "id": "DU/1974/141",
       "adres": "Dz.U. 1974 nr 24 poz. 141",

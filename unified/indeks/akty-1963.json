@@ -1,0 +1,24 @@
+{
+  "schemat": 1,
+  "wygenerowano": "2026-12-05T19:55:34+00:00",
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "akty": [
+    {
+      "id": "DU/1963/169",
+      "adres": "Dz.U. 1963 nr 28 poz. 169",
+      "tytul": "Ustawa z dnia 29 czerwca 1963 r. o zagospodarowaniu wspólnot gruntowych.",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 1963,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1454.",
+      "jednostek": 188,
+      "sha256": "defa7e7d4498ed881d0cdb5bf7021c4abe768e54179b10df9371bea9ddff1059",
+      "katalog": "akty/DU/1963/169",
+      "md": "akty/DU/1963/169/akt.md",
+      "json": "akty/DU/1963/169/akt.json",
+      "jednostki": "akty/DU/1963/169/jednostki.jsonl",
+      "wersji": 1
+    }
+  ]
+}

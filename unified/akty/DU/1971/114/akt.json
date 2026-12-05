@@ -1,0 +1,36 @@
+{
+  "schemat": 1,
+  "id": "DU/1971/114",
+  "adres": "Dz.U. 1971 nr 12 poz. 114",
+  "tytul": "Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1971-05-20",
+  "data_wejscia_w_zycie": "1972-01-01",
+  "data_ostatniej_zmiany": "2026-10-23T09:35:58",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 734, 1676, 1814, 1818, 1872.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19710114Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1971/114/text/U/D19710114Lj.pdf",
+    "sha256": "3b25fdbf933d116304159d9227e78ef4a7ab3a77529d1c2bff9c3c1d60fec8d3",
+    "strony": 58,
+    "jednostek": 764
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 820, 1006, 1676, 1734, 1843 i 1872."
+    },
+    {
+      "numer": 3,
+      "tekst": "Utracił moc z dniem 4 lipca 2019 r. w części zawierającej słowa „albo umyślnie bez uzasadnionej przyczyny odmawia świadczenia, do którego jest obowiązany”, na podstawie wyroku Trybunału Konstytucyjnego z dnia 26 czerwca 2019 r. sygn. akt K 16/17 (Dz. U. poz. 1238)."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 734, 1676, 1814, 1818, 1872.",
+    "Dodany art. 89a wejdzie w życie z dn. 3.06.2026 r. (Dz. U. z 2025 r. poz. 1676)."
+  ]
+}

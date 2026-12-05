@@ -1,0 +1,159 @@
+{
+  "schemat": 1,
+  "id": "DU/1964/296",
+  "adres": "Dz.U. 1964 nr 43 poz. 296",
+  "tytul": "Ustawa z dnia 17 listopada 1964 r. - Kodeks postępowania cywilnego.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1964-11-17",
+  "data_wejscia_w_zycie": "1965-01-01",
+  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 468, 473, 830, 1003, 1046, 1296.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19640296Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1964/296/text/U/D19640296Lj.pdf",
+    "sha256": "3bc54bfc43ff51a3517b6d7dfb93ca49e8dcd7c62f98492108e591ae3824a02d",
+    "strony": 571,
+    "jednostek": 6507
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża dyrektywę Parlamentu Europejskiego i Rady (UE) 2020/1828 z dnia 25 listopada 2020 r. w sprawie powództw przedstawicielskich wytaczanych w celu ochrony zbiorowych interesów konsumentów i uchylającą dyrektywę 2009/22/WE (Dz. Urz. UE L 409 z 04.12.2020, str. 1, Dz. Urz. UE L 265 z 12.10.2022, str. 1, Dz. Urz. UE L 277 z 27.10.2022, str. 1, Dz. Urz. UE L 135 z 23.05.2023, str. 1 oraz Dz. Urz. UE L 2023/2854 z 22.12.2023)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Utracił moc z dniem 17 lipca 2000 r., rozumiany w ten sposób, iż w zakresie pojęcia „sprawy cywilnej” nie mogą się mieścić roszczenia dotyczące zobowiązań pieniężnych, których źródło stanowi decyzja administracyjna, na podstawie wyroku Trybunału Konstytucyjnego z dnia 10 lipca 2000 r. sygn. akt SK. 12/99 (Dz. U. poz. 665)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Utracił moc z dniem 11 września 2017 r.: – w zakresie, w jakim dotyczy zagadnienia oceny prawidłowości procedury wyboru sędziego Trybunału Konstytucyjnego, – w zakresie, w jakim dotyczy zagadnienia oceny prawidłowości procedury przedstawienia kandydatów na stanowisko Prezesa oraz Wiceprezesa Trybunału Konstytucyjnego przez Zgromadzenie Ogólne Sędziów Trybunału Konstytucyjnego i powołania ich przez Prezydenta Rzeczypospolitej Polskiej na podstawie wyroku Trybunału Konstytucyjnego z dnia 11 września 2017 r. sygn. akt K 10/17 (Dz. U. poz. 1727)."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1907, z 2025 r. poz. 526, 820, 1172, 1178 i 1609 oraz z 2026 r. poz. 26 i 370."
+    },
+    {
+      "numer": 5,
+      "tekst": "Utracił moc z dniem 30 lipca 2004 r. w związku z art. 401 pkt 1 i art. 379 pkt 4, w zakresie, w jakim ogranicza wyłączenie sędziego z mocy samej ustawy tylko do spraw, w których rozstrzyganiu brał udział w instancji bezpośrednio niższej, na podstawie wyroku Trybunału Konstytucyjnego z dnia 20 lipca 2004 r. sygn. akt SK 19/02 (Dz. U. poz. 1783)."
+    },
+    {
+      "numer": 6,
+      "tekst": "Utracił moc z dniem 9 czerwca 2020 r. w zakresie, w jakim dopuszcza rozpoznanie wniosku o wyłączenie sędziego z powodu podniesienia okoliczności wadliwości powołania sędziego przez Prezydenta Rzeczypospolitej Polskiej na wniosek Krajowej Rady Sądownictwa, na podstawie wyroku Trybunału Konstytucyjnego z dnia 2 czerwca 2020 r. sygn. akt P 13/19 (Dz. U. poz. 1017)."
+    },
+    {
+      "numer": 7,
+      "tekst": "Utracił moc z dniem 28 lutego 2022 r. w zakresie, w jakim za przesłankę mogącą wywołać uzasadnioną wątpliwość co do bezstronności sędziego w danej sprawie uznaje jakąkolwiek okoliczność odnoszącą się do procedury powoływania tego sędziego przez Prezydenta Rzeczypospolitej Polskiej na wniosek Krajowej Rady Sądownictwa do pełnienia urzędu, na podstawie wyroku Trybunału Konstytucyjnego z dnia 23 lutego 2022 r. sygn. akt P 10/19 (Dz. U. poz. 480)."
+    },
+    {
+      "numer": 8,
+      "tekst": "Z dniem 18 grudnia 2002 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 11 grudnia 2002 r. sygn. akt SK. 27/01 (Dz. U. poz. 1849)."
+    },
+    {
+      "numer": 9,
+      "tekst": "Utracił moc z dniem 11 września 2017 r. w związku z art. 67 w zakresie, w jakim dopuszcza ocenę prawidłowości procedury przedstawienia kandydatów na stanowisko Prezesa oraz Wiceprezesa Trybunału Konstytucyjnego przez Zgromadzenie Ogólne Sędziów Trybunału Konstytucyjnego i powołania ich przez Prezydenta Rzeczypospolitej Polskiej, który prowadzi do wystawienia dokumentu, o którym stanowi ten przepis, na podstawie wyroku Trybunału Konstytucyjnego, o którym mowa w odnośniku 3."
+    },
+    {
+      "numer": 10,
+      "tekst": "Z dniem 25 marca 2002 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 12 marca 2002 r. sygn. akt P. 9/01 (Dz. U. poz. 265)."
+    },
+    {
+      "numer": 11,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1556 i 1792 oraz z 2026 r. poz. 119, 176, 252 i 346."
+    },
+    {
+      "numer": 12,
+      "tekst": "Utracił moc z dniem 11 września 2017 r. w związku z art. 1: – w zakresie, w jakim dopuszcza rozstrzygnięcie o prawidłowości procedury wyboru sędziego Trybunału Konstytucyjnego, – w zakresie, w jakim dopuszcza rozstrzygnięcie o prawidłowości procedury przedstawienia kandydatów na stanowisko Prezesa oraz Wiceprezesa Trybunału Konstytucyjnego przez Zgromadzenie Ogólne Sędziów Trybunału Konstytucyjnego i powołania ich przez Prezydenta Rzeczypospolitej Polskiej na podstawie wyroku Trybunału Konstytucyjnego, o którym mowa w odnośniku 3."
+    },
+    {
+      "numer": 13,
+      "tekst": "Utracił moc z dniem 19 kwietnia 2023 r. w zakresie, w jakim przewiduje związanie sądu orzeczeniem, na podstawie którego wszczęto przeciwko spółce z ograniczoną odpowiedzialnością bezskuteczną egzekucję, w procesie wytoczonym na podstawie art. 299 § 1 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2022 r. poz. 1467, ze zm.) przeciwko pozwanemu, który utracił status członka zarządu spółki przed datą wszczęcia postępowania, w którym orzeczenie przeciwko spółce zapadło, na podstawie wyroku Trybunału Konstytucyjnego z dnia 12 kwietnia 2023 r. sygn. akt P 5/19 (Dz. U. poz. 739)."
+    },
+    {
+      "numer": 14,
+      "tekst": "Z dniem 5 czerwca 2008 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 20 maja 2008 r. sygn. akt P 18/07 (Dz. U. poz. 619)."
+    },
+    {
+      "numer": 15,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 321, 368, 620 i 769 oraz z 2026 r. poz. 160 i 473."
+    },
+    {
+      "numer": 16,
+      "tekst": "Utracił moc z dniem 8 lipca 2008 r. w związku z art. 398⁴ § 1 pkt 3 w zakresie, w jakim przewiduje odrzucenie – bez wezwania do usunięcia braków – skargi kasacyjnej niespełniającej wymagań określonych w art. 398⁴ § 1 pkt 3, na podstawie wyroku Trybunału Konstytucyjnego z dnia 1 lipca 2008 r. sygn. akt SK 40/07 (Dz. U. poz. 779)."
+    },
+    {
+      "numer": 17,
+      "tekst": "Zdanie drugie utraciło moc z dniem 15 czerwca 2007 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 30 maja 2007 r. sygn. akt SK 68/06 (Dz. U. poz. 731)."
+    },
+    {
+      "numer": 18,
+      "tekst": "Z dniem 30 listopada 2003 r. na podstawie pkt I 1 a oraz pkt II wyroku Trybunału Konstytucyjnego z dnia 12 czerwca 2002 r. sygn. akt P. 13/01 (Dz. U. poz. 764)."
+    },
+    {
+      "numer": 19,
+      "tekst": "Z dniem 25 czerwca 2002 r. na podstawie pkt I 2 b wyroku Trybunału Konstytucyjnego, o którym mowa w odnośniku 18."
+    },
+    {
+      "numer": 20,
+      "tekst": "Art. 598¹⁶ § 1 w związku z art. 598¹⁵ § 1 w zakresie, w jakim obejmują sytuacje, w których niewłaściwe wykonywanie lub niewykonywanie obowiązków związane jest z zachowaniem dziecka, niewywołanym przez osobę, pod której pieczą dziecko to się znajduje, są niezgodne z art. 48 ust. 1 zdanie drugie oraz art. 72 ust. 3 Konstytucji Rzeczypospolitej Polskiej, na podstawie wyroku Trybunału Konstytucyjnego z dnia 22 czerwca 2022 r. sygn. akt SK 3/20 (Dz. U. poz. 1371)."
+    },
+    {
+      "numer": 21,
+      "tekst": "Z dniem 17 września 2004 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 7 września 2004 r. sygn. akt P 4/04 (Dz. U. poz. 2091)."
+    },
+    {
+      "numer": 22,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 479, 1669 i 1793 oraz z 2026 r. poz. 26, 176 i 370."
+    },
+    {
+      "numer": 23,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1863, z 2025 r. poz. 146, 820, 923, 1014, 1069, 1216 i 1556 oraz z 2026 r. poz. 176 i 340."
+    },
+    {
+      "numer": 24,
+      "tekst": "Z dniem 27 stycznia 2004 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 20 stycznia 2004 r. sygn. akt SK 26/03 (Dz. U. poz. 101)."
+    },
+    {
+      "numer": 25,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 117 z 03.05.2019, str. 9, Dz. Urz. UE L 334 z 27.12.2019, str. 165, Dz. Urz. UE L 130 z 24.04.2020, str. 18 i Dz. Urz. UE L 241 z 08.07.2021, str. 7."
+    },
+    {
+      "numer": 26,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 117 z 03.05.2019, str. 11, Dz. Urz. UE L 334 z 27.12.2019, str. 167 i Dz. Urz. UE L 233 z 01.07.2021, str. 9."
+    },
+    {
+      "numer": 27,
+      "tekst": "Z dniem 17 stycznia 2007 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 9 stycznia 2007 r. sygn. akt P 5/05 (Dz. U. poz. 58)."
+    },
+    {
+      "numer": 28,
+      "tekst": "Obecnie minister właściwy do spraw finansów publicznych, na podstawie art. 4 ust. 1, art. 5 pkt 3 i art. 8 ustawy z dnia 4 września 1997 r. o działach administracji rządowej (Dz. U. z 2025 r. poz. 1275 i 1846 oraz z 2026 r. poz. 160 i 187), która weszła w życie z dniem 1 kwietnia 1999 r."
+    },
+    {
+      "numer": 29,
+      "tekst": "Uchylony przez art. 15 pkt 1 ustawy z dnia 17 września 2021 r. o zmianie ustawy o pomocy państwa w wychowywaniu dzieci oraz niektórych innych ustaw (Dz. U. poz. 1981), która weszła w życie z dniem 1 stycznia 2022 r."
+    },
+    {
+      "numer": 30,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 497, 621, 622, 769, 820, 1203, 1235, 1414, 1417, 1669, 1804 i 1863 oraz z 2026 r. poz. 252 i 347."
+    },
+    {
+      "numer": 31,
+      "tekst": "Uchylony przez art. 1 pkt 30 ustawy z dnia 26 stycznia 2018 r. o zmianie ustawy o Krajowym Rejestrze Sądowym oraz niektórych innych ustaw (Dz. U. poz. 398, z 2019 r. poz. 55, z 2020 r. poz. 1747 oraz z 2021 r. poz. 187 i 1080), która weszła w życie z dniem 15 marca 2018 r.; wszedł w życie z dniem 1 grudnia 2021 r."
+    },
+    {
+      "numer": 32,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 287 z 29.10.2013, str. 90, Dz. Urz. UE L 267 z 30.09.2016, str. 2, Dz. Urz. UE L 354 z 23.12.2016, str. 32, Dz. Urz. UE L 42 z 18.02.2017, str. 43, Dz. Urz. UE L 83 z 25.03.2019, str. 38 oraz Dz. Urz. UE L 111 z 25.04.2019, str. 54."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 468, 473, 830, 1003, 1046, 1296.",
+    "§ 2 w art. 125[1] wejdzie w życie z dn. 1.03.2027 r.",
+    "Nowe brzmienie § 2[1] w art. 477[9] wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26).",
+    "Nowe brzmienie § 3[1] w art. 477[9] wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26).",
+    "Nowe brzmienie § 4 w art. 477[14] wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26)."
+  ]
+}

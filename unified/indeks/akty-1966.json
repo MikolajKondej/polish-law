@@ -1,0 +1,24 @@
+{
+  "schemat": 1,
+  "wygenerowano": "2026-12-05T19:55:34+00:00",
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "akty": [
+    {
+      "id": "DU/1966/151",
+      "adres": "Dz.U. 1966 nr 24 poz. 151",
+      "tytul": "Ustawa z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji.",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 1966,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1311.",
+      "jednostek": 2716,
+      "sha256": "5d091fd1159164288aaa787075c92426d7a66eab3870f770e7830da2b8d22631",
+      "katalog": "akty/DU/1966/151",
+      "md": "akty/DU/1966/151/akt.md",
+      "json": "akty/DU/1966/151/akt.json",
+      "jednostki": "akty/DU/1966/151/jednostki.jsonl",
+      "wersji": 1
+    }
+  ]
+}

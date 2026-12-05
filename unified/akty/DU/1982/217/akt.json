@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/1982/217",
+  "adres": "Dz.U. 1982 nr 32 poz. 217",
+  "tytul": "Ustawa z dnia 8 października 1982 r. o społeczno-zawodowych organizacjach rolników.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1982-10-08",
+  "data_wejscia_w_zycie": "1982-10-11",
+  "data_ostatniej_zmiany": "2025-07-04T09:48:26",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 781.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19820217Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1982/217/text/U/D19820217Lj.pdf",
+    "sha256": "9c5660731f0c4184d08c5df7f01fd97cc32413635a756e5a6089f090cccfe308",
+    "strony": 18,
+    "jednostek": 238
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Rada Państwa działała do dnia objęcia urzędu przez Prezydenta, na podstawie art. 3 ust. 1 ustawy z dnia 7 kwietnia 1989 r. o zmianie Konstytucji Polskiej Rzeczypospolitej Ludowej (Dz. U. poz. 101), która weszła w życie z dniem 8 kwietnia 1989 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 11 października 1982 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 781."
+  ]
+}

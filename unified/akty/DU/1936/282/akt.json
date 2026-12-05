@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1936/282",
+  "adres": "Dz.U. 1936 nr 37 poz. 282",
+  "tytul": "Ustawa z dnia 28 kwietnia 1936 r. - Prawo wekslowe.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1936-04-28",
+  "data_wejscia_w_zycie": "1936-07-01",
+  "data_ostatniej_zmiany": "2024-03-15T10:54:22",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 282.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19360282Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1936/282/text/U/D19360282Lj.pdf",
+    "sha256": "9c312510467c3ba2da355488e2e4f5475deb72ea2ce06e6369758b7d46257a14",
+    "strony": 27,
+    "jednostek": 168
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Od dnia 1 maja 1947 r. opłata skarbowa, na podstawie art. 27 ust. 1 pkt 1 dekretu z dnia 3 lutego 1947 r. o podatku od nabycia praw majątkowych (Dz. U. Nr 27, poz. 106), który wszedł w życie z dniem 1 stycznia 1947 r., i art. 5 dekretu z dnia 3 lutego 1947 r. o opłacie skarbowej (Dz. U. Nr 27, poz. 107), który wszedł w życie z dniem 1 maja 1947 r. Od dnia 1 stycznia 2007 r., na podstawie ustawy z dnia 16 listopada 2006 r. o opłacie skarbowej (Dz. U. Nr 225, poz. 1635), zniesiono opłatę skarbową od weksli."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 282."
+  ]
+}

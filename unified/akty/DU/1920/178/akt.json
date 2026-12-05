@@ -1,0 +1,42 @@
+{
+  "schemat": 1,
+  "id": "DU/1920/178",
+  "adres": "Dz.U. 1920 nr 31 poz. 178",
+  "tytul": "Ustawa z dnia 24 marca 1920 r. o nabywaniu nieruchomości przez cudzoziemców",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1920-03-24",
+  "data_wejscia_w_zycie": "1920-04-20",
+  "data_ostatniej_zmiany": "2026-11-23T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2017 r. poz. 2278, z 2026 r. poz. 1099.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19200178Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1920/178/text/U/D19200178Lj.pdf",
+    "sha256": "08596ff0199bcd730b850ad93424c9f1fcdb5eaadd387e2ea38dbc94575e5a0f",
+    "strony": 12,
+    "jednostek": 124
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie minister właściwy do spraw wewnętrznych, stosownie do art. 4 ust. 1, art. 5 pkt 24 i art. 29 ustawy z dnia 4 września 1997 r. o działach administracji rządowej (Dz. U. z 2017 r. poz. 888, 1086, 1566 i 1909), która weszła w życie z dniem 1 kwietnia 1999 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2016 r. poz. 1948 i 2260 oraz z 2017 r. poz. 724, 768, 791 i 1089."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 12 kwietnia 1920 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2017 r. poz. 2278, z 2026 r. poz. 1099.",
+    "Zmiany w ust. 1 i 2 w art. 2 wejdą w życie z dn. 19.11.2026 r. (Dz. U. z 2026 r. poz. 1099).",
+    "Zmiana w art. 5 wejdzie w życie z dn. 19.11.2026 r. (Dz. U. z 2026 r. poz. 1099).",
+    "Dodane ust. 1a– 1d w art. 8a wejdą w życie z dn. 19.11.2026 r. (Dz. U. z 2026 r. poz. 1099)."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1961/320",
+  "adres": "Dz.U. 1961 nr 58 poz. 320",
+  "tytul": "Ustawa z dnia 1 grudnia 1961 r. o izbach morskich.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1961-12-01",
+  "data_wejscia_w_zycie": "1962-01-01",
+  "data_ostatniej_zmiany": "2024-03-15T11:10:10",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 159.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19610320Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1961/320/text/U/D19610320Lj.pdf",
+    "sha256": "094d63b9fda1042a456cc1ff1929496417722727393974d74efe488e3e000a25",
+    "strony": 20,
+    "jednostek": 276
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 159."
+  ]
+}

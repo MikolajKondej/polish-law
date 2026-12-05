@@ -1,0 +1,26 @@
+{
+  "schemat": 1,
+  "id": "DU/1981/101",
+  "adres": "Dz.U. 1981 nr 20 poz. 101",
+  "tytul": "Ustawa z dnia 31 lipca 1981 r. o wynagrodzeniu osób zajmujących kierownicze stanowiska państwowe.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1981-07-31",
+  "data_wejscia_w_zycie": "1981-09-01",
+  "data_ostatniej_zmiany": "2025-11-04T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1215, 1459, z 2023 r. poz. 181.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19810101Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1981/101/text/U/D19810101Lj.pdf",
+    "sha256": "1b230570d359800e12bee6782efe695f0277007f6f9507bfa221d6aea47c2277",
+    "strony": 6,
+    "jednostek": 50
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1215, 1459, z 2023 r. poz. 181."
+  ]
+}

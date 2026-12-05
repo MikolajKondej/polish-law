@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/1980/18",
+  "adres": "Dz.U. 1980 nr 7 poz. 18",
+  "tytul": "Ustawa z dnia 31 stycznia 1980 r. o godle, barwach i hymnie Rzeczypospolitej Polskiej oraz o pieczęciach państwowych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1980-01-31",
+  "data_wejscia_w_zycie": "1980-03-11",
+  "data_ostatniej_zmiany": "2026-11-07T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 299.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19800018Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1980/18/text/U/D19800018Lj.pdf",
+    "sha256": "088a9e0e1a06fc4b8d6bb471b5ff064390388d2feb103a071da4b90e975b6646",
+    "strony": 14,
+    "jednostek": 116
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie minister właściwy do spraw transportu zgodnie z art. 4 ust. 1, art. 5 pkt 22 i art. 27 ustawy z dnia 4 września 1997 r. o działach administracji rządowej (Dz. U. z 2024 r. poz. 1370 i 1907), która weszła w życie z dniem 1 kwietnia 1999 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Obecnie minister właściwy do spraw kultury i ochrony dziedzictwa narodowego zgodnie z art. 4 ust. 1, art. 5 pkt 9 i art. 14 ustawy, o której mowa w odnośniku 1."
+    },
+    {
+      "numer": 3,
+      "tekst": "Dekret z dnia 7 grudnia 1955 r. o godle i barwach Polskiej Rzeczypospolitej Ludowej oraz o pieczęciach państwowych utracił moc z dniem 24 września 2005 r. na podstawie art. 3 ustawy z dnia 28 lipca 2005 r. o zmianie ustawy o godle, barwach i hymnie Rzeczypospolitej Polskiej (Dz. U. poz. 1439), która weszła w życie z dniem 24 września 2005 r."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 11 marca 1980 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 299."
+  ]
+}

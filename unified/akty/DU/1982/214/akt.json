@@ -1,0 +1,49 @@
+{
+  "schemat": 1,
+  "id": "DU/1982/214",
+  "adres": "Dz.U. 1982 nr 31 poz. 214",
+  "tytul": "Ustawa z dnia 16 września 1982 r. o pracownikach urzędów państwowych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1982-09-16",
+  "data_wejscia_w_zycie": "1983-01-01",
+  "data_ostatniej_zmiany": "2026-06-15T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1459, z 2026 r. poz. 26, 160.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19820214Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1982/214/text/U/D19820214Lj.pdf",
+    "sha256": "65c707d5104969c84569b181a1e530e25e71f2ac4e89fdadfef63deabe3492bf",
+    "strony": 26,
+    "jednostek": 343
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie lekarza orzecznika Zakładu Ubezpieczeń Społecznych na podstawie art. 10 ust. 4 ustawy z dnia 28 czerwca 1996 r. o zmianie niektórych ustaw o zaopatrzeniu emerytalnym i o ubezpieczeniu społecznym (Dz. U. poz. 461), która weszła w życie z dniem 1 września 1997 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 622, 769, 820, 1083, 1160, 1216, 1409, 1413 i 1423 oraz z 2026 r. poz. 26."
+    },
+    {
+      "numer": 3,
+      "tekst": "Obecnie rentę z tytułu niezdolności do pracy na podstawie art. 10 ust. 3 ustawy, o której mowa w odnośniku 1."
+    },
+    {
+      "numer": 4,
+      "tekst": "Rejonowe organy rządowej administracji ogólnej działały na podstawie ustawy z dnia 22 marca 1990 r. o terenowych organach rządowej administracji ogólnej (Dz. U. z 1998 r. poz. 176), która utraciła moc z dniem 1 stycznia 1999 r. na podstawie art. 9 ustawy z dnia 24 lipca 1998 r. o wejściu w życie ustawy o samorządzie powiatowym, ustawy o samorządzie województwa oraz ustawy o administracji rządowej w województwie (Dz. U. poz. 631)."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1871 oraz z 2025 r. poz. 620, 1019, 1160, 1188 i 1189."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1459, z 2026 r. poz. 26, 160.",
+    "Nowe brzmienie ust. 5 w art. 10 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26).",
+    "Nowe brzmienie pkt 4 w ust. 1 w art. 13 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26)."
+  ]
+}

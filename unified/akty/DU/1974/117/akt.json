@@ -1,0 +1,64 @@
+{
+  "schemat": 1,
+  "id": "DU/1974/117",
+  "adres": "Dz.U. 1974 nr 21 poz. 117",
+  "tytul": "Ustawa z dnia 29 maja 1974 r. o zaopatrzeniu inwalidów wojennych i wojskowych oraz ich rodzin.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1974-05-29",
+  "data_wejscia_w_zycie": "1974-08-01",
+  "data_ostatniej_zmiany": "2026-04-17T12:30:10",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 195, z 2026 r. poz. 26.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19740117Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1974/117/text/U/D19740117Lj.pdf",
+    "sha256": "09145acba5b2cc954ee9eba2451cb2120140b19ea9254b6561d0e117db104d61",
+    "strony": 24,
+    "jednostek": 283
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie renta z tytułu niezdolności do pracy, na podstawie art. 10 pkt 3 ustawy z dnia 11 października 2002 r. o zmianie ustawy o zaopatrzeniu inwalidów wojennych i wojskowych oraz ich rodzin, ustawy o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego, ustawy o podatku dochodowym od osób fizycznych oraz ustawy o zasiłkach rodzinnych, pielęgnacyjnych i wychowawczych (Dz. U. poz. 1515), która weszła w życie z dniem 15 listopada 2002 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Obecnie całkowita niezdolność do pracy oraz niezdolność do samodzielnej egzystencji albo całkowita niezdolność do pracy albo częściowa niezdolność do pracy, na podstawie art. 10 pkt 2 lit. a–c ustawy, o której mowa w odnośniku 1."
+    },
+    {
+      "numer": 3,
+      "tekst": "Obecnie całkowita lub częściowa niezdolność do pracy, na podstawie art. 10 pkt 1 ustawy, o której mowa w odnośniku 1."
+    },
+    {
+      "numer": 4,
+      "tekst": "Obecnie całkowita niezdolność do pracy oraz niezdolność do samodzielnej egzystencji, na podstawie art. 10 pkt 2 lit. a ustawy, o której mowa w odnośniku 1."
+    },
+    {
+      "numer": 5,
+      "tekst": "Obecnie całkowita niezdolność do pracy, na podstawie art. 10 pkt 2 lit. b ustawy, o której mowa w odnośniku 1."
+    },
+    {
+      "numer": 6,
+      "tekst": "Obecnie częściowa niezdolność do pracy, na podstawie art. 10 pkt 2 lit. c ustawy, o której mowa w odnośniku 1."
+    },
+    {
+      "numer": 7,
+      "tekst": "Obecnie osoba niezdolna do pracy, na podstawie art. 10 pkt 2 lit. d ustawy, o której mowa w odnośniku 1."
+    },
+    {
+      "numer": 8,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 834, 1089, 1222, 1248, 1585, 1871 i 1907 oraz z 2025 r. poz. 39."
+    },
+    {
+      "numer": 9,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 622, 769, 820, 1083, 1160, 1216, 1409, 1413 i 1423 oraz z 2026 r. poz. 26."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 195, z 2026 r. poz. 26.",
+    "Nowe brzmienie ust. 2 w art. 57 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26)."
+  ]
+}

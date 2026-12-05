@@ -1,0 +1,41 @@
+{
+  "schemat": 1,
+  "wygenerowano": "2026-12-05T19:55:34+00:00",
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "akty": [
+    {
+      "id": "DU/1983/163",
+      "adres": "Dz.U. 1983 nr 35 poz. 163",
+      "tytul": "Ustawa z dnia 24 czerwca 1983 r. o społecznej inspekcji pracy.",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 1983,
+      "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2015 r. poz. 567, z 2018 r. poz. 830.",
+      "jednostek": 106,
+      "sha256": "7725189e45aced770fde55ee3709245ab85469d968e74aebe2bd5aa83c123359",
+      "katalog": "akty/DU/1983/163",
+      "md": "akty/DU/1983/163/akt.md",
+      "json": "akty/DU/1983/163/akt.json",
+      "jednostki": "akty/DU/1983/163/jednostki.jsonl",
+      "wersji": 1
+    },
+    {
+      "id": "DU/1983/173",
+      "adres": "Dz.U. 1983 nr 38 poz. 173",
+      "tytul": "Ustawa z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach.",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 1983,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1519.",
+      "jednostek": 715,
+      "sha256": "a5e2006508feb565e530e8ded12b90319ad614e0854950cd6815d951ac6cb2f3",
+      "katalog": "akty/DU/1983/173",
+      "md": "akty/DU/1983/173/akt.md",
+      "json": "akty/DU/1983/173/akt.json",
+      "jednostki": "akty/DU/1983/173/jednostki.jsonl",
+      "wersji": 1
+    }
+  ]
+}

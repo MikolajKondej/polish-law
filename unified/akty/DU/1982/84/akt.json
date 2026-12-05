@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/1982/84",
+  "adres": "Dz.U. 1982 nr 11 poz. 84",
+  "tytul": "Ustawa z dnia 26 marca 1982 r. o Trybunale Stanu.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1982-03-26",
+  "data_wejscia_w_zycie": "1982-04-06",
+  "data_ostatniej_zmiany": "2025-08-12T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 762, z 2024 r. poz. 95.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19820084Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1982/84/text/U/D19820084Lj.pdf",
+    "sha256": "d126a7742b8a47914dbc5d8e4899a9d583ad04dbf93200453e181bc93aaff766",
+    "strony": 17,
+    "jednostek": 210
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zdanie drugie utraciło moc z dniem 26 stycznia 2024 r., w zakresie, w jakim umożliwia zawieszenie w czynnościach Prezesa Narodowego Banku Polskiego wskutek podjęcia przez Sejm, bezwzględną większością głosów w obecności co najmniej połowy ustawowej liczby posłów, uchwały o pociągnięciu Prezesa Narodowego Banku Polskiego do odpowiedzialności przed Trybunałem Stanu, na podstawie wyroku Trybunału Konstytucyjnego z dnia 11 stycznia 2024 r. sygn. akt K 23/23 (Dz. U. poz. 95)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Utracił moc z dniem 26 stycznia 2024 r., w części, w jakiej odsyła do art. 1 ust. 1 pkt 3 ustawy z dnia 26 marca 1982 r. o Trybunale Stanu (Dz. U. z 2022 r. poz. 762), na podstawie wyroku Trybunału Konstytucyjnego z dnia 11 stycznia 2024 r. sygn. akt K 23/23 (Dz. U. poz. 95)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Utracił moc z dniem 26 stycznia 2024 r., wskutek pominięcia odesłania do art. 1 ust. 1 pkt 3 ustawy z dnia 26 marca 1982 r. o Trybunale Stanu (Dz. U. z 2022 r. poz. 762), na podstawie wyroku Trybunału Konstytucyjnego z dnia 11 stycznia 2024 r. sygn. akt K 23/23 (Dz. U. poz. 95)."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 6 kwietnia 1982 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 762, z 2024 r. poz. 95."
+  ]
+}

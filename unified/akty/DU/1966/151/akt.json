@@ -1,0 +1,83 @@
+{
+  "schemat": 1,
+  "id": "DU/1966/151",
+  "adres": "Dz.U. 1966 nr 24 poz. 151",
+  "tytul": "Ustawa z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1966-06-17",
+  "data_wejscia_w_zycie": "1967-01-01",
+  "data_ostatniej_zmiany": "2026-11-09T10:17:04",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1311.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19660151Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1966/151/text/U/D19660151Lj.pdf",
+    "sha256": "5d091fd1159164288aaa787075c92426d7a66eab3870f770e7830da2b8d22631",
+    "strony": 215,
+    "jednostek": 2716
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia następujących dyrektyw Wspólnot Europejskich: 1) dyrektywy 2001/44/WE z dnia 15 czerwca 2001 r. zmieniającej dyrektywę 76/308/EWG w sprawie wzajemnej pomocy przy windykacji roszczeń wynikających z czynności stanowiących część systemu finansowania Europejskiego Funduszu Orientacji i Gwarancji Rolnej oraz opłat rolnych i ceł oraz w odniesieniu do podatku od wartości dodanej i podatków akcyzowych (Dz. Urz. WE L 175 z 28.06.2001); 2) dyrektywy 2002/94/WE z dnia 9 grudnia 2002 r. ustalającej szczegółowe zasady wykonania niektórych przepisów dyrektywy 76/308/EWG w sprawie wzajemnej pomocy przy windykacji roszczeń dotyczących niektórych opłat, ceł, podatków i innych środków (Dz. Urz. WE L 337 z 13.12.2002). Dane dotyczące ogłoszenia aktów prawa Unii Europejskiej, zamieszczone w niniejszej ustawie – z dniem uzyskania przez Rzeczpospolitą Polską członkostwa w Unii Europejskiej – dotyczą ogłoszenia tych aktów w Dzienniku Urzędowym Unii Europejskiej – wydanie specjalne."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 287 z 29.10.2013, str. 90, Dz. Urz. UE L 267 z 30.09.2016, str. 2, Dz. Urz. UE L 354 z 23.12.2016, str. 32, Dz. Urz. UE L 42 z 18.02.2017, str. 43, Dz. Urz. UE L 83 z 25.03.2019, str. 38 oraz Dz. Urz. UE L 111 z 25.04.2019, str. 54."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1844 i 1846 oraz z 2026 r. poz. 426, 635, 680 i 912."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1080, 1812 i 1863 oraz z 2026 r. poz. 176, 426, 605, 607, 635, 912 i 982."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 290 z 20.10.2012, str. 1, Dz. Urz. UE L 284 z 26.10.2013, str. 1, Dz. Urz. UE L 348 z 29.12.2017, str. 32, Dz. Urz. UE L 311 z 07.12.2018, str. 10, Dz. Urz. UE L 313 z 04.12.2019, str. 14 oraz Dz. Urz. UE L 88 z 16.03.2022, str. 15."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 894, 896, 1203, 1541 i 1811 oraz z 2026 r. poz. 507 i 846."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 69 z 15.03.2016, str. 1, Dz. Urz. UE L 87 z 02.04.2016, str. 35, Dz. Urz. UE L 101 z 16.04.2016, str. 33, Dz. Urz. UE L 111 z 27.04.2016, str. 1, Dz. Urz. UE L 121 z 11.05.2016, str. 1, Dz. Urz. UE L 222 z 17.08.2016, str. 4, Dz. Urz. UE L 101 z 13.04.2017, str. 164 i 205, Dz. Urz. UE L 146 z 09.06.2017, str. 10 i 13, Dz. Urz. UE L 281 z 31.10.2017, str. 34, Dz. Urz. UE L 67 z 09.03.2018, str. 24, Dz. Urz. UE L 192 z 30.07.2018, str. 1 i 62, Dz. Urz. UE L 204 z 13.08.2018, str. 11, Dz. Urz. UE L 60 z 28.02.2019, str. 1, Dz. Urz. UE L 96 z 05.04.2019, str. 55, Dz. Urz. UE L 98 z 09.04.2019, str. 13, Dz. Urz. UE L 108 z 23.04.2019, str. 1, Dz. Urz. UE L 129 z 17.05.2019, str. 90, Dz. Urz. UE L 138 z 24.05.2019, str. 76 oraz Dz. Urz. UE L 181 z 05.07.2019, str. 2."
+    },
+    {
+      "numer": 8,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1746 i 1794 oraz z 2026 r. poz. 451, 507, 734 i 1123."
+    },
+    {
+      "numer": 9,
+      "tekst": "Obecnie przepisy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych, na podstawie art. 192 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425)."
+    },
+    {
+      "numer": 10,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1423, 1820 i 1863 oraz z 2026 r. poz. 415, 483, 846 i 1098."
+    },
+    {
+      "numer": 11,
+      "tekst": "Uchylony przez art. 15 pkt 1 ustawy z dnia 17 września 2021 r. o zmianie ustawy o pomocy państwa w wychowywaniu dzieci oraz niektórych innych ustaw (Dz. U. poz. 1981 oraz z 2022 r. poz. 2140), która weszła w życie z dniem 1 stycznia 2022 r."
+    },
+    {
+      "numer": 12,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1863, z 2025 r. poz. 146, 820, 923, 1014, 1069, 1216 i 1556 oraz z 2026 r. poz. 176, 340, 484, 644, 846, 1074 i 1098."
+    },
+    {
+      "numer": 13,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 28 z 04.02.2016, str. 18."
+    },
+    {
+      "numer": 14,
+      "tekst": "Uznany za niezgodny z Konstytucją z dniem 20 października 2017 r. w zakresie, w jakim odnosi się do egzekucji z nieruchomości lub lokalu (pomieszczenia) służących zaspokajaniu potrzeb mieszkaniowych zobowiązanego, przez to że nie zawiera regulacji gwarantujących minimalną ochronę przed bezdomnością osobom, które nie są w stanie we własnym zakresie zaspokoić swoich potrzeb mieszkaniowych, na podstawie wyroku Trybunału Konstytucyjnego z dnia 18 października 2017 r. sygn. akt K 27/15 (Dz. U. poz. 1954)."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1311."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/1978/130",
+  "adres": "Dz.U. 1978 nr 31 poz. 130",
+  "tytul": "Ustawa z dnia 21 grudnia 1978 r. o odznakach i mundurach.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1978-12-21",
+  "data_wejscia_w_zycie": "1979-03-30",
+  "data_ostatniej_zmiany": "2026-09-22T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 76.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19780130Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1978/130/text/U/D19780130Lj.pdf",
+    "sha256": "72889d96d1e87011b0302f3cf8eb99879f0210cf14fc55cf15ef59d87cea506b",
+    "strony": 7,
+    "jednostek": 82
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 30 grudnia 1978 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 76."
+  ]
+}

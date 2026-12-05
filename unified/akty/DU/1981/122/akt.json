@@ -1,0 +1,26 @@
+{
+  "schemat": 1,
+  "id": "DU/1981/122",
+  "adres": "Dz.U. 1981 nr 24 poz. 122",
+  "tytul": "Ustawa z dnia 25 września 1981 r. o przedsiębiorstwach państwowych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1981-09-25",
+  "data_wejscia_w_zycie": "1981-10-01",
+  "data_ostatniej_zmiany": "2024-03-15T11:18:50",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 437.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19810122Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1981/122/text/U/D19810122Lj.pdf",
+    "sha256": "bafb57996bf9950a7565665d49fafb50ff38f889912e606efdcab88ce101871a",
+    "strony": 20,
+    "jednostek": 325
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 437."
+  ]
+}

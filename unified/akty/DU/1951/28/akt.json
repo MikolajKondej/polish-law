@@ -1,0 +1,29 @@
+{
+  "schemat": 1,
+  "id": "DU/1951/28",
+  "adres": "Dz.U. 1951 nr 4 poz. 28",
+  "tytul": "Ustawa z dnia 18 stycznia 1951 r. o dniach wolnych od pracy.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1951-01-18",
+  "data_wejscia_w_zycie": "1951-01-19",
+  "data_ostatniej_zmiany": "2025-03-19T11:24:10",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19510028Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1951/28/text/U/D19510028Lj.pdf",
+    "sha256": "53fa02cf10dff4c9a38c477cff0e94db2f15952e88fdf615aca2dfbdc629f6e4",
+    "strony": 2,
+    "jednostek": 23
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 19 stycznia 1951 r."
+    }
+  ],
+  "noty_na_marginesie": []
+}

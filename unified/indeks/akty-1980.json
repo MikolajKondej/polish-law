@@ -1,0 +1,24 @@
+{
+  "schemat": 1,
+  "wygenerowano": "2026-12-05T19:55:34+00:00",
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "akty": [
+    {
+      "id": "DU/1980/18",
+      "adres": "Dz.U. 1980 nr 7 poz. 18",
+      "tytul": "Ustawa z dnia 31 stycznia 1980 r. o godle, barwach i hymnie Rzeczypospolitej Polskiej oraz o pieczęciach państwowych",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 1980,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 299.",
+      "jednostek": 116,
+      "sha256": "088a9e0e1a06fc4b8d6bb471b5ff064390388d2feb103a071da4b90e975b6646",
+      "katalog": "akty/DU/1980/18",
+      "md": "akty/DU/1980/18/akt.md",
+      "json": "akty/DU/1980/18/akt.json",
+      "jednostki": "akty/DU/1980/18/jednostki.jsonl",
+      "wersji": 1
+    }
+  ]
+}

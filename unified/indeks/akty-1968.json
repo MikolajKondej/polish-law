@@ -1,0 +1,24 @@
+{
+  "schemat": 1,
+  "wygenerowano": "2026-12-05T19:55:34+00:00",
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "akty": [
+    {
+      "id": "DU/1968/65",
+      "adres": "Dz.U. 1968 nr 12 poz. 65",
+      "tytul": "Ustawa z dnia 9 kwietnia 1968 r. o dokonywaniu w księgach wieczystych wpisów na rzecz Skarbu Państwa w oparciu o międzynarodowe umowy o uregulowaniu roszczeń finansowych.",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 1968,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1562.",
+      "jednostek": 16,
+      "sha256": "5c80b9b7f8d2ba7ee22780e5c2aa344844a99cde5ec5f41968b737f026ea0be2",
+      "katalog": "akty/DU/1968/65",
+      "md": "akty/DU/1968/65/akt.md",
+      "json": "akty/DU/1968/65/akt.json",
+      "jednostki": "akty/DU/1968/65/jednostki.jsonl",
+      "wersji": 1
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schemat": 1,
+  "id": "DU/1981/58",
+  "adres": "Dz.U. 1981 nr 12 poz. 58",
+  "tytul": "Ustawa z dnia 6 maja 1981 r. o pracowniczych ogrodach działkowych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1981-05-06",
+  "data_wejscia_w_zycie": "1981-05-12",
+  "data_ostatniej_zmiany": "2024-03-15T11:18:54",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19810058Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1981/58/text/U/D19810058Lj.pdf",
+    "sha256": "5a99d8876176163615b5a185d6473e4d83383d9324acaa9f9ea1f09835f908dd",
+    "strony": 2,
+    "jednostek": 7
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": []
+}

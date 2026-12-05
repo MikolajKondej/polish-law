@@ -1,0 +1,26 @@
+{
+  "schemat": 1,
+  "id": "DU/1977/163",
+  "adres": "Dz.U. 1977 nr 37 poz. 163",
+  "tytul": "Ustawa z dnia 17 grudnia 1977 r. o polskiej strefie rybołówstwa morskiego.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1977-12-17",
+  "data_wejscia_w_zycie": "1978-01-01",
+  "data_ostatniej_zmiany": "2024-03-15T11:12:16",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2018 r. poz. 2357.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19770163Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1977/163/text/U/D19770163Lj.pdf",
+    "sha256": "0706bddbf578fce124ebfee5882372ab83d3dacc3ac1c80751f27a6d36faea46",
+    "strony": 1,
+    "jednostek": 10
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2018 r. poz. 2357."
+  ]
+}

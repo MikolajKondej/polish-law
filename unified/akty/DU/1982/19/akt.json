@@ -1,0 +1,59 @@
+{
+  "schemat": 1,
+  "id": "DU/1982/19",
+  "adres": "Dz.U. 1982 nr 3 poz. 19",
+  "tytul": "Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1982-01-26",
+  "data_wejscia_w_zycie": "1982-02-01",
+  "data_ostatniej_zmiany": "2026-11-26T15:50:50",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 515, 1527.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19820019Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1982/19/text/U/D19820019Lj.pdf",
+    "sha256": "e44fd36c7d392e2241b5a6c320385d18aba1875dcc256a13b7243f5160a82549",
+    "strony": 158,
+    "jednostek": 1868
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa wdraża w zakresie swojej regulacji dyrektywę Parlamentu Europejskiego i Rady (UE) 2019/1158 z dnia 20 czerwca 2019 r. w sprawie równowagi między życiem zawodowym a prywatnym rodziców i opiekunów oraz uchylającą dyrektywę Rady 2010/18/UE (Dz. Urz. UE L 188 z 12.07.2019, str. 79)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1871 i 1897, z 2025 r. poz. 619, 620, 621, 622, 1162, 1794, 1837 i 1864 oraz z 2026 r. poz. 187 i 203."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 858, 1572 i 1933 oraz z 2025 r. poz. 1019, 1160 i 1837."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2017 r. poz. 949 i 2203, z 2018 r. poz. 2245, z 2019 r. poz. 1287, z 2022 r. poz. 1116 oraz z 2024 r. poz. 1933."
+    },
+    {
+      "numer": 5,
+      "tekst": "Uchylony przez art. 6 pkt 18 lit. e ustawy z dnia 22 listopada 2018 r. o zmianie ustawy – Prawo oświatowe, ustawy o systemie oświaty oraz niektórych innych ustaw (Dz. U. poz. 2245), która weszła w życie z dniem 1 września 2019 r."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 1 lutego 1982 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 515, 1527.",
+    "Dodany ust. 5a w art. 9fa wejdzie w życie 19.05.2028 r. (Dz. U. z 2026 r. poz. 187).",
+    "Dodane ust. 8c i 8d w art. 10 wejdą w życie 19.05.2028 r. (Dz. U. z 2026 r. poz. 187).",
+    "Dodane pkt 6-8 w ust. 1 w art. 26 wejdą w życie 19.05.2028 r. (Dz. U. z 2026 r. poz. 187).",
+    "Dodany art. 28c wejdzie w życie 19.05.2028 r. (Dz. U. z 2026 r. poz. 187).",
+    "Dodany art. 39a wejdzie w życie 19.05.2028 r. (Dz. U. z 2026 r. poz. 187).",
+    "Dodane zd. drugie w ust. 1 w art. 42d wejdzie w życie 19.05.2028 r. (Dz. U. z 2026 r. poz. 187).",
+    "Nowe brzmienie ust. 7 w art. 70a wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1527).",
+    "Nowe brzmienie ust. 8a w art. 70a wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1527)."
+  ]
+}

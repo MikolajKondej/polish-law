@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/1982/145",
+  "adres": "Dz.U. 1982 nr 19 poz. 145",
+  "tytul": "Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1982-07-06",
+  "data_wejscia_w_zycie": "1982-09-30",
+  "data_ostatniej_zmiany": "2026-11-25T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 499, z 2025 r. poz. 1172, z 2026 r. poz. 370, 731, 846.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19820145Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1982/145/text/U/D19820145Lj.pdf",
+    "sha256": "70495cc2aca966a096c25004112586841614492e1197be978842b391fe19ebd4",
+    "strony": 71,
+    "jednostek": 847
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 2,
+      "tekst": "Z dniem 31 grudnia 2006 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 8 listopada 2006 r. sygn. akt K 30/06 (Dz. U. poz. 1522)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Z dniem 15 maja 2007 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 11 maja 2007 r. sygn. akt K 2/07 (Dz. U. poz. 571)."
+    },
+    {
+      "numer": 4,
+      "tekst": "Z dniem 4 marca 2004 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 18 lutego 2004 r. sygn. akt P 21/02 (Dz. U. poz. 303)."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 499, z 2025 r. poz. 1172, z 2026 r. poz. 370, 731, 846."
+  ]
+}

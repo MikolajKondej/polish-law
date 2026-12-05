@@ -1,0 +1,44 @@
+{
+  "schemat": 1,
+  "id": "DU/1950/336",
+  "adres": "Dz.U. 1950 nr 36 poz. 336",
+  "tytul": "Ustawa z dnia 20 lipca 1950 r. o zawodzie felczera.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1950-07-20",
+  "data_wejscia_w_zycie": "1950-08-26",
+  "data_ostatniej_zmiany": "2026-04-17T13:53:21",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1529, z 2026 r. poz. 26.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19500336Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1950/336/text/U/D19500336Lj.pdf",
+    "sha256": "d0613b67aa1a8d299af0dc60c87e2da68abe0a8f25514aa179969849c354b45c",
+    "strony": 7,
+    "jednostek": 83
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 117 z 03.05.2019, str. 9, Dz. Urz. UE L 334 z 27.12.2019, str. 165, Dz. Urz. UE L 130 z 24.04.2020, str. 18 i Dz. Urz. UE L 241 z 08.07.2021, str. 7."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 117 z 03.05.2019, str. 11, Dz. Urz. UE L 334 z 27.12.2019, str. 167 i Dz. Urz. UE L 233 z 01.07.2021, str. 9."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 1559 i 2232 oraz z 2022 r. poz. 583, 655, 830, 974 i 1352."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 26 sierpnia 1950 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1529, z 2026 r. poz. 26.",
+    "Nowe brzmienie ust. 3 w art. 1c wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26)."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/1983/173",
+  "adres": "Dz.U. 1983 nr 38 poz. 173",
+  "tytul": "Ustawa z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1983-07-14",
+  "data_wejscia_w_zycie": "1984-01-01",
+  "data_ostatniej_zmiany": "2026-11-26T15:10:58",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1519.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19830173Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1983/173/text/U/D19830173Lj.pdf",
+    "sha256": "a5e2006508feb565e530e8ded12b90319ad614e0854950cd6815d951ac6cb2f3",
+    "strony": 53,
+    "jednostek": 715
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 2,
+      "tekst": "Uchylony przez art. 26 pkt 1 lit. a ustawy z dnia 25 lutego 2016 r. o ponownym wykorzystywaniu informacji sektora publicznego (Dz. U. z 2019 r. poz. 1446), która weszła w życie z dniem 16 czerwca 2016 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Uchylony przez art. 8 pkt 17 ustawy z dnia 28 lipca 2023 r. o zmianie ustawy – Karta Nauczyciela oraz niektórych innych ustaw (Dz. U. poz. 1672 oraz z 2024 r. poz. 123), która weszła w życie z dniem 6 września 2023 r."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2026 r. poz. 825, 846, 875, 1098, 1154 i 1206."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1519."
+  ]
+}

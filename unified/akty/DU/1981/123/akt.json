@@ -1,0 +1,29 @@
+{
+  "schemat": 1,
+  "id": "DU/1981/123",
+  "adres": "Dz.U. 1981 nr 24 poz. 123",
+  "tytul": "Ustawa z dnia 25 września 1981 r. o samorządzie załogi przedsiębiorstwa państwowego.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1981-09-25",
+  "data_wejscia_w_zycie": "1981-10-01",
+  "data_ostatniej_zmiany": "2024-03-15T11:18:50",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19810123Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1981/123/text/U/D19810123Lj.pdf",
+    "sha256": "8904743bda7f565313c0853cb6f53a564b0cf202d110c5ab0616850690557500",
+    "strony": 13,
+    "jednostek": 183
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Obecnie Rzeczpospolita Polska, na podstawie art. 1 pkt 8 ustawy z dnia 29 grudnia 1989 r. o zmianie Konstytucji Polskiej Rzeczypospolitej Ludowej (Dz. U. Nr 75, poz. 444), która weszła w życie z dniem 31 grudnia 1989 r."
+    }
+  ],
+  "noty_na_marginesie": []
+}

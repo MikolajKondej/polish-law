@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/1963/169",
+  "adres": "Dz.U. 1963 nr 28 poz. 169",
+  "tytul": "Ustawa z dnia 29 czerwca 1963 r. o zagospodarowaniu wspólnot gruntowych.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "1963-06-29",
+  "data_wejscia_w_zycie": "1963-07-05",
+  "data_ostatniej_zmiany": "2025-10-30T10:06:50",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1454.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D19630169Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1963/169/text/U/D19630169Lj.pdf",
+    "sha256": "defa7e7d4498ed881d0cdb5bf7021c4abe768e54179b10df9371bea9ddff1059",
+    "strony": 14,
+    "jednostek": 188
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa utraciła moc na podstawie art. 25 pkt 1 ustawy z dnia 24 stycznia 1968 r. o scalaniu i wymianie gruntów (Dz. U. poz. 13), która weszła w życie z dniem 27 stycznia 1968 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 5 lipca 1963 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1454."
+  ]
+}
