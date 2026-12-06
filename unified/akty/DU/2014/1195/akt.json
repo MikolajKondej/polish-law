@@ -1,0 +1,33 @@
+{
+  "schemat": 1,
+  "id": "DU/2014/1195",
+  "adres": "Dz.U. 2014 poz. 1195",
+  "tytul": "Ustawa z dnia 11 lipca 2014 r. o petycjach",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2014-07-11",
+  "data_wejscia_w_zycie": "2015-09-06",
+  "data_ostatniej_zmiany": "2024-03-14T20:25:16",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20141195Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2014/1195/text/U/D20141195Lj.pdf",
+    "sha256": "ad21050c7531915b1e2c3b0a17f9d199578a8af759d50574da62b6cd7409c9d1",
+    "strony": 4,
+    "jednostek": 54
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "W brzmieniu ustalonym przez art. 6 ustawy z dnia 11 stycznia 2018 r. o zmianie niektórych ustaw w celu zwiększenia udziału obywateli w procesie wybierania, funkcjonowania i kontrolowania niektórych organów publicznych (Dz. U. poz. 130), która weszła w życie z dniem 31 stycznia 2018 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 5 września 2014 r."
+    }
+  ],
+  "noty_na_marginesie": []
+}

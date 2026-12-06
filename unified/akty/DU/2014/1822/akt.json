@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2014/1822",
+  "adres": "Dz.U. 2014 poz. 1822",
+  "tytul": "Ustawa z dnia 28 listopada 2014 r. o komisjach lekarskich podległych ministrowi właściwemu do spraw wewnętrznych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2014-11-28",
+  "data_wejscia_w_zycie": "2015-01-01",
+  "data_ostatniej_zmiany": "2025-05-28T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 310.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20141822Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2014/1822/text/U/D20141822Lj.pdf",
+    "sha256": "386d6eb19b265d42e6217d7d0a12c0f1ed8907335afa287279037823c92283a1",
+    "strony": 30,
+    "jednostek": 343
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Artykuł 58 zawiera zmiany do ustawy z dnia 11 kwietnia 2003 r. o świadczeniach odszkodowawczych przysługujących w razie wypadków i chorób pozostających w związku ze służbą wojskową."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 61 zawiera zmiany do ustawy z dnia 9 czerwca 2006 r. o służbie funkcjonariuszy Służby Kontrwywiadu Wojskowego oraz Służby Wywiadu Wojskowego."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 63 zawiera zmiany do ustawy z dnia 9 kwietnia 2010 r. o Służbie Więziennej."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 18 grudnia 2014 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 310."
+  ]
+}

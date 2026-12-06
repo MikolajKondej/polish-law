@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2022/501",
+  "adres": "Dz.U. 2022 poz. 501",
+  "tytul": "Ustawa z dnia 24 lutego 2022 r. o wsparciu gospodarstw domowych w ponoszeniu kosztów związanych ze zmianą standardu nadawania naziemnej telewizji cyfrowej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2022-02-24",
+  "data_wejscia_w_zycie": "2022-03-03",
+  "data_ostatniej_zmiany": "2024-03-14T12:13:06",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1399.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20220501Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2022/501/text/U/D20220501Lj.pdf",
+    "sha256": "0e288e860de25afa410ffc1b9c31643ff245f596e262c96242d1bf80ad376fc6",
+    "strony": 15,
+    "jednostek": 168
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 127 z 23.05.2018, str. 2 oraz w Dz. Urz. UE L 74 z 04.03.2021, str. 35."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zamieszczony w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 czerwca 2022 r. w sprawie ogłoszenia jednolitego tekstu ustawy o wsparciu gospodarstw domowych w ponoszeniu kosztów związanych ze zmianą standardu nadawania naziemnej telewizji cyfrowej (Dz. U. poz. 1399)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 2 marca 2022 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1399."
+  ]
+}

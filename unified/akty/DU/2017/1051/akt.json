@@ -1,0 +1,69 @@
+{
+  "schemat": 1,
+  "id": "DU/2017/1051",
+  "adres": "Dz.U. 2017 poz. 1051",
+  "tytul": "Ustawa z dnia 21 kwietnia 2017 r. o zwalczaniu dopingu w sporcie",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2017-04-21",
+  "data_wejscia_w_zycie": "2017-07-01",
+  "data_ostatniej_zmiany": "2024-03-14T20:37:56",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20171051Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2017/1051/text/U/D20171051Lj.pdf",
+    "sha256": "68bf2fd64aeb13a0c7ea235b2858d57d58a3023411d9e838d876599163acf1f7",
+    "strony": 22,
+    "jednostek": 626
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionej konwencji zostały ogłoszone w Dz. U. z 2013 r. poz. 1243, z 2014 r. poz. 343, z 2016 r. poz. 79 i 332, z 2017 r. poz. 263, z 2018 r. poz. 40, z 2019 r. poz. 354, z 2020 r. poz. 307, z 2021 r. poz. 245 oraz z 2022 r. poz. 732."
+    },
+    {
+      "numer": 2,
+      "tekst": "W brzmieniu ustalonym przez art. 1 pkt 1 ustawy z dnia 2 grudnia 2021 r. o zmianie ustawy o zwalczaniu dopingu w sporcie (Dz. U. poz. 2438), która weszła w życie z dniem 1 stycznia 2022 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 1236, 1535, 1773, 1927, 1981, 2054 i 2270 oraz z 2022 r. poz. 583 i 655."
+    },
+    {
+      "numer": 5,
+      "tekst": "W brzmieniu ustalonym przez art. 1 pkt 2 ustawy, o której mowa w odnośniku 2."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ze zmianą wprowadzoną przez art. 1 pkt 3 ustawy, o której mowa w odnośniku 2."
+    },
+    {
+      "numer": 7,
+      "tekst": "Wprowadzenie do wyliczenia ze zmianą wprowadzoną przez art. 1 pkt 3 ustawy, o której mowa w odnośniku 2."
+    },
+    {
+      "numer": 8,
+      "tekst": "W brzmieniu ustalonym przez art. 1 pkt 4 ustawy, o której mowa w odnośniku 2."
+    },
+    {
+      "numer": 9,
+      "tekst": "Dodany przez art. 1 pkt 5 ustawy, o której mowa w odnośniku 2."
+    },
+    {
+      "numer": 10,
+      "tekst": "W brzmieniu ustalonym przez art. 1 pkt 6 ustawy, o której mowa w odnośniku 2."
+    },
+    {
+      "numer": 11,
+      "tekst": "Ustawa została ogłoszona w dniu 31 maja 2017 r."
+    }
+  ],
+  "noty_na_marginesie": []
+}

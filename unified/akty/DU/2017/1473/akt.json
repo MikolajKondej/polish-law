@@ -1,0 +1,32 @@
+{
+  "schemat": 1,
+  "id": "DU/2017/1473",
+  "adres": "Dz.U. 2017 poz. 1473",
+  "tytul": "Ustawa z dnia 8 czerwca 2017 r. o sposobie ustalania najniższego wynagrodzenia zasadniczego niektórych pracowników zatrudnionych w podmiotach leczniczych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2017-06-08",
+  "data_wejscia_w_zycie": "2017-08-16",
+  "data_ostatniej_zmiany": "2024-03-14T20:31:37",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2139.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20171473Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2017/1473/text/U/D20171473Lj.pdf",
+    "sha256": "076536068648cd3217267e28d1cf702c4042c971d60ddfee6a4d44196c7e49a0",
+    "strony": 7,
+    "jednostek": 52
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 1 sierpnia 2017 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2139.",
+    "1)."
+  ]
+}

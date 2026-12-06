@@ -1,0 +1,55 @@
+{
+  "schemat": 1,
+  "id": "DU/2013/1304",
+  "adres": "Dz.U. 2013 poz. 1304",
+  "tytul": "Ustawa z dnia 27 września 2013 r. o pomocy państwa w nabyciu pierwszego mieszkania przez młodych ludzi",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2013-09-27",
+  "data_wejscia_w_zycie": "2013-11-23",
+  "data_ostatniej_zmiany": "2024-04-25T09:59:55",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2628.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20131304Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2013/1304/text/U/D20131304Lj.pdf",
+    "sha256": "e3004ceea03e7bf7353b3db23fdc67ae385b029d634e3971e0919099888276b0",
+    "strony": 30,
+    "jednostek": 299
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 974, 1137, 1301, 1488, 1561 i 2180."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 2447 oraz z 2022 r. poz. 830, 872, 1358, 1488, 1692 i 1933."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 655, 1079, 1116, 1383, 1700, 1730 i 2089."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 1598, 2076, 2105, 2262 i 2328 oraz z 2022 r. poz. 835, 974, 1265, 1301, 1933 i 2180."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2007 r. poz. 138 i 1382, z 2010 r. poz. 338, 1228 i 1726, z 2011 r. poz. 1016, z 2012 r. poz. 951 i 1529 oraz z 2013 r. poz. 1608."
+    },
+    {
+      "numer": 6,
+      "tekst": "Artykuł 27 zawiera zmiany do ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych."
+    },
+    {
+      "numer": 7,
+      "tekst": "Ustawa została ogłoszona w dniu 8 listopada 2013 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2628."
+  ]
+}

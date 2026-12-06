@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2021/2333",
+  "adres": "Dz.U. 2021 poz. 2333",
+  "tytul": "Ustawa z dnia 2 grudnia 2021 r. o szczególnych zasadach wynagradzania osób realizujących zadania z zakresu cyberbezpieczeństwa",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2021-12-02",
+  "data_wejscia_w_zycie": "2022-01-01",
+  "data_ostatniej_zmiany": "2026-10-28T09:38:24",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1363.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20212333Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2021/2333/text/U/D20212333Lj.pdf",
+    "sha256": "8e2d359cb826ece4050d1e29503065673ba915ba8def08ea972d955f0a365252",
+    "strony": 12,
+    "jednostek": 149
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1423, 1820 i 1863 oraz z 2026 r. poz. 415, 483, 846 i 1098."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 18 zawiera zmiany do ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 21 zawiera zmiany do ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 17 grudnia 2021 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1363."
+  ]
+}

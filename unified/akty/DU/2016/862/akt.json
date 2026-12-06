@@ -1,0 +1,44 @@
+{
+  "schemat": 1,
+  "id": "DU/2016/862",
+  "adres": "Dz.U. 2016 poz. 862",
+  "tytul": "Ustawa z dnia 13 maja 2016 r. o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i ochronie małoletnich",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2016-05-13",
+  "data_wejscia_w_zycie": "2017-10-01",
+  "data_ostatniej_zmiany": "2026-04-08T12:13:46",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 110, 187, 421.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20160862Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2016/862/text/U/D20160862Lj.pdf",
+    "sha256": "60f8352f1f52b6b668d670f96277d6c594febe08ae9f283c3e22ce321446d0a5",
+    "strony": 42,
+    "jednostek": 467
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1907 oraz z 2025 r. poz. 526, 820, 1172, 1178 i 1609."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1974 r. poz. 157, z 1979 r. poz. 97, z 1982 r. poz. 125, 271 i 273, z 1983 r. poz. 35 i 203, z 1985 r. poz. 15 i 100, z 1987 r. poz. 83, z 1988 r. poz. 135, z 1989 r. poz. 154 i 180, z 1990 r. poz. 84 i 422, z 1992 r. poz. 101, z 1993 r. poz. 78, z 1994 r. poz. 615, z 1995 r. poz. 475, z 1996 r. poz. 646 oraz z 1997 r. poz. 31 i 152."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. U. z 1949 r. poz. 334 i 437, z 1950 r. poz. 46, z 1951 r. poz. 399, z 1955 r. poz. 83, z 1956 r. poz. 61, z 1958 r. poz. 152, z 1959 r. poz. 226 oraz z 1960 r. poz. 299."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1999 r. poz. 931, z 2000 r. poz. 580, 717, 852 i 1027, z 2001 r. poz. 1071 i 1149, z 2002 r. poz. 676, z 2003 r. poz. 155, 1061 i 1188, z 2004 r. poz. 514, 626, 889, 2405 i 2641, z 2005 r. poz. 70, 461, 680, 821, 1181, 1203, 1363, 1416 i 1479, z 2006 r. poz. 118, 467, 659, 708, 711, 1009, 1013, 1192, 1647 i 1648, z 2007 r. poz. 116, 432, 539, 589, 664, 766, 849 i 903, z 2008 r. poz. 162, 648, 686, 802, 1133, 1308, 1344, 1485, 1571 i 1651, z 2009 r. poz. 39, 104, 171, 585, 716, 1051, 1178, 1323, 1375, 1474 i 1589, z 2010 r. poz. 46, 626, 669, 826, 842, 1228 i 1307, z 2011 r. poz. 245, 246, 273, 654, 678, 829, 1135, 1280, 1430, 1431, 1438 i 1645, z 2012 r. poz. 886, 1091, 1101, 1327, 1426, 1447 i 1529, z 2013 r. poz. 480, 765, 849, 1247, 1262, 1282 i 1650, z 2014 r. poz. 85, 384, 694, 1375 i 1556, z 2015 r. poz. 21, 290, 396, 1185, 1186, 1334, 1788, 1855 i 2281 oraz z 2016 r. poz. 178 i 437."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 110, 187, 421.",
+    "Nowe brzmienie pkt 5 w ust. 6 w art. 22j wejdzie w życie z dn. 19.05.2028 r. (Dz. U. z 2026 r. poz. 187)."
+  ]
+}

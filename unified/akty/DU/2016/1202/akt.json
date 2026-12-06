@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2016/1202",
+  "adres": "Dz.U. 2016 poz. 1202",
+  "tytul": "Ustawa z dnia 9 czerwca 2016 r. o zasadach kształtowania wynagrodzeń osób kierujących niektórymi spółkami",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2016-06-09",
+  "data_wejscia_w_zycie": "2016-09-09",
+  "data_ostatniej_zmiany": "2024-03-14T21:26:29",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 1907.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20161202Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2016/1202/text/U/D20161202Lj.pdf",
+    "sha256": "9982ebd6b277d1bbffe332707cb8a64a746786913d7aa291270db6fd3a699b17",
+    "strony": 14,
+    "jednostek": 143
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Artykuł 14 zawiera zmiany do ustawy z dnia 3 marca 2000 r. o wynagradzaniu osób kierujących niektórymi podmiotami prawnymi."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 9 sierpnia 2016 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 1907."
+  ]
+}

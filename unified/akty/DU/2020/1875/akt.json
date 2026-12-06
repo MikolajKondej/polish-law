@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2020/1875",
+  "adres": "Dz.U. 2020 poz. 1875",
+  "tytul": "Ustawa z dnia 7 października 2020 r. o Funduszu Medycznym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2020-10-07",
+  "data_wejscia_w_zycie": "2020-11-26",
+  "data_ostatniej_zmiany": "2026-11-26T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 499.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20201875Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2020/1875/text/U/D20201875Lj.pdf",
+    "sha256": "ca08d7388272df221b2dac54d93cfe015e5d5accf8085dddb3b663a14ebb7740",
+    "strony": 29,
+    "jednostek": 394
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 353 z 28.12.2013, str. 8, Dz. Urz. UE L 458 z 22.12.2021, str. 1, Dz. Urz. UE L 2024/2839 z 07.11.2024 oraz Dz. Urz. UE L 2025/327 z 05.03.2025."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 36 zawiera zmiany do ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 34 zawiera zmiany do ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 26 października 2020 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 499."
+  ]
+}

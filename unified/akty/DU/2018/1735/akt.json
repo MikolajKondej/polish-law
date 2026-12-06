@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2018/1735",
+  "adres": "Dz.U. 2018 poz. 1735",
+  "tytul": "Ustawa z dnia 20 lipca 2018 r. o Polskim Instytucie Ekonomicznym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-07-20",
+  "data_wejscia_w_zycie": "2018-09-22",
+  "data_ostatniej_zmiany": "2024-11-29T11:33:06",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1687.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20181735Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/1735/text/U/D20181735Lj.pdf",
+    "sha256": "53e99f1b9d320ffed3f979fc6a9ea71047b70789f0695687c8496679d795f684",
+    "strony": 11,
+    "jednostek": 182
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zamieszczony w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy o Polskim Instytucie Ekonomicznym (Dz. U. poz. 1687). ."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 7 września 2018 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1687."
+  ]
+}

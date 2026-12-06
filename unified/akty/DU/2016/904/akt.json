@@ -1,0 +1,67 @@
+{
+  "schemat": 1,
+  "id": "DU/2016/904",
+  "adres": "Dz.U. 2016 poz. 904",
+  "tytul": "Ustawa z dnia 10 czerwca 2016 r. o działaniach antyterrorystycznych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2016-06-10",
+  "data_wejscia_w_zycie": "2016-07-02",
+  "data_ostatniej_zmiany": "2026-11-26T15:14:47",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 194, z 2026 r. poz. 815, 1517.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20160904Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2016/904/text/U/D20160904Lj.pdf",
+    "sha256": "50f0cc8d8de38a5ccb46333a05a7d9b55d63e5f6cfe92cac030f91e3789bcbf6",
+    "strony": 35,
+    "jednostek": 372
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa służy stosowaniu rozporządzenia Parlamentu Europejskiego i Rady (UE) 2021/784 z dnia 29 kwietnia 2021 r. w sprawie przeciwdziałania rozpowszechnianiu w internecie treści o charakterze terrorystycznym (Dz. Urz. UE L 172 z 17.05.2021, str. 79). I) Odnośnik dodany przez art. 1 pkt 1 ustawy z dnia 18 października 2024 r. o zmianie ustawy o działaniach antyterrorystycznych i ustawy o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. poz. 1684), która weszła w życie z dniem 3 grudnia 2024 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 834, 1089, 1222, 1847, 1853, 1881, 1914, 1940 i 1946."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1006, 1089, 1222, 1248, 1473, 1562, 1688, 1717 i 1871."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 38 zawiera zmiany do ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 43 zawiera zmiany do ustawy z dnia 16 lipca 2004 r. – Prawo telekomunikacyjne."
+    },
+    {
+      "numer": 6,
+      "tekst": "Artykuł 50 zawiera zmiany do ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym."
+    },
+    {
+      "numer": 7,
+      "tekst": "Artykuł 57 zawiera zmiany do ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach."
+    },
+    {
+      "numer": 8,
+      "tekst": "Artykuł 27 zawiera zmiany do ustawy z dnia 6 kwietnia 1990 r. o Policji."
+    },
+    {
+      "numer": 9,
+      "tekst": "Artykuł 30 zawiera zmiany do ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej."
+    },
+    {
+      "numer": 10,
+      "tekst": "Ustawa została ogłoszona w dniu 24 czerwca 2016 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 194, z 2026 r. poz. 815, 1517."
+  ]
+}

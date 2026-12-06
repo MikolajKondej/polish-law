@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2017/2361",
+  "adres": "Dz.U. 2017 poz. 2361",
+  "tytul": "Ustawa z dnia 24 listopada 2017 r. o imprezach turystycznych i powiązanych usługach turystycznych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2017-11-24",
+  "data_wejscia_w_zycie": "2018-07-01",
+  "data_ostatniej_zmiany": "2026-07-31T13:59:28",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 925, 1006.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20172361Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2017/2361/text/U/D20172361Lj.pdf",
+    "sha256": "e798726f2a3b073a48faeb7c9280a5501b3d44c0272b5dbcbca7e16a6cce36a4",
+    "strony": 69,
+    "jednostek": 601
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża dyrektywę Parlamentu Europejskiego i Rady (UE) 2015/2302 z dnia 25 listopada 2015 r. w sprawie imprez turystycznych i powiązanych usług turystycznych, zmieniającą rozporządzenie (WE) nr 2006/2004 i dyrektywę Parlamentu Europejskiego i Rady 2011/83/UE oraz uchylającą dyrektywę Rady 90/314/EWG (Dz. Urz. UE L 326 z 11.12.2015, str. 1)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 64 zawiera zmiany do ustawy z dnia 29 sierpnia 1997 r. o usługach turystycznych."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 925, 1006."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2016/781",
+  "adres": "Dz.U. 2016 poz. 781",
+  "tytul": "Ustawa z dnia 29 kwietnia 2016 r. o szczególnych zasadach wykonywania niektórych zadań dotyczących informatyzacji w zakresie działów administracji rządowej budżet i finanse publiczne",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2016-04-29",
+  "data_wejscia_w_zycie": "2016-06-12",
+  "data_ostatniej_zmiany": "2025-12-04T14:06:06",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1642.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20160781Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2016/781/text/U/D20160781Lj.pdf",
+    "sha256": "d5fb4319b773a4c3f2ec8741526d55fca7e49f4311f133e49695af27f6acd7bb",
+    "strony": 7,
+    "jednostek": 93
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1685 i 1863 oraz z 2025 r. poz. 146, 222, 525, 769, 820, 1069, 1170, 1191 i 1216."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 4 czerwca 2016 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1642."
+  ]
+}

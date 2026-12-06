@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2013/1291",
+  "adres": "Dz.U. 2013 poz. 1291",
+  "tytul": "Ustawa z dnia 11 października 2013 r. o szczególnych rozwiązaniach związanych z ochroną miejsc pracy",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2013-10-11",
+  "data_wejscia_w_zycie": "2013-11-21",
+  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1694.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20131291Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2013/1291/text/U/D20131291Lj.pdf",
+    "sha256": "262e9eaff0560a24499361031f82df0f8b1dc1920ec9926916398e018d6d27bb",
+    "strony": 24,
+    "jednostek": 216
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa utraciła moc z dniem 30 kwietnia 2018 r. na podstawie art. 192 ustawy z dnia 6 marca 2018 r. – Przepisy wprowadzające ustawę – Prawo przedsiębiorców oraz inne ustawy dotyczące działalności gospodarczej (Dz. U. poz. 650), która weszła w życie z dniem 30 kwietnia 2018 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 6 listopada 2013 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1694."
+  ]
+}

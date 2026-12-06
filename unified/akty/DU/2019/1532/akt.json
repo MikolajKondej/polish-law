@@ -1,0 +1,59 @@
+{
+  "schemat": 1,
+  "id": "DU/2019/1532",
+  "adres": "Dz.U. 2019 poz. 1532",
+  "tytul": "Ustawa z dnia 19 lipca 2019 r. o systemie rekompensat dla sektorów i podsektorów energochłonnych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2019-07-19",
+  "data_wejscia_w_zycie": "2019-08-29",
+  "data_ostatniej_zmiany": "2026-06-29T09:26:48",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 807.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20191532Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2019/1532/text/U/D20191532Lj.pdf",
+    "sha256": "9d1071b88428f3000a7cf4210d0cfaa3f2d60870f1770890fc24ae755764692b",
+    "strony": 45,
+    "jednostek": 377
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża art. 10a ust. 6 dyrektywy 2003/87/WE Parlamentu Europejskiego i Rady z dnia 13 października 2003 r. ustanawiającej system handlu przydziałami emisji gazów cieplarnianych w Unii oraz zmieniającej dyrektywę Rady 96/61/WE (Dz. Urz. UE L 275 z 25.10.2003, str. 32, z późn. zm. – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 7, str. 631)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1080, 1812 i 1863 oraz z 2026 r. poz. 176, 426, 605, 607 i 635."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 158 z 10.06.2013, str. 1, Dz. Urz. UE L 222 z 29.08.2017, str. 1 oraz Dz. Urz. UE L 325 z 20.12.2018, str. 18."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 329 z 15.12.2015, str. 28, Dz. Urz. UE L 149 z 07.06.2016, str. 10, Dz. Urz. UE L 156 z 14.06.2017, str. 1 oraz Dz. Urz. UE L 236 z 14.09.2017, str. 28."
+    },
+    {
+      "numer": 5,
+      "tekst": "Dodany przez art. 3 pkt 4 lit. c ustawy, o której mowa w odnośniku Błąd! Nie zdefiniowano zakładki.; weszła w życie z dniem 1 stycznia 2026 r."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 302 z 01.11.2006, str. 10, Dz. Urz. UE L 407 z 30.12.2006, str. 1, Dz. Urz. UE L 82 z 25.03.2008, str. 1, Dz. Urz. UE L 313 z 22.11.2008, str. 1, Dz. Urz. UE L 81 z 27.03.2009, str. 15, Dz. Urz. UE L 308 z 24.11.2009, str. 5, Dz. Urz. UE L 109 z 12.04.2014, str. 14, Dz. Urz. UE L 325 z 10.12.2015, str. 1, Dz. Urz. UE L 51 z 26.02.2016, str. 1 oraz Dz. Urz. UE L 327 z 02.12.2016, str. 19."
+    },
+    {
+      "numer": 7,
+      "tekst": "Artykuł 28 zawiera zmiany do ustawy z dnia 28 grudnia 2018 r. o zmianie ustawy o podatku akcyzowym oraz niektórych innych ustaw."
+    },
+    {
+      "numer": 8,
+      "tekst": "Ustawa została ogłoszona w dniu 14 sierpnia 2019 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 807."
+  ]
+}

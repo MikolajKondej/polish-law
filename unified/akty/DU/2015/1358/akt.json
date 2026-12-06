@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2015/1358",
+  "adres": "Dz.U. 2015 poz. 1358",
+  "tytul": "Ustawa z dnia 10 lipca 2015 r. o wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Europejskiego Funduszu Morskiego i Rybackiego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2015-07-10",
+  "data_wejscia_w_zycie": "2015-10-11",
+  "data_ostatniej_zmiany": "2024-03-14T20:55:59",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2020 r. poz. 2140.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20151358Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2015/1358/text/U/D20151358Lj.pdf",
+    "sha256": "0233aafba296e065f23661fb3e52a060e232205a61c20c5b67ceab197b8f5b09",
+    "strony": 25,
+    "jednostek": 324
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2019 r. poz. 1622, 1649, 2020 i 2473 oraz z 2020 r. poz. 284, 374, 568, 695 i 1175."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 36 zawiera zmiany do ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 10 września 2015 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2020 r. poz. 2140."
+  ]
+}

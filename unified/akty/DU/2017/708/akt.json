@@ -1,0 +1,54 @@
+{
+  "schemat": 1,
+  "id": "DU/2017/708",
+  "adres": "Dz.U. 2017 poz. 708",
+  "tytul": "Ustawa z dnia 9 marca 2017 r. o systemie monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami opałowymi",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2017-03-09",
+  "data_wejscia_w_zycie": "2017-04-18",
+  "data_ostatniej_zmiany": "2026-11-23T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1218.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20170708Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2017/708/text/U/D20170708Lj.pdf",
+    "sha256": "1174242a84c519afa75233f6cc8f71f3e389fdc8eb1ac02cc8d80c7892c7164e",
+    "strony": 44,
+    "jednostek": 647
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 919, 1053, 1088, 1123, 1193, 1234, 1394, 1720, 1723 i 2029 oraz z 2024 r. poz. 834."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. WE L 260 z 31.10.1995, str. 45 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 9, t. 1, str. 281, Dz. Urz. WE L 320 z 28.11.1998, str. 27 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 9, t. 1, str. 319, Dz. Urz. UE L 374 z 22.12.2004, str. 42, Dz. Urz. UE L 208 z 11.08.2005, str. 12, Dz. Urz. UE L 326 z 13.12.2005, str. 8, Dz. Urz. UE L 23 z 26.01.2008, str. 13, Dz. Urz. UE L 231 z 29.08.2008, str. 11, Dz. Urz. UE L 200 z 03.08.2011, str. 14, Dz. Urz. UE L 49 z 22.02.2008, str. 55 oraz Dz. Urz. UE L 286 z 20.10.2016, str. 32."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 556, 588, 641, 658, 760, 996, 1059, 1193, 1195, 1234, 1598, 1723 i 1860 oraz z 2024 r. poz. 850, 863 i 879."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1429, 1606, 1615, 1667, 1860 i 2760 oraz z 2024 r. poz. 858, 859 i 863."
+    },
+    {
+      "numer": 5,
+      "tekst": "Maksymalną wysokość stawek kwotowych, o których mowa w art. 17 ust. 1, ogłasza, w drodze obwieszczenia w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” minister właściwy do spraw finansów publicznych, na podstawie art. 20 ust. 5."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 3 kwietnia 2017 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1218.",
+    "Pkt 1 w ust. 5 w art. 4, w zakresie dotyczącym wykonywania międzynarodowe go przewozu drogowego rzeczy, o którym mowa w art. 28 ust. 1a ustawy z dn. 6.09.2001 r. o transporcie drogowym, stosuje się od dn. 1.01.2025 r. (Dz. U. z 2024 r. poz. 1539).",
+    "Pkt 7 w ust. 2 w art. 12, w zakresie dotyczącym wykonywania międzynarodowe go przewozu drogowego rzeczy, o którym mowa w art. 28 ust. 1a ustawy z dn. 6.09.2001 r. o transporcie drogowym, stosuje się od dn. 1.01.2025 r. (Dz. U. z 2024 r. poz. 1539).",
+    "Ust. 2 i 3 w art. 18, w zakresie dotyczącym wykonywania międzynarodowe go przewozu drogowego rzeczy, o którym mowa w art. 28 ust. 1a ustawy z dn. 6.09.2001 r. o transporcie drogowym, stosuje się od dn. 1.01.2025 r. (Dz. U. z 2024 r. poz. 1539)."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schemat": 1,
+  "id": "DU/2021/432",
+  "adres": "Dz.U. 2021 poz. 432",
+  "tytul": "Ustawa z dnia 21 stycznia 2021 r. o kolejnym w 2021 r. dodatkowym rocznym świadczeniu pieniężnym dla emerytów i rencistów",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2021-01-21",
+  "data_wejscia_w_zycie": "2021-03-25",
+  "data_ostatniej_zmiany": "2024-03-14T12:25:40",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2235.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20210432Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2021/432/text/U/D20210432Lj.pdf",
+    "sha256": "43c1610cd5cae28a1f9c7d0dbb2088ad1fb5701c0afdaa7e2b63bb2a4e97b7b9",
+    "strony": 6,
+    "jednostek": 58
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 1163, 1243, 1551, 1574, 1834, 1981, 2071, 2105, 2133, 2232, 2269, 2270, 2328, 2376, 2427, 2430 i 2490 oraz z 2022 r. poz. 1, 24, 64, 138, 501, 558, 583, 646, 655, 830, 872, 1079, 1265, 1301, 1358, 1459, 1512, 1561, 1692, 1846, 1967 i 2014."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 2270 oraz z 2022 r. poz. 1, 66, 1079, 1692, 1700, 1812 i 1967."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 1292, 1559, 1773, 1834, 1981, 2105, 2120, 2232, 2270, 2427 i 2469 oraz z 2022 r. poz. 64, 91, 526, 583, 655, 807, 974, 1002, 1079, 1265, 1352, 1700 i 1855."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 października 2022 r. w sprawie ogłoszenia jednolitego tekstu ustawy o kolejnym w 2021 r. dodatkowym rocznym świadczeniu pieniężnym dla emerytów i rencistów (Dz. U. poz. 2235)."
+    },
+    {
+      "numer": 5,
+      "tekst": "Ustawa została ogłoszona w dniu 10 marca 2021 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2235."
+  ]
+}

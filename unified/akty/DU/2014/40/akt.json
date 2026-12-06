@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2014/40",
+  "adres": "Dz.U. 2014 poz. 40",
+  "tytul": "Ustawa z dnia 13 grudnia 2013 r. o rodzinnych ogrodach działkowych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2013-12-13",
+  "data_wejscia_w_zycie": "2014-01-19",
+  "data_ostatniej_zmiany": "2024-03-14T20:18:36",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 1073.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20140040Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2014/40/text/U/D20140040Lj.pdf",
+    "sha256": "cf356385a9e9987f28fe045292c17f8040b6140c3c3761135386cda199a62d02",
+    "strony": 26,
+    "jednostek": 308
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 2127 i 2320 oraz z 2021 r. poz. 11, 234, 282 i 784."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 1997 r. poz. 943, z 1998 r. poz. 668, z 1999 r. poz. 965, z 2000 r. poz. 581, z 2002 r. poz. 253, 984 i 1683, z 2003 r. poz. 1039, z 2005 r. poz. 1419 oraz z 2014 r. poz. 40."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 1073."
+  ]
+}

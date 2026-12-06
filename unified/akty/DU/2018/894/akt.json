@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2018/894",
+  "adres": "Dz.U. 2018 poz. 894",
+  "tytul": "Ustawa z dnia 9 maja 2018 r. o przetwarzaniu danych dotyczących przelotu pasażera",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-05-09",
+  "data_wejscia_w_zycie": "2018-05-29",
+  "data_ostatniej_zmiany": "2026-06-10T11:15:45",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 722.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20180894Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/894/text/U/D20180894Lj.pdf",
+    "sha256": "bd35d009d5f3b34048c5db385b1b1e3b42de6c2eeade20855fa4abe906eca0b8",
+    "strony": 44,
+    "jednostek": 616
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia dyrektywy Parlamentu Europejskiego i Rady (UE) 2016/681 z dnia 27 kwietnia 2016 r. w sprawie wykorzystywania danych dotyczących przelotu pasażera (danych PNR) w celu zapobiegania przestępstwom terrorystycznym i poważnej przestępczości, ich wykrywania, prowadzenia postępowań przygotowawczych w ich sprawie i ich ścigania (Dz. Urz. UE L 119 z 04.05.2016, str. 132)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Uchylony przez art. 97 pkt 3 lit. b ustawy z dnia 14 grudnia 2018 r. o ochronie danych osobowych przetwarzanych w związku z zapobieganiem i zwalczaniem przestępczości (Dz. U. z 2019 r. poz. 125), która weszła w życie z dniem 6 lutego 2019 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 14 maja 2018 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 722."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schemat": 1,
+  "id": "DU/2016/2140",
+  "adres": "Dz.U. 2016 poz. 2140",
+  "tytul": "Ustawa z dnia 15 grudnia 2016 r. o ustanowieniu \"Programu modernizacji Policji, Straży Granicznej, Państwowej Straży Pożarnej i Służby Ochrony Państwa w latach 2017-2020\"",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2016-12-15",
+  "data_wejscia_w_zycie": "2017-01-01",
+  "data_ostatniej_zmiany": "2024-03-14T21:24:29",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20162140Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2016/2140/text/U/D20162140Lj.pdf",
+    "sha256": "aa86f24f6007b34ffe050416a452a840824e25eb6e4447d64d78ddeb61754d73",
+    "strony": 13,
+    "jednostek": 66
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "W brzmieniu ustalonym przez art. 1 pkt 1 ustawy z dnia 22 listopada 2018 r. o zmianie ustawy o ustanowieniu „Programu modernizacji Policji, Straży Granicznej, Państwowej Straży Pożarnej i Służby Ochrony Państwa w latach 2017–2020” (Dz. U. z 2019 r. poz. 88), która weszła w życie z dniem 31 stycznia 2019 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "W brzmieniu ustalonym przez art. 1 pkt 2 ustawy, o której mowa w odnośniku 1."
+    }
+  ],
+  "noty_na_marginesie": []
+}

@@ -1,0 +1,64 @@
+{
+  "schemat": 1,
+  "id": "DU/2021/97",
+  "adres": "Dz.U. 2021 poz. 97",
+  "tytul": "Ustawa z dnia 10 grudnia 2020 r. o zawodzie farmaceuty",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2020-12-10",
+  "data_wejscia_w_zycie": "2021-04-16",
+  "data_ostatniej_zmiany": "2026-06-24T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 608.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20210097Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2021/97/text/U/D20210097Lj.pdf",
+    "sha256": "15763fa7f884367a50fb575f7537e02a4a7f9568e7e1a5f3da05e1d8780d852c",
+    "strony": 88,
+    "jednostek": 1041
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża dyrektywę 2005/36/WE Parlamentu Europejskiego i Rady z dnia 7 września 2005 r. w sprawie uznawania kwalifikacji zawodowych (Dz. Urz. UE L 255 z 30.09.2005, str. 22, Dz. Urz. UE C 3 z 06.01.2006, str. 12, Dz. Urz. UE L 363 z 20.12.2006, str. 141, Dz. Urz. UE C 165 z 19.07.2007, str. 13 i 18, Dz. Urz. UE L 271 z 16.10.2007, str. 18, Dz. Urz. UE L 320 z 06.12.2007, str. 3, Dz. Urz. UE L 93 z 04.04.2008, str. 28, Dz. Urz. UE L 205 z 01.08.2008, str. 10, Dz. Urz. UE L 311 z 21.11.2008, str. 1, Dz. Urz. UE L 93 z 07.04.2009, str. 11, Dz. Urz. UE L 59 z 04.03.2011, str. 4, Dz. Urz. UE L 112 z 24.04.2012, str. 6, Dz. Urz. UE L 180 z 12.07.2012, str. 9, Dz. Urz. UE L 158 z 10.06.2013, str. 368, Dz. Urz. UE L 354 z 28.12.2013, str. 132, Dz. Urz. UE L 305 z 24.10.2014, str. 115, Dz. Urz. UE L 177 z 08.07.2015, str. 60, Dz. Urz. UE L 134 z 24.05.2016, str. 135, Dz. Urz. UE L 317 z 01.12.2017, str. 119 oraz Dz. Urz. UE L 104 z 15.04.2019, str. 1)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 115 z 29.04.2008, str. 115 oraz Dz. Urz. UE L 286 z 01.11.2017, str. 9."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 858, 1222, 1593, 1615 i 1915 oraz z 2025 r. poz. 129 i 304."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 117 z 03.05.2019, str. 9, Dz. Urz. UE L 334 z 27.12.2019, str. 165, Dz. Urz. UE L 130 z 24.04.2020, str. 18 i Dz. Urz. UE L 241 z 08.07.2021, str. 7."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 117 z 03.05.2019, str. 11, Dz. Urz. UE L 334 z 27.12.2019, str. 167 i Dz. Urz. UE L 233 z 01.07.2021, str. 9."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 834, 1089, 1222, 1248, 1585, 1871 i 1907 oraz z 2025 r. poz. 39."
+    },
+    {
+      "numer": 7,
+      "tekst": "Artykuł 83 zawiera zmiany do ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne."
+    },
+    {
+      "numer": 8,
+      "tekst": "Artykuł 82 zawiera zmiany do ustawy z dnia 19 kwietnia 1991 r. o izbach aptekarskich."
+    },
+    {
+      "numer": 9,
+      "tekst": "Ustawa została ogłoszona w dniu 15 stycznia 2021 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 608.",
+    "Nowe brzmienie pkt 2 w ust. 3 oraz dodane ust. 3b i 3c w art. 17 wejdą w życie z dniem określonym w komunikacie, o którym mowa w art. 76 ust. 1 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. poz. 1234)."
+  ]
+}

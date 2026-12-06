@@ -1,0 +1,40 @@
+{
+  "schemat": 1,
+  "id": "DU/2019/1820",
+  "adres": "Dz.U. 2019 poz. 1820",
+  "tytul": "Ustawa z dnia 30 sierpnia 2019 r. o Państwowej Komisji do spraw przeciwdziałania wykorzystaniu seksualnemu małoletnich poniżej lat 15",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2019-08-30",
+  "data_wejscia_w_zycie": "2019-09-26",
+  "data_ostatniej_zmiany": "2026-03-12T11:31:59",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 94, z 2026 r. poz. 187.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20191820Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2019/1820/text/U/D20191820Lj.pdf",
+    "sha256": "2eedac1c673e5a11b01be81789f48f2d1a476697669d9103f5372ec677d064c6",
+    "strony": 32,
+    "jednostek": 389
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1429, 1606, 1615, 1667, 1860 i 2760."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 25 września 2019 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 94, z 2026 r. poz. 187.",
+    "Nowe brzmienie pkt 6 w ust. 1 w art. 3c wejdzie w życie z dn. 19.05.2028 r. (Dz. U. z 2026 r. poz. 187)."
+  ]
+}

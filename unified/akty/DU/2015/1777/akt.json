@@ -1,0 +1,48 @@
+{
+  "schemat": 1,
+  "id": "DU/2015/1777",
+  "adres": "Dz.U. 2015 poz. 1777",
+  "tytul": "Ustawa z dnia 9 października 2015 r. o rewitalizacji",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2015-10-09",
+  "data_wejscia_w_zycie": "2015-11-18",
+  "data_ostatniej_zmiany": "2026-08-03T11:54:57",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 278, z 2026 r. poz. 912.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20151777Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2015/1777/text/U/D20151777Lj.pdf",
+    "sha256": "004009747a6a7421ba6563a07f96ab8435271d45890e91b7270833550835097b",
+    "strony": 24,
+    "jednostek": 255
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1506, 1597, 1688, 1890, 2029 i 2739."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1113, 1463, 1506, 1688, 1762, 1906 i 2029."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1273, 1407, 1429, 1641, 1693 i 1872."
+    },
+    {
+      "numer": 5,
+      "tekst": "Ustawa została ogłoszona w dniu 3 listopada 2015 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 278, z 2026 r. poz. 912.",
+    "Nowe brzmienie ust. 8 i 9 w art. 6 wejdzie w życie 1.10.2026 r. (Dz. U. z 2023 r. poz. 1688, z 2025 r. poz. 527, z 2026 r. poz. 781)."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2022/1",
+  "adres": "Dz.U. 2022 poz. 1",
+  "tytul": "Ustawa z dnia 17 grudnia 2021 r. o dodatku osłonowym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2021-12-17",
+  "data_wejscia_w_zycie": "2022-01-04",
+  "data_ostatniej_zmiany": "2026-01-30T14:24:53",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 77.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20220001Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2022/1/text/U/D20220001Lj.pdf",
+    "sha256": "1a016def6a8d3198b07a973a17c1aac14672d42fb9cc3d27af943e1e4c14afea",
+    "strony": 8,
+    "jednostek": 84
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Artykuł 9 zawiera zmiany do ustawy z dnia 10 kwietnia 1997 r. ‒ Prawo energetyczne."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 3 stycznia 2022 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 77."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2021/1992",
+  "adres": "Dz.U. 2021 poz. 1992",
+  "tytul": "Ustawa z dnia 29 października 2021 r. o budowie zabezpieczenia granicy państwowej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2021-10-29",
+  "data_wejscia_w_zycie": "2021-11-04",
+  "data_ostatniej_zmiany": "2024-03-14T12:32:30",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1390.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20211992Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2021/1992/text/U/D20211992Lj.pdf",
+    "sha256": "f900c85288b2833603c3585e75c18473526b8cf1d30fb723eaa0907fd889bc4b",
+    "strony": 8,
+    "jednostek": 86
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 251 z 16.09.2016, str. 1, Dz. Urz. UE L 74 z 18.03.2017, str. 1, Dz. Urz. UE L 327 z 09.12.2017, str. 1, Dz. Urz. UE L 236 z 19.09.2018, str. 1, Dz. Urz. UE L 135 z 22.05.2019, str. 27 oraz Dz. Urz. UE L 248 z 13.07.2021, str. 11."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 3 listopada 2021 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1390."
+  ]
+}

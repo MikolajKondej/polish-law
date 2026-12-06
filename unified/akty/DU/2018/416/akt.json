@@ -1,0 +1,47 @@
+{
+  "schemat": 1,
+  "id": "DU/2018/416",
+  "adres": "Dz.U. 2018 poz. 416",
+  "tytul": "Ustawa z dnia 26 stycznia 2018 r. o wykonywaniu niektórych czynności organu centralnego w sprawach rodzinnych z zakresu obrotu prawnego na podstawie prawa Unii Europejskiej i umów międzynarodowych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-01-26",
+  "data_wejscia_w_zycie": "2018-08-27",
+  "data_ostatniej_zmiany": "2024-03-14T21:09:54",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1236.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20180416Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/416/text/U/D20180416Lj.pdf",
+    "sha256": "bc00b9ca90780026fe456db8c9971cd96cfcd9d43b6a15b5262e9dbac8595986",
+    "strony": 11,
+    "jednostek": 121
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa służy stosowaniu rozporządzenia Rady (WE) nr 2201/2003 z dnia 27 listopada 2003 r. dotyczącego jurysdykcji oraz uznawania i wykonywania orzeczeń w sprawach małżeńskich oraz w sprawach dotyczących odpowiedzialności rodzicielskiej, uchylającego rozporządzenie (WE) nr 1347/2000 (Dz. Urz. UE L 338 z 23.12.2003, str. 1 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 19, t. 6, str. 243, Dz. Urz. UE L 367 z 02.12.2004, str. 1, Dz. Urz. UE L 179 z 07.07.2007, str. 56, Dz. Urz. UE L 70 z 14.03.2009, str. 19, Dz. Urz. UE L 347 z 24.12.2009, str. 32 oraz Dz. Urz. UE L 99 z 15.04.2016, str. 34)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 1981, 2052, 2262, 2270, 2289, 2328 i 2459, z 2022 r. poz. 1, 366, 480, 807, 830, 974, 1098, 1301, 1371, 1692, 1855, 1967, 2127, 2140, 2180, 2339, 2436, 2600 i 2687 oraz z 2023 r. poz. 289, 326, 403, 535, 556, 614, 739, 803 i 852."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 2600 oraz z 2023 r. poz. 185, 240, 289, 347, 535 i 641."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 25 maja 2023 r. w sprawie ogłoszenia jednolitego tekstu ustawy o wykonywaniu niektórych czynności organu centralnego w sprawach rodzinnych z zakresu obrotu prawnego na podstawie prawa Unii Europejskiej i umów międzynarodowych (Dz. U. poz. 1236)."
+    },
+    {
+      "numer": 5,
+      "tekst": "Ustawa została ogłoszona w dniu 26 lutego 2018 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1236."
+  ]
+}

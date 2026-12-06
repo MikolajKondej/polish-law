@@ -1,0 +1,45 @@
+{
+  "schemat": 1,
+  "id": "DU/2017/819",
+  "adres": "Dz.U. 2017 poz. 819",
+  "tytul": "Ustawa z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2017-03-23",
+  "data_wejscia_w_zycie": "2017-07-22",
+  "data_ostatniej_zmiany": "2026-10-08T13:22:27",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 720, z 2026 r. poz. 1206.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20170819Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2017/819/text/U/D20170819Lj.pdf",
+    "sha256": "4d5d31f60efbfc8caf51d2ba6a3bc4f687b75664b364a27a04bb25093974b8b3",
+    "strony": 82,
+    "jednostek": 713
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża dyrektywę Parlamentu Europejskiego i Rady 2014/17/UE z dnia 4 lutego 2014 r. w sprawie konsumenckich umów o kredyt związanych z nieruchomościami mieszkalnymi i zmieniającą dyrektywy 2008/48/WE i 2013/36/UE oraz rozporządzenie (UE) nr 1093/2010 (Dz. Urz. UE L 60 z 28.02.2014, str. 34, Dz. Urz. UE L 246 z 23.09.2015, str. 11 oraz Dz. Urz. UE L 171 z 29.06.2016, str. 1)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 287 z 29.10.2013, str. 5, Dz. Urz. UE L 60 z 28.02.2014, str. 34, Dz. Urz. UE L 173 z 12.06.2014, str. 190, Dz. Urz. UE L 225 z 30.07.2014, str. 1 oraz Dz. Urz. UE L 337 z 23.12.2015, str. 35."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 82 zawiera zmiany do ustawy z dnia 12 maja 2011 r. o kredycie konsumenckim."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 21 kwietnia 2017 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 720, z 2026 r. poz. 1206.",
+    "Nowe brzmienie lit. b w pkt 8 w art. 4 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
+    "/82"
+  ]
+}

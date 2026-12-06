@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2019/630",
+  "adres": "Dz.U. 2019 poz. 630",
+  "tytul": "Ustawa z dnia 22 lutego 2019 r. o przygotowaniu i realizacji strategicznych inwestycji w sektorze naftowym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2019-02-22",
+  "data_wejscia_w_zycie": "2019-04-18",
+  "data_ostatniej_zmiany": "2024-12-27T11:11:19",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1839.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20190630Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2019/630/text/U/D20190630Lj.pdf",
+    "sha256": "a83f0e1afd703c44fc35c0dcd70595e5a369d2bb4cf056917d96398d463747b7",
+    "strony": 46,
+    "jednostek": 412
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Artykuł 43 zawiera zmiany do ustawy z dnia 24 kwietnia 2009 r. o inwestycjach w zakresie terminalu regazyfikacyjnego skroplonego gazu ziemnego w Świnoujściu."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 41 zawiera zmiany do ustawy z dnia 7 lipca 1994 r. – Prawo budowlane."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 42 zawiera zmiany do ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 3 kwietnia 2019 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1839."
+  ]
+}

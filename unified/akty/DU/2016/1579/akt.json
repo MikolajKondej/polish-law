@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2016/1579",
+  "adres": "Dz.U. 2016 poz. 1579",
+  "tytul": "Ustawa z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2016-09-05",
+  "data_wejscia_w_zycie": "2016-10-07",
+  "data_ostatniej_zmiany": "2026-03-24T17:14:56",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1725, z 2026 r. poz. 252.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20161579Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2016/1579/text/U/D20161579Lj.pdf",
+    "sha256": "104fe2b8903f109c99941441df5f965dac9dd0e9d3abdbd5d09523bbc899aed6",
+    "strony": 45,
+    "jednostek": 520
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa służy stosowaniu rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 z dnia 23 lipca 2014 r. w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym oraz uchylającego dyrektywę 1999/93/WE (Dz. Urz. UE L 257 z 28.08.2014, str. 73)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 64 zawiera zmiany do ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 29 września 2016 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1725, z 2026 r. poz. 252."
+  ]
+}

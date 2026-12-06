@@ -1,0 +1,55 @@
+{
+  "schemat": 1,
+  "id": "DU/2019/2197",
+  "adres": "Dz.U. 2019 poz. 2197",
+  "tytul": "Ustawa z dnia 11 września 2019 r. o pracy na statkach rybackich",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2019-09-11",
+  "data_wejscia_w_zycie": "2019-11-15",
+  "data_ostatniej_zmiany": "2025-10-30T10:15:32",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1463.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20192197Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2019/2197/text/U/D20192197Lj.pdf",
+    "sha256": "63aae59723f27739cf2845a8a7a371a09d350f02ad07126702de058a6ae1b65b",
+    "strony": 39,
+    "jednostek": 510
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża dyrektywę Rady (UE) 2017/159 z dnia 19 grudnia 2016 r. wdrażającą Umowę w sprawie wdrożenia Konwencji Międzynarodowej Organizacji Pracy dotyczącą pracy w sektorze rybołówstwa z 2007 r. zawartą dnia 21 maja 2012 r. między Generalną Konfederacją Spółdzielni Rolniczych przy Unii Europejskiej (COGECA), Europejską Federacją Pracowników Transportu (ETF) oraz Stowarzyszeniem Krajowych Organizacji Przedsiębiorstw w Sektorze Rybołówstwa w Unii Europejskiej (Europêche) (Dz. Urz. UE L 25 z 31.01.2017, str. 12)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej umowy zostały ogłoszone w Dz. U. z 1984 r. poz. 202, z 1999 r. poz. 286, z 2013 r. poz. 1092, z 2018 r. poz. 1866 i 2088, z 2019 r. poz. 103 oraz z 2025 r. poz. 1039."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 858, 1222, 1593, 1615 i 1915 oraz z 2025 r. poz. 129, 304, 620, 637, 779, 1083, 1192 i 1211."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 284 z 13.10.2009, str. 43, Dz. Urz. UE L 338 z 22.12.2010, str. 35, Dz. Urz. UE L 344 z 29.12.2010, str. 1, Dz. Urz. UE L 149 z 08.06.2012, str. 4, Dz. Urz. UE L 349 z 19.12.2012, str. 45, Dz. Urz. UE L 158 z 10.06.2013, str. 1, Dz. Urz. UE L 188 z 09.07.2013, str. 10, Dz. Urz. UE L 346 z 20.12.2013, str. 27, Dz. Urz. UE L 76 z 22.03.2017, str. 13, Dz. Urz. UE L 186 z 11.07.2019, str. 21, Dz. Urz. UE L 29 z 01.02.2020, str. 7 i Dz. Urz. UE L 338 z 15.10.2020, str. 18."
+    },
+    {
+      "numer": 5,
+      "tekst": "Art. 67 zawiera zmiany do ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2018 r. poz. 2432, z 2019 r. poz. 534, 1287 i 2248, z 2021 r. poz. 4, z 2022 r. poz. 1116 oraz z 2024 r. poz. 123 i 1933."
+    },
+    {
+      "numer": 7,
+      "tekst": "Ustawa została ogłoszona w dniu 13 listopada 2019 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1463."
+  ]
+}

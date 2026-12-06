@@ -1,0 +1,52 @@
+{
+  "schemat": 1,
+  "id": "DU/2019/55",
+  "adres": "Dz.U. 2019 poz. 55",
+  "tytul": "Ustawa z dnia 6 grudnia 2018 r. o Krajowym Rejestrze Zadłużonych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-12-06",
+  "data_wejscia_w_zycie": "2021-12-01",
+  "data_ostatniej_zmiany": "2026-07-28T15:07:04",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1584, 1792.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20190055Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2019/55/text/U/D20190055Lj.pdf",
+    "sha256": "b13680599b0d74c605138fb9e2bac88bb7b96b7974a8387545e2415e1c3756e2",
+    "strony": 15,
+    "jednostek": 165
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa: 1) służy stosowaniu rozporządzenia Parlamentu Europejskiego i Rady (UE) 2015/848 z dnia 20 maja 2015 r. w sprawie postępowania upadłościowego (Dz. Urz. UE L 141 z 05.06.2015, str. 19); 2) w zakresie swojej regulacji wdraża dyrektywę Parlamentu Europejskiego i Rady (UE) 2019/1023 z dnia 20 czerwca 2019 r. w sprawie ram restrukturyzacji zapobiegawczej, umorzenia długów i zakazów prowadzenia działalności oraz w sprawie środków zwiększających skuteczność postępowań dotyczących restrukturyzacji, niewypłacalności i umorzenia długów, a także zmieniającą dyrektywę (UE) 2017/1132 (dyrektywa o restrukturyzacji i upadłości) (Dz. Urz. UE L 172 z 26.06.2019, str. 18 oraz Dz. Urz. UE L 43 z 24.02.2022, str. 93)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 19 zawiera zmiany do ustawy z dnia 28 lutego 2003 r. ‒ Prawo upadłościowe."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 14 zawiera zmianę do ustawy z dnia 17 listopada 1964 r. ‒ Kodeks postępowania cywilnego."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 18 zawiera zmiany do ustawy z dnia 27 lipca 2001 r. ‒ Prawo o ustroju sądów powszechnych."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 16 zawiera zmiany do ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 11 stycznia 2019 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1584, 1792.",
+    "Dodany ust. 5 w art. 9 wejdzie w życie z dn. 17.06.2027 r. (Dz. U. z 2025 r. poz. 1792)."
+  ]
+}

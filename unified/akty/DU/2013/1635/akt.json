@@ -1,0 +1,47 @@
+{
+  "schemat": 1,
+  "id": "DU/2013/1635",
+  "adres": "Dz.U. 2013 poz. 1635",
+  "tytul": "Ustawa z dnia 22 listopada 2013 r. o systemie powiadamiania ratunkowego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2013-11-22",
+  "data_wejscia_w_zycie": "2014-01-01",
+  "data_ostatniej_zmiany": "2026-11-06T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1354.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20131635Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2013/1635/text/U/D20131635Lj.pdf",
+    "sha256": "140e4902b2cbbc1309aa85f742e52d88481b004cb1e36b21ab8a36fbec0cb570",
+    "strony": 28,
+    "jednostek": 356
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 24 zawiera zmiany do ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 26 zawiera zmiany do ustawy z dnia 16 lipca 2004 r. – Prawo telekomunikacyjne."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 27 zawiera zmiany do ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 23 zawiera zmiany do ustawy z dnia 6 kwietnia 1990 r. o Policji."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1354."
+  ]
+}

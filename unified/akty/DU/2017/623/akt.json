@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2017/623",
+  "adres": "Dz.U. 2017 poz. 623",
+  "tytul": "Ustawa z dnia 10 lutego 2017 r. o Krajowym Ośrodku Wsparcia Rolnictwa",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2017-02-10",
+  "data_wejscia_w_zycie": "2017-09-01",
+  "data_ostatniej_zmiany": "2025-03-14T13:56:23",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 294.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20170623Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2017/623/text/U/D20170623Lj.pdf",
+    "sha256": "5bd9f4cf86986090f78dd9345893d80fe91ba7117eac8cc9a107bb31890a474e",
+    "strony": 15,
+    "jednostek": 211
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa weszła w życie z dniem 1 września 2017 r. na podstawie art. 1 ustawy z dnia 10 lutego 2017 r. – Przepisy wprowadzające ustawę o Krajowym Ośrodku Wsparcia Rolnictwa (Dz. U. poz. 624 i 1503), która weszła w życie z dniem 1 września 2017 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 294."
+  ]
+}

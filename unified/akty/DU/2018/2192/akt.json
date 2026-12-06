@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2018/2192",
+  "adres": "Dz.U. 2018 poz. 2192",
+  "tytul": "Ustawa z dnia 23 października 2018 r. o Funduszu Solidarnościowym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-10-23",
+  "data_wejscia_w_zycie": "2019-01-01",
+  "data_ostatniej_zmiany": "2026-11-25T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1848, z 2026 r. poz. 986.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20182192Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/2192/text/U/D20182192Lj.pdf",
+    "sha256": "b55c27d17d1d05e9eb7b3d651f56e86f58ee48c166cbfd8595a9d494d35e1462",
+    "strony": 16,
+    "jednostek": 214
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 232, 854, 858, 859, 863, 1572, 1585, 1593, 1615 i 1635."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 21 zawiera zmiany do ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 22 zawiera zmiany do ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 23 zawiera zmiany do ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1848, z 2026 r. poz. 986."
+  ]
+}

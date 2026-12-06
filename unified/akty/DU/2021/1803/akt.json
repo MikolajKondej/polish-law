@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2021/1803",
+  "adres": "Dz.U. 2021 poz. 1803",
+  "tytul": "Ustawa z dnia 29 września 2021 r. o rekompensacie w związku z wprowadzeniem stanu wyjątkowego na obszarze części województwa podlaskiego oraz części województwa lubelskiego w 2021 r.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2021-09-29",
+  "data_wejscia_w_zycie": "2021-10-04",
+  "data_ostatniej_zmiany": "2024-03-14T12:27:45",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 425.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20211803Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2021/1803/text/U/D20211803Lj.pdf",
+    "sha256": "8d0ceb46e64319be3618866adce2670cc849aeb99339f09195340c6c85401c7b",
+    "strony": 4,
+    "jednostek": 25
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 4 października 2021 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 425."
+  ]
+}

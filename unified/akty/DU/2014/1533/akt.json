@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2014/1533",
+  "adres": "Dz.U. 2014 poz. 1533",
+  "tytul": "Ustawa z dnia 26 września 2014 r. o Polskiej Agencji Kosmicznej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2014-09-26",
+  "data_wejscia_w_zycie": "2015-02-07",
+  "data_ostatniej_zmiany": "2026-04-09T12:33:49",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 1957, z 2026 r. poz. 465.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20141533Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2014/1533/text/U/D20141533Lj.pdf",
+    "sha256": "6625d67974b70b30d2c12a623baf9552b3018c3400cc4034cbc05809f6f0fabf",
+    "strony": 22,
+    "jednostek": 342
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2019 r. poz. 1622, 1649, 2020 i 2473 oraz z 2020 r. poz. 284, 374, 568, 695 i 1175."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 834, 1222, 1473, 1572 i 1907 oraz z 2025 r. poz. 1795."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 6 listopada 2014 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 1957, z 2026 r. poz. 465."
+  ]
+}

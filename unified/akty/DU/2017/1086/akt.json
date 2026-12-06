@@ -1,0 +1,55 @@
+{
+  "schemat": 1,
+  "id": "DU/2017/1086",
+  "adres": "Dz.U. 2017 poz. 1086",
+  "tytul": "Ustawa z dnia 25 maja 2017 r. o restytucji narodowych dóbr kultury",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2017-05-25",
+  "data_wejscia_w_zycie": "2017-06-20",
+  "data_ostatniej_zmiany": "2024-03-14T20:30:57",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1591.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20171086Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2017/1086/text/U/D20171086Lj.pdf",
+    "sha256": "e19488ac867c8b48766c0fc428f9122f45e6b9cf88174828951f86a8f7270708",
+    "strony": 31,
+    "jednostek": 261
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa wdraża dyrektywę Parlamentu Europejskiego i Rady 2014/60/UE z dnia 15 maja 2014 r. w sprawie zwrotu dóbr kultury wyprowadzonych niezgodnie z prawem z terytorium państwa członkowskiego, zmieniającą rozporządzenie (UE) nr 1024/2012 (Dz. Urz. UE L 159 z 28.05.2014, str. 1 oraz Dz. Urz. UE L 147 z 12.06.2015, str. 24)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 354 z 28.12.2013, str. 132, Dz. Urz. UE L 159 z 28.05.2014, str. 1, Dz. Urz. UE L 159 z 28.05.2014, str. 11, Dz. Urz. UE L 147 z 12.06.2015, str. 24, Dz. Urz. UE L 200 z 26.07.2016, str. 1 oraz Dz. Urz. UE L 252 z 16.09.2016, str. 53."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiana wymienionej dyrektywy została ogłoszona w Dz. Urz. UE L 147 z 12.06.2015, str. 24."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2018 r. poz. 1467, 1499, 1544, 1629, 1637, 1693, 2385 i 2432 oraz z 2019 r. poz. 55, 60, 1043 i 1146."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 93 z 28.03.2014, str. 86."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 lipca 2019 r. w sprawie ogłoszenia jednolitego tekstu ustawy o restytucji narodowych dóbr kultury (Dz. U. poz. 1591)."
+    },
+    {
+      "numer": 7,
+      "tekst": "Ustawa została ogłoszona w dniu 5 czerwca 2017 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1591."
+  ]
+}

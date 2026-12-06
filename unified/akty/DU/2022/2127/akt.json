@@ -1,0 +1,51 @@
+{
+  "schemat": 1,
+  "id": "DU/2022/2127",
+  "adres": "Dz.U. 2022 poz. 2127",
+  "tytul": "Ustawa z dnia 7 października 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców energii elektrycznej w 2023 roku oraz w 2024 roku w związku z sytuacją na rynku energii elektrycznej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2022-10-07",
+  "data_wejscia_w_zycie": "2022-10-18",
+  "data_ostatniej_zmiany": "2026-07-07T14:03:28",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1288, 1831, z 2025 r. poz. 565, 1812, z 2026 r. poz. 815.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20222127Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2022/2127/text/U/D20222127Lj.pdf",
+    "sha256": "b0ed4bfa0e6889fb06084b95c484598902126ed7bceb5a71efdf46e932f41405",
+    "strony": 53,
+    "jednostek": 454
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 695, 1086, 1262, 1478, 1747, 2157 i 2255, z 2021 r. poz. 1535 i 2368, z 2022 r. poz. 64, 202, 1561, 1692, 1730, 1967, 2127, 2236 i 2687, z 2023 r. poz. 295, 556, 803, 1641, 1785 i 2760 oraz z 2024 r. poz. 834, 859 i 1089."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1273, 1407, 1429, 1641, 1693 i 1872 oraz z 2024 r. poz. 858 i 1089."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 43 zawiera zmiany do ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 45 zawiera zmiany do ustawy z dnia 14 grudnia 2012 r. o odpadach."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 51 zawiera zmiany do ustawy z dnia 15 września 2022 r. o szczególnych rozwiązaniach w zakresie niektórych źródeł ciepła w związku z sytuacją na rynku paliw."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 17 października 2022 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1288, 1831, z 2025 r. poz. 565, 1812, z 2026 r. poz. 815."
+  ]
+}

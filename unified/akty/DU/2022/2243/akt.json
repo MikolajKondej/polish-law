@@ -1,0 +1,79 @@
+{
+  "schemat": 1,
+  "id": "DU/2022/2243",
+  "adres": "Dz.U. 2022 poz. 2243",
+  "tytul": "Ustawa z dnia 27 października 2022 r. o środkach nadzwyczajnych mających na celu ograniczenie wysokości cen energii elektrycznej oraz wsparciu niektórych odbiorców w latach 2023-2025",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2022-10-27",
+  "data_wejscia_w_zycie": "2022-11-04",
+  "data_ostatniej_zmiany": "2026-10-29T14:49:05",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1622, 1831, z 2025 r. poz. 290, 1302, z 2026 r. poz. 32, 1348.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20222243Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2022/2243/text/U/D20222243Lj.pdf",
+    "sha256": "15582b449ebb78fc0725de2f0e232b0538b99cf95d78d9438675c3749f6f6a84",
+    "strony": 81,
+    "jednostek": 782
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa służy stosowaniu rozporządzenia Rady (UE) 2022/1854 z dnia 6 października 2022 r. w sprawie interwencji w sytuacji nadzwyczajnej w celu rozwiązania problemu wysokich cen energii (Dz. Urz. UE LI 261 z 07.10.2022, str. 1)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 329 z 15.12.2015, str. 28, Dz. Urz. UE L 149 z 07.06.2016, str. 10, Dz. Urz. UE L 156 z 20.06.2017, str. 1, Dz. Urz. UE L 236 z 14.09.2017, str. 28, Dz. Urz. UE L 26 z 31.01.2018, str. 53, Dz. Urz. UE L 215 z 07.07.2020, str. 3, Dz. Urz. UE L 89 z 16.03.2021, str. 1, Dz. Urz. UE L 270 z 29.07.2021, str. 39, Dz. Urz. UE L 119 z 05.05.2023, str. 159 oraz Dz. Urz. UE L 167 z 30.06.2023, str. 1."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1088, 1234, 1672, 1872 i 2005 oraz z 2024 r. poz. 124, 227 i 1089."
+    },
+    {
+      "numer": 4,
+      "tekst": "Obecnie ogólne określenie przedmiotu ustawy brzmi: o przeciwdziałaniu przemocy domowej, na podstawie art. 1 pkt 1 ustawy z dnia 9 marca 2023 r. o zmianie ustawy o przeciwdziałaniu przemocy w rodzinie oraz niektórych innych ustaw (Dz. U. poz. 535), która weszła w życie z dniem 22 czerwca 2023 r."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 62 z 23.02.2021, str. 24 oraz Dz. Urz. UE L 147 z 30.05.2022, str. 27."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2019 r. poz. 412, 1210, 1495 i 1532, z 2021 r. poz. 1093, z 2022 r. poz. 202, 1477, 1692, 2243 i 2687, z 2023 r. poz. 1785 i 2760 oraz z 2024 r. poz. 859."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 695, 1086, 1262, 1478, 1747, 2157 i 2255, z 2021 r. poz. 1535 i 2368, z 2022 r. poz. 64, 202, 1561, 1692, 1730, 1967, 2127, 2236 i 2687, z 2023 r. poz. 295, 556, 803, 1641, 1785 i 2760 oraz z 2024 r. poz. 834, 859 i 1089."
+    },
+    {
+      "numer": 8,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 152 z 03.06.2022, str. 45."
+    },
+    {
+      "numer": 9,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 1477, 1692, 1723, 2127 i 2687 oraz z 2023 r. poz. 2760."
+    },
+    {
+      "numer": 10,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1429, 1606, 1615, 1667, 1860 i 2760 oraz z 2024 r. poz. 858, 859, 863, 1222 i 1237."
+    },
+    {
+      "numer": 11,
+      "tekst": "Artykuł 33 zawiera zmiany do ustawy z dnia 8 grudnia 2017 r. o rynku mocy."
+    },
+    {
+      "numer": 12,
+      "tekst": "Artykuł 36 zawiera zmiany do ustawy z dnia 15 września 2022 r. o szczególnych rozwiązaniach w zakresie niektórych źródeł ciepła w związku z sytuacją na rynku paliw."
+    },
+    {
+      "numer": 13,
+      "tekst": "Ustawa została ogłoszona w dniu 3 listopada 2022 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1622, 1831, z 2025 r. poz. 290, 1302, z 2026 r. poz. 32, 1348."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2016/744",
+  "adres": "Dz.U. 2016 poz. 744",
+  "tytul": "Ustawa z dnia 1 kwietnia 2016 r. o zakazie propagowania komunizmu lub innego ustroju totalitarnego przez nazwy jednostek organizacyjnych, jednostek pomocniczych gminy, budowli, obiektów i urządzeń użyteczności publicznej oraz pomniki",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2016-04-01",
+  "data_wejscia_w_zycie": "2016-09-02",
+  "data_ostatniej_zmiany": "2025-12-16T15:01:54",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2018 r. poz. 1103",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20160744Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2016/744/text/U/D20160744Lj.pdf",
+    "sha256": "2831eb462a8a0e552defd18c19930a467d3d209f32fa6ed15679d3385b67a369",
+    "strony": 5,
+    "jednostek": 47
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 1 czerwca 2016 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2018 r. poz. 1103"
+  ]
+}

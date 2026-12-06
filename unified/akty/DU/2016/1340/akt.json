@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2016/1340",
+  "adres": "Dz.U. 2016 poz. 1340",
+  "tytul": "Ustawa z dnia 19 lipca 2016 r. o dostępie do zasobów genetycznych i podziale korzyści z ich wykorzystania",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2016-07-19",
+  "data_wejscia_w_zycie": "2016-09-10",
+  "data_ostatniej_zmiany": "2026-06-03T14:05:49",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 705.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20161340Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2016/1340/text/U/D20161340Lj.pdf",
+    "sha256": "287a56a3bd0ec31e1e850d7b46a0c63c157a8a2ea6ef67d6524b615d37ce3d15",
+    "strony": 7,
+    "jednostek": 89
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa służy stosowaniu rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 511/2014 z dnia 16 kwietnia 2014 r. w sprawie środków zapewniających zgodność użytkowników w Unii z wymogami wynikającymi z Protokołu z Nagoi dotyczącego dostępu do zasobów genetycznych oraz uczciwego i sprawiedliwego podziału korzyści wynikających z wykorzystania tych zasobów (Dz. Urz. UE L 150 z 20.05.2014, str. 59) oraz rozporządzenia wykonawczego Komisji (UE) 2015/1866 z dnia 13 października 2015 r. ustanawiającego szczegółowe zasady wykonania rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 511/2014 w odniesieniu do rejestru kolekcji, monitorowania zgodności użytkowników i najlepszych praktyk (Dz. Urz. UE L 275 z 20.10.2015, str. 4)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 26 sierpnia 2016 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 705."
+  ]
+}

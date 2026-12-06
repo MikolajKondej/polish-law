@@ -1,0 +1,29 @@
+{
+  "schemat": 1,
+  "id": "DU/2016/2176",
+  "adres": "Dz.U. 2016 poz. 2176",
+  "tytul": "Ustawa z dnia 15 grudnia 2016 r. o ustanowieniu \"Programu modernizacji Służby Więziennej w latach 2017-2020\"",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2016-12-15",
+  "data_wejscia_w_zycie": "2017-01-01",
+  "data_ostatniej_zmiany": "2024-03-14T21:31:28",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20162176Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2016/2176/text/U/D20162176Lj.pdf",
+    "sha256": "aaf8ca627cc3727dcc1e231ff8715b6772f451729f84fbcc7976586eaa4e101f",
+    "strony": 5,
+    "jednostek": 54
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2019 r. poz. 1622, 1649, 2020 i 2473 oraz z 2020 r. poz. 284, 374, 568 i 695."
+    }
+  ],
+  "noty_na_marginesie": []
+}

@@ -1,0 +1,29 @@
+{
+  "schemat": 1,
+  "id": "DU/2017/973",
+  "adres": "Dz.U. 2017 poz. 973",
+  "tytul": "Ustawa z dnia 7 kwietnia 2017 r. o ustanowieniu Krzyża Zachodniego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2017-04-07",
+  "data_wejscia_w_zycie": "2017-11-19",
+  "data_ostatniej_zmiany": "2024-03-14T20:34:44",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20170973Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2017/973/text/U/D20170973Lj.pdf",
+    "sha256": "c49aca5acd792802c0d99b1648222aad9796ca731e7a3f796942c4871d7e6225",
+    "strony": 4,
+    "jednostek": 22
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 18 maja 2017 r. awers 1:1 Załącznik do ustawy z dnia 7 kwietnia 2017 r. rewers 1:1"
+    }
+  ],
+  "noty_na_marginesie": []
+}

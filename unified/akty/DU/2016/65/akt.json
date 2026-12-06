@@ -1,0 +1,55 @@
+{
+  "schemat": 1,
+  "id": "DU/2016/65",
+  "adres": "Dz.U. 2016 poz. 65",
+  "tytul": "Ustawa z dnia 22 grudnia 2015 r. o zasadach uznawania kwalifikacji zawodowych nabytych w państwach członkowskich Unii Europejskiej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2015-12-22",
+  "data_wejscia_w_zycie": "2016-01-18",
+  "data_ostatniej_zmiany": "2026-02-19T14:26:40",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 166.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20160065Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2016/65/text/U/D20160065Lj.pdf",
+    "sha256": "bb63573d7126a6daabc521328e80bb337aca75a5fa50c8262801f6d16508b66d",
+    "strony": 51,
+    "jednostek": 547
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia: 1) dyrektywy 2005/36/WE Parlamentu Europejskiego i Rady z dnia 7 września 2005 r. w sprawie uznawania kwalifikacji zawodowych (Dz. Urz. UE L 255 z 30.09.2005, str. 22, Dz. Urz. UE L 363 z 20.12.2006, str. 141, Dz. Urz. UE L 271 z 16.10.2007, str. 18, Dz. Urz. UE L 320 z 06.12.2007, str. 3, Dz. Urz. UE L 93 z 04.04.2008, str. 28, Dz. Urz. UE L 205 z 01.08.2008, str. 10, Dz. Urz. UE L 311 z 21.11.2008, str. 1, Dz. Urz. UE L 93 z 07.04.2009, str. 11, Dz. Urz. UE L 59 z 04.03.2011, str. 4, Dz. Urz. UE L 112 z 24.04.2012, str. 21, Dz. Urz. UE L 180 z 12.07.2012, str. 9, Dz. Urz. UE L 158 z 10.06.2013, str. 368, Dz. Urz. UE L 354 z 28.12.2013, str. 132, Dz. Urz. UE L 305 z 24.10.2014, str. 115, Dz. Urz. UE L 177 z 08.07.2015, str. 60, Dz. Urz. UE L 134 z 24.05.2016, str. 135, Dz. Urz. UE L 317 z 01.12.2017, str. 119, Dz. Urz. UE L 104 z 15.04.2019, str. 1 oraz Dz. Urz. UE L 131 z 24.04.2020, str. 1); 2) dyrektywy Parlamentu Europejskiego i Rady (UE) 2018/958 z dnia 28 czerwca 2018 r. w sprawie analizy proporcjonalności przed przyjęciem nowych regulacji dotyczących zawodów (Dz. Urz. UE L 173 z 09.07.2018, str. 25); 3) dyrektywy Parlamentu Europejskiego i Rady (UE) 2021/1883 z dnia 20 października 2021 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w celu zatrudnienia w zawodzie wymagającym wysokich kwalifikacji oraz uchylenia dyrektywy Rady 2009/50/WE (Dz. Urz. UE L 382 z 28.10.2021, str. 1)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 61 zawiera zmiany do ustawy z dnia 21 grudnia 1990 r. o zawodzie lekarza weterynarii i izbach lekarsko-weterynaryjnych."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 62 zawiera zmiany do ustawy z dnia 19 kwietnia 1991 r. o izbach aptekarskich."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 64 zawiera zmiany do ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 69 zawiera zmiany do ustawy z dnia 15 grudnia 2000 r. o samorządach zawodowych architektów oraz inżynierów budownictwa."
+    },
+    {
+      "numer": 6,
+      "tekst": "Artykuł 83 zawiera zmiany do ustawy z dnia 15 lipca 2011 r. o zawodach pielęgniarki i położnej."
+    },
+    {
+      "numer": 7,
+      "tekst": "Artykuł 68 zawiera zmiany do ustawy z dnia 4 września 1997 r. o działach administracji rządowej."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 166."
+  ]
+}

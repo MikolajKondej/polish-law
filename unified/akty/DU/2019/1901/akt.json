@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2019/1901",
+  "adres": "Dz.U. 2019 poz. 1901",
+  "tytul": "Ustawa z dnia 31 lipca 2019 r. o wsparciu finansowym armatorów śródlądowych, Funduszu Żeglugi Śródlądowej i Funduszu Rezerwowym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2019-07-31",
+  "data_wejscia_w_zycie": "2019-11-09",
+  "data_ostatniej_zmiany": "2026-05-22T15:07:23",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 503, z 2026 r. poz. 635.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20191901Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2019/1901/text/U/D20191901Lj.pdf",
+    "sha256": "60ea23e4ed88b45d1777263638511ecd1146f0f1b6d33d69caf92443f289b5ce",
+    "strony": 28,
+    "jednostek": 428
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa służy stosowaniu rozporządzenia Rady (WE) nr 718/1999 z dnia 29 marca 1999 r. w sprawie polityki w zakresie zdolności przewozowych floty wspólnotowej w celu wspierania żeglugi śródlądowej (Dz. Urz. WE L 90 z 02.04.1999, str. 1 – Dz. Urz. UE Polskie wydanie specjalne rozdz. 7, t. 4, str. 271 oraz Dz. Urz. UE L 163 z 29.05.2014, str. 15)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 163 z 29.05.2014, str. 15."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zamieszczony w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 23 lutego 2021 r. w sprawie ogłoszenia jednolitego tekstu ustawy o wsparciu finansowym armatorów śródlądowych, Funduszu Żeglugi Śródlądowej i Funduszu Rezerwowym (Dz. U. poz. 503)."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 8 października 2019 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 503, z 2026 r. poz. 635."
+  ]
+}

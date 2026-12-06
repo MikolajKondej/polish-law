@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2021/2448",
+  "adres": "Dz.U. 2021 poz. 2448",
+  "tytul": "Ustawa z dnia 17 grudnia 2021 r. o ustanowieniu \"Programu modernizacji Policji, Straży Granicznej, Państwowej Straży Pożarnej i Służby Ochrony Państwa w latach 2022-2025\", o ustanowieniu \"Programu modernizacji Służby Więziennej w latach 2022-2025\" oraz o zmianie ustawy o Policji i niektórych innych ustaw",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2021-12-17",
+  "data_wejscia_w_zycie": "2022-01-01",
+  "data_ostatniej_zmiany": "2024-03-14T12:28:31",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 86.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20212448Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2021/2448/text/U/D20212448Lj.pdf",
+    "sha256": "324bf1a89ca712b96ebc5f23d187bbe73eebe0db8a522e02eb2e558a765db24f",
+    "strony": 18,
+    "jednostek": 142
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1273, 1407, 1429, 1641, 1693 i 1872."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zamieszczone w obwieszczeniu Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 16 stycznia 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy o ustanowieniu „Programu modernizacji Policji, Straży Granicznej, Państwowej Straży Pożarnej i Służby Ochrony Państwa w latach 2022–2025”, o ustanowieniu „Programu modernizacji Służby Więziennej w latach 2022– 2025” oraz o zmianie ustawy o Policji i niektórych innych ustaw (Dz. U. poz. 86)."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 86."
+  ]
+}

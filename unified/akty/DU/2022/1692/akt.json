@@ -1,0 +1,55 @@
+{
+  "schemat": 1,
+  "id": "DU/2022/1692",
+  "adres": "Dz.U. 2022 poz. 1692",
+  "tytul": "Ustawa z dnia 5 sierpnia 2022 r. o dodatku węglowym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2022-08-05",
+  "data_wejscia_w_zycie": "2022-08-12",
+  "data_ostatniej_zmiany": "2024-09-04T13:57:32",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1207.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20221692Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2022/1692/text/U/D20221692Lj.pdf",
+    "sha256": "3e37ce84995e310e6aac85aa7acb8dc2563eb75a219408766571632282812d44",
+    "strony": 13,
+    "jednostek": 113
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 695, 1086, 1262, 1478, 1747, 2157 i 2255, z 2021 r. poz. 1535 i 2368, z 2022 r. poz. 64, 202, 1561, 1692, 1730, 1967, 2127, 2236 i 2687, z 2023 r. poz. 295, 556, 803, 1641, 1785 i 2760 oraz z 2024 r. poz. 834, 859 i 1089."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 19 zawiera zmiany do ustawy z dnia 31 marca 2020 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz niektórych innych ustaw."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 23 zawiera zmiany do ustawy z dnia 23 czerwca 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców niektórych paliw stałych w związku z sytuacją na rynku tych paliw."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 17 zawiera zmiany do ustawy z dnia 28 grudnia 2018 r. o zmianie ustawy o podatku akcyzowym oraz niektórych innych ustaw."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 10 zawiera zmiany do ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe."
+    },
+    {
+      "numer": 6,
+      "tekst": "Artykuł 14 zawiera zmiany do ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych."
+    },
+    {
+      "numer": 7,
+      "tekst": "Ustawa została ogłoszona w dniu 11 sierpnia 2022 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1207."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2014/616",
+  "adres": "Dz.U. 2014 poz. 616",
+  "tytul": "Ustawa z dnia 4 kwietnia 2014 r. o świadczeniach odszkodowawczych przysługujących w razie wypadku lub choroby pozostających w związku ze służbą",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2014-04-04",
+  "data_wejscia_w_zycie": "2014-07-01",
+  "data_ostatniej_zmiany": "2024-03-14T20:16:13",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 2015.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20140616Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2014/616/text/U/D20140616Lj.pdf",
+    "sha256": "848c0f7ef715432cc2b2559b38a79967044296c5bbc380c3bfc523920014c042",
+    "strony": 23,
+    "jednostek": 282
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Artykuł 44 zawiera zmiany do ustawy z dnia 16 marca 2001 r. o Biurze Ochrony Rządu."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1983 r. poz. 79, z 1985 r. poz. 85 i 181, z 1989 r. poz. 192, z 2001 r. poz. 877 oraz z 2004 r. poz. 411."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa weszła w życie z dniem 1 lipca 2014 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 2015."
+  ]
+}

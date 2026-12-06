@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2014/498",
+  "adres": "Dz.U. 2014 poz. 498",
+  "tytul": "Ustawa z dnia 14 marca 2014 r. o zasadach prowadzenia zbiórek publicznych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2014-03-14",
+  "data_wejscia_w_zycie": "2014-07-18",
+  "data_ostatniej_zmiany": "2026-11-05T10:51:52",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 1672.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20140498Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2014/498/text/U/D20140498Lj.pdf",
+    "sha256": "ea4a7fbd804536747b1c122d11b8fd75957f07712ac301938aaec707ae86d584",
+    "strony": 10,
+    "jednostek": 133
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 17 kwietnia 2014 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 1672."
+  ]
+}

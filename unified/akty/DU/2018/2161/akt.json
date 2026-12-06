@@ -1,0 +1,55 @@
+{
+  "schemat": 1,
+  "id": "DU/2018/2161",
+  "adres": "Dz.U. 2018 poz. 2161",
+  "tytul": "Ustawa z dnia 23 października 2018 r. o Rządowym Funduszu Rozwoju Dróg",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-10-23",
+  "data_wejscia_w_zycie": "2018-12-04",
+  "data_ostatniej_zmiany": "2026-05-22T15:36:23",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 94, z 2026 r. poz. 635.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20182161Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/2161/text/U/D20182161Lj.pdf",
+    "sha256": "e71fa3616209be54ee3fffc289e71083419fc0d8084ee11770c20bd0260bb246",
+    "strony": 55,
+    "jednostek": 770
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 834, 1089, 1222, 1847, 1853, 1881, 1914, 1940 i 1946."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 2760 oraz z 2024 r. poz. 858, 859, 1222, 1473, 1572, 1615 i 1964."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 309 z 25.11.2005, str. 1, Dz. Urz. UE L 39 z 10.02.2007, str. 1, Dz. Urz. UE L 61 z 05.03.2008, str. 1, Dz. Urz. UE L 311 z 21.11.2008, str. 1, Dz. Urz. UE L 13 z 18.01.2011, str. 3, Dz. Urz. UE L 158 z 10.06.2013, str. 13, Dz. Urz. UE L 342 z 18.12.2013, str. 1, Dz. Urz. UE L 241 z 13.08.2014, str. 1, Dz. Urz. UE L 322 z 29.11.2016, str. 1, Dz. Urz. UE L 350 z 29.12.2017, str. 1 oraz Dz. Urz. UE L 270 z 24.10.2019, str. 1."
+    },
+    {
+      "numer": 4,
+      "tekst": "Obecnie ogólne określenie przedmiotu ustawy brzmi: o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych, na podstawie art. 13 pkt 1 ustawy z dnia 7 lipca 2022 r. o zmianie niektórych ustaw w zakresie sposobu finansowania programów mieszkaniowych (Dz. U. poz. 1561), która weszła w życie z dniem 10 sierpnia 2022 r."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 834, 1089, 1222, 1248, 1585, 1871 i 1907 oraz z 2025 r. poz. 39."
+    },
+    {
+      "numer": 6,
+      "tekst": "Artykuł 42 zawiera zmiany do ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego."
+    },
+    {
+      "numer": 7,
+      "tekst": "Ustawa została ogłoszona w dniu 19 listopada 2018 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 94, z 2026 r. poz. 635."
+  ]
+}

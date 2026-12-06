@@ -1,0 +1,55 @@
+{
+  "schemat": 1,
+  "id": "DU/2019/42",
+  "adres": "Dz.U. 2019 poz. 42",
+  "tytul": "Ustawa z dnia 14 grudnia 2018 r. o promowaniu energii elektrycznej z wysokosprawnej kogeneracji",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-12-14",
+  "data_wejscia_w_zycie": "2019-01-25",
+  "data_ostatniej_zmiany": "2026-12-01T10:54:48",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 602, z 2026 r. poz. 516, 900, 1347.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20190042Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2019/42/text/U/D20190042Lj.pdf",
+    "sha256": "478ff69d16ab17178c5f034c34989c06cc4c842a9774a608a56d10fd6cf1bc6b",
+    "strony": 103,
+    "jednostek": 1199
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa utraciła moc z dniem 1 października 2016 r. na podstawie art. 59 ustawy z dnia 20 maja 2016 r. o efektywności energetycznej (Dz. U. poz. 831), która weszła w życie z dniem 1 października 2016 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 338 z 13.11.2004, str. 18, Dz. Urz. UE L 8 z 13.01.2009, str. 3, Dz. Urz. UE L 87 z 31.03.2009, str. 109, Dz. Urz. UE L 140 z 05.06.2009, str. 63, Dz. Urz. UE L 112 z 24.04.2012, str. 21, Dz. Urz. UE L 113 z 25.04.2013, str. 1, Dz. Urz. UE L 343 z 19.12.2013, str. 1, Dz. Urz. UE L 129 z 30.04.2014, str. 1, Dz. Urz. UE L 264 z 09.10.2015, str. 1, Dz. Urz. UE L 280 z 24.10.2015, str. 39, Dz. Urz. UE L 350 z 29.12.2017, str. 7 oraz Dz. Urz. UE L 76 z 19.03.2018, str. 3."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 113 z 25.04.2013, str. 24, Dz. Urz. UE L 141 z 28.05.2013, str. 28 oraz Dz. Urz. UE L 156 z 19.06.2018, str. 75."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 95 zawiera zmiany do ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 96 zawiera zmiany do ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska."
+    },
+    {
+      "numer": 6,
+      "tekst": "Artykuł 97 zawiera zmiany do ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii."
+    },
+    {
+      "numer": 7,
+      "tekst": "Ustawa została ogłoszona w dniu 10 stycznia 2019 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 602, z 2026 r. poz. 516, 900, 1347."
+  ]
+}

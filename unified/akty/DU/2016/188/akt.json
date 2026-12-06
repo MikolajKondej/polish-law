@@ -1,0 +1,37 @@
+{
+  "schemat": 1,
+  "id": "DU/2016/188",
+  "adres": "Dz.U. 2016 poz. 188",
+  "tytul": "Ustawa z dnia 15 stycznia 2016 r. o jednorazowym dodatku pieniężnym dla niektórych emerytów, rencistów i osób pobierających świadczenia przedemerytalne, zasiłki przedemerytalne, emerytury pomostowe albo nauczycielskie świadczenia kompensacyjne w 2016 r.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2016-01-15",
+  "data_wejscia_w_zycie": "2016-03-01",
+  "data_ostatniej_zmiany": "2024-03-14T21:32:23",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20160188Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2016/188/text/U/D20160188Lj.pdf",
+    "sha256": "3ee348a5e704ad581befcde764768494a7a89c2620830ba7301f96513169b717",
+    "strony": 4,
+    "jednostek": 49
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2015 r. poz. 509, 694, 1066, 1224, 1309, 1311, 1418, 1595 i 1781 oraz z 2016 r. poz. 147, 437, 633, 960 i 1579."
+    },
+    {
+      "numer": 2,
+      "tekst": "Dodany przez art. 1 ustawy z dnia 25 lutego 2016 r. o zmianie ustawy o jednorazowym dodatku pieniężnym dla niektórych emerytów, rencistów i osób pobierających świadczenia przedemerytalne, zasiłki przedemerytalne, emerytury pomostowe albo nauczycielskie świadczenia kompensacyjne w 2016 r. (Dz. U. poz. 366), która weszła w życie z dniem 19 marca 2016 r., z mocą od dnia 1 marca 2016 r."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zamieszczony w obwieszczeniu."
+    }
+  ],
+  "noty_na_marginesie": []
+}

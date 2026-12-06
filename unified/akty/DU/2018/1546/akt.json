@@ -1,0 +1,29 @@
+{
+  "schemat": 1,
+  "id": "DU/2018/1546",
+  "adres": "Dz.U. 2018 poz. 1546",
+  "tytul": "Ustawa z dnia 15 czerwca 2018 r. o ustanowieniu Medalu Stulecia Odzyskanej Niepodległości",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-06-15",
+  "data_wejscia_w_zycie": "2018-08-25",
+  "data_ostatniej_zmiany": "2024-03-14T21:18:16",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20181546Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/1546/text/U/D20181546Lj.pdf",
+    "sha256": "b7954408d90389b9bd3f14dc9b0e5bc5ff33402416b6bcd46936d195b5fa8bc1",
+    "strony": 6,
+    "jednostek": 26
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 10 sierpnia 2018 r."
+    }
+  ],
+  "noty_na_marginesie": []
+}

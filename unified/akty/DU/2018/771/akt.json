@@ -1,0 +1,68 @@
+{
+  "schemat": 1,
+  "id": "DU/2018/771",
+  "adres": "Dz.U. 2018 poz. 771",
+  "tytul": "Ustawa z dnia 22 marca 2018 r. o komornikach sądowych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-03-22",
+  "data_wejscia_w_zycie": "2019-01-01",
+  "data_ostatniej_zmiany": "2026-07-14T16:03:45",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 882.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20180771Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/771/text/U/D20180771Lj.pdf",
+    "sha256": "cfb27244150c97ee92410346be1853e3bf81f32520c86cb43fc05561781ad228",
+    "strony": 128,
+    "jednostek": 1674
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1863, z 2025 r. poz. 146, 820, 923, 1014, 1069, 1216 i 1556 oraz z 2026 r. poz. 176, 340, 484 i 644."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1907, z 2025 r. poz. 526, 820, 1172, 1178 i 1609 oraz z 2026 r. poz. 26 i 370."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 769, 794, 1165, 1173 i 1235 oraz z 2026 r. poz. 252."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1907, z 2025 r. poz. 526, 820, 1172, 1178 i 1609 oraz z 2026 r. poz. 26 i 370."
+    },
+    {
+      "numer": 6,
+      "tekst": "Artykuł 269 zawiera zmiany do ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych."
+    },
+    {
+      "numer": 7,
+      "tekst": "Artykuł 261 zawiera zmiany do ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego."
+    },
+    {
+      "numer": 8,
+      "tekst": "Artykuł 276 zawiera zmiany do ustawy z dnia 24 września 2010 r. o ewidencji ludności."
+    },
+    {
+      "numer": 9,
+      "tekst": "Ustawa została ogłoszona w dniu 25 kwietnia 2018 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 882.",
+    "Nowe brzmienie pkt 1 w ust. 1 w art. 19 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26).",
+    "Nowe brzmienie art. 26 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26).",
+    "Nowe brzmienie ust. 2 w art. 97 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26).",
+    "Nowe brzmienie art. 141 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26).",
+    "Nowe brzmienie pkt 3 w ust. 1 w art. 144 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26)."
+  ]
+}

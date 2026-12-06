@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2016/669",
+  "adres": "Dz.U. 2016 poz. 669",
+  "tytul": "Ustawa z dnia 13 kwietnia 2016 r. o bezpieczeństwie obrotu prekursorami materiałów wybuchowych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2016-04-13",
+  "data_wejscia_w_zycie": "2016-08-15",
+  "data_ostatniej_zmiany": "2024-03-14T21:23:02",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2019 r. poz. 994.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20160669Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2016/669/text/U/D20160669Lj.pdf",
+    "sha256": "3d4797bf7def28edc773b5159ce6118719360eb8d6aa4d52d5c23fc9a138b05c",
+    "strony": 6,
+    "jednostek": 79
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa służy stosowaniu rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 98/2013 z dnia 15 stycznia 2013 r. w sprawie wprowadzania do obrotu i używania prekursorów materiałów wybuchowych (Dz. Urz. UE L 39 z 09.02.2013, str. 1)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 16 maja 2016 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2019 r. poz. 994."
+  ]
+}

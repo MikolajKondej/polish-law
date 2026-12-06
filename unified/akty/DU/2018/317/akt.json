@@ -1,0 +1,99 @@
+{
+  "schemat": 1,
+  "id": "DU/2018/317",
+  "adres": "Dz.U. 2018 poz. 317",
+  "tytul": "Ustawa z dnia 11 stycznia 2018 r. o elektromobilności i paliwach alternatywnych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-01-11",
+  "data_wejscia_w_zycie": "2018-02-22",
+  "data_ostatniej_zmiany": "2026-11-20T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1243.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20180317Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/317/text/U/D20180317Lj.pdf",
+    "sha256": "4437ba22a91f893de426bbf4a770e5f7531933b68bc5b8073206040c03b70065",
+    "strony": 67,
+    "jednostek": 773
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża dyrektywę Parlamentu Europejskiego i Rady 2014/94/UE z dnia 22 października 2014 r. w sprawie rozwoju infrastruktury paliw alternatywnych (Dz. Urz. UE L 307 z 28.10.2014, str. 1), dyrektywę Parlamentu Europejskiego i Rady (UE) 2019/1161 z dnia 20 czerwca 2019 r. zmieniającą dyrektywę 2009/33/WE w sprawie promowania ekologicznie czystych i energooszczędnych pojazdów transportu drogowego (Dz. Urz. UE L 188 z 12.07.2019, str. 116), dyrektywę Parlamentu Europejskiego i Rady (UE) 2019/944 z dnia 5 czerwca 2019 r. w sprawie wspólnych zasad rynku wewnętrznego energii elektrycznej oraz zmieniającą dyrektywę 2012/27/UE (Dz. Urz. UE L 158 z 14.06.2019, str. 125) oraz dyrektywę Parlamentu Europejskiego i Rady (UE) 2018/844 z dnia 30 maja 2018 r. zmieniającą dyrektywę 2010/31/UE w sprawie charakterystyki energetycznej budynków i dyrektywę 2012/27/UE w sprawie efektywności energetycznej (Dz. Urz. UE L 156 z 19.06.2018, str. 75)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 820, 1006, 1676, 1734, 1843 i 1872 oraz z 2026 r. poz. 180, 875, 982 i 1073."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 136 z 09.05.2014, str. 10, Dz. Urz. UE L 126 z 14.05.2016, str. 3 oraz Dz. Urz. UE L 128 z 19.05.2017, str. 1."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa utraciła moc na podstawie art. 91 ustawy z dnia 21 stycznia 2021 r. o służbie zagranicznej (Dz. U. z 2026 r. poz. 788), która weszła w życie z dniem 16 czerwca 2021 r."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1080, 1812 i 1863 oraz z 2026 r. poz. 176, 426, 605, 607, 635, 912 i 982."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 195 z 19.06.2020, str. 57."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 19 z 21.01.2021, str. 2."
+    },
+    {
+      "numer": 8,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 108 z 28.04.2011, str. 13, Dz. Urz. UE L 337 z 20.12.2011, str. 27, Dz. Urz. UE L 160 z 21.06.2012, str. 8, Dz. Urz. UE L 28 z 04.02.2015, str. 3, Dz. Urz. UE L 308 z 25.11.2015, str. 11, Dz. Urz. UE L 165 z 23.06.2016, str. 1, Dz. Urz. UE L 95 z 04.04.2019, str. 1 i Dz. Urz. UE L 325 z 16.12.2019, str. 1."
+    },
+    {
+      "numer": 9,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 240 z 16.09.2015, str. 65 i Dz. Urz. UE L 354 z 23.12.2016, str. 22."
+    },
+    {
+      "numer": 10,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 329 z 17.12.2003, str. 1, Dz. Urz. UE L 74 z 15.03.2008, str. 1 i Dz. Urz. UE L 188 z 18.07.2009, str. 14."
+    },
+    {
+      "numer": 11,
+      "tekst": "Artykuł 55 zawiera zmiany do ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym."
+    },
+    {
+      "numer": 12,
+      "tekst": "Artykuł 59 zawiera zmiany do ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym."
+    },
+    {
+      "numer": 13,
+      "tekst": "Artykuł 49 zawiera zmiany do ustawy z dnia 21 marca 1985 r. o drogach publicznych."
+    },
+    {
+      "numer": 14,
+      "tekst": "Artykuł 54 zawiera zmiany do ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne."
+    },
+    {
+      "numer": 15,
+      "tekst": "Artykuł 51 zawiera zmiany do ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych."
+    },
+    {
+      "numer": 16,
+      "tekst": "Artykuł 52 zawiera zmiany do ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych."
+    },
+    {
+      "numer": 17,
+      "tekst": "Artykuł 58 zawiera zmiany do ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym."
+    },
+    {
+      "numer": 18,
+      "tekst": "Ustawa została ogłoszona w dniu 7 lutego 2018 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1243."
+  ]
+}

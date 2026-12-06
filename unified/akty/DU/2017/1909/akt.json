@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2017/1909",
+  "adres": "Dz.U. 2017 poz. 1909",
+  "tytul": "Ustawa z dnia 15 września 2017 r. o Narodowym Instytucie Wolności - Centrum Rozwoju Społeczeństwa Obywatelskiego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2017-09-15",
+  "data_wejscia_w_zycie": "2017-10-28",
+  "data_ostatniej_zmiany": "2026-02-10T14:56:05",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 94.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20171909Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2017/1909/text/U/D20171909Lj.pdf",
+    "sha256": "93b85334ed295e23d6d39bf17a5f962240274d2bc59f7ed33c8fee7c69ee1178",
+    "strony": 22,
+    "jednostek": 328
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 295 i 1598, z 2024 r. poz. 619, 1685 i 1863 oraz z 2025 r. poz. 1218."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 769, 794, 1165, 1173 i 1235."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 39 zawiera zmiany do ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 13 października 2017 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 94."
+  ]
+}

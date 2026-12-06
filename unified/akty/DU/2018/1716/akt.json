@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2018/1716",
+  "adres": "Dz.U. 2018 poz. 1716",
+  "tytul": "Ustawa z dnia 20 lipca 2018 r. o przekształceniu prawa użytkowania wieczystego gruntów zabudowanych na cele mieszkaniowe w prawo własności tych gruntów",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-07-20",
+  "data_wejscia_w_zycie": "2018-10-05",
+  "data_ostatniej_zmiany": "2025-01-20T10:22:55",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 6.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20181716Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/1716/text/U/D20181716Lj.pdf",
+    "sha256": "860016544279860987cd297c41d76ff223dfe634167235dbd6591e490dda79ee",
+    "strony": 19,
+    "jednostek": 178
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Artykuł 15 zawiera zmiany do ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 16 zawiera zmiany do ustawy z dnia 29 lipca 2005 r. o przekształceniu prawa użytkowania wieczystego w prawo własności nieruchomości."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 4 września 2018 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 6."
+  ]
+}

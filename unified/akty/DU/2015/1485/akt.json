@@ -1,0 +1,37 @@
+{
+  "schemat": 1,
+  "id": "DU/2015/1485",
+  "adres": "Dz.U. 2015 poz. 1485",
+  "tytul": "Ustawa z dnia 24 lipca 2015 r. - Prawo o zgromadzeniach",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2015-07-24",
+  "data_wejscia_w_zycie": "2015-10-14",
+  "data_ostatniej_zmiany": "2024-03-14T20:54:38",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20151485Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2015/1485/text/U/D20151485Lj.pdf",
+    "sha256": "b999ae6957c094569abcf23b099f175f184ea572df532a3da64d471b6169fee4",
+    "strony": 8,
+    "jednostek": 150
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ze zmianą wprowadzoną przez art. 759 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. poz. 655), która weszła w życie z dniem 23 kwietnia 2022 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 31 zawiera zmiany do ustawy z dnia 7 maja 1999 r. o ochronie terenów byłych hitlerowskich obozów zagłady."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 29 września 2015 r."
+    }
+  ],
+  "noty_na_marginesie": []
+}

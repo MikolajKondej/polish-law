@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2021/223",
+  "adres": "Dz.U. 2021 poz. 223",
+  "tytul": "Ustawa z dnia 16 grudnia 2020 r. o zbywaniu nieruchomości z rozliczeniem \"lokal za grunt\"",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2020-12-16",
+  "data_wejscia_w_zycie": "2021-04-01",
+  "data_ostatniej_zmiany": "2024-03-14T12:37:01",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1525.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20210223Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2021/223/text/U/D20210223Lj.pdf",
+    "sha256": "f7b1b1d6ae586bee0610c63bfcc5b1702e5908928807dd60c3d547cd71f337d7",
+    "strony": 12,
+    "jednostek": 143
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 16 czerwca 2023 r. w sprawie ogłoszenia jednolitego tekstu ustawy o zbywaniu nieruchomości z rozliczeniem „lokal za grunt” (Dz. U. poz. 1525)."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1525."
+  ]
+}

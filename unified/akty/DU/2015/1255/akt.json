@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2015/1255",
+  "adres": "Dz.U. 2015 poz. 1255",
+  "tytul": "Ustawa z dnia 5 sierpnia 2015 r. o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2015-08-05",
+  "data_wejscia_w_zycie": "2016-01-01",
+  "data_ostatniej_zmiany": "2026-09-29T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 44.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20151255Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2015/1255/text/U/D20151255Lj.pdf",
+    "sha256": "648e2c5276a2f2e4013ac8df5ef15ddc09c2713608e272b8cccabd7ddd5ab83b",
+    "strony": 32,
+    "jednostek": 335
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1841 oraz z 2025 r. poz. 620, 1172, 1302, 1518 i 1661."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1907 oraz z 2025 r. poz. 526, 820, 1172, 1178 i 1609."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 44."
+  ]
+}

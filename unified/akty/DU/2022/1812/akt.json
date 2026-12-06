@@ -1,0 +1,55 @@
+{
+  "schemat": 1,
+  "id": "DU/2022/1812",
+  "adres": "Dz.U. 2022 poz. 1812",
+  "tytul": "Ustawa z dnia 5 sierpnia 2022 r. o ekonomii społecznej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2022-08-05",
+  "data_wejscia_w_zycie": "2022-10-30",
+  "data_ostatniej_zmiany": "2026-07-29T09:30:55",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 806, z 2026 r. poz. 986.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20221812Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2022/1812/text/U/D20221812Lj.pdf",
+    "sha256": "0dda0c285eea954abf28f4deb156029cdfadc3c426eb9d9c48d946462dcecced",
+    "strony": 36,
+    "jednostek": 469
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 854, 1562, 1635 i 1933 oraz z 2025 r. poz. 619, 620 i 622."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 858, 1089, 1165, 1494 i 1961 oraz z 2025 r. poz. 620."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 68 zawiera zmiany do ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 71 zawiera zmiany do ustawy z dnia 12 marca 2004 r. o pomocy społecznej."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 77 zawiera zmiany do ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych."
+    },
+    {
+      "numer": 6,
+      "tekst": "Artykuł 72 zawiera zmiany do ustawy z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy."
+    },
+    {
+      "numer": 7,
+      "tekst": "Ustawa została ogłoszona w dniu 29 sierpnia 2022 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 806, z 2026 r. poz. 986."
+  ]
+}

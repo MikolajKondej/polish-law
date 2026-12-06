@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2017/2184",
+  "adres": "Dz.U. 2017 poz. 2184",
+  "tytul": "Ustawa z dnia 27 października 2017 r. o Ogólnopolskiej Sieci Edukacyjnej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2017-10-27",
+  "data_wejscia_w_zycie": "2017-12-13",
+  "data_ostatniej_zmiany": "2024-12-16T10:57:53",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1768,",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20172184Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2017/2184/text/U/D20172184Lj.pdf",
+    "sha256": "425cd999cf05ab07cb7c94d3d6351abeb670a9b42d21372e809828b77666ea8b",
+    "strony": 11,
+    "jednostek": 121
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 28 listopada 2017 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1768,"
+  ]
+}

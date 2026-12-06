@@ -1,0 +1,63 @@
+{
+  "schemat": 1,
+  "id": "DU/2019/1572",
+  "adres": "Dz.U. 2019 poz. 1572",
+  "tytul": "Ustawa z dnia 4 lipca 2019 r. o systemie instytucji rozwoju",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2019-07-04",
+  "data_wejscia_w_zycie": "2019-09-05",
+  "data_ostatniej_zmiany": "2026-05-25T14:59:05",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 9, 633.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20191572Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2019/1572/text/U/D20191572Lj.pdf",
+    "sha256": "144a7f523ecb8b1f61bdd023e14b0f94594e1e5d0bc15ee082d0a30a6afe13e7",
+    "strony": 36,
+    "jednostek": 441
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1863 oraz z 2025 r. poz. 146, 820, 935, 1069, 1161, 1216 i 1408."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 295 i 1598, z 2024 r. poz. 619, 1685 i 1863 oraz z 2025 r. poz. 1218."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 329 z 15.12.2015, str. 28, Dz. Urz. UE L 149 z 07.06.2016, str. 10, Dz. Urz. UE L 156 z 20.06.2017, str. 1 oraz Dz. Urz. UE L 236 z 14.09.2017, str. 28."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 497, 621, 622, 769, 820, 1203, 1235, 1414, 1417 i 1669."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1863 oraz z 2025 r. poz. 146, 820, 923, 1014, 1069, 1216 i 1556."
+    },
+    {
+      "numer": 7,
+      "tekst": "Artykuł 22 zawiera zmianę do ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych."
+    },
+    {
+      "numer": 8,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2018 r. poz. 2215, 2243 i 2244 oraz z 2019 r. poz. 730, 875 i 1495."
+    },
+    {
+      "numer": 9,
+      "tekst": "Ustawa została ogłoszona w dniu 21 sierpnia 2019 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 9, 633."
+  ]
+}

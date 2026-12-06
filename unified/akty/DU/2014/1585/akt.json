@@ -1,0 +1,36 @@
+{
+  "schemat": 1,
+  "id": "DU/2014/1585",
+  "adres": "Dz.U. 2014 poz. 1585",
+  "tytul": "Ustawa z dnia 23 października 2014 r. o odwróconym kredycie hipotecznym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2014-10-23",
+  "data_wejscia_w_zycie": "2014-12-15",
+  "data_ostatniej_zmiany": "2026-10-08T15:59:44",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 573, z 2026 r. poz. 1206",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20141585Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2014/1585/text/U/D20141585Lj.pdf",
+    "sha256": "a79ec302525d55e7c349042c5b76a392d110c5d6195aa15f2930c0b55f086936",
+    "strony": 13,
+    "jednostek": 159
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2026 r. poz. 176, 331, 340, 644, 846 i 1206."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 14 listopada 2014 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 573, z 2026 r. poz. 1206",
+    "Nowe brzmienie ust. 2 w art. 2 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206)."
+  ]
+}

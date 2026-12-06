@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2014/567",
+  "adres": "Dz.U. 2014 poz. 567",
+  "tytul": "Ustawa z dnia 4 kwietnia 2014 r. o ustaleniu i wypłacie zasiłków dla opiekunów",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2014-04-04",
+  "data_wejscia_w_zycie": "2014-05-15",
+  "data_ostatniej_zmiany": "2024-08-14T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 246.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20140567Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2014/567/text/U/D20140567Lj.pdf",
+    "sha256": "ed1ae13fee3e8d4375735aa85a42d1ebf9874a0a1c78bde738cee7b02c4508ca",
+    "strony": 6,
+    "jednostek": 55
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Wysokość zasiłku jest ustalana na podstawie art. 10 niniejszej ustawy."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1273, 1407, 1429, 1641, 1693 i 1872."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 17 zawiera zmiany do ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 30 kwietnia 2014 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 246."
+  ]
+}

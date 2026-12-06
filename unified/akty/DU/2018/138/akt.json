@@ -1,0 +1,49 @@
+{
+  "schemat": 1,
+  "id": "DU/2018/138",
+  "adres": "Dz.U. 2018 poz. 138",
+  "tytul": "Ustawa z dnia 8 grudnia 2017 r. o Służbie Ochrony Państwa",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2017-12-08",
+  "data_wejscia_w_zycie": "2018-02-01",
+  "data_ostatniej_zmiany": "2026-11-03T08:42:27",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 34, 179, 718, 1366, 1823, z 2026 r. poz. 646, 815, 821, 1123. 1281.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20180138Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/138/text/U/D20180138Lj.pdf",
+    "sha256": "49301f49776aa2ac9a6734bf37ef5926726a82f12d3a55b8cb56b8c03e6e58b7",
+    "strony": 200,
+    "jednostek": 2512
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa wdraża w zakresie swojej regulacji następujące dyrektywy: 1) dyrektywę Parlamentu Europejskiego i Rady (UE) 2019/1152 z dnia 20 czerwca 2019 r. w sprawie przejrzystych i przewidywalnych warunków pracy w Unii Europejskiej (Dz. Urz. UE L 186 z 11.07.2019, str. 105); 2) dyrektywę Parlamentu Europejskiego i Rady (UE) 2019/1158 z dnia 20 czerwca 2019 r. w sprawie równowagi między życiem zawodowym a prywatnym rodziców i opiekunów oraz uchylającą dyrektywę Rady 2010/18/UE (Dz. Urz. UE L 188 z 12.07.2019, str. 79)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 266 zawiera zmiany do ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Biura Ochrony Rządu, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 1985 r. poz. 85 i 181, z 1989 r. poz. 190 i 192, z 1990 r. poz. 206 i 540 oraz z 1992 r. poz. 254."
+    },
+    {
+      "numer": 5,
+      "tekst": "Ustawa została ogłoszona w dniu 17 stycznia 2018 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 34, 179, 718, 1366, 1823, z 2026 r. poz. 646, 815, 821, 1123. 1281.",
+    "Nowe brzmienie lit. a w pkt 5 w ust. 2 w art. 194 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1123).",
+    "Nowe brzmienie ust. 8 w art. 198 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1123)."
+  ]
+}

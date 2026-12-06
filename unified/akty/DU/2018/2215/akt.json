@@ -1,0 +1,63 @@
+{
+  "schemat": 1,
+  "id": "DU/2018/2215",
+  "adres": "Dz.U. 2018 poz. 2215",
+  "tytul": "Ustawa z dnia 4 października 2018 r. o pracowniczych planach kapitałowych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-10-04",
+  "data_wejscia_w_zycie": "2019-01-01",
+  "data_ostatniej_zmiany": "2026-07-29T09:34:11",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 192, 989.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20182215Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/2215/text/U/D20182215Lj.pdf",
+    "sha256": "8a38edde6cbd41dcf3cdf2527e9a5592c0b92c08ae4c7c9a4d81e972b7695b24",
+    "strony": 114,
+    "jednostek": 1006
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 295 i 1598, z 2024 r. poz. 619, 1685 i 1863 oraz z 2025 r. poz. 1218."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 622, 769, 820, 1083, 1160, 1216, 1409, 1413 i 1423 oraz z 2026 r. poz. 26."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1863 oraz z 2025 r. poz. 146, 820, 923, 1014, 1069, 1216 i 1556."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 769, 794, 1165, 1173 i 1235."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1841, z 2025 r. poz. 620, 1172, 1302, 1518 i 1661 oraz z 2026 r. poz. 26."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 120 z 11.05.2017, str. 31, Dz. Urz. UE L 210 z 15.08.2017, str. 16 oraz Dz. Urz. UE L 264 z 13.10.2017, str. 25."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 8,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 340, 368, 620, 680, 1022, 1180, 1301, 1302, 1366, 1795, 1804, 1817, 1822, 1823, 1838 i 1858."
+    },
+    {
+      "numer": 9,
+      "tekst": "Artykuł 123 zawiera zmiany do ustawy z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 192, 989."
+  ]
+}

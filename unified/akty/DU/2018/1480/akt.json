@@ -1,0 +1,71 @@
+{
+  "schemat": 1,
+  "id": "DU/2018/1480",
+  "adres": "Dz.U. 2018 poz. 1480",
+  "tytul": "Ustawa z dnia 5 lipca 2018 r. o tachografach",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-07-05",
+  "data_wejscia_w_zycie": "2018-09-03",
+  "data_ostatniej_zmiany": "2026-01-19T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1037.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20181480Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/1480/text/U/D20181480Lj.pdf",
+    "sha256": "c8e5ead9b1427175ad6f154bde90ba1a7bddf03623033b3e6f3897e782dbbe7a",
+    "strony": 54,
+    "jednostek": 722
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji służy stosowaniu rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 165/2014 z dnia 4 lutego 2014 r. w sprawie tachografów stosowanych w transporcie drogowym i uchylającego rozporządzenie Rady (EWG) nr 3821/85 w sprawie urządzeń rejestrujących stosowanych w transporcie drogowym oraz zmieniającego rozporządzenie (WE) nr 561/2006 Parlamentu Europejskiego i Rady w sprawie harmonizacji niektórych przepisów socjalnych odnoszących się do transportu drogowego (Dz. Urz. UE L 60 z 28.02.2014, str. 1)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. WE L 318 z 17.11.1990, str. 20, Dz. Urz. WE L 353 z 17.12.1990, str. 12, Dz. Urz. WE L 374 z 22.12.1992, str. 12, Dz. Urz. WE L 256 z 26.10.1995, str. 8, Dz. Urz. WE L 154 z 12.06.1997, str. 21, Dz. Urz. WE L 274 z 09.10.1998, str. 1, Dz. Urz. WE L 207 z 05.08.2002, str. 1, Dz. Urz. WE L 236 z 23.09.2003, str. 33, Dz. Urz. WE L 284 z 31.10.2003, str. 1, Dz. Urz. UE L 71 z 10.03.2004, str. 3, Dz. Urz. UE L 102 z 11.04.2006, str. 1, Dz. Urz. UE L 363 z 20.12.2006, str. 1, Dz. Urz. UE L 21 z 24.01.2009, str. 3, Dz. Urz. UE L 87 z 31.03.2009, str. 109, Dz. Urz. UE L 339 z 22.12.2009, str. 3, Dz. Urz. UE L 158 z 10.06.2013, str. 1, Dz. Urz. UE L 311 z 31.10.2014, str. 19 oraz Dz. Urz. UE L 25 z 02.02.2016, str. 46."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zgodnie z art. 1 ust. 3 rozporządzenia wykonawczego Komisji (UE) 2016/799 z dnia 18 marca 2016 r. w sprawie wykonania rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 165/2014 ustanawiającego wymogi dotyczące budowy, sprawdzania, instalacji, użytkowania i naprawy tachografów oraz ich elementów składowych (Dz. Urz. UE L 139 z 26.05.2016, str. 1, z późn. zm.) tachografy inne niż tachografy inteligentne muszą nadal spełniać, jeśli chodzi o ich budowę, sprawdzanie, instalację, kontrolę, użytkowanie i naprawę, wymogi zawarte w załączniku 1 do rozporządzenia (UE) nr 165/2014 albo w załączniku 1B do rozporządzenia Rady (EWG) nr 3821/85 z dnia 20 grudnia 1985 r. w sprawie urządzeń rejestrujących stosowanych w transporcie drogowym (Dz. Urz. WE L 370 z 31.12.1985, str. 8, z późn. zm.), stosownie do przypadku."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 223 z 26.08.2009, str. 31, Dz. Urz. UE L 314 z 29.11.2011, str. 31, Dz. Urz. UE L 321 z 20.11.2012, str. 54, Dz. Urz. UE L 158 z 10.06.2013, str. 356, Dz. Urz. UE L 261 z 03.10.2013, str. 29, Dz. Urz. UE L 194 z 02.07.2014, str. 10, Dz. Urz. UE L 107 z 25.04.2015, str. 68, Dz. Urz. UE L 126 z 14.05.2016, str. 85 oraz Dz. Urz. UE L 183 z 08.07.2016, str. 159."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1273, 1407, 1429, 1641, 1693 i 1872 oraz z 2024 r. poz. 858."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 919, 1053, 1088, 1123, 1193, 1234, 1394, 1720, 1723 i 2029 oraz z 2024 r. poz. 834."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 112 z 24.04.2012, str. 6, Dz. Urz. UE L 178 z 10.07.2012, str. 5, Dz. Urz. UE L 158 z 10.06.2013, str. 1 oraz Dz. Urz. UE L 249 z 31.07.2020, str. 17."
+    },
+    {
+      "numer": 8,
+      "tekst": "Artykuł 59 zawiera zmiany do ustawy z dnia 11 maja 2001 r. – Prawo o miarach."
+    },
+    {
+      "numer": 9,
+      "tekst": "Artykuł 62 zawiera zmiany do ustawy z dnia 29 lipca 2005 r. o systemie tachografów cyfrowych."
+    },
+    {
+      "numer": 10,
+      "tekst": "Artykuł 60 zawiera zmiany do ustawy z dnia 6 września 2001 r. o transporcie drogowym."
+    },
+    {
+      "numer": 11,
+      "tekst": "Ustawa została ogłoszona w dniu 3 sierpnia 2018 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1037."
+  ]
+}

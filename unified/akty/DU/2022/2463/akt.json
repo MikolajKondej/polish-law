@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2022/2463",
+  "adres": "Dz.U. 2022 poz. 2463",
+  "tytul": "Ustawa z dnia 7 października 2022 r. o Instytucie Rozwoju Języka Polskiego im. świętego Maksymiliana Marii Kolbego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2022-10-07",
+  "data_wejscia_w_zycie": "2022-12-15",
+  "data_ostatniej_zmiany": "2026-06-17T14:41:08",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 753.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20222463Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2022/2463/text/U/D20222463Lj.pdf",
+    "sha256": "663a048f1c6fd3733350e13520636739210512a3b8ba04ed8684f9c004a931b5",
+    "strony": 18,
+    "jednostek": 268
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 769, 794, 1165, 1173 i 1235 oraz z 2026 r. poz. 252."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 30 listopada 2022 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 753."
+  ]
+}

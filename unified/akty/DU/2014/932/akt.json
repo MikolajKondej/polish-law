@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2014/932",
+  "adres": "Dz.U. 2014 poz. 932",
+  "tytul": "Ustawa z dnia 26 czerwca 2014 r. o niektórych umowach zawieranych w związku z realizacją zamówień o podstawowym znaczeniu dla bezpieczeństwa państwa",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2014-06-26",
+  "data_wejscia_w_zycie": "2014-07-30",
+  "data_ostatniej_zmiany": "2024-03-14T20:22:06",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1218.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20140932Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2014/932/text/U/D20140932Lj.pdf",
+    "sha256": "06487d37e0027ed8a44bdcc8fb38003c393860547ab04d6815e2d6de4694cc59",
+    "strony": 19,
+    "jednostek": 245
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 1981, 2052, 2262, 2270, 2289, 2328 i 2459 oraz z 2022 r. poz. 1, 366, 480, 807, 830 i 974."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 15 lipca 2014 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1218."
+  ]
+}

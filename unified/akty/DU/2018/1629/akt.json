@@ -1,0 +1,48 @@
+{
+  "schemat": 1,
+  "id": "DU/2018/1629",
+  "adres": "Dz.U. 2018 poz. 1629",
+  "tytul": "Ustawa z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-07-05",
+  "data_wejscia_w_zycie": "2018-11-25",
+  "data_ostatniej_zmiany": "2026-10-16T10:48:32",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 170, z 2026 r. poz. 507.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20181629Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/1629/text/U/D20181629Lj.pdf",
+    "sha256": "6f34337e5a104a668fdaa7e4fea3e10810f4b61617e29c107c976be272ff8c4f",
+    "strony": 30,
+    "jednostek": 326
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2019 r. poz. 1495, 1571, 1655 i 1680 oraz z 2020 r. poz. 568, 2122 i 2123."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 1291, 1428, 1492, 1565, 2122, 2123 i 2127."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 8 grudnia 2020 r. w sprawie ogłoszenia jednolitego tekstu ustawy o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz. U. z 2021 r. poz. 170)."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 24 sierpnia 2018 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 170, z 2026 r. poz. 507.",
+    "Dodany pkt 2a w ust. 1 w art. 6 wejdzie w życie z dn. 1.11.2028 r. (Dz. U. z 2026 r. poz. 507).",
+    "Nowe brzmienie ust. 2 w art. 9 wejdzie w życie z dn. 1.11.2028 r. (Dz. U. z 2026 r. poz. 507).",
+    "Dodany pkt 4a w ust. 1 w art. 59 wejdzie w życie z dn. 1.11.2028 r. (Dz. U. z 2026 r. poz. 507).",
+    "Dodany ust. 3 w art. 59 wejdzie w życie z dn. 1.11.2028 r. (Dz. U. z 2026 r. poz. 507).",
+    "Dodany ust. 1a i 3 w art. 60 wejdzie w życie z dn. 1.11.2028 r. (Dz. U. z 2026 r. poz. 507)."
+  ]
+}

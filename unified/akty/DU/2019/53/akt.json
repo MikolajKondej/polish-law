@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2019/53",
+  "adres": "Dz.U. 2019 poz. 53",
+  "tytul": "Ustawa z dnia 22 listopada 2018 r. o dokumentach publicznych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-11-22",
+  "data_wejscia_w_zycie": "2019-07-12",
+  "data_ostatniej_zmiany": "2026-11-30T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1208.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20190053Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2019/53/text/U/D20190053Lj.pdf",
+    "sha256": "c0b7257275bf16218ec3a4b9b416b0dbaf5afa8318007fe282bd56680f216c5e",
+    "strony": 31,
+    "jednostek": 362
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1014 i 1080 oraz z 2026 r. poz. 26, 426, 635 i 815."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 820, 1006, 1676, 1734, 1843 i 1872 oraz z 2026 r. poz. 180, 875, 982 i 1073."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 11 stycznia 2019 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1208."
+  ]
+}

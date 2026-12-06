@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2018/2073",
+  "adres": "Dz.U. 2018 poz. 2073",
+  "tytul": "Ustawa z dnia 4 października 2018 r. o spółdzielniach rolników",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-10-04",
+  "data_wejscia_w_zycie": "2018-12-01",
+  "data_ostatniej_zmiany": "2025-04-11T09:59:28",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 443.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20182073Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/2073/text/U/D20182073Lj.pdf",
+    "sha256": "69596fc69e5c54832dcaad741e73e7bc51629ebcf81936ab8777ac9c907450fc",
+    "strony": 10,
+    "jednostek": 113
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Artykuł 20 zawiera zmiany do ustawy z dnia 28 lipca 1983 r. o podatku od spadków i darowizn."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 21 zawiera zmiany do ustawy z dnia 12 stycznia 1991 r. o podatkach i opłatach lokalnych."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 23 zawiera zmiany do ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 31 października 2018 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 443."
+  ]
+}

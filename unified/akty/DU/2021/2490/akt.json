@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2021/2490",
+  "adres": "Dz.U. 2021 poz. 2490",
+  "tytul": "Ustawa z dnia 17 grudnia 2021 r. o ochotniczych strażach pożarnych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2021-12-17",
+  "data_wejscia_w_zycie": "2022-01-01",
+  "data_ostatniej_zmiany": "2026-09-10T09:58:16",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 244, 900, z 2026 r. poz. 180, 426, 1159.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20212490Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2021/2490/text/U/D20212490Lj.pdf",
+    "sha256": "5f3ba582a042705c1c17339a046ff0b38139e13ab64d8cf687ac580da01c9c51",
+    "strony": 28,
+    "jednostek": 365
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Artykuł 47 zawiera zmiany do ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie i ratownictwie w górach i na zorganizowanych terenach narciarskich."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 38 zawiera zmiany do ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 41 zawiera zmiany do ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 42 zawiera zmiany do ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 244, 900, z 2026 r. poz. 180, 426, 1159."
+  ]
+}

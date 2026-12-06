@@ -1,0 +1,29 @@
+{
+  "schemat": 1,
+  "id": "DU/2017/8",
+  "adres": "Dz.U. 2017 poz. 8",
+  "tytul": "Ustawa z dnia 15 grudnia 2016 r. o ustanowieniu Krzyża Wschodniego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2016-12-15",
+  "data_wejscia_w_zycie": "2017-07-04",
+  "data_ostatniej_zmiany": "2024-03-14T20:35:55",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20170008Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2017/8/text/U/D20170008Lj.pdf",
+    "sha256": "23687dff8cf3106a4f971134c7dce4a683cf763b2ccdd8d04276bdbad92658e4",
+    "strony": 4,
+    "jednostek": 19
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 3 stycznia 2017 r. Załącznik do ustawy z dnia 15 grudnia 2016 r."
+    }
+  ],
+  "noty_na_marginesie": []
+}

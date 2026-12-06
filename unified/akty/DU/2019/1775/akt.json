@@ -1,0 +1,26 @@
+{
+  "schemat": 1,
+  "id": "DU/2019/1775",
+  "adres": "Dz.U. 2019 poz. 1775",
+  "tytul": "Ustawa z dnia 9 sierpnia 2019 r. o narodowym spisie powszechnym ludności i mieszkań w 2021 r.",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2019-08-09",
+  "data_wejscia_w_zycie": "2019-09-26",
+  "data_ostatniej_zmiany": "2024-11-19T08:47:23",
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2021 r. poz. 1143, z 2024 r. poz. 1222.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20191775Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2019/1775/text/U/D20191775Lj.pdf",
+    "sha256": "db2bd944dbd0a7ec68da5508040f9733f88b71b68358b729f8de588e5891a49d",
+    "strony": 58,
+    "jednostek": 299
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2021 r. poz. 1143, z 2024 r. poz. 1222."
+  ]
+}

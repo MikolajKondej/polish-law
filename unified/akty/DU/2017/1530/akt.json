@@ -1,0 +1,40 @@
+{
+  "schemat": 1,
+  "id": "DU/2017/1530",
+  "adres": "Dz.U. 2017 poz. 1530",
+  "tytul": "Ustawa z dnia 7 lipca 2017 r. o Narodowej Agencji Wymiany Akademickiej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2017-07-07",
+  "data_wejscia_w_zycie": "2017-10-01",
+  "data_ostatniej_zmiany": "2026-06-16T12:08:37",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1643, z 2026 r. poz. 676.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20171530Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2017/1530/text/U/D20171530Lj.pdf",
+    "sha256": "6f679ea658fcf8bf0c79f86258ece80f4003299770984d1b6034005e4a0b1e71",
+    "strony": 18,
+    "jednostek": 283
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1871 i 1897 oraz z 2025 r. poz. 619, 620, 621, 622 i 1162."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 35 zawiera zmiany do ustawy z dnia 14 marca 2003 r. o stopniach naukowych i tytule naukowym oraz o stopniach i tytule w zakresie sztuki."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 36 zawiera zmiany do ustawy z dnia 27 lipca 2005 r. – Prawo o szkolnictwie wyższym."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1643, z 2026 r. poz. 676.",
+    "Nowe brzmienie pkt 4 w ust. 3 w art. 2 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 676)."
+  ]
+}

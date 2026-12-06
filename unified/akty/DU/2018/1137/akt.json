@@ -1,0 +1,47 @@
+{
+  "schemat": 1,
+  "id": "DU/2018/1137",
+  "adres": "Dz.U. 2018 poz. 1137",
+  "tytul": "Ustawa z dnia 12 kwietnia 2018 r. o rejestracji jachtów i innych jednostek pływających o długości do 24 m",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-04-12",
+  "data_wejscia_w_zycie": "2020-08-01",
+  "data_ostatniej_zmiany": "2024-11-19T13:09:17",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1536.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20181137Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/1137/text/U/D20181137Lj.pdf",
+    "sha256": "3addf8d2d698758cf4a6ae893a1d0cce66401467804e233c1126f94c7d7fd299",
+    "strony": 21,
+    "jednostek": 302
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1273, 1407, 1429, 1641, 1693 i 1872 oraz z 2024 r. poz. 858 i 1089."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 20 zawiera zmiany do ustawy z dnia 18 kwietnia 1985 r. o rybactwie śródlądowym."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 21 zawiera zmiany do ustawy z dnia 21 grudnia 2000 r. o żegludze śródlądowej."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 22 zawiera zmiany do ustawy z dnia 18 września 2001 r. – Kodeks morski."
+    },
+    {
+      "numer": 5,
+      "tekst": "Ustawa została ogłoszona w dniu 13 czerwca 2018 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1536."
+  ]
+}

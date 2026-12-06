@@ -1,0 +1,82 @@
+{
+  "schemat": 1,
+  "id": "DU/2020/2320",
+  "adres": "Dz.U. 2020 poz. 2320",
+  "tytul": "Ustawa z dnia 18 listopada 2020 r. o doręczeniach elektronicznych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2020-11-18",
+  "data_wejscia_w_zycie": "2021-10-05",
+  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 3, 507.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20202320Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2020/2320/text/U/D20202320Lj.pdf",
+    "sha256": "e34122450cfb6691c765244bc58e324205f03668f6d57d39dfa89f13ca80a92b",
+    "strony": 59,
+    "jednostek": 782
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa została notyfikowana Komisji Europejskiej w dniu 29 października 2019 r. pod numerem 2019/533/PL, zgodnie z § 4 rozporządzenia Rady Ministrów z dnia 23 grudnia 2002 r. w sprawie sposobu funkcjonowania krajowego systemu notyfikacji norm i aktów prawnych (Dz. U. poz. 2039 oraz z 2004 r. poz. 597), które wdraża dyrektywę (UE) 2015/1535 Parlamentu Europejskiego i Rady z dnia 9 września 2015 r. ustanawiającą procedurę udzielania informacji w dziedzinie przepisów technicznych oraz zasad dotyczących usług społeczeństwa informacyjnego (Dz. Urz. UE L 241 z 17.09.2015, str. 1)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 769, 794, 1165, 1173 i 1235."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 28 z 04.02.2016, str. 18."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 105 zawiera zmiany do ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 122 zawiera zmiany do ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe."
+    },
+    {
+      "numer": 6,
+      "tekst": "Artykuł 83 zawiera zmiany do ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym."
+    },
+    {
+      "numer": 7,
+      "tekst": "Z dniem 1 stycznia 2022 r. na podstawie art. 164 niniejszej ustawy."
+    },
+    {
+      "numer": 8,
+      "tekst": "Artykuł 84 zawiera zmiany do ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa."
+    },
+    {
+      "numer": 9,
+      "tekst": "Artykuł 61 zawiera zmiany do ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego."
+    },
+    {
+      "numer": 10,
+      "tekst": "Artykuł 82 zawiera zmiany do ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego."
+    },
+    {
+      "numer": 11,
+      "tekst": "Artykuł 115 zawiera zmiany do ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych."
+    },
+    {
+      "numer": 12,
+      "tekst": "Artykuł 93 zawiera zmiany do ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia."
+    },
+    {
+      "numer": 13,
+      "tekst": "Ustawa została ogłoszona w dniu 22 grudnia 2020 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 3, 507.",
+    "Pkt 9 w ust. 1 w art. 9 wejdzie w życie z dniem 1 października 2026 r., na podstawie art. 166 pkt 9 niniejszej ustawy.",
+    "Art. 159 wejdzie w życie z dniem 1 października 2028 r., na podstawie art. 166 pkt 10 niniejszej ustawy.",
+    "Art. 162 wejdzie w życie z dniem 1 października 2029 r., na podstawie art. 166 pkt 11 niniejszej ustawy."
+  ]
+}

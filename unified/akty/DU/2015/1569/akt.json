@@ -1,0 +1,52 @@
+{
+  "schemat": 1,
+  "id": "DU/2015/1569",
+  "adres": "Dz.U. 2015 poz. 1569",
+  "tytul": "Ustawa z dnia 5 sierpnia 2015 r. o pracy na morzu",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2015-08-05",
+  "data_wejscia_w_zycie": "2015-11-09",
+  "data_ostatniej_zmiany": "2026-11-18T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 102, 1079.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20151569Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2015/1569/text/U/D20151569Lj.pdf",
+    "sha256": "f26f124cdae82ba89bed86b6ea41324d318444907f056db56ad5ca4f1052d5c8",
+    "strony": 73,
+    "jednostek": 1031
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża dyrektywy: 1) dyrektywę Rady 92/29/EWG z dnia 31 marca 1992 r. dotyczącą minimalnych wymagań w dziedzinie bezpieczeństwa i ochrony zdrowia w celu poprawy opieki medycznej na statkach (Dz. Urz. WE L 113 z 30.04.1992, str. 19, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 5, t. 2, str. 21); 2) dyrektywę Rady 1999/63/WE z dnia 21 czerwca 1999 r. dotyczącą Umowy w sprawie organizacji czasu pracy marynarzy przyjętej przez Stowarzyszenie Armatorów Wspólnoty Europejskiej (ECSA) i Federację Związków Zawodowych Pracowników Transportu w Unii Europejskiej (FST) – Załącznik: Umowa Europejska w sprawie organizacji czasu pracy marynarzy (Dz. Urz. WE L 167 z 02.07.1999, str. 33, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 5, t. 3, str. 363); 3) dyrektywę 1999/95/WE Parlamentu Europejskiego i Rady z dnia 13 grudnia 1999 r. dotyczącą egzekwowania przepisów odnoszących się do godzin pracy marynarzy na pokładach statków zawijających do portów Wspólnoty (Dz. Urz. WE L 14 z 20.01.2000, str. 29; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 5, t. 3, str. 407); 4) dyrektywę Parlamentu Europejskiego i Rady 2008/106/WE z dnia 19 listopada 2008 r. w sprawie minimalnego poziomu wyszkolenia marynarzy (Dz. Urz. UE L 323 z 03.12.2008, str. 33, z późn. zm.); 5) dyrektywę Rady 2009/13/WE z dnia 16 lutego 2009 r. w sprawie wdrożenia Umowy zawartej między Stowarzyszeniem Armatorów Wspólnoty Europejskiej (ECSA) a Europejską Federacją Pracowników Transportu (ETF) w sprawie Konwencji o pracy na morzu z 2006 r. oraz w sprawie zmiany dyrektywy 1999/63/WE (Dz. Urz. UE L 124 z 20.05.2009, str. 30); 6) dyrektywę Parlamentu Europejskiego i Rady 2009/16/WE z dnia 23 kwietnia 2009 r. w sprawie kontroli przeprowadzanej przez państwo portu (Dz. Urz. UE L 131 z 28.05.2009, str. 57, z późn. zm.); 7) dyrektywę Parlamentu Europejskiego i Rady 2013/54/UE z dnia 20 listopada 2013 r. dotyczącą pewnych obowiązków państwa bandery w zakresie zgodności z Konwencją o pracy na morzu z 2006 r. oraz jej egzekwowania (Dz. Urz. UE L 329 z 10.12.2013, str. 1); 8) dyrektywę Rady (UE) 2018/131 z dnia 23 stycznia 2018 r. wdrażającą Umowę zawartą między Stowarzyszeniem Armatorów Wspólnoty Europejskiej (ECSA) a Europejską Federacją Pracowników Transportu (ETF) w sprawie zmiany dyrektywy Rady 2009/13/WE zgodnie z wprowadzonymi w 2014 r. poprawkami do Konwencji o pracy na morzu z 2006 r., zatwierdzonymi przez Międzynarodową Konferencję Pracy w dniu 11 czerwca 2014 r. (Dz. Urz. UE L 22 z 26.01.2018, str. 28)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej Konwencji zostały ogłoszone w Dz. U. z 1969 r. poz. 237, z 1972 r. poz. 199, z 2003 r. poz. 1200, z 2005 r. poz. 988, 990, 992, 994, 996, 998, 1000, 1002 i 1004 oraz z 2024 r. poz. 41."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1019, 1174, 1175, 1176, 1669, 1809 i 1843."
+    },
+    {
+      "numer": 4,
+      "tekst": "Przepis stosuje się do dochodów uzyskanych począwszy od 1 stycznia 2020 r. do 31 grudnia 2029 r. zgodnie z decyzją Komisji Europejskiej z dnia 7 lutego 2020 r. (Dz. Urz. UE C 43 z 07.02.2020, str. 1), na podstawie art. 132 ustawy."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 118 zawiera zmiany do ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 9 października 2015 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 102, 1079.",
+    "Dodane ust. 3a– 3k w art. 4 wejdą w życie z dniem wdrożenia rozwiązań technicznych umożliwiających dostęp do systemu kontrolno-informacyjnego dla portów polskich (PHICS) uprawnionym lekarzom, określonym w komunikacie, wydanym na podstawie art. 129a niniejszej ustawy (Dz. U. z 2026 r. poz. 1079)."
+  ]
+}

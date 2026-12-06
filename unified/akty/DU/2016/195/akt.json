@@ -1,0 +1,63 @@
+{
+  "schemat": 1,
+  "id": "DU/2016/195",
+  "adres": "Dz.U. 2016 poz. 195",
+  "tytul": "Ustawa z dnia 11 lutego 2016 r. o pomocy państwa w wychowywaniu dzieci",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2016-02-11",
+  "data_wejscia_w_zycie": "2016-04-01",
+  "data_ostatniej_zmiany": "2026-04-27T10:00:09",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 508.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20160195Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2016/195/text/U/D20160195Lj.pdf",
+    "sha256": "8cc5589b8f3ffabed0fcad44dcd426bbb4f216d8faf76d3a2b9e38f307c49b35",
+    "strony": 49,
+    "jednostek": 479
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1006, 1176, 1191, 1216, 1301 i 1794 oraz z 2026 r. poz. 203."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej umowy zostały ogłoszone w Dz. Urz. UE L 187 z 12.06.2020, str. 12, Dz. Urz. UE L 225 z 14.07.2020, str. 53 oraz Dz. Urz. UE L 443 z 30.12.2020, str. 3."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 858, 1572 i 1933 oraz z 2025 r. poz. 1019, 1160 i 1837."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 127 z 23.05.2018, str. 2 oraz Dz. Urz. UE L 74 z 04.03.2021, str. 35."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 41 zawiera zmiany do ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych."
+    },
+    {
+      "numer": 6,
+      "tekst": "Artykuł 44 zawiera zmiany do ustawy z dnia 7 września 2007 r. o pomocy osobom uprawnionym do alimentów."
+    },
+    {
+      "numer": 7,
+      "tekst": "Artykuł 42 zawiera zmiany do ustawy z dnia 12 marca 2004 r. o pomocy społecznej."
+    },
+    {
+      "numer": 8,
+      "tekst": "Artykuł 46 zawiera zmiany do ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej."
+    },
+    {
+      "numer": 9,
+      "tekst": "Ustawa została ogłoszona w dniu 17 lutego 2016 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 508."
+  ]
+}

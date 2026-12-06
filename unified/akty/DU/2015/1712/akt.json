@@ -1,0 +1,26 @@
+{
+  "schemat": 1,
+  "id": "DU/2015/1712",
+  "adres": "Dz.U. 2015 poz. 1712",
+  "tytul": "Ustawa z dnia 9 października 2015 r. o wykonywaniu Umowy między Rządem Rzeczypospolitej Polskiej a Rządem Stanów Zjednoczonych Ameryki w sprawie poprawy wypełniania międzynarodowych obowiązków podatkowych oraz wdrożenia ustawodawstwa FATCA",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2015-10-09",
+  "data_wejscia_w_zycie": "2015-12-01",
+  "data_ostatniej_zmiany": "2024-09-12T10:49:33",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1185.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20151712Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2015/1712/text/U/D20151712Lj.pdf",
+    "sha256": "d7465e6b311d099022853f8ebef2893985d3fda6ef345c02b659d0276c901eef",
+    "strony": 15,
+    "jednostek": 146
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1185."
+  ]
+}

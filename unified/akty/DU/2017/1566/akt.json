@@ -1,0 +1,161 @@
+{
+  "schemat": 1,
+  "id": "DU/2017/1566",
+  "adres": "Dz.U. 2017 poz. 1566",
+  "tytul": "Ustawa z dnia 20 lipca 2017 r. - Prawo wodne",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2017-07-20",
+  "data_wejscia_w_zycie": "2018-01-01",
+  "data_ostatniej_zmiany": "2026-11-13T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1335, 1358.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20171566Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2017/1566/text/U/D20171566Lj.pdf",
+    "sha256": "07d5ebe75fad3fe4a994cef15e015831b8d952a9e360146dfea1746a7df1889b",
+    "strony": 456,
+    "jednostek": 5583
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża: 1) dyrektywę Rady 91/271/EWG z dnia 21 maja 1991 r. dotyczącą oczyszczania ścieków komunalnych (Dz. Urz. WE L 135 z 30.05.1991, str. 40, z późn. zm. – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 2, str. 26, Dz. Urz. WE L 67 z 07.03.1998, str. 29 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 4, str. 27, Dz. Urz. UE L 284 z 31.10.2003, str. 1 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 1, t. 4, str. 447, Dz. Urz. UE L 311 z 21.11.2008, str. 1, z późn. zm. oraz Dz. Urz. UE L 353 z 28.12.2013, str. 8); 2) dyrektywę Rady 91/676/EWG z dnia 12 grudnia 1991 r. dotyczącą ochrony wód przed zanieczyszczeniami powodowanymi przez azotany pochodzenia rolniczego (Dz. Urz. WE L 375 z 31.12.1991, str. 1, z późn. zm. – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 2, str. 68, Dz. Urz. UE L 284 z 31.10.2003, str. 1 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 1, t. 4, str. 447 oraz Dz. Urz. UE L 31 z 21.11.2008, str. 1, z późn. zm.); 3) dyrektywę 2000/60/WE Parlamentu Europejskiego i Rady z dnia 23 października 2000 r. ustanawiającą ramy wspólnotowego działania w dziedzinie polityki wodnej (Dz. Urz. WE L 327 z 22.12.2000, str. 1 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 5, str. 275, Dz. Urz. WE L 331 z 15.12.2001, str. 1 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 6, str. 358, Dz. Urz. UE L 81 z 20.03.2008, str. 60, Dz. Urz. UE L 348 z 24.12.2008, str. 84, z późn. zm., Dz. Urz. UE L 140 z 05.06.2009, str. 114, z późn. zm., Dz. Urz. UE L 226 z 24.08.2013, str. 1, Dz. Urz. UE L 353 z 28.12.2013, str. 8 oraz Dz. Urz. UE L 311 z 31.10.2010, str. 32); 4) dyrektywę 2006/7/WE Parlamentu Europejskiego i Rady z dnia 15 lutego 2006 r. dotyczącą zarządzania jakością wody w kąpieliskach i uchylającą dyrektywę 76/160/EWG (Dz. Urz. UE L 64 z 04.03.2006, str. 37, Dz. Urz. UE L 188 z 18.07.2009, str. 14, z późn. zm. oraz Dz. Urz. UE L 353 z 28.12.2013, str. 8); 5) dyrektywę 2006/118/WE Parlamentu Europejskiego i Rady z dnia 12 grudnia 2006 r. w sprawie ochrony wód podziemnych przed zanieczyszczeniem i pogorszeniem ich stanu (Dz. Urz. UE L 372 z 27.12.2006, str. 19 oraz Dz. Urz. UE L 182 z 21.06.2014, str. 52); 6) dyrektywę 2007/60/WE Parlamentu Europejskiego i Rady z dnia 23 października 2007 r. w sprawie oceny ryzyka powodziowego i zarządzania nim (Dz. Urz. UE L 288 z 06.11.2007, str. 27); 7) dyrektywę Parlamentu Europejskiego i Rady 2008/56/WE z dnia 17 czerwca 2008 r. ustanawiającą ramy działań Wspólnoty w dziedzinie polityki środowiska morskiego (dyrektywa ramowa w sprawie strategii morskiej) (Dz. Urz. UE L 164 z 25.06.2008, str. 19); 8) dyrektywę Parlamentu Europejskiego i Rady 2008/105/WE z dnia 16 grudnia 2008 r. w sprawie środowiskowych norm jakości w dziedzinie polityki wodnej, zmieniającą i w następstwie uchylającą dyrektywy Rady 82/176/EWG, 83/513/EWG, 84/156/EWG, 84/491/EWG i 86/280/EWG oraz zmieniającą dyrektywę 2000/60/WE Parlamentu Europejskiego i Rady (Dz. Urz. UE L 348 z 24.12.2008, str. 84 oraz Dz. Urz. UE L 226 z 24.08.2013, str. 1)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1080, 1812 i 1863 oraz z 2026 r. poz. 176, 426, 605, 607, 635, 912, 982 i 1157."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 245 z 29.09.2003, str. 4 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 7, str. 614, Dz. Urz. UE L 100 z 08.04.2006, str. 3, Dz. Urz. UE L 179 z 07.07.2007, str. 59, Dz. Urz. UE L 60 z 05.03.2008, str. 17, Dz. Urz. UE L 188 z 18.07.2009, str. 14, Dz. Urz. UE L 189 z 27.06.2014, str. 1, Dz. Urz. UE L 327 z 12.11.2014, str. 9, Dz. Urz. UE L 37 z 13.02.2015, str. 24, Dz. Urz. UE L 35 z 10.02.2017, str. 10, Dz. Urz. UE L 117 z 05.05.2017, str. 1, Dz. Urz. UE L 198 z 25.07.2019, str. 241, Dz. Urz. UE L 231 z 06.09.2019, str. 1 oraz Dz. Urz. UE L 2024/908 z 20.03.2024."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 153 z 12.06.2008, str. 42, Dz. Urz. UE L 277 z 18.10.2008, str. 7, Dz. Urz. UE L 87 z 31.03.2009, str. 109, Dz. Urz. UE L 160 z 12.06.2013, str. 19, Dz. Urz. UE L 222 z 17.08.2016, str. 114 oraz Dz. Urz. UE L 74 z 04.03.2021, str. 3."
+    },
+    {
+      "numer": 5,
+      "tekst": "Uchylony przez art. 493 pkt 3 niniejszej ustawy, która weszła w życie z dniem 1 stycznia 2018 r."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1597, 1688, 1852 i 2029, z 2024 r. poz. 1834, 1911 i 1914, z 2025 r. poz. 1812 oraz z 2026 r. poz. 174, 815 i 875."
+    },
+    {
+      "numer": 7,
+      "tekst": "Aktualną wysokość maksymalnej stawki opłaty ogłasza, w drodze obwieszczenia w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, minister właściwy do spraw gospodarki wodnej, na podstawie art. 109 ust. 12 niniejszej ustawy."
+    },
+    {
+      "numer": 8,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2026 r. poz. 825, 846, 875, 1098, 1154 i 1206."
+    },
+    {
+      "numer": 9,
+      "tekst": "Aktualną wysokość jednostkowej stawki opłaty legalizacyjnej ogłasza, w drodze obwieszczenia w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, minister właściwy do spraw gospodarki wodnej, na podstawie art. 190 ust. 9 niniejszej ustawy."
+    },
+    {
+      "numer": 10,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. WE L 278 z 23.12.1970, str. 1 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 7, t. 1, str. 54, Dz. Urz. WE L 167 z 05.07.1979, str. 1 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 7, t. 1, str. 85, Dz. Urz. WE L 302 z 23.10.1981, str. 8 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 7, t. 1, str. 118, Dz. Urz. WE L 353 z 17.12.1990, str. 12 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 6, t. 1, str. 258, Dz. Urz. UE L 236 z 23.09.2003, str. 33, Dz. Urz. UE L 363 z 20.12.2006, str. 1 oraz Dz. Urz. UE L 158 z 10.06.2013, str. 1."
+    },
+    {
+      "numer": 11,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1844 i 1846 oraz z 2026 r. poz. 426, 635, 680 i 912."
+    },
+    {
+      "numer": 12,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 807, 1423 i 1661 oraz z 2026 r. poz. 25, 473 i 1046."
+    },
+    {
+      "numer": 13,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 127 z 23.05.2018, str. 2 oraz Dz. Urz. UE L 74 z 04.03.2021, str. 35."
+    },
+    {
+      "numer": 14,
+      "tekst": "Aktualną wysokość górnej jednostkowej stawki opłaty podwyższonej ogłasza, w drodze obwieszczenia w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, minister właściwy do spraw gospodarki wodnej, na podstawie art. 293 ust. 2 niniejszej ustawy."
+    },
+    {
+      "numer": 15,
+      "tekst": "Aktualną wysokość maksymalnej stawki należności ogłasza, w drodze obwieszczenia w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, minister właściwy do spraw gospodarki wodnej, na podstawie art. 312 ust. 5 niniejszej ustawy."
+    },
+    {
+      "numer": 16,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1871 i 1897, z 2025 r. poz. 619, 620, 621, 622, 1162, 1794, 1837 i 1864 oraz z 2026 r. poz. 187, 203, 328, 370, 635, 637, 821 i 912."
+    },
+    {
+      "numer": 17,
+      "tekst": "Aktualną wysokość stawki opłaty ogłasza, w drodze obwieszczenia w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, minister właściwy do spraw gospodarki wodnej, na podstawie art. 398 ust. 11 niniejszej ustawy."
+    },
+    {
+      "numer": 18,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 299 z 05.11.2016, str. 92."
+    },
+    {
+      "numer": 19,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 270 z 15.10.2015, str. 1, Dz. Urz. UE L 200 z 26.07.2016, str. 140, Dz. Urz. UE L 259 z 27.09.2016, str. 79, Dz. Urz. UE L 338 z 13.12.2016, str. 34, Dz. Urz. UE L 129 z 19.05.2017, str. 1, Dz. Urz. UE L 176 z 07.07.2017, str. 1, Dz. Urz. UE L 335 z 15.12.2017, str. 1, Dz. Urz. UE L 193 z 30.07.2018, str. 1, Dz. Urz. UE L 291 z 16.11.2018, str. 5, Dz. Urz. UE L 123 z 10.05.2019, str. 1, Dz. Urz. UE L 99 z 31.03.2020, str. 5, Dz. Urz. UE L 130 z 24.04.2020, str. 1, Dz. Urz. UE L 231 z 17.07.2020, str. 4, Dz. Urz. UE L 356 z 26.10.2020, str. 1, Dz. Urz. UE L 437 z 28.12.2020, str. 1, Dz. Urz. UE L 437 z 28.12.2020, str. 30, Dz. Urz. UE L 109 z 08.04.2022, str. 1 oraz Dz. Urz. UE L 115 z 13.04.2022, str. 38."
+    },
+    {
+      "numer": 20,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1178, 1661, 1814, 1818 i 1872 oraz z 2026 r. poz. 473."
+    },
+    {
+      "numer": 21,
+      "tekst": "Artykuł 493 zawiera zmiany do ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska."
+    },
+    {
+      "numer": 22,
+      "tekst": "Artykuł 505 zawiera zmiany do ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym."
+    },
+    {
+      "numer": 23,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2016 r. poz. 1823, 1920, 1923, 1948 i 2138 oraz z 2017 r. poz. 60, 1089 i 1566."
+    },
+    {
+      "numer": 24,
+      "tekst": "Artykuł 497 zawiera zmiany do ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym."
+    },
+    {
+      "numer": 25,
+      "tekst": "Artykuł 494 zawiera zmiany do ustawy z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków."
+    },
+    {
+      "numer": 26,
+      "tekst": "Artykuł 481 zawiera zmiany do ustawy z dnia 18 kwietnia 1985 r. o rybactwie śródlądowym."
+    },
+    {
+      "numer": 27,
+      "tekst": "Ustawa została ogłoszona w dniu 23 sierpnia 2017 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1335, 1358.",
+    "Dodany pkt 69a w art. 16 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Dodany pkt 5 w art. 17 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Dodany pkt 14a w art. 34 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Ust. 1–3, 6 i 7 wejdzie w życie z dniem 1 stycznia 2027 r. na podstawie art. 574 pkt 5 niniejszej ustawy.",
+    "Dodany art. 84a wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Dodany pkt 3 w ust. 1 w art. 269wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Dodany ust. 3a w art. 270 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Dodany ust. 5a w art. 270 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Dodany pkt 3a w ust. 1 w art. 271 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Dodany ust. 4b w art. 271 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Dodany ust. 16c i 16d w art. w art. 272 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2023 r. poz. 1963).",
+    "Zmiana we wprowadzeniu do wyliczenia w art. 274 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Nowe brzmienie lit. d w pkt 8 w art. 274 wejdzie w życie z dn. 1.01.2030 r. (Dz. U. z 2023 r. poz. 1963).",
+    "Dodany art. 277a wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Dodany pkt 4 w art. 298 oraz zmiana w ust. 1 w art. 299 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Dodany ust. 7 w art. 299 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Ust. 1 i 4 wejdzie w życie z dniem 1 stycznia 2027 r. na podstawie art. 574 pkt 5 niniejszej ustawy.",
+    "Dodany pkt 4a w ust. 2 w art. 403 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Dodany ust. 5a w art. 407 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Dodany ust. 8 w art. 409 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Zmiana w ust. 4 i dodany ust. 4a w art. 472aa wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Zmiana w ust. 1 i we wprowadzeniu do wyliczenia w ust. 2 w art. 552 wejdzie w życie z dn. 31.12.2026 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Zmiana we wprowadzeniu do wyliczenia w ust. 2a w art. 552 wejdzie w życie z dn. 31.12.2026 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Nowe brzmienie części wspólnej w ust. 2b w art. 552 wejdzie w życie z dn. 31.12.2026 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Zmiana w ust. 7 w art. 552 i we wprowadzeniu do wyliczenia w art. 552a wejdzie w życie z dn. 31.12.2026 r. (Dz. U. z 2026 r. poz. 1156).",
+    "Nowe brzmienie pkt 5 w art. 574 wejdzie w życie z dn. 31.12.2026 r. (Dz. U. z 2026 r. poz. 1156)."
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemat": 1,
+  "id": "DU/2022/2236",
+  "adres": "Dz.U. 2022 poz. 2236",
+  "tytul": "Ustawa z dnia 27 października 2022 r. o zakupie preferencyjnym paliwa stałego dla gospodarstw domowych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2022-10-27",
+  "data_wejscia_w_zycie": "2022-11-03",
+  "data_ostatniej_zmiany": "2024-03-14T12:18:57",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 114.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20222236Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2022/2236/text/U/D20222236Lj.pdf",
+    "sha256": "f9262ac3cc98f4d78a6ed4a36e466b360c88b626691a436775d366ec3285b2d9",
+    "strony": 26,
+    "jednostek": 255
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 2687 i 2745 oraz z 2023 r. poz. 28, 185, 326, 605, 641, 658, 825, 1059, 1114, 1130, 1407, 1414, 1429, 1523, 1617, 1667, 1675, 1705, 1723, 1787, 1843 i 2760."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 695, 1086, 1262, 1478, 1747, 2157 i 2255, z 2021 r. poz. 1535 i 2368, z 2022 r. poz. 64, 202, 1561, 1692, 1730, 1967, 2127, 2236 i 2687 oraz z 2023 r. poz. 295, 556, 803, 1641, 1785 i 2760."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 24 stycznia 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy o zakupie preferencyjnym paliwa stałego dla gospodarstw domowych (Dz. U. poz. 114)."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1273, 1407, 1429, 1641, 1693 i 1872."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 26 zawiera zamiany do ustawy z dnia 5 sierpnia 2022 r. o dodatku węglowym."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 2 listopada 2022 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 114."
+  ]
+}

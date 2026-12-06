@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2015/378",
+  "adres": "Dz.U. 2015 poz. 378",
+  "tytul": "Ustawa z dnia 20 lutego 2015 r. o rozwoju lokalnym z udziałem lokalnej społeczności",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2015-02-20",
+  "data_wejscia_w_zycie": "2015-04-02",
+  "data_ostatniej_zmiany": "2025-02-19T13:07:54",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 182.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20150378Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2015/378/text/U/D20150378Lj.pdf",
+    "sha256": "2f74e30a525bd0e948e1fcdbbd92639186fd00b28a0008fd21f9fd46d5af4bf8",
+    "strony": 31,
+    "jednostek": 454
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 261 z 22.07.2021, str. 58 oraz Dz. Urz. UE L 241 z 19.09.2022, str. 16."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 18 marca 2015 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 182."
+  ]
+}

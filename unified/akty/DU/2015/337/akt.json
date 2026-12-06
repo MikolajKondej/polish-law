@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2015/337",
+  "adres": "Dz.U. 2015 poz. 337",
+  "tytul": "Ustawa z dnia 15 stycznia 2015 r. o przekształcaniu jednoosobowych spółek Skarbu Państwa prowadzących działalność z wykorzystaniem dóbr kultury w państwowe instytucje kultury",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2015-01-15",
+  "data_wejscia_w_zycie": "2015-03-25",
+  "data_ostatniej_zmiany": "2024-03-14T20:48:02",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2017 r. poz. 1357.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20150337Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2015/337/text/U/D20150337Lj.pdf",
+    "sha256": "a5f3f6e2c6b36de36a417c48bdde6a71ee01c760e7e338c598e693e52acfd9a6",
+    "strony": 6,
+    "jednostek": 76
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zamieszczony w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 22 czerwca 2017 r. w sprawie ogłoszenia jednolitego tekstu ustawy o przekształcaniu jednoosobowych spółek Skarbu Państwa prowadzących działalność z wykorzystaniem dóbr kultury w państwowe instytucje kultury (Dz. U. poz. 1357)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 10 marca 2015 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2017 r. poz. 1357."
+  ]
+}

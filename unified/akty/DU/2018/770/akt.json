@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2018/770",
+  "adres": "Dz.U. 2018 poz. 770",
+  "tytul": "Ustawa z dnia 28 lutego 2018 r. o kosztach komorniczych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-02-28",
+  "data_wejscia_w_zycie": "2019-01-01",
+  "data_ostatniej_zmiany": "2024-03-21T10:11:36",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 377.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20180770Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/770/text/U/D20180770Lj.pdf",
+    "sha256": "171292902aefb9baaa7c7564c28de41a2f2948337f8805217a65e8c8a04825af",
+    "strony": 19,
+    "jednostek": 188
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1429, 1606, 1615, 1667, 1860 i 2760."
+    },
+    {
+      "numer": 2,
+      "tekst": "Utracił moc z dniem 8 grudnia 2020 r., w zakresie, w jakim dotyczy umorzenia postępowania egzekucyjnego na wniosek wierzyciela złożony przed dniem wejścia w życie tej ustawy, na podstawie wyroku Trybunału Konstytucyjnego z dnia 1 grudnia 2020 r. sygn. akt P 6/19 (Dz. U. poz. 2184)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 49 zawiera zmiany do ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 50 zawiera zmiany do ustawy z dnia 28 lipca 2005 r. o kosztach sądowych w sprawach cywilnych."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 377."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2017/993",
+  "adres": "Dz.U. 2017 poz. 993",
+  "tytul": "Ustawa z dnia 7 kwietnia 2017 r. o czasie pracy na statkach żeglugi śródlądowej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2017-04-07",
+  "data_wejscia_w_zycie": "2017-06-06",
+  "data_ostatniej_zmiany": "2024-03-22T10:26:35",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 362.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20170993Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2017/993/text/U/D20170993Lj.pdf",
+    "sha256": "76f18b2a5d0e9249f6568d13cd55fb6445299aaf06a6f1286eb9fa3f92e60e94",
+    "strony": 5,
+    "jednostek": 60
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża dyrektywę Rady 2014/112/UE z dnia 19 grudnia 2014 r. wykonującą Umowę europejską dotyczącą niektórych aspektów organizacji czasu pracy w transporcie śródlądowym, zawartą przez Europejskie Stowarzyszenie Żeglugi Śródlądowej (EBU), Europejską Organizację Kapitanów (ESO) i Europejską Federację Pracowników Transportu (ETF) (Dz. Urz. UE L 367 z 23.12.2014, str. 86)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 22 maja 2017 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 362."
+  ]
+}

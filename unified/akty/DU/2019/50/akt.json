@@ -1,0 +1,51 @@
+{
+  "schemat": 1,
+  "id": "DU/2019/50",
+  "adres": "Dz.U. 2019 poz. 50",
+  "tytul": "Ustawa z dnia 9 listopada 2018 r. o finansowym wspieraniu produkcji audiowizualnej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-11-09",
+  "data_wejscia_w_zycie": "2019-02-11",
+  "data_ostatniej_zmiany": "2026-11-18T00:00:00",
+  "stan_na": "Opracowano na podstawie: t. j. Dz. U. z 2021 r. poz. 198.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20190050Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2019/50/text/U/D20190050Lj.pdf",
+    "sha256": "d0f926a73ae6a039d82049020f3a700bc959d191986061825e2a9a3fff8e0c1b",
+    "strony": 25,
+    "jednostek": 336
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 329 z 15.12.2015, str. 28, Dz. Urz. UE L 149 z 07.06.2016, str. 10, Dz. Urz. UE L 156 z 14.06.2017, str. 1 oraz Dz. Urz. UE L 236 z 14.09.2017, str. 28."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 1291, 1428, 1492, 1565, 2122, 2123, 2127, 2255 i 2320."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2019 r. poz. 1622, 1649, 2020 i 2473 oraz z 2020 r. poz. 284, 374, 568, 695, 1175 i 2320."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zamieszczony w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 20 stycznia 2021 r. w sprawie ogłoszenia jednolitego tekstu ustawy o finansowym wspieraniu produkcji audiowizualnej (Dz. U. poz. 198)."
+    },
+    {
+      "numer": 5,
+      "tekst": "Ustawa została ogłoszona w dniu 10 stycznia 2019 r."
+    },
+    {
+      "numer": 6,
+      "tekst": "Artykuł 32 zawiera zmiany do ustawy z dnia 30 czerwca 2005 r. o kinematografii."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t. j. Dz. U. z 2021 r. poz. 198."
+  ]
+}

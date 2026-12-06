@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2015/397",
+  "adres": "Dz.U. 2015 poz. 397",
+  "tytul": "Ustawa z dnia 20 lutego 2015 r. o rzeczach znalezionych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2015-02-20",
+  "data_wejscia_w_zycie": "2015-06-21",
+  "data_ostatniej_zmiany": "2026-06-17T14:38:37",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 501, z 2026 r. poz. 184.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20150397Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2015/397/text/U/D20150397Lj.pdf",
+    "sha256": "bed1ad4b4d31cdb6a73f864946f1a3ce3c6a67601253d2e6c08c738ba6bf05a4",
+    "strony": 12,
+    "jednostek": 123
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 1301, 1692, 1967, 2127, 2180, 2600, 2640 i 2687."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 1981, 2052, 2262, 2270, 2289, 2328 i 2459 oraz z 2022 r. poz. 1, 366, 480, 807, 830, 974, 1098, 1301, 1371, 1692, 1855, 1967, 2127, 2140, 2180, 2339, 2436, 2600 i 2687."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 27 zawiera zmiany do ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 20 marca 2015 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 501, z 2026 r. poz. 184."
+  ]
+}

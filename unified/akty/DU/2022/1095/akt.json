@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2022/1095",
+  "adres": "Dz.U. 2022 poz. 1095",
+  "tytul": "Ustawa z dnia 12 maja 2022 r. o Zespole Pomocy Humanitarno-Medycznej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2022-05-12",
+  "data_wejscia_w_zycie": "2022-06-01",
+  "data_ostatniej_zmiany": "2026-02-27T14:40:48",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 345, z 2026 r. poz. 160.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20221095Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2022/1095/text/U/D20221095Lj.pdf",
+    "sha256": "b1e5d132e571aaac6582dd72e3b64cb22798a3778e9f14049c1a96fb73221108",
+    "strony": 17,
+    "jednostek": 225
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 834, 1222, 1473, 1572 i 1907 oraz z 2025 r. poz. 1795."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zamieszczony w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 marca 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy o Zespole Pomocy Humanitarno-Medycznej (Dz. U. poz. 345)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 24 maja 2022 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 345, z 2026 r. poz. 160."
+  ]
+}

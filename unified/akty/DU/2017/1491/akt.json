@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2017/1491",
+  "adres": "Dz.U. 2017 poz. 1491",
+  "tytul": "Ustawa z dnia 7 lipca 2017 r. o wykonywaniu zadań z zakresu promocji polskiej gospodarki przez Polską Agencję Inwestycji i Handlu Spółka Akcyjna",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2017-07-07",
+  "data_wejscia_w_zycie": "2017-08-18",
+  "data_ostatniej_zmiany": "2024-03-14T20:31:05",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1985.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20171491Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2017/1491/text/U/D20171491Lj.pdf",
+    "sha256": "2a7383f8b50cff7286f2ba74f3f587620505d66ae8ed4357176ce5c20ff4ac12",
+    "strony": 5,
+    "jednostek": 65
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 3 sierpnia 2017 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1985."
+  ]
+}

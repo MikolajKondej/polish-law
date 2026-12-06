@@ -1,0 +1,63 @@
+{
+  "schemat": 1,
+  "id": "DU/2020/424",
+  "adres": "Dz.U. 2020 poz. 424",
+  "tytul": "Ustawa z dnia 13 lutego 2020 r. o ochronie roślin przed agrofagami",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2020-02-13",
+  "data_wejscia_w_zycie": "2020-03-14",
+  "data_ostatniej_zmiany": "2026-10-19T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 301, z 2025 r. poz. 1709.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20200424Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2020/424/text/U/D20200424Lj.pdf",
+    "sha256": "6ebcf928ba6d505d7afd82d66d0a32c4073f53cb2d4666643f2559e31765e7d8",
+    "strony": 128,
+    "jednostek": 1306
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa służy stosowaniu: 1) rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/2031 z dnia 26 października 2016 r. w sprawie środków ochronnych przeciwko agrofagom roślin, zmieniającego rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 228/2013, (UE) nr 652/2014 i (UE) nr 1143/2014 oraz uchylającego dyrektywy Rady 69/464/EWG, 74/647/EWG, 93/85/EWG, 98/57/WE, 2000/29/WE, 2006/91/WE i 2007/33/WE (Dz. Urz. UE L 317 z 23.11.2016, str. 4, z późn. zm.); 2) rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/625 z dnia 15 marca 2017 r. w sprawie kontroli urzędowych i innych czynności urzędowych przeprowadzanych w celu zapewnienia stosowania prawa żywnościowego i paszowego oraz zasad dotyczących zdrowia i dobrostanu zwierząt, zdrowia roślin i środków ochrony roślin, zmieniającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 999/2001, (WE) nr 396/2005, (WE) nr 1069/2009, (WE) nr 1107/2009, (UE) nr 1151/2012, (UE) nr 652/2014, (UE) 2016/429 i (UE) 2016/2031, rozporządzenia Rady (WE) nr 1/2005 i (WE) nr 1099/2009 oraz dyrektywy Rady 98/58/WE, 1999/74/WE, 2007/43/WE, 2008/119/WE i 2008/120/WE, oraz uchylającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 854/2004 i (WE) nr 882/2004, dyrektywy Rady 89/608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EWG, 96/23/WE, 96/93/WE i 97/78/WE oraz decyzję Rady 92/438/EWG (rozporządzenie w sprawie kontroli urzędowych) (Dz. Urz. UE L 95 z 07.04.2017, str. 1, z późn. zm.)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 95 z 07.04.2017, str. 1 i Dz. Urz. UE L 91 z 29.03.2019, str. 77."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 137 z 24.05.2017, str. 40, Dz. Urz. UE L 82 z 25.03.2019, str. 4, Dz. Urz. UE L 131 z 17.05.2019, str. 1 i Dz. Urz. UE L 165 z 21.06.2019, str. 4."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 267 z 14.08.2020, str. 3 oraz Dz. Urz. UE L 302 z 16.09.2020, str. 20."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 835, 1079, 1301, 1488, 1713, 1730, 1933, 2015 i 2707."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 287 z 29.10.2013, str. 90, Dz. Urz. UE L 267 z 30.09.2016, str. 2, Dz. Urz. UE L 354 z 23.12.2016, str. 32, Dz. Urz. UE L 42 z 18.02.2017, str. 43, Dz. Urz. UE L 83 z 25.03.2019, str. 38 i Dz. Urz. UE L 111 z 25.04.2019, str. 54."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. WE L 127 z 09.05.2001, str. 42 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 32, str. 169, Dz. Urz. WE L 77 z 20.03.2002, str. 23 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 35, str. 316, Dz. Urz. WE L 116 z 03.05.2002, str. 16 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 35, str. 426, Dz. Urz. WE L 355 z 30.12.2002, str. 45 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 38, str. 3, Dz. Urz. WE L 78 z 25.03.2003, str. 10 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 38, str. 341, Dz. Urz. WE L 122 z 16.05.2003, str. 1 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 1, t. 4, str. 301, Dz. Urz. WE L 138 z 05.06.2003, str. 47 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 39, str. 36, Dz. Urz. WE L 321 z 06.12.2003, str. 36 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 41, str. 276, Dz. Urz. WE L 85 z 23.03.2004, str. 18 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 43, str. 241, Dz. Urz. WE L 127 z 29.04.2004, str. 97 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 44, str. 216, Dz. Urz. WE L 165 z 30.04.2004, str. 1 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 45, str. 200, Dz. Urz. UE L 309 z 06.10.2004, str. 9, Dz. Urz. UE L 56 z 02.03.2005, str. 12, Dz. Urz. UE L 57 z 03.03.2005, str. 19, Dz. Urz. UE L 296 z 12.11.2005, str. 17, Dz. Urz. UE L 34 z 07.02.2006, str. 24, Dz. Urz. UE L 88 z 25.03.2006, str. 9, Dz. Urz. UE L 169 z 29.06.2007, str. 51, Dz. Urz. UE L 168 z 28.06.2008, str. 31, Dz. Urz. UE L 319 z 29.11.2008, str. 68, Dz. Urz. UE L 40 z 11.02.2009, str. 12, Dz. Urz. UE L 239 z 10.09.2009, str. 51, Dz. Urz. UE L 318 z 04.12.2009, str. 23, Dz. Urz. UE L 7 z 12.01.2010, str. 17, Dz. Urz. UE L 102 z 11.04.2013, str. 19, Dz. Urz. UE L 38 z 07.02.2014, str. 30, Dz. Urz. UE L 183 z 24.06.2014, str. 23, Dz. Urz. UE L 186 z 26.06.2014, str. 64, Dz. Urz. UE L 189 z 27.06.2014, str. 1, Dz. Urz. UE L 317 z 23.11.2016, str. 4, Dz. Urz. UE L 184 z 15.07.2017, str. 33 i Dz. Urz. UE L 271 z 20.10.2017, str. 34."
+    },
+    {
+      "numer": 8,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 137 z 24.05.2017, str. 40, Dz. Urz. UE L 82 z 25.03.2019, str. 4, Dz. Urz. UE L 131 z 17.05.2019, str. 1 i Dz. Urz. UE L 165 z 21.06.2019, str. 4."
+    },
+    {
+      "numer": 9,
+      "tekst": "Ustawa została ogłoszona w dniu 13 marca 2020 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 301, z 2025 r. poz. 1709."
+  ]
+}

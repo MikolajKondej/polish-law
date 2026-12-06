@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2014/1863",
+  "adres": "Dz.U. 2014 poz. 1863",
+  "tytul": "Ustawa z dnia 5 grudnia 2014 r. o Karcie Dużej Rodziny",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2014-12-05",
+  "data_wejscia_w_zycie": "2015-01-01",
+  "data_ostatniej_zmiany": "2026-02-24T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1512.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20141863Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2014/1863/text/U/D20141863Lj.pdf",
+    "sha256": "95fe6c7dee2431675f515b25e9039417ac4561e6a80d99cb86f16363a40e3df9",
+    "strony": 25,
+    "jednostek": 317
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Aktualną kwotę ogłasza, w drodze obwieszczenia w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, minister właściwy do spraw rodziny, zgodnie z art. 30 ust. 3 niniejszej ustawy."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1512."
+  ]
+}

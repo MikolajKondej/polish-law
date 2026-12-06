@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2016/585",
+  "adres": "Dz.U. 2016 poz. 585",
+  "tytul": "Ustawa z dnia 14 kwietnia 2016 r. o wstrzymaniu sprzedaży nieruchomości Zasobu Własności Rolnej Skarbu Państwa oraz o zmianie niektórych ustaw",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2016-04-14",
+  "data_wejscia_w_zycie": "2016-04-30",
+  "data_ostatniej_zmiany": "2026-11-23T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 559, z 2026 r. poz. 317.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20160585Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2016/585/text/U/D20160585Lj.pdf",
+    "sha256": "ac75e802d4d8ab536913883a61fe8490fa676fcfcf1d72bab723d1e10da01956",
+    "strony": 3,
+    "jednostek": 26
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Art. 4 zawiera zmiany do ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece."
+    },
+    {
+      "numer": 2,
+      "tekst": "Art. 6 zawiera zmiany do ustawy z dnia 19 października 1991 r. o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa."
+    },
+    {
+      "numer": 3,
+      "tekst": "Art. 7 zawiera zmiany do ustawy z dnia 11 kwietnia 2003 r. o kształtowaniu ustroju rolnego."
+    },
+    {
+      "numer": 4,
+      "tekst": "Art. 3 zawiera zmiany do ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 559, z 2026 r. poz. 317."
+  ]
+}

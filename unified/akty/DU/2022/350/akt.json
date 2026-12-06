@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2022/350",
+  "adres": "Dz.U. 2022 poz. 350",
+  "tytul": "Ustawa z dnia 27 stycznia 2022 r. o dokumentach paszportowych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2022-01-27",
+  "data_wejscia_w_zycie": "2022-11-13",
+  "data_ostatniej_zmiany": "2026-03-12T11:28:19",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 196.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20220350Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2022/350/text/U/D20220350Lj.pdf",
+    "sha256": "692a6e83e903c03b5af90ead3c152ff48cae05551daab3abe613e1f29882a843",
+    "strony": 53,
+    "jednostek": 795
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1006, 1176, 1191, 1216, 1301 i 1794."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 127 z 23.05.2018, str. 2 oraz Dz. Urz. UE L 74 z 04.03.2021, str. 35."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 98 zawiera zmiany do ustawy z dnia 13 lipca 2006 r. o dokumentach paszportowych."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa weszła w życie z dniem 13 listopada 2022 r. na podstawie komunikatu Ministra Cyfryzacji z dnia 27 października 2022 r. w sprawie określenia dnia wdrożenia rozwiązań technicznych umożliwiających wydawanie dokumentów paszportowych (Dz. U. poz. 2209), wydanego na podstawie art. 110a tej ustawy."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 196."
+  ]
+}

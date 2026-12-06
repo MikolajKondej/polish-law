@@ -1,0 +1,31 @@
+{
+  "schemat": 1,
+  "id": "DU/2016/1860",
+  "adres": "Dz.U. 2016 poz. 1860",
+  "tytul": "Ustawa z dnia 4 listopada 2016 r. o wsparciu kobiet w ciąży i rodzin \"Za życiem\"",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2016-11-04",
+  "data_wejscia_w_zycie": "2017-01-01",
+  "data_ostatniej_zmiany": "2025-02-05T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1829.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20161860Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2016/1860/text/U/D20161860Lj.pdf",
+    "sha256": "00aae023cfb66efdad9c07f9eb3caeaa327fab1a9101bbf54388ca138433a06c",
+    "strony": 9,
+    "jednostek": 88
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Ustawa została ogłoszona w dniu 17 listopada 2016 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1829."
+  ]
+}

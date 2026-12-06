@@ -1,0 +1,77 @@
+{
+  "schemat": 1,
+  "id": "DU/2016/393",
+  "adres": "Dz.U. 2016 poz. 393",
+  "tytul": "Ustawa z dnia 18 marca 2016 r. o szczególnych rozwiązaniach związanych z organizacją wizyty Jego Świątobliwości Papieża Franciszka w Rzeczypospolitej Polskiej oraz Światowych Dni Młodzieży - Kraków 2016",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2016-03-18",
+  "data_wejscia_w_zycie": "2016-03-25",
+  "data_ostatniej_zmiany": "2024-03-14T21:32:54",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20160393Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2016/393/text/U/D20160393Lj.pdf",
+    "sha256": "975da6c153b642ddb29e8a32f44bc38f59c6fe6240766038bbebf5d4e206271d",
+    "strony": 14,
+    "jednostek": 266
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Utraciła moc z dniem 1 marca 2017 r. na podstawie art. 159 pkt 3 ustawy z dnia 16 listopada 2016 r. – Przepisy wprowadzające ustawę o Krajowej Administracji Skarbowej (Dz. U. poz. 1948)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2016 r. poz. 1823, 1920, 1923, 1948 i 2138 oraz z 2017 r. poz. 60."
+    },
+    {
+      "numer": 3,
+      "tekst": "Dodana przez art. 58 pkt 1 ustawy z dnia 10 czerwca 2016 r. o działaniach antyterrorystycznych (Dz. U. poz. 904), która weszła w życie z dniem 2 lipca 2016 r."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2016 r. poz. 1807, 1860, 1948, 2138, 2173 i 2250 oraz z 2017 r. poz. 60."
+    },
+    {
+      "numer": 5,
+      "tekst": "Tekst jednolity nie uwzględnia zmian ogłoszonych w Dz. U. z 2017 r. poz. 60."
+    },
+    {
+      "numer": 6,
+      "tekst": "W brzmieniu ustalonym przez art. 58 pkt 2 lit. a ustawy, o której mowa w odnośniku 3."
+    },
+    {
+      "numer": 7,
+      "tekst": "Dodany przez art. 58 pkt 2 lit. b ustawy, o której mowa w odnośniku 3."
+    },
+    {
+      "numer": 8,
+      "tekst": "W brzmieniu ustalonym przez art. 58 pkt 3 ustawy, o której mowa w odnośniku 3."
+    },
+    {
+      "numer": 9,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2016 r. poz. 831, 996, 1020, 1250, 1265, 1579, 1920 i 2260."
+    },
+    {
+      "numer": 10,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2016 r. poz. 831, 903, 1250, 1427, 1933, 1991, 2255 i 2260."
+    },
+    {
+      "numer": 11,
+      "tekst": "Dodany przez art. 58 pkt 4 ustawy, o której mowa w odnośniku 3."
+    },
+    {
+      "numer": 12,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2015 r. poz. 1590, 1642 i 2295, z 2016 r. poz. 352, 1250, 1948 i 2260 oraz z 2017 r. poz. 60."
+    },
+    {
+      "numer": 13,
+      "tekst": "Ustawa została ogłoszona w dniu 24 marca 2016 r."
+    }
+  ],
+  "noty_na_marginesie": []
+}

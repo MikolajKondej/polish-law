@@ -1,0 +1,63 @@
+{
+  "schemat": 1,
+  "id": "DU/2021/1641",
+  "adres": "Dz.U. 2021 poz. 1641",
+  "tytul": "Ustawa z dnia 11 sierpnia 2021 r. o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2021-08-11",
+  "data_wejscia_w_zycie": "2021-12-08",
+  "data_ostatniej_zmiany": "2024-03-14T12:25:53",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1524.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20211641Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2021/1641/text/U/D20211641Lj.pdf",
+    "sha256": "4de336757810dc01ed94aa74e945a0438d15abf314833c37492749b26fdf5269",
+    "strony": 29,
+    "jednostek": 338
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa w zakresie swojej regulacji wdraża dyrektywę Parlamentu Europejskiego i Rady (UE) 2019/1024 z dnia 20 czerwca 2019 r. w sprawie otwartych danych i ponownego wykorzystywania informacji sektora publicznego (Dz. Urz. UE L 172 z 26.06.2019, str. 56)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 1692, 1725, 1747, 1768, 1964 i 2414 oraz z 2023 r. poz. 412, 497, 658, 803 i 1059."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 240 z 16.09.2015, str. 65 oraz Dz. Urz. UE L 354 z 23.12.2016, str. 22."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 212 z 22.08.2018, str. 1, Dz. Urz. UE L 11 z 14.01.2019, str. 1, Dz. Urz. UE L 165 z 27.05.2020, str. 1 oraz Dz. Urz. UE L 426 z 17.12.2020, str. 1 i 4."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 112 z 24.04.2012, str. 21 oraz Dz. Urz. UE L 295 z 11.10.2014, str. 85."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 307 z 25.11.2015, str. 7, Dz. Urz. UE L 337 z 19.12.2017, str. 17 oraz Dz. Urz. UE L 279 z 31.10.2019, str. 27."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 127 z 23.05.2018, str. 2 oraz w Dz. Urz. UE L 74 z 04.03.2021, str. 35."
+    },
+    {
+      "numer": 8,
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 16 czerwca 2023 r. w sprawie ogłoszenia jednolitego tekstu ustawy o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego (Dz. U. poz. 1524)."
+    },
+    {
+      "numer": 9,
+      "tekst": "Ustawa została ogłoszona w dniu 7 września 2021 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1524."
+  ]
+}

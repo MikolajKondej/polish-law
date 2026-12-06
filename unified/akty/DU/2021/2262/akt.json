@@ -1,0 +1,59 @@
+{
+  "schemat": 1,
+  "id": "DU/2021/2262",
+  "adres": "Dz.U. 2021 poz. 2262",
+  "tytul": "Ustawa z dnia 17 listopada 2021 r. o przeciwdziałaniu nieuczciwemu wykorzystywaniu przewagi kontraktowej w obrocie produktami rolnymi i spożywczymi",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2021-11-17",
+  "data_wejscia_w_zycie": "2021-12-23",
+  "data_ostatniej_zmiany": "2024-03-14T12:25:45",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1773.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20212262Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2021/2262/text/U/D20212262Lj.pdf",
+    "sha256": "0c3984a20d1e658f186232e7793e99b9031ce385d4fdf470fd7a9c88a6f5d0ba",
+    "strony": 28,
+    "jednostek": 283
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa wdraża dyrektywę Parlamentu Europejskiego i Rady (UE) 2019/633 z dnia 17 kwietnia 2019 r. w sprawie nieuczciwych praktyk handlowych w relacjach między przedsiębiorcami w łańcuchu dostaw produktów rolnych i spożywczych (Dz. Urz. UE L 111 z 25.04.2019, str. 59)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 329 z 15.12.2015, str. 28, Dz. Urz. UE L 149 z 07.06.2016, str. 10, Dz. Urz. UE L 156 z 20.06.2017, str. 1, Dz. Urz. UE L 236 z 14.09.2017, str. 28, Dz. Urz. UE L 26 z 31.01.2018, str. 53, Dz. Urz. UE L 215 z 07.07.2020, str. 3 oraz Dz. Urz. UE L 89 z 16.03.2021, str. 1."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 189 z 27.06.2014, str. 261, Dz. Urz. UE L 130 z 19.05.2016, str. 20, Dz. Urz. UE L 135 z 24.05.2016, str. 1, Dz. Urz. UE L 193 z 19.07.2016, str. 17, Dz. Urz. UE L 202 z 28.07.2016, str. 5, Dz. Urz. UE L 091 z 05.04.2017, str. 44, Dz. Urz. UE L 350 z 29.12.2017, str. 15, Dz. Urz. UE L 114 z 04.05.2018, str. 39 oraz Dz. Urz. UE L 437 z 28.12.2000, str. 1."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2021 r. poz. 1981, 2052, 2262, 2270, 2289, 2328 i 2459, z 2022 r. poz. 1, 366, 480, 807, 830, 974, 1098, 1301, 1371, 1692, 1855, 1967, 2127, 2140, 2180, 2339, 2436, 2600 i 2687 oraz z 2023 r. poz. 289, 326, 403, 535, 556, 614, 739, 803 i 852."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 53 zawiera zmiany do ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa."
+    },
+    {
+      "numer": 6,
+      "tekst": "Artykuł 54 zawiera zmiany do ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe."
+    },
+    {
+      "numer": 7,
+      "tekst": "Artykuł 55 zawiera zmiany do ustawy z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych."
+    },
+    {
+      "numer": 8,
+      "tekst": "Ustawa została ogłoszona w dniu 8 grudnia 2021 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1773."
+  ]
+}

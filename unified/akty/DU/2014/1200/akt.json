@@ -1,0 +1,51 @@
+{
+  "schemat": 1,
+  "id": "DU/2014/1200",
+  "adres": "Dz.U. 2014 poz. 1200",
+  "tytul": "Ustawa z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2014-08-29",
+  "data_wejscia_w_zycie": "2015-03-09",
+  "data_ostatniej_zmiany": "2024-03-14T20:22:07",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 101.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20141200Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2014/1200/text/U/D20141200Lj.pdf",
+    "sha256": "9b4434b9186413e8c40a98512dc4c9b21128bbf711b59fad2d1d3052b9561fb4",
+    "strony": 25,
+    "jednostek": 308
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa: 1) w zakresie swojej regulacji wdraża dyrektywę Parlamentu Europejskiego i Rady 2010/31/UE z dnia 19 maja 2010 r. w sprawie charakterystyki energetycznej budynków (Dz. Urz. UE L 153 z 18.06.2010, str. 13, Dz. Urz. UE L 156 z 19.06.2018, str. 75 oraz Dz. Urz. UE L 328 z 21.12.2018, str. 1) oraz dyrektywę Parlamentu Europejskiego i Rady (UE) 2018/2001 z dnia 11 grudnia 2018 r. w sprawie promowania stosowania energii ze źródeł odnawialnych (Dz. Urz. UE L 328 z 21.12.2018, str. 82, z późn. zm.); 2) służy stosowaniu rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/1999 z dnia 11 grudnia 2018 r. w sprawie zarządzania unią energetyczną i działaniami w dziedzinie klimatu, zmiany rozporządzeń Parlamentu Europejskiego i Rady (WE) nr 663/2009 i (WE) nr 715/2009, dyrektyw Parlamentu Europejskiego i Rady 94/22/WE, 98/70/WE, 2009/31/WE, 2009/73/WE, 2010/31/UE, 2012/27/UE i 2013/30/UE, dyrektyw Rady 2009/119/WE i (EU) 2015/652 oraz uchylenia rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 525/2013 (Dz. Urz. UE L 328 z 21.12.2018, str. 1, Dz. Urz. UE L 85I z 27.03.2019, str. 66, Dz. Urz. UE L 148 z 06.06.2019, str. 37 oraz Dz. Urz. UE L 243 z 09.07.2021, str. 1)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 553, 967, 1506, 1597, 1681, 1688, 1762, 1890, 1963 i 2029."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 127 z 23.05.2018, str. 2."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 85I z 27.03.2019, str. 66, Dz. Urz. UE L 148 z 06.06.2019, str. 37 oraz Dz. Urz. UE L 243 z 09.07.2021, str. 1."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 43 zawiera zmiany do ustawy z dnia 7 lipca 1994 r. – Prawo budowlane."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 8 września 2014 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 101."
+  ]
+}

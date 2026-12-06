@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2021/2133",
+  "adres": "Dz.U. 2021 poz. 2133",
+  "tytul": "Ustawa z dnia 1 października 2021 r. o rodzinnym kredycie mieszkaniowym i bezpiecznym kredycie 2%",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2021-10-01",
+  "data_wejscia_w_zycie": "2022-05-27",
+  "data_ostatniej_zmiany": "2026-11-03T08:41:12",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1396.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20212133Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2021/2133/text/U/D20212133Lj.pdf",
+    "sha256": "9dbcd658bfc33bd9bf4e4901b4b9324e9128b9fb7d8194b2bf7a7f822f732ec3",
+    "strony": 32,
+    "jednostek": 402
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2026 r. poz. 176, 331, 340, 644, 846 i 1206."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1844 i 1846 oraz z 2026 r. poz. 426, 635, 680 i 912."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 25 listopada 2021 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1396."
+  ]
+}

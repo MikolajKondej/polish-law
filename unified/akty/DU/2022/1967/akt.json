@@ -1,0 +1,83 @@
+{
+  "schemat": 1,
+  "id": "DU/2022/1967",
+  "adres": "Dz.U. 2022 poz. 1967",
+  "tytul": "Ustawa z dnia 15 września 2022 r. o szczególnych rozwiązaniach w zakresie niektórych źródeł ciepła w związku z sytuacją na rynku paliw",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2022-09-15",
+  "data_wejscia_w_zycie": "2022-09-20",
+  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1260.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20221967Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2022/1967/text/U/D20221967Lj.pdf",
+    "sha256": "7547111bfe0b99c6d26c1feea2848cb1fc983f1145348ac0af2f86ba87bc5487",
+    "strony": 88,
+    "jednostek": 799
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1871 i 1897, z 2025 r. poz. 619, 620, 621, 622, 1162, 1794, 1837 i 1864 oraz z 2026 r. poz. 187, 203, 328, 370, 635, 637, 821 i 912."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 1477, 1692, 1723, 2127 i 2687 oraz z 2023 r. poz. 2760."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1080, 1812 i 1863 oraz z 2026 r. poz. 176, 426, 605, 607, 635, 912 i 982."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 695, 1086, 1262, 1478, 1747, 2157 i 2255, z 2021 r. poz. 1535 i 2368, z 2022 r. poz. 64, 202, 1561, 1692, 1730, 1967, 2127, 2236 i 2687, z 2023 r. poz. 295, 556, 803, 1641, 1785 i 2760, z 2024 r. poz. 834, 859, 1089 i 1831 oraz z 2026 r. poz. 160 i 635."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1844 i 1846 oraz z 2026 r. poz. 426, 635, 680 i 912."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1178, 1661, 1814, 1818 i 1872 oraz z 2026 r. poz. 473."
+    },
+    {
+      "numer": 7,
+      "tekst": "Artykuł 46 zawiera zmiany do ustawy z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych."
+    },
+    {
+      "numer": 8,
+      "tekst": "Artykuł 50 zawiera zmiany do ustawy z dnia 5 sierpnia 2022 r. o dodatku węglowym."
+    },
+    {
+      "numer": 9,
+      "tekst": "Artykuł 44 zawiera zmiany do ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków."
+    },
+    {
+      "numer": 10,
+      "tekst": "Artykuł 45 zawiera zmiany do ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym."
+    },
+    {
+      "numer": 11,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1423, 1820 i 1863 oraz z 2026 r. poz. 415, 483, 846 i 1098."
+    },
+    {
+      "numer": 12,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 127 z 23.05.2018, str. 2 oraz Dz. Urz. UE L 74 z 04.03.2021, str. 35."
+    },
+    {
+      "numer": 13,
+      "tekst": "Artykuł 43 zawiera zmiany do ustawy z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania jakości paliw."
+    },
+    {
+      "numer": 14,
+      "tekst": "Ustawa została ogłoszona w dniu 19 września 2022 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1260."
+  ]
+}

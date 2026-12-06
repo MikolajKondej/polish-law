@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2020/1262",
+  "adres": "Dz.U. 2020 poz. 1262",
+  "tytul": "Ustawa z dnia 15 lipca 2020 r. o Polskim Bonie Turystycznym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2020-07-15",
+  "data_wejscia_w_zycie": "2020-07-18",
+  "data_ostatniej_zmiany": "2026-06-18T08:29:09",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 759.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20201262Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2020/1262/text/U/D20201262Lj.pdf",
+    "sha256": "7e62a16b824b0aa104c51d325ea702d511a5edc821797552a8bfaeebbdd79ff3",
+    "strony": 21,
+    "jednostek": 250
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 769, 794, 1165, 1173 i 1235 oraz z 2026 r. poz. 252."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 17 lipca 2020 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 759."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2016/831",
+  "adres": "Dz.U. 2016 poz. 831",
+  "tytul": "Ustawa z dnia 20 maja 2016 r. o efektywności energetycznej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2016-05-20",
+  "data_wejscia_w_zycie": "2016-10-01",
+  "data_ostatniej_zmiany": "2025-11-28T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 711.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20160831Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2016/831/text/U/D20160831Lj.pdf",
+    "sha256": "7aef6073b91650be6c015935f9cf1a62aa8a88b12acee7d7b5307ebbf293a482",
+    "strony": 46,
+    "jednostek": 499
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa wdraża dyrektywę Parlamentu Europejskiego i Rady 2012/27/UE z dnia 25 października 2012 r. w sprawie efektywności energetycznej, zmiany dyrektyw 2009/125/WE i 2010/30/UE oraz uchylenia dyrektyw 2004/8/WE i 2006/32/WE (Dz. Urz. UE L 315 z 14.11.2012, str. 1, z późn. zm.)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 43 zawiera zmiany do ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 711."
+  ]
+}

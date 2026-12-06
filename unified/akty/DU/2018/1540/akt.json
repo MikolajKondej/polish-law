@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2018/1540",
+  "adres": "Dz.U. 2018 poz. 1540",
+  "tytul": "Ustawa z dnia 20 lipca 2018 r. o pomocy państwa w ponoszeniu wydatków mieszkaniowych w pierwszych latach najmu mieszkania",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-07-20",
+  "data_wejscia_w_zycie": "2019-01-01",
+  "data_ostatniej_zmiany": "2026-10-02T10:09:45",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 506.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20181540Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/1540/text/U/D20181540Lj.pdf",
+    "sha256": "a14bc4aa322581440247b063bcf537056e9aac6456fee71ecb6a73e2bb91e362",
+    "strony": 31,
+    "jednostek": 361
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 115 z 29.04.2008, str. 1 oraz Dz. Urz. UE L 286 z 01.11.2017, str. 9."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 553, 967, 1506, 1597, 1681, 1688, 1762, 1890, 1963 i 2029."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 10 sierpnia 2018 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 506."
+  ]
+}

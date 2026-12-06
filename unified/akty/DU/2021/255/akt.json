@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2021/255",
+  "adres": "Dz.U. 2021 poz. 255",
+  "tytul": "Ustawa z dnia 17 grudnia 2020 r. o rezerwach strategicznych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2020-12-17",
+  "data_wejscia_w_zycie": "2021-02-23",
+  "data_ostatniej_zmiany": "2026-07-07T14:00:01",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 733, 815.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20210255Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2021/255/text/U/D20210255Lj.pdf",
+    "sha256": "75c9aedc99b296386255c4b71af1473d54ed711414dd27fb7ae5bb0c44082bef",
+    "strony": 47,
+    "jednostek": 641
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1597, 1688, 1852 i 2029, z 2024 r. poz. 1834, 1911 i 1914, z 2025 r. poz. 1812 oraz z 2026 r. poz. 174."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 127 z 23.05.2018, str. 2 oraz Dz. Urz. UE L 74 z 04.03.2021, str. 35."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 53 zawiera zmiany do ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 8 lutego 2021 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 733, 815."
+  ]
+}

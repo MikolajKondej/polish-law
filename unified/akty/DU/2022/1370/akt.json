@@ -1,0 +1,55 @@
+{
+  "schemat": 1,
+  "id": "DU/2022/1370",
+  "adres": "Dz.U. 2022 poz. 1370",
+  "tytul": "Ustawa z dnia 23 czerwca 2022 r. o rolnictwie ekologicznym i produkcji ekologicznej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2022-06-23",
+  "data_wejscia_w_zycie": "2022-07-07",
+  "data_ostatniej_zmiany": "2026-05-25T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1235.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20221370Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2022/1370/text/U/D20221370Lj.pdf",
+    "sha256": "5272219b79966ae82a0b6cf7f32cdc82cf413138c59546df5e132874c28c4cf5",
+    "strony": 33,
+    "jednostek": 354
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa służy stosowaniu: 1) rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/848 z dnia 30 maja 2018 r. w sprawie produkcji ekologicznej i znakowania produktów ekologicznych i uchylającego rozporządzenie Rady (WE) nr 834/2007 (Dz. Urz. UE L 150 z 14.06.2018, str. 1, Dz. Urz. UE L 270 z 29.10.2018, str. 37, Dz. Urz. UE L 305 z 26.11.2019, str. 59, Dz. Urz. UE L 87 z 23.03.2020, str. 1, Dz. Urz. UE L 381 z 13.11.2020, str. 1, Dz. Urz. UE L 402 z 01.12.2020, str. 23, Dz. Urz. UE L 439 z 29.12.2020, str. 32, Dz. Urz. UE L 7 z 11.01.2021, str. 53, Dz. Urz. UE L 60 z 22.02.2021, str. 24, Dz. Urz. UE L 133 z 20.04.2021 str. 1, Dz. Urz. UE L 151 z 03.05.2021, str. 1 i str. 5, Dz. Urz. UE L 204 z 10.06.2021, str. 47, Dz. Urz. UE L 222 z 22.06.2021, str. 3, Dz. Urz. UE L 318 z 09.09.2021, str. 5, Dz. Urz. UE L 334 z 22.09.2021, str. 1 oraz Dz. Urz. UE L 336 z 23.09.2021, str. 3); 2) rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/625 z dnia 15 marca 2017 r. w sprawie kontroli urzędowych i innych czynności urzędowych przeprowadzanych w celu zapewnienia stosowania prawa żywnościowego i paszowego oraz zasad dotyczących zdrowia i dobrostanu zwierząt, zdrowia roślin i środków ochrony roślin, zmieniającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 999/2001, (WE) nr 396/2005, (WE) nr 1069/2009, (WE) nr 1107/2009, (UE) nr 1151/2012, (UE) nr 652/2014, (UE) 2016/429 i (UE) 2016/2031, rozporządzenia Rady (WE) nr 1/2005 i (WE) nr 1099/2009 oraz dyrektywy Rady 98/58/WE, 1999/74/WE, 2007/43/WE, 2008/119/WE i 2008/120/WE, oraz uchylającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 854/2004 i (WE) nr 882/2004, dyrektywy Rady 89/608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EWG, 96/23/WE, 96/93/WE i 97/78/WE oraz decyzję Rady 92/438/EWG (rozporządzenie w sprawie kontroli urzędowych) (Dz. Urz. UE L 95 z 07.04.2017, str. 1, Dz. Urz. UE L 137 z 24.05.2017, str. 40, Dz. Urz. UE L 82 z 25.03.2019, str. 4, Dz. Urz. UE L 317 z 09.12.2019, str. 114, Dz. Urz. UE L 321 z 12.12.2019, str. 111 oraz Dz. Urz. UE L 357 z 08.10.2021, str. 27)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 270 z 29.10.2018, str. 37, Dz. Urz. UE L 305 z 26.11.2019, str. 59, Dz. Urz. UE L 87 z 23.03.2020, str. 1, Dz. Urz. UE L 381 z 13.11.2020, str. 1, Dz. Urz. UE L 402 z 01.12.2020, str. 23, Dz. Urz. UE L 439 z 29.12.2020, str. 32, Dz. Urz. UE L 7 z 11.01.2021, str. 53, Dz. Urz. UE L 60 z 22.02.2021, str. 24, Dz. Urz. UE L 133 z 20.04.2021, str. 1, Dz. Urz. UE L 151 z 03.05.2021, str. 1 i str. 5, Dz. Urz. UE L 204 z 10.06.2021, str. 47, Dz. Urz. UE L 222 z 22.06.2021, str. 3, Dz. Urz. UE L 318 z 09.09.2021, str. 5, Dz. Urz. UE L 334 z 22.09.2021, str. 1 oraz Dz. Urz. UE L 336 z 23.09.2021, str. 3."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 137 z 24.05.2017, str. 40, Dz. Urz. UE L 82 z 25.03.2019, str. 4, Dz. Urz. UE L 317 z 09.12.2019, str. 114, Dz. Urz. UE L 321 z 12.12.2019, str. 111 oraz Dz. Urz. UE L 357 z 08.10.2021, str. 27."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 245 z 29.09.2003, str. 4, Dz. Urz. UE L 100 z 08.04.2006, str. 3, Dz. Urz. UE L 179 z 07.07.2007, str. 59, Dz. Urz. UE L 60 z 05.03.2008, str. 17, Dz. Urz. UE L 188 z 18.07.2009, str. 14, Dz. Urz. UE L 189 z 27.06.2014, str. 1, Dz. Urz. UE L 327 z 12.11.2014, str. 9, Dz. Urz. UE L 37 z 13.02.2015, str. 24, Dz. Urz. UE L 35 z 10.02.2017, str. 10, Dz. Urz. UE L 117 z 05.05.2017, str. 1, Dz. Urz. UE L 241 z 25.07.2019, str. 214 oraz Dz. Urz. UE L 231 z 06.09.2019, str. 1."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 2707 oraz z 2023 r. poz. 180, 326, 511, 556 i 614."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 25 maja 2023 r. w sprawie ogłoszenia jednolitego tekstu ustawy o rolnictwie ekologicznym i produkcji ekologicznej (Dz. U. poz. 1235)."
+    },
+    {
+      "numer": 7,
+      "tekst": "Ustawa została ogłoszona w dniu 29 czerwca 2022 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1235."
+  ]
+}

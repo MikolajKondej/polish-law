@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2019/33",
+  "adres": "Dz.U. 2019 poz. 33",
+  "tytul": "Ustawa z dnia 9 listopada 2018 r. o restrukturyzacji zadłużenia podmiotów prowadzących gospodarstwa rolne",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-11-09",
+  "data_wejscia_w_zycie": "2019-02-08",
+  "data_ostatniej_zmiany": "2026-02-03T15:36:28",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 82.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20190033Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2019/33/text/U/D20190033Lj.pdf",
+    "sha256": "3872ce05c4b73a3d6268c9ebc970e05e6c0a34b173e721d20f5713efa8182d3e",
+    "strony": 15,
+    "jednostek": 166
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 156 z 20.06.2017, str. 1."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zamieszczony w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 stycznia 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o restrukturyzacji zadłużenia podmiotów prowadzących gospodarstwa rolne (Dz. U. poz. 82)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 8 stycznia 2019 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 82."
+  ]
+}

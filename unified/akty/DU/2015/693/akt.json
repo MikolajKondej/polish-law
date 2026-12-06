@@ -1,0 +1,26 @@
+{
+  "schemat": 1,
+  "id": "DU/2015/693",
+  "adres": "Dz.U. 2015 poz. 693",
+  "tytul": "Ustawa z dnia 20 marca 2015 r. o działaczach opozycji antykomunistycznej oraz osobach represjonowanych z powodów politycznych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2015-03-20",
+  "data_wejscia_w_zycie": "2015-08-31",
+  "data_ostatniej_zmiany": "2026-08-20T09:08:47",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1053.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20150693Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2015/693/text/U/D20150693Lj.pdf",
+    "sha256": "4643931fd4debee1e82b90c9481bdc1046c2a221841024efe4c48b8f6e7e9713",
+    "strony": 16,
+    "jednostek": 184
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1053."
+  ]
+}

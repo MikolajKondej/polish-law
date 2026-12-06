@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2018/2024",
+  "adres": "Dz.U. 2018 poz. 2024",
+  "tytul": "Ustawa z dnia 13 września 2018 r. o Centrum Medycznego Kształcenia Podyplomowego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2018-09-13",
+  "data_wejscia_w_zycie": "2019-01-01",
+  "data_ostatniej_zmiany": "2025-04-10T14:19:07",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 269.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20182024Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/2024/text/U/D20182024Lj.pdf",
+    "sha256": "7394741e89cc0901a33132ecbc821a5fe866bfef12e3ccdc99a50482325a323a",
+    "strony": 16,
+    "jednostek": 214
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2018 r. poz. 650, 697, 1515, 1532, 1544, 1629 i 1669."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2018 r. poz. 650, 697, 1039, 1375, 1515, 1544, 1629, 1637 i 1669."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 23 października 2018 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 269."
+  ]
+}

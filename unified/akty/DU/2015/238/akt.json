@@ -1,0 +1,55 @@
+{
+  "schemat": 1,
+  "id": "DU/2015/238",
+  "adres": "Dz.U. 2015 poz. 238",
+  "tytul": "Ustawa z dnia 15 stycznia 2015 r. o obligacjach",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2015-01-15",
+  "data_wejscia_w_zycie": "2015-07-01",
+  "data_ostatniej_zmiany": "2025-12-10T12:23:57",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1667.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20150238Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2015/238/text/U/D20150238Lj.pdf",
+    "sha256": "92816c087d9ca383fa2e70cde39f0f0dd6990e1fe689f506a999a4936963ff99",
+    "strony": 45,
+    "jednostek": 539
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 2023/2869 z 20.12.2023."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1863 oraz z 2025 r. poz. 146, 820, 923, 1014, 1069, 1216 i 1556."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 208 z 02.08.2013, str. 68, Dz. Urz. UE L 321 z 30.11.2013, str. 6, Dz. Urz. UE L 11 z 17.01.2015, str. 37, Dz. Urz. UE L 171 z 29.06.2016, str. 153, Dz. Urz. UE L 20 z 25.01.2017, str. 2, Dz. Urz. UE L 310 z 25.11.2017, str. 1, Dz. Urz. UE L 345 z 27.12.2017, str. 27, Dz. Urz. UE L 347 z 28.12.2017, str. 1, Dz. Urz. UE L 74 z 16.03.2018, str. 3, Dz. Urz. UE L 111 z 25.04.2019, str. 4, Dz. Urz. UE L 150 z 07.06.2019, str. 1, Dz. Urz. UE L 314 z 05.12.2019, str. 1, Dz. Urz. UE L 328 z 18.12.2019, str. 1, Dz. Urz. UE L 204 z 26.06.2020, str. 4, Dz. Urz. UE L 335 z 13.10.2020, str. 20, Dz. Urz. UE L 405 z 02.12.2020, str. 79, Dz. Urz. UE L 84 z 11.03.2021, str. 1, Dz. Urz. UE L 116 z 06.04.2021, str. 25 oraz Dz. Urz. UE L 275 z 25.10.2022, str. 1."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 85 z 01.04.2016, str. 6, Dz. Urz. UE L 346 z 20.12.2016, str. 111, Dz. Urz. UE L 236 z 14.09.2017, str. 14, Dz. Urz. UE L 227 z 10.09.2018, str. 1, Dz. Urz. UE L 161 z 18.06.2019, str. 1, Dz. Urz. UE L 289 z 08.11.2019, str. 3, Dz. Urz. UE L 92 z 26.03.2020, str. 1, Dz. Urz. UE L 277 z 02.08.2021, str. 14 oraz Dz. Urz. UE L 2 z 06.01.2022, str. 8."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 273 z 21.10.2022, str. 3."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 295 i 1598, z 2024 r. poz. 619, 1685 i 1863 oraz z 2025 r. poz. 1218."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 20 z 24.01.2020, str. 26 oraz Dz. Urz. UE L 405 z 02.12.2020, str. 79."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1667."
+  ]
+}

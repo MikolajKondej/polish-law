@@ -1,0 +1,45 @@
+{
+  "schemat": 1,
+  "id": "DU/2016/1206",
+  "adres": "Dz.U. 2016 poz. 1206",
+  "tytul": "Ustawa z dnia 6 lipca 2016 r. o aktywizacji przemysłu okrętowego i przemysłów komplementarnych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2016-07-06",
+  "data_wejscia_w_zycie": "2017-01-01",
+  "data_ostatniej_zmiany": "2024-03-14T21:23:14",
+  "stan_na": null,
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20161206Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2016/1206/text/U/D20161206Lj.pdf",
+    "sha256": "4e81d4177d1e505b1860760d1360c6c822959b98b88c2acf4a2b603665469500",
+    "strony": 5,
+    "jednostek": 87
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Wprowadzenie do wyliczenia w brzmieniu ustalonym przez art. 7 pkt 1 lit. a ustawy z dnia 28 listopada 2020 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych, ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne oraz niektórych innych ustaw (Dz. U. poz. 2123), która weszła w życie z dniem 1 stycznia 2021 r."
+    },
+    {
+      "numer": 2,
+      "tekst": "W brzmieniu ustalonym przez art. 7 pkt 1 lit. b ustawy, o której mowa w odnośniku 1."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 1492, 1565, 2122, 2123 i 2320 oraz z 2021 r. poz. 11, 255, 1163, 1243 i 1598."
+    },
+    {
+      "numer": 4,
+      "tekst": "W brzmieniu ustalonym przez art. 7 pkt 2 ustawy, o której mowa w odnośniku 1."
+    },
+    {
+      "numer": 5,
+      "tekst": "W brzmieniu ustalonym przez art. 7 pkt 3 ustawy, o której mowa w odnośniku 1."
+    }
+  ],
+  "noty_na_marginesie": []
+}

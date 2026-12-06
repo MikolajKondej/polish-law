@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2015/1240",
+  "adres": "Dz.U. 2015 poz. 1240",
+  "tytul": "Ustawa z dnia 24 lipca 2015 r. o Radzie Dialogu Społecznego i innych instytucjach dialogu społecznego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2015-07-24",
+  "data_wejscia_w_zycie": "2015-09-11",
+  "data_ostatniej_zmiany": "2026-07-07T13:51:52",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 836.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20151240Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2015/1240/text/U/D20151240Lj.pdf",
+    "sha256": "ba52bf1432048466d4e5903cd7a08df8c915a7118db7998f3e0e6798644b1d7e",
+    "strony": 25,
+    "jednostek": 389
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2001 r. poz. 1793 i 1800, z 2002 r. poz. 89 i 2056, z 2004 r. poz. 2407 oraz z 2009 r. poz. 1707."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 27 sierpnia 2015 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 836."
+  ]
+}
