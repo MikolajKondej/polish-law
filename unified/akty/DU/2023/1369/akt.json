@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2023/1369",
+  "adres": "Dz.U. 2023 poz. 1369",
+  "tytul": "Ustawa z dnia 7 lipca 2023 r. o wsparciu rozwoju kompetencji cyfrowych nauczycieli",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2023-07-07",
+  "data_wejscia_w_zycie": "2023-08-02",
+  "data_ostatniej_zmiany": "2025-10-21T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1771.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20231369Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2023/1369/text/U/D20231369Lj.pdf",
+    "sha256": "c68f7767759f248b7ae6173f5c2425e8cfadc105f33383876707f2cbf0238719",
+    "strony": 12,
+    "jednostek": 135
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 127 z 23.05.2018, str. 2 oraz w Dz. Urz. UE L 74 z 04.03.2021, str. 35."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 listopada 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy o wsparciu rozwoju kompetencji cyfrowych nauczycieli (Dz. U. poz. 1771)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 18 lipca 2023 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1771."
+  ]
+}

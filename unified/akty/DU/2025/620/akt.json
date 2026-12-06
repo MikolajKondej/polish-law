@@ -1,0 +1,104 @@
+{
+  "schemat": 1,
+  "id": "DU/2025/620",
+  "adres": "Dz.U. 2025 poz. 620",
+  "tytul": "Ustawa z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2025-03-20",
+  "data_wejscia_w_zycie": "2025-06-01",
+  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
+  "stan_na": "Opracowano na podstawie: Dz. U. z 2025 r. poz. 620, 1746, 1794, z 2026 r. poz. 451, 507, 734, 1123.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20250620Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2025/620/text/U/D20250620Lj.pdf",
+    "sha256": "28d063a8cc64162f03d23f07c26f1c59ec5975da91125c82bfb620e72ffe2660",
+    "strony": 381,
+    "jednostek": 4091
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Niniejsza ustawa: 1) w zakresie swojej regulacji wdraża: a) dyrektywę Rady 2000/43/WE z dnia 29 czerwca 2000 r. wprowadzającą w życie zasadę równego traktowania osób bez względu na pochodzenie rasowe lub etniczne (Dz. Urz. WE L 180 z 19.07.2000, str. 22; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 20, t. 1, str. 23 oraz Dz. Urz. UE L 2024/1499 z 29.05.2024), b) dyrektywę Rady 2000/78/WE z dnia 27 listopada 2000 r. ustanawiającą ogólne warunki ramowe równego traktowania w zakresie zatrudnienia i pracy (Dz. Urz. WE L 303 z 02.12.2000, str. 16; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 5, t. 4, str. 79), c) dyrektywę 2004/38/WE Parlamentu Europejskiego i Rady z dnia 29 kwietnia 2004 r. w sprawie prawa obywateli Unii i członków ich rodzin do swobodnego przemieszczania się i pobytu na terytorium Państw Członkowskich, zmieniającą rozporządzenie (EWG) nr 1612/68 i uchylającą dyrektywy 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG, 90/365/EWG i 93/96/EWG (Dz. Urz. UE L 158 z 30.04.2004, str. 77; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 5, t. 5, str. 46), d) dyrektywę Parlamentu Europejskiego i Rady (UE) 2016/801 z dnia 11 maja 2016 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w celu prowadzenia badań naukowych, odbycia studiów, szkoleń, udziału w wolontariacie, programach wymiany młodzieży szkolnej lub projektach edukacyjnych oraz podjęcia pracy w charakterze au pair (wersja przekształcona) (Dz. Urz. UE L 132 z 21.05.2016, str. 21 oraz Dz. Urz. UE L 382 z 28.10.2021, str. 1), e) dyrektywę Parlamentu Europejskiego i Rady 2006/54/WE z dnia 5 lipca 2006 r. w sprawie wprowadzenia w życie zasady równości szans oraz równego traktowania kobiet i mężczyzn w dziedzinie zatrudnienia i pracy (Dz. Urz. UE L 204 z 26.07.2006, str. 23 oraz Dz. Urz. UE L 2024/1500 z 29.05.2024), f) dyrektywę Parlamentu Europejskiego i Rady 2008/104/WE z dnia 19 listopada 2008 r. w sprawie pracy tymczasowej (Dz. Urz. UE L 327 z 05.12.2008, str. 9), g) dyrektywę Parlamentu Europejskiego i Rady 2011/95/UE z dnia 13 grudnia 2011 r. w sprawie norm dotyczących kwalifikowania obywateli państw trzecich lub bezpaństwowców jako beneficjentów ochrony międzynarodowej, jednolitego statusu uchodźców lub osób kwalifikujących się do otrzymania ochrony uzupełniającej oraz zakresu udzielanej ochrony (Dz. Urz. UE L 337 z 20.12.2011, str. 9 oraz Dz. Urz. UE L 2024/1347 z 22.05.2024), h) dyrektywę Parlamentu Europejskiego i Rady 2011/98/UE z dnia 13 grudnia 2011 r. w sprawie procedury jednego wniosku o jedno zezwolenie dla obywateli państw trzecich na pobyt i pracę na terytorium państwa członkowskiego oraz w sprawie wspólnego zbioru praw dla pracowników z państw trzecich przebywających legalnie w państwie członkowskim (Dz. Urz. UE L 343 z 23.12.2011, str. 1), i) dyrektywę Parlamentu Europejskiego i Rady 2014/36/UE z dnia 26 lutego 2014 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w celu zatrudnienia w charakterze pracownika sezonowego (Dz. Urz. UE L 94 z 28.03.2014, str. 375 oraz Dz. Urz. UE L 2024/1233 z 30.04.2024), j) dyrektywę Parlamentu Europejskiego i Rady 2014/54/UE z dnia 16 kwietnia 2014 r. w sprawie środków ułatwiających korzystanie z praw przyznanych pracownikom w kontekście swobodnego przepływu pracowników (Dz. Urz. UE L 128 z 30.04.2014, str. 8),"
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionej umowy zostały ogłoszone w Dz. Urz. UE L 187 z 12.06.2020, str. 12, Dz. Urz. UE L 225 z 14.07.2020, str. 53, Dz. Urz. UE L 443 z 30.12.2020, str. 3, Dz. Urz. UE L 43 z 24.02.2022, str. 84, Dz. Urz. UE L 131 z 05.05.2022, str. 9, Dz. Urz. UE L 102 z 17.04.2023, str. 61, Dz. Urz. UE L 184 z 21.07.2023, str. 109, Dz. Urz. UE L 2023/2471 z 07.11.2023, str. 1 oraz Dz. Urz. UE L 2024/2134 z 07.08.2024. 5 6 7 8 9 10 11"
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 858, 1089, 1165, 1494 i 1961 oraz z 2025 r. poz. 000. 12 13 14"
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 284 z 30.10.2009, str. 43, Dz. Urz. UE L 338 z 22.12.2010, str. 35, Dz. Urz. UE L 344 z 29.12.2010, str. 1, Dz. Urz. UE L 149 z 08.06.2012, str. 4, Dz. Urz. UE L 349 z 19.12.2012, str. 45, Dz. Urz. UE L 158 z 10.06.2013, str. 1, Dz. Urz. UE L 188 z 09.07.2013, str. 10, Dz. Urz. UE L 346 z 20.12.2013, str. 27, Dz. Urz. UE L 76 z 22.03.2017, str. 13, Dz. Urz. UE L 186 z 11.07.2019, str. 21, Dz. Urz. UE L 29 z 31.01.2020 oraz Dz. Urz. UE L 338 z 15.10.2020, str. 18."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 338 z 22.12.2010, str. 35, Dz. Urz. UE L 344 z 29.12.2010, str. 1, Dz. Urz. UE L 149 z 08.06.2012, str. 4, Dz. Urz. UE L 349 z 19.12.2012, str. 45, Dz. Urz. UE L 346 z 20.12.2013, str. 27, Dz. Urz. UE L 366 z 20.12.2014, str. 15, Dz. Urz. UE L 76 z 22.03.2017, str. 13, Dz. Urz. UE L 54 z 24.02.2018, str. 18 oraz Dz. Urz. UE L 29 z 31.01.2020, str. 7. 15 16 17 18 19 20 21"
+    },
+    {
+      "numer": 7,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 568 i 2157, z 2021 r. poz. 2445, z 2022 r. poz. 2666, z 2023 r. poz. 1586 i 1723 oraz z 2025 r. poz. 39. 22 23 24 25 26 27 28 29 30 31"
+    },
+    {
+      "numer": 8,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 107 z 13.04.2016, str. 1 oraz Dz. Urz. UE L 186 z 11.07.2019, str. 21. 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51"
+    },
+    {
+      "numer": 9,
+      "tekst": "Zmiana wymienionego rozporządzenia została ogłoszona w Dz. Urz. UE L 28 z 04.02.2016, str. 18. 52 53 54 55 56 57 58"
+    },
+    {
+      "numer": 10,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 858, 1222, 1593, 1615 i 1915 oraz z 2025 r. poz. 129, 304 i 000. 59 60 61 62 63 64 65"
+    },
+    {
+      "numer": 11,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 127 z 23.05.2018, str. 2 oraz Dz. Urz. UE L 74 z 04.03.2021, str. 35. 66 67 68 69 70 71 72 73 74"
+    },
+    {
+      "numer": 12,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 224 z 24.06.2021, str. 42 oraz Dz. Urz. UE L 2024/204 z 29.02.2024. 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96"
+    },
+    {
+      "numer": 13,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 186 z 11.07.2019, str. 21 oraz Dz. Urz. UE L 231 z 30.06.2021, str. 21. 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128"
+    },
+    {
+      "numer": 14,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 850, 879, 1685 i 1721 oraz z 2025 r. poz. 179, 222 i 340. 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191"
+    },
+    {
+      "numer": 15,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 834, 1089, 1222, 1248, 1585, 1871 i 1907 oraz z 2025 r. poz. 39 i 000. 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243 244 245 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 341 342 343"
+    },
+    {
+      "numer": 16,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 858, 1222, 1593, 1615 i 1915 oraz z 2025 r. poz. 129 i 304. 344 345 346 347 348 349 350 351"
+    },
+    {
+      "numer": 17,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 854, 1562, 1635 i 1933 oraz z 2025 r. poz. 619 i 000. 352 353 354 355 356 357 358 359 360 361 362 363 364 365"
+    },
+    {
+      "numer": 18,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 834, 1089, 1222, 1248, 1585, 1871 i 1907 oraz z 2025 r. poz. 39. 366 367 368 369 370 371 372 373 374 375 376 377 378 379 380 381"
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: Dz. U. z 2025 r. poz. 620, 1746, 1794, z 2026 r. poz. 451, 507, 734, 1123.",
+    "Zmiana w pkt 5 w ust. 3 w art. 1 wejdzie w życie z dniem określonym w komunikacie, o którym mowa w art. 17 ustawy z dn. 21.11.2025 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw (Dz. U. poz. 1794).",
+    "Nowe brzmienie ust. 3 w art. 153 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1123).",
+    "Nowe brzmienie pkt 1 w ust. 2 w art. 154 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1123). Nowe brzmienie ust. 1 i 2-5 w art. 15 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1123).",
+    "Nowe brzmienie wprow. do wyliczenia w ust. 1 w art. 155 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1123).",
+    "Nowe brzmienie pkt 2 w ust. 1 i ust. 2 w art. 155 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1123).",
+    "Nowe brzmienie ust. 1 i 2 w art. 156 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1123).",
+    "Nowe brzmienie pkt 1 w ust. 4 w art. 172 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1123).",
+    "Nowe brzmienie ust. 4 w art. 182 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1123).",
+    "Zmiana w ust. 1 w art. 292 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1123)."
+  ]
+}

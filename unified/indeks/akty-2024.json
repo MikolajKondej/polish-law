@@ -1,0 +1,58 @@
+{
+  "schemat": 1,
+  "wygenerowano": "2026-12-06T00:46:35+00:00",
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "akty": [
+    {
+      "id": "DU/2024/1572",
+      "adres": "Dz.U. 2024 poz. 1572",
+      "tytul": "Ustawa z dnia 1 października 2024 r. o dochodach jednostek samorządu terytorialnego",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 2024,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1252.",
+      "jednostek": 745,
+      "sha256": "84406d8ad4507afe725cd3c6587b9d0ede489c3d16dd45f234a3c6c48381cb90",
+      "katalog": "akty/DU/2024/1572",
+      "md": "akty/DU/2024/1572/akt.md",
+      "json": "akty/DU/2024/1572/akt.json",
+      "jednostki": "akty/DU/2024/1572/jednostki.jsonl",
+      "wersji": 1
+    },
+    {
+      "id": "DU/2024/858",
+      "adres": "Dz.U. 2024 poz. 858",
+      "tytul": "Ustawa z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka - \"Aktywny rodzic\"",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 2024,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 532, 1123.",
+      "jednostek": 518,
+      "sha256": "aaec200ad98d9f7b1d5677a77c94821b7a323296135699fa4d6f631ff067fef5",
+      "katalog": "akty/DU/2024/858",
+      "md": "akty/DU/2024/858/akt.md",
+      "json": "akty/DU/2024/858/akt.json",
+      "jednostki": "akty/DU/2024/858/jednostki.jsonl",
+      "wersji": 1
+    },
+    {
+      "id": "DU/2024/859",
+      "adres": "Dz.U. 2024 poz. 859",
+      "tytul": "Ustawa z dnia 23 maja 2024 r. o bonie energetycznym oraz o zmianie niektórych ustaw w celu ograniczenia cen energii elektrycznej, gazu ziemnego i ciepła systemowego",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 2024,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 21.",
+      "jednostek": 201,
+      "sha256": "854ab607115a85f04ceda4be74fd7cb7f7fe0a7fa39938ffad173ba02cba9b4f",
+      "katalog": "akty/DU/2024/859",
+      "md": "akty/DU/2024/859/akt.md",
+      "json": "akty/DU/2024/859/akt.json",
+      "jednostki": "akty/DU/2024/859/jednostki.jsonl",
+      "wersji": 1
+    }
+  ]
+}

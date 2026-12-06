@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2023/203",
+  "adres": "Dz.U. 2023 poz. 203",
+  "tytul": "Ustawa z dnia 13 stycznia 2023 r. o Funduszu Transformacji Województwa Śląskiego Spółce Akcyjnej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2023-01-13",
+  "data_wejscia_w_zycie": "2023-02-14",
+  "data_ostatniej_zmiany": "2026-06-22T11:10:21",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 713.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20230203Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2023/203/text/U/D20230203Lj.pdf",
+    "sha256": "d3608ee207c3494a5889a6dafcf086533291edbdc4a254cfc00e735ce652d6e1",
+    "strony": 15,
+    "jednostek": 239
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 329 z 15.12.2015, str. 28, Dz. Urz. UE L 149 z 07.06.2016, str. 10, Dz. Urz. UE L 156 z 20.06.2017, str. 1, Dz. Urz. UE L 236 z 14.09.2017, str. 28, Dz. Urz. UE L 26 z 31.01.2018, str. 53, Dz. Urz. UE L 215 z 07.07.2020, str. 3, Dz. Urz. UE L 89 z 16.03.2021, str. 1 oraz Dz. Urz. UE L 270 z 29.07.2021, str. 39."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2020 r. poz. 568 i 2157, z 2021 r. poz. 2445, z 2022 r. poz. 2666, z 2023 r. poz. 1586 i 1723, z 2025 r. poz. 39 i 1661 oraz z 2026 r. poz. 426."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2022 r. poz. 807, 872, 1459, 1512 i 2463 oraz z 2023 r. poz. 203."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 30 stycznia 2023 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 713."
+  ]
+}

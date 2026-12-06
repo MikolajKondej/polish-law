@@ -1,0 +1,26 @@
+{
+  "schemat": 1,
+  "id": "DU/2022/2731",
+  "adres": "Dz.U. 2022 poz. 2731",
+  "tytul": "Ustawa z dnia 15 grudnia 2022 r. o Państwowym Instytucie Medycznym Ministerstwa Spraw Wewnętrznych i Administracji",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2022-12-15",
+  "data_wejscia_w_zycie": "2023-01-01",
+  "data_ostatniej_zmiany": "2026-11-26T15:16:08",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1511.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20222731Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2022/2731/text/U/D20222731Lj.pdf",
+    "sha256": "e6d0b2ee9e1c75a3938f33f03af360541ba5f00a6488fdfaf46ee88025d141d8",
+    "strony": 14,
+    "jednostek": 185
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1511."
+  ]
+}

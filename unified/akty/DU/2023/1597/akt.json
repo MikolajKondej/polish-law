@@ -1,0 +1,59 @@
+{
+  "schemat": 1,
+  "id": "DU/2023/1597",
+  "adres": "Dz.U. 2023 poz. 1597",
+  "tytul": "Ustawa z dnia 13 lipca 2023 r. o ułatwieniach w przygotowaniu i realizacji inwestycji w zakresie biogazowni rolniczych, a także ich funkcjonowaniu",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2023-07-13",
+  "data_wejscia_w_zycie": "2023-09-11",
+  "data_ostatniej_zmiany": "2026-07-16T13:11:32",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 52. 781.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20231597Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2023/1597/text/U/D20231597Lj.pdf",
+    "sha256": "9dd9bdb0b7824942657b036426021d83e16181574ad4d239b84b741dd2bd7c41",
+    "strony": 24,
+    "jednostek": 216
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1907 i 1940 oraz z 2025 r. poz. 527, 680, 1668 i 1847."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 834, 859, 1847 i 1881 oraz z 2025 r. poz. 303, 759, 1218, 1303 i 1535."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1847 i 1881 oraz z 2025 r. poz. 303, 759, 1218 i 1535."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2023 r. poz. 1597, 1688, 1852 i 2029, z 2024 r. poz. 1834, 1911 i 1914 oraz z 2025 r. poz. 1812."
+    },
+    {
+      "numer": 5,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 347 z 20.12.2013, str. 865, Dz. Urz. UE L 189 z 27.06.2014, str. 261, Dz. Urz. UE L 130 z 19.05.2016, str. 20, Dz. Urz. UE L 135 z 24.05.2016, str. 1, Dz. Urz. UE L 193 z 19.07.2016, str. 17, Dz. Urz. UE L 202 z 28.07.2016, str. 5, Dz. Urz. UE L 91 z 05.04.2017, str. 44, Dz. Urz. UE L 350 z 29.12.2017, str. 350, Dz. Urz. UE L 114 z 04.05.2018, str. 39, Dz. Urz. UE L 437 z 28.12.2020, str. 437 oraz Dz. Urz. UE L 435 z 06.12.2021, str. 435."
+    },
+    {
+      "numer": 6,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1871 i 1897 oraz z 2025 r. poz. 619, 620, 621, 622, 1162, 1794, 1837 i 1864."
+    },
+    {
+      "numer": 7,
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 stycznia 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o ułatwieniach w przygotowaniu i realizacji inwestycji w zakresie biogazowni rolniczych, a także ich funkcjonowania (Dz. U. poz. 52)."
+    },
+    {
+      "numer": 8,
+      "tekst": "Ustawa została ogłoszona w dniu 11 sierpnia 2023 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 52. 781."
+  ]
+}

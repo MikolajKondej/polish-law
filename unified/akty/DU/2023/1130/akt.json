@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2023/1130",
+  "adres": "Dz.U. 2023 poz. 1130",
+  "tytul": "Ustawa z dnia 9 maja 2023 r. o Funduszu Ochrony Rolnictwa",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2023-05-09",
+  "data_wejscia_w_zycie": "2023-07-01",
+  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 308, z 2026 r. poz. 632.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20231130Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2023/1130/text/U/D20231130Lj.pdf",
+    "sha256": "ae40bdad2184eda1d720f43a0687d9f991e209722376436654fc97f9736b1c0b",
+    "strony": 17,
+    "jednostek": 186
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 349 z 21.12.2016, str. 9, Dz. Urz. UE L 57 z 03.03.2017, str. 19, Dz. Urz. UE L 171 z 06.07.2018, str. 1 oraz Dz. Urz. UE L 455 z 20.12.2021, str. 4."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 6 marca 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o Funduszu Ochrony Rolnictwa (Dz. U. poz. 308)."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 308, z 2026 r. poz. 632."
+  ]
+}

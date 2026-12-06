@@ -1,0 +1,47 @@
+{
+  "schemat": 1,
+  "id": "DU/2023/1407",
+  "adres": "Dz.U. 2023 poz. 1407",
+  "tytul": "Ustawa z dnia 26 maja 2023 r. o kolejnym dodatkowym rocznym świadczeniu pieniężnym dla emerytów i rencistów",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2023-05-26",
+  "data_wejscia_w_zycie": "2023-08-08",
+  "data_ostatniej_zmiany": "2026-08-13T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 183.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20231407Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2023/1407/text/U/D20231407Lj.pdf",
+    "sha256": "24ce91b125a9ca9a955ceb11ea834c8a3fbd0ad99b755e1670607bacd0133dfd",
+    "strony": 8,
+    "jednostek": 82
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 232, 854, 858, 859, 863, 1572, 1585, 1593, 1615 i 1635."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 lutego 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o kolejnym dodatkowym rocznym świadczeniu pieniężnym dla emerytów i rencistów (Dz. U. poz. Z 2025 r. poz. 183 )."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 19 zawiera zmiany do ustawy z dnia 23 października 2018 r. o Funduszu Solidarnościowym."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 20 zawiera zmiany do ustawy z dnia 9 stycznia 2020 r. o dodatkowym rocznym świadczeniu pieniężnym dla emerytów i rencistów."
+    },
+    {
+      "numer": 5,
+      "tekst": "Ustawa została ogłoszona w dniu 24 lipca 2023 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 183."
+  ]
+}

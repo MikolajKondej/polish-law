@@ -1,0 +1,43 @@
+{
+  "schemat": 1,
+  "id": "DU/2023/1429",
+  "adres": "Dz.U. 2023 poz. 1429",
+  "tytul": "Ustawa z dnia 7 lipca 2023 r. o świadczeniu wspierającym",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2023-07-07",
+  "data_wejscia_w_zycie": "2024-01-01",
+  "data_ostatniej_zmiany": "2026-07-07T14:04:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 873.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20231429Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2023/1429/text/U/D20231429Lj.pdf",
+    "sha256": "0b33c9f0291deefa060aca941edbd233329005a9204093d748dc44fe89788c08",
+    "strony": 29,
+    "jednostek": 291
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionej umowy zostały ogłoszone w Dz. Urz. UE L 187 z 12.06.2020, str. 12, Dz. Urz. UE L 225 z 14.07.2020, str. 53, Dz. Urz. UE L 443 z 30.12.2020, str. 3, Dz. Urz. UE L 43 z 24.02.2022, str. 84 oraz Dz. Urz. UE L 131 z 05.05.2022, str. 9."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 127 z 23.05.2018, str. 2 oraz Dz. Urz. UE L 74 z 04.03.2021, str. 35."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 czerwca 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o świadczeniu wspierającym (Dz. U. poz. 873)."
+    },
+    {
+      "numer": 4,
+      "tekst": "Ustawa została ogłoszona w dniu 26 lipca 2023 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 873."
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schemat": 1,
+  "id": "DU/2024/1572",
+  "adres": "Dz.U. 2024 poz. 1572",
+  "tytul": "Ustawa z dnia 1 października 2024 r. o dochodach jednostek samorządu terytorialnego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2024-10-01",
+  "data_wejscia_w_zycie": "2024-10-25",
+  "data_ostatniej_zmiany": "2026-10-16T12:22:19",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1252.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20241572Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2024/1572/text/U/D20241572Lj.pdf",
+    "sha256": "84406d8ad4507afe725cd3c6587b9d0ede489c3d16dd45f234a3c6c48381cb90",
+    "strony": 69,
+    "jednostek": 745
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1844 i 1846 oraz z 2026 r. poz. 426, 635, 680 i 912."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1014 i 1080 oraz z 2026 r. poz. 26, 426, 635 i 815."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o dochodach jednostek samorządu terytorialnego (Dz. U. poz. 1252)."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 66 zawiera zmiany do ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 73 zawiera zmiany do ustawy z dnia 27 października 2017 r. o finansowaniu zadań oświatowych."
+    },
+    {
+      "numer": 6,
+      "tekst": "Artykuł 63 zawiera zmiany do ustawy z dnia 28 lipca 2005 r. o lecznictwie uzdrowiskowym, uzdrowiskach i obszarach ochrony uzdrowiskowej oraz o gminach uzdrowiskowych."
+    },
+    {
+      "numer": 7,
+      "tekst": "Artykuł 74 zawiera zmiany do ustawy z dnia 23 października 2018 r. o Rządowym Funduszu Rozwoju Dróg."
+    },
+    {
+      "numer": 8,
+      "tekst": "Artykuł 57 zawiera zmiany do ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych."
+    },
+    {
+      "numer": 9,
+      "tekst": "Artykuł 58 zawiera zmiany do ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych."
+    },
+    {
+      "numer": 10,
+      "tekst": "Artykuł 59 zawiera zmiany do ustawy z dnia 7 października 1992 r. o regionalnych izbach obrachunkowych."
+    },
+    {
+      "numer": 11,
+      "tekst": "Artykuł 72 zawiera zmiany do ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim."
+    },
+    {
+      "numer": 12,
+      "tekst": "Artykuł 76 zawiera zmiany do ustawy z dnia 12 marca 2022 r. o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa."
+    },
+    {
+      "numer": 13,
+      "tekst": "Ustawa została ogłoszona w dniu 24 października 2024 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1252.",
+    "Dodane ust. 1a i 1b w art. 22 wejdą w życie z dniem 1.01.2027 r.; stosuje się w sprawach umorzenia należności wszczętych na wniosek o umorzenie zaległości podatkowych, odsetek za zwłokę lub opłaty prolongacyjnej składany przez wnioskodawcę w roku podatkowym, który rozpoczyna się najwcześniej w dniu wejścia w życie tej ustawy, na podstawie art. 21 ust. 1 ustawy z dnia 11.06.2026 r. o zmianie niektórych ustaw w celu uproszczenia procedur administracyjnyc h w sprawach rozstrzyganych w drodze decyzji administracyjnyc h albo załatwianych milcząco (Dz. U. poz. 875)."
+  ]
+}

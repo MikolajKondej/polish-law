@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2023/1285",
+  "adres": "Dz.U. 2023 poz. 1285",
+  "tytul": "Ustawa z dnia 14 kwietnia 2023 r. o konsumenckiej pożyczce lombardowej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2023-04-14",
+  "data_wejscia_w_zycie": "2024-01-07",
+  "data_ostatniej_zmiany": "2026-10-08T13:27:21",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1111, z 2026 r. poz. 875, 1206.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20231285Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2023/1285/text/U/D20231285Lj.pdf",
+    "sha256": "9f2843cbab87c34e09c9ac28ab34266f9ec226f6c25433554e3a8b849d3a486a",
+    "strony": 28,
+    "jednostek": 285
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 lipca 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy o konsumenckiej pożyczce lombardowej (Dz. U. poz. 1111)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona w dniu 6 lipca 2023 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1111, z 2026 r. poz. 875, 1206.",
+    "Zmiana w ust. 2 w art. 2 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
+    "Zmiana w ust. 2 w art. 37 i dodany pkt 5a w ust. 2 w art. 38 wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 875).",
+    "Zmiana w ust. 1 w art. 39 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 875).",
+    "Dodane ust. 4a, 6a i 6b w art. 39 wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 875)."
+  ]
+}

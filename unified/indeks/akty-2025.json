@@ -1,0 +1,58 @@
+{
+  "schemat": 1,
+  "wygenerowano": "2026-12-06T00:46:35+00:00",
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "akty": [
+    {
+      "id": "DU/2025/39",
+      "adres": "Dz.U. 2025 poz. 39",
+      "tytul": "Ustawa z dnia 20 grudnia 2024 r. o Radzie Fiskalnej",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 2025,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1234.",
+      "jednostek": 227,
+      "sha256": "242cd63d9b926054c6a0d4e832aa9888cc28518f57d36b81b6aea797d3e5f736",
+      "katalog": "akty/DU/2025/39",
+      "md": "akty/DU/2025/39/akt.md",
+      "json": "akty/DU/2025/39/akt.json",
+      "jednostki": "akty/DU/2025/39/jednostki.jsonl",
+      "wersji": 1
+    },
+    {
+      "id": "DU/2025/620",
+      "adres": "Dz.U. 2025 poz. 620",
+      "tytul": "Ustawa z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 2025,
+      "stan_na": "Opracowano na podstawie: Dz. U. z 2025 r. poz. 620, 1746, 1794, z 2026 r. poz. 451, 507, 734, 1123.",
+      "jednostek": 4091,
+      "sha256": "28d063a8cc64162f03d23f07c26f1c59ec5975da91125c82bfb620e72ffe2660",
+      "katalog": "akty/DU/2025/620",
+      "md": "akty/DU/2025/620/akt.md",
+      "json": "akty/DU/2025/620/akt.json",
+      "jednostki": "akty/DU/2025/620/jednostki.jsonl",
+      "wersji": 1
+    },
+    {
+      "id": "DU/2025/621",
+      "adres": "Dz.U. 2025 poz. 621",
+      "tytul": "Ustawa z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 2025,
+      "stan_na": "Opracowano na podstawie: Dz. U. z 2025 r. poz. 621, 1794, z 2026 r. poz. 203, 473, 734.",
+      "jednostek": 1083,
+      "sha256": "62cb831058c5d3e3efe99669b1115b53007b34af8ad6f79fbaad5b7410d12002",
+      "katalog": "akty/DU/2025/621",
+      "md": "akty/DU/2025/621/akt.md",
+      "json": "akty/DU/2025/621/akt.json",
+      "jednostki": "akty/DU/2025/621/jednostki.jsonl",
+      "wersji": 1
+    }
+  ]
+}

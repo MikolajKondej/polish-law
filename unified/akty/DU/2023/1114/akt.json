@@ -1,0 +1,51 @@
+{
+  "schemat": 1,
+  "id": "DU/2023/1114",
+  "adres": "Dz.U. 2023 poz. 1114",
+  "tytul": "Ustawa z dnia 26 maja 2023 r. o pomocy państwa w oszczędzaniu na cele mieszkaniowe",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2023-05-26",
+  "data_wejscia_w_zycie": "2023-07-01",
+  "data_ostatniej_zmiany": "2026-10-02T12:32:01",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1210.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20231114Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2023/1114/text/U/D20231114Lj.pdf",
+    "sha256": "6646179d12d20459be1ce1d094ccfb55080450bf8b204190b814a0816e7b4573",
+    "strony": 36,
+    "jednostek": 355
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Artykuł 29 zawiera zmiany do ustawy z dnia 1 października 2021 r. o rodzinnym kredycie mieszkaniowym."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 22 zawiera zmiany do ustawy z dnia 12 października 1990 r. o ochronie granicy państwowej."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 24 zawiera zmiany do ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 27 zawiera zmiany do ustawy z dnia 20 lipca 2018 r. o pomocy państwa w ponoszeniu wydatków mieszkaniowych w pierwszych latach najmu mieszkania."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 28 zawiera zmiany do ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym."
+    },
+    {
+      "numer": 6,
+      "tekst": "Ustawa została ogłoszona w dniu 15 czerwca 2023 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1210."
+  ]
+}

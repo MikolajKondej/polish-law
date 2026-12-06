@@ -1,0 +1,47 @@
+{
+  "schemat": 1,
+  "id": "DU/2023/1737",
+  "adres": "Dz.U. 2023 poz. 1737",
+  "tytul": "Ustawa z dnia 17 sierpnia 2023 r. o osłonach socjalnych dla pracowników sektora elektroenergetycznego i branży górnictwa węgla brunatnego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2023-08-17",
+  "data_wejscia_w_zycie": "2023-09-14",
+  "data_ostatniej_zmiany": "2026-01-30T14:19:11",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 89.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20231737Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2023/1737/text/U/D20231737Lj.pdf",
+    "sha256": "423e8e6a970c684f4901fcc8f090be7978d792b4429c208ac0727150812cc060",
+    "strony": 26,
+    "jednostek": 208
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1841, z 2025 r. poz. 620, 1172, 1302, 1518 i 1661 oraz z 2026 r. poz. 26."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 622, 769, 820, 1083, 1160, 1216, 1409, 1413 i 1423 oraz z 2026 r. poz. 26."
+    },
+    {
+      "numer": 3,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 127 z 23.05.2018, str. 2 oraz Dz. Urz. UE L 74 z 04.03.2021, str. 35."
+    },
+    {
+      "numer": 4,
+      "tekst": "Zamieszczony w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 stycznia 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o osłonach socjalnych dla pracowników sektora elektroenergetycznego i branży górnictwa węgla brunatnego (Dz. U. poz. 89)."
+    },
+    {
+      "numer": 5,
+      "tekst": "Ustawa została ogłoszona w dniu 30 sierpnia 2023 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 89."
+  ]
+}

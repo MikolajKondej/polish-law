@@ -1,0 +1,39 @@
+{
+  "schemat": 1,
+  "id": "DU/2023/1113",
+  "adres": "Dz.U. 2023 poz. 1113",
+  "tytul": "Ustawa z dnia 14 kwietnia 2023 r. o przygotowaniu i realizacji inwestycji w zakresie elektrowni szczytowo-pompowych oraz inwestycji towarzyszących",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2023-04-14",
+  "data_wejscia_w_zycie": "2023-06-30",
+  "data_ostatniej_zmiany": "2025-03-07T12:21:30",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 264.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20231113Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2023/1113/text/U/D20231113Lj.pdf",
+    "sha256": "817403abac367806155d1034e9fd9b50c9918e718c392b8bb71263ad8e50a048",
+    "strony": 40,
+    "jednostek": 341
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 lutego 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o przygotowaniu i realizacji inwestycji w zakresie elektrowni szczytowo-pompowych oraz inwestycji towarzyszących (Dz. U. poz. 264)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2019 r. poz. 412, 1210, 1495 i 1532, z 2021 r. poz. 1093 oraz z 2022 r. poz. 202, 1477, 1692, 2243 i 2687."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 15 czerwca 2023 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 264."
+  ]
+}

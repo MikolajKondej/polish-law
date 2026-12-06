@@ -1,0 +1,35 @@
+{
+  "schemat": 1,
+  "id": "DU/2023/1972",
+  "adres": "Dz.U. 2023 poz. 1972",
+  "tytul": "Ustawa z dnia 17 sierpnia 2023 r. o niektórych zawodach medycznych",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2023-08-17",
+  "data_wejscia_w_zycie": "2024-03-26",
+  "data_ostatniej_zmiany": "2025-12-30T11:18:54",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1730.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20231972Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2023/1972/text/U/D20231972Lj.pdf",
+    "sha256": "e38315cf601f990d11d74051bfe66aa96bf53374c2eee0baa4d914e6233412b9",
+    "strony": 56,
+    "jednostek": 740
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o niektórych zawodach medycznych (Dz. U. poz. 1730)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Ustawa została ogłoszona dnia 25 września 2023 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1730."
+  ]
+}

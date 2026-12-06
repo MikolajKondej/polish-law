@@ -1,0 +1,75 @@
+{
+  "schemat": 1,
+  "id": "DU/2024/859",
+  "adres": "Dz.U. 2024 poz. 859",
+  "tytul": "Ustawa z dnia 23 maja 2024 r. o bonie energetycznym oraz o zmianie niektórych ustaw w celu ograniczenia cen energii elektrycznej, gazu ziemnego i ciepła systemowego",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2024-05-23",
+  "data_wejscia_w_zycie": "2024-06-13",
+  "data_ostatniej_zmiany": "2026-09-07T10:04:58",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 21.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20240859Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2024/859/text/U/D20240859Lj.pdf",
+    "sha256": "854ab607115a85f04ceda4be74fd7cb7f7fe0a7fa39938ffad173ba02cba9b4f",
+    "strony": 20,
+    "jednostek": 201
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 29 grudnia 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o bonie energetycznym oraz o zmianie niektórych ustaw w celu ograniczenia cen energii elektrycznej, gazu ziemnego i ciepła systemowego (Dz. U. z 2026 r. poz. 21)."
+    },
+    {
+      "numer": 2,
+      "tekst": "Artykuł 21 zawiera zmiany do ustawy z dnia 15 września 2022 r. o szczególnych rozwiązaniach w zakresie niektórych źródeł ciepła w związku z sytuacją na rynku paliw."
+    },
+    {
+      "numer": 3,
+      "tekst": "Artykuł 22 zawiera zmiany do ustawy z dnia 7 października 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców energii elektrycznej w 2023 roku oraz w 2024 roku w związku z sytuacją na rynku energii elektrycznej."
+    },
+    {
+      "numer": 4,
+      "tekst": "Artykuł 23 zawiera zmiany do ustawy z dnia 27 października 2022 r. o środkach nadzwyczajnych mających na celu ograniczenie wysokości cen energii elektrycznej oraz wsparciu niektórych odbiorców w 2023 roku oraz w 2024 roku."
+    },
+    {
+      "numer": 5,
+      "tekst": "Artykuł 14 zawiera zmiany do ustawy z dnia 28 grudnia 2018 r. o zmianie ustawy o podatku akcyzowym oraz niektórych innych ustaw."
+    },
+    {
+      "numer": 6,
+      "tekst": "Artykuł 24 zawiera zmiany do ustawy z dnia 15 grudnia 2022 r. o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. oraz w 2024 r. w związku z sytuacją na rynku gazu."
+    },
+    {
+      "numer": 7,
+      "tekst": "Artykuł 17 zawiera zmiany do ustawy z dnia 31 marca 2020 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz niektórych innych ustaw."
+    },
+    {
+      "numer": 8,
+      "tekst": "Artykuł 20 zawiera zmiany do ustawy z dnia 5 sierpnia 2022 r. o dodatku węglowym."
+    },
+    {
+      "numer": 9,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE LI 51 z 22.02.2019, str. 1, Dz. Urz. UE L 275 z 25.10.2022, str. 55 oraz Dz. Urz. UE L 2023/2391 z 05.10.2023."
+    },
+    {
+      "numer": 10,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 414 z 10.12.2020, str. 15, Dz. Urz. UE L 326 z 21.12.2022, str. 8 oraz Dz. Urz. UE L 2023/2391 z 05.10.2023."
+    },
+    {
+      "numer": 11,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 329 z 15.12.2015, str. 28, Dz. Urz. UE L 149 z 07.06.2016, str. 10, Dz. Urz. UE L 156 z 20.06.2017, str. 1, Dz. Urz. UE L 236 z 14.09.2017, str. 28, Dz. Urz. UE L 26 z 31.01.2018, str. 53, Dz. Urz. UE L 215 z 07.07.2020, str. 3, Dz. Urz. UE L 89 z 16.03.2021, str. 1, Dz. Urz. UE L 270 z 29.07.2021, str. 39, Dz. Urz. UE L 119 z 05.05.2023, str. 159 oraz Dz. Urz. UE L 167 z 30.06.2023, str. 1."
+    },
+    {
+      "numer": 12,
+      "tekst": "Ustawa została ogłoszona w dniu 12 czerwca 2024 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 21."
+  ]
+}

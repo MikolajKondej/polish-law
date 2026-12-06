@@ -1,0 +1,41 @@
+{
+  "schemat": 1,
+  "id": "DU/2023/650",
+  "adres": "Dz.U. 2023 poz. 650",
+  "tytul": "Ustawa z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2023-03-09",
+  "data_wejscia_w_zycie": "2023-04-20",
+  "data_ostatniej_zmiany": "2026-08-03T11:00:52",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1208, z 2026 r. poz. 1007.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20230650Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2023/650/text/U/D20230650Lj.pdf",
+    "sha256": "c4b214c835022c67d2816f45b34d55aa573bcf913bd604714be9b5043aabfabd",
+    "strony": 38,
+    "jednostek": 448
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [
+    {
+      "numer": 1,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 28 z 04.04.2016, str. 18."
+    },
+    {
+      "numer": 2,
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 sierpnia 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy o Krajowej Sieci Onkologicznej (Dz. U. poz. 1208)."
+    },
+    {
+      "numer": 3,
+      "tekst": "Ustawa została ogłoszona w dniu 5 kwietnia 2023 r."
+    }
+  ],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1208, z 2026 r. poz. 1007.",
+    "Nowe brzmienie wprowadz. do wylicz. w ust. 1 w art. 35 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1007).",
+    "Przepisy uchylające ust. 2 i 3 w art. 40 wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1007)."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemat": 1,
+  "id": "DU/2023/1073",
+  "adres": "Dz.U. 2023 poz. 1073",
+  "tytul": "Ustawa z dnia 26 maja 2023 r. o świadczeniu pieniężnym z tytułu pełnienia funkcji sołtysa",
+  "rodzaj": "Ustawa",
+  "status": "akt posiada tekst jednolity",
+  "w_mocy": "IN_FORCE",
+  "data_ogloszenia": "2023-05-26",
+  "data_wejscia_w_zycie": "2023-07-01",
+  "data_ostatniej_zmiany": "2026-02-16T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1650.",
+  "tekst": {
+    "rodzaj": "ujednolicony",
+    "plik": "D20231073Lj.pdf",
+    "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2023/1073/text/U/D20231073Lj.pdf",
+    "sha256": "fbf2e00796ca2e2eba3ef8791057a5feefcf0156b3e0150bb8069247a96d83a2",
+    "strony": 4,
+    "jednostek": 64
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
+  "przypisy": [],
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1650."
+  ]
+}
