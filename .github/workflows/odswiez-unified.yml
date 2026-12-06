@@ -97,6 +97,7 @@ jobs:
           git add unified ostatni-przebieg.txt
           if git diff --cached --quiet; then echo "bez zmian"; else
             git commit -m "Odświeżenie unified: $(date -u +%F)"
+            git pull --rebase -q
             git push
           fi
       - name: Kolejny przebieg, jeśli zostały akty

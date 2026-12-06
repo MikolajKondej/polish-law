@@ -38,6 +38,11 @@ limit = int(sys.argv[sys.argv.index("--limit") + 1]) if "--limit" in sys.argv el
 refs = [l.split("#")[0].strip() for l in open(lista, encoding="utf-8")]
 refs = [r for r in refs if r]
 try:
+    skip = {l.split("#")[0].strip() for l in open("pominiete.txt", encoding="utf-8")} - {""}
+except OSError:
+    skip = set()
+refs = [r for r in refs if key(r) not in skip]
+try:
     have = {a["id"] for a in json.load(open(indeks))["akty"]}
 except Exception:
     have = set()

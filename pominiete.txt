@@ -1,0 +1,7 @@
+# Akty z listy, których nie ładujemy ponownie w każdym przebiegu (kasuj wiersz, gdy przyczyna zniknie).
+DU/1932/236  # ELI: brak tekstu U (są H, I, O)
+DU/1935/129  # ELI: brak tekstu U (są H, I, O)
+DU/2010/1228  # błąd parsera: "list indices must be integers or slices, not NoneType" (do poprawy w bibliotece)
+DU/2013/852  # ELI: brak tekstu U (jest W)
+DU/2018/650  # ELI: brak tekstu U (są H, O, I)
+DU/2022/1561  # ELI: brak tekstu U (jest T)
