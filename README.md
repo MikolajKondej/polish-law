@@ -21,6 +21,7 @@ Each folder is self-contained: its own `llms.txt` (start here if you are a model
 
 * Mistake in a text, or an act you want added: open an issue here.
 * Mistake in how a text is read, or a feature request: [polish-law-toolkit](https://github.com/MikolajKondej/polish-law-toolkit).
+* Want an AI assistant to search and read these texts? Use the MCP server [polish-law-mcp](https://github.com/MikolajKondej/polish-law-mcp).
 
 **The texts have no official force.** The reading may contain errors; the binding text is the one published in the
 Journal of Laws (Dziennik Ustaw).
@@ -46,6 +47,7 @@ Każdy katalog jest samodzielny: ma własne `llms.txt` (od tego zaczyna model), 
 
 * Błąd w tekście albo propozycja nowego aktu: zgłoszenie w tym repo.
 * Błąd w sposobie odczytu, nowa funkcja: [polish-law-toolkit](https://github.com/MikolajKondej/polish-law-toolkit).
+* Asystent AI ma przeszukiwać i czytać te teksty? Użyj serwera MCP [polish-law-mcp](https://github.com/MikolajKondej/polish-law-mcp).
 
 **Tekst nie ma mocy urzędowej.** Odczyt może zawierać błędy; wiążący jest tekst w Dzienniku Ustaw.
 
