@@ -14,7 +14,7 @@ edited by hand — the next run would overwrite them.
 
 | Folder | Kind of text | List of acts |
 |---|---|---|
-| [`unified/`](unified/) | consolidated texts (the official PDFs of the Chancellery of the Sejm, read by the program) | [`akty-unified.txt`](akty-unified.txt) |
+| [`unified/`](unified/) | current consolidated texts (*tekst ujednolicony*) prepared by the Chancellery of the Sejm, **unofficial**, read from its PDFs by the program | [`akty-unified.txt`](akty-unified.txt) |
 
 Other kinds of text (original, consolidated-by-notice) will be added later as sibling folders with the same layout.
 Each folder is self-contained: its own `llms.txt` (start here if you are a model), `indeks/` and `akty/`.
@@ -22,7 +22,7 @@ Each folder is self-contained: its own `llms.txt` (start here if you are a model
 * Mistake in a text, or an act you want added: open an issue here.
 * Mistake in how a text is read, or a feature request: [polish-law-toolkit](https://github.com/MikolajKondej/polish-law-toolkit).
 
-**The texts have no official force.** The reading may contain errors; the binding text is the one published in the
+**The texts have no official force.** They are the Sejm Chancellery's unofficial *teksty ujednolicone*, not the official *tekst jednolity* announced by the competent authority. The reading may contain errors; the binding text is the one published in the
 Journal of Laws (Dziennik Ustaw).
 
 License: [CC0 1.0](LICENSE). Normative acts are not protected by copyright (Art. 4(1)–(2) of the Polish Copyright Act),
@@ -39,7 +39,7 @@ odczytuje je i zapisuje tutaj. Nikt nie poprawia plików ręcznie: następny prz
 
 | Katalog | Rodzaj tekstu | Lista aktów |
 |---|---|---|
-| [`unified/`](unified/) | teksty ujednolicone (urzędowe PDF-y Kancelarii Sejmu, odczytane programem) | [`akty-unified.txt`](akty-unified.txt) |
+| [`unified/`](unified/) | aktualne teksty ujednolicone przygotowane przez Kancelarię Sejmu, **nieoficjalne**, odczytane programem z jej PDF-ów | [`akty-unified.txt`](akty-unified.txt) |
 
 Kolejne rodzaje tekstów (pierwotne, jednolite) staną obok jako osobne katalogi o takim samym układzie.
 Każdy katalog jest samodzielny: ma własne `llms.txt` (od tego zaczyna model), `indeks/` i `akty/`.
@@ -47,7 +47,7 @@ Każdy katalog jest samodzielny: ma własne `llms.txt` (od tego zaczyna model), 
 * Błąd w tekście albo propozycja nowego aktu: zgłoszenie w tym repo.
 * Błąd w sposobie odczytu, nowa funkcja: [polish-law-toolkit](https://github.com/MikolajKondej/polish-law-toolkit).
 
-**Tekst nie ma mocy urzędowej.** Odczyt może zawierać błędy; wiążący jest tekst w Dzienniku Ustaw.
+**Tekst nie ma mocy urzędowej.** To nieoficjalne teksty ujednolicone Kancelarii Sejmu, a nie urzędowy tekst jednolity ogłaszany przez organ. Odczyt może zawierać błędy; wiążący jest tekst w Dzienniku Ustaw.
 
 Licencja: [CC0 1.0](LICENSE). Akty normatywne nie są chronione prawem autorskim (art. 4 pkt 1 i 2 ustawy o prawie
 autorskim i prawach pokrewnych), a układ i indeksy też są oddane do domeny publicznej.
