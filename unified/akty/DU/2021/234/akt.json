@@ -8,13 +8,13 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2020-12-17",
   "data_wejscia_w_zycie": "2021-02-18",
-  "data_ostatniej_zmiany": "2026-11-27T08:12:35",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 498, 1535, z 2026 r. poz. 516.",
+  "data_ostatniej_zmiany": "2026-12-07T08:43:59",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1557.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20210234Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2021/234/text/U/D20210234Lj.pdf",
-    "sha256": "e8cc30e8adc33f489aefcad5cc03061b15c58373d72a7f7270812520e42f48ce",
+    "sha256": "a165a6c74f2a9bef6ab9033ef7a5cbad1c78b928e268237edef3c0c2997e8773",
     "strony": 110,
     "jednostek": 932
   },
@@ -38,15 +38,19 @@
     },
     {
       "numer": 5,
-      "tekst": "Nie stosuje się do dnia wydania pozytywnej decyzji Komisji Europejskiej o zgodności pomocy publicznej przewidzianej w tych przepisach z rynkiem wewnętrznym albo uznania przez Komisję Europejską, że zmiany przepisów nie stanowią nowej pomocy publicznej, na podstawie art. 48 ustawy z dnia 17 sierpnia 2023 r. o zmianie ustawy o odnawialnych źródłach energii oraz niektórych innych ustaw (Dz. U. poz. 1762)."
+      "tekst": "W tym brzmieniu nie stosuje się do dnia wydania pozytywnej decyzji Komisji Europejskiej o zgodności pomocy publicznej przewidzianej w tych przepisach z rynkiem wewnętrznym albo uznania przez Komisję Europejską, że zmiany przepisów nie stanowią nowej pomocy publicznej, na podstawie art. 48 ustawy z dnia 17 sierpnia 2023 r. o zmianie ustawy o odnawialnych źródłach energii oraz niektórych innych ustaw (Dz. U. poz. 1762)."
     },
     {
       "numer": 6,
-      "tekst": "Nie stosuje się do dnia wydania pozytywnej decyzji Komisji Europejskiej o zgodności pomocy publicznej przewidzianej w tych przepisach z rynkiem wewnętrznym albo uznania przez Komisję Europejską, że zmiany przepisów nie stanowią nowej pomocy publicznej, na podstawie art. 48 ustawy z dnia 17 sierpnia 2023 r. o zmianie ustawy o odnawialnych źródłach energii oraz niektórych innych ustaw (Dz. U. poz. 1762)."
+      "tekst": "W tym brzmieniu nie stosuje się do dnia wydania pozytywnej decyzji Komisji Europejskiej o zgodności pomocy publicznej przewidzianej w tych przepisach z rynkiem wewnętrznym albo uznania przez Komisję Europejską, że zmiany przepisów nie stanowią nowej pomocy publicznej, na podstawie art. 48 ustawy z dnia 17 sierpnia 2023 r. o zmianie ustawy o odnawialnych źródłach energii oraz niektórych innych ustaw (Dz. U. poz. 1762)."
     },
     {
       "numer": 7,
-      "tekst": "Nie stosuje się do dnia wydania pozytywnej decyzji Komisji Europejskiej o zgodności pomocy publicznej przewidzianej w tych przepisach z rynkiem wewnętrznym albo uznania przez Komisję Europejską, że zmiany przepisów nie stanowią nowej pomocy publicznej, na podstawie art. 48 ustawy z dnia 17 sierpnia 2023 r. o zmianie ustawy o odnawialnych źródłach energii oraz niektórych innych ustaw (Dz. U. poz. 1762)."
+      "tekst": "W tym brzmieniu nie stosuje się do dnia wydania pozytywnej decyzji Komisji Europejskiej o zgodności pomocy publicznej przewidzianej w tych przepisach z rynkiem wewnętrznym albo uznania przez Komisję Europejską, że zmiany przepisów nie stanowią nowej pomocy publicznej, na podstawie art. 48 ustawy z dnia 17 sierpnia 2023 r. o zmianie ustawy o odnawialnych źródłach energii oraz niektórych innych ustaw (Dz. U. poz. 1762)."
+    },
+    {
+      "numer": 8,
+      "tekst": "Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 329 z 15.12.2015, str. 28, Dz. Urz. UE L 149 z 07.06.2016, str. 10, Dz. Urz. UE L 156 z 20.06.2017, str. 1, Dz. Urz. UE L 236 z 14.09.2017, str. 28, Dz. Urz. UE L 26 z 31.01.2018, str. 53, Dz. Urz. UE L 215 z 07.07.2020, str. 3, Dz. Urz. UE L 270 z 29.07.2021, str. 39, Dz. Urz. UE L 119 z 05.05.2023, str. 159 oraz Dz. Urz. UE L 167 z 30.06.2023, str. 1."
     },
     {
       "numer": 9,
@@ -66,6 +70,6 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 498, 1535, z 2026 r. poz. 516."
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1557."
   ]
 }

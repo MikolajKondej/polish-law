@@ -3,7 +3,7 @@ id: "DU/2021/234"
 adres: "Dz.U. 2021 poz. 234"
 tytul: "Ustawa z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 498, 1535, z 2026 r. poz. 516."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1557."
 ---
 
 # Ustawa z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych
@@ -25,16 +25,15 @@ saldem”, cenie skorygowanej lub cenie wynikającej z wniosku lub oferty, nale�
 **Art. 3.** Użyte w ustawie określenia oznaczają:
 
 - 1) jednolite łączenie rynków dnia następnego – jednolite łączenie rynków dnia następnego w rozumieniu art. 2 pkt 26 rozporządzenia Komisji (UE) 2015/1222 z dnia 24 lipca 2015 r. ustanawiającego wytyczne dotyczące alokacji zdolności przesyłowych i zarządzania ograniczeniami przesyłowymi (Dz. Urz. UE L 197 z 27.07.2015, str. 24, z późn. zm.);
-- 2) moc zainstalowana elektryczna morskiej farmy wiatrowej – sumę określonych przez producenta mocy znamionowych morskich turbin wiatrowych składających się na morską farmę wiatrową, nie większą niż moc przyłączeniowa;
+- 2) moc zainstalowana elektryczna morskiej farmy wiatrowej – sumę określonych przez producenta mocy znamionowych morskich turbin wiatrowych składających się na morską farmę wiatrową, niewiększą niż moc przyłączeniowa;
 - 3) morska farma wiatrowa – instalację stanowiącą wyodrębniony zespół urządzeń służących do wytwarzania energii, w skład którego wchodzi jedna lub więcej morskich turbin wiatrowych, sieć średniego lub wysokiego napięcia wraz ze stacjami elektroenergetycznymi zlokalizowanymi na morzu, z wyłączeniem urządzeń po stronie górnego napięcia transformatora lub transformatorów znajdujących się na tej stacji;
 - 4) morska turbina wiatrowa – pojedynczy, samodzielny zespół urządzeń służących do wytwarzania energii elektrycznej wyłącznie z energii wiatru na morzu;
 - 5) okres rozliczania niezbilansowania – okres rozliczania niezbilansowania w rozumieniu art. 2 pkt 15 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/943 z dnia 5 czerwca 2019 r. w sprawie rynku wewnętrznego energii elektrycznej (Dz. Urz. UE L 158 z 14.06.2019, str. 54);
-- 6) operator rozliczeń energii odnawialnej – operatora rozliczeń energii odnawialnej, o którym mowa w art. 106 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2024 r. poz. 1361, 1847 i 1881), zwanej dalej „ustawą
-o odnawialnych źródłach energii”;
-- 7) operator systemu dystrybucyjnego – operatora systemu dystrybucyjnego w rozumieniu art. 3 pkt 25 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r. poz. 266, 834, 859, 1847 i 1881), zwanej dalej „ustawą – Prawo energetyczne”;
+- 6) operator rozliczeń energii odnawialnej – operatora rozliczeń energii odnawialnej, o którym mowa w art. 106 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2026 r. poz. 68, 516, 900, 912 i 1347), zwanej dalej „ustawą o odnawialnych źródłach energii”;
+- 7) operator systemu dystrybucyjnego – operatora systemu dystrybucyjnego w rozumieniu art. 3 pkt 25 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43, 516, 607, 900, 1347 i 1348), zwanej dalej „ustawą – Prawo energetyczne”;
 - 8) operator systemu przesyłowego – operatora systemu przesyłowego w rozumieniu art. 3 pkt 24 ustawy – Prawo energetyczne;
 - 9) redysponowanie – redysponowanie w rozumieniu art. 2 pkt 26 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/943 z dnia 5 czerwca 2019 r. w sprawie rynku wewnętrznego energii elektrycznej;
-- 10) właściciel zespołu urządzeń – podmiot, któremu przysługuje własność zespołu urządzeń służących do wyprowadzenia mocy, w tym zespołu takich urządzeń w budowie realizowanej zgodnie z uzyskanym pozwoleniem na wznoszenie lub wykorzystywanie sztucznych wysp, konstrukcji i urządzeń lub uzgodnieniem lub pozwoleniem na układanie kabli lub rurociągów na potrzeby tego zespołu, wydanym na podstawie przepisów ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. z 2024 r. poz. 1125), zwanej dalej „ustawą o obszarach morskich”;
+- 10) właściciel zespołu urządzeń – podmiot, któremu przysługuje własność zespołu urządzeń służących do wyprowadzenia mocy, w tym zespołu takich urządzeń w budowie realizowanej zgodnie z uzyskanym pozwoleniem na wznoszenie lub wykorzystywanie sztucznych wysp, konstrukcji i urządzeń lub uzgodnieniem lub pozwoleniem na układanie kabli lub rurociągów na potrzeby tego zespołu, wydanym na podstawie przepisów ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. z 2026 r. poz. 1305), zwanej dalej „ustawą o obszarach morskich”;
 - 11) wyłączna strefa ekonomiczna – wyłączną strefę ekonomiczną Rzeczypospolitej Polskiej, o której mowa w ustawie o obszarach morskich;
 - 12) wytwórca – podmiot, który ma siedzibę lub miejsce zamieszkania na terytorium państwa członkowskiego Unii Europejskiej, Konfederacji Szwajcarskiej lub państwa członkowskiego Europejskiego Porozumienia o Wolnym Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, wytwarzający lub zamierzający wytwarzać energię elektryczną z energii wiatru na morzu w morskiej farmie wiatrowej;
 - 13) zespół urządzeń służących do wyprowadzenia mocy – wyodrębniony zespół urządzeń i budowli związanych, jak i niezwiązanych trwale z gruntem, w tym dnem morskim, służących do wyprowadzenia mocy z morskiej farmy wiatrowej od zacisków strony górnego napięcia transformatora lub transformatorów znajdujących się na stacji albo stacjach elektroenergetycznych zlokalizowanych w polskich obszarach morskich do miejsca rozgraniczenia własności określonego we wstępnych warunkach przyłączenia lub warunkach przyłączenia.
@@ -59,14 +58,14 @@ o odnawialnych źródłach energii”;
   - 1) kaucji, wniesionej na rachunek bankowy wskazany przez Prezesa Urzędu Regulacji Energetyki, zwanego dalej „Prezesem URE”, lub
   - 2) gwarancji ubezpieczeniowej lub bankowej.
 - 3. W gwarancji, o której mowa w ust. 2 pkt 2, instytucja finansowa zobowiązuje się, w okresie, o którym mowa w art. 15 ust. 2 pkt 4 albo w art. 31 ust. 4 pkt 5, z uwzględnieniem art. 24 albo art. 35, a także przez okres 120 dni następujących po tych okresach, do zapłacenia, bezwarunkowo i nieodwołalnie, na pierwsze żądanie Prezesa URE, kwoty zabezpieczenia, jeżeli jej zapłacenie stanie się wymagalne.
-- 3a. W celu spełnienia wymagania, o którym mowa w ust. 3, gwarancja, o której mowa w ust. 2 pkt 2, może zostać ustanowiona na okres nie krótszy niż dwa lata, pod warunkiem złożenia przez wytwórcę zobowiązania do jej każdorazowego przedłużania, względnie ustanowienia we właściwej wysokości kaucji, najpóźniej na 90 dni przed upływem terminu, na jaki została ustanowiona gwarancja, w okresie, o którym mowa w art. 15 ust. 2 pkt 4 albo w art. 31 ust. 4 pkt 5, z zastrzeżeniem art. 24 albo art. 35, a także przez okres 120 dni następujących po tych okresach.
+- 3a. W celu spełnienia wymagania, o którym mowa w ust. 3, gwarancja, o której mowa w ust. 2 pkt 2, może zostać ustanowiona na okres niekrótszy niż dwa lata, pod warunkiem złożenia przez wytwórcę zobowiązania do jej każdorazowego przedłużania, względnie ustanowienia we właściwej wysokości kaucji, najpóźniej na 90 dni przed upływem terminu, na jaki została ustanowiona gwarancja, w okresie, o którym mowa w art. 15 ust. 2 pkt 4 albo w art. 31 ust. 4 pkt 5, z zastrzeżeniem art. 24 albo art. 35, a także przez okres 120 dni następujących po tych okresach.
 - 4. Gwarancja, o której mowa w ust. 2 pkt 2, może być udzielona przez instytucję finansową, która:
   - 1) ma siedzibę na terytorium państwa członkowskiego Unii Europejskiej lub państwa członkowskiego Europejskiego Porozumienia o Wolnym Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym;
   - 2) posiada aktualny rating kredytowy w rozumieniu art. 3 pkt 1 lit. a rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1060/2009 z dnia 16 września 2009 r. w sprawie agencji ratingowych (Dz. Urz. UE L 302 z 17.11.2009, str. 1, z późn. zm.) nadany przez agencję ratingową:
     - a) Fitch, co najmniej na poziomie kategorii ratingowej BBB, lub
     - b) Moody’s, co najmniej na poziomie kategorii ratingowej Baa2, lub
     - c) Standard & Poor’s, co najmniej na poziomie kategorii ratingowej BBB.
-- 5. Za aktualny rating kredytowy, o którym mowa w ust. 4, uznaje się długoterminowy rating kredytowy z najniższą kategorią ratingową spośród ostatnio nadanych temu podmiotowi przez agencje ratingowe wskazane w ust. 4 lub podtrzymanych kategorii ratingowych. Warunkiem koniecznym uznania ratingu kredytowego za aktualny jest nadanie lub podtrzymanie kategorii ratingowej przez agencję ratingową, wskazaną w ust. 4, nie wcześniej niż w ciągu ostatnich 18 miesięcy kalendarzowych.
+- 5. Za aktualny rating kredytowy, o którym mowa w ust. 4, uznaje się długoterminowy rating kredytowy z najniższą kategorią ratingową spośród ostatnio nadanych temu podmiotowi przez agencje ratingowe wskazane w ust. 4 lub podtrzymanych kategorii ratingowych. Warunkiem koniecznym uznania ratingu kredytowego za aktualny jest nadanie lub podtrzymanie kategorii ratingowej przez agencję ratingową, wskazaną w ust. 4, niewcześniej niż w ciągu ostatnich 18 miesięcy kalendarzowych.
 - 6. W przypadku gwarancji, o której mowa w ust. 2 pkt 2, dokumentem potwierdzającym ustanowienie zabezpieczenia jest oryginał tej gwarancji zawierający co najmniej następujące dane:
   - 1) imię i nazwisko oraz adres zamieszkania albo nazwę i adres siedziby wytwórcy;
   - 2) numer NIP, o ile wytwórcy nadano ten numer;
@@ -82,7 +81,7 @@ o odnawialnych źródłach energii”;
 - 9. W przypadku podpisania gwarancji przez pełnomocników instytucji finansowej do dokumentu gwarancji wytwórca dołącza także oryginały lub uwierzytelnione przez osoby do tego umocowane kopie dokumentów potwierdzających udzielenie pełnomocnictwa.
 - 10. Kaucję, o której mowa w ust. 2 pkt 1, uznaje się za skutecznie wniesioną po jej zaksięgowaniu na rachunku bankowym Prezesa URE.
 - 11. Zabezpieczenie podlega zwrotowi w terminie:
-  - 1) 60 dni od dnia wypełnienia przez wytwórcę zobowiązania, o którym mowa w art. 15 ust. 2 pkt 4 albo w art. 31 ust. 4 pkt 5, z uwzględnieniem art. 24 albo art. 35, przy czym kaucja zwracana jest w całości również w przypadku, o którym mowa w art. 22 ust. 1 lub art. 32 ust. 1, pod warunkiem że wytwórca złożył odpowiednio wniosek, o którym mowa w art. 22 ust. 1, lub poinformował Prezesa URE o zmianie mocy zainstalowanej elektrycznej zgodnie z art. 32 ust. 1 nie później niż 90 dni od dnia, w którym decyzja o pozwoleniu na budowę obejmująca pierwszą morską turbinę wiatrową wchodzącą w skład morskiej farmy wiatrowej stała się ostateczna;
+  - 1) 60 dni od dnia wypełnienia przez wytwórcę zobowiązania, o którym mowa w art. 15 ust. 2 pkt 4 albo w art. 31 ust. 4 pkt 5, z uwzględnieniem art. 24 albo art. 35, przy czym kaucja zwracana jest w całości również w przypadku, o którym mowa w art. 22 ust. 1 lub art. 32 ust. 1, pod warunkiem że wytwórca złożył odpowiednio wniosek, o którym mowa w art. 22 ust. 1, lub poinformował Prezesa URE o zmianie mocy zainstalowanej elektrycznej zgodnie z art. 32 ust. 1 niepóźniej niż 90 dni od dnia, w którym decyzja o pozwoleniu na budowę obejmująca pierwszą morską turbinę wiatrową wchodzącą w skład morskiej farmy wiatrowej stała się ostateczna;
   - 2) 14 dni od dnia:
     - a) otrzymania ostatecznej decyzji, o której mowa w art. 16 ust. 4, albo
     - b) zamknięcia sesji aukcji – w przypadku wytwórcy, którego oferta nie wygrała aukcji;
@@ -90,11 +89,11 @@ o odnawialnych źródłach energii”;
 - 12. W przypadku obniżenia mocy, o którym mowa w art. 22 ust. 1 lub art. 32 ust. 1, połowa wysokości kaucji, o której mowa w ust. 2 pkt 1, odpowiadającej wartości obniżenia mocy podlega przepadkowi na rzecz Prezesa URE lub Prezes URE realizuje gwarancję bankową lub ubezpieczeniową w odniesieniu do połowy kwoty odpowiadającej wartości obniżenia mocy, jeżeli wytwórca złożył wniosek, o którym mowa w art. 22 ust. 1, lub poinformował Prezesa URE o zmianie mocy zainstalowanej zgodnie z art. 32 ust. 1, po upływie 24 miesięcy od dnia, w którym decyzja o pozwoleniu na budowę morskiej farmy wiatrowej stała się ostateczna. W stosunku do pozostałej części kaucji przepis ust. 11 pkt 1 stosuje się odpowiednio.
 - 13. W przypadku niewypełnienia przez wytwórcę zobowiązania, o którym mowa w art. 15 ust. 2 pkt 4 albo w art. 31 ust. 4 pkt 5, z uwzględnieniem art. 24 albo art. 35, kaucja, o której mowa w ust. 2 pkt 1, podlega przepadkowi na rzecz Prezesa URE lub Prezes URE realizuje gwarancję bankową lub ubezpieczeniową w odniesieniu do kwoty odpowiadającej tej części mocy zainstalowanej elektrycznej morskiej farmy wiatrowej, dla której wytwórca nie uzyskał koncesji na wytwarzanie energii elektrycznej w tym terminie, chyba że wytwórca wykaże, że niespełnienie zobowiązania, o którym mowa w art. 15 ust. 2 pkt 4 albo art. 31 ust. 4 pkt 5, nastąpiło na skutek okoliczności, za które nie ponosi odpowiedzialności.
 - 14. W przypadku nieprzedłużenia przez wytwórcę gwarancji, o której mowa w ust. 2 pkt 2, w terminie określonym w ust. 3a, i jednocześnie braku ustanowienia w tym terminie zabezpieczenia w innej, przewidzianej ustawą formie, Prezes URE realizuje gwarancję bankową lub ubezpieczeniową w odniesieniu do kwoty odpowiadającej tej części mocy zainstalowanej elektrycznej morskiej farmy wiatrowej, dla której wytwórca nie przedłużył gwarancji lub nie ustanowił zabezpieczenia w innej formie w tym terminie.
-- 15. Zabezpieczenie wnoszone w drodze kaucji może być zastępowane gwarancją bankową lub ubezpieczeniową. Zabezpieczenie wnoszone w drodze gwarancji bankowej lub ubezpieczeniowej może być zastępowane kaucją. Forma zabezpieczenia może być zmieniana nie częściej niż raz w roku. Przepisy ust. 1–14 stosuje się odpowiednio.
+- 15. Zabezpieczenie wnoszone w drodze kaucji może być zastępowane gwarancją bankową lub ubezpieczeniową. Zabezpieczenie wnoszone w drodze gwarancji bankowej lub ubezpieczeniowej może być zastępowane kaucją. Forma zabezpieczenia może być zmieniana nieczęściej niż raz w roku. Przepisy ust. 1–14 stosuje się odpowiednio.
 
 **Art. 6.**
 
-- 1. Wytwórcy przysługuje prawo do pokrycia ujemnego salda w odniesieniu do energii elektrycznej wytworzonej w danej morskiej farmie wiatrowej lub jej części i wprowadzonej do sieci na podstawie udzielonej koncesji na wytwarzanie energii elektrycznej w okresie 25 lat od pierwszego dnia okresu, za który wytwórca wystąpił o pokrycie ujemnego salda, przy czym nie wcześniej niż od dnia:
+- 1. Wytwórcy przysługuje prawo do pokrycia ujemnego salda w odniesieniu do energii elektrycznej wytworzonej w danej morskiej farmie wiatrowej lub jej części i wprowadzonej do sieci na podstawie udzielonej koncesji na wytwarzanie energii elektrycznej w okresie 25 lat od pierwszego dnia okresu, za który wytwórca wystąpił o pokrycie ujemnego salda, przy czym niewcześniej niż od dnia:
   - 1) następującego po dniu doręczenia wytwórcy decyzji, o której mowa w art. 18 ust. 1 – w przypadku wytwórcy, któremu przyznano prawo do pokrycia ujemnego salda na zasadach określonych w rozdziale 3, albo
   - 2) następującego po dniu rozstrzygnięcia aukcji – w przypadku wytwórcy, któremu przyznano prawo do pokrycia ujemnego salda na zasadach określonych w rozdziale 4.
 - 1a. Termin, od którego wytwórcy będzie przysługiwać prawo do pokrycia ujemnego salda, o którym mowa w ust. 1, nie może przypadać później niż termin, o którym mowa w art. 15 ust. 2 pkt 4 albo art. 31 ust. 4 pkt 5, z uwzględnieniem art. 24 albo art. 35.
@@ -111,20 +110,20 @@ o odnawialnych źródłach energii”;
 
 **Art. 7.**
 
-- 1. Ilość energii elektrycznej, wyrażona w MWh, dla której wytwórca ma prawo wystąpić o pokrycie ujemnego salda, stanowi iloczyn 100 000 godzin oraz mocy zainstalowanej elektrycznej morskiej farmy wiatrowej lub jej części wynikającej z koncesji na wytwarzanie energii elektrycznej, nie więcej jednak niż mocy zainstalowanej elektrycznej wskazanej w decyzji, o której mowa w art. 18 ust. 1, albo ofercie, o której mowa w art. 31 ust. 1.
+- 1. Ilość energii elektrycznej, wyrażona w MWh, dla której wytwórca ma prawo wystąpić o pokrycie ujemnego salda, stanowi iloczyn 100 000 godzin oraz mocy zainstalowanej elektrycznej morskiej farmy wiatrowej lub jej części wynikającej z koncesji na wytwarzanie energii elektrycznej, niewięcej jednak niż mocy zainstalowanej elektrycznej wskazanej w decyzji, o której mowa w art. 18 ust. 1, albo ofercie, o której mowa w art. 31 ust. 1.
 - 2. W przypadku gdy morska farma wiatrowa jest budowana i oddawana do użytkowania etapami, ilość energii, o której mowa w ust. 1, oblicza się w oparciu o każdorazową moc zainstalowaną elektryczną morskiej farmy wiatrowej wynikającą z koncesji na wytwarzanie energii elektrycznej wydanej wytwórcy dla ukończonych etapów budowy.
 
 **Art. 8.** Prawo do pokrycia ujemnego salda przysługuje wytwórcy, jeżeli dana morska farma wiatrowa posiada układy i systemy, o których mowa w art. 47.
 
 **Art. 9.**
 
-- 1. Prawo do pokrycia ujemnego salda nie przysługuje wytwórcy dla tej części energii elektrycznej wytworzonej w morskiej farmie wiatrowej, w odniesieniu do której korzysta on z prawa do wynagrodzenia z tytułu świadczenia na rzecz operatora systemu przesyłowego elektroenergetycznego usługi, o której mowa w art. 16 ust. 2 pkt 3 ustawy z dnia 8 grudnia 2017 r. o rynku mocy (Dz. U. z 2023 r. poz. 2131 oraz z 2025 r. poz. 159).
+- 1. Prawo do pokrycia ujemnego salda nie przysługuje wytwórcy dla tej części energii elektrycznej wytworzonej w morskiej farmie wiatrowej, w odniesieniu do której korzysta on z prawa do wynagrodzenia z tytułu świadczenia na rzecz operatora systemu przesyłowego elektroenergetycznego usługi, o której mowa w art. 16 ust. 2 pkt 3 ustawy z dnia 8 grudnia 2017 r. o rynku mocy (Dz. U. z 2026 r. poz. 1400).
 - 2. Operator systemu przesyłowego przekazuje, do 5. dnia miesiąca, do operatora rozliczeń energii odnawialnej, informację o energii elektrycznej, o której mowa w ust. 1.
 
 **Art. 10.**
 
 - 1. Pomoc inwestycyjna przeznaczona na realizację inwestycji w zakresie morskiej farmy wiatrowej wraz z zespołem urządzeń służących do wyprowadzenia mocy pomniejsza cenę wskazaną w decyzji, o której mowa w art. 18 ust. 1, albo wynikającą z oferty, o której mowa w art. 31 ust. 1, albo cenę skorygowaną, o której mowa w art. 11 ust. 3.
-- 2. Wartość pomocy inwestycyjnej jest wyrażana w kwocie pieniężnej, po przeliczeniu jej w sposób pozwalający na ustalenie kwoty, jaką otrzymałby beneficjent pomocy, gdyby została ona udzielona w formie dotacji, zgodnie z przepisami wydanymi na podstawie art. 11 ust. 2 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2023 r. poz. 702 oraz z 2024 r. poz. 1635).
+- 2. Wartość pomocy inwestycyjnej jest wyrażana w kwocie pieniężnej, po przeliczeniu jej w sposób pozwalający na ustalenie kwoty, jaką otrzymałby beneficjent pomocy, gdyby została ona udzielona w formie dotacji, zgodnie z przepisami wydanymi na podstawie art. 11 ust. 2 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500).
 - 3. Wartość pomocy inwestycyjnej oblicza się na dzień złożenia wniosku, o którym mowa w ust. 5, według następującego wzoru: PIc= ∑j (PIi∗∏(1+ri j ))Pk i=u i gdzie poszczególne symbole oznaczają: PIc – sumę zwaloryzowanej wartości pomocy inwestycyjnej, wyrażoną w złotych, PIi – wartość w roku „i” pomocy inwestycyjnej, wyrażoną w złotych, udzieloną w danym roku „i”, j – rok kalendarzowy, w którym wytwórca złożył wniosek, o którym mowa w ust. 5, i – kolejne lata kalendarzowe liczone od roku kalendarzowego „u” do roku kalendarzowego „j”, u – rok kalendarzowy, w którym po raz pierwszy udzielono pomocy inwestycyjnej oznaczonej symbolem PIi, przeznaczonej na realizację inwestycji w zakresie danej morskiej farmy wiatrowej, wraz z zespołem urządzeń służących do wyprowadzenia mocy, ri – stopę referencyjną wyrażoną w ułamku dziesiętnym, będącą spadkiem lub wzrostem średniorocznego wskaźnika cen towarów i usług konsumpcyjnych ogółem w roku „i” określonym w komunikacie Prezesa Głównego Urzędu Statystycznego, ogłoszonym w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, przy czym wartość ri dla roku kalendarzowego „j” wynosi 0; w przypadku gdy do dnia złożenia wniosku, o którym mowa w ust. 5, stopa referencyjna w roku „i” nie została ogłoszona, należy przyjąć spadek lub wzrost wskaźnika cen towarów i usług konsumpcyjnych z listopada roku „i” w ujęciu rok do roku, Pk – stosunek mocy zainstalowanej elektrycznej objętej wnioskiem o udzielenie lub zmianę koncesji na wytwarzanie energii elektrycznej do mocy zainstalowanej elektrycznej morskiej farmy wiatrowej, o której mowa w art. 18 ust. 4 albo art. 31 ust. 4 pkt 2, z uwzględnieniem art. 22 albo art. 32.
 - 4. Wytwórcy, o których mowa w art. 13 ust. 1 albo art. 26 ust. 1, dokonują obliczenia ceny skorygowanej stanowiącej podstawę wypłaty ujemnego salda według następującego wzoru: PIc Cs=Co− I gdzie poszczególne symbole oznaczają: Cs – cenę skorygowaną, wyrażoną w zł/MWh; w przypadku nieudzielenia pomocy inwestycyjnej, o której mowa w ust. 1, wartość Cs jest równa wartości Co, Co – cenę wskazaną w decyzji, o której mowa w art. 18 ust. 1, albo wynikającą z oferty, o której mowa w art. 31 ust. 1, albo cenę skorygowaną, o której mowa w art. 11 ust. 3, z uwzględnieniem waloryzacji, o której mowa w art. 38 ust. 5, z uwzględnieniem art. 38 ust. 5a i 5b, na dzień złożenia wniosku, o którym mowa w ust. 5, PIc – sumę zwaloryzowanej wartości pomocy inwestycyjnej, o której mowa w ust. 1, wyrażoną w złotych, obliczoną zgodnie z ust. 3, I – ilość energii elektrycznej, wyrażoną w MWh, obliczoną zgodnie z art. 7, w oparciu o moc zainstalowaną elektryczną morskiej farmy wiatrowej, objętą wnioskiem o udzielenie lub zmianę koncesji na wytwarzanie energii elektrycznej.
 - 5. Do wniosku o udzielenie koncesji na wykonywanie działalności gospodarczej w zakresie wytwarzania energii elektrycznej w morskiej farmie wiatrowej lub do wniosku o zmianę tej koncesji w zakresie mocy zainstalowanej elektrycznej morskiej farmy wiatrowej wytwórca ubiegający się o przyznanie prawa do pokrycia ujemnego salda na zasadach określonych w rozdziale 3 albo w rozdziale 4 załącza oświadczenie o następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego
@@ -149,7 +148,7 @@ wynosi (...) złotych za 1 MWh.”; klauzula ta zastępuje pouczenie organu o od
 
 - 1. W przypadku zbycia przez wytwórcę zespołu urządzeń służących do wyprowadzenia mocy zgodnie z art. 58–61, jest on obowiązany, w terminie 30 dni od dnia zawarcia umowy sprzedaży albo ustalenia treści tej umowy w sposób określony w art. 58 ust. 8, wystąpić do Prezesa URE z wnioskiem o aktualizację ceny wskazanej w decyzji, o której mowa w art. 18 ust. 1, albo wynikającej z oferty, o której mowa w art. 31 ust. 1, albo ceny skorygowanej, o której mowa w art. 10 ust. 4 albo w art. 10 ust. 6.
 - 2. Do wniosku, o którym mowa w ust. 1, dołącza się:
-  – wraz z opinią biegłego rewidenta w rozumieniu ustawy z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym (Dz. U. z 2024 r. poz. 1035 i 1863), potwierdzającą prawidłowość przeprowadzonej analizy finansowej i kalkulacji ceny.
+  – wraz z opinią biegłego rewidenta w rozumieniu ustawy z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym (Dz. U. z 2025 r. poz. 1891 oraz z 2026 r. poz. 640, 644 i 1206), potwierdzającą prawidłowość przeprowadzonej analizy finansowej i kalkulacji ceny.
   - 1) analizę finansową inwestycji w zakresie morskiej farmy wiatrowej, sporządzoną zgodnie ze stanem wiedzy o inwestycji na dzień, o którym mowa odpowiednio w ust. 5 pkt 1 albo pkt 2, zawierającą w szczególności wykaz przepływów pieniężnych, określonych w przepisach wydanych na podstawie ust. 9, aktualnych na dzień składania wniosku,
   - 2) kalkulację ceny skorygowanej będącej podstawą do pokrycia ujemnego salda
 - 2a. W przypadku gdy zespół urządzeń służących do wyprowadzenia mocy, do którego zbycia doszło zgodnie z art. 58–61, był wykorzystywany przez więcej niż jedną morską farmę wiatrową zgodnie z art. 3a:
@@ -159,7 +158,7 @@ wynosi (...) złotych za 1 MWh.”; klauzula ta zastępuje pouczenie organu o od
   – uwzględniając przepływy pieniężne, o których mowa w przepisach wydanych na podstawie ust. 9.
   - 1) w drodze zmiany decyzji, o której mowa w art. 18 ust. 1, albo
   - 2) w drodze decyzji, w przypadku gdy cena wynika z oferty, o której mowa w art. 31 ust. 1
-- 4. Prezes URE, w ramach weryfikacji wniosku, o którym mowa w ust. 1, może żądać od wytwórcy skorygowania przedstawionych informacji, o których mowa w ust. 2, lub przedłożenia dodatkowych dokumentów lub informacji niezbędnych do prawidłowego wyznaczenia nowej ceny skorygowanej, wyznaczając termin na ich przedłożenie nie dłuższy niż 14 dni. W przypadku, o którym mowa w zdaniu pierwszym, bieg terminu określonego w ust. 3 liczony jest od dnia otrzymania przez Prezesa URE dokumentów lub informacji, o których mowa w zdaniu pierwszym.
+- 4. Prezes URE, w ramach weryfikacji wniosku, o którym mowa w ust. 1, może żądać od wytwórcy skorygowania przedstawionych informacji, o których mowa w ust. 2, lub przedłożenia dodatkowych dokumentów lub informacji niezbędnych do prawidłowego wyznaczenia nowej ceny skorygowanej, wyznaczając termin na ich przedłożenie niedłuższy niż 14 dni. W przypadku, o którym mowa w zdaniu pierwszym, bieg terminu określonego w ust. 3 liczony jest od dnia otrzymania przez Prezesa URE dokumentów lub informacji, o których mowa w zdaniu pierwszym.
 - 5. Cena skorygowana, o której mowa w ust. 3, ustalana przez Prezesa URE, zapewnia wewnętrzną stopę zwrotu z inwestycji równą:
   - 1) wewnętrznej stopie zwrotu z inwestycji wynikającej z ceny ustalonej w decyzji, o której mowa w art. 18 ust. 1, albo z decyzji zmieniającej tę decyzję na podstawie art. 20 ust. 5, wyznaczonej na dzień wydania tych decyzji – w przypadku przyznania prawa do pokrycia ujemnego salda na zasadach określonych w rozdziale 3;
   - 2) wewnętrznej stopie zwrotu z inwestycji określonej dla ceny objętej ofertą, wyznaczonej na dzień złożenia tej oferty – w przypadku przyznania prawa do pokrycia ujemnego salda na zasadach określonych w rozdziale 4.
@@ -201,7 +200,7 @@ podmiot.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej
 - 1. Wniosek, o którym mowa w art. 13 ust. 1, składa się do Prezesa URE.
 - 2. Wniosek, o którym mowa w art. 13 ust. 1, zawiera:
   - 1) imię i nazwisko oraz adres zamieszkania albo nazwę i adres siedziby wytwórcy;
-  - 2) informację o mocy zainstalowanej elektrycznej morskiej farmy wiatrowej, nie większej jednak niż moc zainstalowana elektryczna wynikająca ze wstępnych warunków przyłączenia albo warunków przyłączenia, albo umowy lub umów o przyłączenie do sieci przesyłowej lub dystrybucyjnej zawartych dla tej morskiej farmy wiatrowej;
+  - 2) informację o mocy zainstalowanej elektrycznej morskiej farmy wiatrowej, niewiększej jednak niż moc zainstalowana elektryczna wynikająca ze wstępnych warunków przyłączenia albo warunków przyłączenia, albo umowy lub umów o przyłączenie do sieci przesyłowej lub dystrybucyjnej zawartych dla tej morskiej farmy wiatrowej;
   - 3) lokalizację morskiej farmy wiatrowej, wraz ze wskazaniem, że mieści się w granicach obszarów określonych w załączniku nr 1 do ustawy, i miejsce lub miejsca przyłączenia morskiej farmy wiatrowej określone we wstępnych warunkach przyłączenia albo warunkach przyłączenia, albo w umowie lub umowach o przyłączenie do sieci przesyłowej lub dystrybucyjnej;
   - 4) zobowiązanie się wytwórcy do wytworzenia i wprowadzenia do sieci po raz pierwszy energii elektrycznej wytworzonej w morskiej farmie wiatrowej lub jej części po uzyskaniu koncesji, w terminie 7 lat od dnia wydania decyzji, o której mowa w art. 18 ust. 1;
   - 5) wskazanie szacunkowej ilości energii elektrycznej w podziale na kolejne, następujące po sobie lata kalendarzowe, wyrażonej w MWh, jaką wytwórca planuje wytworzyć i wprowadzić do sieci w celu uzyskania pokrycia ujemnego salda;
@@ -220,9 +219,9 @@ podmiot.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej
     - b) zespołu urządzeń służących do wyprowadzenia mocy
 - 4. Do wniosku, o którym mowa w art. 13 ust. 1, wytwórca załącza informacje określone w przepisach wydanych na podstawie art. 37 ust. 6 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej.
 - 5. Wytwórca, który uznaje informacje zawarte w planie łańcucha dostaw materiałów i usług, o którym mowa w art. 42 ust. 1, za tajemnicę przedsiębiorstwa, jest obowiązany wskazać, które z informacji stanowią tajemnicę przedsiębiorstwa, oraz załączyć wersję planu niezawierającą tych informacji, podlegającą publikacji zgodnie z art. 16 ust. 3 pkt 2.
-- 6. W przypadku gdy wniosek, o którym mowa w art. 13 ust. 1, nie zawiera wszystkich wymaganych danych lub nie dołączono do niego wszystkich dokumentów, o których mowa w ust. 3 i 4, Prezes URE wzywa wnioskodawcę do uzupełnienia wniosku w wyznaczonym terminie, nie krótszym niż 30 dni od dnia doręczenia wezwania. W przypadku nieuzupełnienia wniosku w wyznaczonym terminie wniosek pozostawia się bez rozpoznania.
-- 7. Art. 31 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572), zwanej dalej „Kodeksem postępowania
-administracyjnego”, nie stosuje się.
+- 6. W przypadku gdy wniosek, o którym mowa w art. 13 ust. 1, nie zawiera wszystkich wymaganych danych lub nie dołączono do niego wszystkich dokumentów, o których mowa w ust. 3 i 4, Prezes URE wzywa wnioskodawcę do uzupełnienia wniosku w wyznaczonym terminie, niekrótszym niż 30 dni od dnia doręczenia wezwania. W przypadku nieuzupełnienia wniosku w wyznaczonym terminie wniosek pozostawia się bez rozpoznania.
+- 7. Art. 31 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691), zwanej dalej „Kodeksem
+postępowania administracyjnego”, nie stosuje się.
 
 **Art. 16.**
 
@@ -251,7 +250,7 @@ administracyjnego”, nie stosuje się.
 
 **Art. 17.**
 
-- 1. Nie wcześniej niż po wydaniu dla danej morskiej farmy wiatrowej decyzji o środowiskowych uwarunkowaniach, o której mowa w art. 71 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2024 r. poz. 1112, 1881 i 1940), zwanej dalej „decyzją
+- 1. Niewcześniej niż po wydaniu dla danej morskiej farmy wiatrowej decyzji o środowiskowych uwarunkowaniach, o której mowa w art. 71 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2026 r. poz. 670, 875, 1097 i 1157), zwanej dalej „decyzją
 o środowiskowych uwarunkowaniach”, wytwórca przedkłada Prezesowi URE informacje, o których mowa w przepisach wydanych na podstawie art. 13 ust. 4 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej, dotyczące projektowanej inwestycji w zakresie morskiej farmy wiatrowej oraz działalności prowadzonej przez wytwórcę oraz grupę kapitałową, w skład której wchodzi wytwórca.
 - 2. Niezwłocznie po otrzymaniu informacji, o których mowa w ust. 1, Prezes URE występuje do Prezesa Urzędu Ochrony Konkurencji i Konsumentów z wnioskiem o wydanie opinii o projekcie pomocy indywidualnej, o którym mowa w art. 12 ust. 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej.
 
@@ -265,8 +264,8 @@ o środowiskowych uwarunkowaniach”, wytwórca przedkłada Prezesowi URE inform
   - 4) uzasadniony zwrot z kapitału zaangażowanego w wykonywaną działalność gospodarczą w zakresie przygotowania, budowy i eksploatacji morskiej farmy wiatrowej.
 - 3. Cena, o której mowa w ust. 1, nie może być wyższa niż cena będąca podstawą do rozliczenia ujemnego salda wynikająca z decyzji, o której mowa w art. 39 ust. 1.
 - 4. W decyzji, o której mowa w ust. 1, Prezes URE określa również moc zainstalowaną elektryczną morskiej farmy wiatrowej – w przypadku, o którym mowa w art. 21 ust. 1.
-- 5. Prezes URE ma prawo żądania przedstawienia przez wytwórcę wszelkich dokumentów i informacji niezbędnych do prawidłowego ustalenia ceny, o której mowa w ust. 1, wyznaczając termin na ich przedłożenie nie dłuższy niż 14 dni.
-- 6. Prezes URE zmienia decyzję, o której mowa w ust. 1, po zasięgnięciu opinii niezależnego eksperta, w terminie 90 dni od dnia otrzymania informacji, o której mowa w art. 39 ust. 1. Niezależnym ekspertem może być, w szczególności biegły rewident w rozumieniu ustawy z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym, który udokumentuje przeprowadzenie badania sprawozdania finansowego w okresie 5 ostatnich lat dla co najmniej 2 podmiotów będących wytwórcami energii elektrycznej z odnawialnych źródeł energii, każdy z podmiotów o wartości sumy bilansowej nie mniejszej niż 300 mln złotych, w tym wartości aktywów trwałych dotyczących odnawialnych źródeł energii nie mniejszej niż 150 mln złotych.
+- 5. Prezes URE ma prawo żądania przedstawienia przez wytwórcę wszelkich dokumentów i informacji niezbędnych do prawidłowego ustalenia ceny, o której mowa w ust. 1, wyznaczając termin na ich przedłożenie niedłuższy niż 14 dni.
+- 6. Prezes URE zmienia decyzję, o której mowa w ust. 1, po zasięgnięciu opinii niezależnego eksperta, w terminie 90 dni od dnia otrzymania informacji, o której mowa w art. 39 ust. 1. Niezależnym ekspertem może być, w szczególności biegły rewident w rozumieniu ustawy z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym, który udokumentuje przeprowadzenie badania sprawozdania finansowego w okresie 5 ostatnich lat dla co najmniej 2 podmiotów będących wytwórcami energii elektrycznej z odnawialnych źródeł energii, każdy z podmiotów o wartości sumy bilansowej niemniejszej niż 300 mln złotych, w tym wartości aktywów trwałych dotyczących odnawialnych źródeł energii niemniejszej niż 150 mln złotych.
 - 7. Koszty sporządzenia opinii, o której mowa w ust. 6, obciążają wytwórcę.
 - 8. Prezes URE informuje operatora rozliczeń energii odnawialnej i operatora systemu przesyłowego lub operatora systemu dystrybucyjnego, do sieci którego ma być przyłączona morska farma wiatrowa, o wydaniu decyzji, o której mowa w art. 18 ust. 1, w terminie 14 dni od dnia jej wydania.
 
@@ -281,11 +280,11 @@ o środowiskowych uwarunkowaniach”, wytwórca przedkłada Prezesowi URE inform
 **Art. 20.**
 
 - 1. W przypadku gdy po wydaniu decyzji, o której mowa w art. 18 ust. 1, i przed rozpoczęciem prac związanych z budową morskiej farmy wiatrowej wraz z zespołem urządzeń służących do wyprowadzania mocy nastąpiła istotna zmiana w parametrach rzeczowo-finansowych realizacji tej inwestycji powodująca zwiększenie wewnętrznej stopy zwrotu tej inwestycji o więcej niż 0,5 punktu procentowego w stosunku do wewnętrznej stopy zwrotu wynikającej z ceny ustalonej w decyzji, o której mowa w art. 18 ust. 1, wytwórca występuje do Prezesa URE z wnioskiem o aktualizację ceny wskazanej w tej decyzji.
-- 2. Przez rozpoczęcie prac, o których mowa w ust. 1, należy rozumieć rozpoczęcie robót budowlanych związanych z inwestycją w zakresie morskiej farmy wiatrowej lub zespołu urządzeń służących do wyprowadzenia mocy albo pierwsze wiążące zobowiązanie do zamówienia urządzeń lub inne zobowiązanie, które sprawia, że ta inwestycja staje się nieodwracalna. Zakupu gruntów oraz prac przygotowawczych, takich jak uzyskiwanie zezwoleń i wykonywanie studiów wykonalności, nie uznaje się za rozpoczęcie prac.
+- 2. Przez rozpoczęcie prac, o których mowa w ust. 1, należy rozumieć rozpoczęcie robót budowlanych związanych z inwestycją w zakresie morskiej farmy wiatrowej lub zespołu urządzeń służących do wyprowadzenia mocy albo pierwsze wiążące zobowiązanie do zamówienia urządzeń lub inne zobowiązanie, które sprawia, że ta inwestycja staje się nieodwracalna. Zakupu gruntów oraz prac przygotowawczych, takich jak uzyskiwanie zezwoleń i wykonywanie studiów wykonalności, nie uznaje się za rozpoczęcie prac.
 - 3. We wniosku, o którym mowa w ust. 1, wytwórca wskazuje kalkulację ceny zapewniającej wewnętrzną stopę zwrotu inwestycji w zakresie morskiej farmy wiatrowej wraz z zespołem urządzeń służących do wyprowadzenia mocy:
   – biorąc pod uwagę stan wiedzy na temat inwestycji, w tym jej przepływów pieniężnych, na dzień wydania decyzji, o której mowa w art. 18 ust. 1, oraz z uwzględnieniem waloryzacji, o której mowa w art. 38 ust. 5.
   - 1) równą wewnętrznej stopie zwrotu wynikającej z ceny ustalonej w decyzji, o której mowa w art. 18 ust. 1, powiększonej o sumę 0,5 punktu procentowego i połowy zwiększenia wewnętrznej stopy zwrotu przedsięwzięcia, o którym mowa w ust. 1, ponad 0,5 punktu procentowego,
-  - 2) nie wyższą jednak niż wewnętrzna stopa zwrotu wynikająca z ceny ustalonej w decyzji, o której mowa w art. 18 ust. 1, powiększona o 1 punkt procentowy
+  - 2) niewyższą jednak niż wewnętrzna stopa zwrotu wynikająca z ceny ustalonej w decyzji, o której mowa w art. 18 ust. 1, powiększona o 1 punkt procentowy
 - 4. Do wniosku, o którym mowa w ust. 1, wytwórca dołącza oryginały lub poświadczone kopie:
   - 1) analizy finansowej inwestycji w zakresie morskiej farmy wiatrowej wraz z zespołem urządzeń służących do wyprowadzenia mocy przedłożonej w celu uzyskania decyzji, o której mowa w art. 18 ust. 1;
   - 2) harmonogramu rzeczowo-finansowego budowy morskiej farmy wiatrowej wraz z zespołem urządzeń służących do wyprowadzenia mocy, o którym mowa w art. 15 ust. 3 pkt 4, wraz z analizą finansową, o której mowa w pkt 1, zaktualizowanymi na dzień złożenia wniosku wyłącznie w odniesieniu do kosztów budowy będących konsekwencją zmian, o których mowa w ust. 1, i zweryfikowanymi przez biegłego rewidenta w rozumieniu ustawy z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym.
@@ -293,13 +292,13 @@ o środowiskowych uwarunkowaniach”, wytwórca przedkłada Prezesowi URE inform
 
 **Art. 21.**
 
-- 1. Wytwórca, w terminie 30 dni od dnia otrzymania informacji, o której mowa w art. 39 ust. 1, składa Prezesowi URE zaktualizowaną informację o mocy zainstalowanej elektrycznej morskiej farmy wiatrowej, nie większą od mocy wskazanej we wniosku, o którym mowa w art. 13 ust. 1.
+- 1. Wytwórca, w terminie 30 dni od dnia otrzymania informacji, o której mowa w art. 39 ust. 1, składa Prezesowi URE zaktualizowaną informację o mocy zainstalowanej elektrycznej morskiej farmy wiatrowej, niewiększą od mocy wskazanej we wniosku, o którym mowa w art. 13 ust. 1.
 - 2. W przypadku gdy zaktualizowana moc zainstalowana elektryczna morskiej farmy wiatrowej, o której mowa w ust. 1, jest niższa od mocy wskazanej we wniosku, o którym mowa w art. 13 ust. 1, Prezes URE w decyzji, o której mowa w art. 18 ust. 1, zmienia decyzję, o której mowa w art. 16 ust. 1, przez obniżenie określonej w niej mocy zainstalowanej elektrycznej morskiej farmy wiatrowej.
-- 3. Przepis ust. 1 stosuje się odpowiednio w przypadku złożenia przez wytwórcę Prezesowi URE zaktualizowanej informacji o mocy zainstalowanej elektrycznej morskiej farmy wiatrowej, nie większej od mocy wskazanej we wniosku, o którym mowa w art. 13 ust. 1, w terminie 60 dni od dnia doręczenia mu decyzji, o której mowa w art. 18 ust. 1.
+- 3. Przepis ust. 1 stosuje się odpowiednio w przypadku złożenia przez wytwórcę Prezesowi URE zaktualizowanej informacji o mocy zainstalowanej elektrycznej morskiej farmy wiatrowej, niewiększej od mocy wskazanej we wniosku, o którym mowa w art. 13 ust. 1, w terminie 60 dni od dnia doręczenia mu decyzji, o której mowa w art. 18 ust. 1.
 
 **Art. 22.**
 
-- 1. Na wniosek wytwórcy złożony po upływie 60 dni od dnia doręczenia mu decyzji, o której mowa w art. 18 ust. 1, nie później jednak niż w terminie 24 miesięcy od dnia, w którym decyzja o pozwoleniu na budowę morskiej farmy wiatrowej stała się ostateczna, Prezes URE zmienia decyzję, o której mowa w art. 18 ust. 1, przez:
+- 1. Na wniosek wytwórcy złożony po upływie 60 dni od dnia doręczenia mu decyzji, o której mowa w art. 18 ust. 1, niepóźniej jednak niż w terminie 24 miesięcy od dnia, w którym decyzja o pozwoleniu na budowę morskiej farmy wiatrowej stała się ostateczna, Prezes URE zmienia decyzję, o której mowa w art. 18 ust. 1, przez:
   - 1) obniżenie mocy zainstalowanej elektrycznej morskiej farmy wiatrowej określonej w tej decyzji;
   - 2) ustalenie mocy zainstalowanej elektrycznej morskiej farmy wiatrowej obniżonej w stosunku do mocy określonej w decyzji, o której mowa w art. 16 ust. 1.
 - 2. W okresie, o którym mowa w ust. 1, wytwórca może złożyć więcej niż jeden wniosek o obniżenie mocy zainstalowanej elektrycznej morskiej farmy wiatrowej, przy czym obniżenie to nie może łącznie przekroczyć 10 % wartości mocy zainstalowanej elektrycznej określonej zgodnie z art. 16 ust. 2 pkt 1 lub mocy zainstalowanej elektrycznej obniżonej zgodnie z art. 21 ust. 2.
@@ -315,12 +314,12 @@ o środowiskowych uwarunkowaniach”, wytwórca przedkłada Prezesowi URE inform
 
 - 1. Wytwórca, któremu wydano decyzję, o której mowa w art. 18 ust. 1, może wystąpić do Prezesa URE z wnioskiem o wyrażenie zgody na wydłużenie terminu, o którym mowa w art. 15 ust. 2 pkt 4, w przypadku gdy zaistniały okoliczności uniemożliwiające wytwórcy realizację inwestycji w zakresie morskiej farmy wiatrowej zgodnie z harmonogramem rzeczowo-finansowym, o którym mowa w art. 15 ust. 3 pkt 4, obejmujące:
   - 1) wystąpienie działania siły wyższej, rozumianej jako zdarzenie lub seria zdarzeń, niezależnych od wytwórcy, których nie mógł on uniknąć lub przezwyciężyć, do których zalicza się w szczególności:
-    – o okres nie dłuższy niż od dnia wystąpienia działania siły wyższej do dnia ustania skutków siły wyższej uniemożliwiających wytwórcy realizację inwestycji w zakresie morskiej farmy wiatrowej;
+    – o okres niedłuższy niż od dnia wystąpienia działania siły wyższej do dnia ustania skutków siły wyższej uniemożliwiających wytwórcy realizację inwestycji w zakresie morskiej farmy wiatrowej;
     - a) klęski żywiołowe, w tym katastrofę naturalną w rozumieniu ustawy z dnia 18 kwietnia 2002 r. o stanie klęski żywiołowej (Dz. U. z 2025 r. poz. 112),
-    - b) wojnę, działania wojenne, akty terroryzmu, zamieszki, awarię elektrowni jądrowej lub awarię o znacznych rozmiarach w krajowym systemie elektroenergetycznym;
+    - b) wojnę, działania wojenne, akty terroryzmu, zamieszki, awarię elektrowni jądrowej lub awarię o znacznych rozmiarach w krajowym systemie elektroenergetycznym,
     - c) wystąpienie stanu epidemii lub stanu zagrożenia epidemicznego o charakterze i w rozmiarach przekraczających możliwości działania właściwych organów administracji rządowej i organów jednostek samorządu terytorialnego
   - 2) naruszenie przez operatora systemu przesyłowego lub operatora systemu dystrybucyjnego harmonogramu realizacji umowy o przyłączenie o okres, o który ten operator naruszył harmonogram;
-  - 3) zdarzenie, działanie lub zaniechanie osoby trzeciej, będące następstwem okoliczności, za które wytwórca nie ponosi odpowiedzialności, o okres nie dłuższy niż 12 miesięcy licząc od dnia upływu terminu, o którym mowa w art. 15 ust. 2 pkt 4.
+  - 3) zdarzenie, działanie lub zaniechanie osoby trzeciej, będące następstwem okoliczności, za które wytwórca nie ponosi odpowiedzialności, o okres niedłuższy niż 12 miesięcy licząc od dnia upływu terminu, o którym mowa w art. 15 ust. 2 pkt 4.
 - 2. Wniosek, o którym mowa w ust. 1, zawiera:
   - 1) imię i nazwisko oraz adres zamieszkania albo nazwę i adres siedziby wytwórcy;
   - 2) wskazanie decyzji, której dotyczy wniosek;
@@ -331,7 +330,7 @@ o środowiskowych uwarunkowaniach”, wytwórca przedkłada Prezesowi URE inform
   - 2) zaktualizowany harmonogram rzeczowo-finansowy, o którym mowa w art. 15 ust. 3 pkt 4, wskazujący na możliwość realizacji inwestycji w okresie, o którym mowa w ust. 2 pkt 3;
   - 3) gwarancję bankową lub ubezpieczeniową, której termin obowiązywania przekracza o 120 dni okres, o którym mowa w ust. 2 pkt 3 – w przypadku gdy decyzja, której dotyczy wniosek, o którym mowa w ust. 1, dotyczy instalacji, dla której ustanowiono zabezpieczenie w postaci gwarancji bankowej lub ubezpieczeniowej;
   - 4) w przypadku, o którym mowa w ust. 1 pkt 1, dokumentację potwierdzającą brak możliwości realizacji inwestycji w zakresie morskiej farmy wiatrowej w okresie działania skutków siły wyższej.
-- 4. Prezes URE zmienia decyzję, o której mowa w art. 18 ust. 1, w terminie 14 dni od dnia otrzymania kompletnego wniosku, o którym mowa w ust. 1, przez wydłużenie terminu, o którym mowa w art. 15 ust. 2 pkt 4, ze wskazaniem nowego terminu. Wydłużenie terminu następuje o czas niezbędny do realizacji inwestycji, nie dłuższy niż:
+- 4. Prezes URE zmienia decyzję, o której mowa w art. 18 ust. 1, w terminie 14 dni od dnia otrzymania kompletnego wniosku, o którym mowa w ust. 1, przez wydłużenie terminu, o którym mowa w art. 15 ust. 2 pkt 4, ze wskazaniem nowego terminu. Wydłużenie terminu następuje o czas niezbędny do realizacji inwestycji, niedłuższy niż:
   - 1) okres wskazany we wniosku oraz
   - 2) czas opóźnienia spowodowanego okolicznościami określonymi w ust. 1.
 - 5. Prezes URE odmawia zmiany decyzji, o której mowa w art. 18 ust. 1, w przypadku braku zaistnienia przesłanek, o których mowa w ust. 1, lub w przypadku gdy wniosek nie spełnia wymagań, o których mowa w ust. 2 i 3.
@@ -364,7 +363,7 @@ o środowiskowych uwarunkowaniach”, wytwórca przedkłada Prezesowi URE inform
 - 3. Postępowanie w sprawie oceny formalnej, o której mowa w ust. 2, przeprowadza Prezes URE na wniosek wytwórcy o wydanie zaświadczenia o dopuszczeniu do udziału w aukcji.
 - 4. Wniosek o wydanie zaświadczenia o dopuszczeniu do udziału w aukcji zawiera:
   - 1) imię i nazwisko oraz adres zamieszkania albo nazwę i adres siedziby wytwórcy;
-  - 2) lokalizację i moc zainstalowaną elektryczną morskiej farmy wiatrowej, nie większą jednak niż moc zainstalowana elektryczna wynikająca z pozwolenia na wznoszenie lub wykorzystywanie sztucznych wysp, konstrukcji i urządzeń w polskich obszarach morskich dla przedsięwzięć zlokalizowanych w wyłącznej strefie ekonomicznej;
+  - 2) lokalizację i moc zainstalowaną elektryczną morskiej farmy wiatrowej, niewiększą jednak niż moc zainstalowana elektryczna wynikająca z pozwolenia na wznoszenie lub wykorzystywanie sztucznych wysp, konstrukcji i urządzeń w polskich obszarach morskich dla przedsięwzięć zlokalizowanych w wyłącznej strefie ekonomicznej;
   - 3) miejsce albo miejsca przyłączenia danej morskiej farmy wiatrowej określone we wstępnych warunkach przyłączenia albo w umowie o przyłączenie danej morskiej farmy wiatrowej do sieci przesyłowej lub dystrybucyjnej;
   - 4) podpis wytwórcy lub osoby upoważnionej do jego reprezentowania.
 - 5. Do wniosku o wydanie zaświadczenia o dopuszczeniu do aukcji wytwórca dołącza:
@@ -438,16 +437,16 @@ niezgodną z prawem oraz z rynkiem wewnętrznym.”; klauzula ta zastępuje pouc
 **Art. 30.**
 
 - 1. Prezes URE:
-  - 1) informuje o terminie przeprowadzenia sesji aukcji nie później niż 3 miesiące przed dniem jej rozpoczęcia;
-  - 2) zamieszcza ogłoszenie o aukcji w Biuletynie Informacji Publicznej URE nie później niż 30 dni przed terminem przeprowadzenia sesji aukcji.
+  - 1) informuje o terminie przeprowadzenia sesji aukcji niepóźniej niż 3 miesiące przed dniem jej rozpoczęcia;
+  - 2) zamieszcza ogłoszenie o aukcji w Biuletynie Informacji Publicznej URE niepóźniej niż 30 dni przed terminem przeprowadzenia sesji aukcji.
 - 2. Ogłoszenie o aukcji zawiera:
   - 1) oznaczenie aukcji;
   - 2) termin przeprowadzenia sesji aukcji;
   - 3) godziny otwarcia i zamknięcia sesji aukcji;
   - 4) informację o maksymalnej łącznej mocy zainstalowanej elektrycznej morskich farm wiatrowych, w odniesieniu do których może zostać przyznane prawo do pokrycia ujemnego salda w drodze aukcji, określonej w art. 29 ust. 3 lub na podstawie art. 29 ust. 6 lub art. 29 ust. 8;
   - 5) informację o sposobie składania ofert;
-  - 6) informację o dostępnej, na dzień ogłoszenia o aukcji, maksymalnej łącznej mocy zainstalowanej elektrycznej morskich farm wiatrowych dla poszczególnych miejsc przyłączenia do sieci;
-- 2a. Operator systemu przesyłowego, na wniosek Prezesa URE, na potrzeby informacji, o której mowa w ust. 2 pkt 6, przekazuje informacje o dostępnej maksymalnej łącznej mocy zainstalowanej elektrycznej morskich farm wiatrowych dla poszczególnych miejsc przyłączenia do sieci na podstawie uzgodnionego przez Prezesa URE planu rozwoju przedsiębiorstwa energetycznego zajmującego się przesyłaniem energii, o którym mowa w art. 16 ustawy – Prawo energetyczne, nie później niż w terminie 7 dni od dnia otrzymania wniosku.
+  - 6) informację o dostępnej, na dzień ogłoszenia o aukcji, maksymalnej łącznej mocy zainstalowanej elektrycznej morskich farm wiatrowych dla poszczególnych miejsc przyłączenia do sieci.
+- 2a. Operator systemu przesyłowego, na wniosek Prezesa URE, na potrzeby informacji, o której mowa w ust. 2 pkt 6, przekazuje informacje o dostępnej maksymalnej łącznej mocy zainstalowanej elektrycznej morskich farm wiatrowych dla poszczególnych miejsc przyłączenia do sieci na podstawie uzgodnionego przez Prezesa URE planu rozwoju przedsiębiorstwa energetycznego zajmującego się przesyłaniem energii, o którym mowa w art. 16 ustawy – Prawo energetyczne, niepóźniej niż w terminie 7 dni od dnia otrzymania wniosku.
 - 2b. Operator systemu przesyłowego w informacji, o której mowa w ust. 2a, uwzględnia informacje o maksymalnej łącznej mocy zainstalowanej elektrycznej morskich farm wiatrowych dla poszczególnych miejsc przyłączenia do sieci, dla której nie wydano warunków przyłączenia wytwórcom, którzy złożyli oświadczenie, o którym mowa w art. 48 ust. 2.
 - 2c. Prezes URE w informacji, o której mowa w ust. 2 pkt 6, uwzględnia także moc zainstalowaną elektryczną:
   – dla poszczególnych miejsc przyłączenia do sieci.
@@ -460,7 +459,7 @@ niezgodną z prawem oraz z rynkiem wewnętrznym.”; klauzula ta zastępuje pouc
 - 6. Aukcji nie rozstrzyga się, jeżeli zostały złożone mniej niż trzy ważne oferty spełniające wymagania określone w ustawie. Przepis ust. 5 stosuje się odpowiednio.
 - 7. Aukcję prowadzi się w postaci elektronicznej za pośrednictwem internetowej platformy aukcyjnej, o której mowa w art. 78 ust. 6 ustawy o odnawialnych źródłach energii, zwanej dalej „internetową platformą aukcyjną”.
 - 7a. Określone przez Prezesa URE koszty utrzymania, rozbudowy i modyfikacji internetowej platformy aukcyjnej pokrywa operator rozliczeń energii odnawialnej ze środków opłaty OZE, o której mowa w art. 95 ust. 1 ustawy o odnawialnych źródłach energii, na podstawie dyspozycji Prezesa URE.
-- 8. Prezes URE ustala regulamin aukcji nie później niż 30 dni przed dniem przeprowadzenia pierwszej sesji aukcji.
+- 8. Prezes URE ustala regulamin aukcji niepóźniej niż 30 dni przed dniem przeprowadzenia pierwszej sesji aukcji.
 - 9. Regulamin aukcji określa w szczególności:
   - 1) szczegółowy sposób organizacji aukcji;
   - 2) szczegółowy sposób składania ofert;
@@ -535,10 +534,10 @@ z prawem oraz z rynkiem wewnętrznym.”; klauzula ta zastępuje pouczenie organ
 - 4. W przypadku gdy:
   – uczestnik ten wygrywa aukcję, a wielkość mocy zainstalowanej, o którą oferta tego uczestnika aukcji przekracza pozostałą moc zainstalowaną elektryczną objętą aukcją, pomniejsza maksymalną moc zainstalowaną elektryczną morskich farm wiatrowych, w odniesieniu do których może zostać przyznane prawo do pokrycia ujemnego salda w drodze kolejnej aukcji.
   - 1) w ofercie uczestnika aukcji, który jako pierwszy nie spełnił warunku, o którym mowa w ust. 1 pkt 3:
-    - a) wielkość mocy zainstalowanej, o którą jego oferta przekracza moc zainstalowaną elektryczną, o której mowa w art. 30 ust. 2 pkt 4, jest nie większa niż 500 MW,
+    - a) wielkość mocy zainstalowanej, o którą jego oferta przekracza moc zainstalowaną elektryczną, o której mowa w art. 30 ust. 2 pkt 4, jest niewiększa niż 500 MW,
     - b) wielkość mocy zainstalowanej elektrycznej morskiej farmy wiatrowej wskazanej w jego ofercie nie powodowałaby przekroczenia 100 % maksymalnej łącznej mocy zainstalowanej elektrycznej morskich farm wiatrowych w miejscu przyłączenia, o której mowa w art. 30 ust. 2 pkt 6, i 90 % łącznej mocy zainstalowanej elektrycznej morskich farm wiatrowych objętej wszystkimi ofertami,
   - 2) (uchylony)
-  - 3) określona w art. 29 ust. 3 lub na podstawie art. 29 ust. 6 lub art. 29 ust. 8 maksymalna łączna moc zainstalowana elektryczna morskich farm wiatrowych, w odniesieniu do których może zostać przyznane prawo do pokrycia ujemnego salda w drodze kolejnej aukcji, jest nie mniejsza niż 500 MW,
+  - 3) określona w art. 29 ust. 3 lub na podstawie art. 29 ust. 6 lub art. 29 ust. 8 maksymalna łączna moc zainstalowana elektryczna morskich farm wiatrowych, w odniesieniu do których może zostać przyznane prawo do pokrycia ujemnego salda w drodze kolejnej aukcji, jest niemniejsza niż 500 MW,
   - 4) w tej aukcji złożono co najmniej jedną ofertę z ceną wyższą lub równą cenie zaoferowanej przez uczestnika, o którym mowa w pkt 1
 - 5. W przypadku gdy pozostała moc zainstalowana elektryczna objęta aukcją jest mniejsza od mocy zainstalowanej elektrycznej morskiej farmy wiatrowej wskazanej w ofercie uczestnika aukcji, o którym mowa w ust. 4 pkt 1, a jego oferta nie spełnia wyłącznie warunków, o których mowa w ust. 4 pkt 1 lit. a lub pkt 3, Prezes URE powiadamia tego uczestnika aukcji o wielkości pozostałej mocy zainstalowanej elektrycznej objętej tą aukcją. Jeżeli ten uczestnik aukcji, w terminie 90 dni od dnia otrzymania powiadomienia:
   - 1) wyraził zgodę na zmianę oferty przez obniżenie mocy zainstalowanej elektrycznej objętej ofertą do wysokości dostępnej pozostałej mocy zainstalowanej elektrycznej objętej aukcją oraz zaktualizował informację, o której mowa w art. 31 ust. 4 pkt 6, taki uczestnik wygrywa aukcję;
@@ -568,7 +567,7 @@ z prawem oraz z rynkiem wewnętrznym.”; klauzula ta zastępuje pouczenie organ
 - 6. W przypadku, o którym mowa w art. 33 ust. 5 pkt 1, Prezes URE niezwłocznie:
   - 1) aktualizuje informacje, o których mowa w ust. 2 pkt 1 oraz w ust. 8 pkt 1;
   - 2) przekazuje operatorowi rozliczeń energii odnawialnej i operatorowi systemu przesyłowego informacje, o których mowa w ust. 5 pkt 1.
-- 7. Prezes URE przekazuje ministrowi właściwemu do spraw klimatu i ministrowi właściwemu do spraw aktywów państwowych informację, w postaci elektronicznej, o wyniku aukcji albo o jej unieważnieniu, niezwłocznie, nie później niż w terminie 14 dni od dnia zamknięcia sesji aukcji.
+- 7. Prezes URE przekazuje ministrowi właściwemu do spraw klimatu i ministrowi właściwemu do spraw aktywów państwowych informację, w postaci elektronicznej, o wyniku aukcji albo o jej unieważnieniu, niezwłocznie, niepóźniej niż w terminie 14 dni od dnia zamknięcia sesji aukcji.
 - 8. Informacja, o której mowa w ust. 7, zawiera:
   - 1) wykaz wytwórców, którzy złożyli oferty, z uwzględnieniem ofert, które wygrały aukcję, oraz informacji o:
     - a) oferowanej w aukcji przez każdego z wytwórców cenie w złotych z dokładnością do jednego grosza za 1 MWh,
@@ -597,19 +596,19 @@ z prawem oraz z rynkiem wewnętrznym.”; klauzula ta zastępuje pouczenie organ
     - b) art. 31 ust. 4 pkt 5, z zastrzeżeniem art. 35;
   - 2) utrzymywał ciągłość terminowego przedłużenia zabezpieczenia – w przypadku wytwórców, którzy korzystali z rozwiązania, o którym mowa w art. 5 ust. 3a, przez okres, o którym mowa w tym przepisie.
 - 3. W przypadku niewypełnienia w części przez wytwórcę zobowiązania do:
-  – przepis ust. 2 stosuje się w odniesieniu do ilości energii obliczonej zgodnie z art. 7, wynikającej z tej części mocy zainstalowanej elektrycznej morskiej farmy wiatrowej, dla której wytwórca uzyskał koncesję na wytwarzanie energii elektrycznej lub decyzję o zmianie koncesji przed upływem tych terminów, a w przypadku wytwórców korzystających z rozwiązania, o którym mowa w art. 5 ust. 3a, do części mocy nie większej niż moc, względem której wytwórca terminowo przedłużył zabezpieczenie.
+  – przepis ust. 2 stosuje się w odniesieniu do ilości energii obliczonej zgodnie z art. 7, wynikającej z tej części mocy zainstalowanej elektrycznej morskiej farmy wiatrowej, dla której wytwórca uzyskał koncesję na wytwarzanie energii elektrycznej lub decyzję o zmianie koncesji przed upływem tych terminów, a w przypadku wytwórców korzystających z rozwiązania, o którym mowa w art. 5 ust. 3a, do części mocy niewiększej niż moc, względem której wytwórca terminowo przedłużył zabezpieczenie.
   - 1) wytworzenia i wprowadzenia do sieci energii elektrycznej wytworzonej w morskiej farmie wiatrowej w terminach, o których mowa w:
     - a) art. 15 ust. 2 pkt 4, z zastrzeżeniem art. 24,
     - b) art. 31 ust. 4 pkt 5, z zastrzeżeniem art. 35,
   - 2) terminowego przedłużenia zabezpieczenia w trybie, o którym mowa w art. 5 ust. 3a, przez okres, o którym mowa w tym przepisie
 - 4. Prawo do pokrycia ujemnego salda przysługuje wytwórcy, który poinformuje Prezesa URE o braku możliwości spełnienia zobowiązania do wytworzenia i wprowadzenia do sieci energii elektrycznej wytworzonej w morskiej farmie wiatrowej w terminach, o których mowa w:
-  – nie później niż na 12 miesięcy przed upływem tych terminów, a następnie w ciągu 24 miesięcy od dnia upływu tych terminów wytworzy i wprowadzi do sieci energię elektryczną wytworzoną w morskiej farmie wiatrowej. Przepis ust. 3 stosuje się odpowiednio.
+  – niepóźniej niż na 12 miesięcy przed upływem tych terminów, a następnie w ciągu 24 miesięcy od dnia upływu tych terminów wytworzy i wprowadzi do sieci energię elektryczną wytworzoną w morskiej farmie wiatrowej. Przepis ust. 3 stosuje się odpowiednio.
   - 1) art. 15 ust. 2 pkt 4, z uwzględnieniem art. 24,
   - 2) art. 31 ust. 4 pkt 5, z uwzględnieniem art. 35
 - 5. Cena wskazana w decyzji, o której mowa w art. 18 ust. 1, albo z decyzji zmieniającej tę decyzję na podstawie art. 20 ust. 5, albo wynikająca z oferty, o której mowa w art. 31 ust. 1, albo cena skorygowana, o której mowa w art. 11 ust. 3, a także cena skorygowana, o której mowa w art. 10 ust. 4 i 6, podlegają corocznej waloryzacji średniorocznym wskaźnikiem cen towarów i usług konsumpcyjnych ogółem z poprzedniego roku kalendarzowego, określonym w komunikacie Prezesa Głównego Urzędu Statystycznego, ogłoszonym w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, począwszy od:
   - 1) roku 2022 – w przypadku przyznania prawa do pokrycia ujemnego salda na zasadach określonych w rozdziale 3 albo
   - 2) roku następującego po roku zamknięcia sesji aukcji – w przypadku przyznania prawa do pokrycia ujemnego salda na zasadach określonych w rozdziale 4.
-- 5a. W przypadku gdy wskaźnik cen towarów i usług konsumpcyjnych, o którym mowa w ust. 5, przekracza wartość średniookresowego celu inflacyjnego określonego przez Radę Polityki Pieniężnej w założeniach polityki pieniężnej, o których mowa w art. 12 ust. 1 ustawy z dnia 29 sierpnia 1997 r. o Narodowym Banku Polskim (Dz. U. z 2022 r. poz. 2025), ogłoszonych w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” na dany rok, waloryzacji, o której mowa w ust. 5 pkt 2, dokonuje się wartością wskaźnika waloryzacji równego poziomowi średniookresowego celu inflacyjnego.
+- 5a. W przypadku gdy wskaźnik cen towarów i usług konsumpcyjnych, o którym mowa w ust. 5, przekracza wartość średniookresowego celu inflacyjnego określonego przez Radę Polityki Pieniężnej w założeniach polityki pieniężnej, o których mowa w art. 12 ust. 1 ustawy z dnia 29 sierpnia 1997 r. o Narodowym Banku Polskim (Dz. U. z 2022 r. poz. 2025 oraz z 2026 r. poz. 340 i 1098), ogłoszonych w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” na dany rok, waloryzacji, o której mowa w ust. 5 pkt 2, dokonuje się wartością wskaźnika waloryzacji równego poziomowi średniookresowego celu inflacyjnego.
 - 5b. W przypadku przekazania Prezesowi URE informacji, o której mowa w ust. 4 – w każdym roku opóźnienia w realizacji zobowiązania, o którym mowa w art. 15 ust. 2 pkt 4 lub art. 31 ust. 4 pkt 5, cena wskazana w decyzji, o której mowa w art. 18 ust. 1, albo w decyzji zmieniającej tę decyzję na podstawie art. 20 ust. 5, albo wynikająca z oferty, o której mowa w art. 31 ust. 1, albo cena skorygowana, o której mowa w art. 11 ust. 3, a także cena skorygowana, o której mowa w art. 10 ust. 4 i 6, nie podlegają waloryzacji.
 - 6. Ilość energii elektrycznej wytworzonej w morskiej farmie wiatrowej i wprowadzonej do sieci, którą wytwórca ma prawo rozliczyć z operatorem rozliczeń energii odnawialnej w celu uzyskania pokrycia ujemnego salda, ustala się na podstawie udostępnianych przez operatora systemu przesyłowego lub operatora systemu dystrybucyjnego, na którego obszarze działania została przyłączona morska farma wiatrowa, rzeczywistych wskazań układów pomiarowo-rozliczeniowych dla poszczególnych okresów rozliczania niezbilansowania w danym miesiącu. Prawo dostępu do tych danych otrzymuje także operator rozliczeń energii odnawialnej w celu weryfikacji wniosków, o których mowa w art. 40 ust. 1 pkt 3.
 - 6a. W przypadku, o którym mowa w art. 3a, ilość energii elektrycznej wprowadzonej do sieci ustala się metodą proporcjonalną w stosunku do ilości energii elektrycznej wytworzonej w poszczególnych morskich farmach wiatrowych wykorzystujących tę samą stację elektroenergetyczną zlokalizowaną na morzu lub zespół urządzeń służących do wyprowadzenia mocy lub jego elementy, na podstawie wskazań układów pomiarowo-rozliczeniowych, o których mowa w art. 47 ust. 2.
@@ -628,7 +627,7 @@ z prawem oraz z rynkiem wewnętrznym.”; klauzula ta zastępuje pouczenie organ
 
 - 1. Wytwórca, w celu uzyskania pokrycia ujemnego salda w okresie określonym w art. 6, z uwzględnieniem art. 7, jest obowiązany do:
   - 1) prowadzenia dokumentacji w ujęciu okresów rozliczania niezbilansowania dotyczącej:
-    - a) ilości energii elektrycznej wytworzonej w morskiej farmie wiatrowej i wprowadzonej do sieci w celu uzyskania pokrycia ujemnego salda, a w przypadku, o którym mowa w art. 3a, także informacji określonych na podstawie układów pomiarowo-rozliczeniowych, o których mowa w art. 47 ust. 2, oraz
+    - a) ilości energii elektrycznej wytworzonej w morskiej farmie wiatrowej i wprowadzonej do sieci w celu uzyskania pokrycia ujemnego salda, a w przypadku, o którym mowa w art. 3a, także informacji określonych na podstawie układów pomiarowo rozliczeniowych, o których mowa w art. 47 ust. 2, oraz
     - b) wartości energii elektrycznej, o której mowa w lit. a, ustalonej na podstawie ceny zawartej w decyzji, o której mowa w art. 18 ust. 1, albo wynikającej z oferty, o której mowa w art. 31 ust. 1, albo ceny skorygowanej, o której mowa w art. 11 ust. 3 pkt 2, skorygowanej zgodnie z art. 10 ust. 4 albo 6, z uwzględnieniem waloryzacji, o której mowa w art. 38 ust. 5, z uwzględnieniem art. 38 ust. 5a i 5b, wyrażonej w złotych z dokładnością do jednego grosza za 1 MWh, z uwzględnieniem wskazania daty pierwszego wprowadzenia tej energii elektrycznej do sieci;
   - 2) obliczenia wartości energii elektrycznej wytworzonej w morskiej farmie wiatrowej i wprowadzonej do sieci w celu uzyskania pokrycia ujemnego salda w danym miesiącu jako suma iloczynów następujących składników, wyznaczonych dla poszczególnych okresów rozliczania niezbilansowania danego miesiąca:
     - a) ilości energii elektrycznej w danym okresie rozliczenia niezbilansowania, o której mowa w pkt 1, oraz
@@ -642,7 +641,7 @@ z prawem oraz z rynkiem wewnętrznym.”; klauzula ta zastępuje pouczenie organ
     - a) rekompensaty finansowej, z wyjątkiem przypadku, w którym umowa przyłączeniowa nie gwarantuje niezawodnych dostaw energii, w okresie, o którym mowa w art. 54,
     - b) pokrycia ujemnego salda w przypadku, w którym umowa przyłączeniowa nie gwarantuje niezawodnych dostaw energii, w okresie, o którym mowa w lit. a;
   - 1a) redysponowania morskiej farmy wiatrowej przez operatora systemu przesyłowego, w wyniku którego następuje zaniżenie generacji morskiej farmy wiatrowej oraz rozliczenie tego zaniżenia po cenie wyższej niż cena odbioru energii określona w ofercie energii bilansującej morskiej farmy wiatrowej złożonej na rynku bilansującym, o którym mowa w art. 2 pkt 2 rozporządzenia Komisji (UE) 2017/2195 z dnia 23 listopada 2017 r. ustanawiającego wytyczne dotyczące bilansowania (Dz. Urz. UE L 312 z 28.11.2017, str. 6, z późn. zm.), wytwórcy w zakresie ilości energii elektrycznej, która nie została wprowadzona do sieci w wyniku tego redysponowania, przysługuje prawo do pokrycia ujemnego salda w przypadku, w którym umowa przyłączeniowa nie gwarantuje niezawodnych dostaw energii, w okresie, w którym operator systemu przesyłowego albo operator systemu dystrybucyjnego nie gwarantuje niezawodnych dostaw energii, o którym mowa w art. 54;
-  - 2) opóźnienia realizacji przez operatora systemu przesyłowego lub operatora systemu dystrybucyjnego inwestycji sieciowych wymaganych do przyłączenia morskiej farmy wiatrowej do sieci, wytwórcy, w zakresie ilości energii elektrycznej, która nie została wprowadzona do sieci w wyniku tego opóźnienia, przysługuje prawo do pokrycia ujemnego salda w okresie od trzydziestego dnia kalendarzowego następującego po dacie złożenia do operatora systemu przesyłowego lub operatora systemu dystrybucyjnego kompletnego wniosku o wydanie pozwolenia na podanie napięcia (EON), z wyłączeniem zakresu, dla którego wymagane jest podanie napięcia, ale nie wcześniej niż od daty gotowości do podania napięcia określonej w umowie o przyłączenie, do daty wydania przez operatora systemu przesyłowego lub operatora systemu dystrybucyjnego pozwolenia na podanie napięcia (EON).
+  - 2) opóźnienia realizacji przez operatora systemu przesyłowego lub operatora systemu dystrybucyjnego inwestycji sieciowych wymaganych do przyłączenia morskiej farmy wiatrowej do sieci, wytwórcy, w zakresie ilości energii elektrycznej, która nie została wprowadzona do sieci w wyniku tego opóźnienia, przysługuje prawo do pokrycia ujemnego salda w okresie od trzydziestego dnia kalendarzowego następującego po dacie złożenia do operatora systemu przesyłowego lub operatora systemu dystrybucyjnego kompletnego wniosku o wydanie pozwolenia na podanie napięcia (EON), z wyłączeniem zakresu, dla którego wymagane jest podanie napięcia, ale niewcześniej niż od daty gotowości do podania napięcia określonej w umowie o przyłączenie, do daty wydania przez operatora systemu przesyłowego lub operatora systemu dystrybucyjnego pozwolenia na podanie napięcia (EON).
 - 4. Ilość energii elektrycznej, która nie została wprowadzona do sieci, jest ustalana na podstawie systemów, o których mowa w art. 47 ust. 1 pkt 2.
 - 5. W przypadku, o którym mowa w ust. 3, rekompensata finansowa i prawo do pokrycia ujemnego salda są wyznaczane dla poszczególnych okresów rozliczania niezbilansowania, w których występowało ograniczenie, w zakresie ilości energii elektrycznej, o których mowa w ust. 3, i są równe:
   - 1) w przypadku prawa wytwórcy, o którym mowa w ust. 3 pkt 1 oraz w ust. 3 pkt 1a – sumie wartości rozliczeń spowodowanych przez tę energię elektryczną w rozliczeniach dostawcy usług bilansujących i podmiotu odpowiedzialnego za bilansowanie wytwórcy, w ramach centralnego mechanizmu bilansowania handlowego, oraz wartości różnicy między wartością energii elektrycznej ustaloną w sposób określony w ust. 1 pkt 2 oraz wartością tej energii elektrycznej ustaloną w sposób określony w ust. 1 pkt 1, wyznaczonymi dla ilości energii elektrycznej, o której mowa w ust. 3 pkt 1 lub ust. 3 pkt 1a, którą wytwórca otrzymałby, gdyby nie wydano polecenia redysponowania;
@@ -663,7 +662,7 @@ podania napięcia.”; klauzula ta zastępuje pouczenie organu o odpowiedzialno�
 - 10. Operator rozliczeń energii odnawialnej, po weryfikacji wniosku o pokrycie ujemnego salda, o którym mowa w ust. 1 pkt 3, dokonanej na podstawie sprawozdania, o którym mowa w ust. 1 pkt 3, przekazanego przez wytwórcę, wypłaca temu wytwórcy w terminie 30 dni od dnia otrzymania wniosku na wskazany przez niego rachunek bankowy, kwotę przeznaczoną na pokrycie ujemnego salda obliczoną zgodnie z ust. 1 pkt 3.
 - 10a. Wytwórca może złożyć do operatora rozliczeń energii odnawialnej oświadczenie o preferowanym sposobie wypłaty kwoty przeznaczonej na pokrycie ujemnego salda, obliczonej zgodnie z ust. 1 pkt 3.
 - 10b. W oświadczeniu, o którym mowa w ust. 10a, wytwórca wskazuje, w wartościach procentowych, jaka część ceny, o której mowa w art. 18 ust. 1, albo ceny zmienionej na podstawie art. 20 ust. 5, albo wynikającej z oferty, o której mowa w art. 31 ust. 1, albo ceny skorygowanej, o której mowa w art. 11 ust. 3, a także ceny skorygowanej, o której mowa w art. 10 ust. 4 i 6, będącej podstawą do pokrycia ujemnego salda, ma być wyrażona w złotych za 1 MWh a jaka w euro za 1 MWh, przy czym suma wartości procentowych musi wynosić 100 %.
-- 10c. Oświadczenie, o którym mowa w ust. 10a, składa się nie później niż 30 dni przed dniem złożenia pierwszego wniosku o pokrycie ujemnego salda, o którym mowa w ust. 1 pkt 3.
+- 10c. Oświadczenie, o którym mowa w ust. 10a, składa się niepóźniej niż 30 dni przed dniem złożenia pierwszego wniosku o pokrycie ujemnego salda, o którym mowa w ust. 1 pkt 3.
 - 10d. W przypadku gdy oświadczenie, o którym mowa w ust. 10a, nie spełnia warunków określonych w ust. 10b i 10c, wypłata kwoty przeznaczonej na pokrycie ujemnego salda następuje w całości w złotych.
 - 10e. O złożeniu przez wytwórcę oświadczenia, o którym mowa w ust. 10a, operator rozliczeń energii odnawialnej informuje Prezesa URE w terminie 45 dni od dnia otrzymania tego oświadczenia.
 - 10f. Przed upływem 15 lat od wprowadzenia do sieci po raz pierwszy energii elektrycznej wytworzonej w morskiej farmie wiatrowej, wytwórca może jednokrotnie złożyć oświadczenie o zmianie wartości procentowych określonych w oświadczeniu, o którym mowa w ust. 10a. Przepisy ust. 10a–10e stosuje się odpowiednio.
@@ -673,7 +672,7 @@ podania napięcia.”; klauzula ta zastępuje pouczenie organu o odpowiedzialno�
 - 13. Ilość energii elektrycznej wytworzonej w okresie rozliczania niezbilansowania, przewyższająca ilość energii elektrycznej, jaka mogłaby zostać wytworzona w morskiej farmie wiatrowej przy założeniu, że ta morska farma wiatrowa pracowała w tym czasie z mocą przewyższającą maksymalną moc zainstalowaną czynną przy współczynniku mocy cosφ = 1, nie stanowi podstawy do wyliczenia ujemnego salda zgodnie z ust. 1 pkt 3.
 - 14. Ilość energii elektrycznej wytworzonej w ciągu danego miesiąca przewyższająca ilość energii elektrycznej, jaka mogłaby zostać wytworzona w morskiej farmie wiatrowej o mocy zainstalowanej elektrycznej wskazanej w decyzji, o której mowa w art. 18 ust. 1, albo ofercie, o której mowa w art. 31 ust. 1, uzyskującej stopień wykorzystania mocy obliczony w oparciu o iloraz energii elektrycznej wytworzonej i wprowadzonej do sieci w tym miesiącu i mocy zainstalowanej elektrycznej tej morskiej farmy wiatrowej wynikającej z koncesji udzielonej wytwórcy, nie stanowi podstawy do wyliczenia ujemnego salda zgodnie z ust. 1 pkt 3.
 - 15. Operator rozliczeń energii odnawialnej udostępnia nieodpłatnie wytwórcom oraz podmiotom, o których mowa w art. 41 ust. 1, platformę elektroniczną do wymiany informacji rozliczeniowych i zamieszcza na niej aktualne dane o rozliczeniu ujemnego salda.
-- 16. W przypadku gdy z oświadczenia, o którym mowa w ust. 10a lub 10f, wynika, iż część lub całość ceny, o której mowa w art. 18 ust. 1, albo ceny zmienionej na podstawie art. 20 ust. 5, albo wynikającej z oferty, o której mowa w art. 31 ust. 1, albo ceny skorygowanej, o której mowa w art. 11 ust. 3, a także ceny skorygowanej, o której mowa w art. 10 ust. 4 i 6, jest wyrażona w euro, przeliczenie wartości wyrażonej w euro na złote, na potrzeby ustalenia wartości energii elektrycznej, o której mowa w ust. 1 pkt 1 lit. a, z uwzględnieniem ust. 1 pkt 1 lit. b, następuje według następującego wzoru: () (CCB) / (Krozp) COST_m=1−U×CCB+U××Km−1, gdzie poszczególne symbole oznaczają: COST_m – przeliczoną cenę, wynikającą z decyzji, o której mowa w art. 18 ust. 1, albo z decyzji zmieniającej tę decyzję na podstawie art. 20 ust. 5, albo wynikającą z oferty, o której mowa w art. 31 ust. 1, albo cenę skorygowaną, o której mowa w art. 11 ust. 3 albo cenę skorygowaną, o której mowa w art. 10 ust. 4 i 6, będącą podstawą do złożenia w miesiącu m wniosku o pokrycia ujemnego salda, za miesiąc m-1, wyrażoną w zł/MWh, CCB – cenę, wynikającą z decyzji, o której mowa w art. 18 ust. 1, albo z decyzji zmieniającej tę decyzję na podstawie art. 20 ust. 5, albo wynikającą z oferty, o której mowa w art. 31 ust. 1, albo cenę skorygowaną, o której mowa w art. 11 ust. 3 albo cenę skorygowaną, o której mowa w art. 10 ust. 4 i 6, wyrażoną w zł/MWh, U – część ceny, która ma być wyrażona w euro, wskazana zgodnie z ust. 10b lub ust. 10f, wyrażona w %, Krozp – kurs euro, ogłoszony w obwieszczeniu wydanym na podstawie art. 25a albo art. 31a, Km-1 – średni kurs euro w miesiącu m-1, poprzedzającym złożenie wniosku o pokrycie ujemnego salda, obliczony jako średnia arytmetyczna dobowych kursów euro w miesiącu m-1 ogłaszanych przez Narodowy Bank Polski.
+- 16. W przypadku gdy z oświadczenia, o którym mowa w ust. 10a lub 10f, wynika, iż część lub całość ceny, o której mowa w art. 18 ust. 1, albo ceny zmienionej na podstawie art. 20 ust. 5, albo wynikającej z oferty, o której mowa w art. 31 ust. 1, albo ceny skorygowanej, o której mowa w art. 11 ust. 3, a także ceny skorygowanej, o której mowa w art. 10 ust. 4 i 6, jest wyrażona w euro, przeliczenie wartości wyrażonej w euro na złote, na potrzeby ustalenia wartości energii elektrycznej, o której mowa w ust. 1 pkt 1 lit. a, z uwzględnieniem ust. 1 pkt 1 lit. b, następuje według następującego wzoru: () (𝐶𝐶𝐵) / (𝐾𝑟𝑜𝑧𝑝) 𝐶𝑂𝑆𝑇_𝑚=1−𝑈×𝐶𝐶𝐵+𝑈××𝐾𝑚−1, gdzie poszczególne symbole oznaczają: COST_m – przeliczoną cenę, wynikającą z decyzji, o której mowa w art. 18 ust. 1, albo z decyzji zmieniającej tę decyzję na podstawie art. 20 ust. 5, albo wynikającą z oferty, o której mowa w art. 31 ust. 1, albo cenę skorygowaną, o której mowa w art. 11 ust. 3 albo cenę skorygowaną, o której mowa w art. 10 ust. 4 i 6, będącą podstawą do złożenia w miesiącu m wniosku o pokrycia ujemnego salda, za miesiąc m-1, wyrażoną w zł/MWh, CCB – cenę, wynikającą z decyzji, o której mowa w art. 18 ust. 1, albo z decyzji zmieniającej tę decyzję na podstawie art. 20 ust. 5, albo wynikającą z oferty, o której mowa w art. 31 ust. 1, albo cenę skorygowaną, o której mowa w art. 11 ust. 3 albo cenę skorygowaną, o której mowa w art. 10 ust. 4 i 6, wyrażoną w zł/MWh, U – część ceny, która ma być wyrażona w euro, wskazana zgodnie z ust. 10b lub ust. 10f, wyrażona w %, Krozp – kurs euro, ogłoszony w obwieszczeniu wydanym na podstawie art. 25a albo art. 31a, Km-1 – średni kurs euro w miesiącu m-1, poprzedzającym złożenie wniosku o pokrycie ujemnego salda, obliczony jako średnia arytmetyczna dobowych kursów euro w miesiącu m-1 ogłaszanych przez Narodowy Bank Polski.
 
 **Art. 41.**
 
@@ -774,8 +773,8 @@ niniejszego wniosku.”; klauzula ta zastępuje pouczenie organu o odpowiedzialn
   – wstępne warunki przyłączenia wydane wytwórcy posiadającemu ważne wstępne warunki przyłączenia, ubiegającemu się o przyłączenie morskich farm wiatrowych do sieci, stają się warunkami przyłączenia ważnymi przez 2 lata od tego dnia. Operator systemu przesyłowego lub operator systemu dystrybucyjnego przekazuje temu wytwórcy projekt umowy o przyłączenie w terminie 60 dni od tego dnia.
   - 1) wydania wytwórcy decyzji, o której mowa w art. 18 ust. 1, albo
   - 2) rozstrzygnięcia aukcji w przypadku wytwórcy, którego oferta wygrała aukcję, o której mowa w art. 26 ust. 1
-- 2. Na wniosek wytwórcy ubiegającego się o przyłączenie morskiej farmy wiatrowej do sieci, złożony do właściwego przedsiębiorstwa energetycznego zajmującego się przesyłaniem lub dystrybucją energii elektrycznej nie później niż na 2 miesiące przed upływem okresu ważności wstępnych warunków przyłączenia, okres ważności wstępnych warunków przyłączenia ulega przedłużeniu o 2 lata.
-- 3. Przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją energii elektrycznej potwierdza pisemnie złożenie wniosku, o którym mowa w ust. 2, wskazując w tym potwierdzeniu w szczególności termin ważności wstępnych warunków przyłączenia.
+- 2. Na wniosek wytwórcy ubiegającego się o przyłączenie morskiej farmy wiatrowej do sieci, złożony do właściwego operatora systemu przesyłowego lub operatora systemu dystrybucyjnego niepóźniej niż na 2 miesiące przed upływem okresu ważności wstępnych warunków przyłączenia, okres ważności wstępnych warunków przyłączenia ulega przedłużeniu o 2 lata.
+- 3. Operator systemu przesyłowego lub operator systemu dystrybucyjnego potwierdza pisemnie złożenie wniosku, o którym mowa w ust. 2, wskazując w tym potwierdzeniu w szczególności termin ważności wstępnych warunków przyłączenia.
 
 **Art. 52.** (uchylony)
 
@@ -796,8 +795,8 @@ niniejszego wniosku.”; klauzula ta zastępuje pouczenie organu o odpowiedzialn
 
 **Art. 55.**
 
-- 1. Termin dostarczenia po raz pierwszy energii elektrycznej wytworzonej w morskiej farmie wiatrowej przez wytwórcę, który uzyskał decyzję, o której mowa w art. 18 ust. 1, określony w umowie o przyłączenie do sieci zawartej z tym wytwórcą jako podmiotem przyłączanym, upływa nie wcześniej niż termin wskazany w art. 15 ust. 2 pkt 4, z uwzględnieniem art. 24.
-- 2. Nie później niż w terminie 90 dni od otrzymania przez właściwego operatora systemu elektroenergetycznego informacji, o której mowa w art. 18 ust. 8, strony umowy o przyłączenie dostosowują jej postanowienia do wymogów określonych w ust. 1, w szczególności określają nowy termin dostarczenia po raz pierwszy do sieci energii elektrycznej wytworzonej w morskiej farmie wiatrowej, a także określają nowy harmonogram przyłączenia.
+- 1. Termin dostarczenia po raz pierwszy energii elektrycznej wytworzonej w morskiej farmie wiatrowej przez wytwórcę, który uzyskał decyzję, o której mowa w art. 18 ust. 1, określony w umowie o przyłączenie do sieci zawartej z tym wytwórcą jako podmiotem przyłączanym, upływa niewcześniej niż termin wskazany w art. 15 ust. 2 pkt 4, z uwzględnieniem art. 24.
+- 2. Niepóźniej niż w terminie 90 dni od otrzymania przez właściwego operatora systemu elektroenergetycznego informacji, o której mowa w art. 18 ust. 8, strony umowy o przyłączenie dostosowują jej postanowienia do wymogów określonych w ust. 1, w szczególności określają nowy termin dostarczenia po raz pierwszy do sieci energii elektrycznej wytworzonej w morskiej farmie wiatrowej, a także określają nowy harmonogram przyłączenia.
 
 **Art. 56.**
 
@@ -815,8 +814,8 @@ niniejszego wniosku.”; klauzula ta zastępuje pouczenie organu o odpowiedzialn
 
 **Art. 57.**
 
-- 1. Termin dostarczenia po raz pierwszy energii elektrycznej wytworzonej w morskiej farmie wiatrowej przez wytwórcę, którego oferta wygrała aukcję, o której mowa w art. 26 ust. 1, określony w umowie o przyłączenie do sieci zawartej z tym wytwórcą jako podmiotem przyłączanym, upływa nie wcześniej niż termin wskazany w art. 31 ust. 4 pkt 5, z uwzględnieniem art. 35.
-- 2. Nie później niż w terminie 90 dni od dnia podania do publicznej wiadomości informacji o wynikach aukcji, o której mowa w ust. 1, zgodnie z art. 34 ust. 2, strony umowy o przyłączenie dostosowują jej postanowienia do wymogów określonych w ust. 1, w szczególności określają nowy termin dostarczenia po raz pierwszy do sieci energii elektrycznej wytworzonej w morskiej farmie wiatrowej, a także określają nowy harmonogram przyłączenia.
+- 1. Termin dostarczenia po raz pierwszy energii elektrycznej wytworzonej w morskiej farmie wiatrowej przez wytwórcę, którego oferta wygrała aukcję, o której mowa w art. 26 ust. 1, określony w umowie o przyłączenie do sieci zawartej z tym wytwórcą jako podmiotem przyłączanym, upływa niewcześniej niż termin wskazany w art. 31 ust. 4 pkt 5, z uwzględnieniem art. 35.
+- 2. Niepóźniej niż w terminie 90 dni od dnia podania do publicznej wiadomości informacji o wynikach aukcji, o której mowa w ust. 1, zgodnie z art. 34 ust. 2, strony umowy o przyłączenie dostosowują jej postanowienia do wymogów określonych w ust. 1, w szczególności określają nowy termin dostarczenia po raz pierwszy do sieci energii elektrycznej wytworzonej w morskiej farmie wiatrowej, a także określają nowy harmonogram przyłączenia.
 - 3. W przypadku, o którym mowa w art. 35, strony umowy o przyłączenie dostosowują postanowienia tej umowy do wymogów określonych w ust. 1, w szczególności określają nowy termin dostarczenia po raz pierwszy do sieci energii elektrycznej wytworzonej w morskiej farmie wiatrowej, a także określają nowy harmonogram przyłączenia do sieci, w terminie 90 dni od dnia złożenia przez wytwórcę do właściwego operatora systemu elektroenergetycznego wniosku w tej sprawie wraz z oryginałem lub poświadczoną kopią ostatecznej decyzji, o której mowa w art. 35.
 
 **Art. 58.**
@@ -827,11 +826,11 @@ niniejszego wniosku.”; klauzula ta zastępuje pouczenie organu o odpowiedzialn
 - 4. W przypadku gdy właściciel zespołu urządzeń i operator systemu przesyłowego nie osiągną, w terminie 6 miesięcy od dnia złożenia przez operatora systemu przesyłowego oświadczenia, porozumienia co do treści umowy, właściciel zespołu urządzeń lub operator systemu przesyłowego może, w terminie 3 miesięcy po upływie tego terminu, wystąpić z wnioskiem do Prezesa URE o ustalenie treści tej umowy.
 - 5. We wniosku wnioskodawca wskazuje postanowienia projektu umowy, które zostały uzgodnione w trakcie negocjacji, oraz przekazuje informacje i dokumenty, którymi dysponuje, w tym raporty i ekspertyzy techniczne oraz finansowe, pomocne dla ustalenia przez Prezesa URE treści tej umowy.
 - 6. Prezes URE informuje drugą stronę negocjacji o wpłynięciu wniosku oraz przekazuje jej postanowienia projektu umowy, informacje i dokumenty, o których mowa w ust. 5.
-- 7. Prezes URE ma prawo żądania przedstawienia przez właściciela zespołu urządzeń oraz przez operatora systemu przesyłowego wszelkich dodatkowych informacji i dokumentów niezbędnych do ustalenia treści umowy, wyznaczając termin na ich przedłożenie nie dłuższy niż 30 dni.
+- 7. Prezes URE ma prawo żądania przedstawienia przez właściciela zespołu urządzeń oraz przez operatora systemu przesyłowego wszelkich dodatkowych informacji i dokumentów niezbędnych do ustalenia treści umowy, wyznaczając termin na ich przedłożenie niedłuższy niż 30 dni.
 - 8. Prezes URE ustala treść umowy w drodze decyzji. Stronami postępowania w sprawie wydania tej decyzji są wyłącznie właściciel zespołu urządzeń oraz operator systemu przesyłowego.
-- 9. Decyzja wiąże strony z dniem jej wydania i podlega natychmiastowemu wykonaniu. Wniesienie odwołania nie wstrzymuje wykonania decyzji – przepis art. 479⁵² ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568 i 1841) nie stosuje się.
+- 9. Decyzja wiąże strony z dniem jej wydania i podlega natychmiastowemu wykonaniu. Wniesienie odwołania nie wstrzymuje wykonania decyzji – przepis art. 479⁵² ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473, 830, 1003, 1046 i 1296) nie stosuje się.
 - 10. Prezes URE, ustalając treść umowy, może uznać za uzgodnione postanowienia projektu tej umowy wskazane we wniosku przez wnioskodawcę oraz potwierdzone przez drugą stronę negocjacji w terminie 14 dni od dnia otrzymania przez nią postanowień projektu umowy, informacji i dokumentów, o których mowa w ust. 5.
-- 11. Prezes URE wydaje decyzję po zasięgnięciu opinii niezależnego eksperta. Niezależnym ekspertem może być biegły rewident w rozumieniu ustawy z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym, który udokumentuje przeprowadzenie badania sprawozdania finansowego w okresie 5 ostatnich lat dla co najmniej 2 podmiotów będących wytwórcami energii elektrycznej z odnawialnych źródeł energii, każdy z podmiotów o wartości sumy bilansowej nie mniejszej niż 300 000 000 zł, w tym wartości aktywów trwałych dotyczących odnawialnych źródeł energii nie mniejszej niż 150 000 000 zł. Koszty sporządzenia opinii obciążają właściciela zespołu urządzeń i operatora systemu przesyłowego po połowie.
+- 11. Prezes URE wydaje decyzję po zasięgnięciu opinii niezależnego eksperta. Niezależnym ekspertem może być biegły rewident w rozumieniu ustawy z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym, który udokumentuje przeprowadzenie badania sprawozdania finansowego w okresie 5 ostatnich lat dla co najmniej 2 podmiotów będących wytwórcami energii elektrycznej z odnawialnych źródeł energii, każdy z podmiotów o wartości sumy bilansowej niemniejszej niż 300 000 000 zł, w tym wartości aktywów trwałych dotyczących odnawialnych źródeł energii niemniejszej niż 150 000 000 zł. Koszty sporządzenia opinii obciążają właściciela zespołu urządzeń i operatora systemu przesyłowego po połowie.
 - 12. W przypadku gdy:
   - 1) operator systemu przesyłowego nie złożył oświadczenia, o którym mowa w ust. 2, albo
   - 2) mimo złożenia przez operatora systemu przesyłowego tego oświadczenia nie dojdzie do:
@@ -856,7 +855,7 @@ niniejszego wniosku.”; klauzula ta zastępuje pouczenie organu o odpowiedzialn
   - 2) warunki przyłączenia dla tego zespołu urządzeń służących do wyprowadzenia mocy zostały wydane po dniu uzgodnienia planu, o którym mowa w pkt 1;
   - 3) zakup tego zespołu urządzeń służących do wyprowadzenia mocy jest niezbędny do zrealizowania przez niego inwestycji o charakterze strategicznym oraz uzasadniony ze względu na równoważenie interesów przedsiębiorstw energetycznych i odbiorców energii;
   - 4) warunki przyłączenia dla tego zespołu urządzeń służących do wyprowadzenia mocy nie dotyczą morskich farm wiatrowych, dla których wytwórcy przyznano prawo do pokrycia ujemnego salda na zasadach określonych w rozdziale 3.
-- 2. Operator systemu przesyłowego może złożyć właścicielowi zespołu urządzeń oświadczenie o zamiarze skorzystania z opcji zakupu nie później niż do dnia zawarcia umowy o przyłączenie do sieci przesyłowej. Oświadczenie stanowi załącznik do umowy o przyłączenie do sieci przesyłowej.
+- 2. Operator systemu przesyłowego może złożyć właścicielowi zespołu urządzeń oświadczenie o zamiarze skorzystania z opcji zakupu niepóźniej niż do dnia zawarcia umowy o przyłączenie do sieci przesyłowej. Oświadczenie stanowi załącznik do umowy o przyłączenie do sieci przesyłowej.
 - 3. Właściciel zespołu urządzeń oraz operator systemu przesyłowego podejmują negocjacje dotyczące zawarcia umowy sprzedaży zespołu urządzeń służących do wyprowadzenia mocy.
 - 4. Umowa, o której mowa w ust. 3, określa w szczególności:
   - 1) warunki sprzedaży zespołu urządzeń służących do wyprowadzenia mocy, w tym rozliczenia związanych z tym zespołem nakładów inwestycyjnych, uzasadnionych kosztów eksploatacji oraz nakładów inwestycyjnych i kosztów wynikających z uwzględnienia wymagań operatora w zakresie warunków technicznych realizacji inwestycji;
@@ -927,7 +926,7 @@ wytwarzania energii elektrycznej w morskich farmach wiatrowych.”;
 
 **Art. 71.** Prezes URE przekazuje operatorowi rozliczeń energii odnawialnej informację o decyzji, o której mowa w art. 70, w terminie 3 dni od dnia jej wydania.
 
-**Art. 72.** W sprawach dotyczących kontroli wykonywania działalności gospodarczej w zakresie wytwarzania energii elektrycznej w morskich farmach wiatrowych, w zakresie nieuregulowanym w niniejszym rozdziale, stosuje się przepisy rozdziału 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, 1222 i 1871 oraz z 2025 r. poz. 222).
+**Art. 72.** W sprawach dotyczących kontroli wykonywania działalności gospodarczej w zakresie wytwarzania energii elektrycznej w morskich farmach wiatrowych, w zakresie nieuregulowanym w niniejszym rozdziale, stosuje się przepisy rozdziału 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507).
 
 **Art. 73.**
 
@@ -955,8 +954,8 @@ wytwarzania energii elektrycznej w morskich farmach wiatrowych.”;
 - 1. Decyzje administracyjne wydane w celu realizacji inwestycji polegającej na budowie oraz utrzymywaniu morskich farm wiatrowych oraz zespołu urządzeń służących do wyprowadzenia mocy:
   – podlegają natychmiastowemu wykonaniu.
   - 1) o środowiskowych uwarunkowaniach,
-  - 2) zgoda wodnoprawna, wydawana na podstawie przepisów ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2024 r. poz. 1087, 1089 i 1473 oraz z 2025 r. poz. 216),
-  - 3) pozwolenie na budowę, wydawane na podstawie przepisów ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2024 r. poz. 725, 834, 1222, 1847 i 1881),
+  - 2) zgoda wodnoprawna, wydawana na podstawie przepisów ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2026 r. poz. 1335 i 1358),
+  - 3) pozwolenie na budowę, wydawane na podstawie przepisów ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605, 646, 1161 i 1347),
   - 4) pozwolenie na użytkowanie, wydawane na podstawie ustawy z dnia 7 lipca 1994 r. – Prawo budowlane
 - 2. Decyzje, o których mowa w ust. 1 pkt 1–3, wydaje się w terminie 90 dni od dnia złożenia wniosku o wydanie takiej decyzji. Decyzję, o której mowa w ust. 1 pkt 4, wydaje się w terminie 30 dni od dnia złożenia wniosku o wydanie takiej decyzji.
 - 3. Odwołanie od decyzji administracyjnych, o których mowa w ust. 1, wnosi się w terminie 14 dni od dnia doręczenia decyzji stronie albo w terminie 30 dni od dnia obwieszczenia lub doręczenia zawiadomienia o wydaniu decyzji.
@@ -976,7 +975,7 @@ wytwarzania energii elektrycznej w morskich farmach wiatrowych.”;
 
 **Art. 78.**
 
-- 1. Do skarg na decyzje administracyjne, o których mowa w art. 76, stosuje się przepisy ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2024 r. poz. 935 i 1685), z wyłączeniem art. 61 § 3 tej ustawy, z tym że:
+- 1. Do skarg na decyzje administracyjne, o których mowa w art. 76, stosuje się przepisy ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2026 r. poz. 143 i 846), z wyłączeniem art. 61 § 3 tej ustawy, z tym że:
   - 1) przekazanie akt i odpowiedzi na skargę następuje w terminie 15 dni od dnia otrzymania skargi;
   - 2) skargę rozpatruje się w terminie 30 dni od dnia otrzymania akt wraz z odpowiedzią na skargę.
 - 1a. Do skarg na decyzję, o której mowa w art. 76 ust. 1 pkt 3, wniesionych na podstawie art. 86g ust. 5 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko, stosuje się przepis art. 86g ust. 8 tej ustawy.
@@ -997,8 +996,8 @@ wytwarzania energii elektrycznej w morskich farmach wiatrowych.”;
   - 2) zmiana nie spowoduje konieczności zmiany pozwolenia na wznoszenie lub wykorzystywanie sztucznych wysp, konstrukcji i urządzeń w polskich obszarach morskich lub decyzji o środowiskowych uwarunkowaniach.
 - 2. Zmiana, o której mowa w ust. 1, wymaga zgody dyrektora urzędu morskiego właściwego dla lokalizacji morskiej farmy wiatrowej, wydanej w formie postanowienia, w terminie 14 dni od wpłynięcia wniosku o zmianę usytuowania morskich turbin wiatrowych lub innych elementów morskiej farmy wiatrowej. Przepisy art. 122a § 2 Kodeksu postępowania administracyjnego stosuje się odpowiednio.
 - 3. Dyrektor urzędu morskiego może odmówić zgody, o której mowa w ust. 2, jeżeli zmiana, o której mowa w ust. 1, wpłynie niekorzystnie na bezpieczeństwo żeglugi oraz środowisko.
-- 4. Zmiana, o której mowa w ust. 1, wymaga aktualizacji ekspertyz i planów, o których mowa w art. 113b ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim (Dz. U. z 2024 r. poz. 1068 i 1933), nie później niż na 90 dni przed planowaną datą pierwszego wytworzenia energii elektrycznej w morskiej farmie wiatrowej lub jej części.
-- 5. Zmiana usytuowania morskich turbin wiatrowych lub innych elementów morskiej farmy wiatrowej oraz urządzeń wchodzących w skład zespołu urządzeń służących do wyprowadzenia mocy w ramach lokalizacji określonej w pozwoleniu, o którym mowa w art. 23 ust. 1 ustawy o obszarach morskich, powodująca przesunięcie środka okręgu opisanego na obrysie fundamentu morskiej turbiny wiatrowej lub innego elementu morskiej farmy wiatrowej oraz urządzeń wchodzących w skład zespołu urządzeń służących do wyprowadzenia mocy o nie więcej niż 50 m, nie stanowi istotnego odstąpienia od zatwierdzonego projektu zagospodarowania działki lub terenu oraz projektu architektoniczno-budowlanego lub innych warunków pozwolenia na budowę w rozumieniu art. 36a ust. 5 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, jeżeli nie spowoduje konieczności zmiany pozwolenia na wznoszenie lub wykorzystywanie sztucznych wysp, konstrukcji i urządzeń w polskich obszarach morskich lub decyzji o środowiskowych uwarunkowaniach.
+- 4. Zmiana, o której mowa w ust. 1, wymaga aktualizacji ekspertyz i planów, o których mowa w art. 113b ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim (Dz. U. z 2026 r. poz. 529), niepóźniej niż na 90 dni przed planowaną datą pierwszego wytworzenia energii elektrycznej w morskiej farmie wiatrowej lub jej części.
+- 5. Zmiana usytuowania morskich turbin wiatrowych lub innych elementów morskiej farmy wiatrowej oraz urządzeń wchodzących w skład zespołu urządzeń służących do wyprowadzenia mocy w ramach lokalizacji określonej w pozwoleniu, o którym mowa w art. 23 ust. 1 ustawy o obszarach morskich, powodująca przesunięcie środka okręgu opisanego na obrysie fundamentu morskiej turbiny wiatrowej lub innego elementu morskiej farmy wiatrowej oraz urządzeń wchodzących w skład zespołu urządzeń służących do wyprowadzenia mocy o niewięcej niż 50 m, nie stanowi istotnego odstąpienia od zatwierdzonego projektu zagospodarowania działki lub terenu oraz projektu architektoniczno-budowlanego lub innych warunków pozwolenia na budowę w rozumieniu art. 36a ust. 5 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, jeżeli nie spowoduje konieczności zmiany pozwolenia na wznoszenie lub wykorzystywanie sztucznych wysp, konstrukcji i urządzeń w polskich obszarach morskich lub decyzji o środowiskowych uwarunkowaniach.
 - 6. Zmiana, o której mowa w ust. 5, podlega pisemnemu zgłoszeniu dyrektorowi urzędu morskiego właściwego dla lokalizacji morskiej farmy wiatrowej, w terminie 7 dni od dnia dokonania takiej zmiany. Przepisu ust. 2–4 nie stosuje się.
 
 ## Rozdział 10 **Budowa, eksploatacja i likwidacja morskich farm wiatrowych**
@@ -1038,7 +1037,7 @@ wytwarzania energii elektrycznej w morskich farmach wiatrowych.”;
 **Art. 84a.**
 
 - 1. Czas pracy osób w znajdujących się w portach morskich, terminalach instalacyjnych lub bazach serwisowych przeznaczonych do celów obsługi budowy, eksploatacji lub likwidacji morskiej farmy wiatrowej lub zespołu urządzeń służących do wyprowadzenia mocy, obsługiwanych przez kolejno wymieniające się załogi lub część załogi, może być przedłużony do 14 godzin na dobę i 84 godzin na tydzień.
-- 2. W przypadku, o którym mowa w ust. 1, po każdym, nie dłuższym niż 2 tygodnie, nieprzerwanym okresie pracy zapewnia się pracownikowi co najmniej równy okres wolny od pracy, przy czym, za zgodą pracownika, okres pracy może być przedłużony do 3 tygodni.
+- 2. W przypadku, o którym mowa w ust. 1, po każdym, niedłuższym niż 2 tygodnie, nieprzerwanym okresie pracy zapewnia się pracownikowi co najmniej równy okres wolny od pracy, przy czym, za zgodą pracownika, okres pracy może być przedłużony do 3 tygodni.
 - 3. Praca w granicach norm czasu pracy, o których mowa w ust. 1, nie jest pracą w godzinach nadliczbowych, jeżeli liczba godzin pracy w przyjętym okresie rozliczeniowym nie przekroczy przeciętnie 44 godzin.
 - 4. W przypadku wykonywania pracy zgodnie z ust. 1, przepisów art. 133 Kodeksu pracy nie stosuje się.
 
@@ -1052,7 +1051,7 @@ wytwarzania energii elektrycznej w morskich farmach wiatrowych.”;
   - 2) w terminie operatorowi rozliczeń energii odnawialnej informacji, o której mowa w art. 10 ust. 7 lub w art. 73 ust. 2, lub przekazuje nieprawdziwą informację,
   - 3) Prezesowi URE sprawozdania, o którym mowa w art. 43 ust. 1 pkt 2 lub 3, lub informacje zawarte w tym sprawozdaniu są nieprawdziwe
 - 2. Kto utrudnia przeprowadzenie kontroli, o której mowa w art. 66, podlega karze pieniężnej w wysokości do 5000 zł.
-- 3. W przypadku nałożenia na przedsiębiorstwo energetyczne kary pieniężnej, określonej w ust. 1 i 2, Prezes URE może nałożyć karę pieniężną na kierownika przedsiębiorstwa energetycznego, z tym że kara ta może być wymierzona w kwocie nie większej niż 300 % jego miesięcznego wynagrodzenia.
+- 3. W przypadku nałożenia na przedsiębiorstwo energetyczne kary pieniężnej, określonej w ust. 1 i 2, Prezes URE może nałożyć karę pieniężną na kierownika przedsiębiorstwa energetycznego, z tym że kara ta może być wymierzona w kwocie niewiększej niż 300 % jego miesięcznego wynagrodzenia.
 - 4. Kto nie przekazuje w terminie Prezesowi URE informacji, o której mowa w art. 58 ust. 13, lub przekazuje nieprawdziwą lub niepełną informację, podlega karze pieniężnej w wysokości 500 000 zł.
 
 **Art. 86.** Kary pieniężne, o których mowa w art. 85, wymierza Prezes URE w drodze decyzji.
@@ -1073,7 +1072,7 @@ wytwarzania energii elektrycznej w morskich farmach wiatrowych.”;
   - 3) budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa – w zakresie kary za nieterminowe rozpatrzenie odwołania od decyzji, o których mowa w art. 76 ust. 1 pkt 3 i 4.
 - 3. Karę pieniężną uiszcza się w terminie 14 dni od dnia doręczenia postanowienia, o którym mowa w ust. 1. Wpływy z tytułu kar pieniężnych stanowią dochód budżetu państwa.
 
-**Art. 90.** Kary pieniężne, o których mowa w art. 85, art. 88 i art. 89, podlegają egzekucji w trybie przepisów ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132).
+**Art. 90.** Kary pieniężne, o których mowa w art. 85, art. 88 i art. 89, podlegają egzekucji w trybie przepisów ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 1311).
 
 **Art. 91.** Prezes URE, w terminie do dnia 31 marca każdego roku, przekazuje ministrowi właściwemu do spraw klimatu sprawozdanie zawierające informacje o liczbie i wysokościach wymierzonych kar pieniężnych w roku poprzednim.
 
@@ -1113,7 +1112,7 @@ wytwarzania energii elektrycznej w morskich farmach wiatrowych.”;
 
 **Art. 109.** Operator systemu przesyłowego dostosuje instrukcję, o której mowa w art. 9g ust. 1 ustawy zmienianej w art. 94, do wymagań wynikających z art. 9g ust. 6 pkt 7 ustawy zmienianej w art. 94, w terminie 1 roku od dnia wejścia w życie niniejszej ustawy.
 
-**Art. 110.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 34 ust. 6 ustawy zmienianej w art. 94, w brzmieniu dotychczasowym, zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 34 ust. 6 ustawy zmienianej w art. 94, w brzmieniu nadanym niniejszą ustawą, jednak nie dłużej niż 36 miesięcy i mogą być zmieniane na podstawie przepisów upoważniających w brzmieniu nadanym niniejszą ustawą.
+**Art. 110.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 34 ust. 6 ustawy zmienianej w art. 94, w brzmieniu dotychczasowym, zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 34 ust. 6 ustawy zmienianej w art. 94, w brzmieniu nadanym niniejszą ustawą, jednak niedłużej niż 36 miesięcy i mogą być zmieniane na podstawie przepisów upoważniających w brzmieniu nadanym niniejszą ustawą.
 
 **Art. 110a.** W odniesieniu do umów o przyłączenie zawartych w odniesieniu do morskich farm wiatrowych, zlokalizowanych w granicach obszarów określonych w załączniku nr 1 do ustawy, przepisów art. 7 ust. 2a ustawy zmienianej w art. 94 nie stosuje się.
 
@@ -1226,31 +1225,31 @@ wytwarzania energii elektrycznej w morskich farmach wiatrowych.”;
 **Art. 119.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem art. 29 ust. 7 i 8, który wchodzi w życie z dniem 1 stycznia 2024 r.
 
 ## Załącznik nr 1 OBSZARY, W GRANICACH KTÓRYCH MOGĄ ZOSTAĆ ZLOKALIZOWANE MORSKIE FARMY WIATROWE,
-W ODNIESIENIU DO KTÓRYCH WYTWÓRCA ENERGII ELEKTRYCZNEJ W MORSKIEJ FARMIE WIATROWEJ MOŻE
-UBIEGAĆ SIĘ O PRZYZNANIE PRAWA DO POKRYCIA UJEMNEGO SALDA NA ZASADACH OKREŚLONYCH
-W ROZDZIALE 3 LUB W ROZDZIALE 4 USTAWY
+W ODNIESIENIU DO KTÓRYCH WYTWÓRCA ENERGII ELEKTRYCZNEJ W MORSKIEJ FARMIE WIATROWEJ
+MOŻE UBIEGAĆ SIĘ O PRZYZNANIE PRAWA DO POKRYCIA UJEMNEGO SALDA NA ZASADACH
+OKREŚLONYCH W ROZDZIALE 3 LUB W ROZDZIALE 4 USTAWY
 Obszar 1	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
 Nr punktu	λ – długość geodezyjna	φ – szerokość geodezyjna
-1	16° 58' 30,687" E	55° 00' 50,524" N
-2	16° 51' 35,533" E	55° 02' 06,260" N
-3	16° 50' 52,962" E	55° 02' 07,171" N
-4	16° 46' 23,733" E	55° 06' 08,711" N
-5	16° 46' 19,179" E	55° 06' 11,836" N
-6	16° 44' 36,995" E	55° 07' 06,218" N
-7	16° 47' 08,284" E	55° 07' 25,002" N
-8	16° 50' 28,666" E	55° 07' 54,264" N
-9	16° 53' 34,432" E	55° 08' 05,318" N
-10	16° 55' 19,642" E	55° 08' 17,668" N
-11	16° 56' 59,967" E	55° 08' 12,077" N
+1	16°58'30,687” E	55°00’50,524” N
+2	16°51'35,533” E	55°02’06,260” N
+3	16°50'52,962” E	55°02’07,171” N
+4	16°46'23,733” E	55°06’08,711” N
+5	16°46'19,179” E	55°06’11,836” N
+6	16°44'36,995” E	55°07’06,218” N
+7	16°47'08,284” E	55°07’25,002” N
+8	16°50'28,666” E	55°07’54,264” N
+9	16°53'34,432” E	55°08’05,318” N
+10	16°55'19,642” E	55°08’17,668” N
+11	16°56'59,967” E	55°08’12,077” N
 Obszar 2	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
 Nr punktu	λ – długość geodezyjna	φ – szerokość geodezyjna
-1	17° 16 '57,430" E	54° 56' 42,424" N
-2	17° 14' 00,653" E	55° 02' 35,801" N
-3	17° 14' 45,028" E	55° 02' 52,125" N
-4	17° 31' 37,853" E	54° 59' 55,268" N
-5	17° 24' 47,597" E	54° 57' 24,641" N
-6	17° 22' 42,654" E	54° 57' 09,443" N
-7	17° 21' 25,617" E	54° 57' 05,517" N
+1	17°16’57,430” E	54°56’42,424” N
+2	17°14’00,653” E	55°02’35,801” N
+3	17°14’45,028” E	55°02’52,125” N
+4	17°31’37,853” E	54°59’55,268” N
+5	17°24’47,597” E	54°57’24,641” N
+6	17°22’42,654” E	54°57’09,443” N
+7	17°21’25,617” E	54°57’05,517” N
 Obszar 3	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
 Nr punktu	λ – długość geodezyjna	φ – szerokość geodezyjna
 1	18° 01' 53.28243" E	55° 06' 20.78482" N
@@ -1283,78 +1282,78 @@ Nr punktu	λ – długość geodezyjna	φ – szerokość geodezyjna
 15	17° 46' 40.57701" E	55° 04' 56.20291" N
 Obszar 5	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
 Nr punktu	λ – długość geodezyjna	φ – szerokość geodezyjna
-1	16° 57' 13,64418" E	55° 07' 07,47826" N
-2	17° 01' 51,99330" E	55° 07' 07,21153" N
-3	17° 05' 29,71435" E	55° 06' 50,90710" N
-4	17° 09' 39,66584" E	55° 06' 33,83500" N
-5	17° 13' 43,32554" E	55° 06' 17,19263" N
-6	17° 16' 37,66357" E	55° 06' 49,12780" N
-7	17° 16' 51,41705" E	55° 04' 20,60684" N
-8	17° 16' 56,28536" E	55° 03' 30,32446" N
-9	17° 15' 47,75890" E	55° 03' 12,98934" N
-10	17° 14' 44,91582" E	55° 02' 52,46768" N
-11	17° 14' 00,54913" E	55° 02' 36,14575" N
-12	17° 12' 32,69617" E	55° 02' 14,64641" N
-13	17° 11' 02,72735" E	55° 02' 19,22284" N
-14	17° 07' 21,42113" E	55° 03' 30,24677" N
-15	17° 06' 48,21278" E	55° 04' 01,93771" N
-16	17° 05' 45,32608" E	55° 01' 27,21677" N
-17	17° 04' 55,27376" E	54° 59' 23,83386" N
-18	16° 58' 34,60303" E	55° 00' 33,20165" N
+1	16°57'13,64418"E	55°07'07,47826"N
+2	17°01'51,99330"E	55°07'07,21153"N
+3	17°05'29,71435"E	55°06'50,90710"N
+4	17°09'39,66584"E	55°06'33,83500"N
+5	17°13'43,32554"E	55°06'17,19263"N
+6	17°16'37,66357"E	55°06'49,12780"N
+7	17°16'51,41705"E	55°04'20,60684"N
+8	17°16'56,28536"E	55°03'30,32446"N
+9	17°15'47,75890"E	55°03'12,98934"N
+10	17°14'44,91582"E	55°02'52,46768"N
+11	17°14'00,54913"E	55°02'36,14575"N
+12	17°12'32,69617"E	55°02'14,64641"N
+13	17°11'02,72735"E	55°02'19,22284"N
+14	17°07'21,42113"E	55°03'30,24677"N
+15	17°06'48,21278"E	55°04'01,93771"N
+16	17°05'45,32608"E	55°01'27,21677"N
+17	17°04'55,27376"E	54°59'23,83386"N
+18	16°58'34,60303"E	55°00'33,20165"N
 Obszar 6	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
 Nr punktu	λ – długość geodezyjna	φ – szerokość geodezyjna
-1	17° 14' 46,51210" E	55° 02' 52,23156" N
-2	17° 15' 47,94732" E	55° 03' 12,29432" N
-3	17° 16' 56,71524" E	55° 03' 29,69053" N
-4	17° 19' 13,98284" E	55° 03' 27,31014" N
-5	17° 23' 02,59728" E	55° 03' 34,15115" N
-6	17° 22' 48,88142" E	55° 06' 06,61090" N
-7	17° 27' 18,80212" E	55° 06' 14,55739" N
-8	17° 33' 43,89196" E	55° 06' 25,73802" N
-9	17° 32' 54,37709" E	55° 03' 51,85915" N
-10	17° 32' 30,88604" E	55° 02' 37,42861" N
-11	17° 32' 09,12239" E	55° 02' 13,46662" N
-12	17° 32' 39,44177" E	54° 59' 44,78158" N
-Obszar 7	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
+1	17°14'46,51210"E	55°02'52,23156"N
+2	17°15'47,94732"E	55°03'12,29432"N
+3	17°16'56,71524"E	55°03'29,69053"N
+4	17°19'13,98284"E	55°03'27,31014"N
+5	17°23'02,59728"E	55°03'34,15115"N
+6	17°22'48,88142"E	55°06'06,61090"N
+7	17°27'18,80212"E	55°06'14,55739"N
+8	17°33'43,89196"E	55°06'25,73802"N
+9	17°32'54,37709"E	55°03'51,85915"N
+10	17°32'30,88604"E	55°02'37,42861"N
+11	17°32'09,12239"E	55°02'13,46662"N
+12	17°32'39,44177"E	54°59'44,78158"N
+Obszar 7	Układ współrzędnych geocentrycznych geodezyjnych GRS80h
 Nr punktu	λ – długość geodezyjna	φ – szerokość geodezyjna
-1	17° 43' 05,64308'' E	55° 00' 17,95302'' N
-2	17° 41' 26,24788'' E	55° 00' 03,73399'' N
-3	17° 40' 16,78915'' E	54° 59' 53,69608'' N
-4	17° 38' 39,07356'' E	54° 59' 36,94600'' N
-5	17° 38' 00,36776'' E	54° 59' 29,96063'' N
-6	17° 37' 18,38651'' E	54° 59'21,91016'' N
-7	17° 36' 23,13529'' E	54° 59' 10,25938'' N
-8	17° 35' 24,07405'' E	54° 58' 55,99045'' N
-9	17° 34' 29,27723'' E	54° 58' 46,23085'' N
-10	17° 33' 51,03349'' E	54° 58' 39,48611'' N
-11	17° 33' 41,65236'' E	54° 59' 21,50243'' N
-12	17° 33' 06,28830'' E	55° 02' 05,61664'' N
-13	17° 35' 18,15475'' E	55° 04' 29,27798'' N
-14	17° 37' 17,88388'' E	55° 06' 39,03617'' N
-15	17° 46' 16,29790'' E	55° 06' 39,08668'' N
-16	17° 46' 34,60685'' E	55° 05' 18,81344'' N
-17	17° 46' 39,82336'' E	55° 04' 56,23860'' N
-18	17° 45' 02,38090'' E	55° 05' 00,85124'' N
-19	17° 43' 05,63912'' E	55° 05' 06,37854'' N
-20	17° 43' 05,63999'' E	55° 03' 24,39446'' N
-21	17° 43' 05,99999'' E	55° 01' 42,75044'' N
-22	17° 43' 05,63999'' E	55° 00' 36,00018'' N
+1	17°43'05,64308'' E	55°00'17,95302'' N
+2	17°41'26,24788'' E	55°00'03,73399'' N
+3	17°40'16,78915'' E	54°59'53,69608'' N
+4	17°38'39,07356'' E	54°59'36,94600'' N
+5	17°38'00,36776'' E	54°59'29,96063'' N
+6	17°37'18,38651'' E	54°59'21,91016'' N
+7	17°36'23,13529'' E	54°59'10,25938'' N
+8	17°35'24,07405'' E	54°58'55,99045'' N
+9	17°34'29,27723'' E	54°58'46,23085'' N
+10	17°33'51,03349'' E	54°58'39,48611'' N
+11	17°33'41,65236'' E	54°59'21,50243'' N
+12	17°33'06,28830'' E	55°02'05,61664'' N
+13	17°35'18,15475'' E	55°04'29,27798'' N
+14	17°37'17,88388'' E	55°06'39,03617'' N
+15	17°46'16,29790'' E	55°06'39,08668'' N
+16	17°46'34,60685'' E	55°05'18,81344'' N
+17	17°46'39,82336'' E	55°04'56,23860'' N
+18	17°45'02,38090'' E	55°05'00,85124'' N
+19	17°43'05,63912'' E	55°05'06,37854'' N
+20	17°43'05,63999'' E	55°03'24,39446'' N
+21	17°43'05,99999'' E	55°01'42,75044'' N
+22	17°43'05,63999'' E	55°00'36,00018'' N
 Obszar 8	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
 Nr punktu	λ – długość geodezyjna	φ – szerokość geodezyjna
-1	16° 33′ 14.24709' 'E	55° 03′ 26.09758'' N
-2	16° 35′ 07.13682'' E	55° 03′ 39.24289'' N
-3	16° 36′ 36.79060'' E	55° 03′ 36.78996'' N
-4	16° 39′ 30.43502'' E	55° 04′ 14.03098'' N
-5	16° 40′ 01.71074'' E	55° 04′ 31.65499'' N
-6	16° 40′ 43.21914'' E	55° 05′ 33.30045'' N
-7	16° 43′ 44.02670'' E	55° 06′ 50.29039'' N
-8	16° 42′ 17.00000'' E	55° 07′ 52.00000'' N
-9	16° 36′ 20.00000'' E	55° 06′ 30.00000'' N
+1	16°33′14.24709''E	55°03′26.09758''N
+2	16°35′07.13682''E	55°03′39.24289''N
+3	16°36′36.79060''E	55°03′36.78996''N
+4	16°39′30.43502''E	55°04′14.03098''N
+5	16°40′01.71074''E	55°04′31.65499''N
+6	16°40′43.21914''E	55°05′33.30045''N
+7	16°43′44.02670''E	55°06′50.29039''N
+8	16°42′17.00000''E	55°07′52.00000''N
+9	16°36′20.00000''E	55°06′30.00000''N
 
 ## Załącznik nr 2 OBSZARY, W GRANICACH KTÓRYCH MOGĄ ZOSTAĆ ZLOKALIZOWANE MORSKIE FARMY WIATROWE,
-W ODNIESIENIU DO KTÓRYCH WYTWÓRCA ENERGII ELEKTRYCZNEJ W MORSKIEJ FARMIE WIATROWEJ MOŻE
-UBIEGAĆ SIĘ O PRZYZNANIE PRAWA DO POKRYCIA UJEMNEGO SALDA NA ZASADACH OKREŚLONYCH
-W ROZDZIALE 4 USTAWY
+W ODNIESIENIU DO KTÓRYCH WYTWÓRCA ENERGII ELEKTRYCZNEJ W MORSKIEJ FARMIE WIATROWEJ
+MOŻE UBIEGAĆ SIĘ O PRZYZNANIE PRAWA DO POKRYCIA UJEMNEGO SALDA
+NA ZASADACH OKREŚLONYCH W ROZDZIALE 4 USTAWY
 Obszar 14.E.1
 ⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
 φ – szerokość geodezyjna	λ – długość geodezyjna
@@ -1393,9 +1392,9 @@ Obszar 14.E.3
 7	54° 34' 00.037" N	15° 03' 53.395" E
 8	54° 34' 00.037" N	15° 04' 26.000" E
 9	54° 34' 00.031" N	15° 05' 18.000" E
+10	54° 34' 00.019" N	15° 06' 10.000" E
 ⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
 φ – szerokość geodezyjna	λ – długość geodezyjna
-10	54° 34' 00.019" N	15° 06' 10.000" E
 11	54° 34' 00.000" N	15° 07' 02.000" E
 12	54° 34' 03.520" N	15° 07' 51.367" E
 13	54° 34' 07.034" N	15° 08' 40.736" E
@@ -1436,11 +1435,11 @@ Obszar 43.E.1
 φ – szerokość geodezyjna	λ – długość geodezyjna
 1	54° 54' 28.540" N	16° 16' 07.706" E
 2	54° 52' 23.359" N	16° 06' 22.097" E
-⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
-φ – szerokość geodezyjna	λ – długość geodezyjna
 3	54° 52' 34.471" N	16° 06' 22.733" E
 4	54° 55' 54.945" N	16° 06' 22.647" E
 5	54° 59' 42.208" N	16° 13' 51.332" E
+⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
+φ – szerokość geodezyjna	λ – długość geodezyjna
 6	55° 01' 32.776" N	16° 18' 34.201" E
 7	54° 59' 42.148" N	16° 18' 31.152" E
 8	54° 57' 23.515" N	16° 18' 18.588" E
@@ -1480,12 +1479,12 @@ Obszar 44.E.1
 30	55° 02' 52.083" N	16° 37' 54.964" E
 31	55° 04' 14.031" N	16° 39' 30.435" E
 32	55° 03' 36.790" N	16° 36' 36.791" E
-⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
-φ – szerokość geodezyjna	λ – długość geodezyjna
 33	55° 03' 39.243" N	16° 35' 07.137" E
 34	55° 03' 26.098" N	16° 33' 14.247" E
 35	55° 06' 29.997" N	16° 36' 19.997" E
 36	55° 06' 30.008" N	16° 36' 19.987" E
+⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
+φ – szerokość geodezyjna	λ – długość geodezyjna
 37	55° 06' 21.340" N	16° 32' 43.426" E
 38	55° 05' 56.191" N	16° 29' 51.726" E
 39	55° 03' 42.664" N	16° 24' 07.644" E
@@ -1523,14 +1522,14 @@ Obszar 46.E.1
 20	55° 01' 53.205" N	17° 56' 36.245" E
 21	55° 01' 52.940" N	17° 56' 29.760" E
 22	55° 01' 52.640" N	17° 56' 23.280" E
-⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
-φ – szerokość geodezyjna	λ – długość geodezyjna
 23	55° 01' 52.340" N	17° 56' 16.800" E
 24	55° 01' 51.995" N	17° 56' 10.325" E
 25	55° 01' 51.650" N	17° 56' 03.850" E
 26	55° 01' 51.270" N	17° 55' 57.385" E
 27	55° 01' 50.890" N	17° 55' 50.920" E
 28	55° 01' 50.475" N	17° 55' 44.460" E
+⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
+φ – szerokość geodezyjna	λ – długość geodezyjna
 29	55° 01' 50.060" N	17° 55' 38.000" E
 30	55° 01' 49.600" N	17° 55' 31.545" E
 31	55° 01' 49.140" N	17° 55' 25.090" E
@@ -1568,8 +1567,6 @@ Obszar 46.E.1
 63	55° 01' 25.190" N	17° 51' 03.420" E
 64	55° 01' 24.515" N	17° 50' 57.025" E
 65	55° 01' 23.840" N	17° 50' 50.630" E
-⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
-φ – szerokość geodezyjna	λ – długość geodezyjna
 66	55° 01' 23.130" N	17° 50' 44.250" E
 67	55° 01' 22.972" N	17° 50' 42.833" E
 68	55° 01' 22.420" N	17° 50' 37.870" E
@@ -1577,6 +1574,8 @@ Obszar 46.E.1
 70	55° 01' 21.665" N	17° 50' 31.505" E
 71	55° 01' 20.910" N	17° 50' 25.140" E
 72	55° 01' 20.125" N	17° 50' 18.785" E
+⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
+φ – szerokość geodezyjna	λ – długość geodezyjna
 73	55° 01' 19.340" N	17° 50' 12.430" E
 74	55° 01' 18.510" N	17° 50' 06.095" E
 75	55° 01' 17.680" N	17° 49' 59.760" E
@@ -1612,8 +1611,6 @@ Obszar 53.E.1
 14	55° 22' 32.232" N	16° 34' 58.962" E
 15	55° 22' 32.863" N	16° 35' 01.058" E
 16	55° 22' 35.881" N	16° 35' 11.091" E
-⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
-φ – szerokość geodezyjna	λ – długość geodezyjna
 17	55° 22' 38.899" N	16° 35' 21.123" E
 18	55° 22' 41.918" N	16° 35' 31.156" E
 19	55° 22' 44.935" N	16° 35' 41.190" E
@@ -1622,6 +1619,8 @@ Obszar 53.E.1
 22	55° 22' 53.988" N	16° 36' 11.293" E
 23	55° 22' 57.004" N	16° 36' 21.328" E
 24	55° 23' 00.021" N	16° 36' 31.364" E
+⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
+φ – szerokość geodezyjna	λ – długość geodezyjna
 25	55° 23' 03.038" N	16° 36' 41.400" E
 26	55° 23' 06.054" N	16° 36' 51.437" E
 27	55° 23' 09.070" N	16° 37' 01.474" E
@@ -1657,8 +1656,6 @@ Obszar 53.E.1
 57	55° 24' 39.443" N	16° 42' 02.779" E
 58	55° 24' 42.452" N	16° 42' 12.830" E
 59	55° 24' 45.461" N	16° 42' 22.880" E
-⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
-φ – szerokość geodezyjna	λ – długość geodezyjna
 60	55° 24' 48.469" N	16° 42' 32.931" E
 61	55° 24' 51.478" N	16° 42' 42.982" E
 62	55° 24' 54.486" N	16° 42' 53.034" E
@@ -1668,6 +1665,8 @@ Obszar 53.E.1
 66	55° 25' 06.515" N	16° 43' 33.246" E
 67	55° 25' 09.522" N	16° 43' 43.300" E
 68	55° 25' 12.529" N	16° 43' 53.354" E
+⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
+φ – szerokość geodezyjna	λ – długość geodezyjna
 69	55° 25' 15.535" N	16° 44' 03.409" E
 70	55° 25' 18.541" N	16° 44' 13.464" E
 71	55° 25' 21.547" N	16° 44' 23.520" E
@@ -1702,8 +1701,6 @@ Obszar 53.E.1
 100	55° 26' 48.619" N	16° 49' 15.318" E
 101	55° 26' 51.618" N	16° 49' 25.386" E
 102	55° 26' 54.616" N	16° 49' 35.455" E
-⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
-φ – szerokość geodezyjna	λ – długość geodezyjna
 103	55° 26' 57.615" N	16° 49' 45.524" E
 104	55° 27' 00.613" N	16° 49' 55.594" E
 105	55° 27' 03.611" N	16° 50' 05.664" E
@@ -1714,6 +1711,8 @@ Obszar 53.E.1
 110	55° 27' 18.598" N	16° 50' 56.021" E
 111	55° 27' 21.595" N	16° 51' 06.093" E
 112	55° 27' 24.591" N	16° 51' 16.166" E
+⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
+φ – szerokość geodezyjna	λ – długość geodezyjna
 113	55° 27' 27.588" N	16° 51' 26.240" E
 114	55° 27' 30.584" N	16° 51' 36.314" E
 115	55° 27' 33.579" N	16° 51' 46.388" E
@@ -1727,45 +1726,45 @@ Obszar 53.E.1
 Obszar 60.E.1
 ⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
 φ – szerokość geodezyjna	λ – długość geodezyjna
-1	55° 35' 12.9062" N	17° 22' 48.0842" E
-2	55° 33' 28.6638" N	17° 18' 13.6818" E
-3	55° 33' 13.8068" N	17° 18' 45.1652" E
-4	55° 31' 52.4230" N	17° 25' 18.6708" E
-5	55° 28' 28.3090" N	17° 24' 30.7190" E
-6	55° 28' 58.3008" N	17° 23' 21.1507" E
-7	55° 28' 43.9310" N	17° 11' 27.7087" E
-8	55° 29' 53.4755" N	17° 08' 45.0747" E
-9	55° 31' 45.3848" N	17° 08' 05.9219" E
+1	55° 35' 12.9062” N	17° 22' 48.0842” E
+2	55° 33' 28.6638” N	17° 18' 13.6818” E
+3	55° 33' 13.8068” N	17° 18' 45.1652” E
+4	55° 31' 52.4230” N	17° 25' 18.6708” E
+5	55° 28' 28.3090” N	17° 24' 30.7190” E
+6	55° 28' 58.3008” N	17° 23' 21.1507” E
+7	55° 28' 43.9310” N	17° 11' 27.7087” E
+8	55° 29' 53.4755” N	17° 08' 45.0747” E
+9	55° 31' 45.3848” N	17° 08' 05.9219” E
 Obszar 60.E.2
 ⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
 φ – szerokość geodezyjna	λ – długość geodezyjna
-1	55° 28' 38.33080" N	17° 25' 20.08488" E
-2	55° 31' 56.59619" N	17° 26' 19.68839" E
-3	55° 31' 59.60856" N	17° 26' 56.82732" E
-4	55° 33' 33.12428" N	17° 31' 08.73728" E
-5	55° 34' 32.22890" N	17° 33' 59.58036" E
-6	55° 35' 51.88956" N	17° 31' 50.33068" E
+1	55° 28’ 38.33080” N	17° 25’ 20.08488” E
+2	55° 31’ 56.59619” N	17° 26’ 19.68839” E
+3	55° 31’ 59.60856” N	17° 26’ 56.82732” E
+4	55° 33’ 33.12428” N	17° 31’ 08.73728” E
+5	55° 34’ 32.22890” N	17° 33’ 59.58036” E
+6	55° 35’ 51.88956” N	17° 31’ 50.33068” E
+7	55° 36’ 55.18922” N	17° 28’ 03.49100” E
+8	55° 37’ 38.66369” N	17° 30’ 21.57376” E
+9	55° 38’ 24.24152” N	17° 32’ 46.33699” E
+10	55° 39’ 08.16750” N	17° 35’ 05.85362” E
+11	55° 39’ 53.38372” N	17° 37’ 29.46832” E
+12	55° 40’ 42.87968” N	17° 40’ 06.67621” E
+13	55° 40’ 06.24464” N	17° 39’ 43.13333” E
+14	55° 38’ 22.09801” N	17° 37’ 38.79052” E
+15	55° 36’ 30.39523” N	17° 35’ 14.92436” E
+16	55° 35’ 29.76054” N	17° 34’ 16.61207” E
+17	55° 34’ 32.22890” N	17° 33’ 59.58036” E
+18	55° 33’ 21.99294” N	17° 34’ 29.36269” E
 ⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
 φ – szerokość geodezyjna	λ – długość geodezyjna
-7	55° 36' 55.18922" N	17° 28' 03.49100" E
-8	55° 37' 38.66369" N	17° 30' 21.57376" E
-9	55° 38' 24.24152" N	17° 32' 46.33699" E
-10	55° 39' 08.16750" N	17° 35' 05.85362" E
-11	55° 39' 53.38372" N	17° 37' 29.46832" E
-12	55° 40' 42.87968" N	17° 40' 06.67621" E
-13	55° 40' 06.24464" N	17° 39' 43.13333" E
-14	55° 38' 22.09801" N	17° 37' 38.79052" E
-15	55° 36' 30.39523" N	17° 35' 14.92436" E
-16	55° 35' 29.76054" N	17° 34' 16.61207" E
-17	55° 34' 32.22890" N	17° 33' 59.58036" E
-18	55° 33' 21.99294" N	17° 34' 29.36269" E
-19	55° 32' 00.01432" N	17° 34' 57.33167" E
-20	55° 31' 18.83150" N	17° 35' 01.23371" E
-21	55° 30' 43.74094" N	17° 34' 54.41444" E
-22	55° 29' 53.12256" N	17° 32' 14.17484" E
-23	55° 29' 43.02982" N	17° 30' 45.13662" E
-24	55° 29' 10.58374" N	17° 29' 45.67988" E
-25	55° 28' 41.59430" N	17° 26' 30.76879" E
+19	55° 32’ 00.01432” N	17° 34’ 57.33167” E
+20	55° 31’ 18.83150” N	17° 35’ 01.23371” E
+21	55° 30’ 43.74094” N	17° 34’ 54.41444” E
+22	55° 29’ 53.12256” N	17° 32’ 14.17484” E
+23	55° 29’ 43.02982” N	17° 30’ 45.13662” E
+24	55° 29’ 10.58374” N	17° 29’ 45.67988” E
+25	55° 28’ 41.59430” N	17° 26’ 30.76879” E
 Obszar 60.E.3
 ⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
 φ – szerokość geodezyjna	λ – długość geodezyjna
@@ -1789,8 +1788,6 @@ Obszar 60.E.3
 18	55° 36' 30.395" N	17° 35' 14.925" E
 19	55° 38' 22.098" N	17° 37' 38.792" E
 20	55° 40' 06.245" N	17° 39' 43.134" E
-⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
-φ – szerokość geodezyjna	λ – długość geodezyjna
 21	55° 40' 42.880" N	17° 40' 06.677" E
 22	55° 40' 46.332" N	17° 40' 09.008" E
 23	55° 40' 49.222" N	17° 40' 18.179" E
@@ -1804,6 +1801,8 @@ Obszar 60.E.3
 31	55° 41' 11.257" N	17° 41' 28.146" E
 32	55° 41' 14.404" N	17° 41' 38.143" E
 33	55° 41' 17.551" N	17° 41' 48.141" E
+⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
+φ – szerokość geodezyjna	λ – długość geodezyjna
 34	55° 41' 20.697" N	17° 41' 58.139" E
 35	55° 41' 23.844" N	17° 42' 08.137" E
 36	55° 41' 26.990" N	17° 42' 18.136" E
@@ -1833,8 +1832,6 @@ Obszar 60.E.4
 9	55° 42' 17.297" N	17° 44' 58.179" E
 10	55° 42' 20.439" N	17° 45' 08.185" E
 11	55° 42' 23.581" N	17° 45' 18.192" E
-⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
-φ – szerokość geodezyjna	λ – długość geodezyjna
 12	55° 42' 26.723" N	17° 45' 28.200" E
 13	55° 42' 29.864" N	17° 45' 38.208" E
 14	55° 42' 33.006" N	17° 45' 48.216" E
@@ -1849,6 +1846,8 @@ Obszar 60.E.4
 23	55° 43' 01.268" N	17° 47' 18.310" E
 24	55° 43' 04.407" N	17° 47' 28.323" E
 25	55° 43' 07.546" N	17° 47' 38.336" E
+⁣2,1⁣Nr punktu	⁣1,2⁣Układ współrzędnych geocentrycznych geodezyjnych GRS80h
+φ – szerokość geodezyjna	λ – długość geodezyjna
 26	55° 43' 10.684" N	17° 47' 48.350" E
 27	55° 43' 13.823" N	17° 47' 58.364" E
 28	55° 43' 16.961" N	17° 48' 08.378" E

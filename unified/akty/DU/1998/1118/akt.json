@@ -8,49 +8,49 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "1998-12-17",
   "data_wejscia_w_zycie": "1999-01-01",
-  "data_ostatniej_zmiany": "2026-11-25T08:29:47",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1749, z 2026 r. poz. 26, 425.",
+  "data_ostatniej_zmiany": "2026-12-07T08:46:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1533.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D19981118Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1998/1118/text/U/D19981118Lj.pdf",
-    "sha256": "73edc508c4d7140d00a1aa8e34212894aa000b6a76eb902a8de3348eee5c5801",
-    "strony": 124,
+    "sha256": "3a811ca66f8bc9fd8743ff8e61e5ebd3ad0c4b27c18762a30e5cac40a93f994d",
+    "strony": 131,
     "jednostek": 1400
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
     {
       "numer": 1,
-      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 620, 622, 769, 820, 1083, 1160, 1216, 1409, 1413 i 1423."
-    },
-    {
-      "numer": 2,
-      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1871 oraz z 2025 r. poz. 620, 1019, 1160, 1188 i 1189."
-    },
-    {
-      "numer": 3,
       "tekst": "Artykuł 150 zawiera zmiany do ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela."
     },
     {
-      "numer": 4,
+      "numer": 2,
       "tekst": "Z dniem 24 czerwca 2004 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 14 czerwca 2004 r. sygn. akt P 17/03 (Dz. U. poz. 1530)."
     },
     {
+      "numer": 3,
+      "tekst": "Obecnie Krajowego Rejestru Sądowego, na podstawie art. 86 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym (Dz. U. z 2025 r. poz. 869, 1556 i 1792 oraz z 2026 r. poz. 119, 176, 252, 346 i 644), która weszła w życie z dniem 1 stycznia 2001 r."
+    },
+    {
+      "numer": 4,
+      "tekst": "Tytuł ustawy zmieniony przez art. 30 pkt 1 ustawy z dnia 16 grudnia 2016 r. – Przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym (Dz. U. poz. 2260, z 2018 r. poz. 1669 i 2159 oraz z 2019 r. poz. 730), która weszła w życie z dniem 1 stycznia 2017 r."
+    },
+    {
       "numer": 5,
-      "tekst": "Obecnie Krajowego Rejestru Sądowego, na podstawie art. 86 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym (Dz. U. z 2025 r. poz. 869), która weszła w życie z dniem 1 stycznia 2001 r."
-    },
-    {
-      "numer": 6,
-      "tekst": "Obecnie ogólne określenie przedmiotu ustawy brzmi: o komercjalizacji i restrukturyzacji przedsiębiorstwa państwowego „Polskie Koleje Państwowe”, na podstawie art. 30 pkt 1 ustawy z dnia 16 grudnia 2016 r. – Przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym (Dz. U. poz. 2260, z 2018 r. poz. 1669 i 2159 oraz z 2019 r. poz. 730), która weszła w życie z dniem 1 stycznia 2017 r."
-    },
-    {
-      "numer": 7,
       "tekst": "Utracił moc z dniem 26 maja 2014 r. w zakresie, w jakim uprawnienie małżonki rozwiedzionej do uzyskania renty rodzinnej uzależnia od wymogu posiadania w dniu śmierci męża prawa do alimentów z jego strony, ustalonych wyłącznie wyrokiem lub ugodą sądową, na podstawie wyroku Trybunału Konstytucyjnego z dnia 13 maja 2014 r. sygn. akt SK 61/13 (Dz. U. poz. 683)."
     },
     {
-      "numer": 8,
+      "numer": 6,
       "tekst": "Aktualną kwotę ogłasza Prezes Zakładu Ubezpieczeń Społecznych, w formie komunikatu, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” na podstawie art. 94 ust. 2 pkt 1 lit. b niniejszej ustawy."
+    },
+    {
+      "numer": 7,
+      "tekst": "Aktualną kwotę ogłasza Prezes Zakładu Ubezpieczeń Społecznych, w formie komunikatu, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” na podstawie art. 80 ust. 6 niniejszej ustawy."
+    },
+    {
+      "numer": 8,
+      "tekst": "Aktualną kwotę ogłasza Prezes Zakładu Ubezpieczeń Społecznych, w formie komunikatu, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” na podstawie art. 94 ust. 2 pkt 1 lit. a niniejszej ustawy."
     },
     {
       "numer": 9,
@@ -66,7 +66,7 @@
     },
     {
       "numer": 12,
-      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 858, 1222, 1593, 1615 i 1915 oraz z 2025 r. poz. 129, 304, 620, 637, 779, 1083, 1192 i 1211."
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1537 i 1739 oraz z 2026 r. poz. 26, 203, 791, 972, 986 i 1007."
     },
     {
       "numer": 13,
@@ -122,7 +122,7 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1749, z 2026 r. poz. 26, 425.",
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1533.",
     "Dodany ust. 6 w art. 13 i nowe brzmienie ust. 1 w art. 14 wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26).",
     "Przepis uchylający ust. 2a-6 w art. 14 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26).",
     "Nowe brzmienie ust. 1 w art. 119 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26).",

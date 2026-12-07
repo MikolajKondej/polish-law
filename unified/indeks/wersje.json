@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-06T00:46:35+00:00",
+  "wygenerowano": "2026-12-07T13:51:03+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": {
     "DU/2025/621": [
@@ -1213,7 +1213,7 @@
     "DU/2021/234": [
       {
         "wersja": 1,
-        "aktualna": true,
+        "aktualna": false,
         "od": "2026-12-06T00:18:28+00:00",
         "do": "2026-12-06T00:18:34+00:00",
         "sha256": "e8cc30e8adc33f489aefcad5cc03061b15c58373d72a7f7270812520e42f48ce",
@@ -1222,9 +1222,25 @@
         "daty_szacowane": false,
         "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 498, 1535, z 2026 r. poz. 516.",
         "jednostek": 932,
+        "md": "akty/DU/2021/234/wersje/1.md",
+        "jsonl": "akty/DU/2021/234/wersje/1.jsonl",
+        "roznice": null
+      },
+      {
+        "wersja": 2,
+        "aktualna": true,
+        "od": "2026-12-07T13:48:43+00:00",
+        "do": "2026-12-07T13:48:52+00:00",
+        "sha256": "a165a6c74f2a9bef6ab9033ef7a5cbad1c78b928e268237edef3c0c2997e8773",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2021/234/text/U/D20210234Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-07T08:43:59",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1557.",
+        "jednostek": 932,
         "md": "akty/DU/2021/234/akt.md",
         "jsonl": "akty/DU/2021/234/jednostki.jsonl",
-        "roznice": null
+        "roznice": "akty/DU/2021/234/roznice/1_2.md",
+        "roznice_json": "akty/DU/2021/234/roznice/1_2.json"
       }
     ],
     "DU/2021/223": [
@@ -5644,6 +5660,23 @@
         "jednostek": 114,
         "md": "akty/DU/2010/1395/akt.md",
         "jsonl": "akty/DU/2010/1395/jednostki.jsonl",
+        "roznice": null
+      }
+    ],
+    "DU/2010/1228": [
+      {
+        "wersja": 1,
+        "aktualna": true,
+        "od": "2026-12-05T22:28:46+00:00",
+        "do": "2026-12-07T13:48:10+00:00",
+        "sha256": "90183a612f4120b987115ed2f76b34b80a094b6f3528f9c5113dc68743e8527e",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/1228/text/U/D20101228Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-08-28T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1209.",
+        "jednostek": 873,
+        "md": "akty/DU/2010/1228/akt.md",
+        "jsonl": "akty/DU/2010/1228/jednostki.jsonl",
         "roznice": null
       }
     ],
@@ -10631,7 +10664,7 @@
     "DU/1998/1118": [
       {
         "wersja": 1,
-        "aktualna": true,
+        "aktualna": false,
         "od": "2026-12-05T20:50:45+00:00",
         "do": "2026-12-05T20:50:49+00:00",
         "sha256": "73edc508c4d7140d00a1aa8e34212894aa000b6a76eb902a8de3348eee5c5801",
@@ -10640,9 +10673,25 @@
         "daty_szacowane": false,
         "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1749, z 2026 r. poz. 26, 425.",
         "jednostek": 1400,
+        "md": "akty/DU/1998/1118/wersje/1.md",
+        "jsonl": "akty/DU/1998/1118/wersje/1.jsonl",
+        "roznice": null
+      },
+      {
+        "wersja": 2,
+        "aktualna": true,
+        "od": "2026-12-07T13:47:25+00:00",
+        "do": "2026-12-07T13:47:31+00:00",
+        "sha256": "3a811ca66f8bc9fd8743ff8e61e5ebd3ad0c4b27c18762a30e5cac40a93f994d",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1998/1118/text/U/D19981118Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-07T08:46:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1533.",
+        "jednostek": 1400,
         "md": "akty/DU/1998/1118/akt.md",
         "jsonl": "akty/DU/1998/1118/jednostki.jsonl",
-        "roznice": null
+        "roznice": "akty/DU/1998/1118/roznice/1_2.md",
+        "roznice_json": "akty/DU/1998/1118/roznice/1_2.json"
       }
     ],
     "DU/1998/1117": [

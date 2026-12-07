@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-06T00:46:35+00:00",
+  "wygenerowano": "2026-12-07T13:51:03+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -18,6 +18,23 @@
       "md": "akty/DU/2010/1131/akt.md",
       "json": "akty/DU/2010/1131/akt.json",
       "jednostki": "akty/DU/2010/1131/jednostki.jsonl",
+      "wersji": 1
+    },
+    {
+      "id": "DU/2010/1228",
+      "adres": "Dz.U. 2010 nr 182 poz. 1228",
+      "tytul": "Ustawa z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych",
+      "rodzaj": "Ustawa",
+      "status": "akt posiada tekst jednolity",
+      "w_mocy": "IN_FORCE",
+      "rok": 2010,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1209.",
+      "jednostek": 873,
+      "sha256": "90183a612f4120b987115ed2f76b34b80a094b6f3528f9c5113dc68743e8527e",
+      "katalog": "akty/DU/2010/1228",
+      "md": "akty/DU/2010/1228/akt.md",
+      "json": "akty/DU/2010/1228/akt.json",
+      "jednostki": "akty/DU/2010/1228/jednostki.jsonl",
       "wersji": 1
     },
     {

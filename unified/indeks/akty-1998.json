@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-06T00:46:35+00:00",
+  "wygenerowano": "2026-12-07T13:51:03+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -45,14 +45,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1998,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1749, z 2026 r. poz. 26, 425.",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1533.",
       "jednostek": 1400,
-      "sha256": "73edc508c4d7140d00a1aa8e34212894aa000b6a76eb902a8de3348eee5c5801",
+      "sha256": "3a811ca66f8bc9fd8743ff8e61e5ebd3ad0c4b27c18762a30e5cac40a93f994d",
       "katalog": "akty/DU/1998/1118",
       "md": "akty/DU/1998/1118/akt.md",
       "json": "akty/DU/1998/1118/akt.json",
       "jednostki": "akty/DU/1998/1118/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1998/1125",

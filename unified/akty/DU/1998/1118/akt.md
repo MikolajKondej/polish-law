@@ -3,7 +3,7 @@ id: "DU/1998/1118"
 adres: "Dz.U. 1998 nr 162 poz. 1118"
 tytul: "Ustawa z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych."
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1749, z 2026 r. poz. 26, 425."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1533."
 ---
 
 # Ustawa z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych.
@@ -46,10 +46,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1749, z 2026 r. po
 - 2) (uchylony)
 - 2a) okresowa emerytura kapitałowa – emeryturę, o której mowa w ustawie z dnia 21 listopada 2008 r. o emeryturach kapitałowych;
 - 3) Fundusz – Fundusz Ubezpieczeń Społecznych, o którym mowa w przepisach o systemie ubezpieczeń społecznych;
-- 4) konto ubezpieczonego – konto ubezpieczonego, na którym ewidencjonuje się informacje o zwaloryzowanej wysokości składek na ubezpieczenie emerytalne, z wyłączeniem składek podlegających odprowadzeniu do otwartego funduszu emerytalnego i zewidencjonowaniu na subkoncie, o którym mowa w art. 40a ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2025 r. poz. 350, z późn. zm.), prowadzone przez Zakład Ubezpieczeń Społecznych, zwany dalej „Zakładem”;
+- 4) konto ubezpieczonego – konto ubezpieczonego, na którym ewidencjonuje się informacje o zwaloryzowanej wysokości składek na ubezpieczenie emerytalne, z wyłączeniem składek podlegających odprowadzeniu do otwartego funduszu emerytalnego i zewidencjonowaniu na subkoncie, o którym mowa w art. 40a ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199, 252, 426, 473, 507 i 734), prowadzone przez Zakład Ubezpieczeń Społecznych, zwany dalej „Zakładem”;
 - 4a) kwota rocznej podstawy wymiaru składek na ubezpieczenia emerytalne i rentowe – roczną podstawę wymiaru składek na ubezpieczenia emerytalne i rentowe w danym roku kalendarzowym, określoną w art. 19 ust. 1 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych;
 - 5) okres ubezpieczenia – okres opłacania składek na ubezpieczenia emerytalne i rentowe oraz okres nieopłacania składek z powodu przekroczenia w trakcie roku kalendarzowego kwoty rocznej podstawy wymiaru składek, o którym mowa w przepisach o systemie ubezpieczeń społecznych;
-- 6) organ rentowy – jednostkę organizacyjną Zakładu, określoną w przepisach o systemie ubezpieczeń społecznych, właś-ciwą do wydawania decyzji w sprawach świadczeń;
+- 6) organ rentowy – jednostkę organizacyjną Zakładu, określoną w przepisach o systemie ubezpieczeń społecznych, właściwą do wydawania decyzji w sprawach świadczeń;
 - 7) otwarty fundusz emerytalny – fundusz wybrany przez ubezpieczonego spośród funduszy emerytalnych, o których mowa w przepisach o organizacji i funkcjonowaniu funduszy emerytalnych;
 - 8) płatnik składek – płatnika składek, o którym mowa w przepisach o systemie ubezpieczeń społecznych;
 - 9) przeciętne wynagrodzenie – przeciętne wynagrodzenie miesięczne brutto w gospodarce narodowej, ogłaszane w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” przez Prezesa Głównego Urzędu Statystycznego;
@@ -112,8 +112,8 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1749, z 2026 r. po
   - 10) świadczenia pracy po 1956 r. na rzecz organizacji politycznych i związków zawodowych, nielegalnych w rozumieniu przepisów obowiązujących do kwietnia 1989 r.
 - 2. Za okresy składkowe uważa się również przypadające przed dniem 15 listopada 1991 r. następujące okresy, za które została opłacona składka na ubezpieczenie społeczne albo za które nie było obowiązku opłacania składek na ubezpieczenie społeczne:
   - 1) zatrudnienia po ukończeniu 15 lat życia:
-    - a) na obszarze Państwa Polskiego – w wymiarze nie niższym niż połowa pełnego wymiaru czasu pracy, jeżeli w tych okresach pracownik pobierał wynagrodzenie lub zasiłki z ubezpieczenia społecznego: chorobowy, macierzyński lub opiekuńczy albo rentę chorobową,
-    - b) obywateli polskich za granicą – w polskich przedstawicielstwach dyplomatycznych i urzędach konsularnych, w stałych przedstawicielstwach przy Organizacji Narodów Zjednoczonych i w innych misjach lub misjach spec-jalnych, a także w innych polskich placówkach, instytucjach lub przedsiębiorstwach, do których zostali delegowani lub skierowani; dotyczy to również członków rodziny delegowanego lub skierowanego tam pracownika, którzy podjęli zatrudnienie w tych placówkach w czasie pobytu za granicą,
+    - a) na obszarze Państwa Polskiego – w wymiarze nieniższym niż połowa pełnego wymiaru czasu pracy, jeżeli w tych okresach pracownik pobierał wynagrodzenie lub zasiłki z ubezpieczenia społecznego: chorobowy, macierzyński lub opiekuńczy albo rentę chorobową,
+    - b) obywateli polskich za granicą – w polskich przedstawicielstwach dyplomatycznych i urzędach konsularnych, w stałych przedstawicielstwach przy Organizacji Narodów Zjednoczonych i w innych misjach lub misjach specjalnych, a także w innych polskich placówkach, instytucjach lub przedsiębiorstwach, do których zostali delegowani lub skierowani; dotyczy to również członków rodziny delegowanego lub skierowanego tam pracownika, którzy podjęli zatrudnienie w tych placówkach w czasie pobytu za granicą,
     - c) obywateli polskich za granicą – w organizacjach międzynarodowych, zagranicznych instytucjach i w zakładach, do których zostali skierowani w ramach współpracy międzynarodowej lub w których byli zatrudnieni za zgodą właściwych władz polskich; zgoda nie jest wymagana w stosunku do pracowników, którzy wyjechali za granicę przed dniem 9 maja 1945 r.,
     - d) obywateli polskich za granicą – u innych pracodawców zagranicznych, jeżeli w okresie pracy za granicą były opłacane składki na ubezpieczenie społeczne w Polsce;
   - 2) pracy przymusowej:
@@ -122,7 +122,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1749, z 2026 r. po
     - c) wykonywanej na rozkaz władz alianckich do dnia 31 grudnia 1945 r.,
     - d) wykonywanej w kopalniach węgla, kamieniołomach, zakładach pozyskiwania i wzbogacania rud uranu oraz batalionach budowlanych podczas odbywania służby wojskowej w Wojsku Polskim;
   - 3) zatrudnienia młodocianych na obszarze Państwa Polskiego na warunkach określonych w przepisach obowiązujących przed dniem 1 stycznia 1975 r.;
-  - 4) pracy wykonywanej w czasie odbywania na obszarze Państwa Polskiego kary pozbawienia wolności, kary aresztu za wykroczenie oraz w czasie tymczasowego aresztowania – w wymiarze czasu pracy nie niższym niż połowa pełnego wymiaru czasu pracy określonego dla takiej pracy;
+  - 4) pracy wykonywanej w czasie odbywania na obszarze Państwa Polskiego kary pozbawienia wolności, kary aresztu za wykroczenie oraz w czasie tymczasowego aresztowania – w wymiarze czasu pracy nieniższym niż połowa pełnego wymiaru czasu pracy określonego dla takiej pracy;
   - 5) niewykonywania pracy po ustaniu zatrudnienia, jeżeli za te okresy na podstawie przepisów Kodeksu pracy zostało wypłacone wynagrodzenie lub odszkodowanie;
   - 6) czasowego pozostawania bez pracy na obszarze Państwa Polskiego z powodu niemożności jej otrzymania lub niemożności podjęcia szkolenia zawodowego, w tym okresy pobierania zasiłków z funduszu aktywizacji zawodowej, zasiłków dla bezrobotnych oraz zasiłków szkoleniowych wypłaconych z Funduszu Pracy;
   - 6a) niewykonywania pracy przed dniem 31 lipca 1990 r. na skutek represji politycznych;
@@ -162,7 +162,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1749, z 2026 r. po
   - b) zasiłków z ubezpieczenia społecznego: chorobowego lub opiekuńczego,
   - c) świadczenia rehabilitacyjnego,
   - d) świadczeń wymienionych w lit. b i c po ustaniu obowiązku ubezpieczenia;
-- 2) pobierania renty chorobowej po ustaniu zatrudnienia w wymiarze czasu pracy nie niższym niż połowa obowiązującego w danym zawodzie lub po ustaniu obowiązku ubezpieczenia społecznego z innego tytułu;
+- 2) pobierania renty chorobowej po ustaniu zatrudnienia w wymiarze czasu pracy nieniższym niż połowa obowiązującego w danym zawodzie lub po ustaniu obowiązku ubezpieczenia społecznego z innego tytułu;
 - 3) niewykonywania pracy po ustaniu zatrudnienia, jeżeli za te okresy, na podstawie przepisów Kodeksu pracy, zostało wypłacone odszkodowanie;
 - 4) (uchylony)
 - 5) przypadające przed dniem nabycia prawa do emerytury lub renty okresy urlopu wychowawczego, urlopu bezpłatnego udzielonego na podstawie przepisów w sprawie bezpłatnych urlopów dla matek pracujących opiekujących się małymi dziećmi, innych udzielonych w tym celu urlopów bezpłatnych oraz okresy niewykonywania pracy – z powodu opieki nad dzieckiem:
@@ -177,7 +177,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1749, z 2026 r. po
 - 10) dokształcania zawodowego lekarzy w klinikach akademii medycznych i oddziałach instytutów naukowych w charakterze wolontariusza – w granicach do 1 roku;
 - 11) pobierania zasiłku przedemerytalnego i świadczenia przedemerytalnego;
 - 12) udokumentowanej niezdolności do pracy, za które wypłacone zostały z Funduszu Pracy: zasiłki dla bezrobotnych, zasiłki szkoleniowe lub stypendia;
-- 13) udokumentowanego okresu odbytego stażu uczniowskiego, o którym mowa w art. 121a ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2025 r. poz. 1043 i 1160).
+- 13) udokumentowanego okresu odbytego stażu uczniowskiego, o którym mowa w art. 121a ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2026 r. poz. 820, 904, 982, 1036 i 1123).
 
 **Art. 8.** Przy ustalaniu prawa do emerytury i renty oraz przy obliczaniu ich wysokości uwzględnia się okresy ubezpieczenia za granicą, jeżeli tak stanowią umowy międzynarodowe.
 
@@ -203,7 +203,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1749, z 2026 r. po
 - 1. Przy ustalaniu prawa do emerytury na podstawie art. 27 i 28 osoby, która utraciła prawo do renty z tytułu niezdolności do pracy przysługującej z Funduszu z powodu odzyskania zdolności do pracy, uwzględnia się również okresy pobierania tej renty, jeżeli okresy składkowe i nieskładkowe, ustalone na zasadach określonych w art. 5–7 i 10, są krótsze od okresu wymaganego do przyznania emerytury, w zakresie niezbędnym do uzupełnienia tego okresu.
 - 2. Okresów pobierania renty z tytułu niezdolności do pracy nie uwzględnia się, jeżeli zbiegają się w czasie z okresami, o których mowa w art. 6, 7 i 10, uwzględnionymi przy ustalaniu prawa do emerytury.
 
-**Art. 11.** Jeżeli okresy, o których mowa w art. 6, 7 i 10, zbiegają się w czasie, przy ustalaniu prawa do świadczeń okreś-lonych w ustawie uwzględnia się okres korzystniejszy.
+**Art. 11.** Jeżeli okresy, o których mowa w art. 6, 7 i 10, zbiegają się w czasie, przy ustalaniu prawa do świadczeń określonych w ustawie uwzględnia się okres korzystniejszy.
 
 ### Rozdział 3 **Niezdolność do pracy**
 
@@ -218,7 +218,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1749, z 2026 r. po
 - 1. Przy ocenie stopnia i przewidywanego okresu niezdolności do pracy oraz rokowania co do odzyskania zdolności do pracy uwzględnia się:
   - 1) stopień naruszenia sprawności organizmu oraz możliwości przywrócenia niezbędnej sprawności w drodze leczenia i rehabilitacji;
   - 2) możliwość wykonywania dotychczasowej pracy lub podjęcia innej pracy oraz celowość przekwalifikowania zawodowego, biorąc pod uwagę rodzaj i charakter dotychczas wykonywanej pracy, poziom wykształcenia, wiek i predyspozycje psychofizyczne.
-- 2. Niezdolność do pracy orzeka się na okres nie dłuższy niż 5 lat, z zastrzeżeniem ust. 3.
+- 2. Niezdolność do pracy orzeka się na okres niedłuższy niż 5 lat, z zastrzeżeniem ust. 3.
 - 3. Niezdolność do pracy orzeka się na okres dłuższy niż 5 lat, jeżeli według wiedzy medycznej nie ma rokowań odzyskania zdolności do pracy przed upływem tego okresu.
 - 3a. Jeżeli osobie uprawnionej do renty z tytułu niezdolności do pracy przez okres co najmniej ostatnich 5 lat poprzedzających dzień badania lekarskiego brakuje mniej niż 5 lat do osiągnięcia wieku emerytalnego określonego w art. 24 ust. 1, w przypadku dalszego stwierdzenia niezdolności do pracy orzeka się niezdolność do pracy na okres do dnia osiągnięcia tego wieku.
 - 4. Zachowanie zdolności do pracy w warunkach określonych w przepisach o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych nie stanowi przeszkody do orzeczenia całkowitej niezdolności do pracy.
@@ -250,54 +250,27 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1749, z 2026 r. po
 
 *Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 26): przepis uchylający ust. 2a-6 w art. 14*
 
-- 2a. ~~[Od orzeczenia lekarza orzecznika osobie zainteresowanej przysługuje sprzeciw do komisji lekarskiej Zakładu, zwanej dalej „komisją lekarską”, w ciągu 14 dni od dnia doręczenia tego orzeczenia.~~
-
-*Zmiana: nota nieodczytana*
-
-- 2b. ~~Sprzeciw wnosi się za pośrednictwem jednostki organizacyjnej Zakładu właściwej ze względu na miejsce zamieszkania osoby zainteresowanej.~~
-
-*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 26): przepis uchylający ust. 2a-6 w art. 14*
-
-- 2c. ~~Komisja lekarska nie rozpatruje sprzeciwu wniesionego po terminie. W uzasadnionych przypadkach Zakład, na wniosek osoby zainteresowanej, może przywrócić termin na wniesienie sprzeciwu, w tym w szczególności w razie odrzucenia przez sąd odwołania od decyzji w przypadku określonym w art. 477⁹ § 3¹ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568 i 1841 oraz z 2025 r. poz. 620, 1172 i 1302).~~
-
-*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 26): przepis uchylający ust. 2a-6 w art. 14*
-
-- 2d. ~~Prezes Zakładu, w terminie 14 dni od dnia wydania orzeczenia przez lekarza orzecznika, może zgłosić zarzut wadliwości orzeczenia i przekazać sprawę do rozpatrzenia komisji lekarskiej. O zgłoszeniu zarzutu wadliwości orzeczenia jednostka organizacyjna Zakładu niezwłocznie zawiadamia osobę zainteresowaną.~~
-
-*Zmiana: nota nieodczytana*
-
-- 2e. ~~Komisja lekarska, rozpatrując sprzeciw lub zarzut wadliwości, dokonuje oceny niezdolności do pracy i jej stopnia oraz ustalenia okoliczności, o których mowa w ust. 1.~~
-
-*Zmiana: nota nieodczytana*
-
-- 2f. ~~Komisja lekarska dokonuje rozstrzygnięcia w formie orzeczenia.~~
-
-*Zmiana: nota nieodczytana*
-
-- 3. ~~Orzeczenie lekarza orzecznika, od którego nie wniesiono sprzeciwu lub co do którego nie zgłoszono zarzutu wadliwości, albo orzeczenie komisji lekarskiej, stanowi dla organu rentowego podstawę do wydania decyzji w sprawie świadczeń przewidzianych w ustawie, do których prawo jest uzależnione od stwierdzenia niezdolności do pracy oraz niezdolności do samodzielnej egzystencji.~~
-
-*Zmiana: nota nieodczytana*
-
-- 4. ~~Nadzór nad wykonywaniem orzecznictwa o niezdolności do pracy sprawuje Prezes Zakładu.~~
-
-*Zmiana: nota nieodczytana*
-
-- 5. ~~Nadzór, o którym mowa w ust. 4, obejmuje:~~
-  - 1) ~~kontrolę prawidłowości i jednolitości stosowania zasad orzecznictwa o niezdolności do pracy przez lekarzy orzeczników i komisje lekarskie;~~
-  - 2) ~~udzielanie lekarzom orzecznikom i komisjom lekarskim wytycznych w zakresie stosowania zasad orzecznictwa o niezdolności do pracy;~~
-  - 3) ~~prawo przekazania sprawy do rozpatrzenia przez komisję lekarską, jeżeli w wyniku kontroli, o której mowa w pkt 1, zostanie stwierdzony brak zgodności orzeczenia lekarza orzecznika lub komisji lekarskiej ze stanem faktycznym lub zasadami orzecznictwa o niezdolności do pracy.~~
-
-*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 26): przepis uchylający ust. 2a-6 w art. 14*
-
-- 6. ~~Minister właściwy do spraw zabezpieczenia społecznego określa, w drodze rozporządzenia, uwzględniając konieczność zapewnienia prawidłowego i sprawnego orzekania o niezdolności do pracy:~~
-  - 1) ~~szczegółowe zasady i tryb orzekania o niezdolności do pracy przez lekarzy orzeczników i komisje lekarskie;~~
-  - 2) ~~szczegółowe zasady organizacji orzekania o niezdolności do pracy, w tym w szczególności:~~
-    - a) ~~miejsce działania lekarzy orzeczników,~~
-    - b) ~~sposób tworzenia i znoszenia komisji lekarskich,~~
-    - c) ~~sposób określania siedziby komisji lekarskiej i ich właściwości terytorialnej,~~
-    - d) ~~skład komisji lekarskich;~~
-  - 3) ~~szczególne kwalifikacje zawodowe wymagane od lekarzy orzeczników i lekarzy wchodzących w skład komisji lekarskiej;~~
-  - 4) ~~szczegółowe zasady sprawowania nadzoru nad wykonywaniem orzekania o niezdolności do pracy.]~~
+- 2a. ~~[Od orzeczenia lekarza orzecznika osobie zainteresowanej przysługuje sprzeciw do komisji lekarskiej Zakładu, zwanej dalej „komisją lekarską”, w ciągu 14 dni od dnia doręczenia tego orzeczenia.]~~
+- 2b. Sprzeciw wnosi się za pośrednictwem jednostki organizacyjnej Zakładu właściwej ze względu na miejsce zamieszkania osoby zainteresowanej.
+- 2c. Komisja lekarska nie rozpatruje sprzeciwu wniesionego po terminie. W uzasadnionych przypadkach Zakład, na wniosek osoby zainteresowanej, może przywrócić termin na wniesienie sprzeciwu, w tym w szczególności w razie odrzucenia przez sąd odwołania od decyzji w przypadku określonym w art. 477⁹ § 3¹ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473, 830, 1003, 1046 i 1296).
+- 2d. Prezes Zakładu, w terminie 14 dni od dnia wydania orzeczenia przez lekarza orzecznika, może zgłosić zarzut wadliwości orzeczenia i przekazać sprawę do rozpatrzenia komisji lekarskiej. O zgłoszeniu zarzutu wadliwości orzeczenia jednostka organizacyjna Zakładu niezwłocznie zawiadamia osobę zainteresowaną.
+- 2e. Komisja lekarska, rozpatrując sprzeciw lub zarzut wadliwości, dokonuje oceny niezdolności do pracy i jej stopnia oraz ustalenia okoliczności, o których mowa w ust. 1.
+- 2f. Komisja lekarska dokonuje rozstrzygnięcia w formie orzeczenia.
+- 3. Orzeczenie lekarza orzecznika, od którego nie wniesiono sprzeciwu lub co do którego nie zgłoszono zarzutu wadliwości, albo orzeczenie komisji lekarskiej, stanowi dla organu rentowego podstawę do wydania decyzji w sprawie świadczeń przewidzianych w ustawie, do których prawo jest uzależnione od stwierdzenia niezdolności do pracy oraz niezdolności do samodzielnej egzystencji.
+- 4. Nadzór nad wykonywaniem orzecznictwa o niezdolności do pracy sprawuje Prezes Zakładu.
+- 5. Nadzór, o którym mowa w ust. 4, obejmuje:
+  - 1) kontrolę prawidłowości i jednolitości stosowania zasad orzecznictwa o niezdolności do pracy przez lekarzy orzeczników i komisje lekarskie;
+  - 2) udzielanie lekarzom orzecznikom i komisjom lekarskim wytycznych w zakresie stosowania zasad orzecznictwa o niezdolności do pracy;
+  - 3) prawo przekazania sprawy do rozpatrzenia przez komisję lekarską, jeżeli w wyniku kontroli, o której mowa w pkt 1, zostanie stwierdzony brak zgodności orzeczenia lekarza orzecznika lub komisji lekarskiej ze stanem faktycznym lub zasadami orzecznictwa o niezdolności do pracy.
+- 6. Minister właściwy do spraw zabezpieczenia społecznego określa, w drodze rozporządzenia, uwzględniając konieczność zapewnienia prawidłowego i sprawnego orzekania o niezdolności do pracy:
+  - 1) szczegółowe zasady i tryb orzekania o niezdolności do pracy przez lekarzy orzeczników i komisje lekarskie;
+  - 2) szczegółowe zasady organizacji orzekania o niezdolności do pracy, w tym w szczególności:
+    - a) miejsce działania lekarzy orzeczników,
+    - b) sposób tworzenia i znoszenia komisji lekarskich,
+    - c) sposób określania siedziby komisji lekarskiej i ich właściwości terytorialnej,
+    - d) skład komisji lekarskich;
+  - 3) szczególne kwalifikacje zawodowe wymagane od lekarzy orzeczników i lekarzy wchodzących w skład komisji lekarskiej;
+  - 4) szczegółowe zasady sprawowania nadzoru nad wykonywaniem orzekania o niezdolności do pracy.]
 
 ### Rozdział 4 **Podstawa wymiaru emerytur i rent**
 
@@ -317,7 +290,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1749, z 2026 r. po
 - 5. Wskaźnik wysokości podstawy wymiaru nie może być wyższy niż 250 %.
 - 6. Na wniosek ubezpieczonego podstawę wymiaru emerytury lub renty może stanowić ustalona w sposób określony w ust. 4 i 5 przeciętna podstawa wymiaru składki na ubezpieczenie społeczne lub ubezpieczenia emerytalne i rentowe w okresie 20 lat kalendarzowych przypadających przed rokiem zgłoszenia wniosku, wybranych z całego okresu podlegania ubezpieczeniu.
 - 7. Przepisy ust. 1–6 stosuje się odpowiednio do osoby, która osiągała uposażenie.
-- 8. Do ustalenia podstawy wymiaru emerytury lub renty przysługującej duchownym przyjmuje się przeciętną podstawę wymiaru składek z pełnych lat kalendarzowych ubezpieczenia przypadających po dniu 1 lipca 1989 r. do dnia, w którym zgłoszono wniosek o świadczenie, z tym że z okresu nie dłuższego niż określony w ust. 1; na wniosek ubezpieczonego podstawę wymiaru ustala się w myśl ust. 1.
+- 8. Do ustalenia podstawy wymiaru emerytury lub renty przysługującej duchownym przyjmuje się przeciętną podstawę wymiaru składek z pełnych lat kalendarzowych ubezpieczenia przypadających po dniu 1 lipca 1989 r. do dnia, w którym zgłoszono wniosek o świadczenie, z tym że z okresu niedłuższego niż określony w ust. 1; na wniosek ubezpieczonego podstawę wymiaru ustala się w myśl ust. 1.
 
 **Art. 16.** Przy ustalaniu kolejnych 10 lat kalendarzowych, o których mowa w art. 15 ust. 1 i 2, przyjmuje się lata kalendarzowe następujące bezpośrednio po sobie, chociażby ubezpieczony w niektórych z tych lat przez okres roku lub w okresie krótszym niż rok nie pozostawał w ubezpieczeniu.
 
@@ -373,7 +346,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1749, z 2026 r. po
 
 **Art. 24.**
 
-- 1. Ubezpieczonym urodzonym po dniu 31 grudnia 1948 r. przysługuje emerytura po osiągnięciu wieku emerytalnego wynoszącego co najmniej 60 lat dla kobiet i co najmniej 65 lat dla mężczyzn, z zastrzeżeniem art. 46, 47, 50, 50a, 50e i 184, a także art. 88a ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela (Dz. U. z 2024 r. poz. 986, z późn. zm.).
+- 1. Ubezpieczonym urodzonym po dniu 31 grudnia 1948 r. przysługuje emerytura po osiągnięciu wieku emerytalnego wynoszącego co najmniej 60 lat dla kobiet i co najmniej 65 lat dla mężczyzn, z zastrzeżeniem art. 46, 47, 50, 50a, 50e i 184, a także art. 88a ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela (Dz. U. z 2026 r. poz. 515).
 - 1a. (uchylony)
 - 1b. (uchylony)
 - 2. Dla ubezpieczonych urodzonych po dniu 31 grudnia 1948 r., zatrudnionych w szczególnych warunkach lub szczególnym charakterze, z wyjątkiem ubezpieczonych mających prawo do emerytury na warunkach określonych w art. 32, 33, 39, 40, 46, 50, 50a i 50e, 184 oraz w art. 88 ustawy, o której mowa w art. 150, zostaną ustanowione emerytury pomostowe.
@@ -435,7 +408,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1749, z 2026 r. po
   - 1) nabył prawo do emerytury z tytułu osiągnięcia wieku emerytalnego wynoszącego 65 lat albo do dnia poprzedzającego osiągnięcie tego wieku miał ustalone prawo do okresowej emerytury kapitałowej,
   - 2) posiadał subkonto, o którym mowa w art. 40a ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych,
   - 3) nie pobiera okresowej emerytury kapitałowej
-- 2. Wskazanie osoby, o której mowa w ust. 1, niewymienionej w art. 67 może nastąpić po uzyskaniu zgody współ-małżonka emeryta wyrażonej w formie pisemnej.
+- 2. Wskazanie osoby, o której mowa w ust. 1, niewymienionej w art. 67 może nastąpić po uzyskaniu zgody współmałżonka emeryta wyrażonej w formie pisemnej.
 - 3. Wypłata gwarantowana jest ustalana jako różnica między kwotą środków, o których mowa w art. 25 ust. 1, zewidencjonowanych na subkoncie, o którym mowa w art. 40a ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, a iloczynem liczby pełnych miesięcy, jakie upłynęły od początku miesiąca, w którym po raz pierwszy wypłacono emeryturę, do końca miesiąca, w którym nastąpiła śmierć emeryta, oraz trzydziestej siódmej części kwoty zewidencjonowanej na tym subkoncie.
 - 4. Osoba uposażona, zgodnie z dyspozycją emeryta, nabywa prawo do całości albo części wypłaty gwarantowanej, jeżeli śmierć emeryta pobierającego emeryturę, o którym mowa w ust. 1, nastąpiła w okresie trzech lat od miesiąca, od którego po raz pierwszy wypłacono emeryturę.
 - 5. Brak wskazania osoby uposażonej oznacza wskazanie jako osoby uposażonej małżonka, o ile w chwili śmierci emeryta pozostawał z nim we wspólności majątkowej, a w pozostałych przypadkach wypłata gwarantowana wchodzi w skład spadku.
@@ -475,7 +448,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1749, z 2026 r. po
 - 1) osiągnęli wiek emerytalny wynoszący co najmniej 60 lat dla kobiet i co najmniej 65 lat dla mężczyzn;
 - 2) mają okres składkowy i nieskładkowy wynoszący co najmniej 20 lat dla kobiet i 25 lat dla mężczyzn, z zastrzeżeniem art. 27a.
 
-**Art. 27a.** Emeryturę przyznaje się z urzędu zamiast pobieranej renty z tytułu niezdolności do pracy osobie, która osiąg-nęła wiek emerytalny wynoszący 60 lat dla kobiet i 65 lat dla mężczyzn oraz podlegała ubezpieczeniu społecznemu albo ubezpieczeniom emerytalnemu i rentowym. Przepis art. 24a ust. 2 stosuje się odpowiednio.
+**Art. 27a.** Emeryturę przyznaje się z urzędu zamiast pobieranej renty z tytułu niezdolności do pracy osobie, która osiągnęła wiek emerytalny wynoszący 60 lat dla kobiet i 65 lat dla mężczyzn oraz podlegała ubezpieczeniu społecznemu albo ubezpieczeniom emerytalnemu i rentowym. Przepis art. 24a ust. 2 stosuje się odpowiednio.
 
 **Art. 28.** Ubezpieczonym urodzonym przed dniem 1 stycznia 1949 r., którzy nie osiągnęli okresu składkowego i nieskładkowego, o którym mowa w art. 27 pkt 2, przysługuje emerytura, jeżeli spełnili łącznie następujące warunki:
 
@@ -519,7 +492,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1749, z 2026 r. po
   - 4) dziennikarzy zatrudnionych w redakcjach dzienników, czasopism, w radiu, telewizji oraz w organach prasowych, informacyjnych, publicystycznych albo fotograficznych, objętych układem zbiorowym pracy dziennikarzy;
   - 5) nauczycieli, wychowawców lub innych pracowników pedagogicznych wykonujących pracę nauczycielską wymienioną w art. 1 ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela;
   - 6) żołnierzy zawodowych, funkcjonariuszy Policji, Urzędu Ochrony Państwa, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Biura Ochrony Rządu, Służby Ochrony Państwa, Służby Celnej, Służby Celno-Skarbowej, Służby Więziennej i Państwowej Straży Pożarnej;
-  - 7) pracowników jednostek ochrony przeciwpożarowej, o których mowa w art. 15 pkt 1a–5 i 8 ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej (Dz. U. z 2025 r. poz. 188).
+  - 7) pracowników jednostek ochrony przeciwpożarowej, o których mowa w art. 15 pkt 1a–5 i 8 ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej (Dz. U. z 2025 r. poz. 188 oraz z 2026 r. poz. 815).
 - 4. Wiek emerytalny, o którym mowa w ust. 1, rodzaje prac lub stanowisk oraz warunki, na podstawie których osobom wymienionym w ust. 2 i 3 przysługuje prawo do emerytury, ustala się na podstawie przepisów dotychczasowych.
 - 4a. (utracił moc)
 - 5. Odrębne przepisy określają zasady przechodzenia na emeryturę, bez względu na wiek, nauczycieli urodzonych przed dniem 1 stycznia 1949 r.
@@ -538,7 +511,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1749, z 2026 r. po
 
 **Art. 39.** Ubezpieczonemu urodzonemu przed dniem 1 stycznia 1949 r., spełniającemu warunek określony w art. 27 pkt 2 i niespełniającemu warunków wymaganych do uzyskania górniczej emerytury na podstawie art. 50a, który ma co najmniej 5 lat:
 
-  – wiek emerytalny, o którym mowa w art. 27 pkt 1, obniża się o 6 miesięcy za każdy rok takiej pracy, nie więcej jednak niż o 15 lat.
+  – wiek emerytalny, o którym mowa w art. 27 pkt 1, obniża się o 6 miesięcy za każdy rok takiej pracy, niewięcej jednak niż o 15 lat.
 - 1) pracy górniczej, o której mowa w art. 50c ust. 1, wykonywanej pod ziemią stale i w pełnym wymiarze czasu pracy, albo
 - 2) pracy górniczej, o której mowa w art. 50c ust. 1 pkt 4 i 5, wykonywanej stale i w pełnym wymiarze czasu pracy na odkrywce w kopalniach siarki i węgla brunatnego oraz w kopalniach otworowych siarki
 
@@ -559,8 +532,7 @@ Państwowe” w okresie od dnia 1 września 1999 r. do dnia wpisu spółki „Po
 Koleje Państwowe Spółka Akcyjna” do rejestru handlowego.
 - 2. Zatrudnienie pracowników kolejowych w jednostkach (komórkach) organizacyjnych, określonych w ust. 1, zwanych dalej „kolejowymi jednostkami
 organizacyjnymi”, uważa się w rozumieniu ustawy za zatrudnienie na kolei.
-- 3. Od dnia wpisu spółki „Polskie Koleje Państwowe Spółka Akcyjna” do rejestru handlowego pracownikami kolejowymi, w rozumieniu ustawy, są również pracownicy zatrudnieni w tej spółce oraz w innych podmiotach wydzielonych z tej spółki na podstawie ustawy z dnia 8 września 2000 r. o komercjalizacji, restrukturyzacji i prywatyzacji przedsiębiorstwa państwowego „Polskie Koleje
-Państwowe” (Dz. U. z 2024 r. poz. 561).
+- 3. Od dnia wpisu spółki „Polskie Koleje Państwowe Spółka Akcyjna” do rejestru handlowego pracownikami kolejowymi, w rozumieniu ustawy, są również pracownicy zatrudnieni w tej spółce oraz w innych podmiotach wydzielonych z tej spółki na podstawie ustawy z dnia 8 września 2000 r. o komercjalizacji i restrukturyzacji przedsiębiorstwa państwowego „Polskie Koleje Państwowe” (Dz. U. z 2026 r. poz. 967).
 
 **Art. 43.**
 
@@ -569,17 +541,17 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 
 **Art. 44.** Za okresy równorzędne z okresami zatrudnienia na kolei uważa się okresy:
 
-- 1) pobierania – po ustaniu zatrudnienia na kolei w wymiarze czasu pracy nie niższym niż połowa obowiązującego w danym zawodzie – zasiłku chorobowego, macierzyńskiego lub opiekuńczego z tytułu tego zatrudnienia;
+- 1) pobierania – po ustaniu zatrudnienia na kolei w wymiarze czasu pracy nieniższym niż połowa obowiązującego w danym zawodzie – zasiłku chorobowego, macierzyńskiego lub opiekuńczego z tytułu tego zatrudnienia;
 - 2) pobierania renty chorobowej przyznanej przez właściwą kolejową jednostkę organizacyjną;
 - 3) wykonywania przed dniem 1 stycznia 1975 r. pracy w kolejowej jednostce organizacyjnej na podstawie umowy o naukę zawodu, przyuczenia do określonej pracy lub odbycia wstępnego stażu pracy;
 - 4) zatrudnienia lub pełnienia funkcji z wyboru w związkach zawodowych w czasie bezpłatnego urlopu udzielonego pracownikowi na ten cel;
-- 5) zatrudnienia, jednak nie dłuższego niż 5 lat, licząc od ustania zatrudnienia na kolei, jeżeli zatrudnienie na kolei ustało wskutek:
+- 5) zatrudnienia, jednak niedłuższego niż 5 lat, licząc od ustania zatrudnienia na kolei, jeżeli zatrudnienie na kolei ustało wskutek:
   - a) przejścia za zgodą kolejowej jednostki organizacyjnej do zatrudnienia w resorcie komunikacji niebędącego zatrudnieniem na kolei,
   - b) przejścia z zatrudnienia na kolei do zatrudnienia w urzędach naczelnych i centralnych organów administracji państwowej,
   - c) nawiązania stosunku pracy na podstawie wyboru,
   - d) przejścia za zgodą kolejowej jednostki organizacyjnej do zatrudnienia na kolejach użytku niepublicznego,
   - e) przejścia za zgodą kolejowej jednostki organizacyjnej do zatrudnienia w innych resortach w celu zorganizowania lub budowy transportu kolejowego;
-- 6) zatrudnienia, jednak nie dłuższego niż 5 lat, w jednostkach (komórkach) organizacyjnych resortu komunikacji niebędących kolejowymi jednostkami organizacyjnymi, jeżeli nastąpiła zmiana tego zatrudnienia na zatrudnienie na kolei i jeżeli okres 5 lat zatrudnienia w tych jednostkach nie podlega zaliczeniu na podstawie pkt 5 lit. a;
+- 6) zatrudnienia, jednak niedłuższego niż 5 lat, w jednostkach (komórkach) organizacyjnych resortu komunikacji niebędących kolejowymi jednostkami organizacyjnymi, jeżeli nastąpiła zmiana tego zatrudnienia na zatrudnienie na kolei i jeżeli okres 5 lat zatrudnienia w tych jednostkach nie podlega zaliczeniu na podstawie pkt 5 lit. a;
 - 7) zatrudnienia w międzynarodowych organizacjach kolejowych i w zagranicznych placówkach kolejowych po oddelegowaniu do tego zatrudnienia z zatrudnienia na kolei;
 - 8) wykonywania zatrudnienia za granicą przez specjalistów w czasie trwania stosunku pracy z kolejową jednostką organizacyjną;
 - 9) niewykonywania pracy na kolei, jeżeli za okresy te przysługuje wynagrodzenie w wyniku przywrócenia do pracy albo odszkodowanie;
@@ -640,14 +612,14 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 
 **Art. 50ba.** Ilekroć w ustawie jest mowa o:
 
-- 1) kopalni – oznacza to zakład górniczy w rozumieniu art. 6 ust. 1 pkt 18 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze (Dz. U. z 2024 r. poz. 1290 oraz z 2025 r. poz. 769 i 1023);
+- 1) kopalni – oznacza to zakład górniczy w rozumieniu art. 6 ust. 1 pkt 18 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze (Dz. U. z 2026 r. poz. 69);
 - 2) odkrywce – oznacza to odkrywkowy zakład górniczy.
 
 **Art. 50c.**
 
 - 1. Za pracę górniczą uważa się zatrudnienie:
   - 1) pod ziemią w kopalniach węgla, rud, kruszców, surowców ogniotrwałych, glin szlachetnych, kaolinów, magnezytów, gipsu, anhydrytu, soli kamiennej i potasowej, fosforytów oraz barytu;
-  - 2) pod ziemią i przy głębieniu szybów w przedsiębiorstwach budowy kopalń określonych w pkt 1 oraz pod ziemią w przed-siębiorstwach i innych podmiotach wykonujących dla tych kopalń roboty górnicze lub przy budowie szybów;
+  - 2) pod ziemią i przy głębieniu szybów w przedsiębiorstwach budowy kopalń określonych w pkt 1 oraz pod ziemią w przedsiębiorstwach i innych podmiotach wykonujących dla tych kopalń roboty górnicze lub przy budowie szybów;
   - 3) pod ziemią w przedsiębiorstwach montażowych, przedsiębiorstwach maszyn górniczych, zakładach naprawczych i innych podmiotach wykonujących dla kopalń określonych w pkt 1 podziemne roboty budowlano-montażowe, roboty przy naprawie maszyn i wdrażaniu nowych urządzeń; pracownikom zatrudnionym w tych przedsiębiorstwach, zakładach i innych podmiotach uznaje się za pracę górniczą te miesiące zatrudnienia, w których co najmniej połowę dniówek roboczych przepracowali pod ziemią;
   - 4) na odkrywce w kopalniach siarki i węgla brunatnego przy ręcznym lub zmechanizowanym urabianiu, ładowaniu oraz przewozie nadkładu i złoża, przy pomiarach w zakresie miernictwa górniczego oraz przy bieżącej konserwacji agregatów i urządzeń wydobywczych, a także w kopalniach otworowych siarki oraz w przedsiębiorstwach i innych podmiotach wykonujących roboty górnicze dla kopalń siarki i węgla brunatnego, na stanowiskach określonych w drodze rozporządzenia przez ministra właściwego do spraw gospodarki surowcami energetycznymi w porozumieniu z ministrem właściwym do spraw zabezpieczenia społecznego;
   - 5) pod ziemią na stanowiskach dozoru ruchu oraz kierownictwa ruchu kopalń, przedsiębiorstw i innych podmiotów określonych w pkt 1–3, a także w kopalniach siarki i węgla brunatnego oraz w przedsiębiorstwach i innych podmiotach, o których mowa w pkt 4, na stanowiskach określonych w drodze rozporządzenia przez ministra właściwego do spraw gospodarki surowcami energetycznymi w porozumieniu z ministrem właściwym do spraw zabezpieczenia społecznego;
@@ -657,7 +629,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
   - 9) na stanowiskach instruktorów zawodu w górniczych polach szkoleniowych pod ziemią oraz w kopalniach siarki i węgla brunatnego.
 - 2. Za pracę równorzędną z pracą górniczą uważa się:
   - 1) zatrudnienie na stanowiskach wymagających kwalifikacji inżyniera lub technika w zakresie górnictwa w urzędach górniczych, jeżeli zatrudnienie jest związane z wykonywaniem czynności inspekcyjno-technicznych w kopalniach, przedsiębiorstwach i innych podmiotach określonych w ust. 1 pkt 1–4, pod warunkiem uprzedniego przepracowania w kopalniach, przedsiębiorstwach i innych podmiotach określonych w ust. 1 pkt 1–4 co najmniej 10 lat pod ziemią, na odkrywce w kopalniach siarki lub węgla brunatnego, a także w kopalniach otworowych siarki albo na stanowiskach dozoru lub kierownictwa ruchu;
-  - 2) zatrudnienie przy innych pracach, nie dłuższe niż 5 lat, do których pracownicy wykonujący prace określone w ust. 1 i w pkt 1 i 2 przeszli w związku z likwidacją kopalni, zakładu górniczego, przedsiębiorstwa lub innego podmiotu, o którym mowa w ust. 1 pkt 1–4.
+  - 2) zatrudnienie przy innych pracach, niedłuższe niż 5 lat, do których pracownicy wykonujący prace określone w ust. 1 i w pkt 1 i 2 przeszli w związku z likwidacją kopalni, zakładu górniczego, przedsiębiorstwa lub innego podmiotu, o którym mowa w ust. 1 pkt 1–4.
 - 3. Za pracowników zatrudnionych na stanowiskach wymagających kwalifikacji inżyniera lub technika w zakresie górnictwa w jednostkach organizacyjnych określonych w ust. 2 pkt 1 uważa się osoby, które posiadają tytuł inżyniera lub technika i są zatrudnione zgodnie z posiadanymi kwalifikacjami w zakresie górnictwa.
 - 4. Okresy pracy górniczej wymienionej w ust. 1 pkt 1–4 wykonywanej za granicą traktuje się na równi z okresami takiej pracy wykonywanej w kraju, jeżeli spełnione są warunki określone w ustawie, wymagane do uwzględnienia tych okresów pracy przy ustalaniu prawa do świadczeń.
 
@@ -669,7 +641,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 - 1a. Przez przodek rozumie się obszar wyrobiska górniczego, w którym są wykonywane prace bezpośrednio związane z wydobywaniem kopaliny lub drążeniem tego wyrobiska, w tym ścianę, a w odkrywkach również obszar związany bezpośrednio z urabianiem kopaliny, nadkładu lub skał otaczających oraz ze zwałowaniem, w tym formowaniem korpusu zwału, a także strefę przyprzodkową stanowiącą obszar bezpośrednio przyległy do przodka, ustalony w kopalni na podstawie organizacyjno-technicznych metod wykonywania robót górniczych, w której są wykonywane prace związane z odstawą urobku oraz utrzymaniem wyrobiska.
 - 2. Okresy pracy wymienione w ust. 1 pkt 2 zalicza się w wymiarze półtorakrotnym również tym pracownikom dozoru ruchu i kierownictwa ruchu kopalń, którzy pracują przez co najmniej połowę dniówek roboczych w miesiącu pod ziemią, w kopalniach siarki lub w kopalniach węgla brunatnego.
 - 3. Minister właściwy do spraw gospodarki surowcami energetycznymi w porozumieniu z ministrem właściwym do spraw zabezpieczenia społecznego, w drodze rozporządzenia, określi szczegółowo stanowiska pracy, na których zatrudnienie zalicza się zgodnie z ust. 1 i 2 w wymiarze półtorakrotnym.
-- 4. Minister właściwy do spraw gospodarki surowcami energetycznymi w porozumieniu z ministrem właściwym do spraw zabezpieczenia społecznego, określi, w drodze rozporządzenia, zasady ewidencjonowania przez pracodawców okresów zatrudnienia na stanowiskach, na których okresy pracy górniczej zalicza się w wymiarze półtorakrotnym przy ustalaniu prawa do górniczej emerytury, oraz na niektórych innych stanowiskach pracy górniczej.
+- 4. Minister właściwy do spraw gospodarki surowcami energetycznymi w porozumieniu z ministrem właściwym do spraw zabezpieczenia społecznego określi, w drodze rozporządzenia, zasady ewidencjonowania przez pracodawców okresów zatrudnienia na stanowiskach, na których okresy pracy górniczej zalicza się w wymiarze półtorakrotnym przy ustalaniu prawa do górniczej emerytury, oraz na niektórych innych stanowiskach pracy górniczej.
 
 **Art. 50e.**
 
@@ -692,7 +664,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
   - 2) 1,8 za każdy rok pracy, o której mowa w art. 50d;
   - 3) 1,4 za każdy rok pracy w pełnym wymiarze czasu pracy, o której mowa w art. 50c ust. 1 pkt 1–3 i 5–9, wykonywanej częściowo na powierzchni i częściowo pod ziemią;
   - 4) 1,2 za każdy rok pracy, o której mowa w art. 50c ust. 1 pkt 4 i 5, wykonywanej stale i w pełnym wymiarze czasu pracy na odkrywce w kopalniach siarki i węgla brunatnego, w kopalniach otworowych siarki oraz w przedsiębiorstwach i innych podmiotach wykonujących roboty górnicze dla kopalń siarki i węgla brunatnego.
-- 2. Przy ustalaniu wysokości górniczych emerytur łączny okres pracy obliczony z zastosowaniem przeliczników, o których mowa w ust. 1, uwzględnia się w wymiarze nie dłuższym niż 45 lat.
+- 2. Przy ustalaniu wysokości górniczych emerytur łączny okres pracy obliczony z zastosowaniem przeliczników, o których mowa w ust. 1, uwzględnia się w wymiarze niedłuższym niż 45 lat.
 
 **Art. 52.**
 
@@ -700,7 +672,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
   pod warunkiem wykonywania takiej pracy co najmniej przez 5 lat, z zastrzeżeniem ust. 2.
   - 1) 1,5 za każdy rok pracy górniczej wykonywanej pod ziemią stale i w pełnym wymiarze czasu pracy,
   - 2) 1,8 za każdy rok pracy górniczej wykonywanej pod ziemią, o której mowa w art. 50d ust. 1,
-- 2. Przy ustalaniu wysokości emerytur łączny okres pracy obliczony z zastosowaniem przeliczników, o których mowa w ust. 1, uwzględnia się w wymiarze nie dłuższym niż 40 lat.
+- 2. Przy ustalaniu wysokości emerytur łączny okres pracy obliczony z zastosowaniem przeliczników, o których mowa w ust. 1, uwzględnia się w wymiarze niedłuższym niż 40 lat.
 
 **Art. 53.**
 
@@ -732,8 +704,8 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 **Art. 56.**
 
 - 1. Osobie, której przy ustalaniu prawa do emerytury uwzględniono okresy pracy w gospodarstwie rolnym określone w art. 10, oblicza się wysokość przysługującego świadczenia jako część świadczenia obliczonego w myśl art. 53, z uwzględnieniem okresów pracy w gospodarstwie rolnym, proporcjonalnie do udziału okresów składkowych i nieskładkowych w okresie stanowiącym sumę okresów składkowych, nieskładkowych i uwzględnionych okresów pracy w gospodarstwie rolnym.
-- 2. Przepisu ust. 1 nie stosuje się do osoby, która udowodniła co najmniej: 20 lat – kobieta lub 25 lat – mężczyzna okresów składkowych albo okresów składkowych uzupełnionych okresami nieskładkowymi w rozmiarze nie większym niż określony w art. 5 ust. 2, lecz wysokość przysługującej jej emerytury oblicza się w myśl art. 53, z uwzględnieniem okresów składkowych i nieskładkowych, bez uwzględnienia okresów pracy w gospodarstwie rolnym.
-- 3. Świadczenie, którego wysokość ustalono w myśl ust. 1 lub 2, zwiększa się o kwotę odpowiadającą części składkowej emerytury ustalonej według zasad wymiaru określonych w przepisach o ubezpieczeniu społecznym rolników, z uwzględnieniem całego udowodnionego okresu pracy w gospodarstwie rolnym, z tym że okresy prowadzenia gospodarstwa rolnego lub pracy w gospodarstwie rolnym – bez podlegania innemu ubezpieczeniu społecznemu – po ukończeniu 16 roku życia, przypadające przed dniem 1 lipca 1977 r., uwzględnia się, jeżeli przypadają nie wcześniej niż 25 lat przed ustaleniem prawa do emerytury.
+- 2. Przepisu ust. 1 nie stosuje się do osoby, która udowodniła co najmniej: 20 lat – kobieta lub 25 lat – mężczyzna okresów składkowych albo okresów składkowych uzupełnionych okresami nieskładkowymi w rozmiarze niewiększym niż określony w art. 5 ust. 2, lecz wysokość przysługującej jej emerytury oblicza się w myśl art. 53, z uwzględnieniem okresów składkowych i nieskładkowych, bez uwzględnienia okresów pracy w gospodarstwie rolnym.
+- 3. Świadczenie, którego wysokość ustalono w myśl ust. 1 lub 2, zwiększa się o kwotę odpowiadającą części składkowej emerytury ustalonej według zasad wymiaru określonych w przepisach o ubezpieczeniu społecznym rolników, z uwzględnieniem całego udowodnionego okresu pracy w gospodarstwie rolnym, z tym że okresy prowadzenia gospodarstwa rolnego lub pracy w gospodarstwie rolnym – bez podlegania innemu ubezpieczeniu społecznemu – po ukończeniu 16 roku życia, przypadające przed dniem 1 lipca 1977 r., uwzględnia się, jeżeli przypadają niewcześniej niż 25 lat przed ustaleniem prawa do emerytury.
 - 4. Jeżeli okresy składkowe i nieskładkowe nie zostały uzupełnione okresami wymienionymi w art. 10, emerytura ulega zwiększeniu za okres opłacania składek na Fundusz Emerytalny Rolników, Fundusz Ubezpieczenia Społecznego Rolników i ubezpieczenie emerytalno-rentowe rolników. Zwiększenie to ustala się według zasad wymiaru przewidzianych dla części składkowej w przepisach, o których mowa w ust. 3.
 - 5. Zwiększenie, o którym mowa w ust. 4, nie przysługuje osobie mającej ustalone prawo do emerytury lub renty na podstawie przepisów o ubezpieczeniu społecznym rolników.
 - 6. Zwiększenie, o którym mowa w ust. 4, przyznaje się na wniosek zainteresowanego.
@@ -750,7 +722,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 - 1. Renta z tytułu niezdolności do pracy przysługuje ubezpieczonemu, który spełnił łącznie następujące warunki:
   - 1) jest niezdolny do pracy;
   - 2) ma wymagany okres składkowy i nieskładkowy;
-  - 3) niezdolność do pracy powstała w okresach, o których mowa w art. 6 ust. 1 pkt 1 i 2, pkt 3 lit. b, pkt 4, 6, 7 i 9, ust. 2 pkt 1, 3–8 i pkt 9 lit. a, pkt 10 lit. a, pkt 11, 12 i pkt 13 lit. a, pkt 14 lit. a i pkt 15–17 oraz art. 7 pkt 1–3, pkt 5 lit. a, pkt 6 i 12, oraz w okresach pobierania świadczenia pielęgnacyjnego lub specjalnego zasiłku opiekuńczego określonych w przepisach o świadczeniach rodzinnych lub zasiłku dla opiekuna określonego w przepisach o ustaleniu i wypłacie zasiłków dla opiekunów, za które nie było obowiązku opłacania składek na ubezpieczenia emerytalne i rentowe, albo nie później niż w ciągu 18 miesięcy od ustania tych okresów;
+  - 3) niezdolność do pracy powstała w okresach, o których mowa w art. 6 ust. 1 pkt 1 i 2, pkt 3 lit. b, pkt 4, 6, 7 i 9, ust. 2 pkt 1, 3–8 i pkt 9 lit. a, pkt 10 lit. a, pkt 11, 12 i pkt 13 lit. a, pkt 14 lit. a i pkt 15–17 oraz art. 7 pkt 1–3, pkt 5 lit. a, pkt 6 i 12, oraz w okresach pobierania świadczenia pielęgnacyjnego lub specjalnego zasiłku opiekuńczego określonych w przepisach o świadczeniach rodzinnych lub zasiłku dla opiekuna określonego w przepisach o ustaleniu i wypłacie zasiłków dla opiekunów, za które nie było obowiązku opłacania składek na ubezpieczenia emerytalne i rentowe, albo niepóźniej niż w ciągu 18 miesięcy od ustania tych okresów;
   - 4) nie ma ustalonego prawa do emerytury z Funduszu lub nie spełnia warunków do jej uzyskania.
 - 2. Przepisu ust. 1 pkt 3 nie stosuje się do ubezpieczonego, który udowodnił okres składkowy i nieskładkowy wynoszący co najmniej 20 lat dla kobiety lub 25 lat dla mężczyzny oraz jest całkowicie niezdolny do pracy.
 
@@ -764,7 +736,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
   - 2) zwykłego wykonywania funkcji lub zadań zawodowych albo społecznych;
   - 3) zwykłego spożywania posiłków;
   - 4) odbywania nauki lub studiów.
-- 3. Ustalenia okoliczności i przyczyn wypadku w drodze do pracy lub z pracy dokonują w karcie wypadku w drodze do pracy lub z pracy pracodawcy w stosunku do ubezpieczonych, będących pracownikami, a w stosunku do pozostałych ubezpieczonych podmioty określone w art. 5 ust. 1 ustawy z dnia 30 października 2002 r. o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych (Dz. U. z 2025 r. poz. 257, 620 i 1083).
+- 3. Ustalenia okoliczności i przyczyn wypadku w drodze do pracy lub z pracy dokonują w karcie wypadku w drodze do pracy lub z pracy pracodawcy w stosunku do ubezpieczonych, będących pracownikami, a w stosunku do pozostałych ubezpieczonych podmioty określone w art. 5 ust. 1 ustawy z dnia 30 października 2002 r. o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych (Dz. U. z 2025 r. poz. 1644 oraz z 2026 r. poz. 26).
 - 4. Minister właściwy do spraw zabezpieczenia społecznego określi, w drodze rozporządzenia, szczegółowe zasady, tryb uznawania zdarzenia za wypadek w drodze do pracy lub z pracy, sposób jego dokumentowania, wzór karty wypadku w drodze do pracy lub z pracy oraz termin jej sporządzania, biorąc pod uwagę konieczność zapewnienia jednolitości sposobu informowania o zaistnieniu wypadku.
 
 **Art. 58.**
@@ -789,7 +761,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 **Art. 60.**
 
 - 1. Osobie spełniającej warunki określone w art. 57, w stosunku do której orzeczono celowość przekwalifikowania zawodowego ze względu na niezdolność do pracy w dotychczasowym zawodzie, przysługuje renta szkoleniowa przez okres 6 miesięcy, z zastrzeżeniem ust. 2 i 4.
-- 2. Okres 6 miesięcy, o którym mowa w ust. 1, ulega wydłużeniu na czas niezbędny do przekwalifikowania zawodowego, nie dłużej niż o 30 miesięcy.
+- 2. Okres 6 miesięcy, o którym mowa w ust. 1, ulega wydłużeniu na czas niezbędny do przekwalifikowania zawodowego, niedłużej niż o 30 miesięcy.
 - 3. Przedłużenie prawa do renty, o którym mowa w ust. 2, następuje na podstawie wniosku starosty.
 - 4. Okres 6 miesięcy, o którym mowa w ust. 1, może ulec skróceniu, jeżeli przed upływem tego okresu starosta zawiadomi organ rentowy:
   - 1) o braku możliwości przekwalifikowania do innego zawodu;
@@ -844,7 +816,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 
 - 1. Dzieci własne, dzieci drugiego małżonka i dzieci przysposobione mają prawo do renty rodzinnej:
   - 1) do ukończenia 16 lat;
-  - 2) do ukończenia nauki w szkole, jeżeli przekroczyły 16 lat życia, nie dłużej jednak niż do osiągnięcia 25 lat życia, albo
+  - 2) do ukończenia nauki w szkole, jeżeli przekroczyły 16 lat życia, niedłużej jednak niż do osiągnięcia 25 lat życia, albo
   - 3) bez względu na wiek, jeżeli stały się całkowicie niezdolne do pracy oraz do samodzielnej egzystencji lub całkowicie niezdolne do pracy w okresie, o którym mowa w pkt 1 lub 2.
 - 2. Jeżeli dziecko osiągnęło 25 lat życia, będąc na ostatnim roku studiów w szkole wyższej, prawo do renty rodzinnej przedłuża się do zakończenia tego roku studiów.
 
@@ -860,11 +832,11 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 - 1. Wdowa ma prawo do renty rodzinnej, jeżeli:
   - 1) w chwili śmierci męża osiągnęła wiek 50 lat lub była niezdolna do pracy albo
   - 2) wychowuje co najmniej jedno z dzieci, wnuków lub rodzeństwa uprawnione do renty rodzinnej po zmarłym mężu, które nie osiągnęło 16 lat, a jeżeli kształci się w szkole – 18 lat życia, lub jeżeli sprawuje pieczę nad dzieckiem całkowicie niezdolnym do pracy oraz do samodzielnej egzystencji lub całkowicie niezdolnym do pracy, uprawnionym do renty rodzinnej.
-- 2. Prawo do renty rodzinnej nabywa również wdowa, która osiągnęła wiek 50 lat lub stała się niezdolna do pracy po śmierci męża, nie później jednak niż w ciągu 5 lat od jego śmierci lub od zaprzestania wychowywania osób wymienionych w ust. 1 pkt 2.
+- 2. Prawo do renty rodzinnej nabywa również wdowa, która osiągnęła wiek 50 lat lub stała się niezdolna do pracy po śmierci męża, niepóźniej jednak niż w ciągu 5 lat od jego śmierci lub od zaprzestania wychowywania osób wymienionych w ust. 1 pkt 2.
 - 3. Małżonka rozwiedziona lub wdowa, która do dnia śmierci męża nie pozostawała z nim we wspólności małżeńskiej, ma prawo do renty rodzinnej, jeżeli oprócz spełnienia warunków określonych w ust. 1 lub 2 miała w dniu śmierci męża prawo do alimentów z jego strony ustalone wyrokiem lub ugodą sądową.
 - 4. Wdowa niespełniająca warunków do renty rodzinnej określonych w ust. 1 lub 2 i niemająca niezbędnych źródeł utrzymania ma prawo do okresowej renty rodzinnej:
   - 1) przez okres jednego roku od chwili śmierci męża;
-  - 2) w okresie uczestniczenia w zorganizowanym szkoleniu mającym na celu uzyskanie kwalifikacji do wykonywania pracy zarobkowej, nie dłużej jednak niż przez 2 lata od chwili śmierci męża.
+  - 2) w okresie uczestniczenia w zorganizowanym szkoleniu mającym na celu uzyskanie kwalifikacji do wykonywania pracy zarobkowej, niedłużej jednak niż przez 2 lata od chwili śmierci męża.
 - 5. Przepisy ust. 1–4 stosuje się odpowiednio do wdowca.
 
 **Art. 71.** Rodzice mają prawo do renty rodzinnej, jeżeli:
@@ -881,13 +853,13 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
   - 2) dla dwóch osób uprawnionych – 90 % świadczenia, które przysługiwałoby zmarłemu;
   - 3) dla trzech lub więcej osób uprawnionych – 95 % świadczenia, które przysługiwałoby zmarłemu.
 - 2. Za kwotę świadczenia, które przysługiwałoby zmarłemu, uważa się kwotę emerytury, z zastrzeżeniem ust. 3 i 3a, lub renty z tytułu całkowitej niezdolności do pracy.
-- 2a. W razie śmierci osoby pobierającej emeryturę częściową lub spełniającej warunki do uzyskania tej emerytury, za kwotę świadczenia, które przysługiwałoby zmarłemu, uważa się kwotę emerytury ustaloną zgodnie z art. 26 dla celów obli-czenia emerytury częściowej, z zastrzeżeniem ust. 3, w pełnej wysokości.
+- 2a. W razie śmierci osoby pobierającej emeryturę częściową lub spełniającej warunki do uzyskania tej emerytury, za kwotę świadczenia, które przysługiwałoby zmarłemu, uważa się kwotę emerytury ustaloną zgodnie z art. 26 dla celów obliczenia emerytury częściowej, z zastrzeżeniem ust. 3, w pełnej wysokości.
 - 3. Jeżeli emerytura zmarłego została obliczona wraz ze zwiększeniami, o których mowa w art. 26a lub art. 56 ust. 3 i 4, rentę rodzinną oblicza się jako procent świadczenia zmarłego w wysokości pomniejszonej o te zwiększenia, odpowiednio do liczby uprawnionych do renty. Tak obliczoną rentę rodzinną uzupełnia się do wysokości uwzględniającej 50 % zwiększenia, które przysługiwałoby zmarłemu.
 - 3a. Podstawę obliczenia emerytury, która przysługiwałaby osobie zmarłej, pomniejsza się o część kwoty środków zewidencjonowanych na subkoncie, o którym mowa w art. 40a ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, które zostały wypłacone w ramach podziału środków w razie rozwodu, unieważnienia małżeństwa albo w przypadku śmierci osoby, dla której Zakład prowadzi to subkonto.
 - 3b. Przepis ust. 3a stosuje się odpowiednio do wypłaty gwarantowanej, o której mowa w art. 25b ust. 3.
 - 4. Przepis ust. 3 stosuje się odpowiednio do obliczania renty rodzinnej po osobach mających ustalone prawo do emerytury lub renty z tytułu niezdolności do pracy na podstawie przepisów, o których mowa w art. 195.
 - 5. Renty rodzinne wypłaca się z Funduszu, z tym że koszty tych rent podlegają odpowiedniej refundacji:
-  - 1) w części odpowiadającej zwiększeniu, o którym mowa w ust. 3 i 4, oraz w części odpowiadającej okresom pracy w gos-podarstwie rolnym uwzględnionym w myśl art. 63 ust. 1 – z funduszu emerytalno-rentowego określonego w przepisach o ubezpieczeniu społecznym rolników;
+  - 1) w części odpowiadającej zwiększeniu, o którym mowa w ust. 3 i 4, oraz w części odpowiadającej okresom pracy w gospodarstwie rolnym uwzględnionym w myśl art. 63 ust. 1 – z funduszu emerytalno-rentowego określonego w przepisach o ubezpieczeniu społecznym rolników;
   - 2) w części odpowiadającej podwyższeniu do kwoty świadczenia najniższego – z budżetu państwa.
 
 **Art. 74.**
@@ -941,7 +913,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 
 **Art. 79.**
 
-- 1. W razie poniesienia kosztów pogrzebu przez inną osobę niż wymieniona w art. 77 ust. 1 pkt 4, pracodawcę, dom pomocy społecznej, gminę, powiat, osobę prawną kościoła lub związku wyznaniowego, zasiłek pogrzebowy przysługuje w wysokości udokumentowanych kosztów pogrzebu, nie wyższej jednak niż określona w art. 80.
+- 1. W razie poniesienia kosztów pogrzebu przez inną osobę niż wymieniona w art. 77 ust. 1 pkt 4, pracodawcę, dom pomocy społecznej, gminę, powiat, osobę prawną kościoła lub związku wyznaniowego, zasiłek pogrzebowy przysługuje w wysokości udokumentowanych kosztów pogrzebu, niewyższej jednak niż określona w art. 80.
 - 2. Jeżeli pogrzeb organizowany był na koszt Państwa, organizacji politycznej lub społecznej, lecz osoby, o których mowa w art. 77 ust. 1 pkt 4, poniosły również część jego kosztów, przysługuje im zasiłek w wysokości określonej w art. 80.
 
 **Art. 80.**
@@ -992,7 +964,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 - 3. Kwoty najniższych świadczeń, o których mowa w ust. 1–2a, podwyższa się przy zastosowaniu wskaźnika waloryzacji, o którym mowa w art. 89–94.
 - 4. Świadczenia ustalone w kwotach niższych niż określone w ust. 1–3, w tym także świadczenia ustalone wraz ze zwiększeniami, o których mowa w art. 56 ust. 3 i 4 oraz w art. 73 ust. 3 i 4, podwyższa się do tych kwot z urzędu, a jeżeli ich wypłata była wstrzymana – po wznowieniu wypłaty.
 - 5. Przepis ust. 4 stosuje się do świadczeń przyznanych zgodnie z postanowieniami umów międzynarodowych ubezpieczonym zamieszkałym w Polsce, w taki sposób, aby suma świadczenia przyznanego na podstawie ustawy i świadczenia zagranicznego nie była niższa od kwoty świadczeń określonych w ust. 1–3.
-- 6. Emerytury przysługującej z Funduszu nie podwyższa się do kwoty najniższej emerytury, jeżeli przysługuje ona osobie, która ma ustalone prawo do emerytury wojskowej obliczonej według zasad określonych w art. 15a ustawy z dnia 10 grudnia 1993 r. o zaopatrzeniu emerytalnym żołnierzy zawodowych oraz ich rodzin (Dz. U. z 2025 r. poz. 305) lub do emerytury policyjnej obliczonej według zasad określonych w art. 15a i art. 15d ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin (Dz. U. z 2024 r. poz. 1121, 1243, 1562 i 1871 oraz z 2025 r. poz. 1366).
+- 6. Emerytury przysługującej z Funduszu nie podwyższa się do kwoty najniższej emerytury, jeżeli przysługuje ona osobie, która ma ustalone prawo do emerytury wojskowej obliczonej według zasad określonych w art. 15a ustawy z dnia 10 grudnia 1993 r. o zaopatrzeniu emerytalnym żołnierzy zawodowych oraz ich rodzin (Dz. U. z 2025 r. poz. 305 oraz z 2026 r. poz. 26) lub do emerytury policyjnej obliczonej według zasad określonych w art. 15a i art. 15d ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin (Dz. U. z 2026 r. poz. 505).
 
 **Art. 86.**
 
@@ -1079,7 +1051,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 - 2. Osoba uprawniona ma prawo do wypłaty świadczeń na zasadach określonych w ust. 1 w przypadku:
   - 1) osiągnięcia wieku emerytalnego określonego w art. 24 ust. 1;
   - 2) pozostawania we wspólności małżeńskiej do dnia śmierci małżonka;
-  - 3) nabycia prawa do renty rodzinnej po zmarłym małżonku nie wcześniej niż 5 lat przed osiągnięciem wieku emerytalnego określonego w art. 24 ust. 1.
+  - 3) nabycia prawa do renty rodzinnej po zmarłym małżonku niewcześniej niż 5 lat przed osiągnięciem wieku emerytalnego określonego w art. 24 ust. 1.
 - 3. Wypłata świadczeń na zasadach określonych w ust. 1 ustaje z dniem poprzedzającym dzień zawarcia nowego związku małżeńskiego przez osobę uprawnioną.
 - 4. Wysokość sumy świadczeń, o których mowa w ust. 1, nie może przekroczyć trzykrotności kwoty najniższej emerytury, o której mowa w art. 85 ust. 2.
 - 5. Do limitu ustalonych świadczeń w zbiegu, o którym mowa w ust. 4, uwzględnia się świadczenia, o których mowa w ust. 1 i 10, a także świadczenia wypłacane przez instytucje zagraniczne oraz świadczenia i dodatki o charakterze innym niż jednorazowe wypłacane na podstawie ustawy lub na podstawie odrębnych przepisów wraz ze świadczeniami, o których mowa w ust. 1.
@@ -1095,12 +1067,12 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
   - 5) świadczenia finansowane z Funduszu.
 - 8. W przypadku gdy suma świadczeń w zbiegu przekracza trzykrotność kwoty najniższej emerytury, o której mowa w art. 85 ust. 2, decyzje o pomniejszeniu świadczeń w celu wypłaty świadczeń w zbiegu, o których mowa w art. 95a ust. 1, wydaje organ rentowy albo organ emerytalny dokonujący pomniejszenia.
 - 9. Przepisy ust. 1–7 stosuje się do osób uprawnionych do:
-  - 1) renty rodzinnej, o której mowa w ustawie z dnia 29 maja 1974 r. o zaopatrzeniu inwalidów wojennych i wojskowych oraz ich rodzin (Dz. U. z 2025 r. poz. 195), jeśli prawo do tego świadczenia wynika z okoliczności wskazanej w art. 67 ust. 1 pkt 3;
-  - 2) renty rodzinnej, o której mowa w ustawie z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników (Dz. U. z 2025 r. poz. 197, 620, 621 i 1160), jeśli prawo do tego świadczenia wynika z okoliczności wskazanej w art. 67 ust. 1 pkt 3;
+  - 1) renty rodzinnej, o której mowa w ustawie z dnia 29 maja 1974 r. o zaopatrzeniu inwalidów wojennych i wojskowych oraz ich rodzin (Dz. U. z 2025 r. poz. 195 oraz z 2026 r. poz. 26), jeśli prawo do tego świadczenia wynika z okoliczności wskazanej w art. 67 ust. 1 pkt 3;
+  - 2) renty rodzinnej, o której mowa w ustawie z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników (Dz. U. z 2025 r. poz. 1770), jeśli prawo do tego świadczenia wynika z okoliczności wskazanej w art. 67 ust. 1 pkt 3;
   - 3) wojskowej renty rodzinnej, o której mowa w ustawie z dnia 10 grudnia 1993 r. o zaopatrzeniu emerytalnym żołnierzy zawodowych oraz ich rodzin, jeśli prawo do tego świadczenia wynika z okoliczności wskazanej w art. 67 ust. 1 pkt 3;
   - 4) policyjnej renty rodzinnej, o której mowa w ustawie z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin, jeśli prawo do tego świadczenia wynika z okoliczności wskazanej w art. 67 ust. 1 pkt 3;
   - 5) renty rodzinnej, o której mowa w ustawie z dnia 30 października 2002 r. o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych, jeśli prawo do tego świadczenia wynika z okoliczności wskazanej w art. 67 ust. 1 pkt 3;
-  - 6) renty rodzinnej, o której mowa w ustawie z dnia 30 października 2002 r. o zaopatrzeniu z tytułu wypadków lub chorób zawodowych powstałych w szczególnych okolicznościach (Dz. U. z 2025 r. poz. 173 i 620), jeśli prawo do tego świadczenia wynika z okoliczności wskazanej w art. 67 ust. 1 pkt 3;
+  - 6) renty rodzinnej, o której mowa w ustawie z dnia 30 października 2002 r. o zaopatrzeniu z tytułu wypadków lub chorób zawodowych powstałych w szczególnych okolicznościach (Dz. U. z 2025 r. poz. 1565 oraz z 2026 r. poz. 26), jeśli prawo do tego świadczenia wynika z okoliczności wskazanej w art. 67 ust. 1 pkt 3;
   - 7) świadczenia pieniężnego, o którym mowa w art. 1 ustawy z dnia 8 lutego 2023 r. o świadczeniu pieniężnym przysługującym członkom rodziny funkcjonariuszy lub żołnierzy zawodowych, których śmierć nastąpiła w związku ze służbą albo podjęciem poza służbą czynności ratowania życia lub zdrowia ludzkiego albo mienia (Dz. U. poz. 658), jeśli prawo do tego świadczenia wynika z okoliczności wskazanej w art. 67 ust. 1 pkt 3.
 - 10. Przepisy ust. 1 stosuje się do:
   - 1) emerytury lub renty przyznanej przez Prezesa Rady Ministrów na podstawie art. 82, o ile z decyzji przyznającej to świadczenie wynika, że emerytura lub renta jest wypłacana niezależnie od wypłaty innych świadczeń;
@@ -1120,7 +1092,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 
 - 1. Odrębne przepisy określają prawo do pobierania świadczeń w razie zbiegu u jednej osoby prawa do emerytury z prawem do:
   - 1) renty inwalidy wojennego i wojskowego, którego niezdolność do pracy pozostaje w związku ze służbą wojskową;
-  - 2) renty z tytułu niezdolności do pracy spowodowanej pobytem w miejscach, o których mowa w art. 3 i 4 ust. 1 ustawy z dnia 24 stycznia 1991 r. o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego (Dz. U. z 2022 r. poz. 2039);
+  - 2) renty z tytułu niezdolności do pracy spowodowanej pobytem w miejscach, o których mowa w art. 3 i 4 ust. 1 ustawy z dnia 24 stycznia 1991 r. o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego (Dz. U. z 2022 r. poz. 2039 oraz z 2026 r. poz. 26);
   - 3) renty z tytułu niezdolności do pracy spowodowanej wypadkiem przy pracy, wypadkiem w drodze do pracy lub z pracy lub chorobą zawodową.
 - 2. Odrębne przepisy określają prawo do pobierania świadczeń w razie zbiegu u jednej osoby prawa do emerytury lub renty z prawem do emerytury lub renty z ubezpieczenia społecznego rolników.
 
@@ -1129,7 +1101,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 **Art. 98.**
 
 - 1. Wstrzymanie wypłaty jednego ze świadczeń, o których mowa w art. 95, następuje od dnia, od którego przysługuje prawo do wypłaty świadczenia wyższego lub wybranego przez zainteresowanego.
-- 2. W razie zbiegu prawa do świadczeń, o których mowa w art. 96, świadczenia te wypłaca się od dnia powstania prawa do dwóch świadczeń, jednak nie wcześniej niż od miesiąca, w którym zgłoszono wniosek.
+- 2. W razie zbiegu prawa do świadczeń, o których mowa w art. 96, świadczenia te wypłaca się od dnia powstania prawa do dwóch świadczeń, jednak niewcześniej niż od miesiąca, w którym zgłoszono wniosek.
 - 3. Kwoty świadczeń wypłaconych za okres, za który przysługuje prawo do wypłaty świadczenia wyższego lub wybranego przez zainteresowanego albo więcej niż jednego świadczenia, podlegają rozliczeniu przez zaliczenie na poczet tego świadczenia lub świadczeń. Przepis art. 139 ust. 1 pkt 1 stosuje się odpowiednio.
 - 4. Rozliczenia, o którym mowa w ust. 3, dokonuje się z uwzględnieniem zasad finansowania świadczeń określonych w przepisach o systemie ubezpieczeń społecznych.
 
@@ -1183,7 +1155,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 - 5. Przepisów ust. 1–4 nie stosuje się do honorariów z tytułu działalności twórczej i artystycznej.
 - 6. Za przychód, o którym mowa w ust. 1, uważa się również kwoty pobranych zasiłków: chorobowego, macierzyńskiego i opiekuńczego oraz wynagrodzenia za czas niezdolności do pracy, wypłacanego na podstawie przepisów Kodeksu pracy, i kwoty świadczenia rehabilitacyjnego i wyrównawczego, zasiłku wyrównawczego i dodatku wyrównawczego.
 - 7. Prawo do emerytury, renty z tytułu niezdolności do pracy oraz renty rodzinnej, do której uprawniona jest jedna osoba, ulega zawieszeniu w razie osiągania przychodu w kwocie wyższej niż 130 % przeciętnego miesięcznego wynagrodzenia za kwartał kalendarzowy, ostatnio ogłoszonego przez Prezesa Głównego Urzędu Statystycznego.
-- 8. W razie osiągania przychodu w kwocie przekraczającej 70 % przeciętnego miesięcznego wynagrodzenia za kwartał kalendarzowy, ostatnio ogłoszonego przez Prezesa Głównego Urzędu Statystycznego, nie wyżej jednak niż 130 % tej kwoty, świadczenie ulega zmniejszeniu o kwotę przekroczenia, nie większą jednak niż kwota maksymalnego zmniejszenia obowiązująca w dniu 31 grudnia 1998 r. w wysokości:
+- 8. W razie osiągania przychodu w kwocie przekraczającej 70 % przeciętnego miesięcznego wynagrodzenia za kwartał kalendarzowy, ostatnio ogłoszonego przez Prezesa Głównego Urzędu Statystycznego, niewyżej jednak niż 130 % tej kwoty, świadczenie ulega zmniejszeniu o kwotę przekroczenia, niewiększą jednak niż kwota maksymalnego zmniejszenia obowiązująca w dniu 31 grudnia 1998 r. w wysokości:
   - 1) 24 % kwoty bazowej obowiązującej przy ostatniej waloryzacji w 1998 r. – dla emerytury lub renty z tytułu całkowitej niezdolności do pracy;
   - 2) 18 % kwoty bazowej, o której mowa w pkt 1 – dla renty z tytułu częściowej niezdolności do pracy;
   - 3) 20,4 % kwoty bazowej, o której mowa w pkt 1 – dla renty rodzinnej, do której uprawniona jest jedna osoba.
@@ -1196,8 +1168,8 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 
 **Art. 105.**
 
-- 1. Wysokość renty rodzinnej, przysługującej więcej niż jednej osobie, ulega zmniejszeniu w przypadku, gdy osoba uprawniona do części renty osiąga przychód w kwocie wyższej niż 70 % przeciętnego wynagrodzenia za kwartał kalendarzowy, ostatnio ogłoszonego przez Prezesa Głównego Urzędu Statystycznego, nie wyższej jednak niż 130 % tej kwoty miesięcznie.
-- 2. Zmniejszenie renty następuje poprzez zmniejszenie części renty przysługującej osobie osiągającej przychód o kwotę przekroczenia, nie więcej jednak niż o kwotę, o której mowa w art. 104 ust. 8 pkt 3, pomnożoną przez proporcję części renty rodzinnej przed dokonaniem zmniejszenia i pełnej renty rodzinnej.
+- 1. Wysokość renty rodzinnej, przysługującej więcej niż jednej osobie, ulega zmniejszeniu w przypadku, gdy osoba uprawniona do części renty osiąga przychód w kwocie wyższej niż 70 % przeciętnego wynagrodzenia za kwartał kalendarzowy, ostatnio ogłoszonego przez Prezesa Głównego Urzędu Statystycznego, niewyższej jednak niż 130 % tej kwoty miesięcznie.
+- 2. Zmniejszenie renty następuje poprzez zmniejszenie części renty przysługującej osobie osiągającej przychód o kwotę przekroczenia, niewięcej jednak niż o kwotę, o której mowa w art. 104 ust. 8 pkt 3, pomnożoną przez proporcję części renty rodzinnej przed dokonaniem zmniejszenia i pełnej renty rodzinnej.
 - 2a. Do ustalenia kwoty maksymalnego zmniejszenia renty rodzinnej wypłacanej w 25 % pełnej wysokości świadczenia zgodnie z art. 95a ust. 1 oraz do ustalenia kwoty maksymalnego zmniejszenia renty rodzinnej wypłacanej w wysokości zmniejszonej zgodnie z art. 95a ust. 7, stosuje się przepisy art. 104 ust. 8a i 8b.
 - 3. Przychód osiągany przez osobę uprawnioną do renty rodzinnej w wysokości przekraczającej kwotę równą 130 % przeciętnego wynagrodzenia za kwartał kalendarzowy, ostatnio ogłoszonego przez Prezesa Głównego Urzędu Statystycznego, powoduje zawieszenie prawa do części renty rodzinnej dla tej osoby. Wysokości części renty przysługujących pozostałym członkom rodziny nie ulegają zmianie.
 
@@ -1217,14 +1189,14 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 - 1. Jeżeli do renty rodzinnej uprawnionych jest więcej niż jedna osoba i jedna lub kilka z tych osób zgłosi wniosek o wyłączenie z kręgu osób uprawnionych do renty, prawo do renty rodzinnej ulegnie ponownemu ustaleniu z pominięciem tej osoby (osób).
 - 2. Wniosek, o którym mowa w ust. 1, jest okolicznością powodującą ustanie prawa do renty rodzinnej osób wymienionych w ust. 1. Przepis art. 134 ust. 1 pkt 1 i ust. 2 pkt 2 stosuje się odpowiednio.
 - 3. Ponowne ustalenie wysokości renty rodzinnej dla pozostałych osób uprawnionych do renty następuje od miesiąca, od którego wstrzymano wypłatę renty osobie, o której mowa w ust. 1.
-- 4. Na wniosek osoby, o której mowa w ust. 1, prawo do renty rodzinnej ulega ponownemu ustaleniu, nie wcześniej jednak niż od miesiąca zgłoszenia wniosku.
+- 4. Na wniosek osoby, o której mowa w ust. 1, prawo do renty rodzinnej ulega ponownemu ustaleniu, niewcześniej jednak niż od miesiąca zgłoszenia wniosku.
 
 **Art. 108.**
 
 - 1. Jeżeli po dniu, od którego przyznano emeryturę określoną w art. 24 lub 24a, emeryt podlegał ubezpieczeniom emerytalnemu i rentowym, wysokość świadczenia ulega ponownemu ustaleniu w sposób określony w ust. 2.
 - 2. Emerytury obliczone według zasad określonych w art. 26 powiększa się o kwotę wynikającą z podzielenia składek zewidencjonowanych na koncie ubezpieczonego po dniu ustalenia prawa do emerytury, o której mowa w art. 24 i 24a, i zwaloryzowanych zgodnie z art. 25 przez wyrażone w miesiącach średnie dalsze trwanie życia ustalone dla wieku danego ubezpieczonego w dniu złożenia wniosku o przeliczenie wysokości emerytury, z uwzględnieniem ust. 4 i 5.
 - 2a. Złożenie przez członka otwartego funduszu emerytalnego wniosku o ponowne ustalenie wysokości emerytury, o której mowa w art. 24 lub art. 24a, oznacza jednocześnie złożenie wniosku o ponowne ustalenie wysokości okresowej emerytury kapitałowej w trybie art. 25 ustawy z dnia 21 listopada 2008 r. o emeryturach kapitałowych.
-- 3. Ponowne ustalenie wysokości emerytury następuje na wniosek zgłoszony nie wcześniej niż po upływie roku kalendarzowego lub po ustaniu ubezpieczeń emerytalnego i rentowych.
+- 3. Ponowne ustalenie wysokości emerytury następuje na wniosek zgłoszony niewcześniej niż po upływie roku kalendarzowego lub po ustaniu ubezpieczeń emerytalnego i rentowych.
 - 4. Podstawę obliczenia emerytury stanowi kwota składek zaewidencjonowanych od miesiąca, od którego została podjęta wypłata emerytury po raz pierwszy, do miesiąca poprzedzającego miesiąc zgłoszenia wniosku o ponowne ustalenie emerytury.
 - 5. Przepis ust. 4 stosuje się odpowiednio do kolejnych wniosków o ustalenie emerytury w nowej wysokości.
 
@@ -1257,8 +1229,8 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 
 **Art. 113.**
 
-- 1. Ponowne ustalenie wysokości emerytury lub renty z tytułu niezdolności do pracy, poprzez doliczenie nieuwzględnionych dotychczas w wymiarze świadczenia okresów składkowych, następuje na wniosek zgłoszony nie wcześniej niż po zakończeniu kwartału kalendarzowego, jeżeli emeryt lub rencista pozostaje w ubezpieczeniu, chyba że w kwartale kalendarzowym ustało ubezpieczenie.
-- 2. Wniosek, o którym mowa w ust. 1, może być złożony nie częściej niż raz w roku kalendarzowym.
+- 1. Ponowne ustalenie wysokości emerytury lub renty z tytułu niezdolności do pracy, poprzez doliczenie nieuwzględnionych dotychczas w wymiarze świadczenia okresów składkowych, następuje na wniosek zgłoszony niewcześniej niż po zakończeniu kwartału kalendarzowego, jeżeli emeryt lub rencista pozostaje w ubezpieczeniu, chyba że w kwartale kalendarzowym ustało ubezpieczenie.
+- 2. Wniosek, o którym mowa w ust. 1, może być złożony nieczęściej niż raz w roku kalendarzowym.
 
 **Art. 114.**
 
@@ -1304,11 +1276,11 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 **Art. 116.**
 
 - 1. Postępowanie w sprawach świadczeń wszczyna się na podstawie wniosku zainteresowanego, chyba że ustawa stanowi inaczej.
-- 1a. Postępowanie o emeryturę wszczyna się z urzędu, jeżeli wiek emerytalny dla uprawnionych do świadczenia przed-emerytalnego lub zasiłku przedemerytalnego wynosi 60 lat dla kobiet i 65 lat dla mężczyzn.
+- 1a. Postępowanie o emeryturę wszczyna się z urzędu, jeżeli wiek emerytalny dla uprawnionych do świadczenia przedemerytalnego lub zasiłku przedemerytalnego wynosi 60 lat dla kobiet i 65 lat dla mężczyzn.
 - 1b. Postępowanie w sprawie świadczenia podlega umorzeniu, jeżeli osoba ubiegająca się o świadczenie zmarła przed wydaniem decyzji w sprawie tego świadczenia.
 - 1c. Przepisu ust. 1b nie stosuje się w sprawach, o których mowa w art. 136.
 - 1d. Przepisu ust. 1b nie stosuje się, jeżeli członek otwartego funduszu emerytalnego zmarł przed wydaniem decyzji, o ile w dniu śmierci spełniał warunki do emerytury.
-- 2. Wniosek o emeryturę lub rentę może być wycofany, jednakże nie później niż do dnia uprawomocnienia się decyzji. W razie wycofania wniosku postępowanie w sprawie świadczeń podlega umorzeniu.
+- 2. Wniosek o emeryturę lub rentę może być wycofany, jednakże niepóźniej niż do dnia uprawomocnienia się decyzji. W razie wycofania wniosku postępowanie w sprawie świadczeń podlega umorzeniu.
 - 3. Wnioski w sprawie przyznania świadczeń zgłasza się w organie rentowym bezpośrednio lub za pośrednictwem płatnika składek, z uwzględnieniem art. 182.
 - 3a. Wniosek w sprawie przyznania zasiłku pogrzebowego zgłasza się w organie rentowym bezpośrednio lub za pośrednictwem zakładu pogrzebowego.
 - 4. Wnioski w sprawie przyznania świadczeń osobom, o których mowa w art. 115 ust. 2 i 3, zgłasza się w organach rentowych wymienionych w tych przepisach, z uwzględnieniem postanowień umów międzynarodowych.
@@ -1372,13 +1344,13 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 **Art. 121.**
 
 - 1. Wyciągi z akt stanu cywilnego, zaświadczenia wydawane w celu ustalenia uprawnień do świadczeń oraz pisma o wydanie tych dokumentów są wolne od opłat.
-- 2. W sprawach świadczeń przewidzianych w ustawie osoby zainteresowane i organy rentowe są zwolnione od wszelkich opłat, z wyłączeniem opłat ponoszonych na podstawie art. 16 ust. 4 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2024 r. poz. 146, z późn. zm.).
+- 2. W sprawach świadczeń przewidzianych w ustawie osoby zainteresowane i organy rentowe są zwolnione od wszelkich opłat, z wyłączeniem opłat ponoszonych na podstawie art. 16 ust. 4 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461, z późn. zm.).
 
 **Art. 122.**
 
 - 1. Organy administracji rządowej, samorządowej i pracodawcy są zobowiązane do udzielania organom rentowym pomocy i informacji w sprawach świadczeń przewidzianych w ustawie.
 - 2. Podmioty, o których mowa w ust. 1, są zobowiązane – na wniosek osób zainteresowanych lub organu rentowego – do nieodpłatnego poświadczania własnoręczności lub autentyczności podpisów na oświadczeniach (deklaracjach) i formularzach rentowych wymaganych do uzyskania lub pobierania rent z instytucji zagranicznych.
-- 3. Przepis ust. 2 nie narusza przepisów art. 96 ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie (Dz. U. z 2024 r. poz. 1001 oraz z 2025 r. poz. 479).
+- 3. Przepis ust. 2 nie narusza przepisów art. 96 ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie (Dz. U. z 2026 r. poz. 614 i 1099).
 
 **Art. 123.** (uchylony)
 
@@ -1391,7 +1363,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 - 1. Pracodawcy obowiązani są do:
   - 1) współdziałania z pracownikiem w gromadzeniu dokumentacji niezbędnej do przyznania świadczenia;
   - 2) wydawania pracownikowi lub organowi rentowemu zaświadczeń niezbędnych do ustalenia prawa do świadczeń i ich wysokości;
-  - 3) przygotowania wniosku o emeryturę i przedłożenia go za zgodą pracownika organowi rentowemu nie później niż na 30 dni przed zamierzonym terminem przejścia pracownika na emeryturę, z uwzględnieniem art. 182;
+  - 3) przygotowania wniosku o emeryturę i przedłożenia go za zgodą pracownika organowi rentowemu niepóźniej niż na 30 dni przed zamierzonym terminem przejścia pracownika na emeryturę, z uwzględnieniem art. 182;
   - 4) przygotowania, za zgodą pracownika, wniosku o rentę z tytułu niezdolności do pracy i przedłożenia go organowi rentowemu na 30 dni przed ustaniem prawa do zasiłków chorobowych;
   - 5) poinformowania bezzwłocznie, po śmierci pracownika, pozostałej po nim rodziny o warunkach uzyskania renty rodzinnej, przygotowania wniosku o rentę i przedłożenia go organowi rentowemu.
 - 2. Przepisy ust. 1 stosuje się odpowiednio do innych płatników składek, z wyjątkiem zleceniodawców, osób fizycznych zatrudniających pracowników, niewypłacających świadczeń z ubezpieczenia chorobowego oraz płatników składek, którzy opłacają składkę za siebie i osoby współpracujące.
@@ -1410,7 +1382,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 
 *Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 26): nowe brzmienie zd. pierwszego w art. 126*
 
-**Art. 126.** ~~[Osoba, która złożyła wniosek o przyznanie świadczenia, do którego prawo jest uzależnione od stwierdzenia niezdolności do pracy, oraz osoba mająca ustalone prawo do takiego świadczenia jest zobowiązana, na żądanie organu rentowego, poddać się badaniom lekarskim oraz, na wniosek lekarza orzecznika lub na wniosek komisji lekarskiej, badaniom psychologicznym, jeżeli są one niezbędne do ustalenia prawa do świadczeń określonych ustawą.]~~ **<Osoba, która złożyła wniosek o przyznanie świadczenia, do którego prawo jest uzależnione od stwierdzenia niezdolności do pracy oraz do samodzielnej egzystencji, oraz osoba mająca ustalone prawo do takiego świadczenia jest obowiązana, na żądanie organu rentowego, poddać się badaniom lekarskim, badaniom psychologicznym lub badaniu przez osobę wykonującą samodzielny zawód medyczny, o której mowa w art. 4 pkt 21 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, jeżeli są one niezbędne do ustalenia prawa do świadczeń określonych ustawą.>** Przepis art. 134 ust. 1 pkt 3 stosuje się odpowiednio.
+**Art. 126.** ~~[Osoba, która złożyła wniosek o przyznanie świadczenia, do którego prawo jest uzależnione od stwierdzenia niezdolności do pracy, oraz osoba mająca ustalone prawo do takiego świadczenia jest zobowiązana, na żądanie organu rentowego, poddać się badaniom lekarskim oraz, na wniosek lekarza orzecznika lub na wniosek komisji lekarskiej, badaniom psychologicznym, jeżeli są one niezbędne do ustalenia prawa do świadczeń określonych ustawą.]~~**<Osoba, która złożyła wniosek o przyznanie świadczenia, do którego prawo jest uzależnione od stwierdzenia niezdolności do pracy oraz do samodzielnej egzystencji, oraz osoba mająca ustalone prawo do takiego świadczenia jest obowiązana, na żądanie organu rentowego, poddać się badaniom lekarskim, badaniom psychologicznym lub badaniu przez osobę wykonującą samodzielny zawód medyczny, o której mowa w art. 4 pkt 21 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, jeżeli są one niezbędne do ustalenia prawa do świadczeń określonych ustawą.>** Przepis art. 134 ust. 1 pkt 3 stosuje się odpowiednio.
 
 **Art. 127.**
 
@@ -1444,8 +1416,8 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 
 **Art. 129.**
 
-- 1. Świadczenia wypłaca się poczynając od dnia powstania prawa do tych świadczeń, nie wcześniej jednak niż od miesiąca, w którym zgłoszono wniosek lub wydano decyzję z urzędu, z uwzględnieniem ust. 2.
-- 2. W razie zgłoszenia wniosku o rentę rodzinną w miesiącu przypadającym bezpośrednio po miesiącu, w którym nastąpiła śmierć ubezpieczonego, emeryta lub rencisty, rentę rodzinną wypłaca się od dnia śmierci, nie wcześniej jednak niż od dnia spełnienia warunków do renty przez uprawnionych członków rodziny.
+- 1. Świadczenia wypłaca się poczynając od dnia powstania prawa do tych świadczeń, niewcześniej jednak niż od miesiąca, w którym zgłoszono wniosek lub wydano decyzję z urzędu, z uwzględnieniem ust. 2.
+- 2. W razie zgłoszenia wniosku o rentę rodzinną w miesiącu przypadającym bezpośrednio po miesiącu, w którym nastąpiła śmierć ubezpieczonego, emeryta lub rencisty, rentę rodzinną wypłaca się od dnia śmierci, niewcześniej jednak niż od dnia spełnienia warunków do renty przez uprawnionych członków rodziny.
 - 2a. W przypadku gdy ustalenie prawa do zasiłku pogrzebowego oraz jego wysokości nie wymaga wydania decyzji, zasiłek ten wypłaca się w ciągu 14 dni od dnia wyjaśnienia ostatniej okoliczności niezbędnej do ustalenia prawa do zasiłku.
 - 3. (uchylony)
 
@@ -1453,7 +1425,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 
 - 1. Świadczenia wypłaca się za miesiące kalendarzowe w dniu ustalonym w decyzji organu rentowego jako termin płatności świadczeń, z uwzględnieniem ust. 4 i 5, chyba że umowy międzynarodowe stanowią inaczej.
 - 2. Świadczenia wypłaca się osobom uprawnionym, z uwzględnieniem ust. 2c i 3:
-  - 1) w formie bezgotówkowej na wskazany przez osobę uprawnioną jej rachunek płatniczy prowadzony w kraju lub wydany w kraju jej instrument płatniczy w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2025 r. poz. 611 i 1069) albo
+  - 1) w formie bezgotówkowej na wskazany przez osobę uprawnioną jej rachunek płatniczy prowadzony w kraju lub wydany w kraju jej instrument płatniczy w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2026 r. poz. 623, 875, 1074 i 1206) albo
   - 2) za pośrednictwem podmiotów prowadzących działalność w zakresie doręczania świadczeń.
 - 2a. Przepis ust. 2 stosuje się odpowiednio do osób sprawujących opiekę prawną nad osobami uprawnionymi do emerytury lub renty z tytułu niezdolności do pracy oraz osób sprawujących opiekę nad osobami, o których mowa w art. 131 ust. 1.
 - 2b. Przepisu ust. 2 nie stosuje się w przypadku, gdy osoba sprawująca opiekę prawną nad osobami uprawnionymi do emerytury lub renty z tytułu niezdolności do pracy oraz osoba sprawująca opiekę nad osobami, o których mowa w art. 131 ust. 1, odbywa karę pozbawienia wolności, karę aresztu wojskowego albo karę aresztu za wykroczenie lub jest tymczasowo aresztowana.
@@ -1491,7 +1463,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 
 **Art. 133.**
 
-- 1. W razie ponownego ustalenia przez organ rentowy prawa do świadczeń lub ich wysokości, przyznane lub podwyższone świadczenia wypłaca się, poczynając od miesiąca, w którym powstało prawo do tych świadczeń lub do ich podwyższenia, jednak nie wcześniej niż:
+- 1. W razie ponownego ustalenia przez organ rentowy prawa do świadczeń lub ich wysokości, przyznane lub podwyższone świadczenia wypłaca się, poczynając od miesiąca, w którym powstało prawo do tych świadczeń lub do ich podwyższenia, jednak niewcześniej niż:
   - 1) od miesiąca, w którym zgłoszono wniosek o ponowne rozpatrzenie sprawy lub wydano decyzję z urzędu, z zastrzeżeniem art. 107a ust. 3;
   - 2) za okres 3 lat poprzedzających bezpośrednio miesiąc, o którym mowa w pkt 1, jeżeli odmowa lub przyznanie niższych świadczeń były następstwem błędu organu rentowego lub odwoławczego.
 - 2. Przepis ust. 1 stosuje się odpowiednio również w razie ponownego ustalenia prawa do świadczeń lub ich wysokości wskutek wznowienia postępowania przed organami odwoławczymi albo wskutek kasacji, z tym że za miesiąc zgłoszenia wniosku przyjmuje się miesiąc wniesienia wniosku o wznowienie postępowania lub o kasację.
@@ -1517,9 +1489,9 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 
 **Art. 135.**
 
-- 1. W razie ustania przyczyny powodującej wstrzymanie wypłaty świadczenia, wypłatę wznawia się od miesiąca ustania tej przyczyny, jednak nie wcześniej niż od miesiąca, w którym zgłoszono wniosek o wznowienie wypłaty lub wydano z urzędu decyzję o jej wznowieniu, z uwzględnieniem ust. 2.
-- 2. W przypadkach określonych w art. 134 ust. 1 pkt 5 wypłatę świadczenia wznawia się od miesiąca, w którym ją wstrzymano, jednak za okres nie dłuższy niż 3 lata poprzedzające bezpośrednio miesiąc, w którym zgłoszono wniosek o wznowienie wypłaty.
-- 3. Jeżeli wstrzymanie wypłaty świadczeń nastąpiło na skutek błędu organu rentowego, wypłatę wznawia się poczynając od miesiąca, w którym je wstrzymano, jednak za okres nie dłuższy niż 3 lata poprzedzające bezpośrednio miesiąc, w którym zgłoszono wniosek o wznowienie wypłaty lub wydano decyzję z urzędu o jej wznowieniu.
+- 1. W razie ustania przyczyny powodującej wstrzymanie wypłaty świadczenia, wypłatę wznawia się od miesiąca ustania tej przyczyny, jednak niewcześniej niż od miesiąca, w którym zgłoszono wniosek o wznowienie wypłaty lub wydano z urzędu decyzję o jej wznowieniu, z uwzględnieniem ust. 2.
+- 2. W przypadkach określonych w art. 134 ust. 1 pkt 5 wypłatę świadczenia wznawia się od miesiąca, w którym ją wstrzymano, jednak za okres niedłuższy niż 3 lata poprzedzające bezpośrednio miesiąc, w którym zgłoszono wniosek o wznowienie wypłaty.
+- 3. Jeżeli wstrzymanie wypłaty świadczeń nastąpiło na skutek błędu organu rentowego, wypłatę wznawia się poczynając od miesiąca, w którym je wstrzymano, jednak za okres niedłuższy niż 3 lata poprzedzające bezpośrednio miesiąc, w którym zgłoszono wniosek o wznowienie wypłaty lub wydano decyzję z urzędu o jej wznowieniu.
 
 **Art. 136.**
 
@@ -1550,8 +1522,8 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 - 3. Za nienależnie pobrane świadczenia w rozumieniu ust. 1 uważa się również świadczenia wypłacone z przyczyn niezależnych od organu rentowego osobie innej niż wskazana w decyzji tego organu.
 - 3a. Za nienależnie pobrane świadczenia w rozumieniu ust. 1 uważa się również zasiłek pogrzebowy wypłacony z przyczyn niezależnych od organu rentowego osobie nieuprawnionej.
 - 4. Nie można żądać zwrotu kwot nienależnie pobranych świadczeń za okres dłuższy niż 12 miesięcy, jeżeli osoba pobierająca świadczenia zawiadomiła organ rentowy o zajściu okoliczności powodujących ustanie lub zawieszenie prawa do świadczeń albo wstrzymanie wypłaty świadczeń w całości lub w części, a mimo to świadczenia były jej nadal wypłacane, w pozostałych zaś wypadkach – za okres dłuższy niż 3 lata, z zastrzeżeniem ust. 5.
-- 5. Kwoty nienależnie pobranych świadczeń w związku z osiągnięciem przychodów, o których mowa w art. 104 ust. 1, podlegają zwrotowi za okres nie dłuższy niż 1 rok kalendarzowy poprzedzający rok, w którym wydano decyzję o rozliczeniu świadczenia, jeżeli osoba pobierająca to świadczenie powiadomiła organ rentowy o osiągnięciu przychodu, w pozostałych zaś przypadkach – za okres nie dłuższy niż 3 lata kalendarzowe poprzedzające rok wydania tej decyzji.
-- 6. Organ rentowy może odstąpić od żądania zwrotu kwot nienależnie pobranych świadczeń w całości lub w części, zmniejszyć wysokość potrąceń, ustaloną zgodnie z art. 140 ust. 4 pkt 1, lub zawiesić dokonywanie tych potrąceń na okres nie dłuższy niż 12 miesięcy, jeżeli zachodzą szczególnie uzasadnione okoliczności.
+- 5. Kwoty nienależnie pobranych świadczeń w związku z osiągnięciem przychodów, o których mowa w art. 104 ust. 1, podlegają zwrotowi za okres niedłuższy niż 1 rok kalendarzowy poprzedzający rok, w którym wydano decyzję o rozliczeniu świadczenia, jeżeli osoba pobierająca to świadczenie powiadomiła organ rentowy o osiągnięciu przychodu, w pozostałych zaś przypadkach – za okres niedłuższy niż 3 lata kalendarzowe poprzedzające rok wydania tej decyzji.
+- 6. Organ rentowy może odstąpić od żądania zwrotu kwot nienależnie pobranych świadczeń w całości lub w części, zmniejszyć wysokość potrąceń, ustaloną zgodnie z art. 140 ust. 4 pkt 1, lub zawiesić dokonywanie tych potrąceń na okres niedłuższy niż 12 miesięcy, jeżeli zachodzą szczególnie uzasadnione okoliczności.
 
 **Art. 138a.** Podmiot prowadzący rachunek płatniczy oraz bank i spółdzielcza kasa oszczędnościowo-kredytowa prowadzące rachunek inny niż płatniczy, a także wydawca instrumentu płatniczego są obowiązani zwrócić Zakładowi kwoty świadczeń przekazane na ten rachunek albo instrument płatniczy, za miesiące następujące po miesiącu, w którym nastąpiła śmierć świadczeniobiorcy; przepis art. 144 ust. 1 stosuje się odpowiednio.
 
@@ -1564,11 +1536,11 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
     - b) ubezpieczeń społecznych, o których mowa w ustawie o systemie ubezpieczeń społecznych, wraz z odsetkami za zwłokę w ich spłacie,
     - c) zaopatrzenia określonego w odrębnych przepisach;
   - 2a) kwoty nienależnie pobranych świadczeń uzupełniających dla osób niezdolnych do samodzielnej egzystencji;
-  - 2b) kwoty nienależnie pobranych świadczeń postojowych otrzymane na podstawie przepisów ustawy z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych (Dz. U. z 2025 r. poz. 764);
+  - 2b) kwoty nienależnie pobranych świadczeń postojowych otrzymane na podstawie przepisów ustawy z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych (Dz. U. z 2025 r. poz. 764 i 1806 oraz z 2026 r. poz. 39, 635, 989 i 1123);
   - 2c) nieopłacone należności z tytułu składek, o których mowa w art. 24 ust. 2 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, do których poboru jest obowiązany Zakład;
   - 2d) kwoty nienależnie pobranych świadczeń wychowawczych i świadczeń dobry start;
   - 2e) kwoty nienależnie pobranego świadczenia honorowego z tytułu ukończenia 100 lat życia, o którym mowa w ustawie z dnia 18 października 2024 r. o świadczeniu honorowym z tytułu ukończenia 100 lat życia;
-  - 3) sumy egzekwowane na mocy tytułów wykonawczych na zaspokojenie: należności alimentacyjnych, należności z tytułu świadczeń z funduszu alimentacyjnego wypłaconych osobie uprawnionej na podstawie ustawy z dnia 7 września 2007 r. o pomocy osobom uprawnionym do alimentów (Dz. U. z 2025 r. poz. 438 i 620), należności likwidatora funduszu alimentacyjnego powstałych z tytułu świadczeń alimentacyjnych wypłaconych na podstawie ustawy z dnia 18 lipca 1974 r. o funduszu alimentacyjnym (Dz. U. z 1991 r. poz. 200, z późn. zm.) oraz należności z tytułu wypłaconej zaliczki alimentacyjnej wypłaconych osobie uprawnionej na podstawie ustawy z dnia 22 kwietnia 2005 r. o postępowaniu wobec dłużników alimentacyjnych oraz zaliczce alimentacyjnej (Dz. U. poz. 732 i 1366, z 2007 r. poz. 1378, z 2008 r. poz. 770 oraz z 2009 r. poz. 1261);
+  - 3) sumy egzekwowane na mocy tytułów wykonawczych na zaspokojenie: należności alimentacyjnych, należności z tytułu świadczeń z funduszu alimentacyjnego wypłaconych osobie uprawnionej na podstawie ustawy z dnia 7 września 2007 r. o pomocy osobom uprawnionym do alimentów (Dz. U. z 2026 r. poz. 79), należności likwidatora funduszu alimentacyjnego powstałych z tytułu świadczeń alimentacyjnych wypłaconych na podstawie ustawy z dnia 18 lipca 1974 r. o funduszu alimentacyjnym (Dz. U. z 1991 r. poz. 200, z późn. zm.) oraz należności z tytułu wypłaconej zaliczki alimentacyjnej wypłaconych osobie uprawnionej na podstawie ustawy z dnia 22 kwietnia 2005 r. o postępowaniu wobec dłużników alimentacyjnych oraz zaliczce alimentacyjnej (Dz. U. poz. 732 i 1366, z 2007 r. poz. 1378, z 2008 r. poz. 770 oraz z 2009 r. poz. 1261);
   - 4) należności alimentacyjne potrącane na wniosek wierzyciela na podstawie przedłożonego przez niego tytułu wykonawczego;
   - 5) sumy egzekwowane na mocy tytułów wykonawczych na pokrycie należności innych niż należności, o których mowa w pkt 3;
   - 6) kwoty nienależnie pobranych zasiłków rodzinnych lub pielęgnacyjnych, świadczeń rodzinnych oraz zasiłków dla opiekunów w razie braku możliwości potrącenia z wypłacanych zasiłków rodzinnych, pielęgnacyjnych, świadczeń rodzinnych oraz zasiłków dla opiekunów, wraz z odsetkami za zwłokę w ich spłacie, a także kwoty zasiłku pielęgnacyjnego wypłaconego za okres, za który przyznano dodatek pielęgnacyjny;
@@ -1576,8 +1548,8 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
   - 6b) kwoty nienależnie pobranych świadczeń wyrównawczych otrzymane na podstawie przepisów ustawy z dnia 29 października 2021 r. o świadczeniu wyrównawczym dla osób uprawnionych do wcześniejszej emerytury z tytułu opieki nad dziećmi wymagającymi stałej opieki (Dz. U. poz. 2314);
   - 7) kwoty nienależnie pobranych świadczeń z funduszu alimentacyjnego;
   - 7a) (uchylony)
-  - 7b) kwoty nienależnie pobranego świadczenia wspierającego, o którym mowa w ustawie z dnia 7 lipca 2023 r. o świadczeniu wspierającym (Dz. U. poz. 1429 i 2760 oraz z 2025 r. poz. 619);
-  - 7c) kwoty nienależnie pobranych świadczeń „aktywny rodzic”, o których mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka – „Aktywny rodzic” (Dz. U. poz. 858 oraz z 2025 r. poz. 619, 1083 i 1301);
+  - 7b) kwoty nienależnie pobranego świadczenia wspierającego, o którym mowa w ustawie z dnia 7 lipca 2023 r. o świadczeniu wspierającym (Dz. U. z 2026 r. poz. 873);
+  - 7c) kwoty nienależnie pobranych świadczeń „aktywny rodzic”, o których mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka – „Aktywny rodzic” (Dz. U. z 2026 r. poz. 532 i 1123);
   - 8) zasiłki wypłacone z tytułu pomocy społecznej, jeżeli przy wypłacie zastrzeżono ich potrącanie, oraz zasiłek stały lub zasiłek okresowy wypłacone na podstawie przepisów o pomocy społecznej za okres, za który przyznano emeryturę lub rentę;
   - 9) zasiłki i świadczenia wypłacone na podstawie przepisów o zatrudnieniu i przeciwdziałaniu bezrobociu za okres, za który przyznano prawo do emerytury lub renty;
   - 10) z tytułu odpłatności za pobyt osób uprawnionych do świadczeń w domach pomocy społecznej, zakładach opiekuńczo-leczniczych lub zakładach pielęgnacyjno-opiekuńczych – na wniosek dyrektorów tych placówek.
@@ -1596,7 +1568,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
     - c) odpłatnością za pobyt w zakładach pielęgnacyjno-opiekuńczych,
   - 3) innych egzekwowanych należności – do wysokości 25 % świadczenia.
 - 2. W razie zbiegu egzekucji:
-  - 1) administracyjnej i sądowej albo egzekucji administracyjnych, gdy zajęte kwoty nie wystarczają na pokrycie egzekwowanych należności pieniężnych – organ rentowy uiszcza je, z uwzględnieniem pkt 2, na rzecz właściwego organu egzekucyjnego wskazanego w przepisach ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132, 620 i 1302) lub ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego. W razie powzięcia informacji o sporze co do właściwości organu egzekucyjnego w zakresie dalszego łącznego prowadzenia egzekucji, kwoty potrącone ze świadczenia pozostają w depozycie Zakładu do czasu rozstrzygnięcia sporu o właściwość. Kwoty te uiszczane są w najbliższym możliwym technicznie terminie płatności po uzyskaniu informacji pochodzącej od organu właściwego do dalszego łącznego prowadzenia egzekucji;
+  - 1) administracyjnej i sądowej albo egzekucji administracyjnych, gdy zajęte kwoty nie wystarczają na pokrycie egzekwowanych należności pieniężnych – organ rentowy uiszcza je, z uwzględnieniem pkt 2, na rzecz właściwego organu egzekucyjnego wskazanego w przepisach ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 1311) lub ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego. W razie powzięcia informacji o sporze co do właściwości organu egzekucyjnego w zakresie dalszego łącznego prowadzenia egzekucji, kwoty potrącone ze świadczenia pozostają w depozycie Zakładu do czasu rozstrzygnięcia sporu o właściwość. Kwoty te uiszczane są w najbliższym możliwym technicznie terminie płatności po uzyskaniu informacji pochodzącej od organu właściwego do dalszego łącznego prowadzenia egzekucji;
   - 2) sądowych, gdy zajęte kwoty nie wystarczają na pokrycie egzekwowanych należności pieniężnych – organ rentowy przekazuje potrącone kwoty po uzyskaniu postanowienia, o którym mowa w art. 763⁴ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, wskazującego komornika sądowego właściwego do dalszego prowadzenia egzekucji. Do czasu uzyskania postanowienia, o którym mowa w art. 763⁴ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, kwoty te pozostają w depozycie Zakładu. Kwoty te uiszczane są w najbliższym możliwym technicznie terminie płatności po uzyskaniu tego postanowienia.
 - 2a. Przepisy ust. 2 stosuje się odpowiednio w przypadku potrącania sum, o których mowa w art. 139 ust. 1 pkt 5.
 - 3. W przypadku zbiegu egzekucji sum, o których mowa w art. 139 ust. 1 pkt 3, z potrąceniem należności alimentacyjnych, o których mowa w art. 139 ust. 1 pkt 4, gdy łączna wysokość kwot możliwych do egzekucji i potrącenia nie wystarcza na pokrycie należności pieniężnych, organ rentowy realizuje egzekucję sum, o których mowa w art. 139 ust. 1 pkt 3, oraz wstrzymuje potrącanie należności alimentacyjnych, o których mowa w art. 139 ust. 1 pkt 4, w całości lub w części, o czym zawiadamia wierzyciela. Zwrot tytułu wykonawczego, o którym mowa w art. 139 ust. 1 pkt 4, następuje na wniosek wierzyciela.
@@ -1632,7 +1604,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 - 4. W razie zbiegu uprawnień do dwóch lub więcej świadczeń pieniężnych kwotę wolną od egzekucji i potrąceń ustala się od jednego – wyższego świadczenia.
 - 5. W razie dokonywania potrąceń i egzekucji z części renty rodzinnej ustalanej w wysokości dla więcej niż jednej osoby uprawnionej kwotę wolną od potrąceń i egzekucji dla tej części renty ustala się proporcjonalnie do liczby osób uprawnionych do renty rodzinnej. Wynik dzielenia kwoty wolnej od potrąceń i egzekucji, o której mowa w ust. 1 i 1a, przez liczbę osób uprawnionych do renty rodzinnej, po zaokrągleniu w górę do pełnych groszy, stanowi ustaloną proporcjonalnie kwotę części renty rodzinnej wolnej od potrąceń i egzekucji.
 
-**Art. 141a.** W razie wystąpienia syndyka z roszczeniem o przekazywanie świadczeń należnych upadłemu od Zakładu do masy upadłości – przekazaniu podlega część świadczenia, pozostała po odliczeniu składki na ubezpieczenie zdrowotne oraz zaliczki i innych należności z tytułu podatku dochodowego od osób fizycznych, dokonaniu potrąceń, o których mowa w art. 139 ust. 1 pkt 1–2a i 4, ustalona w wysokości nie wyższej niż 25 % świadczenia przed odliczeniem miesięcznej zaliczki na podatek dochodowy od osób fizycznych oraz składki na ubezpieczenie zdrowotne, z zachowaniem kwoty, o której mowa w art. 141 ust. 1 pkt 2 i ust. 1a.
+**Art. 141a.** W razie wystąpienia syndyka z roszczeniem o przekazywanie świadczeń należnych upadłemu od Zakładu do masy upadłości – przekazaniu podlega część świadczenia, pozostała po odliczeniu składki na ubezpieczenie zdrowotne oraz zaliczki i innych należności z tytułu podatku dochodowego od osób fizycznych, dokonaniu potrąceń, o których mowa w art. 139 ust. 1 pkt 1–2a i 4, ustalona w wysokości niewyższej niż 25 % świadczenia przed odliczeniem miesięcznej zaliczki na podatek dochodowy od osób fizycznych oraz składki na ubezpieczenie zdrowotne, z zachowaniem kwoty, o której mowa w art. 141 ust. 1 pkt 2 i ust. 1a.
 
 **Art. 142.** W zakresie nieuregulowanym w art. 139–141 do egzekucji ze świadczeń pieniężnych stosuje się odpowiednio przepisy Kodeksu postępowania cywilnego albo przepisy o postępowaniu egzekucyjnym w administracji.
 
@@ -1675,7 +1647,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 - 2. Przy ustalaniu kapitału początkowego przyjmuje się przebyte przed dniem wejścia w życie ustawy:
   - 1) okresy składkowe, o których mowa w art. 6;
   - 2) okresy nieskładkowe, o których mowa w art. 7 pkt 5;
-  - 3) okresy nieskładkowe, o których mowa w art. 7 pkt 1–3 i 6–12, w wymiarze nie większym niż określony w art. 5 ust. 2.
+  - 3) okresy nieskładkowe, o których mowa w art. 7 pkt 1–3 i 6–12, w wymiarze niewiększym niż określony w art. 5 ust. 2.
 - 2a. Przy ustalaniu kapitału początkowego do okresów, o których mowa w art. 7 pkt 5 stosuje się art. 53 ust. 1 pkt 2.
 - 3. Podstawę wymiaru kapitału początkowego ustala się na zasadach określonych w art. 15, 16, 17 ust. 1 i 3 oraz art. 18, z tym że okres kolejnych 10 lat kalendarzowych ustala się z okresu przed dniem 1 stycznia 1999 r.
 - 3a. Przepis art. 17 ust. 1 stosuje się odpowiednio, jeżeli nie można ustalić podstawy wymiaru kapitału początkowego w myśl art. 15 ust. 1 dla ubezpieczonego urodzonego przed dniem 31 grudnia 1968 r. z powodu nauki w szkole wyższej, o której mowa w art. 7 pkt 9.
@@ -1696,7 +1668,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 
 **Art. 175.**
 
-- 1. Ubezpieczeni oraz płatnicy składek zobowiązani są do przekazywania Zakładowi, w terminie i trybie ustalonym przez organ rentowy, dokumentacji umożliwiającej ustalenie kapitału początkowego nie później niż do dnia 31 grudnia 2006 r. Przepisy art. 115 ust. 1–3, art. 116 ust. 5, art. 117, 121, 122 ust. 1, art. 123, 124 i 125 stosuje się odpowiednio.
+- 1. Ubezpieczeni oraz płatnicy składek zobowiązani są do przekazywania Zakładowi, w terminie i trybie ustalonym przez organ rentowy, dokumentacji umożliwiającej ustalenie kapitału początkowego niepóźniej niż do dnia 31 grudnia 2006 r. Przepisy art. 115 ust. 1–3, art. 116 ust. 5, art. 117, 121, 122 ust. 1, art. 123, 124 i 125 stosuje się odpowiednio.
 - 1a. Płatnicy składek są zobowiązani do skompletowania dokumentacji umożliwiającej ustalenie kapitału początkowego dla ubezpieczonych, za których przekazują do Zakładu imienne raporty miesięczne, a następnie przekazania tej dokumentacji na żądanie organu rentowego i w terminie wyznaczonym przez ten organ.
 - 2. Dla osób, które nie pozostają w ubezpieczeniu, kapitał początkowy ustala się na ich udokumentowany wniosek.
 - 3. Ustalenie kapitału początkowego następuje w formie decyzji organu rentowego. Organ rentowy wydaje decyzję w sprawie kapitału początkowego w terminie do dnia 31 grudnia 2006 r. Od decyzji organu rentowego przysługują osobie zainteresowanej środki odwoławcze określone w odrębnych przepisach.
@@ -1800,7 +1772,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 
 **Art. 191.**
 
-- 1. Ponowne ustalenie wysokości świadczenia, przy uwzględnieniu nowych okresów składkowych, o których mowa w art. 6 ust. 2 pkt 8, następuje na wniosek zainteresowanego, z tym że świadczenia w podwyższonej wysokości wypłaca się od miesiąca, w którym zgłoszony został ten wniosek, i nie wcześniej niż od dnia wejścia w życie ustawy.
+- 1. Ponowne ustalenie wysokości świadczenia, przy uwzględnieniu nowych okresów składkowych, o których mowa w art. 6 ust. 2 pkt 8, następuje na wniosek zainteresowanego, z tym że świadczenia w podwyższonej wysokości wypłaca się od miesiąca, w którym zgłoszony został ten wniosek, i niewcześniej niż od dnia wejścia w życie ustawy.
 - 2. Do emerytur i rent podlegających zawieszeniu lub zmniejszeniu w związku z osiąganiem dochodów w 1998 r. stosuje się, zamiast przepisów art. 103–106, przepisy art. 24 i 25 ustawy, o której mowa w art. 195 pkt 9.
 - 3. Do potrąceń i egzekucji ze świadczeń pieniężnych określonych w ustawie, dokonywanych na podstawie przepisów dotychczasowych, począwszy od dnia wejścia w życie ustawy, stosuje się przepisy art. 139–141, 143 i 144.
 
@@ -1828,7 +1800,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 
 **Art. 194b.**
 
-- 1. Osobom pobierającym świadczenia ustalone w kwocie nie wyższej niż kwota najniższej emerytury lub renty przysługuje jednorazowa wypłata w wysokości:
+- 1. Osobom pobierającym świadczenia ustalone w kwocie niewyższej niż kwota najniższej emerytury lub renty przysługuje jednorazowa wypłata w wysokości:
   - 1) 100 zł – dla osób pobierających emeryturę, rentę z tytułu całkowitej niezdolności do pracy lub rentę rodzinną;
   - 2) 75 zł – dla osób pobierających rentę z tytułu częściowej niezdolności do pracy.
 - 2. Realizacja wypłaty następuje w marcu 2005 r. i w marcu 2006 r.
@@ -1853,7 +1825,7 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 
 **Art. 194h.**
 
-- 1. Ponowne ustalenie wysokości emerytury następuje na wniosek zgłoszony nie wcześniej niż po ustaniu ubezpieczeń emerytalnych i rentowych.
+- 1. Ponowne ustalenie wysokości emerytury następuje na wniosek zgłoszony niewcześniej niż po ustaniu ubezpieczeń emerytalnych i rentowych.
 - 2. Jeżeli w wyniku ponownego ustalenia emerytura jest niższa, świadczenie przysługuje w dotychczasowej wysokości.
 - 3. Ustalenie wysokości emerytury zgodnie z art. 194c–194g może nastąpić tylko raz.
 
@@ -1886,116 +1858,18 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 
 **Art. 196.** Ustawa wchodzi w życie z dniem 1 stycznia 1999 r., z tym że art. 182 wchodzi w życie z dniem 1 stycznia 2004 r.
 
-## Załącznik **do ustawy z dnia 17 grudnia 1998 r** (Dz. U. z 2025 r. poz. 1749)
+## Załącznik **do ustawy z dnia 17 grudnia 1998 r** (Dz. U. z 2026 r. poz. 1533)
 Mężczyźni				⁣1,3⁣Aby uzyskać pełną kwotę bazową	staż	wiek				
 Część elementu socjalnego wynoszącego 24 % kwoty bazowej przypisana w kapitale początkowym:							25	65				
-Staż												
-Wiek	1	2	3	4	5	6	7	8	9	10	11	12
-16	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-17	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-18	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-19	2,92 %	4,13 %	5,05 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-20	4,13 %	5,83 %	7,15 %	8,25 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-21	5,05 %	7,15 %	8,75 %	10,11 %	11,30 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-22	5,83 %	8,25 %	10,11 %	11,67 %	13,05 %	14,29 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-23	6,52 %	9,23 %	11,30 %	13,05 %	14,59 %	15,98 %	17,26 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-24	7,15 %	10,11 %	12,38 %	14,29 %	15,98 %	17,50 %	18,91 %	20,21 %	0,00 %	0,00 %	0,00 %	0,00 %
-25	7,72 %	10,92 %	13,37 %	15,44 %	17,26 %	18,91 %	20,42 %	21,83 %	23,16 %	0,00 %	0,00 %	0,00 %
-26	8,25 %	11,67 %	14,29 %	16,50 %	18,45 %	20,21 %	21,83 %	23,34 %	24,75 %	26,09 %	0,00 %	0,00 %
-27	8,75 %	12,38 %	15,16 %	17,50 %	19,57 %	21,44 %	23,16 %	24,75 %	26,26 %	27,68 %	29,03 %	0,00 %
-28	9,23 %	13,05 %	15,98 %	18,45 %	20,63 %	22,60 %	24,41 %	26,09 %	27,68 %	29,17 %	30,60 %	31,96 %
-29	9,68 %	13,68 %	16,76 %	19,35 %	21,64 %	23,70 %	25,60 %	27,37 %	29,03 %	30,60 %	32,09 %	33,52 %
-30	10,11 %	14,29 %	17,50 %	20,21 %	22,60 %	24,75 %	26,74 %	28,58 %	30,32 %	31,96 %	33,52 %	35,01 %
-31	10,52 %	14,88 %	18,22 %	21,04 %	23,52 %	25,76 %	27,83 %	29,75 %	31,56 %	33,26 %	34,89 %	36,44 %
-32	10,92 %	15,44 %	18,91 %	21,83 %	24,41 %	26,74 %	28,88 %	30,87 %	32,75 %	34,52 %	36,20 %	37,81 %
-33	11,30 %	15,98 %	19,57 %	22,60 %	25,26 %	27,68 %	29,89 %	31,96 %	33,90 %	35,73 %	37,47 %	39,14 %
-34	11,67 %	16,50 %	20,21 %	23,34 %	26,09 %	28,58 %	30,87 %	33,01 %	35,01 %	36,90 %	38,70 %	40,42 %
-35	12,03 %	17,01 %	20,83 %	24,06 %	26,90 %	29,46 %	31,82 %	34,02 %	36,09 %	38,04 %	39,89 %	41,67 %
-36	12,38 %	17,50 %	21,44 %	24,75 %	27,68 %	30,32 %	32,75 %	35,01 %	37,13 %	39,14 %	41,05 %	42,88 %
-37	12,72 %	17,98 %	22,03 %	25,43 %	28,43 %	31,15 %	33,64 %	35,97 %	38,15 %	40,21 %	42,17 %	44,05 %
-38	13,05 %	18,45 %	22,60 %	26,09 %	29,17 %	31,96 %	34,52 %	36,90 %	39,14 %	41,26 %	43,27 %	45,19 %
-39	13,37 %	18,91 %	23,16 %	26,74 %	29,89 %	32,75 %	35,37 %	37,81 %	40,11 %	42,28 %	44,34 %	46,31 %
-40	13,68 %	19,35 %	23,70 %	27,37 %	30,60 %	33,52 %	36,20 %	38,70 %	41,05 %	43,27 %	45,38 %	47,40 %
-41	13,99 %	19,79 %	24,23 %	27,98 %	31,28 %	34,27 %	37,02 %	39,57 %	41,97 %	44,24 %	46,40 %	48,47 %
-42	14,29 %	20,21 %	24,75 %	28,58 %	31,96 %	35,01 %	37,81 %	40,42 %	42,88 %	45,19 %	47,40 %	49,51 %
-43	14,59 %	20,63 %	25,26 %	29,17 %	32,62 %	35,73 %	38,59 %	41,26 %	43,76 %	46,13 %	48,38 %	50,53 %
-44	14,88 %	21,04 %	25,76 %	29,75 %	33,26 %	36,44 %	39,36 %	42,07 %	44,63 %	47,04 %	49,34 %	51,53 %
-45	15,16 %	21,44 %	26,26 %	30,32 %	33,90 %	37,13 %	40,11 %	42,88 %	45,48 %	47,94 %	50,28 %	52,51 %
-46	15,44 %	21,83 %	26,74 %	30,87 %	34,52 %	37,81 %	40,84 %	43,66 %	46,31 %	48,82 %	51,20 %	53,47 %
-47	15,71 %	22,22 %	27,21 %	31,42 %	35,13 %	38,48 %	41,57 %	44,43 %	47,13 %	49,68 %	52,10 %	54,42 %
-48	15,98 %	22,60 %	27,68 %	31,96 %	35,73 %	39,14 %	42,28 %	45,19 %	47,94 %	50,53 %	53,00 %	55,35 %
-49	16,24 %	22,97 %	28,13 %	32,49 %	36,32 %	39,79 %	42,97 %	45,94 %	48,73 %	51,36 %	53,87 %	56,27 %
-50	16,50 %	23,34 %	28,58 %	33,01 %	36,90 %	40,42 %	43,66 %	46,68 %	49,51 %	52,19 %	54,73 %	57,17 %
+					(Staż Wiek 1 2 3 4 5 6 7 8 9 10 11 12) / (16 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 17 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 18 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 19 2,92 % 4,13 % 5,05 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 20 4,13 % 5,83 % 7,15 % 8,25 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 21 5,05 % 7,15 % 8,75 % 10,11 % 11,30 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 22 5,83 % 8,25 % 10,11 % 11,67 % 13,05 % 14,29 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 23 6,52 % 9,23 % 11,30 % 13,05 % 14,59 % 15,98 % 17,26 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 24 7,15 % 10,11 % 12,38 % 14,29 % 15,98 % 17,50 % 18,91 % 20,21 % 0,00 % 0,00 % 0,00 % 0,00 % 25 7,72 % 10,92 % 13,37 % 15,44 % 17,26 % 18,91 % 20,42 % 21,83 % 23,16 % 0,00 % 0,00 % 0,00 % 26 8,25 % 11,67 % 14,29 % 16,50 % 18,45 % 20,21 % 21,83 % 23,34 % 24,75 % 26,09 % 0,00 % 0,00 % 27 8,75 % 12,38 % 15,16 % 17,50 % 19,57 % 21,44 % 23,16 % 24,75 % 26,26 % 27,68 % 29,03 % 0,00 % 28 9,23 % 13,05 % 15,98 % 18,45 % 20,63 % 22,60 % 24,41 % 26,09 % 27,68 % 29,17 % 30,60 % 31,96 % 29 9,68 % 13,68 % 16,76 % 19,35 % 21,64 % 23,70 % 25,60 % 27,37 % 29,03 % 30,60 % 32,09 % 33,52 % 30 10,11 % 14,29 % 17,50 % 20,21 % 22,60 % 24,75 % 26,74 % 28,58 % 30,32 % 31,96 % 33,52 % 35,01 % 31 10,52 % 14,88 % 18,22 % 21,04 % 23,52 % 25,76 % 27,83 % 29,75 % 31,56 % 33,26 % 34,89 % 36,44 % 32 10,92 % 15,44 % 18,91 % 21,83 % 24,41 % 26,74 % 28,88 % 30,87 % 32,75 % 34,52 % 36,20 % 37,81 % 33 11,30 % 15,98 % 19,57 % 22,60 % 25,26 % 27,68 % 29,89 % 31,96 % 33,90 % 35,73 % 37,47 % 39,14 % 34 11,67 % 16,50 % 20,21 % 23,34 % 26,09 % 28,58 % 30,87 % 33,01 % 35,01 % 36,90 % 38,70 % 40,42 % 35 12,03 % 17,01 % 20,83 % 24,06 % 26,90 % 29,46 % 31,82 % 34,02 % 36,09 % 38,04 % 39,89 % 41,67 % 36 12,38 % 17,50 % 21,44 % 24,75 % 27,68 % 30,32 % 32,75 % 35,01 % 37,13 % 39,14 % 41,05 % 42,88 % 37 12,72 % 17,98 % 22,03 % 25,43 % 28,43 % 31,15 % 33,64 % 35,97 % 38,15 % 40,21 % 42,17 % 44,05 % 38 13,05 % 18,45 % 22,60 % 26,09 % 29,17 % 31,96 % 34,52 % 36,90 % 39,14 % 41,26 % 43,27 % 45,19 % 39 13,37 % 18,91 % 23,16 % 26,74 % 29,89 % 32,75 % 35,37 % 37,81 % 40,11 % 42,28 % 44,34 % 46,31 % 40 13,68 % 19,35 % 23,70 % 27,37 % 30,60 % 33,52 % 36,20 % 38,70 % 41,05 % 43,27 % 45,38 % 47,40 %)Staż							
+					(41 13,99 % 19,79 % 24,23 % 27,98 % 31,28 % 34,27 % 37,02 % 39,57 % 41,97 % 44,24 % 46,40 % 48,47 %) / (42 14,29 % 20,21 % 24,75 % 28,58 % 31,96 % 35,01 % 37,81 % 40,42 % 42,88 % 45,19 % 47,40 % 49,51 % 43 14,59 % 20,63 % 25,26 % 29,17 % 32,62 % 35,73 % 38,59 % 41,26 % 43,76 % 46,13 % 48,38 % 50,53 % 44 14,88 % 21,04 % 25,76 % 29,75 % 33,26 % 36,44 % 39,36 % 42,07 % 44,63 % 47,04 % 49,34 % 51,53 % 45 15,16 % 21,44 % 26,26 % 30,32 % 33,90 % 37,13 % 40,11 % 42,88 % 45,48 % 47,94 % 50,28 % 52,51 % 46 15,44 % 21,83 % 26,74 % 30,87 % 34,52 % 37,81 % 40,84 % 43,66 % 46,31 % 48,82 % 51,20 % 53,47 % 47 15,71 % 22,22 % 27,21 % 31,42 % 35,13 % 38,48 % 41,57 % 44,43 % 47,13 % 49,68 % 52,10 % 54,42 % 48 15,98 % 22,60 % 27,68 % 31,96 % 35,73 % 39,14 % 42,28 % 45,19 % 47,94 % 50,53 % 53,00 % 55,35 % 49 16,24 % 22,97 % 28,13 % 32,49 % 36,32 % 39,79 % 42,97 % 45,94 % 48,73 % 51,36 % 53,87 % 56,27 % 50 16,50 % 23,34 % 28,58 % 33,01 % 36,90 % 40,42 % 43,66 % 46,68 % 49,51 % 52,19 % 54,73 % 57,17 %)41 13,99 % 19,79 % 24,23 % 27,98 % 31,28 % 34,27 % 37,02 % 39,57 % 41,97 % 44,24 % 46,40 % 48,47 %							
 Mężczyźni												
 Część elementu socjalnego wynoszącego 24 % kwoty bazowej przypisana w kapitale początkowym:												
-Staż Wiek	13	14	15	16	17	18	19	20	21	22	23	24
-16	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-17	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-18	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-19	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-20	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-21	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-22	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-23	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-24	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-25	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-26	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-27	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-28	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-29	34,89 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-30	36,44 %	37,81 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-31	37,92 %	39,36 %	40,74 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-32	39,36 %	40,84 %	42,28 %	43,66 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-33	40,74 %	42,28 %	43,76 %	45,19 %	46,59 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-34	42,07 %	43,66 %	45,19 %	46,68 %	48,11 %	49,51 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-35	43,37 %	45,01 %	46,59 %	48,11 %	49,59 %	51,03 %	52,43 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-36	44,63 %	46,31 %	47,94 %	49,51 %	51,03 %	52,51 %	53,95 %	55,35 %	0,00 %	0,00 %	0,00 %	0,00 %
-37	45,85 %	47,58 %	49,25 %	50,86 %	52,43 %	53,95 %	55,43 %	56,87 %	58,27 %	0,00 %	0,00 %	0,00 %
-38	47,04 %	48,82 %	50,53 %	52,19 %	53,79 %	55,35 %	56,87 %	58,35 %	59,79 %	61,19 %	0,00 %	0,00 %
-39	48,20 %	50,02 %	51,78 %	53,47 %	55,12 %	56,72 %	58,27 %	59,79 %	61,26 %	62,70 %	64,11 %	0,00 %
-40	49,34 %	51,20 %	53,00 %	54,73 %	56,42 %	58,05 %	59,64 %	61,19 %	62,70 %	64,18 %	65,62 %	67,03 %
-41	50,44 %	52,35 %	54,19 %	55,96 %	57,69 %	59,36 %	60,98 %	62,57 %	64,11 %	65,62 %	67,10 %	68,54 %
-42	51,53 %	53,47 %	55,35 %	57,17 %	58,93 %	60,63 %	62,30 %	63,91 %	65,49 %	67,03 %	68,54 %	70,02 %
-43	52,59 %	54,58 %	56,49 %	58,35 %	60,14 %	61,89 %	63,58 %	65,23 %	66,84 %	68,42 %	69,95 %	71,46 %
-44	53,63 %	55,66 %	57,61 %	59,50 %	61,33 %	63,11 %	64,84 %	66,52 %	68,17 %	69,77 %	71,34 %	72,87 %
-45	54,66 %	56,72 %	58,71 %	60,63 %	62,50 %	64,31 %	66,08 %	67,79 %	69,47 %	71,10 %	72,70 %	74,26 %
-46	55,66 %	57,76 %	59,79 %	61,75 %	63,65 %	65,49 %	67,29 %	69,04 %	70,74 %	72,41 %	74,03 %	75,63 %
-47	56,64 %	58,78 %	60,85 %	62,84 %	64,77 %	66,65 %	68,48 %	70,26 %	71,99 %	73,69 %	75,34 %	76,96 %
-48	57,61 %	59,79 %	61,89 %	63,91 %	65,88 %	67,79 %	69,65 %	71,46 %	73,22 %	74,95 %	76,63 %	78,28 %
-49	58,56 %	60,78 %	62,91 %	64,97 %	66,97 %	68,91 %	70,80 %	72,64 %	74,43 %	76,19 %	77,90 %	79,57 %
-50	59,50 %	61,75 %	63,91 %	66,01 %	68,04 %	70,02 %	71,93 %	73,80 %	75,63 %	77,40 %	79,14 %	80,85 %
+					(Staż Wiek 13 14 15 16 17 18 19 20 21 22 23 24) / (16 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 17 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 18 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 19 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 20 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 21 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 22 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 23 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 24 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 25 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 26 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 27 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 28 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 29 34,89 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 30 36,44 % 37,81 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 31 37,92 % 39,36 % 40,74 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 32 39,36 % 40,84 % 42,28 % 43,66 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 33 40,74 % 42,28 % 43,76 % 45,19 % 46,59 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 34 42,07 % 43,66 % 45,19 % 46,68 % 48,11 % 49,51 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 35 43,37 % 45,01 % 46,59 % 48,11 % 49,59 % 51,03 % 52,43 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 36 44,63 % 46,31 % 47,94 % 49,51 % 51,03 % 52,51 % 53,95 % 55,35 % 0,00 % 0,00 % 0,00 % 0,00 % 37 45,85 % 47,58 % 49,25 % 50,86 % 52,43 % 53,95 % 55,43 % 56,87 % 58,27 % 0,00 % 0,00 % 0,00 % 38 47,04 % 48,82 % 50,53 % 52,19 % 53,79 % 55,35 % 56,87 % 58,35 % 59,79 % 61,19 % 0,00 % 0,00 % 39 48,20 % 50,02 % 51,78 % 53,47 % 55,12 % 56,72 % 58,27 % 59,79 % 61,26 % 62,70 % 64,11 % 0,00 % 40 49,34 % 51,20 % 53,00 % 54,73 % 56,42 % 58,05 % 59,64 % 61,19 % 62,70 % 64,18 % 65,62 % 67,03 % 41 50,44 % 52,35 % 54,19 % 55,96 % 57,69 % 59,36 % 60,98 % 62,57 % 64,11 % 65,62 % 67,10 % 68,54 %)Staż							
+					(42 51,53 % 53,47 % 55,35 % 57,17 % 58,93 % 60,63 % 62,30 % 63,91 % 65,49 % 67,03 % 68,54 % 70,02 %) / (43 52,59 % 54,58 % 56,49 % 58,35 % 60,14 % 61,89 % 63,58 % 65,23 % 66,84 % 68,42 % 69,95 % 71,46 % 44 53,63 % 55,66 % 57,61 % 59,50 % 61,33 % 63,11 % 64,84 % 66,52 % 68,17 % 69,77 % 71,34 % 72,87 % 45 54,66 % 56,72 % 58,71 % 60,63 % 62,50 % 64,31 % 66,08 % 67,79 % 69,47 % 71,10 % 72,70 % 74,26 % 46 55,66 % 57,76 % 59,79 % 61,75 % 63,65 % 65,49 % 67,29 % 69,04 % 70,74 % 72,41 % 74,03 % 75,63 % 47 56,64 % 58,78 % 60,85 % 62,84 % 64,77 % 66,65 % 68,48 % 70,26 % 71,99 % 73,69 % 75,34 % 76,96 % 48 57,61 % 59,79 % 61,89 % 63,91 % 65,88 % 67,79 % 69,65 % 71,46 % 73,22 % 74,95 % 76,63 % 78,28 % 49 58,56 % 60,78 % 62,91 % 64,97 % 66,97 % 68,91 % 70,80 % 72,64 % 74,43 % 76,19 % 77,90 % 79,57 % 50 59,50 % 61,75 % 63,91 % 66,01 % 68,04 % 70,02 % 71,93 % 73,80 % 75,63 % 77,40 % 79,14 % 80,85 %)42 51,53 % 53,47 % 55,35 % 57,17 % 58,93 % 60,63 % 62,30 % 63,91 % 65,49 % 67,03 % 68,54 % 70,02 %							
 Mężczyźni											
 Część elementu socjalnego wynoszącego 24 % kwoty bazowej przypisana w kapitale początkowym:											
-Staż											
-Wiek	25	26	27	28	29	30	31	32	33	34	35
-16	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-17	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-18	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-19	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-20	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-21	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-22	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-23	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-24	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-25	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-26	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-27	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-28	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-29	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-30	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-31	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-32	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-33	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-34	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-35	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-36	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-37	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-38	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-39	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-40	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-41	69,95 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-42	71,46 %	72,87 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-43	72,93 %	74,38 %	75,79 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
+					(Staż Wiek 25 26 27 28 29 30 31 32 33 34 35) / (16 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 17 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 18 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 19 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 20 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 21 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 22 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 23 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 24 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 25 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 26 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 27 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 28 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 29 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 30 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 31 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 32 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 33 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 34 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 35 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 36 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 37 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 38 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 39 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 40 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 41 69,95 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 42 71,46 % 72,87 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 43 72,93 % 74,38 % 75,79 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 %)Staż						
 44	74,38 %	75,85 %	77,29 %	78,71 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
 45	75,79 %	77,29 %	78,77 %	80,21 %	81,63 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
 46	77,18 %	78,71 %	80,21 %	81,68 %	83,13 %	84,55 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
@@ -2005,74 +1879,11 @@ Wiek	25	26	27	28	29	30	31	32	33	34	35
 50	82,51 %	84,15 %	85,75 %	87,32 %	88,87 %	90,39 %	91,88 %	93,35 %	94,80 %	96,23 %	0,00 %
 Kobiety				⁣1,3⁣Aby uzyskać pełną kwotę bazową	staż	wiek						
 Część elementu socjalnego wynoszącego 24 % kwoty bazowej przypisana w kapitale początkowym:							20	60						
-Staż Wiek	1	2	3	4	5	6	7	8	9	10	11	12	13	14
-16	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-17	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-18	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-19	3,45 %	4,88 %	5,98 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-20	4,88 %	6,90 %	8,45 %	9,76 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-21	5,98 %	8,45 %	10,35 %	11,95 %	13,36 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-22	6,90 %	9,76 %	11,95 %	13,80 %	15,43 %	16,90 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-23	7,72 %	10,91 %	13,36 %	15,43 %	17,25 %	18,90 %	20,41 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-24	8,45 %	11,95 %	14,64 %	16,90 %	18,90 %	20,70 %	22,36 %	23,90 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-25	9,13 %	12,91 %	15,81 %	18,26 %	20,41 %	22,36 %	24,15 %	25,82 %	27,39 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-26	9,76 %	13,80 %	16,90 %	19,52 %	21,82 %	23,90 %	25,82 %	27,60 %	29,28 %	30,86 %	0,00 %	0,00 %	0,00 %	0,00 %
-27	10,35 %	14,64 %	17,93 %	20,70 %	23,15 %	25,35 %	27,39 %	29,28 %	31,05 %	32,73 %	34,33 %	0,00 %	0,00 %	0,00 %
-28	10,91 %	15,43 %	18,90 %	21,82 %	24,40 %	26,73 %	28,87 %	30,86 %	32,73 %	34,50 %	36,19 %	37,80 %	0,00 %	0,00 %
-29	11,44 %	16,18 %	19,82 %	22,89 %	25,59 %	28,03 %	30,28 %	32,37 %	34,33 %	36,19 %	37,95 %	39,64 %	41,26 %	0,00 %
-30	11,95 %	16,90 %	20,70 %	23,90 %	26,73 %	29,28 %	31,62 %	33,81 %	35,86 %	37,80 %	39,64 %	41,40 %	43,09 %	44,72 %
-31	12,44 %	17,59 %	21,55 %	24,88 %	27,82 %	30,47 %	32,91 %	35,19 %	37,32 %	39,34 %	41,26 %	43,09 %	44,85 %	46,55 %
-32	12,91 %	18,26 %	22,36 %	25,82 %	28,87 %	31,62 %	34,16 %	36,51 %	38,73 %	40,82 %	42,82 %	44,72 %	46,55 %	48,30 %
-33	13,36 %	18,90 %	23,15 %	26,73 %	29,88 %	32,73 %	35,36 %	37,80 %	40,09 %	42,26 %	44,32 %	46,29 %	48,18 %	50,00 %
-34	13,80 %	19,52 %	23,90 %	27,60 %	30,86 %	33,81 %	36,51 %	39,04 %	41,40 %	43,64 %	45,77 %	47,81 %	49,76 %	51,64 %
-35	14,23 %	20,12 %	24,64 %	28,45 %	31,81 %	34,85 %	37,64 %	40,24 %	42,68 %	44,99 %	47,18 %	49,28 %	51,29 %	53,23 %
-36	14,64 %	20,70 %	25,35 %	29,28 %	32,73 %	35,86 %	38,73 %	41,40 %	43,92 %	46,29 %	48,55 %	50,71 %	52,78 %	54,77 %
-37	15,04 %	21,27 %	26,05 %	30,08 %	33,63 %	36,84 %	39,79 %	42,54 %	45,12 %	47,56 %	49,88 %	52,10 %	54,23 %	56,27 %
-38	15,43 %	21,82 %	26,73 %	30,86 %	34,50 %	37,80 %	40,82 %	43,64 %	46,29 %	48,80 %	51,18 %	53,45 %	55,63 %	57,74 %
-39	15,81 %	22,36 %	27,39 %	31,62 %	35,36 %	38,73 %	41,83 %	44,72 %	47,43 %	50,00 %	52,44 %	54,77 %	57,01 %	59,16 %
-40	16,18 %	22,89 %	28,03 %	32,37 %	36,19 %	39,64 %	42,82 %	45,77 %	48,55 %	51,18 %	53,67 %	56,06 %	58,35 %	60,55 %
-41	16,55 %	23,40 %	28,66 %	33,09 %	37,00 %	40,53 %	43,78 %	46,80 %	49,64 %	52,33 %	54,88 %	57,32 %	59,66 %	61,91 %
-42	16,90 %	23,90 %	29,28 %	33,81 %	37,80 %	41,40 %	44,72 %	47,81 %	50,71 %	53,45 %	56,06 %	58,55 %	60,94 %	63,25 %
-43	17,25 %	24,40 %	29,88 %	34,50 %	38,58 %	42,26 %	45,64 %	48,80 %	51,75 %	54,55 %	57,22 %	59,76 %	62,20 %	64,55 %
-44	17,59 %	24,88 %	30,47 %	35,19 %	39,34 %	43,09 %	46,55 %	49,76 %	52,78 %	55,63 %	58,35 %	60,94 %	63,43 %	65,83 %
-45	17,93 %	25,35 %	31,05 %	35,86 %	40,09 %	43,92 %	47,43 %	50,71 %	53,79 %	56,69 %	59,46 %	62,11 %	64,64 %	67,08 %
-46	18,26 %	25,82 %	31,62 %	36,51 %	40,82 %	44,72 %	48,30 %	51,64 %	54,77 %	57,74 %	60,55 %	63,25 %	65,83 %	68,31 %
-47	18,58 %	26,28 %	32,18 %	37,16 %	41,55 %	45,51 %	49,16 %	52,55 %	55,74 %	58,76 %	61,62 %	64,37 %	66,99 %	69,52 %
-48	18,90 %	26,73 %	32,73 %	37,80 %	42,26 %	46,29 %	50,00 %	53,45 %	56,69 %	59,76 %	62,68 %	65,47 %	68,14 %	70,71 %
-49	19,21 %	27,17 %	33,27 %	38,42 %	42,96 %	47,06 %	50,83 %	54,34 %	57,63 %	60,75 %	63,71 %	66,55 %	69,26 %	71,88 %
-50	19,52 %	27,60 %	33,81 %	39,04 %	43,64 %	47,81 %	51,64 %	55,21 %	58,55 %	61,72 %	64,73 %	67,61 %	70,37 %	73,03 %
+						(Staż Wiek 1 2 3 4 5 6 7 8 9 10 11 12 13 14) / (16 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 17 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 18 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 19 3,45 % 4,88 % 5,98 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 20 4,88 % 6,90 % 8,45 % 9,76 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 21 5,98 % 8,45 % 10,35 % 11,95 % 13,36 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 22 6,90 % 9,76 % 11,95 % 13,80 % 15,43 % 16,90 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 23 7,72 % 10,91 % 13,36 % 15,43 % 17,25 % 18,90 % 20,41 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 24 8,45 % 11,95 % 14,64 % 16,90 % 18,90 % 20,70 % 22,36 % 23,90 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 25 9,13 % 12,91 % 15,81 % 18,26 % 20,41 % 22,36 % 24,15 % 25,82 % 27,39 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 26 9,76 % 13,80 % 16,90 % 19,52 % 21,82 % 23,90 % 25,82 % 27,60 % 29,28 % 30,86 % 0,00 % 0,00 % 0,00 % 0,00 % 27 10,35 % 14,64 % 17,93 % 20,70 % 23,15 % 25,35 % 27,39 % 29,28 % 31,05 % 32,73 % 34,33 % 0,00 % 0,00 % 0,00 % 28 10,91 % 15,43 % 18,90 % 21,82 % 24,40 % 26,73 % 28,87 % 30,86 % 32,73 % 34,50 % 36,19 % 37,80 % 0,00 % 0,00 % 29 11,44 % 16,18 % 19,82 % 22,89 % 25,59 % 28,03 % 30,28 % 32,37 % 34,33 % 36,19 % 37,95 % 39,64 % 41,26 % 0,00 % 30 11,95 % 16,90 % 20,70 % 23,90 % 26,73 % 29,28 % 31,62 % 33,81 % 35,86 % 37,80 % 39,64 % 41,40 % 43,09 % 44,72 % 31 12,44 % 17,59 % 21,55 % 24,88 % 27,82 % 30,47 % 32,91 % 35,19 % 37,32 % 39,34 % 41,26 % 43,09 % 44,85 % 46,55 % 32 12,91 % 18,26 % 22,36 % 25,82 % 28,87 % 31,62 % 34,16 % 36,51 % 38,73 % 40,82 % 42,82 % 44,72 % 46,55 % 48,30 % 33 13,36 % 18,90 % 23,15 % 26,73 % 29,88 % 32,73 % 35,36 % 37,80 % 40,09 % 42,26 % 44,32 % 46,29 % 48,18 % 50,00 % 34 13,80 % 19,52 % 23,90 % 27,60 % 30,86 % 33,81 % 36,51 % 39,04 % 41,40 % 43,64 % 45,77 % 47,81 % 49,76 % 51,64 % 35 14,23 % 20,12 % 24,64 % 28,45 % 31,81 % 34,85 % 37,64 % 40,24 % 42,68 % 44,99 % 47,18 % 49,28 % 51,29 % 53,23 % 36 14,64 % 20,70 % 25,35 % 29,28 % 32,73 % 35,86 % 38,73 % 41,40 % 43,92 % 46,29 % 48,55 % 50,71 % 52,78 % 54,77 % 37 15,04 % 21,27 % 26,05 % 30,08 % 33,63 % 36,84 % 39,79 % 42,54 % 45,12 % 47,56 % 49,88 % 52,10 % 54,23 % 56,27 % 38 15,43 % 21,82 % 26,73 % 30,86 % 34,50 % 37,80 % 40,82 % 43,64 % 46,29 % 48,80 % 51,18 % 53,45 % 55,63 % 57,74 % 39 15,81 % 22,36 % 27,39 % 31,62 % 35,36 % 38,73 % 41,83 % 44,72 % 47,43 % 50,00 % 52,44 % 54,77 % 57,01 % 59,16 % 40 16,18 % 22,89 % 28,03 % 32,37 % 36,19 % 39,64 % 42,82 % 45,77 % 48,55 % 51,18 % 53,67 % 56,06 % 58,35 % 60,55 % 41 16,55 % 23,40 % 28,66 % 33,09 % 37,00 % 40,53 % 43,78 % 46,80 % 49,64 % 52,33 % 54,88 % 57,32 % 59,66 % 61,91 % 42 16,90 % 23,90 % 29,28 % 33,81 % 37,80 % 41,40 % 44,72 % 47,81 % 50,71 % 53,45 % 56,06 % 58,55 % 60,94 % 63,25 %)Staż								
+						(43 17,25 % 24,40 % 29,88 % 34,50 % 38,58 % 42,26 % 45,64 % 48,80 % 51,75 % 54,55 % 57,22 % 59,76 % 62,20 % 64,55 %) / (44 17,59 % 24,88 % 30,47 % 35,19 % 39,34 % 43,09 % 46,55 % 49,76 % 52,78 % 55,63 % 58,35 % 60,94 % 63,43 % 65,83 % 45 17,93 % 25,35 % 31,05 % 35,86 % 40,09 % 43,92 % 47,43 % 50,71 % 53,79 % 56,69 % 59,46 % 62,11 % 64,64 % 67,08 % 46 18,26 % 25,82 % 31,62 % 36,51 % 40,82 % 44,72 % 48,30 % 51,64 % 54,77 % 57,74 % 60,55 % 63,25 % 65,83 % 68,31 % 47 18,58 % 26,28 % 32,18 % 37,16 % 41,55 % 45,51 % 49,16 % 52,55 % 55,74 % 58,76 % 61,62 % 64,37 % 66,99 % 69,52 % 48 18,90 % 26,73 % 32,73 % 37,80 % 42,26 % 46,29 % 50,00 % 53,45 % 56,69 % 59,76 % 62,68 % 65,47 % 68,14 % 70,71 % 49 19,21 % 27,17 % 33,27 % 38,42 % 42,96 % 47,06 % 50,83 % 54,34 % 57,63 % 60,75 % 63,71 % 66,55 % 69,26 % 71,88 % 50 19,52 % 27,60 % 33,81 % 39,04 % 43,64 % 47,81 % 51,64 % 55,21 % 58,55 % 61,72 % 64,73 % 67,61 % 70,37 % 73,03 %)43 17,25 % 24,40 % 29,88 % 34,50 % 38,58 % 42,26 % 45,64 % 48,80 % 51,75 % 54,55 % 57,22 % 59,76 % 62,20 % 64,55 %								
 Kobiety														
 Część elementu socjalnego wynoszącego 24 % kwoty bazowej przypisana w kapitale początkowym:														
-Staż														
-Wiek	15	16	17	18	19	20	21	22	23	24	25	26	27	28
-16	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-17	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-18	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-19	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-20	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-21	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-22	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-23	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-24	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-25	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-26	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-27	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-28	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-29	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-30	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-31	48,18 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-32	50,00 %	51,64 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-33	51,75 %	53,45 %	55,10 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-34	53,45 %	55,21 %	56,90 %	58,55 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-35	55,10 %	56,90 %	58,66 %	60,36 %	62,01 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-36	56,69 %	58,55 %	60,36 %	62,11 %	63,81 %	65,47 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-37	58,25 %	60,16 %	62,01 %	63,81 %	65,56 %	67,26 %	68,92 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-38	59,76 %	61,72 %	63,62 %	65,47 %	67,26 %	69,01 %	70,71 %	72,37 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-39	61,24 %	63,25 %	65,19 %	67,08 %	68,92 %	70,71 %	72,46 %	74,16 %	75,83 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-40	62,68 %	64,73 %	66,73 %	68,66 %	70,54 %	72,37 %	74,16 %	75,91 %	77,61 %	79,28 %	0,00 %	0,00 %	0,00 %	0,00 %
-41	64,09 %	66,19 %	68,23 %	70,20 %	72,13 %	74,00 %	75,83 %	77,61 %	79,36 %	81,06 %	82,74 %	0,00 %	0,00 %	0,00 %
-42	65,47 %	67,61 %	69,69 %	71,71 %	73,68 %	75,59 %	77,46 %	79,28 %	81,06 %	82,81 %	84,52 %	86,19 %	0,00 %	0,00 %
-43	66,82 %	69,01 %	71,13 %	73,19 %	75,20 %	77,15 %	79,06 %	80,92 %	82,74 %	84,52 %	86,26 %	87,97 %	89,64 %	0,00 %
+						(Staż Wiek 15 16 17 18 19 20 21 22 23 24 25 26 27 28) / (16 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 17 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 18 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 19 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 20 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 21 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 22 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 23 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 24 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 25 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 26 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 27 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 28 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 29 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 30 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 31 48,18 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 32 50,00 % 51,64 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 33 51,75 % 53,45 % 55,10 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 34 53,45 % 55,21 % 56,90 % 58,55 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 35 55,10 % 56,90 % 58,66 % 60,36 % 62,01 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 36 56,69 % 58,55 % 60,36 % 62,11 % 63,81 % 65,47 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 37 58,25 % 60,16 % 62,01 % 63,81 % 65,56 % 67,26 % 68,92 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 38 59,76 % 61,72 % 63,62 % 65,47 % 67,26 % 69,01 % 70,71 % 72,37 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 39 61,24 % 63,25 % 65,19 % 67,08 % 68,92 % 70,71 % 72,46 % 74,16 % 75,83 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 40 62,68 % 64,73 % 66,73 % 68,66 % 70,54 % 72,37 % 74,16 % 75,91 % 77,61 % 79,28 % 0,00 % 0,00 % 0,00 % 0,00 % 41 64,09 % 66,19 % 68,23 % 70,20 % 72,13 % 74,00 % 75,83 % 77,61 % 79,36 % 81,06 % 82,74 % 0,00 % 0,00 % 0,00 % 42 65,47 % 67,61 % 69,69 % 71,71 % 73,68 % 75,59 % 77,46 % 79,28 % 81,06 % 82,81 % 84,52 % 86,19 % 0,00 % 0,00 % 43 66,82 % 69,01 % 71,13 % 73,19 % 75,20 % 77,15 % 79,06 % 80,92 % 82,74 % 84,52 % 86,26 % 87,97 % 89,64 % 0,00 %)Staż								
 44	68,14 %	70,37 %	72,54 %	74,64 %	76,69 %	78,68 %	80,62 %	82,52 %	84,37 %	86,19 %	87,97 %	89,71 %	91,42 %	93,09 %
 45	69,44 %	71,71 %	73,92 %	76,06 %	78,15 %	80,18 %	82,16 %	84,09 %	85,98 %	87,83 %	89,64 %	91,42 %	93,16 %	94,87 %
 46	70,71 %	73,03 %	75,28 %	77,46 %	79,58 %	81,65 %	83,67 %	85,63 %	87,56 %	89,44 %	91,29 %	93,09 %	94,87 %	96,61 %
@@ -2082,40 +1893,5 @@ Wiek	15	16	17	18	19	20	21	22	23	24	25	26	27	28
 50	75,59 %	78,07 %	80,47 %	82,81 %	85,08 %	87,29 %	89,44 %	91,55 %	93,61 %	95,62 %	97,59 %	99,52 %	100,00 %	100,00 %
 Kobiety						
 Część elementu socjalnego wynoszącego 24 % kwoty bazowej przypisana w kapitale początkowym:						
-Staż						
-Wiek	29	30	31	32	33	34
-16	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-17	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-18	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-19	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-20	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-21	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-22	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-23	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-24	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-25	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-26	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-27	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-28	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-29	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-30	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-31	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-32	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-33	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-34	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-35	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-36	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-37	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-38	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-39	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-40	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-41	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-42	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-43	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-44	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-45	96,55 %	0,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-46	98,32 %	100,00 %	0,00 %	0,00 %	0,00 %	0,00 %
-47	100,00 %	100,00 %	100,00 %	0,00 %	0,00 %	0,00 %
-48	100,00 %	100,00 %	100,00 %	100,00 %	0,00 %	0,00 %
-49	100,00 %	100,00 %	100,00 %	100,00 %	100,00 %	0,00 %
-50	100,00 %	100,00 %	100,00 %	100,00 %	100,00 %	100,00 %
+			(Staż Wiek 29 30 31 32 33 34) / (16 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 17 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 18 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 19 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 20 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 21 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 22 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 23 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 24 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 25 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 26 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 27 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 28 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 29 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 30 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 31 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 32 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 33 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 34 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 35 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 36 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 37 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 38 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 39 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 40 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 41 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 42 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 %)Staż			
+			(43 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 %) / (44 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 45 96,55 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 46 98,32 % 100,00 % 0,00 % 0,00 % 0,00 % 0,00 % 47 100,00 % 100,00 % 100,00 % 0,00 % 0,00 % 0,00 % 48 100,00 % 100,00 % 100,00 % 100,00 % 0,00 % 0,00 % 49 100,00 % 100,00 % 100,00 % 100,00 % 100,00 % 0,00 % 50 100,00 % 100,00 % 100,00 % 100,00 % 100,00 % 100,00 %)43 0,00 % 0,00 % 0,00 % 0,00 % 0,00 % 0,00 %
