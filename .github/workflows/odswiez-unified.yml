@@ -84,7 +84,8 @@ jobs:
           pg_dump "postgresql://postgres:probe@127.0.0.1:5432/sejm" -Fc -f /tmp/stan.dump
           gh release view stan >/dev/null 2>&1 || gh release create stan --title "stan" --notes "Zrzut bazy między przebiegami (nie do użytku)" --latest=false
           gh release upload stan /tmp/stan.dump --clobber
-          cp /tmp/teraz.txt ostatni-przebieg.txt
+          # Bez listy zmian z ELI (`.bezdaty`) data zostaje, żeby nic z tego okna nie przepadło.
+          [ -f /tmp/wybrane.txt.bezdaty ] || cp /tmp/teraz.txt ostatni-przebieg.txt
       - name: Commit
         run: |
           git config user.name "polish-law-bot"

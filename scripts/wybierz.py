@@ -7,7 +7,7 @@ Użycie: wybierz.py LISTA INDEKS OSTATNI_PRZEBIEG_ISO WYJSCIE [--pelny] [--limit
 na stderr podaje, ile zostało.
 Bez `--pelny` i bez daty ostatniego przebiegu odświeża wszystko z listy.
 """
-import json, re, sys, urllib.request
+import json, re, sys, time, urllib.request
 
 API = "https://api.sejm.gov.pl/eli/changes/acts"
 
@@ -24,7 +24,16 @@ def changed_since(since):
     while True:
         url = f"{API}?since={since}&limit=100&offset={offset}"
         req = urllib.request.Request(url, headers={"User-Agent": "polish-law-data-bot"})
-        data = json.load(urllib.request.urlopen(req, timeout=60))
+        data = None
+        for proba in range(4):
+            try:
+                data = json.load(urllib.request.urlopen(req, timeout=60))
+                break
+            except (ValueError, OSError):
+                # Zaporowa zapora ELI potrafi oddać HTML «Request Rejected» zamiast JSON-a.
+                time.sleep(30 * (proba + 1))
+        if data is None:
+            raise RuntimeError("ELI nie oddało listy zmian")
         for it in data["items"]:
             out.add(f"{it['publisher']}/{it['year']}/{it['pos']}")
         offset += len(data["items"])
@@ -49,9 +58,18 @@ except Exception:
 if pelny or not since or not have:
     chosen = refs
 else:
-    ch = changed_since(since)
+    try:
+        ch = changed_since(since)
+    except RuntimeError:
+        # Bez listy zmian nie przerywamy przebiegu: bierzemy tylko akty, których jeszcze nie ma,
+        # a znacznik `.bezdaty` mówi workflow, żeby NIE przesuwał daty ostatniego przebiegu
+        # (inaczej zmiany z tego okna przepadłyby; następny przebieg odpyta ELI od tej samej daty).
+        print("::warning::ELI nie oddało listy zmian; odświeżam tylko nowe akty, data przebiegu bez zmian")
+        open(wyjscie + ".bezdaty", "w").write("1")
+        ch = set()
+    else:
+        print(f"zmienionych w ELI od {since}: {len(ch)}", file=sys.stderr)
     chosen = [r for r in refs if key(r) not in have or key(r) in ch]
-    print(f"zmienionych w ELI od {since}: {len(ch)}", file=sys.stderr)
 zostalo = max(0, len(chosen) - limit) if limit else 0
 chosen = chosen[:limit] if limit else chosen
 print(f"zostalo: {zostalo}", file=sys.stderr)
