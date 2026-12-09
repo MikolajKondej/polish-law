@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-09T12:31:37+00:00",
+  "wygenerowano": "2026-12-09T12:39:34+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": {
     "DU/2025/621": [
@@ -5209,7 +5209,7 @@
         "wersja": 1,
         "aktualna": true,
         "od": "2026-12-05T22:39:56+00:00",
-        "do": "2026-12-05T22:40:00+00:00",
+        "do": "2026-12-09T12:37:42+00:00",
         "sha256": "2b26a950ac8d70fe9907412c82dccc66b1faaae4a2bc1891e67998eec74e3b12",
         "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1039/text/U/D20111039Lj.pdf",
         "data_zmiany_w_zrodle": "2026-11-05T00:00:00",
