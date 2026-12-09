@@ -2465,14 +2465,21 @@ likwidacji”.
 - § 1². Zarząd nie może ograniczać członkom rady nadzorczej dostępu do żądanych przez nich informacji, dokumentów, sprawozdań lub wyjaśnień, o których mowa w § 1.
 - § 2. Jeżeli umowa spółki nie stanowi inaczej, każdy członek rady nadzorczej może żądać przedstawienia radzie nadzorczej na najbliższym posiedzeniu określonych informacji, dokumentów, sprawozdań lub wyjaśnień.
 
-**Art. 30071a.**
+**Art. 300⁷¹ᵃ.**
 
 - § 1. Rada nadzorcza może podjąć uchwałę w sprawie zbadania na koszt spółki określonej sprawy dotyczącej działalności spółki lub jej majątku przez wybranego doradcę (doradca rady nadzorczej). Doradca rady nadzorczej może zostać wybrany również w celu przygotowania określonych analiz oraz opinii.
 - § 2. W umowie między spółką a doradcą rady nadzorczej spółkę reprezentuje rada nadzorcza.
 - § 3. Zarząd zapewnia doradcy rady nadzorczej dostęp do dokumentów i udziela mu żądanych informacji.
 - § 4. Doradca rady nadzorczej oraz osoba fizyczna wykonująca czynności w jego imieniu lub na jego rzecz są obowiązani zachować w tajemnicy wszystkie niemające publicznego charakteru informacje i dokumenty otrzymane od spółki. Obowiązek zachowania tajemnicy nie jest ograniczony w czasie.
 - § 5. Rada nadzorcza może zdecydować o udostępnieniu akcjonariuszom wyników pracy doradcy rady nadzorczej, chyba że mogłoby to wyrządzić szkodę spółce, spółce powiązanej albo spółce lub spółdzielni zależnej, w szczególności przez ujawnienie tajemnic technicznych, handlowych lub organizacyjnych przedsiębiorstwa.
-- § 6. Umowa spółki może wyłączyć albo ograniczyć prawo rady nadzorczej do zawierania umów z doradcą rady nadzorczej, w szczególności przez upoważnienie walnego zgromadzenia do określenia maksymalnego łącznego kosztu wynagrodzenia wszystkich doradców rady nadzorczej, który spółka może ponieść w trakcie roku obrotowego. Art. 300⁷². § 1. Członek zarządu, prokurent, likwidator oraz kierownik oddziału lub zakładu nie mogą być jednocześnie członkami rady nadzorczej. § 2. Przepis § 1 stosuje się również do osób odpowiedzialnych w spółce za sprawy finansowe, w szczególności dyrektora finansowego, głównego księgowego, oraz osób, którym na podstawie umowy powierzono prowadzenie księgowości lub spraw finansowych spółki. § 3. Członkiem rady nadzorczej nie może być pracownik spółki. Nie dotyczy to pracownika powołanego do rady nadzorczej na podstawie przepisów przewidujących udział w niej przedstawicieli pracowników. § 4. Przepisy § 1–3 stosuje się odpowiednio do członka zarządu, dyrektora wykonawczego, likwidatora, kierownika oddziału lub zakładu, osób odpowiedzialnych za sprawy finansowe, w szczególności dyrektora finansowego, głównego księgowego spółki lub spółdzielni zależnej oraz osób zatrudnionych w spółce lub spółdzielni zależnej.
+- § 6. Umowa spółki może wyłączyć albo ograniczyć prawo rady nadzorczej do zawierania umów z doradcą rady nadzorczej, w szczególności przez upoważnienie walnego zgromadzenia do określenia maksymalnego łącznego kosztu wynagrodzenia wszystkich doradców rady nadzorczej, który spółka może ponieść w trakcie roku obrotowego.
+
+**Art. 300⁷².**
+
+- § 1. Członek zarządu, prokurent, likwidator oraz kierownik oddziału lub zakładu nie mogą być jednocześnie członkami rady nadzorczej.
+- § 2. Przepis § 1 stosuje się również do osób odpowiedzialnych w spółce za sprawy finansowe, w szczególności dyrektora finansowego, głównego księgowego, oraz osób, którym na podstawie umowy powierzono prowadzenie księgowości lub spraw finansowych spółki.
+- § 3. Członkiem rady nadzorczej nie może być pracownik spółki. Nie dotyczy to pracownika powołanego do rady nadzorczej na podstawie przepisów przewidujących udział w niej przedstawicieli pracowników.
+- § 4. Przepisy § 1–3 stosuje się odpowiednio do członka zarządu, dyrektora wykonawczego, likwidatora, kierownika oddziału lub zakładu, osób odpowiedzialnych za sprawy finansowe, w szczególności dyrektora finansowego, głównego księgowego spółki lub spółdzielni zależnej oraz osób zatrudnionych w spółce lub spółdzielni zależnej.
 
 ##### Oddział 4 **Rada dyrektorów**
 
@@ -5004,27 +5011,54 @@ likwidacji”.
   - 5) wskazanie szczególnych trudności związanych z wyceną.
 - § 3. Badanie planu połączenia transgranicznego przez biegłego ani sporządzenie opinii przez biegłego nie są wymagane w przypadku spółki jednoosobowej ani w przypadku, gdy wszyscy wspólnicy łączących się spółek wyrazili zgodę na odstąpienie od wymogu badania planu połączenia transgranicznego przez biegłego i sporządzenia przez niego opinii.
 
-**Art. 5166a.**
+**Art. 516⁶ᵃ.**
 
 - § 1. Zarząd spółki zawiadamia wspólników o zamiarze połączenia z inną spółką dwukrotnie, w sposób przewidziany dla zwoływania zgromadzeń wspólników albo walnych zgromadzeń. Pierwszego zawiadomienia dokonuje się nie później niż na sześć tygodni przed datą zgromadzenia wspólników albo walnego zgromadzenia, na którym ma być powzięta uchwała o połączeniu transgranicznym, a drugiego w odstępie nie krótszym niż dwa tygodnie od daty pierwszego zawiadomienia.
-- § 2. Zawiadomienia, o których mowa w § 1, zawierają co najmniej miejsce oraz termin, w których wspólnicy mogą się zapoznać z dokumentami, o których mowa w art. 516⁷ § 1. Art. 516⁷. § 1. Wspólnicy łączących się spółek i przedstawiciele pracowników, a w braku takich przedstawicieli – pracownicy, mają prawo przeglądać następujące dokumenty:
-  – pracownicy, mogą żądać udostępnienia im bezpłatnie w lokalu spółki odpisów dokumentów, o których mowa w § 1. Wspólnikom i przedstawicielom pracowników, a w braku takich przedstawicieli – pracownikom, którzy wyrazili zgodę na wykorzystanie przez spółkę środków komunikacji elektronicznej w celu przekazywania informacji, można przesłać odpisy tych dokumentów w postaci elektronicznej.
+- § 2. Zawiadomienia, o których mowa w § 1, zawierają co najmniej miejsce oraz termin, w których wspólnicy mogą się zapoznać z dokumentami, o których mowa w art. 516⁷ § 1.
+
+**Art. 516⁷.**
+
+- § 1. Wspólnicy łączących się spółek i przedstawiciele pracowników, a w braku takich przedstawicieli – pracownicy, mają prawo przeglądać następujące dokumenty:
   - 1) plan połączenia;
   - 2) sprawozdania finansowe oraz sprawozdania zarządów z działalności łączących się spółek za trzy ostatnie lata obrotowe wraz ze sprawozdaniem z badania, jeżeli sprawozdanie z badania było sporządzane;
   - 3) sprawozdanie, o którym mowa w art. 516⁵;
   - 4) opinię biegłego z badania planu połączenia;
   - 5) uwagi, o których mowa w art. 516³ § 2;
-  - 6) opinię, o której mowa w art. 516⁵ § 3. § 2. Wspólnicy i przedstawiciele pracowników, a w braku takich przedstawicieli
+  - 6) opinię, o której mowa w art. 516⁵ § 3.
+- § 2. Wspólnicy i przedstawiciele pracowników, a w braku takich przedstawicieli – pracownicy, mogą żądać udostępnienia im bezpłatnie w lokalu spółki odpisów dokumentów, o których mowa w § 1. Wspólnikom i przedstawicielom pracowników, a w braku takich przedstawicieli – pracownikom, którzy wyrazili zgodę na wykorzystanie przez spółkę środków komunikacji elektronicznej w celu przekazywania informacji, można przesłać odpisy tych dokumentów w postaci elektronicznej.
 - § 3. Przepisów § 1 i § 2 zdanie pierwsze nie stosuje się, gdy spółka nie później niż w terminach, o których mowa w § 4, nieprzerwanie do dnia zakończenia zgromadzenia, na którym ma być powzięta uchwała o połączeniu transgranicznym bezpłatnie udostępni do publicznej wiadomości dokumenty, o których mowa w § 1, na swojej stronie internetowej bądź w tym terminie umożliwi wspólnikom oraz przedstawicielom pracowników, a w braku takich przedstawicieli – pracownikom, na swojej stronie internetowej dostęp do tych dokumentów w postaci elektronicznej i ich druk.
-- § 4. Spółka udostępnia dokumenty, o których mowa w § 1 pkt 2 i 4, co najmniej na miesiąc przed datą zgromadzenia wspólników albo walnego zgromadzenia, na którym ma być powzięta uchwała o połączeniu transgranicznym, a sprawozdanie, o którym mowa w art. 516⁵, wraz z planem połączenia, o ile go sporządzono, co najmniej na sześć tygodni przed tym dniem. Jeżeli w odniesieniu do spółki przejmującej połączenie transgraniczne może być przeprowadzone bez powzięcia uchwały, o której mowa w art. 506, dokumenty te udostępnia się odpowiednio przed datą zgromadzenia wspólników albo walnego zgromadzenia pozostałych łączących się spółek albo spółki. Art. 516⁸. § 1. W uchwale o połączeniu można uzależnić skuteczność połączenia od zatwierdzenia przez zgromadzenie wspólników lub walne zgromadzenie warunków uczestnictwa przedstawicieli pracowników. § 2. Uchwała o połączeniu transgranicznym nie podlega zaskarżeniu ze względu na zastrzeżenia dotyczące wyłącznie tego, że:
-  zaświadczenia o zgodności z prawem polskim połączenia transgranicznego.
+- § 4. Spółka udostępnia dokumenty, o których mowa w § 1 pkt 2 i 4, co najmniej na miesiąc przed datą zgromadzenia wspólników albo walnego zgromadzenia, na którym ma być powzięta uchwała o połączeniu transgranicznym, a sprawozdanie, o którym mowa w art. 516⁵, wraz z planem połączenia, o ile go sporządzono, co najmniej na sześć tygodni przed tym dniem. Jeżeli w odniesieniu do spółki przejmującej połączenie transgraniczne może być przeprowadzone bez powzięcia uchwały, o której mowa w art. 506, dokumenty te udostępnia się odpowiednio przed datą zgromadzenia wspólników albo walnego zgromadzenia pozostałych łączących się spółek albo spółki.
+
+**Art. 516⁸.**
+
+- § 1. W uchwale o połączeniu można uzależnić skuteczność połączenia od zatwierdzenia przez zgromadzenie wspólników lub walne zgromadzenie warunków uczestnictwa przedstawicieli pracowników.
+- § 2. Uchwała o połączeniu transgranicznym nie podlega zaskarżeniu ze względu na zastrzeżenia dotyczące wyłącznie tego, że:
   - 1) stosunek wymiany udziałów lub akcji, o którym mowa w art. 516³ § 1 pkt 2, nie został ustalony należycie lub
   - 2) cena odkupu, o której mowa w art. 516¹¹ § 2¹, nie została ustalona należycie, lub
-  - 3) informacje podane w odniesieniu do stosunku wymiany udziałów lub akcji, o którym mowa w art. 516³ § 1 pkt 2, lub ceny odkupu, o której mowa w art. 516¹¹ § 2¹, nie spełniają wymogów prawnych. § 3. Przepis § 2 nie ogranicza prawa do dochodzenia odszkodowania na zasadach ogólnych. Art. 516⁹. Zasady uczestnictwa przedstawicieli pracowników w organach spółki powstałej w wyniku połączenia transgranicznego określają odrębne przepisy. Art. 516¹⁰. § 1. Jeżeli spółką przejmującą lub spółką nowo zawiązaną jest spółka zagraniczna, przepisów art. 495 i 496 nie stosuje się. § 2. Wierzyciel spółki krajowej może w terminie miesiąca od dnia ujawnienia lub udostępnienia planu połączenia transgranicznego żądać zabezpieczenia swoich roszczeń, które nie stały się wymagalne w chwili ujawnienia lub udostępnienia tego planu, jeżeli uprawdopodobni, że ich zaspokojenie jest zagrożone przez połączenie. § 3. W razie sporu sąd właściwy według siedziby łączącej się spółki rozstrzyga o udzieleniu zabezpieczenia roszczeń wierzyciela, o których mowa w § 2, na wniosek wierzyciela, złożony w terminie trzech miesięcy od dnia ujawnienia lub udostępnienia planu połączenia transgranicznego. § 4. Wniosek wierzyciela nie wstrzymuje wydania przez sąd rejestrowy
-- § 5. Wykonanie zabezpieczenia jest uzależnione od skuteczności połączenia transgranicznego. Art. 516¹¹. § 1. Jeżeli spółką przejmującą albo spółką nowo zawiązaną jest spółka zagraniczna, wspólnik:
-  rachunek wspólników pozostających w spółce nie później niż w terminie dwóch miesięcy od dnia połączenia transgranicznego. Skuteczność odkupu zależy od zapłaty ceny odkupu wspólnikom żądającym odkupu lub złożenia kwoty równej tej cenie do depozytu sądowego.
+  - 3) informacje podane w odniesieniu do stosunku wymiany udziałów lub akcji, o którym mowa w art. 516³ § 1 pkt 2, lub ceny odkupu, o której mowa w art. 516¹¹ § 2¹, nie spełniają wymogów prawnych.
+- § 3. Przepis § 2 nie ogranicza prawa do dochodzenia odszkodowania na zasadach ogólnych.
+
+**Art. 516⁹.** Zasady uczestnictwa przedstawicieli pracowników w organach spółki powstałej w wyniku połączenia transgranicznego określają odrębne przepisy.
+
+**Art. 516¹⁰.**
+
+- § 1. Jeżeli spółką przejmującą lub spółką nowo zawiązaną jest spółka zagraniczna, przepisów art. 495 i 496 nie stosuje się.
+- § 2. Wierzyciel spółki krajowej może w terminie miesiąca od dnia ujawnienia lub udostępnienia planu połączenia transgranicznego żądać zabezpieczenia swoich roszczeń, które nie stały się wymagalne w chwili ujawnienia lub udostępnienia tego planu, jeżeli uprawdopodobni, że ich zaspokojenie jest zagrożone przez połączenie.
+- § 3. W razie sporu sąd właściwy według siedziby łączącej się spółki rozstrzyga o udzieleniu zabezpieczenia roszczeń wierzyciela, o których mowa w § 2, na wniosek wierzyciela, złożony w terminie trzech miesięcy od dnia ujawnienia lub udostępnienia planu połączenia transgranicznego.
+- § 4. Wniosek wierzyciela nie wstrzymuje wydania przez sąd rejestrowy zaświadczenia o zgodności z prawem polskim połączenia transgranicznego.
+- § 5. Wykonanie zabezpieczenia jest uzależnione od skuteczności połączenia transgranicznego.
+
+**Art. 516¹¹.**
+
+- § 1. Jeżeli spółką przejmującą albo spółką nowo zawiązaną jest spółka zagraniczna, wspólnik:
+  – może żądać odkupu jego udziałów albo akcji; w odniesieniu do wspólnika, który skorzystał z prawa odkupu, przepisu art. 494 § 4 nie stosuje się.
   - 1) który głosował przeciwko uchwale o połączeniu transgranicznym i zażądał zaprotokołowania sprzeciwu najpóźniej na zgromadzeniu wspólników albo walnym zgromadzeniu, na którym została powzięta uchwała o połączeniu transgranicznym; wymóg głosowania nie dotyczy akcjonariusza akcji niemej,
-  - 2) bezzasadnie niedopuszczony do udziału w zgromadzeniu wspólników albo walnym zgromadzeniu, na którym została powzięta uchwała o połączeniu transgranicznym – może żądać odkupu jego udziałów albo akcji; w odniesieniu do wspólnika, który skorzystał z prawa odkupu, przepisu art. 494 § 4 nie stosuje się. § 2. Wspólnik składa spółce żądanie odkupu w terminie dziesięciu dni od dnia podjęcia uchwały o połączeniu transgranicznym. Żądanie odkupu może być przesłane na adres do doręczeń elektronicznych. § 2¹. Cena odkupu odpowiada wartości godziwej udziałów albo akcji w łączącej się spółce. § 3. (uchylony) § 4. Akcjonariusze dołączają do żądania odkupu świadectwo rejestrowe albo imienne świadectwo depozytowe wystawione zgodnie z ustawą z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi. Termin ważności świadectwa nie może upływać przed dniem dokonania odkupu. § 5. Spółka dokonuje odkupu udziałów albo akcji na rachunek własny lub
+  - 2) bezzasadnie niedopuszczony do udziału w zgromadzeniu wspólników albo walnym zgromadzeniu, na którym została powzięta uchwała o połączeniu transgranicznym
+- § 2. Wspólnik składa spółce żądanie odkupu w terminie dziesięciu dni od dnia podjęcia uchwały o połączeniu transgranicznym. Żądanie odkupu może być przesłane na adres do doręczeń elektronicznych.
+- § 2¹. Cena odkupu odpowiada wartości godziwej udziałów albo akcji w łączącej się spółce.
+- § 3. (uchylony)
+- § 4. Akcjonariusze dołączają do żądania odkupu świadectwo rejestrowe albo imienne świadectwo depozytowe wystawione zgodnie z ustawą z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi. Termin ważności świadectwa nie może upływać przed dniem dokonania odkupu.
+- § 5. Spółka dokonuje odkupu udziałów albo akcji na rachunek własny lub rachunek wspólników pozostających w spółce nie później niż w terminie dwóch miesięcy od dnia połączenia transgranicznego. Skuteczność odkupu zależy od zapłaty ceny odkupu wspólnikom żądającym odkupu lub złożenia kwoty równej tej cenie do depozytu sądowego.
 - § 6. Spółka może nabyć na rachunek własny udziały albo akcje, których łączna wartość nominalna, wraz z udziałami albo akcjami nabytymi dotychczas przez nią, przez spółki lub spółdzielnie od niej zależne lub przez osoby działające na jej rachunek, nie przekracza 25% kapitału zakładowego albo łączna liczba akcji nie przekracza 25% ogólnej liczby akcji w prostej spółce akcyjnej.
 - § 7. (uchylony)
 - § 8. Wspólnik, który złożył żądanie odkupu i nie zgadza się na cenę odkupu, może wnieść powództwo o dodatkowe wynagrodzenie pieniężne w terminie dwóch tygodni od dnia podjęcia uchwały o połączeniu transgranicznym. Wniesienie powództwa nie wstrzymuje odkupu ani rejestracji połączenia transgranicznego.
@@ -5032,8 +5066,12 @@ likwidacji”.
 - § 10. Sprawy związane z ochroną wspólników, o których mowa w § 1–6, 8 i 9, w związku z połączeniem transgranicznym podlegają prawu i wyłącznej jurysdykcji sądu właściwego według siedziby łączącej się spółki.
 - § 11. Wspólnik, który nie ma prawa odkupu jego udziałów albo akcji albo nie skorzystał z tego prawa i nie zgadza się na stosunek wymiany udziałów lub akcji określony w planie połączenia transgranicznego, może wnieść do sądu właściwego według siedziby łączącej się spółki powództwo o dopłatę w gotówce w terminie dwóch tygodni od dnia podjęcia uchwały o połączeniu transgranicznym. Wniesienie powództwa nie wstrzymuje rejestracji połączenia transgranicznego.
 - § 12. Prawomocne orzeczenie o przyznaniu dopłaty w gotówce ma moc obowiązującą w stosunku do spółki przejmującej albo spółki nowo zawiązanej oraz wspólników łączącej się spółki, którzy nie mają prawa odkupu swoich udziałów albo akcji albo nie skorzystali z tego prawa.
-- § 13. Spółka przejmująca albo spółka nowo zawiązana może przyznać wspólnikom dodatkowe udziały albo akcje zamiast dopłaty w gotówce. Art. 516¹². § 1. Zarząd spółki składa do sądu rejestrowego wniosek o wydanie zaświadczenia o zgodności z prawem polskim połączenia transgranicznego w zakresie procedury podlegającej temu prawu wraz z wnioskiem do właściwego organu podatkowego o wydanie opinii zgodnie z ustawą z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2023 r. poz. 2383). Sąd rejestrowy niezwłocznie przesyła wniosek do właściwego organu podatkowego. Przepisu art. 507 § 1 nie stosuje się. § 2. Do wniosku należy dołączyć:
-  tygodni.
+- § 13. Spółka przejmująca albo spółka nowo zawiązana może przyznać wspólnikom dodatkowe udziały albo akcje zamiast dopłaty w gotówce.
+
+**Art. 516¹².**
+
+- § 1. Zarząd spółki składa do sądu rejestrowego wniosek o wydanie zaświadczenia o zgodności z prawem polskim połączenia transgranicznego w zakresie procedury podlegającej temu prawu wraz z wnioskiem do właściwego organu podatkowego o wydanie opinii zgodnie z ustawą z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2023 r. poz. 2383). Sąd rejestrowy niezwłocznie przesyła wniosek do właściwego organu podatkowego. Przepisu art. 507 § 1 nie stosuje się.
+- § 2. Do wniosku należy dołączyć:
   - 1) plan połączenia transgranicznego, chyba że został złożony do sądu rejestrowego zgodnie z art. 516⁴ § 1;
   - 2) sprawozdanie, o którym mowa w art. 516⁵, w części przeznaczonej dla wspólników albo odpis zgody wszystkich wspólników spółki na odstąpienie od wymogu sporządzenia tego sprawozdania;
   - 2¹) sprawozdanie, o którym mowa w art. 516⁵, w części przeznaczonej dla pracowników albo informację o niezatrudnianiu w łączących się spółkach lub ich spółkach zależnych pracowników innych niż pracownicy wchodzący w skład zarządu;
@@ -5049,7 +5087,57 @@ likwidacji”.
   - 11) oświadczenie zarządu dotyczące celu połączenia transgranicznego, jeżeli nie jest wymagane sporządzenie sprawozdania, o którym mowa w art. 516⁵;
   - 12) oświadczenie zarządu dotyczące miejsca rzeczywistego zarządzania lub działalności gospodarczej spółki po dniu połączenia;
   - 13) oświadczenie zarządu o tym, czy rozpoczęło się postępowanie dotyczące uczestnictwa pracowników, jeżeli wymagają tego odrębne przepisy;
-  - 14) zaświadczenie Zakładu Ubezpieczeń Społecznych o liczbie ubezpieczonych i o niezaleganiu w opłacaniu składek, na ostatni dzień miesiąca poprzedzającego miesiąc złożenia wniosku o wydanie zaświadczenia. § 3. (uchylony) § 4. Do wniosku o wydanie zaświadczenia o zgodności z prawem polskim połączenia transgranicznego przepisy o postępowaniu rejestrowym stosuje się odpowiednio. § 5. Sąd rejestrowy bada w szczególności, czy plan połączenia transgranicznego zawiera informacje o procedurach dotyczących uczestnictwa pracowników, na podstawie których dokonuje się odpowiednich uzgodnień, oraz o możliwych wariantach takich uzgodnień. § 6. Sąd rejestrowy wydaje spółce zaświadczenie o zgodności z prawem polskim połączenia transgranicznego w zakresie procedury podlegającej temu prawu w terminie trzech miesięcy od dnia złożenia wniosku, o którym mowa w § 1, i wpisuje do rejestru wzmiankę o połączeniu transgranicznym, chyba że stwierdzi, że połączenie transgraniczne służy nadużyciu, naruszeniu lub obejściu prawa. § 7. Jeżeli sąd rejestrowy ma poważne wątpliwości wskazujące na to, że połączenie transgraniczne służy nadużyciu, naruszeniu lub obejściu prawa, może zwrócić się o opinię do właściwych organów w celu zbadania określonego zakresu działalności spółki lub zasięgnąć opinii biegłego. § 8. Jeżeli połączenie transgraniczne prowadziłoby do posiadania miejsca rzeczywistego zarządzania lub działalności gospodarczej spółki przejmującej albo spółki nowo zawiązanej w państwie członkowskim Unii Europejskiej lub państwie-stronie umowy o Europejskim Obszarze Gospodarczym, w którym spółka ma być zarejestrowana po dniu połączenia, domniemywa się, że brak jest okoliczności wskazujących na nadużycie, naruszenie lub obejście prawa. § 9. W przypadku stwierdzenia, że połączenie transgraniczne nie spełnia wszystkich warunków w zakresie procedury połączenia transgranicznego podlegającej prawu polskiemu, sąd rejestrowy może wezwać spółkę do uzupełnienia tej procedury i wyznaczyć w tym celu odpowiedni termin. § 10. Jeżeli wydanie zaświadczenia o zgodności z prawem polskim połączenia transgranicznego w zakresie procedury podlegającej temu prawu wymaga uwzględnienia dodatkowych informacji lub przeprowadzenia dodatkowych czynności wyjaśniających, termin przewidziany w § 6 można przedłużyć o trzy miesiące. Art. 516¹³. § 1. Zarząd spółki przejmującej lub zarządy albo organy administrujące spółek łączących się w drodze zawiązania nowej spółki zgłaszają połączenie transgraniczne do sądu rejestrowego właściwego według siedziby spółki przejmującej lub spółki nowo zawiązanej w celu wpisania do rejestru. § 2. Do zgłoszenia należy dołączyć: 1) (uchylony) 2) plan połączenia; 3) odpisy uchwał o połączeniu; 4) porozumienie określające warunki uczestnictwa pracowników, jeżeli jest ono wymagane. § 3. Sąd rejestrowy bada w szczególności, czy łączące się spółki zatwierdziły plan połączenia na tych samych warunkach oraz, jeżeli wymagają tego odrębne przepisy, czy zostały określone warunki uczestnictwa pracowników. § 4. (uchylony) § 5. Sąd rejestrowy przyjmuje zaświadczenie o zgodności z prawem połączenia transgranicznego wydane przez właściwy organ jako ostateczne potwierdzenie należytego dopełnienia procedur i formalności w zakresie procedury podlegającej prawu właściwemu dla łączącej się spółki. Art. 516¹⁴. Udziały lub akcje w spółce przejmowanej nie podlegają zamianie na udziały lub akcje w spółce przejmującej, jeżeli są one w posiadaniu: 1) spółki przejmującej albo osoby działającej we własnym imieniu, ale na rachunek tej spółki; 2) spółki przejmowanej albo osoby działającej we własnym imieniu, ale na rachunek tej spółki. Art. 516¹⁵. § 1. Jeżeli spółka przejmująca posiada w spółce albo spółkach przejmowanych wszystkie udziały, akcje i inne papiery wartościowe, zapewniające prawo do głosowania na zgromadzeniu wspólników albo walnym zgromadzeniu spółki albo spółek przejmowanych, albo w przypadku gdy połączenie transgraniczne przez przejęcie jest przeprowadzane przez spółkę, w której jeden wspólnik posiada bezpośrednio lub pośrednio wszystkie udziały lub akcje w spółce przejmującej i w spółce albo spółkach przejmowanych, a spółka przejmująca nie przyznaje żadnych udziałów albo akcji na podstawie połączenia, nie stosuje się przepisów art. 494 § 4, art. 516³ § 1 pkt 2, 3, 5–7 i 9¹ oraz art. 516⁶. § 2. Wobec spółki przejmowanej nie stosuje się przepisów art. 506 oraz art. 516⁵. § 3. Jeżeli spółka przejmująca posiada udziały albo akcje o łącznej wartości nominalnej nie niższej niż 90% kapitału zakładowego spółki przejmowanej lecz nieobejmującej całego jej kapitału, do łączącej się spółki stosuje się art. 502 i art. 503. § 4. Jeżeli przepisy państw członkowskich Unii Europejskiej lub państw-stron umowy o Europejskim Obszarze Gospodarczym wszystkich łączących się spółek przewidują zwolnienie z obowiązku podjęcia uchwały, o której mowa w art. 506, plan połączenia transgranicznego lub informacje i dokumenty, o których mowa w art. 516⁴ § 1 i 4, sprawozdanie, o którym mowa w art. 516⁵, i opinię biegłego, o której mowa w art. 516⁶ § 2¹, ujawnia lub udostępnia się co najmniej na miesiąc przed podjęciem przez spółkę decyzji w sprawie połączenia. Art. 516¹⁶. W przypadku połączenia transgranicznego nie ma zastosowania uproszczony tryb łączenia, o którym mowa w art. 516 § 7. Art. 516¹⁷. § 1. Po dniu połączenia niedopuszczalne jest uchylenie albo stwierdzenie nieważności uchwały o połączeniu. Przepisów art. 21, art. 497 § 2, art. 509 § 1 i art. 510 nie stosuje się. § 2. Po dniu połączenia postępowanie w przedmiocie zaskarżenia uchwały o połączeniu umarza się. § 3. Spółka odpowiada wobec skarżącego za szkodę wyrządzoną uchwałą o połączeniu sprzeczną z ustawą, umową bądź statutem spółki lub dobrymi obyczajami. Art. 516¹⁸. § 1. Spółka może wystąpić do sądu, do którego został wniesiony pozew o uchylenie albo stwierdzenie nieważności uchwały, z wnioskiem o wydanie postanowienia zezwalającego na rejestrację połączenia. § 2. Sąd wyda postanowienie, jeżeli: 1) powództwo jest niedopuszczalne, albo 2) powództwo jest oczywiście bezzasadne, albo 3) uzna, po rozpoznaniu wniosku na rozprawie, że interes spółki uzasadnia przeprowadzenie połączenia bez zbędnej zwłoki. § 3. Sąd wydaje postanowienie bezzwłocznie, jednak nie później niż w terminie dwóch tygodni od dnia wpływu wniosku, a jeżeli sąd zadecyduje o rozpoznaniu wniosku na rozprawie – w terminie miesiąca. § 4. Na postanowienie przysługuje zażalenie rozpatrywane w terminie dwóch
+  - 14) zaświadczenie Zakładu Ubezpieczeń Społecznych o liczbie ubezpieczonych i o niezaleganiu w opłacaniu składek, na ostatni dzień miesiąca poprzedzającego miesiąc złożenia wniosku o wydanie zaświadczenia.
+- § 3. (uchylony)
+- § 4. Do wniosku o wydanie zaświadczenia o zgodności z prawem polskim połączenia transgranicznego przepisy o postępowaniu rejestrowym stosuje się odpowiednio.
+- § 5. Sąd rejestrowy bada w szczególności, czy plan połączenia transgranicznego zawiera informacje o procedurach dotyczących uczestnictwa pracowników, na podstawie których dokonuje się odpowiednich uzgodnień, oraz o możliwych wariantach takich uzgodnień.
+- § 6. Sąd rejestrowy wydaje spółce zaświadczenie o zgodności z prawem polskim połączenia transgranicznego w zakresie procedury podlegającej temu prawu w terminie trzech miesięcy od dnia złożenia wniosku, o którym mowa w § 1, i wpisuje do rejestru wzmiankę o połączeniu transgranicznym, chyba że stwierdzi, że połączenie transgraniczne służy nadużyciu, naruszeniu lub obejściu prawa.
+- § 7. Jeżeli sąd rejestrowy ma poważne wątpliwości wskazujące na to, że połączenie transgraniczne służy nadużyciu, naruszeniu lub obejściu prawa, może zwrócić się o opinię do właściwych organów w celu zbadania określonego zakresu działalności spółki lub zasięgnąć opinii biegłego.
+- § 8. Jeżeli połączenie transgraniczne prowadziłoby do posiadania miejsca rzeczywistego zarządzania lub działalności gospodarczej spółki przejmującej albo spółki nowo zawiązanej w państwie członkowskim Unii Europejskiej lub państwie-stronie umowy o Europejskim Obszarze Gospodarczym, w którym spółka ma być zarejestrowana po dniu połączenia, domniemywa się, że brak jest okoliczności wskazujących na nadużycie, naruszenie lub obejście prawa.
+- § 9. W przypadku stwierdzenia, że połączenie transgraniczne nie spełnia wszystkich warunków w zakresie procedury połączenia transgranicznego podlegającej prawu polskiemu, sąd rejestrowy może wezwać spółkę do uzupełnienia tej procedury i wyznaczyć w tym celu odpowiedni termin.
+- § 10. Jeżeli wydanie zaświadczenia o zgodności z prawem polskim połączenia transgranicznego w zakresie procedury podlegającej temu prawu wymaga uwzględnienia dodatkowych informacji lub przeprowadzenia dodatkowych czynności wyjaśniających, termin przewidziany w § 6 można przedłużyć o trzy miesiące.
+
+**Art. 516¹³.**
+
+- § 1. Zarząd spółki przejmującej lub zarządy albo organy administrujące spółek łączących się w drodze zawiązania nowej spółki zgłaszają połączenie transgraniczne do sądu rejestrowego właściwego według siedziby spółki przejmującej lub spółki nowo zawiązanej w celu wpisania do rejestru.
+- § 2. Do zgłoszenia należy dołączyć:
+  - 1) (uchylony)
+  - 2) plan połączenia;
+  - 3) odpisy uchwał o połączeniu;
+  - 4) porozumienie określające warunki uczestnictwa pracowników, jeżeli jest ono wymagane.
+- § 3. Sąd rejestrowy bada w szczególności, czy łączące się spółki zatwierdziły plan połączenia na tych samych warunkach oraz, jeżeli wymagają tego odrębne przepisy, czy zostały określone warunki uczestnictwa pracowników.
+- § 4. (uchylony)
+- § 5. Sąd rejestrowy przyjmuje zaświadczenie o zgodności z prawem połączenia transgranicznego wydane przez właściwy organ jako ostateczne potwierdzenie należytego dopełnienia procedur i formalności w zakresie procedury podlegającej prawu właściwemu dla łączącej się spółki.
+
+**Art. 516¹⁴.** Udziały lub akcje w spółce przejmowanej nie podlegają zamianie na udziały lub akcje w spółce przejmującej, jeżeli są one w posiadaniu:
+
+- 1) spółki przejmującej albo osoby działającej we własnym imieniu, ale na rachunek tej spółki;
+- 2) spółki przejmowanej albo osoby działającej we własnym imieniu, ale na rachunek tej spółki.
+
+**Art. 516¹⁵.**
+
+- § 1. Jeżeli spółka przejmująca posiada w spółce albo spółkach przejmowanych wszystkie udziały, akcje i inne papiery wartościowe, zapewniające prawo do głosowania na zgromadzeniu wspólników albo walnym zgromadzeniu spółki albo spółek przejmowanych, albo w przypadku gdy połączenie transgraniczne przez przejęcie jest przeprowadzane przez spółkę, w której jeden wspólnik posiada bezpośrednio lub pośrednio wszystkie udziały lub akcje w spółce przejmującej i w spółce albo spółkach przejmowanych, a spółka przejmująca nie przyznaje żadnych udziałów albo akcji na podstawie połączenia, nie stosuje się przepisów art. 494 § 4, art. 516³ § 1 pkt 2, 3, 5–7 i 9¹ oraz art. 516⁶.
+- § 2. Wobec spółki przejmowanej nie stosuje się przepisów art. 506 oraz art. 516⁵.
+- § 3. Jeżeli spółka przejmująca posiada udziały albo akcje o łącznej wartości nominalnej nie niższej niż 90% kapitału zakładowego spółki przejmowanej lecz nieobejmującej całego jej kapitału, do łączącej się spółki stosuje się art. 502 i art. 503.
+- § 4. Jeżeli przepisy państw członkowskich Unii Europejskiej lub państw-stron umowy o Europejskim Obszarze Gospodarczym wszystkich łączących się spółek przewidują zwolnienie z obowiązku podjęcia uchwały, o której mowa w art. 506, plan połączenia transgranicznego lub informacje i dokumenty, o których mowa w art. 516⁴ § 1 i 4, sprawozdanie, o którym mowa w art. 516⁵, i opinię biegłego, o której mowa w art. 516⁶ § 2¹, ujawnia lub udostępnia się co najmniej na miesiąc przed podjęciem przez spółkę decyzji w sprawie połączenia.
+
+**Art. 516¹⁶.** W przypadku połączenia transgranicznego nie ma zastosowania uproszczony tryb łączenia, o którym mowa w art. 516 § 7.
+
+**Art. 516¹⁷.**
+
+- § 1. Po dniu połączenia niedopuszczalne jest uchylenie albo stwierdzenie nieważności uchwały o połączeniu. Przepisów art. 21, art. 497 § 2, art. 509 § 1 i art. 510 nie stosuje się.
+- § 2. Po dniu połączenia postępowanie w przedmiocie zaskarżenia uchwały o połączeniu umarza się.
+- § 3. Spółka odpowiada wobec skarżącego za szkodę wyrządzoną uchwałą o połączeniu sprzeczną z ustawą, umową bądź statutem spółki lub dobrymi obyczajami.
+
+**Art. 516¹⁸.**
+
+- § 1. Spółka może wystąpić do sądu, do którego został wniesiony pozew o uchylenie albo stwierdzenie nieważności uchwały, z wnioskiem o wydanie postanowienia zezwalającego na rejestrację połączenia.
+- § 2. Sąd wyda postanowienie, jeżeli:
+  - 1) powództwo jest niedopuszczalne, albo
+  - 2) powództwo jest oczywiście bezzasadne, albo
+  - 3) uzna, po rozpoznaniu wniosku na rozprawie, że interes spółki uzasadnia przeprowadzenie połączenia bez zbędnej zwłoki.
+- § 3. Sąd wydaje postanowienie bezzwłocznie, jednak nie później niż w terminie dwóch tygodni od dnia wpływu wniosku, a jeżeli sąd zadecyduje o rozpoznaniu wniosku na rozprawie – w terminie miesiąca.
+- § 4. Na postanowienie przysługuje zażalenie rozpatrywane w terminie dwóch tygodni.
 
 ##### Oddział 2 **Transgraniczne łączenie się spółki komandytowo-akcyjnej**
 
@@ -5979,7 +6067,7 @@ likwidacji”.
 
 **Art. 587².**
 
-- § 1. Kto wbrew obowiązkom wynikającym z art. 219² § 3, art. 30071a § 3 albo art. 382¹ § 3, doprowadza do tego, że zarząd nie zapewnia doradcy rady nadzorczej dostępu do dokumentów, nie udziela mu żądanych informacji, przekazuje je niezgodne ze stanem faktycznym, lub zataja dane wpływające w istotny sposób na treść tych informacji lub dokumentów – podlega grzywnie nie niższej niż 20 000 złotych i nie wyższej niż 50 000 złotych albo karze ograniczenia wolności.
+- § 1. Kto wbrew obowiązkom wynikającym z art. 219² § 3, art. 300⁷¹ᵃ § 3 albo art. 382¹ § 3, doprowadza do tego, że zarząd nie zapewnia doradcy rady nadzorczej dostępu do dokumentów, nie udziela mu żądanych informacji, przekazuje je niezgodne ze stanem faktycznym, lub zataja dane wpływające w istotny sposób na treść tych informacji lub dokumentów – podlega grzywnie nie niższej niż 20 000 złotych i nie wyższej niż 50 000 złotych albo karze ograniczenia wolności.
 - § 2. Jeżeli sprawca działa nieumyślnie – podlega grzywnie nie niższej niż 6000 złotych i nie wyższej niż 20 000 złotych.
 
 **Art. 588.** Kto, będąc członkiem zarządu albo likwidatorem, dopuszcza do nabycia przez spółkę handlową własnych udziałów lub akcji albo do brania ich w zastaw – podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do 6 miesięcy.

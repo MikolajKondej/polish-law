@@ -1277,7 +1277,9 @@ własności”, w cenie ich nabycia powiększonej lub pomniejszonej o, przypadaj
 
 **Art. 63j.** Do sprawozdania z płatności i skonsolidowanego sprawozdania z płatności stosuje się odpowiednio przepisy art. 52 ust. 1–2e, z tym że nie podpisuje ich osoba, której powierzono prowadzenie ksiąg rachunkowych.
 
-**Art. 63k.** Sprawozdanie z płatności i skonsolidowane sprawozdanie z płatności sporządza się w postaci elektronicznej oraz opatruje się kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym. Rozdział 6b Sprawozdanie o podatku dochodowym
+**Art. 63k.** Sprawozdanie z płatności i skonsolidowane sprawozdanie z płatności sporządza się w postaci elektronicznej oraz opatruje się kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.
+
+## Rozdział 6b **Sprawozdanie o podatku dochodowym**
 
 **Art. 63l.**
 
@@ -1382,7 +1384,9 @@ własności”, w cenie ich nabycia powiększonej lub pomniejszonej o, przypadaj
 - 13. Przepisu ust. 12 nie stosuje się do informacji dotyczących jurysdykcji podatkowych wymienionych w załącznikach I i II do konkluzji Rady.
 - 14. Sprawozdanie o podatku dochodowym jest sporządzane w języku polskim i walucie polskiej.
 - 15. Sprawozdanie o podatku dochodowym oraz oświadczenie, o którym mowa w art. 63n ust. 4 pkt 2, sporządza się w postaci elektronicznej i opatruje się kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.
-- 16. Do sprawozdania o podatku dochodowym oraz oświadczenia, o którym mowa w art. 63n ust. 4 pkt 2, stosuje się odpowiednio przepisy art. 52 ust. 1, w zakresie przedstawiania tego sprawozdania właściwym organom, oraz art. 52 ust. 2–2e, z tym że tego sprawozdania ani tego oświadczenia nie podpisuje osoba, której powierzono prowadzenie ksiąg rachunkowych. Rozdział 6c Sprawozdawczość zrównoważonego rozwoju
+- 16. Do sprawozdania o podatku dochodowym oraz oświadczenia, o którym mowa w art. 63n ust. 4 pkt 2, stosuje się odpowiednio przepisy art. 52 ust. 1, w zakresie przedstawiania tego sprawozdania właściwym organom, oraz art. 52 ust. 2–2e, z tym że tego sprawozdania ani tego oświadczenia nie podpisuje osoba, której powierzono prowadzenie ksiąg rachunkowych.
+
+## Rozdział 6c **Sprawozdawczość zrównoważonego rozwoju**
 
 **Art. 63p.** Ilekroć w rozdziale jest mowa o:
 
@@ -1586,36 +1590,38 @@ nr 575/2013”,
   - 2) sprawozdawczość zrównoważonego rozwoju, o której mowa w ust. 5 pkt 1, wraz z oświadczeniem, o którym mowa w ust. 5 pkt 2.
 - 9. Sprawozdawczość zrównoważonego rozwoju, o której mowa w ust. 5 pkt 1, oświadczenie, o którym mowa w ust. 5 pkt 2, oraz oświadczenie, o którym mowa w ust. 7, sporządza się w postaci elektronicznej i opatruje się kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.
 
+*Zmiana od 10.01.2028 r. (Dz. U. 2026 poz. 644): dodany rozdz. 6d*
+
 ## Rozdział 6d **<Informacje przekazywane do europejskiego pojedynczego punktu dostępu**
 
-**Art. 63ze.** Ilekroć w niniejszym rozdziale jest mowa o:
+**Art. 63ze.** **Ilekroć w niniejszym rozdziale jest mowa o:**
 
-- 1) europejskim pojedynczym punkcie dostępu – rozumie się przez to europejski pojedynczy punkt dostępu, o którym mowa w art. 1 ust. 1 rozporządzenia 2023/2859;
-- 2) metadanych – rozumie się przez to metadane w rozumieniu art. 2 pkt 7 rozporządzenia 2023/2859;
-- 3) rozporządzeniu 2023/2859 – rozumie się przez to rozporządzenie Parlamentu Europejskiego i Rady (UE) 2023/2859 z dnia 13 grudnia 2023 r. w sprawie ustanowienia europejskiego pojedynczego punktu dostępu zapewniającego scentralizowany dostęp do publicznie dostępnych informacji mających znaczenie dla usług finansowych, rynków kapitałowych i zrównoważonego rozwoju (Dz. Urz. UE L 2023/2859 z 20.12.2023, z późn. zm.).
+- 1) **europejskim pojedynczym punkcie dostępu – rozumie się przez to europejski pojedynczy punkt dostępu, o którym mowa w art. 1 ust. 1 rozporządzenia 2023/2859;**
+- 2) **metadanych – rozumie się przez to metadane w rozumieniu art. 2 pkt 7 rozporządzenia 2023/2859;**
+- 3) **rozporządzeniu 2023/2859 – rozumie się przez to rozporządzenie Parlamentu Europejskiego i Rady (UE) 2023/2859 z dnia 13 grudnia 2023 r. w sprawie ustanowienia europejskiego pojedynczego punktu dostępu zapewniającego scentralizowany dostęp do publicznie dostępnych informacji mających znaczenie dla usług finansowych, rynków kapitałowych i zrównoważonego rozwoju (Dz. Urz. UE L 2023/2859 z 20.12.2023, z późn. zm.).**
 
 **Art. 63zf.**
 
-- 1. Kierownik jednostki, o której mowa w art. 63r ust. 1, art. 63x ust. 1 oraz art. 63zd ust. 1 pkt 1 i 2, zapewnia przekazywanie do właściwego rejestru sądowego, w celu udostępnienia w europejskim pojedynczym punkcie dostępu, następujących informacji:
-  - 1) sprawozdania z działalności;
-  - 2) sprawozdania z działalności grupy kapitałowej;
-  - 3) rocznego sprawozdania finansowego;
-  - 4) skonsolidowanego sprawozdania finansowego;
-  - 5) sprawozdania z badania;
-  - 6) sprawozdania z atestacji sprawozdawczości zrównoważonego rozwoju;
-  - 7) sprawozdawczości zrównoważonego rozwoju jednostek z państw spoza Europejskiego Obszaru Gospodarczego dotyczącej odpowiednio grupy kapitałowej jednostki dominującej najwyższego szczebla albo jednostki samodzielnej wraz ze sprawozdaniem z atestacji tej sprawozdawczości;
-  - 8) oświadczenia, o którym mowa w art. 63zd ust. 5 pkt 2;
-  - 9) sprawozdania z płatności na rzecz administracji publicznej;
-  - 10) skonsolidowanego sprawozdania z płatności na rzecz administracji publicznej.
-- 2. Informacje, o których mowa w ust. 1, są opatrywane następującymi metadanymi:
-  - 1) nazwą jednostki, której dotyczą informacje;
-  - 2) identyfikatorem podmiotu prawnego jednostki, której dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 3) kategorią wielkości jednostki, której dotyczą informacje, określoną zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 4) sektorem przemysłu, w którym jednostka, której dotyczą informacje, prowadzi działalność gospodarczą, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 5) rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 6) wskazaniem, czy informacje zawierają dane osobowe;
-  - 7) metadanymi określonymi w wykonawczych standardach technicznych wydanych na podstawie art. 33a ust. 5 dyrektywy Parlamentu Europejskiego i Rady 2013/34/UE z dnia 26 czerwca 2013 r. w sprawie rocznych sprawozdań finansowych, skonsolidowanych sprawozdań finansowych i powiązanych sprawozdań niektórych rodzajów jednostek, zmieniającej dyrektywę Parlamentu Europejskiego i Rady 2006/43/WE oraz uchylającej dyrektywy Rady 78/660/EWG i 83/349/EWG.
-- 3. Na potrzeby przekazania metadanej, o której mowa w ust. 2 pkt 2, jednostka występuje o nadanie jej identyfikatora podmiotu prawnego określonego w wykonawczych standardach technicznych wydanych na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile taki identyfikator nie został nadany.>
+- 1. **Kierownik jednostki, o której mowa w art. 63r ust. 1, art. 63x ust. 1 oraz art. 63zd ust. 1 pkt 1 i 2, zapewnia przekazywanie do właściwego rejestru sądowego, w celu udostępnienia w europejskim pojedynczym punkcie dostępu, następujących informacji:**
+  - 1) **sprawozdania z działalności;**
+  - 2) **sprawozdania z działalności grupy kapitałowej;**
+  - 3) **rocznego sprawozdania finansowego;**
+  - 4) **skonsolidowanego sprawozdania finansowego;**
+  - 5) **sprawozdania z badania;**
+  - 6) **sprawozdania z atestacji sprawozdawczości zrównoważonego rozwoju;**
+  - 7) **sprawozdawczości zrównoważonego rozwoju jednostek z państw spoza Europejskiego Obszaru Gospodarczego dotyczącej odpowiednio grupy kapitałowej jednostki dominującej najwyższego szczebla albo jednostki samodzielnej wraz ze sprawozdaniem z atestacji tej sprawozdawczości;**
+  - 8) **oświadczenia, o którym mowa w art. 63zd ust. 5 pkt 2;**
+  - 9) **sprawozdania z płatności na rzecz administracji publicznej;**
+  - 10) **skonsolidowanego sprawozdania z płatności na rzecz administracji publicznej.**
+- 2. **Informacje, o których mowa w ust. 1, są opatrywane następującymi metadanymi:**
+  - 1) **nazwą jednostki, której dotyczą informacje;**
+  - 2) **identyfikatorem podmiotu prawnego jednostki, której dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 3) **kategorią wielkości jednostki, której dotyczą informacje, określoną zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 4) **sektorem przemysłu, w którym jednostka, której dotyczą informacje, prowadzi działalność gospodarczą, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 5) **rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 6) **wskazaniem, czy informacje zawierają dane osobowe;**
+  - 7) **metadanymi określonymi w wykonawczych standardach technicznych wydanych na podstawie art. 33a ust. 5 dyrektywy Parlamentu Europejskiego i Rady 2013/34/UE z dnia 26 czerwca 2013 r. w sprawie rocznych sprawozdań finansowych, skonsolidowanych sprawozdań finansowych i powiązanych sprawozdań niektórych rodzajów jednostek, zmieniającej dyrektywę Parlamentu Europejskiego i Rady 2006/43/WE oraz uchylającej dyrektywy Rady 78/660/EWG i 83/349/EWG.**
+- 3. **Na potrzeby przekazania metadanej, o której mowa w ust. 2 pkt 2, jednostka występuje o nadanie jej identyfikatora podmiotu prawnego określonego w wykonawczych standardach technicznych wydanych na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile taki identyfikator nie został nadany.>**
 
 ## Rozdział 7 **Badanie sprawozdań finansowych, atestacja sprawozdawczości zrównoważonego rozwoju, składanie do właściwego rejestru sądowego, udostępnianie i ogłaszanie sprawozdań**
 

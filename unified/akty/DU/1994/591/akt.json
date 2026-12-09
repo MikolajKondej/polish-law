@@ -16,7 +16,7 @@
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1994/591/text/U/D19940591Lj.pdf",
     "sha256": "04fab8f5a79ce60ec00c46fc69ca6a5ec5f07f2d3310e33b65dfcdb0dcd04d22",
     "strony": 197,
-    "jednostek": 1626
+    "jednostek": 1628
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [

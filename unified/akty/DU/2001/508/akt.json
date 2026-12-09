@@ -16,7 +16,7 @@
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/508/text/U/D20010508Lj.pdf",
     "sha256": "798a2b2117c910fe7cf20e6488210601b425457437e5667da9186b6cf6dd1d06",
     "strony": 143,
-    "jednostek": 1724
+    "jednostek": 1746
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [

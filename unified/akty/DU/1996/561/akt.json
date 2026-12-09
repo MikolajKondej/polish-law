@@ -16,7 +16,7 @@
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1996/561/text/U/D19960561Lj.pdf",
     "sha256": "f0e170405ff6d5e823a7a8b242448b7d73c778419fe96cc415a4a8bf48a2ba57",
     "strony": 26,
-    "jednostek": 308
+    "jednostek": 309
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [

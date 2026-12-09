@@ -412,7 +412,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 490, 421, 638, 760
 - § 1. W razie śmierci oskarżyciela prywatnego postępowanie zawiesza się, a osoby najbliższe lub osoby pozostające na utrzymaniu zmarłego mogą wstąpić w jego prawa. Postanowienie o zawieszeniu postępowania może wydać także referendarz sądowy.
 - § 2. Jeżeli w terminie zawitym 3 miesięcy od dnia śmierci oskarżyciela prywatnego osoba uprawniona nie wstąpi w prawa zmarłego, sąd lub referendarz sądowy umarza postępowanie.
 
-### Rozdział 7 (zawierający art. 62–70 – uchylony)
+### Rozdział 7 **(zawierający art. 62–70 – uchylony)**
 
 ### Rozdział 8 **Oskarżony**
 
@@ -3444,7 +3444,7 @@ sumiennością i bezstronnością”.
 
 ## Dział X **Postępowania szczególne**
 
-### Rozdział 51 (zawierający art. 468–484 – uchylony)
+### Rozdział 51 **(zawierający art. 468–484 – uchylony)**
 
 ### Rozdział 52 **Postępowanie w sprawach z oskarżenia prywatnego**
 
@@ -3567,7 +3567,7 @@ sumiennością i bezstronnością”.
 
 **Art. 507.** Wyrok nakazowy, od którego nie wniesiono sprzeciwu lub sprzeciw cofnięto, staje się prawomocny.
 
-### Rozdział 54 (zawierający art. 508–517 – uchylony)
+### Rozdział 54 **(zawierający art. 508–517 – uchylony)**
 
 ### Rozdział 54a **Postępowanie przyspieszone**
 
@@ -5876,7 +5876,7 @@ o dostarczenie osoby”, przed pierwszym przesłuchaniem należy pouczyć osobę
 
 **Art. 641.** Prawo do ściągnięcia zasądzonych kosztów procesu przedawnia się z upływem 3 lat od dnia, kiedy należało je uiścić.
 
-### Rozdział 71 (zawierający art. 642–645 – uchylony)
+### Rozdział 71 **(zawierający art. 642–645 – uchylony)**
 
 ## Dział XV **Postępowanie karne w sprawach podlegających orzecznictwu sądów wojskowych**
 

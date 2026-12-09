@@ -197,7 +197,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 809."
 
 ## Dział IV **Uprawnienia pracowników do nabywania akcji**
 
-### Rozdział 1 (uchylony) (Rozdział 2 – uchylony)
+### Rozdział 1 (uchylony)
+
+### Rozdział 2 **(Rozdział 2 – uchylony)**
 
 **Art. 36.**
 

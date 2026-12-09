@@ -10,9 +10,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 > **Uwaga.** Ten plik został wyeksportowany programem [polish-law-toolkit](https://github.com/MikolajKondej/polish-law-toolkit). Treść została przygotowana automatycznie automatycznie przez program z pliku PDF (tam, gdzie to skan, z rozpoznawaniem tekstu OCR) i może zawierać błędy. Tekst źródłowy: [https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf](https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf).
 
-## Księga PIERWSZA
-
-## Część OGÓLNA
+## Księga PIERWSZA **CZĘŚĆ OGÓLNA**
 
 ### Tytuł I **Przepisy wstępne**
 
@@ -703,11 +701,11 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 1. Roszczenie stwierdzone prawomocnym orzeczeniem sądu lub innego organu powołanego do rozpoznawania spraw danego rodzaju albo orzeczeniem sądu polubownego, jak również roszczenie stwierdzone ugodą zawartą przed sądem albo sądem polubownym albo ugodą zawartą przed mediatorem i zatwierdzoną przez sąd przedawnia się z upływem sześciu lat. Jeżeli stwierdzone w ten sposób roszczenie obejmuje świadczenia okresowe, roszczenie o świadczenie okresowe należne w przyszłości przedawnia się z upływem trzech lat.
 - § 2. (uchylony)
 
-### Księga DRUGA **WŁASNOŚĆ I INNE PRAWA RZECZOWE**
+## Księga DRUGA **WŁASNOŚĆ I INNE PRAWA RZECZOWE**
 
-#### Tytuł I **Własność**
+### Tytuł I **Własność**
 
-##### Dział I **Przepisy ogólne**
+#### Dział I **Przepisy ogólne**
 
 **Art. 126.** (uchylony)
 
@@ -737,7 +735,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 139.** (uchylony)
 
-##### Dział II **Treść i wykonywanie własności**
+#### Dział II **Treść i wykonywanie własności**
 
 **Art. 140.** W granicach określonych przez ustawy i zasady współżycia społecznego właściciel może, z wyłączeniem innych osób, korzystać z rzeczy zgodnie ze społeczno-gospodarczym przeznaczeniem swego prawa, w szczególności może pobierać pożytki i inne dochody z rzeczy. W tych samych granicach może rozporządzać rzeczą.
 
@@ -779,9 +777,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 1. Domniemywa się, że mury, płoty, miedze, rowy i inne urządzenia podobne, znajdujące się na granicy gruntów sąsiadujących, służą do wspólnego użytku sąsiadów. To samo dotyczy drzew i krzewów na granicy.
 - § 2. Korzystający z wymienionych urządzeń obowiązani są ponosić wspólnie koszty ich utrzymania.
 
-##### Dział III **Nabycie i utrata własności**
+#### Dział III **Nabycie i utrata własności**
 
-###### Rozdział I **Przeniesienie własności**
+##### Rozdział I **Przeniesienie własności**
 
 **Art. 155.**
 
@@ -834,7 +832,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 171.** (uchylony)
 
-###### Rozdział II **Zasiedzenie**
+##### Rozdział II **Zasiedzenie**
 
 **Art. 172.**
 
@@ -860,7 +858,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 178.** (uchylony)
 
-###### Rozdział III **Inne wypadki nabycia i utraty własności**
+##### Rozdział III **Inne wypadki nabycia i utraty własności**
 
 **Art. 179.** (utracił moc)
 
@@ -908,7 +906,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 194.** Przepisy o przetworzeniu, połączeniu i pomieszaniu nie uchybiają przepisom o obowiązku naprawienia szkody ani przepisom o bezpodstawnym wzbogaceniu.
 
-##### Dział IV **Współwłasność**
+#### Dział IV **Współwłasność**
 
 **Art. 195.** Własność tej samej rzeczy może przysługiwać niepodzielnie kilku osobom (współwłasność).
 
@@ -992,7 +990,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 221.** Czynności prawne określające zarząd i sposób korzystania z rzeczy wspólnej albo wyłączające uprawnienie do zniesienia współwłasności odnoszą skutek także względem nabywcy udziału, jeżeli nabywca o nich wiedział lub z łatwością mógł się dowiedzieć. To samo dotyczy wypadku, gdy sposób korzystania z rzeczy został ustalony w orzeczeniu sądowym.
 
-##### Dział V **Ochrona własności**
+#### Dział V **Ochrona własności**
 
 **Art. 222.**
 
@@ -1038,7 +1036,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 2. Właściciel gruntu, na którym wzniesiono budynek lub inne urządzenie o wartości przenoszącej znacznie wartość zajętej na ten cel działki, może żądać, aby ten, kto wzniósł budynek lub inne urządzenie, nabył od niego własność działki za odpowiednim wynagrodzeniem.
 - § 3. (uchylony)
 
-#### Tytuł II **Użytkowanie wieczyste**
+### Tytuł II **Użytkowanie wieczyste**
 
 **Art. 232.**
 
@@ -1081,9 +1079,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 243.** Roszczenie przeciwko wieczystemu użytkownikowi o naprawienie szkód wynikłych z niewłaściwego korzystania z gruntu Skarbu Państwa lub gruntu należącego do jednostek samorządu terytorialnego bądź ich związków, jak również roszczenie wieczystego użytkownika o wynagrodzenie za budynki i urządzenia istniejące w dniu zwrotu użytkowanego gruntu przedawniają się z upływem lat trzech od tej daty.
 
-#### Tytuł III **Prawa rzeczowe ograniczone**
+### Tytuł III **Prawa rzeczowe ograniczone**
 
-##### Dział I **Przepisy ogólne**
+#### Dział I **Przepisy ogólne**
 
 **Art. 244.**
 
@@ -1122,9 +1120,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 251.** Do ochrony praw rzeczowych ograniczonych stosuje się odpowiednio przepisy o ochronie własności.
 
-##### Dział II **Użytkowanie**
+#### Dział II **Użytkowanie**
 
-###### Rozdział I **Przepisy ogólne**
+##### Rozdział I **Przepisy ogólne**
 
 **Art. 252.** Rzecz można obciążyć prawem do jej używania i do pobierania jej pożytków (użytkowanie).
 
@@ -1169,7 +1167,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 2. Do użytkowania praw stosuje się odpowiednio przepisy o użytkowaniu rzeczy.
 - § 3. Do ustanowienia użytkowania na prawie stosuje się odpowiednio przepisy o przeniesieniu tego prawa.
 
-###### Rozdział II **Użytkowanie przez osoby fizyczne**
+##### Rozdział II **Użytkowanie przez osoby fizyczne**
 
 **Art. 266.** Użytkowanie ustanowione na rzecz osoby fizycznej wygasa najpóźniej z jej śmiercią.
 
@@ -1190,7 +1188,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 270¹.** (uchylony)
 
-###### Rozdział III **Użytkowanie przez rolnicze spółdzielnie produkcyjne**
+##### Rozdział III **Użytkowanie przez rolnicze spółdzielnie produkcyjne**
 
 **Art. 271.** Użytkowanie gruntu stanowiącego własność Skarbu Państwa może być ustanowione na rzecz rolniczej spółdzielni produkcyjnej jako prawo terminowe lub jako prawo bezterminowe. W każdym razie użytkowanie takie wygasa z chwilą likwidacji spółdzielni.
 
@@ -1226,15 +1224,15 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 282.** (uchylony)
 
-###### Rozdział IV **Inne wypadki użytkowania**
+##### Rozdział IV **Inne wypadki użytkowania**
 
 **Art. 283.** (uchylony)
 
 **Art. 284.** Do innych wypadków użytkowania przez osoby prawne stosuje się przepisy rozdziału I i odpowiednio rozdziału II niniejszego działu, o ile użytkowanie to nie jest inaczej uregulowane odrębnymi przepisami.
 
-##### Dział III **Służebności**
+#### Dział III **Służebności**
 
-###### Rozdział I **Służebności gruntowe**
+##### Rozdział I **Służebności gruntowe**
 
 **Art. 285.**
 
@@ -1271,7 +1269,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 295.** Jeżeli służebność gruntowa utraciła dla nieruchomości władnącej wszelkie znaczenie, właściciel nieruchomości obciążonej może żądać zniesienia służebności bez wynagrodzenia.
 
-###### Rozdział II **Służebności osobiste**
+##### Rozdział II **Służebności osobiste**
 
 **Art. 296.** Nieruchomość można obciążyć na rzecz oznaczonej osoby fizycznej prawem, którego treść odpowiada treści służebności gruntowej (służebność osobista).
 
@@ -1299,7 +1297,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 305.** Jeżeli nieruchomość obciążona służebnością osobistą została wniesiona jako wkład do rolniczej spółdzielni produkcyjnej, spółdzielnia może z ważnych powodów żądać zmiany sposobu wykonywania służebności albo jej zamiany na rentę.
 
-###### Rozdział III **Służebność przesyłu**
+##### Rozdział III **Służebność przesyłu**
 
 **Art. 305¹.** Nieruchomość można obciążyć na rzecz przedsiębiorcy, który zamierza wybudować lub którego własność stanowią urządzenia, o których mowa w art. 49 § 1, prawem polegającym na tym, że przedsiębiorca może korzystać w oznaczonym zakresie z nieruchomości obciążonej, zgodnie z przeznaczeniem tych urządzeń (służebność przesyłu).
 
@@ -1316,9 +1314,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 305⁴.** Do służebności przesyłu stosuje się odpowiednio przepisy o służebnościach gruntowych.
 
-##### Dział IV **Zastaw**
+#### Dział IV **Zastaw**
 
-###### Rozdział I **Zastaw na rzeczach ruchomych**
+##### Rozdział I **Zastaw na rzeczach ruchomych**
 
 **Art. 306.**
 
@@ -1381,7 +1379,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 326.** Przepisy rozdziału niniejszego stosuje się odpowiednio do zastawu, który powstaje z mocy ustawy.
 
-###### Rozdział II **Zastaw na prawach**
+##### Rozdział II **Zastaw na prawach**
 
 **Art. 327.** Przedmiotem zastawu mogą być także prawa, jeżeli są zbywalne.
 
@@ -1407,7 +1405,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 335.** Jeżeli wierzytelność pieniężna zastawem zabezpieczona jest już wymagalna, zastawnik może żądać zamiast zapłaty, ażeby zastawca przeniósł na niego wierzytelność obciążoną, jeżeli jest pieniężna, do wysokości wierzytelności zabezpieczonej zastawem. Zastawnik może dochodzić przypadłej mu z tego tytułu części wierzytelności z pierwszeństwem przed częścią przysługującą zastawcy.
 
-#### Tytuł IV **Posiadanie**
+### Tytuł IV **Posiadanie**
 
 **Art. 336.** Posiadaczem rzeczy jest zarówno ten, kto nią faktycznie włada jak właściciel (posiadacz samoistny), jak i ten, kto nią faktycznie włada jak użytkownik, zastawnik, najemca, dzierżawca lub mający inne prawo, z którym łączy się określone władztwo nad cudzą rzeczą (posiadacz zależny).
 
@@ -1458,9 +1456,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 1. Kto faktycznie korzysta z cudzej nieruchomości w zakresie odpowiadającym treści służebności, jest posiadaczem służebności.
 - § 2. Do posiadania służebności stosuje się odpowiednio przepisy o posiadaniu rzeczy.
 
-### Księga TRZECIA **ZOBOWIĄZANIA**
+## Księga TRZECIA **ZOBOWIĄZANIA**
 
-#### Tytuł I **Przepisy ogólne**
+### Tytuł I **Przepisy ogólne**
 
 **Art. 353.**
 
@@ -1541,9 +1539,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 365¹.** Zobowiązanie bezterminowe o charakterze ciągłym wygasa po wypowiedzeniu przez dłużnika lub wierzyciela z zachowaniem terminów umownych, ustawowych lub zwyczajowych, a w razie braku takich terminów niezwłocznie po wypowiedzeniu.
 
-#### Tytuł II **Wielość dłużników albo wierzycieli**
+### Tytuł II **Wielość dłużników albo wierzycieli**
 
-##### Dział I **Zobowiązania solidarne**
+#### Dział I **Zobowiązania solidarne**
 
 **Art. 366.**
 
@@ -1586,7 +1584,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 378.** Jeżeli jeden z wierzycieli solidarnych przyjął świadczenie, treść istniejącego między współwierzycielami stosunku prawnego rozstrzyga o tym, czy i w jakich częściach jest on odpowiedzialny względem współwierzycieli. Jeżeli z treści tego stosunku nie wynika nic innego, wierzyciel, który przyjął świadczenie, jest odpowiedzialny w częściach równych.
 
-##### Dział II **Zobowiązania podzielne i niepodzielne**
+#### Dział II **Zobowiązania podzielne i niepodzielne**
 
 **Art. 379.**
 
@@ -1611,7 +1609,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 383.** Jeżeli jeden z wierzycieli uprawnionych do świadczenia niepodzielnego przyjął świadczenie, jest on odpowiedzialny względem pozostałych wierzycieli według tych samych zasad co wierzyciel solidarny.
 
-#### Tytuł III **Ogólne przepisy o zobowiązaniach umownych**
+### Tytuł III **Ogólne przepisy o zobowiązaniach umownych**
 
 **Art. 383¹.** Przedsiębiorca nie może żądać od konsumenta opłaty za skorzystanie z określonego sposobu zapłaty przewyższającej poniesione przez przedsiębiorcę koszty w związku z tym sposobem zapłaty.
 
@@ -1729,9 +1727,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 396.** Jeżeli zostało zastrzeżone, że jednej lub obu stronom wolno od umowy odstąpić za zapłatą oznaczonej sumy (odstępne), oświadczenie o odstąpieniu jest skuteczne tylko wtedy, gdy zostało złożone jednocześnie z zapłatą odstępnego.
 
-#### Tytuł IV
+### Tytuł IV **(zawierający art. 397–404 – uchylony)**
 
-#### Tytuł V **Bezpodstawne wzbogacenie**
+### Tytuł V **Bezpodstawne wzbogacenie**
 
 **Art. 405.** Kto bez podstawy prawnej uzyskał korzyść majątkową kosztem innej osoby, obowiązany jest do wydania korzyści w naturze, a gdyby to nie było możliwe, do zwrotu jej wartości.
 
@@ -1768,7 +1766,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 414.** Przepisy niniejszego tytułu nie uchybiają przepisom o obowiązku naprawienia szkody.
 
-#### Tytuł VI **Czyny niedozwolone**
+### Tytuł VI **Czyny niedozwolone**
 
 **Art. 415.** Kto z winy swej wyrządził drugiemu szkodę, obowiązany jest do jej naprawienia.
 
@@ -1904,7 +1902,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 449.** Roszczenia przewidziane w art. 444–448 nie mogą być zbyte, chyba że są już wymagalne i że zostały uznane na piśmie albo przyznane prawomocnym orzeczeniem.
 
-#### Tytuł VI **¹** Odpowiedzialność za szkodę wyrządzoną przez produkt niebezpieczny
+### Tytuł VI **¹** Odpowiedzialność za szkodę wyrządzoną przez produkt niebezpieczny
 
 **Art. 449¹.**
 
@@ -1944,9 +1942,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 449¹¹.** (uchylony)
 
-#### Tytuł VII **Wykonanie zobowiązań i skutki ich niewykonania**
+### Tytuł VII **Wykonanie zobowiązań i skutki ich niewykonania**
 
-##### Dział I **Wykonanie zobowiązań**
+#### Dział I **Wykonanie zobowiązań**
 
 **Art. 450.** Wierzyciel nie może odmówić przyjęcia świadczenia częściowego, chociażby cała wierzytelność była już wymagalna, chyba że przyjęcie takiego świadczenia narusza jego uzasadniony interes.
 
@@ -2028,7 +2026,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 470.** Ważne złożenie do depozytu sądowego ma takie same skutki jak spełnienie świadczenia i zobowiązuje wierzyciela do zwrotu dłużnikowi kosztów złożenia.
 
-##### Dział II **Skutki niewykonania zobowiązań**
+#### Dział II **Skutki niewykonania zobowiązań**
 
 **Art. 471.** Dłużnik obowiązany jest do naprawienia szkody wynikłej z niewykonania lub nienależytego wykonania zobowiązania, chyba że niewykonanie lub nienależyte wykonanie jest następstwem okoliczności, za które dłużnik odpowiedzialności nie ponosi.
 
@@ -2096,7 +2094,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 1. W razie zwłoki wierzyciela dłużnik może żądać naprawienia wynikłej stąd szkody; może również złożyć przedmiot świadczenia do depozytu sądowego.
 - § 2. Wierzyciel dopuszcza się zwłoki, gdy bez uzasadnionego powodu bądź uchyla się od przyjęcia zaofiarowanego świadczenia, bądź odmawia dokonania czynności, bez której świadczenie nie może być spełnione, bądź oświadcza dłużnikowi, że świadczenia nie przyjmie.
 
-##### Dział III **Wykonanie i skutki niewykonania zobowiązań z umów wzajemnych**
+#### Dział III **Wykonanie i skutki niewykonania zobowiązań z umów wzajemnych**
 
 **Art. 487.**
 
@@ -2144,7 +2142,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 497.** Przepis artykułu poprzedzającego stosuje się odpowiednio w razie rozwiązania lub nieważności umowy wzajemnej.
 
-#### Tytuł VIII **Potrącenie, odnowienie, zwolnienie z długu**
+### Tytuł VIII **Potrącenie, odnowienie, zwolnienie z długu**
 
 **Art. 498.**
 
@@ -2179,9 +2177,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 508.** Zobowiązanie wygasa, gdy wierzyciel zwalnia dłużnika z długu, a dłużnik zwolnienie przyjmuje.
 
-#### Tytuł IX **Zmiana wierzyciela lub dłużnika**
+### Tytuł IX **Zmiana wierzyciela lub dłużnika**
 
-##### Dział I **Zmiana wierzyciela**
+#### Dział I **Zmiana wierzyciela**
 
 **Art. 509.**
 
@@ -2223,7 +2221,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 2. W wypadkach powyższych wierzyciel nie może odmówić przyjęcia świadczenia, które jest już wymagalne.
 - § 3. Jeżeli wierzyciel został spłacony przez osobę trzecią tylko w części, przysługuje mu co do pozostałej części pierwszeństwo zaspokojenia przed wierzytelnością, która przeszła na osobę trzecią wskutek zapłaty częściowej.
 
-##### Dział II **Zmiana dłużnika**
+#### Dział II **Zmiana dłużnika**
 
 **Art. 519.**
 
@@ -2252,7 +2250,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 526.** (uchylony)
 
-#### Tytuł X **Ochrona wierzyciela w razie niewypłacalności dłużnika**
+### Tytuł X **Ochrona wierzyciela w razie niewypłacalności dłużnika**
 
 **Art. 527.**
 
@@ -2278,9 +2276,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 534.** Uznania czynności prawnej dokonanej z pokrzywdzeniem wierzycieli za bezskuteczną nie można żądać po upływie lat pięciu od daty tej czynności.
 
-#### Tytuł XI **Sprzedaż**
+### Tytuł XI **Sprzedaż**
 
-##### Dział I **Przepisy ogólne**
+#### Dział I **Przepisy ogólne**
 
 **Art. 535.** Przez umowę sprzedaży sprzedawca zobowiązuje się przenieść na kupującego własność rzeczy i wydać mu rzecz, a kupujący zobowiązuje się rzecz odebrać i zapłacić sprzedawcy cenę.
 
@@ -2376,7 +2374,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 555¹.** (uchylony)
 
-##### Dział II **Rękojmia za wady**
+#### Dział II **Rękojmia za wady**
 
 **Art. 556.** Sprzedawca jest odpowiedzialny względem kupującego, jeżeli rzecz sprzedana ma wadę (rękojmia).
 
@@ -2505,9 +2503,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 576.** Do wykonywania uprawnień z tytułu rękojmi za wady prawne rzeczy sprzedanej stosuje się przepisy art. 568 § 2–5, z tym że bieg terminu, o którym mowa w art. 568 § 2, rozpoczyna się od dnia, w którym kupujący dowiedział się o istnieniu wady, a jeżeli kupujący dowiedział się o istnieniu wady dopiero na skutek powództwa osoby trzeciej – od dnia, w którym orzeczenie wydane w sporze z osobą trzecią stało się prawomocne.
 
-##### Dział II **¹** (uchylony)
+#### Dział II **¹** (uchylony)
 
-##### Dział III **Gwarancja przy sprzedaży**
+#### Dział III **Gwarancja przy sprzedaży**
 
 **Art. 577.**
 
@@ -2552,9 +2550,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 582.** (uchylony)
 
-##### Dział IV **Szczególne rodzaje sprzedaży**
+#### Dział IV **Szczególne rodzaje sprzedaży**
 
-###### Rozdział I **Sprzedaż na raty**
+##### Rozdział I **Sprzedaż na raty**
 
 **Art. 583.**
 
@@ -2582,7 +2580,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 2. Do zabezpieczenia roszczeń banku, który kredytu udziela, przysługuje mu ustawowe prawo zastawu na rzeczy sprzedanej, dopóki rzecz znajduje się u kupującego.
 - § 3. Odpowiedzialność z tytułu rękojmi za wady rzeczy ponosi wyłącznie sprzedawca.
 
-###### Rozdział II **Zastrzeżenie własności rzeczy sprzedanej. Sprzedaż na próbę**
+##### Rozdział II **Zastrzeżenie własności rzeczy sprzedanej. Sprzedaż na próbę**
 
 **Art. 589.** Jeżeli sprzedawca zastrzegł sobie własność sprzedanej rzeczy ruchomej aż do uiszczenia ceny, poczytuje się w razie wątpliwości, że przeniesienie własności rzeczy nastąpiło pod warunkiem zawieszającym.
 
@@ -2598,7 +2596,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 1. Sprzedaż na próbę albo z zastrzeżeniem zbadania rzeczy przez kupującego poczytuje się w razie wątpliwości za zawartą pod warunkiem zawieszającym, że kupujący uzna przedmiot sprzedaży za dobry. W braku oznaczenia w umowie terminu próby lub zbadania rzeczy sprzedawca może wyznaczyć kupującemu odpowiedni termin.
 - § 2. Jeżeli kupujący rzecz odebrał i nie złożył oświadczenia przed upływem umówionego przez strony lub wyznaczonego przez sprzedawcę terminu, uważa się, że uznał przedmiot sprzedaży za dobry.
 
-###### Rozdział III **Prawo odkupu**
+##### Rozdział III **Prawo odkupu**
 
 **Art. 593.**
 
@@ -2615,7 +2613,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 1. Prawo odkupu jest niezbywalne i niepodzielne.
 - § 2. Jeżeli jest kilku uprawnionych do odkupu, a niektórzy z nich nie wykonywają tego prawa, pozostali mogą je wykonać w całości.
 
-###### Rozdział IV **Prawo pierwokupu**
+##### Rozdział IV **Prawo pierwokupu**
 
 **Art. 596.** Jeżeli ustawa lub czynność prawna zastrzega dla jednej ze stron pierwszeństwo kupna oznaczonej rzeczy na wypadek, gdyby druga strona sprzedała rzecz osobie trzeciej (prawo pierwokupu), stosuje się w braku przepisów szczególnych przepisy niniejszego rozdziału.
 
@@ -2646,13 +2644,13 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 1. Prawo pierwokupu jest niezbywalne. Jest ono niepodzielne, chyba że przepisy szczególne zezwalają na częściowe wykonanie tego prawa.
 - § 2. Jeżeli jest kilku uprawnionych, a niektórzy z nich nie wykonywają prawa pierwokupu, pozostali mogą wykonać je w całości.
 
-#### Tytuł XII **Zamiana**
+### Tytuł XII **Zamiana**
 
 **Art. 603.** Przez umowę zamiany każda ze stron zobowiązuje się przenieść na drugą stronę własność rzeczy w zamian za zobowiązanie się do przeniesienia własności innej rzeczy.
 
 **Art. 604.** Do zamiany stosuje się odpowiednio przepisy o sprzedaży.
 
-#### Tytuł XIII **Dostawa**
+### Tytuł XIII **Dostawa**
 
 **Art. 605.** Przez umowę dostawy dostawca zobowiązuje się do wytworzenia rzeczy oznaczonych tylko co do gatunku oraz do ich dostarczania częściami albo periodycznie, a odbiorca zobowiązuje się do odebrania tych rzeczy i do zapłacenia ceny.
 
@@ -2675,7 +2673,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 612.** W przedmiotach nieuregulowanych przepisami niniejszego tytułu, do praw i obowiązków dostawcy i odbiorcy stosuje się odpowiednio przepisy o sprzedaży.
 
-#### Tytuł XIV **Kontraktacja**
+### Tytuł XIV **Kontraktacja**
 
 **Art. 613.**
 
@@ -2725,7 +2723,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 2. Jeżeli stan gospodarstwa producenta w chwili jego przystąpienia do spółdzielni nie pozwala na wykonanie umowy kontraktacji przez spółdzielnię, umowa wygasa, a producent obowiązany jest zwrócić pobrane zaliczki i kredyty bankowe; inne korzyści wynikające z tej umowy obowiązany jest zwrócić w takim zakresie, w jakim ich nie zużył w celu wykonania umowy.
 - § 3. Jeżeli producent po przystąpieniu do spółdzielni dokonywa indywidualnie sprzętu zakontraktowanych zbiorów, ponosi on wyłączną odpowiedzialność za wykonanie umowy kontraktacji.
 
-#### Tytuł XV **Umowa o dzieło**
+### Tytuł XV **Umowa o dzieło**
 
 **Art. 627.** Przez umowę o dzieło przyjmujący zamówienie zobowiązuje się do wykonania oznaczonego dzieła, a zamawiający do zapłaty wynagrodzenia.
 
@@ -2795,7 +2793,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 646.** Roszczenia wynikające z umowy o dzieło przedawniają się z upływem lat dwóch od dnia oddania dzieła, a jeżeli dzieło nie zostało oddane – od dnia, w którym zgodnie z treścią umowy miało być oddane.
 
-#### Tytuł XVI **Umowa o roboty budowlane**
+### Tytuł XVI **Umowa o roboty budowlane**
 
 **Art. 647.** Przez umowę o roboty budowlane wykonawca zobowiązuje się do oddania przewidzianego w umowie obiektu, wykonanego zgodnie z projektem i z zasadami wiedzy technicznej, a inwestor zobowiązuje się do dokonania wymaganych przez właściwe przepisy czynności związanych z przygotowaniem robót, w szczególności do przekazania terenu budowy i dostarczenia projektu, oraz do odebrania obiektu i zapłaty umówionego wynagrodzenia.
 
@@ -2864,11 +2862,11 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 658.** Przepisy niniejszego tytułu stosuje się odpowiednio do umowy o wykonanie remontu budynku lub budowli.
 
-#### Tytuł XVII **Najem i dzierżawa**
+### Tytuł XVII **Najem i dzierżawa**
 
-##### Dział I **Najem**
+#### Dział I **Najem**
 
-###### Rozdział I **Przepisy ogólne**
+##### Rozdział I **Przepisy ogólne**
 
 **Art. 659.**
 
@@ -2959,7 +2957,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 1. Jeżeli wskutek wypowiedzenia najmu przez nabywcę rzeczy najętej najemca jest zmuszony zwrócić rzecz wcześniej, aniżeli byłby zobowiązany według umowy najmu, może on żądać od zbywcy naprawienia szkody.
 - § 2. Najemca powinien niezwłocznie zawiadomić zbywcę o przedwczesnym wypowiedzeniu przez nabywcę; w przeciwnym razie przysługują zbywcy przeciwko najemcy wszelkie zarzuty, których najemca nie podniósł, a których podniesienie pociągnęłoby za sobą bezskuteczność wypowiedzenia ze strony nabywcy.
 
-###### Rozdział II **Najem lokalu**
+##### Rozdział II **Najem lokalu**
 
 **Art. 680.** Do najmu lokalu stosuje się przepisy rozdziału poprzedzającego, z zachowaniem przepisów poniższych.
 
@@ -3007,7 +3005,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 692.** Przepisów o wypowiedzeniu najmu przez nabywcę rzeczy najętej nie stosuje się do najmu lokali mieszkalnych, chyba że najemca nie objął jeszcze lokalu.
 
-##### Dział II **Dzierżawa**
+#### Dział II **Dzierżawa**
 
 **Art. 693.**
 
@@ -3052,7 +3050,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 709.** Przepisy o dzierżawie rzeczy stosuje się odpowiednio do dzierżawy praw.
 
-#### Tytuł XVII **¹** Umowa leasingu
+### Tytuł XVII **¹** Umowa leasingu
 
 **Art. 709¹.** Przez umowę leasingu finansujący zobowiązuje się, w zakresie działalności swego przedsiębiorstwa, nabyć rzecz od oznaczonego zbywcy na warunkach określonych w tej umowie i oddać tę rzecz korzystającemu do używania albo używania i pobierania pożytków przez czas oznaczony, a korzystający zobowiązuje się zapłacić finansującemu w uzgodnionych ratach wynagrodzenie pieniężne, równe co najmniej cenie lub wynagrodzeniu z tytułu nabycia rzeczy przez finansującego.
 
@@ -3117,7 +3115,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 709¹⁸.** Do umowy, przez którą jedna strona zobowiązuje się oddać rzecz stanowiącą jej własność do używania albo do używania i pobierania pożytków drugiej stronie, a druga strona zobowiązuje się zapłacić właścicielowi rzeczy w umówionych ratach wynagrodzenie pieniężne, równe co najmniej wartości rzeczy w chwili zawarcia tej umowy, stosuje się odpowiednio przepisy niniejszego tytułu.
 
-#### Tytuł XVIII **Użyczenie**
+### Tytuł XVIII **Użyczenie**
 
 **Art. 710.** Przez umowę użyczenia użyczający zobowiązuje się zezwolić biorącemu, przez czas oznaczony lub nieoznaczony, na bezpłatne używanie oddanej mu w tym celu rzeczy.
 
@@ -3145,7 +3143,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 719.** Roszczenie użyczającego przeciwko biorącemu do używania o naprawienie szkody za uszkodzenie lub pogorszenie rzeczy, jak również roszczenia biorącego do używania przeciwko użyczającemu o zwrot nakładów na rzecz oraz o naprawienie szkody poniesionej wskutek wad rzeczy przedawniają się z upływem roku od dnia zwrotu rzeczy.
 
-#### Tytuł XIX **Pożyczka**
+### Tytuł XIX **Pożyczka**
 
 **Art. 720.**
 
@@ -3198,7 +3196,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 1. Do nieuregulowanych innymi przepisami umów, na mocy których osobie fizycznej zostaje przekazana suma pieniężna z obowiązkiem jej zwrotu, niezwiązanych bezpośrednio z działalnością gospodarczą lub zawodową tej osoby stosuje się odpowiednio przepisy art. 720¹–720⁵.
 - § 2. Przepisy art. 720¹–720⁵ stosuje się odpowiednio także do nieuregulowanych innymi przepisami umów przeniesienia na osobę fizyczną za wynagrodzeniem wierzytelności lub innych praw majątkowych, których wartość oznaczono sumą pieniężną z obowiązkiem ich zwrotu, jeżeli umowy te nie są związane bezpośrednio z działalnością gospodarczą lub zawodową tej osoby. W takim przypadku przez całkowitą wartość pożyczki należy rozumieć wartość tych wierzytelności lub praw według stanu na dzień rozporządzenia nimi.
 
-#### Tytuł XX **Umowa rachunku bankowego**
+### Tytuł XX **Umowa rachunku bankowego**
 
 **Art. 725.** Przez umowę rachunku bankowego bank zobowiązuje się względem posiadacza rachunku, na czas oznaczony lub nieoznaczony, do przechowywania jego środków pieniężnych oraz, jeżeli umowa tak stanowi, do przeprowadzania na jego zlecenie rozliczeń pieniężnych.
 
@@ -3222,7 +3220,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 733.** Przepisy niniejszego tytułu nie uchybiają przepisom o rozliczeniach pieniężnych.
 
-#### Tytuł XXI **Zlecenie**
+### Tytuł XXI **Zlecenie**
 
 **Art. 734.**
 
@@ -3276,7 +3274,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - 1) roszczenia o wynagrodzenie za spełnione czynności i o zwrot poniesionych wydatków przysługujące osobom, które stale lub w zakresie działalności przedsiębiorstwa trudnią się czynnościami danego rodzaju; to samo dotyczy roszczeń z tytułu zaliczek udzielonych tym osobom;
 - 2) roszczenia z tytułu utrzymania, pielęgnowania, wychowania lub nauki, jeżeli przysługują osobom trudniącym się zawodowo takimi czynnościami albo osobom utrzymującym zakłady na ten cel przeznaczone.
 
-#### Tytuł XXII **Prowadzenie cudzych spraw bez zlecenia**
+### Tytuł XXII **Prowadzenie cudzych spraw bez zlecenia**
 
 **Art. 752.** Kto bez zlecenia prowadzi cudzą sprawę, powinien działać z korzyścią osoby, której sprawę prowadzi, i zgodnie z jej prawdopodobną wolą, a przy prowadzeniu sprawy obowiązany jest zachowywać należytą staranność.
 
@@ -3293,7 +3291,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 757.** Kto w celu odwrócenia niebezpieczeństwa grożącego drugiemu ratuje jego dobro, może żądać od niego zwrotu uzasadnionych wydatków, chociażby jego działanie nie odniosło skutku, i jest odpowiedzialny tylko za winę umyślną lub rażące niedbalstwo.
 
-#### Tytuł XXIII **Umowa agencyjna**
+### Tytuł XXIII **Umowa agencyjna**
 
 **Art. 758.**
 
@@ -3407,7 +3405,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 764⁹.** Do umowy o treści określonej w art. 758 § 1, zawartej z agentem przez osobę niebędącą przedsiębiorcą, stosuje się przepisy niniejszego tytułu, z wyłączeniem art. 761–761², art. 761⁵ oraz art. 764³–764⁸.
 
-#### Tytuł XXIV **Umowa komisu**
+### Tytuł XXIV **Umowa komisu**
 
 **Art. 765.** Przez umowę komisu przyjmujący zlecenie (komisant) zobowiązuje się za wynagrodzeniem (prowizja) w zakresie działalności swego przedsiębiorstwa do kupna lub sprzedaży rzeczy ruchomych na rachunek dającego zlecenie (komitenta), lecz w imieniu własnym.
 
@@ -3446,15 +3444,15 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 2. Wymienione należności mogą być zaspokojone z wierzytelności nabytych przez komisanta na rachunek komitenta, z pierwszeństwem przed wierzycielami komitenta.
 - § 3. (uchylony)
 
-#### Tytuł XXV **Umowa przewozu**
+### Tytuł XXV **Umowa przewozu**
 
-##### Dział I **Przepisy ogólne**
+#### Dział I **Przepisy ogólne**
 
 **Art. 774.** Przez umowę przewozu przewoźnik zobowiązuje się w zakresie działalności swego przedsiębiorstwa do przewiezienia za wynagrodzeniem osób lub rzeczy.
 
 **Art. 775.** Przepisy tytułu niniejszego stosuje się do przewozu w zakresie poszczególnych rodzajów transportu tylko o tyle, o ile przewóz ten nie jest uregulowany odrębnymi przepisami.
 
-##### Dział II **Przewóz osób**
+#### Dział II **Przewóz osób**
 
 **Art. 776.** Przewoźnik obowiązany jest do zapewnienia podróżnym odpowiadających rodzajowi transportu warunków bezpieczeństwa i higieny oraz takich wygód, jakie ze względu na rodzaj transportu uważa się za niezbędne.
 
@@ -3465,7 +3463,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 778.** Roszczenia z umowy przewozu osób przedawniają się z upływem roku od dnia wykonania przewozu, a gdy przewóz nie został wykonany – od dnia, kiedy miał być wykonany.
 
-##### Dział III **Przewóz rzeczy**
+#### Dział III **Przewóz rzeczy**
 
 **Art. 779.** Wysyłający powinien podać przewoźnikowi swój adres oraz adres odbiorcy, miejsce przeznaczenia, oznaczenie przesyłki według rodzaju, ilości oraz sposobu opakowania, jak również wartość rzeczy szczególnie cennych.
 
@@ -3520,7 +3518,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 793.** Roszczenia przysługujące przewoźnikowi przeciwko innym przewoźnikom, którzy uczestniczyli w przewozie przesyłki, przedawniają się z upływem sześciu miesięcy od dnia, w którym przewoźnik naprawił szkodę, albo od dnia, w którym wytoczono przeciwko niemu powództwo.
 
-#### Tytuł XXVI **Umowa spedycji**
+### Tytuł XXVI **Umowa spedycji**
 
 **Art. 794.**
 
@@ -3557,9 +3555,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 804.** Roszczenia przysługujące spedytorowi przeciwko przewoźnikom i dalszym spedytorom, którymi się posługiwał przy przewozie przesyłki, przedawniają się z upływem sześciu miesięcy od dnia, kiedy spedytor naprawił szkodę, albo od dnia, kiedy wytoczono przeciwko niemu powództwo. Przepis ten stosuje się odpowiednio do wymienionych roszczeń między osobami, którymi spedytor posługiwał się przy przewozie przesyłki.
 
-#### Tytuł XXVII **Umowa ubezpieczenia**
+### Tytuł XXVII **Umowa ubezpieczenia**
 
-##### Dział I **Przepisy ogólne**
+#### Dział I **Przepisy ogólne**
 
 **Art. 805.**
 
@@ -3654,7 +3652,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 820.** Przepisów tytułu niniejszego nie stosuje się do ubezpieczeń morskich oraz do ubezpieczeń pośrednich (reasekuracji).
 
-##### Dział II **Ubezpieczenia majątkowe**
+#### Dział II **Ubezpieczenia majątkowe**
 
 **Art. 821.** Przedmiotem ubezpieczenia majątkowego może być każdy interes majątkowy, który nie jest sprzeczny z prawem i daje się ocenić w pieniądzu.
 
@@ -3708,7 +3706,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 2. Nie przechodzą na ubezpieczyciela roszczenia ubezpieczającego przeciwko osobom, z którymi ubezpieczający pozostaje we wspólnym gospodarstwie domowym, chyba że sprawca wyrządził szkodę umyślnie.
 - § 3. Zasady wynikające z paragrafów poprzedzających stosuje się odpowiednio w razie zawarcia umowy na cudzy rachunek.
 
-##### Dział III **Ubezpieczenia osobowe**
+#### Dział III **Ubezpieczenia osobowe**
 
 **Art. 829.**
 
@@ -3740,7 +3738,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 834.** Jeżeli do wypadku doszło po upływie lat trzech od zawarcia umowy ubezpieczenia na życie, ubezpieczyciel nie może podnieść zarzutu, że przy zawieraniu umowy podano wiadomości nieprawdziwe, w szczególności że zatajona została choroba osoby ubezpieczonej. Umowa lub ogólne warunki ubezpieczenia mogą skrócić powyższy termin.
 
-#### Tytuł XXVIII **Przechowanie**
+### Tytuł XXVIII **Przechowanie**
 
 **Art. 835.** Przez umowę przechowania przechowawca zobowiązuje się zachować w stanie niepogorszonym rzecz ruchomą oddaną mu na przechowanie.
 
@@ -3771,7 +3769,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 845.** Jeżeli z przepisów szczególnych albo z umowy lub okoliczności wynika, że przechowawca może rozporządzać oddanymi na przechowanie pieniędzmi lub innymi rzeczami oznaczonymi tylko co do gatunku, stosuje się odpowiednio przepisy o pożyczce (depozyt nieprawidłowy). Czas i miejsce zwrotu określają przepisy o przechowaniu.
 
-#### Tytuł XXIX **Odpowiedzialność, prawo zastawu i przedawnienie roszczeń utrzymujących hotele i podobne zakłady**
+### Tytuł XXIX **Odpowiedzialność, prawo zastawu i przedawnienie roszczeń utrzymujących hotele i podobne zakłady**
 
 **Art. 846.**
 
@@ -3797,7 +3795,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 852.** Przepisy o odpowiedzialności i ustawowym prawie zastawu utrzymującego zarobkowo hotel lub podobny zakład stosuje się odpowiednio do zakładów kąpielowych. Jednakże co się tyczy przedmiotów, które zazwyczaj nie bywają wnoszone przez osoby korzystające z usług tych zakładów, odpowiedzialność prowadzącego zakład ogranicza się do wypadku, gdy przyjął taki przedmiot na przechowanie albo gdy szkoda wynikła z winy umyślnej lub rażącego niedbalstwa jego albo osoby u niego zatrudnionej.
 
-#### Tytuł XXX **Umowa składu**
+### Tytuł XXX **Umowa składu**
 
 **Art. 853.**
 
@@ -3846,7 +3844,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 859⁹.** Roszczenia z tytułu umowy składu przedawniają się z upływem roku.
 
-#### Tytuł XXXI **Spółka**
+### Tytuł XXXI **Spółka**
 
 **Art. 860.**
 
@@ -3921,7 +3919,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 2. Z majątku pozostałego po zapłaceniu długów spółki zwraca się wspólnikom ich wkłady, stosując odpowiednio przepisy o zwrocie wkładów w razie wystąpienia wspólnika ze spółki.
 - § 3. Pozostałą nadwyżkę wspólnego majątku dzieli się między wspólników w takim stosunku, w jakim uczestniczyli w zyskach spółki.
 
-#### Tytuł XXXII **Poręczenie**
+### Tytuł XXXII **Poręczenie**
 
 **Art. 876.**
 
@@ -3963,7 +3961,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 887.** Jeżeli wierzyciel wyzbył się zabezpieczenia wierzytelności albo środków dowodowych, ponosi on względem poręczyciela odpowiedzialność za wynikłą stąd szkodę.
 
-#### Tytuł XXXIII **Darowizna**
+### Tytuł XXXIII **Darowizna**
 
 **Art. 888.**
 
@@ -4023,7 +4021,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 902.** Przepisów o odwołaniu darowizny nie stosuje się, gdy darowizna czyni zadość obowiązkowi wynikającemu z zasad współżycia społecznego.
 
-#### Tytuł XXXIII **¹** Przekazanie nieruchomości
+### Tytuł XXXIII **¹** Przekazanie nieruchomości
 
 **Art. 902¹.**
 
@@ -4032,9 +4030,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 902².** Jeżeli strony nie postanowiły inaczej właściciel przekazujący nieruchomość nie ponosi odpowiedzialności za jej wady.
 
-#### Tytuł XXXIV **Renta i dożywocie**
+### Tytuł XXXIV **Renta i dożywocie**
 
-##### Dział I **Renta**
+#### Dział I **Renta**
 
 **Art. 903.** Przez umowę renty jedna ze stron zobowiązuje się względem drugiej do określonych świadczeń okresowych w pieniądzu lub w rzeczach oznaczonych tylko co do gatunku.
 
@@ -4054,7 +4052,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 1. Przepisy działu niniejszego stosuje się w braku przepisów szczególnych także w wypadku, gdy renta wynika ze źródeł pozaumownych.
 - § 2. Jeżeli obowiązek płacenia renty wynika z ustawy, każda ze stron może w razie zmiany stosunków żądać zmiany wysokości lub czasu trwania renty, chociażby wysokość renty i czas jej trwania były ustalone w orzeczeniu sądowym lub w umowie.
 
-##### Dział II **Dożywocie**
+#### Dział II **Dożywocie**
 
 **Art. 908.**
 
@@ -4087,7 +4085,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 1. Osoba, względem której ciąży na dożywotniku ustawowy obowiązek alimentacyjny, może żądać uznania umowy o dożywocie za bezskuteczną w stosunku do niej, jeżeli wskutek tej umowy dożywotnik stał się niewypłacalny. Uprawnienie to przysługuje bez względu na to, czy dożywotnik działał ze świadomością pokrzywdzenia wierzycieli, oraz bez względu na czas zawarcia umowy.
 - § 2. Uznania umowy o dożywocie za bezskuteczną nie można żądać po upływie lat pięciu od daty tej umowy.
 
-#### Tytuł XXXV **Ugoda**
+### Tytuł XXXV **Ugoda**
 
 **Art. 917.** Przez ugodę strony czynią sobie wzajemne ustępstwa w zakresie istniejącego między nimi stosunku prawnego w tym celu, aby uchylić niepewność co do roszczeń wynikających z tego stosunku lub zapewnić ich wykonanie albo by uchylić spór istniejący lub mogący powstać.
 
@@ -4096,7 +4094,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 1. Uchylenie się od skutków prawnych ugody zawartej pod wpływem błędu jest dopuszczalne tylko wtedy, gdy błąd dotyczy stanu faktycznego, który według treści ugody obie strony uważały za niewątpliwy, a spór albo niepewność nie byłyby powstały, gdyby w chwili zawarcia ugody strony wiedziały o prawdziwym stanie rzeczy.
 - § 2. Nie można uchylić się od skutków prawnych ugody z powodu odnalezienia dowodów co do roszczeń, których ugoda dotyczy, chyba że została zawarta w złej wierze.
 
-#### Tytuł XXXVI **Przyrzeczenie publiczne**
+### Tytuł XXXVI **Przyrzeczenie publiczne**
 
 **Art. 919.**
 
@@ -4115,9 +4113,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 2. Ocena, czy i które dzieło lub czynność zasługuje na nagrodę, należy do przyrzekającego, chyba że w przyrzeczeniu nagrody inaczej zastrzeżono.
 - § 3. Przyrzekający nagrodę nabywa własność nagrodzonego dzieła tylko wtedy, gdy to zastrzegł w przyrzeczeniu. W wypadku takim nabycie własności następuje z chwilą wypłacenia nagrody. Przepis ten stosuje się również do nabycia praw autorskich albo praw wynalazczych.
 
-#### Tytuł XXXVII **Przekaz i papiery wartościowe**
+### Tytuł XXXVII **Przekaz i papiery wartościowe**
 
-##### Dział I **Przekaz**
+#### Dział I **Przekaz**
 
 **Art. 921¹.** Kto przekazuje drugiemu (odbiorcy przekazu) świadczenie osoby trzeciej (przekazanego), upoważnia tym samym odbiorcę przekazu do przyjęcia, a przekazanego do spełnienia świadczenia na rachunek przekazującego.
 
@@ -4133,7 +4131,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 921⁵.** Jeżeli przekazujący jest dłużnikiem odbiorcy przekazu, umorzenie długu następuje dopiero przez spełnienie świadczenia, chyba że umówiono się inaczej.
 
-##### Dział II **Papiery wartościowe**
+#### Dział II **Papiery wartościowe**
 
 **Art. 921⁶.** Jeżeli zobowiązanie wynika z wystawionego papieru wartościowego, dłużnik jest obowiązany do świadczenia za zwrotem dokumentu albo udostępnieniem go dłużnikowi celem pozbawienia dokumentu jego mocy prawnej w sposób zwyczajowo przyjęty.
 
@@ -4174,9 +4172,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 921¹⁶.** Przepisy niniejszego działu stosuje się odpowiednio do papierów wartościowych opiewających na prawa inne niż wierzytelności.
 
-### Księga CZWARTA **SPADKI**
+## Księga CZWARTA **SPADKI**
 
-#### Tytuł I **Przepisy ogólne**
+### Tytuł I **Przepisy ogólne**
 
 **Art. 922.**
 
@@ -4222,7 +4220,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 1. Spadkobierca nie może być uznany za niegodnego, jeżeli spadkodawca mu przebaczył.
 - § 2. Jeżeli w chwili przebaczenia spadkodawca nie miał zdolności do czynności prawnych, przebaczenie jest skuteczne, gdy nastąpiło z dostatecznym rozeznaniem.
 
-#### Tytuł II **Dziedziczenie ustawowe**
+### Tytuł II **Dziedziczenie ustawowe**
 
 **Art. 931.**
 
@@ -4280,11 +4278,11 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 1. Małżonek jest wyłączony od dziedziczenia, jeżeli spadkodawca wystąpił o orzeczenie rozwodu lub separacji z jego winy, a żądanie to było uzasadnione.
 - § 2. Wyłączenie małżonka od dziedziczenia następuje na mocy orzeczenia sądu. Wyłączenia może żądać każdy z pozostałych spadkobierców ustawowych powołanych do dziedziczenia w zbiegu z małżonkiem; termin do wytoczenia powództwa wynosi sześć miesięcy od dnia, w którym spadkobierca dowiedział się o otwarciu spadku, niewięcej jednak niż jeden rok od otwarcia spadku.
 
-#### Tytuł III **Rozrządzenia na wypadek śmierci**
+### Tytuł III **Rozrządzenia na wypadek śmierci**
 
-##### Dział I **Testament**
+#### Dział I **Testament**
 
-###### Rozdział I **Przepisy ogólne**
+##### Rozdział I **Przepisy ogólne**
 
 **Art. 941.** Rozrządzić majątkiem na wypadek śmierci można jedynie przez testament.
 
@@ -4314,7 +4312,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 1. Testament należy tak tłumaczyć, ażeby zapewnić możliwie najpełniejsze urzeczywistnienie woli spadkodawcy.
 - § 2. Jeżeli testament może być tłumaczony rozmaicie, należy przyjąć taką wykładnię, która pozwala utrzymać rozrządzenia spadkodawcy w mocy i nadać im rozsądną treść.
 
-###### Rozdział II **Forma testamentu**
+##### Rozdział II **Forma testamentu**
 
 ###### Oddział 1 **Testamenty zwykłe**
 
@@ -4362,7 +4360,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 958.** Testament sporządzony z naruszeniem przepisów rozdziału niniejszego jest nieważny, chyba że przepisy te stanowią inaczej.
 
-##### Dział II **Powołanie spadkobiercy**
+#### Dział II **Powołanie spadkobiercy**
 
 **Art. 959.** Spadkodawca może powołać do całości lub części spadku jedną lub kilka osób.
 
@@ -4385,9 +4383,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 1. Jeżeli osoba powołana jako spadkobierca testamentowy nie chce lub nie może być spadkobiercą, spadkobierca ustawowy, któremu przypadł przeznaczony dla tej osoby udział spadkowy, obowiązany jest, w braku odmiennej woli spadkodawcy, wykonać obciążające tę osobę zapisy zwykłe, polecenia i inne rozrządzenia spadkodawcy.
 - § 2. Przepis powyższy stosuje się odpowiednio do spadkobiercy podstawionego oraz do spadkobiercy, któremu przypada udział spadkowy z tytułu przyrostu.
 
-##### Dział III **Zapis i polecenie**
+#### Dział III **Zapis i polecenie**
 
-###### Rozdział I **Zapis zwykły**
+##### Rozdział I **Zapis zwykły**
 
 **Art. 968.**
 
@@ -4420,7 +4418,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 981.** Roszczenie z tytułu zapisu przedawnia się z upływem lat pięciu od dnia wymagalności zapisu.
 
-###### Rozdział II **Zapis windykacyjny**
+##### Rozdział II **Zapis windykacyjny**
 
 **Art. 981¹.**
 
@@ -4445,7 +4443,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 981⁶.** W sprawach nieuregulowanych w niniejszym rozdziale oraz w przepisach szczególnych do zapisu windykacyjnego stosuje się odpowiednio przepisy o zapisie zwykłym.
 
-###### Rozdział III **Polecenie**
+##### Rozdział III **Polecenie**
 
 **Art. 982.** Spadkodawca może w testamencie włożyć na spadkobiercę lub na zapisobiercę obowiązek oznaczonego działania lub zaniechania, nie czyniąc nikogo wierzycielem (polecenie).
 
@@ -4455,7 +4453,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 985.** Wykonania polecenia może żądać każdy ze spadkobierców, jak również wykonawca testamentu, chyba że polecenie ma wyłącznie na celu korzyść obciążonego poleceniem. Jeżeli polecenie ma na względzie interes społeczny, wykonania polecenia może żądać także właściwy organ państwowy.
 
-##### Dział IV **Wykonawca testamentu**
+#### Dział IV **Wykonawca testamentu**
 
 **Art. 986.**
 
@@ -4481,7 +4479,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 990¹.** Spadkodawca może powołać wykonawcę testamentu do sprawowania zarządu przedmiotem zapisu windykacyjnego, do chwili objęcia we władanie tego przedmiotu przez osobę, na której rzecz uczyniono zapis windykacyjny.
 
-#### Tytuł IV **Zachowek**
+### Tytuł IV **Zachowek**
 
 **Art. 991.**
 
@@ -4598,7 +4596,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 1011.** Zstępni wydziedziczonego zstępnego są uprawnieni do zachowku, chociażby przeżył on spadkodawcę.
 
-#### Tytuł V **Przyjęcie i odrzucenie spadku**
+### Tytuł V **Przyjęcie i odrzucenie spadku**
 
 **Art. 1012.** Spadkobierca może bądź przyjąć spadek bez ograniczenia odpowiedzialności za długi (przyjęcie proste), bądź przyjąć spadek z ograniczeniem tej odpowiedzialności (przyjęcie z dobrodziejstwem inwentarza), bądź też spadek odrzucić.
 
@@ -4652,7 +4650,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 - § 1. Jeżeli spadkobierca odrzucił spadek z pokrzywdzeniem wierzycieli, każdy z wierzycieli, którego wierzytelność istniała w chwili odrzucenia spadku, może żądać, ażeby odrzucenie spadku zostało uznane za bezskuteczne w stosunku do niego według przepisów o ochronie wierzycieli w razie niewypłacalności dłużnika.
 - § 2. Uznania odrzucenia spadku za bezskuteczne można żądać w ciągu sześciu miesięcy od chwili powzięcia wiadomości o odrzuceniu spadku, lecz niepóźniej niż przed upływem trzech lat od odrzucenia spadku.
 
-#### Tytuł VI **Stwierdzenie nabycia spadku lub przedmiotu zapisu windykacyjnego, poświadczenie dziedziczenia i ochrona spadkobiercy**
+### Tytuł VI **Stwierdzenie nabycia spadku lub przedmiotu zapisu windykacyjnego, poświadczenie dziedziczenia i ochrona spadkobiercy**
 
 **Art. 1025.**
 
@@ -4674,7 +4672,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 1029¹.** Przepisy niniejszego tytułu stosuje się odpowiednio do stwierdzenia nabycia przedmiotu zapisu windykacyjnego.
 
-#### Tytuł VII **Odpowiedzialność za długi spadkowe**
+### Tytuł VII **Odpowiedzialność za długi spadkowe**
 
 **Art. 1030.** Do chwili przyjęcia spadku spadkobierca ponosi odpowiedzialność za długi spadkowe tylko ze spadku. Od chwili przyjęcia spadku ponosi odpowiedzialność za te długi z całego swego majątku.
 
@@ -4731,7 +4729,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 1034³.** Odpowiedzialność osoby, na której rzecz został uczyniony zapis windykacyjny za długi spadkowe, jest ograniczona do wartości przedmiotu zapisu windykacyjnego według stanu i cen z chwili otwarcia spadku.
 
-#### Tytuł VIII **Wspólność majątku spadkowego i dział spadku**
+### Tytuł VIII **Wspólność majątku spadkowego i dział spadku**
 
 **Art. 1035.** Jeżeli spadek przypada kilku spadkobiercom, do wspólności majątku spadkowego oraz do działu spadku stosuje się odpowiednio przepisy o współwłasności w częściach ułamkowych z zachowaniem przepisów niniejszego tytułu.
 
@@ -4776,7 +4774,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 1046.** Po dokonaniu działu spadku spadkobiercy są wzajemnie obowiązani do rękojmi za wady fizyczne i prawne według przepisów o rękojmi przy sprzedaży. Rękojmia co do wierzytelności spadkowych rozciąga się także na wypłacalność dłużnika.
 
-#### Tytuł IX **Umowy dotyczące spadku**
+### Tytuł IX **Umowy dotyczące spadku**
 
 **Art. 1047.** Z zastrzeżeniem wyjątków przewidzianych w tytule niniejszym umowa o spadek po osobie żyjącej jest nieważna.
 
@@ -4817,7 +4815,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795."
 
 **Art. 1057.** Korzyści i ciężary związane z przedmiotami należącymi do spadku, jak również niebezpieczeństwo ich przypadkowej utraty lub uszkodzenia przechodzą na nabywcę z chwilą zawarcia umowy o zbycie spadku, chyba że umówiono się inaczej.
 
-#### Tytuł X **Przepisy szczególne o dziedziczeniu gospodarstw rolnych**
+### Tytuł X **Przepisy szczególne o dziedziczeniu gospodarstw rolnych**
 
 **Art. 1058.** Do dziedziczenia z ustawy gospodarstw rolnych obejmujących grunty rolne o powierzchni przekraczającej 1 ha stosuje się przepisy tytułów poprzedzających księgi niniejszej ze zmianami wynikającymi z przepisów poniższych.
 

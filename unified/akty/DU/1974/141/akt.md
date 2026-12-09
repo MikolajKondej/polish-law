@@ -192,7 +192,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1245."
 - § 1. Społeczną kontrolę przestrzegania prawa pracy, w tym przepisów i zasad bezpieczeństwa i higieny pracy, sprawuje społeczna inspekcja pracy.
 - § 2. Organizację, zadania i uprawnienia społecznej inspekcji pracy oraz zasady jej współdziałania z Państwową Inspekcją Pracy i innymi państwowymi organami nadzoru i kontroli określają odrębne przepisy.
 
-### Rozdział III (zawierający art. 19–21 – uchylony)
+### Rozdział III **(zawierający art. 19–21 – uchylony)**
 
 ## Dział DRUGI **Stosunek pracy**
 
@@ -722,9 +722,9 @@ sukcesyjnym”.
 
 **Art. 67.** W razie naruszenia przez pracodawcę przepisów niniejszego oddziału, pracownikowi przysługuje prawo odwołania do sądu pracy. W zakresie roszczeń stosuje się odpowiednio przepisy oddziału 6 niniejszego rozdziału.
 
-### Rozdział IIa (zawierający art. 67¹–67⁴ – uchylony)
+### Rozdział IIa **(zawierający art. 67¹–67⁴ – uchylony)**
 
-### Rozdział IIb (zawierający art. 67⁵–67¹⁷ – uchylony)
+### Rozdział IIb **(zawierający art. 67⁵–67¹⁷ – uchylony)**
 
 ### Rozdział IIc **Praca zdalna**
 
@@ -2985,7 +2985,7 @@ zawodowym”.
   - 8) utrudnia działalność organu Państwowej Inspekcji Pracy, w szczególności uniemożliwia prowadzenie wizytacji zakładu pracy lub nie udziela informacji niezbędnych do wykonywania jej zadań;
   - 9) bez zezwolenia właściwego inspektora pracy dopuszcza do wykonywania pracy lub innych zajęć zarobkowych przez dziecko do ukończenia przez nie 16 roku życia.
 
-### Rozdział II (zawierający art. 284–290¹ – uchylony)
+### Rozdział II **(zawierający art. 284–290¹ – uchylony)**
 
 ## Dział **CZTERNASTY** Przedawnienie roszczeń
 
@@ -3013,7 +3013,7 @@ zawodowym”.
   - 2) przez uznanie roszczenia.
 - § 2. Po każdym przerwaniu przedawnienia biegnie ono na nowo. Jeżeli przerwa biegu przedawnienia nastąpiła wskutek jednej z przyczyn przewidzianych w § 1 pkt 1, przedawnienie nie biegnie na nowo, dopóki postępowanie wszczęte w celu dochodzenia lub ustalenia albo zaspokojenia lub zabezpieczenia roszczenia nie zostanie zakończone.
 
-## Dział **CZTERNASTYA** (zawierający art. 295¹ i art. 295² – uchylony)
+## Dział **CZTERNASTYA (zawierający art. 295¹ i art. 295² – uchylony)**
 
 ## Dział **PIĘTNASTY** Przepisy końcowe
 

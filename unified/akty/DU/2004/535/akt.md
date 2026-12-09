@@ -408,96 +408,100 @@ urzędu skarbowego”;
 - 7. Wewnątrzwspólnotowa dostawa towarów występuje również wówczas, gdy dokonującymi dostawy towarów są inne niż wymienione w ust. 6 podmioty, jeżeli przedmiotem dostawy są nowe środki transportu.
 - 8. Za wewnątrzwspólnotową dostawę towarów nie uznaje się dostawy towarów, o których mowa w art. 83 ust. 1 pkt 1, 3, 6, 10 i 18, oraz towarów opodatkowanych według zasad określonych w art. 120 ust. 4 i 5.
 
+*Zmiana od 1.07.2028 r. (Dz. U. 2026 poz. 1509): przepis uchylający rodz. 3a w dz. II*
+
 ### Rozdział 3a **[Przemieszczenie towarów w procedurze magazynu typu call-off stock na terytorium kraju**
 
 **Art. 13a.**
 
-- 1. Przemieszczenia towarów w procedurze magazynu typu call-off stock nie uznaje się za wewnątrzwspólnotowe nabycie towarów, o którym mowa w art. 11 ust. 1.
-- 2. Procedura magazynu typu call-off stock ma miejsce, jeżeli łącznie spełnione są następujące warunki:
-  - 1) towary są wysyłane lub transportowane przez podatnika podatku od wartości dodanej lub przez osobę trzecią działającą na jego rzecz z terytorium państwa członkowskiego innego niż terytorium kraju na terytorium kraju w celu ich dostawy na późniejszym etapie i po ich wprowadzeniu do magazynu w procedurze magazynu typu call-off stock innemu podatnikowi, uprawnionemu do nabycia prawa do rozporządzania tymi towarami jak właściciel, zgodnie z zawartym wcześniej porozumieniem między tymi podatnikami;
-  - 2) podatnik podatku od wartości dodanej wysyłający lub transportujący towary nie ma siedziby działalności gospodarczej ani stałego miejsca prowadzenia działalności gospodarczej na terytorium kraju;
-  - 3) podatnik, któremu mają zostać dostarczone towary, jest zarejestrowany jako podatnik VAT UE, a jego nazwa lub imię i nazwisko oraz numer identyfikacji podatkowej poprzedzony kodem PL są znane podatnikowi podatku od wartości dodanej wysyłającemu lub transportującemu towary w momencie rozpoczęcia wysyłki lub transportu;
-  - 4) podatnik podatku od wartości dodanej wysyłający lub transportujący towary rejestruje przemieszczenie towarów w ewidencji, o której mowa w art. 54a ust. 1 rozporządzenia 282/2011, oraz podaje w informacji odpowiadającej informacji podsumowującej, o której mowa w art. 100 ust. 1 pkt 5, numer identyfikacji podatkowej, o którym mowa w pkt 3.
+- 1. ~~Przemieszczenia towarów w procedurze magazynu typu call-off stock nie uznaje się za wewnątrzwspólnotowe nabycie towarów, o którym mowa w art. 11 ust. 1.~~
+- 2. ~~Procedura magazynu typu call-off stock ma miejsce, jeżeli łącznie spełnione są następujące warunki:~~
+  - 1) ~~towary są wysyłane lub transportowane przez podatnika podatku od wartości dodanej lub przez osobę trzecią działającą na jego rzecz z terytorium państwa członkowskiego innego niż terytorium kraju na terytorium kraju w celu ich dostawy na późniejszym etapie i po ich wprowadzeniu do magazynu w procedurze magazynu typu call-off stock innemu podatnikowi, uprawnionemu do nabycia prawa do rozporządzania tymi towarami jak właściciel, zgodnie z zawartym wcześniej porozumieniem między tymi podatnikami;~~
+  - 2) ~~podatnik podatku od wartości dodanej wysyłający lub transportujący towary nie ma siedziby działalności gospodarczej ani stałego miejsca prowadzenia działalności gospodarczej na terytorium kraju;~~
+  - 3) ~~podatnik, któremu mają zostać dostarczone towary, jest zarejestrowany jako podatnik VAT UE, a jego nazwa lub imię i nazwisko oraz numer identyfikacji podatkowej poprzedzony kodem PL są znane podatnikowi podatku od wartości dodanej wysyłającemu lub transportującemu towary w momencie rozpoczęcia wysyłki lub transportu;~~
+  - 4) ~~podatnik podatku od wartości dodanej wysyłający lub transportujący towary rejestruje przemieszczenie towarów w ewidencji, o której mowa w art. 54a ust. 1 rozporządzenia 282/2011, oraz podaje w informacji odpowiadającej informacji podsumowującej, o której mowa w art. 100 ust. 1 pkt 5, numer identyfikacji podatkowej, o którym mowa w pkt 3.~~
 
-**Art. 13b.** Jeżeli warunki określone w art. 13a ust. 2 są spełnione, wewnątrzwspólnotowe nabycie towarów, o którym mowa w art. 9 ust. 1, uznaje się za dokonane przez podatnika, o którym mowa w art. 13a ust. 2 pkt 3, na terytorium kraju w momencie przeniesienia na niego prawa do rozporządzania towarami jak właściciel, o ile przeniesienie to nastąpi w terminie 12 miesięcy od dnia wprowadzenia towarów do magazynu w procedurze magazynu typu call-off stock.
+**Art. 13b.** ~~Jeżeli warunki określone w art. 13a ust. 2 są spełnione, wewnątrzwspólnotowe nabycie towarów, o którym mowa w art. 9 ust. 1, uznaje się za dokonane przez podatnika, o którym mowa w art. 13a ust. 2 pkt 3, na terytorium kraju w momencie przeniesienia na niego prawa do rozporządzania towarami jak właściciel, o ile przeniesienie to nastąpi w terminie 12 miesięcy od dnia wprowadzenia towarów do magazynu w procedurze magazynu typu call-off stock.~~
 
-**Art. 13c.** Jeżeli w terminie, o którym mowa w art. 13b, podatnik, o którym mowa w art. 13a ust. 2 pkt 3, zostaje zastąpiony przez innego podatnika, uznaje się, że w okresie zastąpienia nie miało miejsca wewnątrzwspólnotowe nabycie towarów, o którym mowa w art. 11 ust. 1, pod warunkiem że:
+**Art. 13c.** ~~Jeżeli w terminie, o którym mowa w art. 13b, podatnik, o którym mowa w art. 13a ust. 2 pkt 3, zostaje zastąpiony przez innego podatnika, uznaje się, że w okresie zastąpienia nie miało miejsca wewnątrzwspólnotowe nabycie towarów, o którym mowa w art. 11 ust. 1, pod warunkiem że:~~
 
-- 1) podatnik zastępujący jest uprawniony do nabycia prawa do rozporządzania towarami jak właściciel zgodnie z porozumieniem zawartym między nim a podatnikiem podatku od wartości dodanej wysyłającym lub transportującym towary;
-- 2) podatnik podatku od wartości dodanej wysyłający lub transportujący towary nie ma siedziby działalności gospodarczej ani stałego miejsca prowadzenia działalności gospodarczej na terytorium kraju;
-- 3) podatnik zastępujący jest zarejestrowany jako podatnik VAT UE, a jego nazwa lub imię i nazwisko oraz numer identyfikacji podatkowej poprzedzony kodem PL są znane podatnikowi podatku od wartości dodanej wysyłającemu lub transportującemu towary w momencie zastąpienia;
-- 4) podatnik podatku od wartości dodanej wysyłający lub transportujący towary podaje w informacji odpowiadającej informacji podsumowującej, o której mowa w art. 100 ust. 1 pkt 5, numer identyfikacji podatkowej, o którym mowa w pkt 3;
-- 5) zastąpienie zostało zarejestrowane przez podatnika podatku od wartości dodanej wysyłającego lub transportującego towary w ewidencji, o której mowa w art. 54a ust. 1 rozporządzenia 282/2011.
+- 1) ~~podatnik zastępujący jest uprawniony do nabycia prawa do rozporządzania towarami jak właściciel zgodnie z porozumieniem zawartym między nim a podatnikiem podatku od wartości dodanej wysyłającym lub transportującym towary;~~
+- 2) ~~podatnik podatku od wartości dodanej wysyłający lub transportujący towary nie ma siedziby działalności gospodarczej ani stałego miejsca prowadzenia działalności gospodarczej na terytorium kraju;~~
+- 3) ~~podatnik zastępujący jest zarejestrowany jako podatnik VAT UE, a jego nazwa lub imię i nazwisko oraz numer identyfikacji podatkowej poprzedzony kodem PL są znane podatnikowi podatku od wartości dodanej wysyłającemu lub transportującemu towary w momencie zastąpienia;~~
+- 4) ~~podatnik podatku od wartości dodanej wysyłający lub transportujący towary podaje w informacji odpowiadającej informacji podsumowującej, o której mowa w art. 100 ust. 1 pkt 5, numer identyfikacji podatkowej, o którym mowa w pkt 3;~~
+- 5) ~~zastąpienie zostało zarejestrowane przez podatnika podatku od wartości dodanej wysyłającego lub transportującego towary w ewidencji, o której mowa w art. 54a ust. 1 rozporządzenia 282/2011.~~
 
 **Art. 13d.**
 
-- 1. Jeżeli w terminie, o którym mowa w art. 13b, przestaje być spełniony którykolwiek z warunków, o których mowa w art. 13a ust. 2 lub art. 13c, uznaje się, że wewnątrzwspólnotowe nabycie towarów, o którym mowa w art. 11 ust. 1, nastąpiło z chwilą, gdy warunek ten przestał być spełniony.
-- 2. Jeżeli przeniesienie prawa do rozporządzania towarami jak właściciel nastąpiło na osobę inną niż podatnik, o którym mowa w art. 13a ust. 2 pkt 3, lub podatnik go zastępujący, uznaje się, że warunki, o których mowa w art. 13a ust. 2 lub art. 13c, przestają być spełnione bezpośrednio przed taką czynnością.
-- 3. Jeżeli towary są wysyłane lub transportowane na terytorium państwa członkowskiego inne niż terytorium państwa członkowskiego, z którego zostały pierwotnie przemieszczone, lub na terytorium państwa trzeciego, uznaje się, że warunki określone w art. 13a ust. 2 lub art. 13c przestają być spełnione bezpośrednio przed rozpoczęciem tej wysyłki lub transportu.
-- 4. W przypadku zniszczenia, utraty lub kradzieży towarów wprowadzonych do magazynu w procedurze magazynu typu call-off stock uznaje się, że warunki określone w art. 13a ust. 2 lub art. 13c przestają być spełnione w dniu, w którym towary zostały zniszczone, utracone lub skradzione, a jeżeli określenie takiego dnia nie jest możliwe – w dniu, w którym stwierdzono ich zniszczenie lub brak.
+- 1. ~~Jeżeli w terminie, o którym mowa w art. 13b, przestaje być spełniony którykolwiek z warunków, o których mowa w art. 13a ust. 2 lub art. 13c, uznaje się, że wewnątrzwspólnotowe nabycie towarów, o którym mowa w art. 11 ust. 1, nastąpiło z chwilą, gdy warunek ten przestał być spełniony.~~
+- 2. ~~Jeżeli przeniesienie prawa do rozporządzania towarami jak właściciel nastąpiło na osobę inną niż podatnik, o którym mowa w art. 13a ust. 2 pkt 3, lub podatnik go zastępujący, uznaje się, że warunki, o których mowa w art. 13a ust. 2 lub art. 13c, przestają być spełnione bezpośrednio przed taką czynnością.~~
+- 3. ~~Jeżeli towary są wysyłane lub transportowane na terytorium państwa członkowskiego inne niż terytorium państwa członkowskiego, z którego zostały pierwotnie przemieszczone, lub na terytorium państwa trzeciego, uznaje się, że warunki określone w art. 13a ust. 2 lub art. 13c przestają być spełnione bezpośrednio przed rozpoczęciem tej wysyłki lub transportu.~~
+- 4. ~~W przypadku zniszczenia, utraty lub kradzieży towarów wprowadzonych do magazynu w procedurze magazynu typu call-off stock uznaje się, że warunki określone w art. 13a ust. 2 lub art. 13c przestają być spełnione w dniu, w którym towary zostały zniszczone, utracone lub skradzione, a jeżeli określenie takiego dnia nie jest możliwe – w dniu, w którym stwierdzono ich zniszczenie lub brak.~~
 
 **Art. 13e.**
 
-- 1. Jeżeli w terminie, o którym mowa w art. 13b, nie nastąpiło przeniesienie prawa do rozporządzania towarami jak właściciel na rzecz podatnika, o którym mowa w art. 13a ust. 2 pkt 3, lub podatnika go zastępującego ani nie zaszła żadna z okoliczności określonych w art. 13d, uznaje się, że wewnątrzwspólnotowe nabycie towarów, o którym mowa w art. 11 ust. 1, ma miejsce w dniu następującym po upływie tego terminu.
-- 2. Jeżeli w terminie, o którym mowa w art. 13b, nie nastąpiło przeniesienie prawa do rozporządzania towarami jak właściciel i towary zostały powrotnie przemieszczone na terytorium państwa członkowskiego, z którego zostały pierwotnie wysłane lub przetransportowane, a podatnik podatku od wartości dodanej wysyłający lub transportujący towary zarejestrował ich powrotne przemieszczenie w ewidencji, o której mowa w art. 54a ust. 1 rozporządzenia 282/2011, uznaje się, że nie miało miejsca wewnątrzwspólnotowe nabycie towarów, o którym mowa w art. 11 ust. 1.
+- 1. ~~Jeżeli w terminie, o którym mowa w art. 13b, nie nastąpiło przeniesienie prawa do rozporządzania towarami jak właściciel na rzecz podatnika, o którym mowa w art. 13a ust. 2 pkt 3, lub podatnika go zastępującego ani nie zaszła żadna z okoliczności określonych w art. 13d, uznaje się, że wewnątrzwspólnotowe nabycie towarów, o którym mowa w art. 11 ust. 1, ma miejsce w dniu następującym po upływie tego terminu.~~
+- 2. ~~Jeżeli w terminie, o którym mowa w art. 13b, nie nastąpiło przeniesienie prawa do rozporządzania towarami jak właściciel i towary zostały powrotnie przemieszczone na terytorium państwa członkowskiego, z którego zostały pierwotnie wysłane lub przetransportowane, a podatnik podatku od wartości dodanej wysyłający lub transportujący towary zarejestrował ich powrotne przemieszczenie w ewidencji, o której mowa w art. 54a ust. 1 rozporządzenia 282/2011, uznaje się, że nie miało miejsca wewnątrzwspólnotowe nabycie towarów, o którym mowa w art. 11 ust. 1.~~
 
 **Art. 13f.**
 
-- 1. Podatnik lub podatnik podatku od wartości dodanej prowadzący magazyn, do którego wprowadzane są towary w procedurze magazynu typu call-off stock, w terminie 14 dni od dnia pierwszego wprowadzenia towarów do magazynu w tej procedurze, składa, zgodnie z wzorem dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160), za pomocą środków komunikacji elektronicznej, zawiadomienie o prowadzeniu magazynu wykorzystywanego w procedurze magazynu typu call-off stock.
-- 2. Zawiadomienie, o którym mowa w ust. 1, zawiera następujące dane:
-  - 1) miejsce i cel składania zawiadomienia;
-  - 2) dane podatnika lub podatnika podatku od wartości dodanej:
-    - a) nazwę lub imię i nazwisko,
-    - b) adres siedziby lub adres miejsca zamieszkania,
-    - c) numer identyfikacji podatkowej – w przypadku podatnika,
-    - d) numer identyfikacyjny, pod którym podatnik podatku od wartości dodanej jest zidentyfikowany na potrzeby tego podatku w państwie, w którym posiada siedzibę działalności gospodarczej lub stałe miejsce prowadzenia działalności gospodarczej, a w przypadku podatnika podatku od wartości dodanej będącego osobą fizyczną – także datę urodzenia,
-    - e) kod stosowany na potrzeby podatku od wartości dodanej właściwy dla państwa członkowskiego wydania numeru, o którym mowa w lit. d;
-  - 3) adres magazynu;
-  - 4) datę pierwszego wprowadzenia towarów do magazynu;
-  - 5) dane kontaktowe podatnika, podatnika podatku od wartości dodanej lub pełnomocnika:
-    - a) imię i nazwisko,
-    - b) numer telefonu.
-- 3. Zawiadomienie, o którym mowa w ust. 1, może zawierać adres poczty elektronicznej podatnika lub podatnika podatku od wartości dodanej prowadzących magazyn lub ich pełnomocnika.
-- 4. Jeżeli zawiadomienie, o którym mowa w ust. 1, nie spełnia wymogów określonych w ust. 1 i 2, naczelnik urzędu skarbowego w terminie 14 dni od dnia otrzymania zawiadomienia wzywa do jego uzupełnienia.
-- 5. Podatnik lub podatnik podatku od wartości dodanej prowadzący magazyn składa, za pomocą środków komunikacji elektronicznej, zawiadomienie naczelnikowi urzędu skarbowego o zmianie danych zawartych w zawiadomieniu, o którym mowa w ust. 1, w terminie 14 dni od dnia zaistnienia zmian, zgodnie z wzorem dokumentu elektronicznego, o którym mowa w ust. 1.
-- 6. Zawiadomienie, o którym mowa w ust. 1 i 5:
-  - 1) podatnik – składa do naczelnika urzędu skarbowego;
-  - 2) podatnik podatku od wartości dodanej – składa do naczelnika drugiego urzędu skarbowego.
+- 1. ~~Podatnik lub podatnik podatku od wartości dodanej prowadzący magazyn, do którego wprowadzane są towary w procedurze magazynu typu call-off stock, w terminie 14 dni od dnia pierwszego wprowadzenia towarów do magazynu w tej procedurze, składa, zgodnie z wzorem dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160), za pomocą środków komunikacji elektronicznej, zawiadomienie o prowadzeniu magazynu wykorzystywanego w procedurze magazynu typu call-off stock.~~
+- 2. ~~Zawiadomienie, o którym mowa w ust. 1, zawiera następujące dane:~~
+  - 1) ~~miejsce i cel składania zawiadomienia;~~
+  - 2) ~~dane podatnika lub podatnika podatku od wartości dodanej:~~
+    - a) ~~nazwę lub imię i nazwisko,~~
+    - b) ~~adres siedziby lub adres miejsca zamieszkania,~~
+    - c) ~~numer identyfikacji podatkowej – w przypadku podatnika,~~
+    - d) ~~numer identyfikacyjny, pod którym podatnik podatku od wartości dodanej jest zidentyfikowany na potrzeby tego podatku w państwie, w którym posiada siedzibę działalności gospodarczej lub stałe miejsce prowadzenia działalności gospodarczej, a w przypadku podatnika podatku od wartości dodanej będącego osobą fizyczną – także datę urodzenia,~~
+    - e) ~~kod stosowany na potrzeby podatku od wartości dodanej właściwy dla państwa członkowskiego wydania numeru, o którym mowa w lit. d;~~
+  - 3) ~~adres magazynu;~~
+  - 4) ~~datę pierwszego wprowadzenia towarów do magazynu;~~
+  - 5) ~~dane kontaktowe podatnika, podatnika podatku od wartości dodanej lub pełnomocnika:~~
+    - a) ~~imię i nazwisko,~~
+    - b) ~~numer telefonu.~~
+- 3. ~~Zawiadomienie, o którym mowa w ust. 1, może zawierać adres poczty elektronicznej podatnika lub podatnika podatku od wartości dodanej prowadzących magazyn lub ich pełnomocnika.~~
+- 4. ~~Jeżeli zawiadomienie, o którym mowa w ust. 1, nie spełnia wymogów określonych w ust. 1 i 2, naczelnik urzędu skarbowego w terminie 14 dni od dnia otrzymania zawiadomienia wzywa do jego uzupełnienia.~~
+- 5. ~~Podatnik lub podatnik podatku od wartości dodanej prowadzący magazyn składa, za pomocą środków komunikacji elektronicznej, zawiadomienie naczelnikowi urzędu skarbowego o zmianie danych zawartych w zawiadomieniu, o którym mowa w ust. 1, w terminie 14 dni od dnia zaistnienia zmian, zgodnie z wzorem dokumentu elektronicznego, o którym mowa w ust. 1.~~
+- 6. ~~Zawiadomienie, o którym mowa w ust. 1 i 5:~~
+  - 1) ~~podatnik – składa do naczelnika urzędu skarbowego;~~
+  - 2) ~~podatnik podatku od wartości dodanej – składa do naczelnika drugiego urzędu skarbowego.~~
 
-**Art. 13g.** Minister właściwy do spraw finansów publicznych udostępni na elektronicznej platformie usług administracji publicznej wzór dokumentu elektronicznego, o którym mowa w art. 13f ust. 1 i 5.]
+**Art. 13g.** ~~Minister właściwy do spraw finansów publicznych udostępni na elektronicznej platformie usług administracji publicznej wzór dokumentu elektronicznego, o którym mowa w art. 13f ust. 1 i 5.]~~
+
+*Zmiana od 1.07.2028 r. (Dz. U. 2026 poz. 1509): przepis uchylający rodz. 3b w dz. II*
 
 ### Rozdział 3b **[Przemieszczenie towarów w procedurze magazynu typu call-off stock na terytorium państwa członkowskiego inne niż terytorium kraju**
 
 **Art. 13h.**
 
-- 1. Przemieszczenia towarów w procedurze magazynu typu call-off stock nie uznaje się za wewnątrzwspólnotową dostawę towarów, o której mowa w art. 13 ust. 3.
-- 2. Procedura magazynu typu call-off stock ma miejsce, jeżeli łącznie spełnione są następujące warunki:
-  - 1) towary są wysyłane lub transportowane przez podatnika zarejestrowanego jako podatnik VAT UE lub przez osobę trzecią działającą na jego rzecz, z terytorium kraju na terytorium państwa członkowskiego inne niż terytorium kraju, w celu ich dostawy na późniejszym etapie i po ich wprowadzeniu do magazynu w procedurze magazynu typu call-off stock podatnikowi podatku od wartości dodanej uprawnionemu do nabycia prawa do rozporządzania tymi towarami jak właściciel zgodnie z zawartym wcześniej porozumieniem między tymi podatnikami;
-  - 2) podatnik wysyłający lub transportujący towary nie ma siedziby działalności gospodarczej ani stałego miejsca prowadzenia działalności gospodarczej na terytorium państwa członkowskiego, do którego przemieszcza towary z terytorium kraju;
-  - 3) podatnik podatku od wartości dodanej, na rzecz którego towary są wysyłane lub transportowane, jest zidentyfikowany na potrzeby transakcji wewnątrzwspólnotowych na terytorium państwa członkowskiego innym niż terytorium kraju, a jego nazwa lub imię i nazwisko oraz numer identyfikacyjny dla transakcji wewnątrzwspólnotowych nadany mu przez to państwo członkowskie są znane podatnikowi, o którym mowa w pkt 2, w momencie rozpoczęcia wysyłki lub transportu;
-  - 4) podatnik, o którym mowa w pkt 2, rejestruje przemieszczenie towarów w ewidencji, o której mowa w art. 109 ust. 11c, oraz podaje w informacji podsumowującej, o której mowa w art. 100 ust. 1 pkt 5, numer identyfikacyjny, o którym mowa w pkt 3.
+- 1. ~~Przemieszczenia towarów w procedurze magazynu typu call-off stock nie uznaje się za wewnątrzwspólnotową dostawę towarów, o której mowa w art. 13 ust. 3.~~
+- 2. ~~Procedura magazynu typu call-off stock ma miejsce, jeżeli łącznie spełnione są następujące warunki:~~
+  - 1) ~~towary są wysyłane lub transportowane przez podatnika zarejestrowanego jako podatnik VAT UE lub przez osobę trzecią działającą na jego rzecz, z terytorium kraju na terytorium państwa członkowskiego inne niż terytorium kraju, w celu ich dostawy na późniejszym etapie i po ich wprowadzeniu do magazynu w procedurze magazynu typu call-off stock podatnikowi podatku od wartości dodanej uprawnionemu do nabycia prawa do rozporządzania tymi towarami jak właściciel zgodnie z zawartym wcześniej porozumieniem między tymi podatnikami;~~
+  - 2) ~~podatnik wysyłający lub transportujący towary nie ma siedziby działalności gospodarczej ani stałego miejsca prowadzenia działalności gospodarczej na terytorium państwa członkowskiego, do którego przemieszcza towary z terytorium kraju;~~
+  - 3) ~~podatnik podatku od wartości dodanej, na rzecz którego towary są wysyłane lub transportowane, jest zidentyfikowany na potrzeby transakcji wewnątrzwspólnotowych na terytorium państwa członkowskiego innym niż terytorium kraju, a jego nazwa lub imię i nazwisko oraz numer identyfikacyjny dla transakcji wewnątrzwspólnotowych nadany mu przez to państwo członkowskie są znane podatnikowi, o którym mowa w pkt 2, w momencie rozpoczęcia wysyłki lub transportu;~~
+  - 4) ~~podatnik, o którym mowa w pkt 2, rejestruje przemieszczenie towarów w ewidencji, o której mowa w art. 109 ust. 11c, oraz podaje w informacji podsumowującej, o której mowa w art. 100 ust. 1 pkt 5, numer identyfikacyjny, o którym mowa w pkt 3.~~
 
-**Art. 13i.** Jeżeli warunki określone w art. 13h ust. 2 są spełnione, wewnątrzwspólnotową dostawę towarów, o której mowa w art. 13 ust. 1, uznaje się za dokonaną przez podatnika, o którym mowa w art. 13h ust. 2 pkt 2, na terytorium kraju w momencie przeniesienia prawa do rozporządzania towarami jak właściciel na podatnika podatku od wartości dodanej, któremu te towary mają być dostarczone, o ile przeniesienie to nastąpi w terminie 12 miesięcy od dnia wprowadzenia towarów do magazynu w procedurze magazynu typu call-off stock.
+**Art. 13i.** ~~Jeżeli warunki określone w art. 13h ust. 2 są spełnione, wewnątrzwspólnotową dostawę towarów, o której mowa w art. 13 ust. 1, uznaje się za dokonaną przez podatnika, o którym mowa w art. 13h ust. 2 pkt 2, na terytorium kraju w momencie przeniesienia prawa do rozporządzania towarami jak właściciel na podatnika podatku od wartości dodanej, któremu te towary mają być dostarczone, o ile przeniesienie to nastąpi w terminie 12 miesięcy od dnia wprowadzenia towarów do magazynu w procedurze magazynu typu call-off stock.~~
 
-**Art. 13j.** Jeżeli w terminie, o którym mowa w art. 13i, podatnik podatku od wartości dodanej zostaje zastąpiony przez innego podatnika podatku od wartości dodanej, uznaje się, że w okresie zastąpienia nie miała miejsca wewnątrzwspólnotowa dostawa towarów, o której mowa w art. 13 ust. 3, pod warunkiem że:
+**Art. 13j.** ~~Jeżeli w terminie, o którym mowa w art. 13i, podatnik podatku od wartości dodanej zostaje zastąpiony przez innego podatnika podatku od wartości dodanej, uznaje się, że w okresie zastąpienia nie miała miejsca wewnątrzwspólnotowa dostawa towarów, o której mowa w art. 13 ust. 3, pod warunkiem że:~~
 
-- 1) podatnik zastępujący podatnika podatku od wartości dodanej jest uprawniony do nabycia prawa do rozporządzania towarami jak właściciel zgodnie z porozumieniem zawartym między nim a podatnikiem, o którym mowa w art. 13h ust. 2 pkt 2;
-- 2) podatnik, o którym mowa w art. 13h ust. 2 pkt 2, nie ma siedziby działalności gospodarczej ani stałego miejsca prowadzenia działalności gospodarczej na terytorium państwa członkowskiego, do którego przemieszcza towary z terytorium kraju;
-- 3) podatnik zastępujący podatnika podatku od wartości dodanej jest zidentyfikowany na potrzeby transakcji wewnątrzwspólnotowych na terytorium państwa członkowskiego innym niż terytorium kraju, a jego nazwa lub imię i nazwisko oraz numer identyfikacyjny dla transakcji wewnątrzwspólnotowych nadany mu przez to państwo członkowskie są znane podatnikowi, o którym mowa w art. 13h ust. 2 pkt 2, w momencie zastąpienia;
-- 4) podatnik, o którym mowa w art. 13h ust. 2 pkt 2, podaje w informacji podsumowującej, o której mowa w art. 100 ust. 1 pkt 5, numer identyfikacyjny, o którym mowa w pkt 3;
-- 5) zastąpienie zostało zarejestrowane przez podatnika, o którym mowa w art. 13h ust. 2 pkt 2, w ewidencji, o której mowa w art. 109 ust. 11c.
+- 1) ~~podatnik zastępujący podatnika podatku od wartości dodanej jest uprawniony do nabycia prawa do rozporządzania towarami jak właściciel zgodnie z porozumieniem zawartym między nim a podatnikiem, o którym mowa w art. 13h ust. 2 pkt 2;~~
+- 2) ~~podatnik, o którym mowa w art. 13h ust. 2 pkt 2, nie ma siedziby działalności gospodarczej ani stałego miejsca prowadzenia działalności gospodarczej na terytorium państwa członkowskiego, do którego przemieszcza towary z terytorium kraju;~~
+- 3) ~~podatnik zastępujący podatnika podatku od wartości dodanej jest zidentyfikowany na potrzeby transakcji wewnątrzwspólnotowych na terytorium państwa członkowskiego innym niż terytorium kraju, a jego nazwa lub imię i nazwisko oraz numer identyfikacyjny dla transakcji wewnątrzwspólnotowych nadany mu przez to państwo członkowskie są znane podatnikowi, o którym mowa w art. 13h ust. 2 pkt 2, w momencie zastąpienia;~~
+- 4) ~~podatnik, o którym mowa w art. 13h ust. 2 pkt 2, podaje w informacji podsumowującej, o której mowa w art. 100 ust. 1 pkt 5, numer identyfikacyjny, o którym mowa w pkt 3;~~
+- 5) ~~zastąpienie zostało zarejestrowane przez podatnika, o którym mowa w art. 13h ust. 2 pkt 2, w ewidencji, o której mowa w art. 109 ust. 11c.~~
 
 **Art. 13k.**
 
-- 1. Jeżeli w terminie, o którym mowa w art. 13i, przestaje być spełniony którykolwiek z warunków, o których mowa w art. 13h ust. 2 lub art. 13j, uznaje się, że przemieszczenie towarów, o którym mowa w art. 13 ust. 3, nastąpiło z chwilą, gdy warunek ten przestał być spełniony.
-- 2. Jeżeli przeniesienie prawa do rozporządzania towarami jak właściciel nastąpiło na osobę inną niż podatnik podatku od wartości dodanej, któremu te towary miały być dostarczone, lub podatnik go zastępujący, uznaje się, że warunki, o których mowa w art. 13h ust. 2 lub art. 13j, przestają być spełnione bezpośrednio przed taką czynnością.
-- 3. Jeżeli towary są wysyłane lub transportowane na terytorium państwa członkowskiego inne niż terytorium kraju lub na terytorium państwa trzeciego, uznaje się, że warunki określone w art. 13h ust. 2 lub art. 13j przestają być spełnione bezpośrednio przed rozpoczęciem tej wysyłki lub transportu.
-- 4. W przypadku zniszczenia, utraty lub kradzieży towarów przemieszczonych do magazynu w procedurze magazynu typu call-off stock uznaje się, że warunki określone w art. 13h ust. 2 lub art. 13j przestają być spełnione w dniu, w którym towary zostały utracone, skradzione lub zniszczone, a jeżeli określenie takiego dnia nie jest możliwe – w dniu, w którym stwierdzono ich zniszczenie lub brak.
+- 1. ~~Jeżeli w terminie, o którym mowa w art. 13i, przestaje być spełniony którykolwiek z warunków, o których mowa w art. 13h ust. 2 lub art. 13j, uznaje się, że przemieszczenie towarów, o którym mowa w art. 13 ust. 3, nastąpiło z chwilą, gdy warunek ten przestał być spełniony.~~
+- 2. ~~Jeżeli przeniesienie prawa do rozporządzania towarami jak właściciel nastąpiło na osobę inną niż podatnik podatku od wartości dodanej, któremu te towary miały być dostarczone, lub podatnik go zastępujący, uznaje się, że warunki, o których mowa w art. 13h ust. 2 lub art. 13j, przestają być spełnione bezpośrednio przed taką czynnością.~~
+- 3. ~~Jeżeli towary są wysyłane lub transportowane na terytorium państwa członkowskiego inne niż terytorium kraju lub na terytorium państwa trzeciego, uznaje się, że warunki określone w art. 13h ust. 2 lub art. 13j przestają być spełnione bezpośrednio przed rozpoczęciem tej wysyłki lub transportu.~~
+- 4. ~~W przypadku zniszczenia, utraty lub kradzieży towarów przemieszczonych do magazynu w procedurze magazynu typu call-off stock uznaje się, że warunki określone w art. 13h ust. 2 lub art. 13j przestają być spełnione w dniu, w którym towary zostały utracone, skradzione lub zniszczone, a jeżeli określenie takiego dnia nie jest możliwe – w dniu, w którym stwierdzono ich zniszczenie lub brak.~~
 
 **Art. 13l.**
 
-- 1. Jeżeli w terminie, o którym mowa w art. 13i, nie nastąpiło przeniesienie prawa do rozporządzania towarami jak właściciel na rzecz podatnika podatku od wartości dodanej lub podatnika go zastępującego ani nie zaszła żadna z okoliczności określonych w art. 13k, uznaje się, że wewnątrzwspólnotowa dostawa towarów, o której mowa w art. 13 ust. 3, ma miejsce w dniu następującym po upływie tego terminu.
-- 2. Jeżeli w terminie, o którym mowa w art. 13i, nie nastąpiło przeniesienie prawa do rozporządzania towarami jak właściciel i towary zostały powrotnie przemieszczone na terytorium kraju, a podatnik, o którym mowa w art. 13h ust. 2 pkt 2, zarejestrował ich powrotne przemieszczenie w ewidencji, o której mowa w art. 109 ust. 11c, uznaje się, że nie miała miejsca wewnątrzwspólnotowa dostawa towarów, o której mowa w art. 13 ust. 3.]
+- 1. ~~Jeżeli w terminie, o którym mowa w art. 13i, nie nastąpiło przeniesienie prawa do rozporządzania towarami jak właściciel na rzecz podatnika podatku od wartości dodanej lub podatnika go zastępującego ani nie zaszła żadna z okoliczności określonych w art. 13k, uznaje się, że wewnątrzwspólnotowa dostawa towarów, o której mowa w art. 13 ust. 3, ma miejsce w dniu następującym po upływie tego terminu.~~
+- 2. ~~Jeżeli w terminie, o którym mowa w art. 13i, nie nastąpiło przeniesienie prawa do rozporządzania towarami jak właściciel i towary zostały powrotnie przemieszczone na terytorium kraju, a podatnik, o którym mowa w art. 13h ust. 2 pkt 2, zarejestrował ich powrotne przemieszczenie w ewidencji, o której mowa w art. 109 ust. 11c, uznaje się, że nie miała miejsca wewnątrzwspólnotowa dostawa towarów, o której mowa w art. 13 ust. 3.]~~
 
 ### Rozdział 4 **Opodatkowanie przy likwidacji działalności spółki i zaprzestaniu działalności przez osobę fizyczną**
 
@@ -5396,241 +5400,243 @@ RR KOREKTA”, przy czym przepis ust. 5b stosuje się odpowiednio.
   - 1) przepis art. 33 ust. 6 stosuje się odpowiednio;
   - 2) przepisy Ordynacji podatkowej stosuje się.
 
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1270): dodany rozdział 11*
+
 ### Rozdział 11 **<Skład VAT i procedura składu VAT**
 
 #### Oddział 1 **Przepisy ogólne**
 
-**Art. 138k.** Ilekroć w niniejszym rozdziale jest mowa o:
+**Art. 138k.** **Ilekroć w niniejszym rozdziale jest mowa o:**
 
-- 1) procedurze składu VAT – rozumie się przez to składowanie towarów, dla których prowadzący skład VAT wystawił dokument potwierdzający ich wprowadzenie do składu VAT, i obrót tymi towarami, zgodnie z warunkami określonymi w niniejszym rozdziale;
-- 2) prowadzącym skład VAT – rozumie się przez to podmiot, któremu wydano zezwolenie na prowadzenie składu VAT;
-- 3) składzie VAT – rozumie się przez to miejsce na terytorium kraju wskazane w zezwoleniu na prowadzenie składu VAT, do którego określone towary są wprowadzane, w którym są składowane i z którego są wyprowadzane, zgodnie z warunkami określonymi w niniejszym rozdziale.
+- 1) **procedurze składu VAT – rozumie się przez to składowanie towarów, dla których prowadzący skład VAT wystawił dokument potwierdzający ich wprowadzenie do składu VAT, i obrót tymi towarami, zgodnie z warunkami określonymi w niniejszym rozdziale;**
+- 2) **prowadzącym skład VAT – rozumie się przez to podmiot, któremu wydano zezwolenie na prowadzenie składu VAT;**
+- 3) **składzie VAT – rozumie się przez to miejsce na terytorium kraju wskazane w zezwoleniu na prowadzenie składu VAT, do którego określone towary są wprowadzane, w którym są składowane i z którego są wyprowadzane, zgodnie z warunkami określonymi w niniejszym rozdziale.**
 
 #### Oddział 2 **Skład VAT**
 
 **Art. 138l.**
 
-- 1. Skład VAT może być prowadzony wyłącznie na podstawie zezwolenia na prowadzenie składu VAT wydanego przez naczelnika urzędu skarbowego w drodze decyzji.
-- 2. Skład VAT może być prowadzony przez podmiot, który łącznie spełnia następujące warunki:
-  - 1) posiada siedzibę działalności gospodarczej na terytorium Unii Europejskiej;
-  - 2) jest zarejestrowany jako podatnik VAT czynny co najmniej od 12 miesięcy poprzedzających miesiąc złożenia wniosku o wydanie zezwolenia na prowadzenie składu VAT;
-  - 3) nie zalega z wpłatami poszczególnych podatków stanowiących dochód budżetu państwa, przekraczającymi odrębnie w każdym podatku odpowiednio 3 % kwoty należnych zobowiązań podatkowych w poszczególnych podatkach, przy czym udział zaległości w kwocie podatku ustala się w stosunku do kwoty należnych wpłat za okres rozliczeniowy, którego dotyczy zaległość;
-  - 4) przez ostatnie 24 miesiące poprzedzające miesiąc złożenia wniosku o wydanie zezwolenia na prowadzenie składu VAT nie zalegał z wpłatami podatków w zakresie, o którym mowa w pkt 3;
-  - 5) nie jest wobec niego prowadzone postępowanie egzekucyjne, likwidacyjne, upadłościowe lub restrukturyzacyjne;
-  - 6) podmiot ten, będący osobą fizyczną, a w przypadku podmiotu niebędącego osobą fizyczną – wspólnik spółki cywilnej lub handlowej niemającej osobowości prawnej, członek władz zarządzających ani główny księgowy, nie został prawomocnie skazany za przestępstwo przeciwko wiarygodności dokumentów, mieniu, obrotowi gospodarczemu, obrotowi pieniędzmi i papierami wartościowymi lub przestępstwo skarbowe ani nie orzeczono w stosunku do niego zakazu prowadzenia działalności gospodarczej;
-  - 7) posiada tytuł prawny do miejsca prowadzenia składu VAT.
-- 3. Skład VAT może być prowadzony w miejscu, które ma adres lub adresy, tworzy oznaczoną i wydzieloną całość oraz posiada zaplecze techniczne odpowiednie dla określonego rodzaju towarów znajdujących się w składzie VAT, jeżeli takie zaplecze jest wymagane przez odrębne przepisy.
-- 4. Wymóg, o którym mowa w ust. 2 pkt 3 i 4, uznaje się również za spełniony, jeżeli łącznie są spełnione następujące warunki:
-  - 1) podmiot, o którym mowa w ust. 2, uregulował, wraz z odsetkami za zwłokę, zaległości przekraczające odrębnie w każdym podatku odpowiednio 3 % kwoty należnych zobowiązań podatkowych w poszczególnych podatkach w terminie 30 dni od dnia powstania tych zaległości;
-  - 2) uregulowanie zaległości zgodnie z pkt 1 w ostatnich 24 miesiącach poprzedzających miesiąc złożenia wniosku o wydanie zezwolenia na prowadzenie składu VAT nie dotyczyło więcej niż dwóch okresów rozliczeniowych odrębnie w każdym podatku.
-- 5. Zezwolenia na prowadzenie składu VAT udziela się na wniosek, który zawiera:
-  - 1) dane podmiotu:
-    - a) nazwę lub imię i nazwisko,
-    - b) adres siedziby lub adres miejsca zamieszkania,
-    - c) numer identyfikacji podatkowej;
-  - 2) wskazanie towarów, które będą obejmowane procedurą składu VAT;
-  - 3) wskazanie lokalizacji składu VAT;
-  - 4) informację, czy w składzie VAT oprócz towarów objętych procedurą składu VAT będą składowane również inne towary.
-- 6. Do wniosku, o którym mowa w ust. 5, dołącza się dokumenty potwierdzające spełnienie warunków określonych w ust. 2 pkt 5–7 i ust. 3.
-- 7. Wymóg, o którym mowa w ust. 6, uznaje się za spełniony również w przypadku złożenia przez podmiot oświadczeń o spełnieniu warunków określonych w ust. 2 pkt 5–7 i ust. 3.
-- 8. Oświadczenia, o których mowa w ust. 7, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego
-oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań.
-- 9. Naczelnik urzędu skarbowego odmawia, w drodze decyzji, wydania:
-  - 1) zezwolenia na prowadzenie składu VAT – w przypadku gdy nie są spełnione warunki, o których mowa w ust. 2 i 3;
-  - 2) kolejnego zezwolenia na prowadzenie składu VAT – w przypadku gdy w okresie 2 lat poprzedzających dzień złożenia wniosku, o którym mowa w ust. 5:
-    - a) cofnięto zezwolenie na prowadzenie składu VAT z powodów, o których mowa w art. 138n ust. 1 pkt 2 lub ust. 2, lub
-    - b) nie dopełniono obowiązków, o których mowa w art. 138n ust. 3 lub 4.
-- 10. Zezwolenie na prowadzenie składu VAT zawiera:
-  - 1) dane podmiotu:
-    - a) nazwę lub imię i nazwisko,
-    - b) adres siedziby lub adres miejsca zamieszkania,
-    - c) numer identyfikacji podatkowej;
-  - 2) określenie miejsca prowadzenia składu VAT;
-  - 3) wskazanie, czy w składzie VAT będą składowane wyłącznie towary własne prowadzącego skład VAT;
-  - 4) wskazanie, czy w składzie VAT mogą być składowane towary nieobjęte procedurą składu VAT.
-- 11. Zezwolenie na prowadzenie składu VAT jest wydawane na czas nieoznaczony.
-- 12. Prowadzący skład VAT jest obowiązany zgłosić naczelnikowi urzędu skarbowego zmiany w stanie faktycznym lub prawnym objętym zezwoleniem na prowadzenie składu VAT w terminie 14 dni od dnia zaistnienia tych zmian.
+- 1. **Skład VAT może być prowadzony wyłącznie na podstawie zezwolenia na prowadzenie składu VAT wydanego przez naczelnika urzędu skarbowego w drodze decyzji.**
+- 2. **Skład VAT może być prowadzony przez podmiot, który łącznie spełnia następujące warunki:**
+  - 1) **posiada siedzibę działalności gospodarczej na terytorium Unii Europejskiej;**
+  - 2) **jest zarejestrowany jako podatnik VAT czynny co najmniej od 12 miesięcy poprzedzających miesiąc złożenia wniosku o wydanie zezwolenia na prowadzenie składu VAT;**
+  - 3) **nie zalega z wpłatami poszczególnych podatków stanowiących dochód budżetu państwa, przekraczającymi odrębnie w każdym podatku odpowiednio 3 % kwoty należnych zobowiązań podatkowych w poszczególnych podatkach, przy czym udział zaległości w kwocie podatku ustala się w stosunku do kwoty należnych wpłat za okres rozliczeniowy, którego dotyczy zaległość;**
+  - 4) **przez ostatnie 24 miesiące poprzedzające miesiąc złożenia wniosku o wydanie zezwolenia na prowadzenie składu VAT nie zalegał z wpłatami podatków w zakresie, o którym mowa w pkt 3;**
+  - 5) **nie jest wobec niego prowadzone postępowanie egzekucyjne, likwidacyjne, upadłościowe lub restrukturyzacyjne;**
+  - 6) **podmiot ten, będący osobą fizyczną, a w przypadku podmiotu niebędącego osobą fizyczną – wspólnik spółki cywilnej lub handlowej niemającej osobowości prawnej, członek władz zarządzających ani główny księgowy, nie został prawomocnie skazany za przestępstwo przeciwko wiarygodności dokumentów, mieniu, obrotowi gospodarczemu, obrotowi pieniędzmi i papierami wartościowymi lub przestępstwo skarbowe ani nie orzeczono w stosunku do niego zakazu prowadzenia działalności gospodarczej;**
+  - 7) **posiada tytuł prawny do miejsca prowadzenia składu VAT.**
+- 3. **Skład VAT może być prowadzony w miejscu, które ma adres lub adresy, tworzy oznaczoną i wydzieloną całość oraz posiada zaplecze techniczne odpowiednie dla określonego rodzaju towarów znajdujących się w składzie VAT, jeżeli takie zaplecze jest wymagane przez odrębne przepisy.**
+- 4. **Wymóg, o którym mowa w ust. 2 pkt 3 i 4, uznaje się również za spełniony, jeżeli łącznie są spełnione następujące warunki:**
+  - 1) **podmiot, o którym mowa w ust. 2, uregulował, wraz z odsetkami za zwłokę, zaległości przekraczające odrębnie w każdym podatku odpowiednio 3 % kwoty należnych zobowiązań podatkowych w poszczególnych podatkach w terminie 30 dni od dnia powstania tych zaległości;**
+  - 2) **uregulowanie zaległości zgodnie z pkt 1 w ostatnich 24 miesiącach poprzedzających miesiąc złożenia wniosku o wydanie zezwolenia na prowadzenie składu VAT nie dotyczyło więcej niż dwóch okresów rozliczeniowych odrębnie w każdym podatku.**
+- 5. **Zezwolenia na prowadzenie składu VAT udziela się na wniosek, który zawiera:**
+  - 1) **dane podmiotu:**
+    - a) **nazwę lub imię i nazwisko,**
+    - b) **adres siedziby lub adres miejsca zamieszkania,**
+    - c) **numer identyfikacji podatkowej;**
+  - 2) **wskazanie towarów, które będą obejmowane procedurą składu VAT;**
+  - 3) **wskazanie lokalizacji składu VAT;**
+  - 4) **informację, czy w składzie VAT oprócz towarów objętych procedurą składu VAT będą składowane również inne towary.**
+- 6. **Do wniosku, o którym mowa w ust. 5, dołącza się dokumenty potwierdzające spełnienie warunków określonych w ust. 2 pkt 5–7 i ust. 3.**
+- 7. **Wymóg, o którym mowa w ust. 6, uznaje się za spełniony również w przypadku złożenia przez podmiot oświadczeń o spełnieniu warunków określonych w ust. 2 pkt 5–7 i ust. 3.**
+- 8. **Oświadczenia, o których mowa w ust. 7, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego
+oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań.**
+- 9. **Naczelnik urzędu skarbowego odmawia, w drodze decyzji, wydania:**
+  - 1) **zezwolenia na prowadzenie składu VAT – w przypadku gdy nie są spełnione warunki, o których mowa w ust. 2 i 3;**
+  - 2) **kolejnego zezwolenia na prowadzenie składu VAT – w przypadku gdy w okresie 2 lat poprzedzających dzień złożenia wniosku, o którym mowa w ust. 5:**
+    - a) **cofnięto zezwolenie na prowadzenie składu VAT z powodów, o których mowa w art. 138n ust. 1 pkt 2 lub ust. 2, lub**
+    - b) **nie dopełniono obowiązków, o których mowa w art. 138n ust. 3 lub 4.**
+- 10. **Zezwolenie na prowadzenie składu VAT zawiera:**
+  - 1) **dane podmiotu:**
+    - a) **nazwę lub imię i nazwisko,**
+    - b) **adres siedziby lub adres miejsca zamieszkania,**
+    - c) **numer identyfikacji podatkowej;**
+  - 2) **określenie miejsca prowadzenia składu VAT;**
+  - 3) **wskazanie, czy w składzie VAT będą składowane wyłącznie towary własne prowadzącego skład VAT;**
+  - 4) **wskazanie, czy w składzie VAT mogą być składowane towary nieobjęte procedurą składu VAT.**
+- 11. **Zezwolenie na prowadzenie składu VAT jest wydawane na czas nieoznaczony.**
+- 12. **Prowadzący skład VAT jest obowiązany zgłosić naczelnikowi urzędu skarbowego zmiany w stanie faktycznym lub prawnym objętym zezwoleniem na prowadzenie składu VAT w terminie 14 dni od dnia zaistnienia tych zmian.**
 
-**Art. 138m.** Naczelnik urzędu skarbowego zmienia, w drodze decyzji, zezwolenie na prowadzenie składu VAT:
+**Art. 138m.** **Naczelnik urzędu skarbowego zmienia, w drodze decyzji, zezwolenie na prowadzenie składu VAT:**
 
-- 1) w przypadku zmiany danych, o których mowa w art. 138l ust. 10 pkt 1, lub
-- 2) na wniosek prowadzącego skład VAT – w odniesieniu do elementów, o których mowa w art. 138l ust. 10 pkt 2–4.
+- 1) **w przypadku zmiany danych, o których mowa w art. 138l ust. 10 pkt 1, lub**
+- 2) **na wniosek prowadzącego skład VAT – w odniesieniu do elementów, o których mowa w art. 138l ust. 10 pkt 2–4.**
 
 **Art. 138n.**
 
-- 1. Naczelnik urzędu skarbowego cofa, w drodze decyzji, zezwolenie na prowadzenie składu VAT:
-  - 1) na wniosek prowadzącego skład VAT;
-  - 2) jeżeli w okresie prowadzenia składu VAT przestaje być spełniony którykolwiek z warunków, o których mowa w art. 138l ust. 2 pkt 1–3 i 5–7 oraz ust. 3.
-- 2. Naczelnik urzędu skarbowego cofa, w drodze decyzji, zezwolenie na prowadzenie składu VAT również w przypadku powtarzającego się naruszania przez podatnika obowiązków określonych w art. 138o lub art. 138v.
-- 3. W przypadku cofnięcia zezwolenia na prowadzenie składu VAT prowadzący skład VAT jest obowiązany niezwłocznie, niepóźniej niż w terminie 3 dni od dnia cofnięcia tego zezwolenia, poinformować o tym podmioty, na rzecz których świadczy usługi składowania towarów objętych procedurą składu VAT.
-- 4. W terminie 7 dni od dnia cofnięcia zezwolenia na prowadzenie składu VAT prowadzący skład VAT jest obowiązany, na dzień cofnięcia tego zezwolenia, sporządzić spis z natury towarów objętych procedurą składu VAT oraz dokonać wyceny tych towarów.
+- 1. **Naczelnik urzędu skarbowego cofa, w drodze decyzji, zezwolenie na prowadzenie składu VAT:**
+  - 1) **na wniosek prowadzącego skład VAT;**
+  - 2) **jeżeli w okresie prowadzenia składu VAT przestaje być spełniony którykolwiek z warunków, o których mowa w art. 138l ust. 2 pkt 1–3 i 5–7 oraz ust. 3.**
+- 2. **Naczelnik urzędu skarbowego cofa, w drodze decyzji, zezwolenie na prowadzenie składu VAT również w przypadku powtarzającego się naruszania przez podatnika obowiązków określonych w art. 138o lub art. 138v.**
+- 3. **W przypadku cofnięcia zezwolenia na prowadzenie składu VAT prowadzący skład VAT jest obowiązany niezwłocznie, niepóźniej niż w terminie 3 dni od dnia cofnięcia tego zezwolenia, poinformować o tym podmioty, na rzecz których świadczy usługi składowania towarów objętych procedurą składu VAT.**
+- 4. **W terminie 7 dni od dnia cofnięcia zezwolenia na prowadzenie składu VAT prowadzący skład VAT jest obowiązany, na dzień cofnięcia tego zezwolenia, sporządzić spis z natury towarów objętych procedurą składu VAT oraz dokonać wyceny tych towarów.**
 
 **Art. 138o.**
 
-- 1. Prowadzący skład VAT jest obowiązany prowadzić w postaci elektronicznej ewidencję towarów objętych procedurą składu VAT.
-- 2. Ewidencja, o której mowa w ust. 1, zawiera:
-  - 1) dane prowadzącego skład VAT wskazane w zezwoleniu na prowadzenie składu VAT;
-  - 2) numer identyfikacji podatkowej podatnika będącego właścicielem towarów;
-  - 3) opis, ilość i wartość towarów wprowadzonych do składu VAT oraz datę ich wprowadzenia;
-  - 4) informacje o zmianie właściciela towarów obejmujące numer identyfikacji podatkowej poprzedniego właściciela towarów i datę zmiany;
-  - 5) informację o położeniu towarów w składzie VAT;
-  - 6) wartość i opis usług wykonanych na towarach oraz dane podmiotu wykonującego te usługi;
-  - 7) opis, ilość i wartość towarów wyprowadzonych ze składu VAT oraz datę ich wyprowadzenia ze składu VAT.
-- 3. Prowadzący skład VAT dokonuje wpisów w ewidencji, o której mowa w ust. 1, na podstawie dokumentu potwierdzającego wprowadzenie towaru do składu VAT.
-- 4. Ewidencja, o której mowa w ust. 1, jest prowadzona w sposób, który umożliwia określenie danych dotyczących składowanych towarów odrębnie dla każdego podatnika posiadającego zezwolenie na stosowanie procedury składu VAT.
-- 5. Wpisy do ewidencji, o której mowa w ust. 1, są dokonywane na bieżąco, niepóźniej niż w następnym dniu roboczym po zaistnieniu zdarzenia stanowiącego podstawę dokonania wpisu.
-- 6. Podatnik dokonujący dostawy towarów objętych procedurą składu VAT informuje prowadzącego skład VAT o zmianie właściciela towaru przez udostępnienie dokumentu, z którego wynika, że towar był przedmiotem kolejnej dostawy.
-- 7. Ewidencja, o której mowa w ust. 1, jest udostępniana przez prowadzącego skład VAT na żądanie naczelnika urzędu skarbowego.
-- 8. Ewidencja, o której mowa w ust. 1, jest przechowywana przez okres 5 lat od zakończenia roku, w którym nastąpiło zakończenie procedury składu VAT.
+- 1. **Prowadzący skład VAT jest obowiązany prowadzić w postaci elektronicznej ewidencję towarów objętych procedurą składu VAT.**
+- 2. **Ewidencja, o której mowa w ust. 1, zawiera:**
+  - 1) **dane prowadzącego skład VAT wskazane w zezwoleniu na prowadzenie składu VAT;**
+  - 2) **numer identyfikacji podatkowej podatnika będącego właścicielem towarów;**
+  - 3) **opis, ilość i wartość towarów wprowadzonych do składu VAT oraz datę ich wprowadzenia;**
+  - 4) **informacje o zmianie właściciela towarów obejmujące numer identyfikacji podatkowej poprzedniego właściciela towarów i datę zmiany;**
+  - 5) **informację o położeniu towarów w składzie VAT;**
+  - 6) **wartość i opis usług wykonanych na towarach oraz dane podmiotu wykonującego te usługi;**
+  - 7) **opis, ilość i wartość towarów wyprowadzonych ze składu VAT oraz datę ich wyprowadzenia ze składu VAT.**
+- 3. **Prowadzący skład VAT dokonuje wpisów w ewidencji, o której mowa w ust. 1, na podstawie dokumentu potwierdzającego wprowadzenie towaru do składu VAT.**
+- 4. **Ewidencja, o której mowa w ust. 1, jest prowadzona w sposób, który umożliwia określenie danych dotyczących składowanych towarów odrębnie dla każdego podatnika posiadającego zezwolenie na stosowanie procedury składu VAT.**
+- 5. **Wpisy do ewidencji, o której mowa w ust. 1, są dokonywane na bieżąco, niepóźniej niż w następnym dniu roboczym po zaistnieniu zdarzenia stanowiącego podstawę dokonania wpisu.**
+- 6. **Podatnik dokonujący dostawy towarów objętych procedurą składu VAT informuje prowadzącego skład VAT o zmianie właściciela towaru przez udostępnienie dokumentu, z którego wynika, że towar był przedmiotem kolejnej dostawy.**
+- 7. **Ewidencja, o której mowa w ust. 1, jest udostępniana przez prowadzącego skład VAT na żądanie naczelnika urzędu skarbowego.**
+- 8. **Ewidencja, o której mowa w ust. 1, jest przechowywana przez okres 5 lat od zakończenia roku, w którym nastąpiło zakończenie procedury składu VAT.**
 
-**Art. 138p.** W składzie VAT mogą znajdować się towary objęte procedurą składu VAT oraz towary nieobjęte tą procedurą. W takim przypadku towary objęte procedurą składu VAT składuje się w wydzielonym miejscu wskazanym w ewidencji, o której mowa w art. 138o ust. 1.
+**Art. 138p.** **W składzie VAT mogą znajdować się towary objęte procedurą składu VAT oraz towary nieobjęte tą procedurą. W takim przypadku towary objęte procedurą składu VAT składuje się w wydzielonym miejscu wskazanym w ewidencji, o której mowa w art. 138o ust. 1.**
 
 #### Oddział 3 **Procedura składu VAT**
 
 **Art. 138q.**
 
-- 1. Procedurą składu VAT mogą być objęte wyłącznie towary wskazane w przepisach wydanych na podstawie ust. 4 spośród towarów wymienionych w załączniku nr 17 do ustawy.
-- 2. Towary objęte procedurą składu VAT podlegają tej procedurze przez okres niedłuższy niż 24 miesiące.
-- 3. Na towarach objętych procedurą składu VAT mogą być wykonywane wyłącznie czynności, w wyniku których nie nastąpi zmiana klasyfikacji towaru według Nomenklatury scalonej (CN) lub klasyfikacji wydanych na podstawie przepisów o statystyce publicznej.
-- 4. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, towary spośród towarów wymienionych w załączniku nr 17 do ustawy, do których może być zastosowana procedura składu VAT, uwzględniając:
-  - 1) wspieranie określonych dziedzin działalności gospodarczej;
-  - 2) rozwój handlu międzynarodowego;
-  - 3) przebieg realizacji budżetu państwa.
+- 1. **Procedurą składu VAT mogą być objęte wyłącznie towary wskazane w przepisach wydanych na podstawie ust. 4 spośród towarów wymienionych w załączniku nr 17 do ustawy.**
+- 2. **Towary objęte procedurą składu VAT podlegają tej procedurze przez okres niedłuższy niż 24 miesiące.**
+- 3. **Na towarach objętych procedurą składu VAT mogą być wykonywane wyłącznie czynności, w wyniku których nie nastąpi zmiana klasyfikacji towaru według Nomenklatury scalonej (CN) lub klasyfikacji wydanych na podstawie przepisów o statystyce publicznej.**
+- 4. **Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, towary spośród towarów wymienionych w załączniku nr 17 do ustawy, do których może być zastosowana procedura składu VAT, uwzględniając:**
+  - 1) **wspieranie określonych dziedzin działalności gospodarczej;**
+  - 2) **rozwój handlu międzynarodowego;**
+  - 3) **przebieg realizacji budżetu państwa.**
 
-**Art. 138r.** Towary objęte procedurą składu VAT nie mogą być przedmiotem dostawy na rzecz osób fizycznych nieprowadzących działalności gospodarczej ani rolników ryczałtowych ani nie mogą być zużywane w składzie VAT.
+**Art. 138r.** **Towary objęte procedurą składu VAT nie mogą być przedmiotem dostawy na rzecz osób fizycznych nieprowadzących działalności gospodarczej ani rolników ryczałtowych ani nie mogą być zużywane w składzie VAT.**
 
 **Art. 138s.**
 
-- 1. Stawkę podatku w wysokości 0 % stosuje się do:
-  - 1) dostawy towarów obejmowanych procedurą składu VAT, jeżeli łącznie są spełnione następujące warunki:
-    - a) podatnik dokonujący dostawy towarów posiada zezwolenie na stosowanie procedury składu VAT,
-    - b) nabywca towarów posiada zezwolenie na stosowanie procedury składu VAT,
-    - c) podatnik dokonujący dostawy towarów posiada dokument potwierdzający wprowadzenie towaru do składu VAT;
-  - 2) wewnątrzwspólnotowego nabycia towarów, jeżeli łącznie są spełnione następujące warunki:
-    - a) nabywca towarów posiada zezwolenie na stosowanie procedury składu VAT,
-    - b) nabywca towarów posiada dokument potwierdzający wprowadzenie towaru do składu VAT.
-- 2. Stawkę podatku w wysokości 0 % stosuje się również do:
-  - 1) dostawy towarów objętych procedurą składu VAT, w wyniku której towary nie są wyprowadzane ze składu VAT, pod warunkiem że podatnik dokonujący dostawy towarów oraz nabywca towarów posiadają zezwolenie na stosowanie procedury składu VAT;
-  - 2) usług świadczonych w składzie VAT, które są bezpośrednio związane z towarami objętymi procedurą składu VAT.
+- 1. **Stawkę podatku w wysokości 0 % stosuje się do:**
+  - 1) **dostawy towarów obejmowanych procedurą składu VAT, jeżeli łącznie są spełnione następujące warunki:**
+    - a) **podatnik dokonujący dostawy towarów posiada zezwolenie na stosowanie procedury składu VAT,**
+    - b) **nabywca towarów posiada zezwolenie na stosowanie procedury składu VAT,**
+    - c) **podatnik dokonujący dostawy towarów posiada dokument potwierdzający wprowadzenie towaru do składu VAT;**
+  - 2) **wewnątrzwspólnotowego nabycia towarów, jeżeli łącznie są spełnione następujące warunki:**
+    - a) **nabywca towarów posiada zezwolenie na stosowanie procedury składu VAT,**
+    - b) **nabywca towarów posiada dokument potwierdzający wprowadzenie towaru do składu VAT.**
+- 2. **Stawkę podatku w wysokości 0 % stosuje się również do:**
+  - 1) **dostawy towarów objętych procedurą składu VAT, w wyniku której towary nie są wyprowadzane ze składu VAT, pod warunkiem że podatnik dokonujący dostawy towarów oraz nabywca towarów posiadają zezwolenie na stosowanie procedury składu VAT;**
+  - 2) **usług świadczonych w składzie VAT, które są bezpośrednio związane z towarami objętymi procedurą składu VAT.**
 
 **Art. 138t.**
 
-- 1. Procedura składu VAT może być stosowana wyłącznie na podstawie zezwolenia na stosowanie procedury składu VAT wydanego przez naczelnika urzędu skarbowego w drodze decyzji.
-- 2. Procedura składu VAT może być stosowana przez podmiot, który łącznie spełnia następujące warunki:
-  - 1) jest zarejestrowany jako podatnik VAT czynny co najmniej od 12 miesięcy poprzedzających miesiąc złożenia wniosku o wydanie zezwolenia na stosowanie procedury składu VAT;
-  - 2) nie zalega z wpłatami poszczególnych podatków stanowiących dochód budżetu państwa, przekraczającymi odrębnie w każdym podatku odpowiednio 3 % kwoty należnych zobowiązań podatkowych w poszczególnych podatkach, przy czym udział zaległości w kwocie podatku ustala się w stosunku do kwoty należnych wpłat za okres rozliczeniowy, którego dotyczy zaległość;
-  - 3) przez ostatnie 24 miesiące poprzedzające miesiąc złożenia wniosku o wydanie zezwolenia na stosowanie procedury składu VAT nie zalegał z wpłatami podatków w zakresie, o którym mowa w pkt 2;
-  - 4) nie jest wobec niego prowadzone postępowanie egzekucyjne, likwidacyjne, upadłościowe lub restrukturyzacyjne;
-  - 5) roczne sprawozdanie finansowe tego podmiotu za poprzedni rok obrotowy podlegało badaniu ustawowemu, o którym mowa w art. 2 pkt 1 ustawy z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym (Dz. U. z 2025 r. poz. 1891 oraz z 2026 r. poz. 640, 644 i 1206), lub równoważnemu badaniu w państwie członkowskim innym niż Rzeczpospolita Polska;
-  - 6) podmiot ten, będący osobą fizyczną, a w przypadku podmiotu niebędącego osobą fizyczną – wspólnik spółki cywilnej lub handlowej niemającej osobowości prawnej, członek władz zarządzających ani główny księgowy, nie został prawomocnie skazany za przestępstwo przeciwko wiarygodności dokumentów, mieniu, obrotowi gospodarczemu, obrotowi pieniędzmi i papierami wartościowymi lub przestępstwo skarbowe ani nie orzeczono w stosunku do niego zakazu prowadzenia działalności gospodarczej.
-- 3. Wymóg, o którym mowa w ust. 2 pkt 2 i 3, uznaje się również za spełniony, jeżeli łącznie są spełnione następujące warunki:
-  - 1) podmiot, o którym mowa w ust. 2, uregulował, wraz z odsetkami za zwłokę, zaległości przekraczające odrębnie w każdym podatku odpowiednio 3 % kwoty należnych zobowiązań podatkowych w poszczególnych podatkach, w terminie 30 dni od dnia powstania tych zaległości;
-  - 2) uregulowanie zaległości zgodnie z pkt 1 w ostatnich 24 miesiącach poprzedzających miesiąc złożenia wniosku o wydanie zezwolenia na stosowanie procedury składu VAT nie dotyczyło więcej niż dwóch okresów rozliczeniowych odrębnie w każdym podatku.
-- 4. Zezwolenia na stosowanie procedury składu VAT udziela się na wniosek, który zawiera następujące dane podmiotu:
-  - 1) nazwę lub imię i nazwisko;
-  - 2) adres siedziby lub adres miejsca zamieszkania;
-  - 3) numer identyfikacji podatkowej.
-- 5. Do wniosku, o którym mowa w ust. 4, dołącza się dokumenty potwierdzające spełnienie warunków określonych w ust. 2 pkt 4–6.
-- 6. Wymóg, o którym mowa w ust. 5, uznaje się za spełniony również w przypadku złożenia przez podmiot oświadczeń o spełnieniu warunków określonych w ust. 2 pkt 4–6.
-- 7. Oświadczenia, o których mowa w ust. 6, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego
-oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań.
-- 8. Naczelnik urzędu skarbowego odmawia, w drodze decyzji, wydania:
-  - 1) zezwolenia na stosowanie procedury składu VAT – w przypadku gdy nie są spełnione warunki, o których mowa w ust. 2;
-  - 2) kolejnego zezwolenia na stosowanie procedury składu VAT – w przypadku gdy w okresie 2 lat poprzedzających dzień złożenia wniosku, o którym mowa w ust. 4, cofnięto zezwolenie na stosowanie procedury składu VAT z powodów, o których mowa w art. 138u ust. 2.
-- 9. Zezwolenie na stosowanie procedury składu VAT zawiera:
-  - 1) dane podmiotu:
-    - a) nazwę lub imię i nazwisko,
-    - b) adres siedziby lub adres miejsca zamieszkania,
-    - c) numer identyfikacji podatkowej;
-  - 2) datę upływu okresu, o którym mowa w ust. 10.
-- 10. Zezwolenie na stosowanie procedury składu VAT jest wydawane na okres 36 miesięcy, licząc od dnia jego wydania.
-- 11. Podmiot posiadający zezwolenie na stosowanie procedury składu VAT jest obowiązany zgłosić naczelnikowi urzędu skarbowego zmiany w stanie faktycznym lub prawnym objętym zezwoleniem na stosowanie procedury składu VAT w terminie 14 dni od dnia zaistnienia tych zmian.
+- 1. **Procedura składu VAT może być stosowana wyłącznie na podstawie zezwolenia na stosowanie procedury składu VAT wydanego przez naczelnika urzędu skarbowego w drodze decyzji.**
+- 2. **Procedura składu VAT może być stosowana przez podmiot, który łącznie spełnia następujące warunki:**
+  - 1) **jest zarejestrowany jako podatnik VAT czynny co najmniej od 12 miesięcy poprzedzających miesiąc złożenia wniosku o wydanie zezwolenia na stosowanie procedury składu VAT;**
+  - 2) **nie zalega z wpłatami poszczególnych podatków stanowiących dochód budżetu państwa, przekraczającymi odrębnie w każdym podatku odpowiednio 3 % kwoty należnych zobowiązań podatkowych w poszczególnych podatkach, przy czym udział zaległości w kwocie podatku ustala się w stosunku do kwoty należnych wpłat za okres rozliczeniowy, którego dotyczy zaległość;**
+  - 3) **przez ostatnie 24 miesiące poprzedzające miesiąc złożenia wniosku o wydanie zezwolenia na stosowanie procedury składu VAT nie zalegał z wpłatami podatków w zakresie, o którym mowa w pkt 2;**
+  - 4) **nie jest wobec niego prowadzone postępowanie egzekucyjne, likwidacyjne, upadłościowe lub restrukturyzacyjne;**
+  - 5) **roczne sprawozdanie finansowe tego podmiotu za poprzedni rok obrotowy podlegało badaniu ustawowemu, o którym mowa w art. 2 pkt 1 ustawy z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym (Dz. U. z 2025 r. poz. 1891 oraz z 2026 r. poz. 640, 644 i 1206), lub równoważnemu badaniu w państwie członkowskim innym niż Rzeczpospolita Polska;**
+  - 6) **podmiot ten, będący osobą fizyczną, a w przypadku podmiotu niebędącego osobą fizyczną – wspólnik spółki cywilnej lub handlowej niemającej osobowości prawnej, członek władz zarządzających ani główny księgowy, nie został prawomocnie skazany za przestępstwo przeciwko wiarygodności dokumentów, mieniu, obrotowi gospodarczemu, obrotowi pieniędzmi i papierami wartościowymi lub przestępstwo skarbowe ani nie orzeczono w stosunku do niego zakazu prowadzenia działalności gospodarczej.**
+- 3. **Wymóg, o którym mowa w ust. 2 pkt 2 i 3, uznaje się również za spełniony, jeżeli łącznie są spełnione następujące warunki:**
+  - 1) **podmiot, o którym mowa w ust. 2, uregulował, wraz z odsetkami za zwłokę, zaległości przekraczające odrębnie w każdym podatku odpowiednio 3 % kwoty należnych zobowiązań podatkowych w poszczególnych podatkach, w terminie 30 dni od dnia powstania tych zaległości;**
+  - 2) **uregulowanie zaległości zgodnie z pkt 1 w ostatnich 24 miesiącach poprzedzających miesiąc złożenia wniosku o wydanie zezwolenia na stosowanie procedury składu VAT nie dotyczyło więcej niż dwóch okresów rozliczeniowych odrębnie w każdym podatku.**
+- 4. **Zezwolenia na stosowanie procedury składu VAT udziela się na wniosek, który zawiera następujące dane podmiotu:**
+  - 1) **nazwę lub imię i nazwisko;**
+  - 2) **adres siedziby lub adres miejsca zamieszkania;**
+  - 3) **numer identyfikacji podatkowej.**
+- 5. **Do wniosku, o którym mowa w ust. 4, dołącza się dokumenty potwierdzające spełnienie warunków określonych w ust. 2 pkt 4–6.**
+- 6. **Wymóg, o którym mowa w ust. 5, uznaje się za spełniony również w przypadku złożenia przez podmiot oświadczeń o spełnieniu warunków określonych w ust. 2 pkt 4–6.**
+- 7. **Oświadczenia, o których mowa w ust. 6, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego
+oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań.**
+- 8. **Naczelnik urzędu skarbowego odmawia, w drodze decyzji, wydania:**
+  - 1) **zezwolenia na stosowanie procedury składu VAT – w przypadku gdy nie są spełnione warunki, o których mowa w ust. 2;**
+  - 2) **kolejnego zezwolenia na stosowanie procedury składu VAT – w przypadku gdy w okresie 2 lat poprzedzających dzień złożenia wniosku, o którym mowa w ust. 4, cofnięto zezwolenie na stosowanie procedury składu VAT z powodów, o których mowa w art. 138u ust. 2.**
+- 9. **Zezwolenie na stosowanie procedury składu VAT zawiera:**
+  - 1) **dane podmiotu:**
+    - a) **nazwę lub imię i nazwisko,**
+    - b) **adres siedziby lub adres miejsca zamieszkania,**
+    - c) **numer identyfikacji podatkowej;**
+  - 2) **datę upływu okresu, o którym mowa w ust. 10.**
+- 10. **Zezwolenie na stosowanie procedury składu VAT jest wydawane na okres 36 miesięcy, licząc od dnia jego wydania.**
+- 11. **Podmiot posiadający zezwolenie na stosowanie procedury składu VAT jest obowiązany zgłosić naczelnikowi urzędu skarbowego zmiany w stanie faktycznym lub prawnym objętym zezwoleniem na stosowanie procedury składu VAT w terminie 14 dni od dnia zaistnienia tych zmian.**
 
 **Art. 138u.**
 
-- 1. Naczelnik urzędu skarbowego cofa, w drodze decyzji, zezwolenie na stosowanie procedury składu VAT:
-  - 1) na wniosek podmiotu posiadającego zezwolenie na stosowanie procedury składu VAT;
-  - 2) jeżeli w okresie stosowania procedury składu VAT przestaje być spełniony którykolwiek z warunków, o których mowa w art. 138t ust. 2 pkt 1, 2 i 4–6;
-  - 3) w przypadku dokonania sprzedaży towarów objętych procedurą składu VAT na rzecz osoby fizycznej nieprowadzącej działalności gospodarczej lub rolnika ryczałtowego, a także w przypadku zużycia towarów w składzie VAT.
-- 2. Naczelnik urzędu skarbowego cofa, w drodze decyzji, zezwolenie na stosowanie procedury składu VAT w przypadku powtarzającego się naruszania przez podatnika obowiązków określonych w art. 138w ust. 1, art. 138y ust. 1 lub art. 138z ust. 1.
+- 1. **Naczelnik urzędu skarbowego cofa, w drodze decyzji, zezwolenie na stosowanie procedury składu VAT:**
+  - 1) **na wniosek podmiotu posiadającego zezwolenie na stosowanie procedury składu VAT;**
+  - 2) **jeżeli w okresie stosowania procedury składu VAT przestaje być spełniony którykolwiek z warunków, o których mowa w art. 138t ust. 2 pkt 1, 2 i 4–6;**
+  - 3) **w przypadku dokonania sprzedaży towarów objętych procedurą składu VAT na rzecz osoby fizycznej nieprowadzącej działalności gospodarczej lub rolnika ryczałtowego, a także w przypadku zużycia towarów w składzie VAT.**
+- 2. **Naczelnik urzędu skarbowego cofa, w drodze decyzji, zezwolenie na stosowanie procedury składu VAT w przypadku powtarzającego się naruszania przez podatnika obowiązków określonych w art. 138w ust. 1, art. 138y ust. 1 lub art. 138z ust. 1.**
 
 **Art. 138v.**
 
-- 1. W przypadku przyjęcia towaru do składu VAT prowadzący skład VAT jest obowiązany wystawić i przekazać odpowiednio dostawcy i nabywcy dokument potwierdzający wprowadzenie towaru do składu VAT.
-- 2. Dokument, o którym mowa w ust. 1, jest wystawiany w postaci papierowej lub elektronicznej.
-- 3. Dokument, o którym mowa w ust. 1, zawiera:
-  - 1) dane podmiotów wskazanych w ust. 1:
-    - a) nazwę lub imię i nazwisko,
-    - b) adres siedziby lub adres miejsca zamieszkania,
-    - c) numer identyfikacji podatkowej;
-  - 2) określenie towarów i ich ilości oraz oznaczeń identyfikujących te towary, jeżeli oznaczenia takie są dostępne;
-  - 3) datę wprowadzenia towaru do składu VAT.
-- 4. Prowadzący skład VAT przechowuje dokument, o którym mowa w ust. 1, przez okres 5 lat od zakończenia roku, w którym nastąpiło wprowadzenie towarów do składu VAT.
+- 1. **W przypadku przyjęcia towaru do składu VAT prowadzący skład VAT jest obowiązany wystawić i przekazać odpowiednio dostawcy i nabywcy dokument potwierdzający wprowadzenie towaru do składu VAT.**
+- 2. **Dokument, o którym mowa w ust. 1, jest wystawiany w postaci papierowej lub elektronicznej.**
+- 3. **Dokument, o którym mowa w ust. 1, zawiera:**
+  - 1) **dane podmiotów wskazanych w ust. 1:**
+    - a) **nazwę lub imię i nazwisko,**
+    - b) **adres siedziby lub adres miejsca zamieszkania,**
+    - c) **numer identyfikacji podatkowej;**
+  - 2) **określenie towarów i ich ilości oraz oznaczeń identyfikujących te towary, jeżeli oznaczenia takie są dostępne;**
+  - 3) **datę wprowadzenia towaru do składu VAT.**
+- 4. **Prowadzący skład VAT przechowuje dokument, o którym mowa w ust. 1, przez okres 5 lat od zakończenia roku, w którym nastąpiło wprowadzenie towarów do składu VAT.**
 
 **Art. 138w.**
 
-- 1. Podmiot posiadający zezwolenie na stosowanie procedury składu VAT składa do naczelnika urzędu skarbowego, za pomocą środków komunikacji elektronicznej, zgłoszenie podsumowujące za okresy tygodniowe, zawierające informacje o towarach wprowadzonych do składu VAT, w terminie do 3. dnia tygodnia następującego po tygodniu, w którym wprowadzono towary do składu VAT.
-- 2. Zgłoszenie podsumowujące, o którym mowa w ust. 1, zawiera:
-  - 1) informacje o miejscu i celu składania zgłoszenia;
-  - 2) dane składającego:
-    - a) nazwę lub imię i nazwisko,
-    - b) adres siedziby lub adres miejsca zamieszkania,
-    - c) numer identyfikacji podatkowej;
-  - 3) okres, za który jest składane zgłoszenie;
-  - 4) adres lub adresy składu VAT;
-  - 5) nazwę towarów wraz z klasyfikacją według Nomenklatury scalonej (CN);
-  - 6) ilość towarów;
-  - 7) wartość towarów.
-- 3. Minister właściwy do spraw finansów publicznych udostępnia na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych wzór zgłoszenia podsumowującego, o którym mowa w ust. 1.
+- 1. **Podmiot posiadający zezwolenie na stosowanie procedury składu VAT składa do naczelnika urzędu skarbowego, za pomocą środków komunikacji elektronicznej, zgłoszenie podsumowujące za okresy tygodniowe, zawierające informacje o towarach wprowadzonych do składu VAT, w terminie do 3. dnia tygodnia następującego po tygodniu, w którym wprowadzono towary do składu VAT.**
+- 2. **Zgłoszenie podsumowujące, o którym mowa w ust. 1, zawiera:**
+  - 1) **informacje o miejscu i celu składania zgłoszenia;**
+  - 2) **dane składającego:**
+    - a) **nazwę lub imię i nazwisko,**
+    - b) **adres siedziby lub adres miejsca zamieszkania,**
+    - c) **numer identyfikacji podatkowej;**
+  - 3) **okres, za który jest składane zgłoszenie;**
+  - 4) **adres lub adresy składu VAT;**
+  - 5) **nazwę towarów wraz z klasyfikacją według Nomenklatury scalonej (CN);**
+  - 6) **ilość towarów;**
+  - 7) **wartość towarów.**
+- 3. **Minister właściwy do spraw finansów publicznych udostępnia na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych wzór zgłoszenia podsumowującego, o którym mowa w ust. 1.**
 
 **Art. 138x.**
 
-- 1. Podatnikiem z tytułu zakończenia procedury składu VAT jest podmiot stosujący tę procedurę w momencie jej zakończenia.
-- 2. W przypadku zakończenia procedury składu VAT obowiązek podatkowy powstaje z dniem zakończenia tej procedury.
-- 3. Zakończenie procedury składu VAT następuje z dniem:
-  - 1) wyprowadzenia towarów ze składu VAT;
-  - 2) dokonania dostawy towarów objętych procedurą składu VAT na rzecz podmiotu nieposiadającego ważnego zezwolenia na stosowanie procedury składu VAT;
-  - 3) wykonania czynności na towarze objętym procedurą składu VAT, w wyniku których następuje zmiana klasyfikacji towaru według Nomenklatury scalonej (CN) lub klasyfikacji wydanych na podstawie przepisów o statystyce publicznej;
-  - 4) zniszczenia, utraty lub kradzieży towarów objętych procedurą składu VAT, a gdy nie można ustalić tego dnia – z dniem stwierdzenia tych zdarzeń;
-  - 5) następującym po dniu, w którym upłynął okres 24 miesięcy od dnia objęcia towarów procedurą składu VAT;
-  - 6) cofnięcia zezwolenia na prowadzenie składu VAT;
-  - 7) cofnięcia zezwolenia na stosowanie procedury składu VAT;
-  - 8) upływu okresu, o którym mowa w art. 138t ust. 10, chyba że przed upływem tego okresu podmiot otrzyma kolejne zezwolenie na stosowanie procedury składu VAT.
+- 1. **Podatnikiem z tytułu zakończenia procedury składu VAT jest podmiot stosujący tę procedurę w momencie jej zakończenia.**
+- 2. **W przypadku zakończenia procedury składu VAT obowiązek podatkowy powstaje z dniem zakończenia tej procedury.**
+- 3. **Zakończenie procedury składu VAT następuje z dniem:**
+  - 1) **wyprowadzenia towarów ze składu VAT;**
+  - 2) **dokonania dostawy towarów objętych procedurą składu VAT na rzecz podmiotu nieposiadającego ważnego zezwolenia na stosowanie procedury składu VAT;**
+  - 3) **wykonania czynności na towarze objętym procedurą składu VAT, w wyniku których następuje zmiana klasyfikacji towaru według Nomenklatury scalonej (CN) lub klasyfikacji wydanych na podstawie przepisów o statystyce publicznej;**
+  - 4) **zniszczenia, utraty lub kradzieży towarów objętych procedurą składu VAT, a gdy nie można ustalić tego dnia – z dniem stwierdzenia tych zdarzeń;**
+  - 5) **następującym po dniu, w którym upłynął okres 24 miesięcy od dnia objęcia towarów procedurą składu VAT;**
+  - 6) **cofnięcia zezwolenia na prowadzenie składu VAT;**
+  - 7) **cofnięcia zezwolenia na stosowanie procedury składu VAT;**
+  - 8) **upływu okresu, o którym mowa w art. 138t ust. 10, chyba że przed upływem tego okresu podmiot otrzyma kolejne zezwolenie na stosowanie procedury składu VAT.**
 
 **Art. 138y.**
 
-- 1. W przypadku zakończenia procedury składu VAT podatnik, o którym mowa w art. 138x ust. 1, składa, za pomocą środków komunikacji elektronicznej, do naczelnika urzędu skarbowego deklarację o zakończeniu procedury składu VAT, za okresy miesięczne, w terminie do 5. dnia miesiąca następującego po miesiącu, w którym nastąpiło zakończenie procedury składu VAT.
-- 2. Deklaracja, o której mowa w ust. 1, zawiera:
-  - 1) informacje o miejscu i celu składania deklaracji;
-  - 2) dane podatnika:
-    - a) nazwę lub imię i nazwisko,
-    - b) adres siedziby lub adres miejsca zamieszkania,
-    - c) numer identyfikacji podatkowej;
-  - 3) okres, za który jest składana deklaracja;
-  - 4) dane niezbędne do obliczenia wysokości podatku:
-    - a) datę zakończenia procedury składu VAT,
-    - b) nazwę towarów wraz z klasyfikacją według Nomenklatury scalonej (CN),
-    - c) informację, czy towar jest przedmiotem eksportu towarów lub wewnątrzwspólnotowej dostawy towarów zgodnie z art. 138z ust. 3,
-    - d) podstawę opodatkowania, stawkę podatku oraz wysokość podatku należnego i zapłaconego.
-- 3. Minister właściwy do spraw finansów publicznych udostępnia na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych wzór deklaracji, o której mowa w ust. 1.
+- 1. **W przypadku zakończenia procedury składu VAT podatnik, o którym mowa w art. 138x ust. 1, składa, za pomocą środków komunikacji elektronicznej, do naczelnika urzędu skarbowego deklarację o zakończeniu procedury składu VAT, za okresy miesięczne, w terminie do 5. dnia miesiąca następującego po miesiącu, w którym nastąpiło zakończenie procedury składu VAT.**
+- 2. **Deklaracja, o której mowa w ust. 1, zawiera:**
+  - 1) **informacje o miejscu i celu składania deklaracji;**
+  - 2) **dane podatnika:**
+    - a) **nazwę lub imię i nazwisko,**
+    - b) **adres siedziby lub adres miejsca zamieszkania,**
+    - c) **numer identyfikacji podatkowej;**
+  - 3) **okres, za który jest składana deklaracja;**
+  - 4) **dane niezbędne do obliczenia wysokości podatku:**
+    - a) **datę zakończenia procedury składu VAT,**
+    - b) **nazwę towarów wraz z klasyfikacją według Nomenklatury scalonej (CN),**
+    - c) **informację, czy towar jest przedmiotem eksportu towarów lub wewnątrzwspólnotowej dostawy towarów zgodnie z art. 138z ust. 3,**
+    - d) **podstawę opodatkowania, stawkę podatku oraz wysokość podatku należnego i zapłaconego.**
+- 3. **Minister właściwy do spraw finansów publicznych udostępnia na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych wzór deklaracji, o której mowa w ust. 1.**
 
 **Art. 138z.**
 
-- 1. W przypadku zakończenia procedury składu VAT podatnik, o którym mowa w art. 138x ust. 1, jest obowiązany, bez wezwania naczelnika urzędu skarbowego, do obliczania i wpłacania podatku na rachunek urzędu skarbowego w terminie 5 dni od dnia zakończenia procedury składu VAT.
-- 2. Prowadzący skład VAT odpowiada solidarnie wraz z podatnikiem, o którym mowa w art. 138x ust. 1, za jego zaległości podatkowe wynikające z wyprowadzenia towarów ze składu VAT, jeżeli w momencie dokonania tego wyprowadzenia towarów prowadzący skład VAT wiedział lub miał uzasadnione podstawy do tego, aby przypuszczać, że cała kwota zaległości podatkowych lub jej część nie zostanie wpłacona na rachunek urzędu skarbowego.
-- 3. Przepisu ust. 1 nie stosuje się w odniesieniu do towarów wyprowadzonych ze składu VAT, jeżeli wyprowadzenie następuje w ramach:
-  - 1) eksportu towarów, a podatnik, przed upływem terminu do złożenia deklaracji podatkowej, o której mowa w art. 99 ust. 1–3, za okres rozliczeniowy, w którym została zakończona procedura składu VAT, lub za okres następny, posiada dokumenty, o których mowa w art. 41 ust. 6;
-  - 2) wewnątrzwspólnotowej dostawy towarów, a podatnik, przed upływem terminu do złożenia deklaracji podatkowej, o której mowa w art. 99 ust. 1– 3, za okres rozliczeniowy, w którym została zakończona procedura składu VAT, lub:
-    – posiada dowody, o których mowa w art. 42 ust. 1 pkt 2.
-    - a) za okres następny – w przypadku gdy podatnik rozlicza się za okresy kwartalne,
-    - b) najpóźniej za kolejny po następnym okresie rozliczeniowym okres rozliczeniowy – w przypadku gdy podatnik rozlicza się za okresy miesięczne
-- 4. Kwota podatku zapłacona z tytułu zakończenia procedury składu VAT zwiększa u podatnika kwotę podatku naliczonego, o której mowa w art. 86 ust. 2, w rozliczeniu za okres rozliczeniowy, w którym powstał obowiązek podatkowy z tytułu zakończenia procedury składu VAT.
+- 1. **W przypadku zakończenia procedury składu VAT podatnik, o którym mowa w art. 138x ust. 1, jest obowiązany, bez wezwania naczelnika urzędu skarbowego, do obliczania i wpłacania podatku na rachunek urzędu skarbowego w terminie 5 dni od dnia zakończenia procedury składu VAT.**
+- 2. **Prowadzący skład VAT odpowiada solidarnie wraz z podatnikiem, o którym mowa w art. 138x ust. 1, za jego zaległości podatkowe wynikające z wyprowadzenia towarów ze składu VAT, jeżeli w momencie dokonania tego wyprowadzenia towarów prowadzący skład VAT wiedział lub miał uzasadnione podstawy do tego, aby przypuszczać, że cała kwota zaległości podatkowych lub jej część nie zostanie wpłacona na rachunek urzędu skarbowego.**
+- 3. **Przepisu ust. 1 nie stosuje się w odniesieniu do towarów wyprowadzonych ze składu VAT, jeżeli wyprowadzenie następuje w ramach:**
+  - 1) **eksportu towarów, a podatnik, przed upływem terminu do złożenia deklaracji podatkowej, o której mowa w art. 99 ust. 1–3, za okres rozliczeniowy, w którym została zakończona procedura składu VAT, lub za okres następny, posiada dokumenty, o których mowa w art. 41 ust. 6;**
+  - 2) **wewnątrzwspólnotowej dostawy towarów, a podatnik, przed upływem terminu do złożenia deklaracji podatkowej, o której mowa w art. 99 ust. 1– 3, za okres rozliczeniowy, w którym została zakończona procedura składu VAT, lub:**
+    **– posiada dowody, o których mowa w art. 42 ust. 1 pkt 2.**
+    - a) **za okres następny – w przypadku gdy podatnik rozlicza się za okresy kwartalne,**
+    - b) **najpóźniej za kolejny po następnym okresie rozliczeniowym okres rozliczeniowy – w przypadku gdy podatnik rozlicza się za okresy miesięczne**
+- 4. **Kwota podatku zapłacona z tytułu zakończenia procedury składu VAT zwiększa u podatnika kwotę podatku naliczonego, o której mowa w art. 86 ust. 2, w rozliczeniu za okres rozliczeniowy, w którym powstał obowiązek podatkowy z tytułu zakończenia procedury składu VAT.**
 
-**Art. 138za.** Podstawę opodatkowania w przypadku, o którym mowa w art. 138z ust. 1, stanowi:
+**Art. 138za.** **Podstawę opodatkowania w przypadku, o którym mowa w art. 138z ust. 1, stanowi:**
 
-- 1) podstawa opodatkowania z tytułu dostawy lub wewnątrzwspólnotowego nabycia towarów, o których mowa w art. 138s ust. 1, powiększona o podstawę opodatkowania z tytułu usług, o których mowa w art. 138s ust. 2 pkt 2 – w przypadku gdy po objęciu towarów procedurą składu VAT nie były one przedmiotem dostawy, o której mowa w art. 138s ust. 2 pkt 1;
-- 2) podstawa opodatkowania z tytułu ostatniej dostawy towarów w składzie VAT, poprzedzającej moment zakończenia procedury składu VAT zgodnie z art. 138x ust. 3, powiększona o podstawę opodatkowania z tytułu usług, o których mowa w art. 138s ust. 2 pkt 2, wykonanych na rzecz podatnika, o którym mowa w art. 138x ust. 1 – w przypadku gdy po objęciu towarów procedurą składu VAT były one przedmiotem co najmniej jednej dostawy, o której mowa w art. 138s ust. 2 pkt 1;
-- 3) podstawa opodatkowania z tytułu usług, o których mowa w art. 138s ust. 2 pkt 2 – w przypadku gdy objęcie towarów procedurą składu VAT nie było dokonane w wyniku dostawy lub wewnątrzwspólnotowego nabycia towarów do składu VAT oraz gdy po objęciu towarów procedurą składu VAT nie były one przedmiotem dostawy, o której mowa w art. 138s ust. 2 pkt 1.>
+- 1) **podstawa opodatkowania z tytułu dostawy lub wewnątrzwspólnotowego nabycia towarów, o których mowa w art. 138s ust. 1, powiększona o podstawę opodatkowania z tytułu usług, o których mowa w art. 138s ust. 2 pkt 2 – w przypadku gdy po objęciu towarów procedurą składu VAT nie były one przedmiotem dostawy, o której mowa w art. 138s ust. 2 pkt 1;**
+- 2) **podstawa opodatkowania z tytułu ostatniej dostawy towarów w składzie VAT, poprzedzającej moment zakończenia procedury składu VAT zgodnie z art. 138x ust. 3, powiększona o podstawę opodatkowania z tytułu usług, o których mowa w art. 138s ust. 2 pkt 2, wykonanych na rzecz podatnika, o którym mowa w art. 138x ust. 1 – w przypadku gdy po objęciu towarów procedurą składu VAT były one przedmiotem co najmniej jednej dostawy, o której mowa w art. 138s ust. 2 pkt 1;**
+- 3) **podstawa opodatkowania z tytułu usług, o których mowa w art. 138s ust. 2 pkt 2 – w przypadku gdy objęcie towarów procedurą składu VAT nie było dokonane w wyniku dostawy lub wewnątrzwspólnotowego nabycia towarów do składu VAT oraz gdy po objęciu towarów procedurą składu VAT nie były one przedmiotem dostawy, o której mowa w art. 138s ust. 2 pkt 1.>**
 
 ## Dział XIII **Zmiany w przepisach obowiązujących, przepisy epizodyczne, przepisy przejściowe i końcowe**
 
@@ -5804,9 +5810,11 @@ oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności 
 - 3. Do faktur i paragonów fiskalnych, o których mowa w ust. 1, nie stosuje się przepisu art. 106h ust. 1.
 - 4. Faktury, o których mowa w ust. 1 pkt 1, w przypadku których wartość sprzedaży oraz podatek należny zostały ujęte w raporcie fiskalnym dobowym z kasy rejestrującej, ujmuje się w ewidencji, o której mowa w art. 109 ust. 3, w okresie rozliczeniowym, w którym zostały wystawione. Faktury te nie zwiększają wartości sprzedaży oraz podatku należnego za okres, w którym zostały ujęte w tej ewidencji.
 
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1509): dodany rozdz. 1e*
+
 ### Rozdział 1e **<Czasowe uznanie dostaw gazu, energii elektrycznej, energii cieplnej lub chłodniczej za wewnątrzwspólnotową sprzedaż towarów na odległość**
 
-**Art. 145o.** W okresie od dnia 1 stycznia 2027 r. do dnia 30 czerwca 2028 r., na potrzeby art. 130b ust. 1, dostawy gazu w systemie gazowym, energii elektrycznej, energii cieplnej lub chłodniczej przez sieci dystrybucji energii cieplnej lub chłodniczej, na warunkach przewidzianych w art. 22 ust. 1 pkt 6, dokonywane przez podatnika nieposiadającego siedziby działalności gospodarczej lub stałego miejsca prowadzenia działalności gospodarczej na terytorium państwa członkowskiego, w którym ma miejsce dostawa towarów, na rzecz podatnika lub osoby prawnej niebędącej podatnikiem, którzy nie mają obowiązku rozliczania wewnątrzwspólnotowego nabycia towarów, o którym mowa w art. 9, lub innego podmiotu niebędącego podatnikiem, uznaje się za wewnątrzwspólnotową sprzedaż towarów na odległość.>
+**Art. 145o.** **W okresie od dnia 1 stycznia 2027 r. do dnia 30 czerwca 2028 r., na potrzeby art. 130b ust. 1, dostawy gazu w systemie gazowym, energii elektrycznej, energii cieplnej lub chłodniczej przez sieci dystrybucji energii cieplnej lub chłodniczej, na warunkach przewidzianych w art. 22 ust. 1 pkt 6, dokonywane przez podatnika nieposiadającego siedziby działalności gospodarczej lub stałego miejsca prowadzenia działalności gospodarczej na terytorium państwa członkowskiego, w którym ma miejsce dostawa towarów, na rzecz podatnika lub osoby prawnej niebędącej podatnikiem, którzy nie mają obowiązku rozliczania wewnątrzwspólnotowego nabycia towarów, o którym mowa w art. 9, lub innego podmiotu niebędącego podatnikiem, uznaje się za wewnątrzwspólnotową sprzedaż towarów na odległość.>**
 
 ### Rozdział 2 **Przepisy przejściowe i końcowe**
 

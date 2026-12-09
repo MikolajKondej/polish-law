@@ -16,7 +16,7 @@
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf",
     "sha256": "faf2cac3561e8e2caba71bce0cac557fc674f56661087d2486a750a8bc2c0430",
     "strony": 243,
-    "jednostek": 2911
+    "jednostek": 2910
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [

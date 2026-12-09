@@ -317,13 +317,24 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1485."
 
 *Zmiana od 11.12.2026 r. (Dz. U. 2026 poz. 755): zmiana w ust. 2, dodany ust. 2a i nowe brzmienie wprowadzenia do wyliczenia w art. 11b*
 
-- 4. **Minister właściwy do spraw rolnictwa określi, w drodze rozporządzenia:**
+- 4. Minister właściwy do spraw rolnictwa określi, w drodze rozporządzenia:
   ~~[– mając na względzie liczbę zwierząt utrzymywanych w schronisku dla zwierząt, zapewnienie tym zwierzętom opieki i właściwych warunków bytowania, w tym potrzebę ograniczenia negatywnego wpływu lokalizacji schroniska dla zwierząt na stan fizyczny i psychiczny utrzymywanych zwierząt, w którym najlepiej znoszą warunki bytowania narzucone przez człowieka, zapewnienie kontroli stanu zdrowia tych zwierząt i profilaktyki chorób, możliwości identyfikacji tych zwierząt i ograniczenia ich rozmnażania się oraz umożliwienie organom Inspekcji Weterynaryjnej sprawowania nadzoru nad schroniskami dla zwierząt.]~~ **<– mając na względzie liczbę zwierząt utrzymywanych w schronisku dla zwierząt i w domu tymczasowym, zapewnienie tym zwierzętom opieki i właściwych warunków bytowania, w tym potrzebę ograniczenia negatywnego wpływu lokalizacji schroniska dla zwierząt na stan fizyczny i psychiczny utrzymywanych zwierząt, w którym najlepiej znoszą warunki bytowania narzucone przez człowieka, zapewnienie kontroli stanu zdrowia tych zwierząt i profilaktyki chorób, możliwości identyfikacji tych zwierząt i ograniczenia ich rozmnażania się, a także potrzebę uwzględnienia specyfiki zapewniania opieki zwierzętom w domach tymczasowych oraz umożliwienie organom Inspekcji Weterynaryjnej sprawowania nadzoru nad schroniskami dla zwierząt i kontroli warunków utrzymywania zwierząt w domach tymczasowych.>**
+*Zmiana od 11.12.2026 r. (Dz. U. 2026 poz. 755): zmiana w pkt 1 i 2 w ust. 4 w art. 11b*
+
   - 1) ~~[minimalne warunki utrzymywania psów i kotów w schronisku dla zwierząt, w tym minimalne warunki dotyczące lokalizacji schroniska dla zwierząt,]~~
   - 1) **<minimalne warunki utrzymywania psów i kotów w schronisku dla zwierząt i w domu tymczasowym, w tym minimalne warunki dotyczące lokalizacji schroniska dla zwierząt,>**
+
+*Zmiana od 11.12.2026 r. (Dz. U. 2026 poz. 755): zmiana w pkt 1 i 2 w ust. 4 w art. 11b*
+
   - 2) ~~[zakres opieki sprawowanej nad psami i kotami utrzymywanymi w schronisku dla zwierząt, wymagania dotyczące osoby sprawującej tę opiekę, sposób dokumentowania tej opieki oraz wymagania dotyczące osoby, która odpowiada za przestrzeganie przepisów dotyczących minimalnych warunków utrzymywania psów i kotów w schronisku dla zwierząt oraz przepisów o ochronie zwierząt,]~~
   - 2) **<zakres opieki sprawowanej nad psami i kotami utrzymywanymi w schronisku dla zwierząt i w domu tymczasowym, wymagania dotyczące osoby sprawującej tę opiekę, sposób dokumentowania tej opieki oraz wymagania dotyczące osoby, która odpowiada za przestrzeganie przepisów dotyczących minimalnych warunków utrzymywania psów i kotów w schronisku dla zwierząt oraz przepisów o ochronie zwierząt,>**
+
+*Zmiana od 11.06.2028 r. (Dz. U. 2026 poz. 755): przepis uchylający pkt 3 w ust. 4 w art. 11b*
+
   - 3) ~~[sposób i termin oznakowania psów i kotów utrzymywanych w schronisku dla zwierząt,]~~
+
+*Zmiana od 11.12.2026 r. (Dz. U. 2026 poz. 755): zmiana w pkt 4 w ust. 4 w art. 11b*
+
   - 4) ~~[szczegółowy zakres informacji niebędących danymi osobowymi, jakie są zawarte w dokumentacji dotyczącej zwierząt utrzymywanych w schronisku dla zwierząt, sposób prowadzenia lub udostępniania tej dokumentacji oraz okres jej przechowywania]~~
   - 4) **<szczegółowy zakres informacji niebędących danymi osobowymi, jakie są zawarte w dokumentacji dotyczącej zwierząt utrzymywanych w schronisku dla zwierząt i w domu tymczasowym, sposób prowadzenia lub udostępniania tej dokumentacji oraz okres jej przechowywania>**
 

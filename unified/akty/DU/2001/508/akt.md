@@ -933,18 +933,18 @@ Urzędu Patentowego”.
 
 **Art. 132¹.**
 
-- 1. Po rozpatrzeniu sprzeciwu, o którym mowa w art. 1526a ust. 1 lub art. 152¹⁷ ust. 1, uznanego za zasadny nie udziela się prawa ochronnego na znak towarowy:
+- 1. Po rozpatrzeniu sprzeciwu, o którym mowa w art. 152⁶ᵃ ust. 1 lub art. 152¹⁷ ust. 1, uznanego za zasadny nie udziela się prawa ochronnego na znak towarowy:
   - 1) którego używanie narusza prawa osobiste lub majątkowe osób trzecich;
   - 2) identyczny ze znakiem towarowym, na który udzielono prawa ochronnego z wcześniejszym pierwszeństwem na rzecz innej osoby dla identycznych towarów;
   - 3) identyczny lub podobny do znaku towarowego, na który udzielono prawa ochronnego z wcześniejszym pierwszeństwem na rzecz innej osoby dla towarów identycznych lub podobnych, jeżeli zachodzi ryzyko wprowadzenia odbiorców w błąd, które obejmuje, w szczególności ryzyko skojarzenia znaku zgłoszonego ze znakiem wcześniejszym;
   - 4) identyczny lub podobny do renomowanego znaku towarowego, na który udzielono prawa ochronnego z wcześniejszym pierwszeństwem na rzecz innej osoby dla jakichkolwiek towarów, jeżeli używanie zgłoszonego znaku bez uzasadnionej przyczyny mogłoby przynieść zgłaszającemu nienależną korzyść lub być szkodliwe dla odróżniającego charakteru bądź renomy znaku wcześniejszego;
   - 5) identyczny lub podobny do znaku towarowego, który przed datą według której oznacza się pierwszeństwo do uzyskania prawa ochronnego był w Rzeczypospolitej Polskiej powszechnie znany i używany jako znak towarowy przeznaczony do oznaczania towarów identycznych lub podobnych pochodzących od innej osoby, jeżeli zachodzi ryzyko wprowadzenia odbiorców w błąd, które obejmuje, w szczególności ryzyko skojarzenia znaku zgłoszonego ze znakiem powszechnie znanym;
   - 6) jeżeli na podstawie przepisów prawa krajowego lub prawa Unii Europejskiej przewidujących ochronę oznaczenia geograficznego lub nazwy pochodzenia osoba uprawniona do wykonywania praw wynikających z wcześniejszego ich zgłoszenia, o ile to oznaczenie lub nazwa zostanie zarejestrowane, może zakazać używania późniejszego znaku towarowego.
-- 2. Podstawą sprzeciwu, o którym mowa w art. 1526a ust. 1 lub art. 152¹⁷ ust. 1, mogą być również zgłoszenia znaków towarowych z wcześniejszym pierwszeństwem, o których mowa w ust. 1 pkt 2–4, o ile udzielone zostanie na nie prawo ochronne. Do czasu prawomocnego zakończenia wcześniejszych postępowań zgłoszeniowych, postępowanie w sprawie sprzeciwu zawiesza się.
+- 2. Podstawą sprzeciwu, o którym mowa w art. 152⁶ᵃ ust. 1 lub art. 152¹⁷ ust. 1, mogą być również zgłoszenia znaków towarowych z wcześniejszym pierwszeństwem, o których mowa w ust. 1 pkt 2–4, o ile udzielone zostanie na nie prawo ochronne. Do czasu prawomocnego zakończenia wcześniejszych postępowań zgłoszeniowych, postępowanie w sprawie sprzeciwu zawiesza się.
 - 3. Przepisy ust. 1 i 2 stosuje się odpowiednio, w przypadku, gdy wcześniejszy znak towarowy został zgłoszony lub zarejestrowany w trybie określonym w art. 4.
 - 4. Ochrona znaku towarowego zawierającego oznaczenia, o których mowa w art. 129¹ ust. 1 pkt 8–11, lub oznaczenia odnoszące się do pochodzenia towaru, nie wyłącza możliwości uzyskania prawa ochronnego przez inną osobę na znak towarowy zawierający takie same elementy dla towarów identycznych lub podobnych, jeżeli znaki te mogą być w obrocie łatwo odróżniane.
 
-**Art. 133.** Jeżeli uprawniony do wcześniejszego znaku towarowego lub uprawniony z wcześniejszego prawa osobistego lub majątkowego wyrazi pisemną zgodę na udzielenie prawa ochronnego na późniejszy znak towarowy sprzeciw, o którym mowa w art. 1526a ust. 1 lub art. 152¹⁷ ust. 1, podlega oddaleniu.
+**Art. 133.** Jeżeli uprawniony do wcześniejszego znaku towarowego lub uprawniony z wcześniejszego prawa osobistego lub majątkowego wyrazi pisemną zgodę na udzielenie prawa ochronnego na późniejszy znak towarowy sprzeciw, o którym mowa w art. 152⁶ᵃ ust. 1 lub art. 152¹⁷ ust. 1, podlega oddaleniu.
 
 **Art. 134.** (uchylony)
 
@@ -1075,37 +1075,76 @@ Urzędu Patentowego” o zgłoszeniu znaku towarowego, co do którego nie stwier
 
 **Art. 152¹.** Urząd Patentowy prowadzi postępowanie w sprawie ochrony na terytorium Rzeczypospolitej Polskiej międzynarodowych znaków towarowych, w zakresie przewidzianym Porozumieniem lub Protokołem.
 
-**Art. 1521a.**
+**Art. 152¹ᵃ.**
 
 - 1. Urząd Patentowy po otrzymaniu z Biura Międzynarodowego informacji o wyznaczeniu na terytorium Rzeczypospolitej Polskiej międzynarodowego znaku towarowego, niezwłocznie dokonuje ogłoszenia o tym wyznaczeniu w „Biuletynie Urzędu Patentowego”.
-- 2. Osoby trzecie mogą zgłaszać uwagi co do istnienia okoliczności, o których mowa w art. 129¹, art. 136¹ i art. 136³. Art. 152². 1. W przypadku stwierdzenia braku warunków wymaganych do uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego z przyczyn, o których mowa w art. 129¹, art. 136¹, art. 138 ust. 3 i 4 oraz art. 141, Urząd Patentowy przekazuje do Biura Międzynarodowego, w trybie, formie i języku przewidzianych w Porozumieniu lub Protokole, notę, w której zawiadamia o powodach uniemożliwiających uznanie na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego (wstępna odmowa uznania ochrony), a także wyznacza uprawnionemu z rejestracji międzynarodowego znaku towarowego termin do zajęcia stanowiska w sprawie. 2. Po upływie terminu wskazanego w ust. 1 Urząd Patentowy wydaje decyzję w sprawie uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego (decyzja w sprawie uznania ochrony), chyba że wniesiono sprzeciw, o którym mowa w art. 1526a ust. 1. Art. 152³. W przypadku gdy brak warunków wymaganych do uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego z przyczyn, o których mowa w art. 129¹, art. 136¹, art. 138 ust. 3 i 4 oraz art. 141, dotyczy tylko niektórych towarów, Urząd Patentowy wydaje decyzję o odmowie uznania ochrony dla tych towarów. Przepis art. 152² ust. 1 stosuje się odpowiednio. Art. 152⁴. (uchylony) Art. 152⁵. (uchylony) Art. 152⁶. (uchylony)
+- 2. Osoby trzecie mogą zgłaszać uwagi co do istnienia okoliczności, o których mowa w art. 129¹, art. 136¹ i art. 136³.
 
-**Art. 1526a.**
+**Art. 152².**
+
+- 1. W przypadku stwierdzenia braku warunków wymaganych do uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego z przyczyn, o których mowa w art. 129¹, art. 136¹, art. 138 ust. 3 i 4 oraz art. 141, Urząd Patentowy przekazuje do Biura Międzynarodowego, w trybie, formie i języku przewidzianych w Porozumieniu lub Protokole, notę, w której zawiadamia o powodach uniemożliwiających uznanie na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego (wstępna odmowa uznania ochrony), a także wyznacza uprawnionemu z rejestracji międzynarodowego znaku towarowego termin do zajęcia stanowiska w sprawie.
+- 2. Po upływie terminu wskazanego w ust. 1 Urząd Patentowy wydaje decyzję w sprawie uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego (decyzja w sprawie uznania ochrony), chyba że wniesiono sprzeciw, o którym mowa w art. 152⁶ᵃ ust. 1.
+
+**Art. 152³.** W przypadku gdy brak warunków wymaganych do uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego z przyczyn, o których mowa w art. 129¹, art. 136¹, art. 138 ust. 3 i 4 oraz art. 141, dotyczy tylko niektórych towarów, Urząd Patentowy wydaje decyzję o odmowie uznania ochrony dla tych towarów. Przepis art. 152² ust. 1 stosuje się odpowiednio.
+
+**Art. 152⁴.** (uchylony)
+
+**Art. 152⁵.** (uchylony)
+
+**Art. 152⁶.** (uchylony)
+
+**Art. 152⁶ᵃ.**
 
 - 1. W terminie 3 miesięcy od daty ogłoszenia o wyznaczeniu na terytorium Rzeczypospolitej Polskiej międzynarodowego znaku towarowego, uprawniony do wcześniejszego znaku towarowego lub uprawniony z wcześniejszego prawa osobistego lub majątkowego może wnieść sprzeciw wobec wyznaczenia na terytorium Rzeczypospolitej Polskiej międzynarodowego znaku towarowego z przyczyn, o których mowa w art. 132¹ ust. 1–3. Termin ten nie podlega przywróceniu.
 - 2. W przypadku wniesienia sprzeciwu wobec wyznaczenia na terytorium Rzeczypospolitej Polskiej międzynarodowego znaku towarowego, Urząd Patentowy przekazuje do Biura Międzynarodowego, w trybie, formie i języku przewidzianych w Porozumieniu lub Protokole, notę o powodach mogących uniemożliwić uznanie ochrony w całości lub części (wstępna odmowa uznania ochrony oparta na sprzeciwie).
 - 3. Do postępowania w sprawie sprzeciwu wobec wyznaczenia na terytorium Rzeczypospolitej Polskiej międzynarodowego znaku towarowego przepisy art. 152¹⁷ ust. 2–7 oraz art. 152¹⁸–152²³ stosuje się odpowiednio.
 
-**Art. 1526b.**
+**Art. 152⁶ᵇ.**
 
-- 1. Po bezskutecznym upływie terminu na wniesienie sprzeciwu, o którym mowa w art. 1526a ust. 1, Urząd Patentowy wydaje decyzję o uznaniu na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego (decyzja o uznaniu ochrony), chyba że stwierdził brak warunków wymaganych do uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego, z przyczyn, o których mowa w art. 129¹, art. 136¹, art. 138 ust. 3 i 4 oraz art. 141. Decyzję tę Urząd Patentowy przekazuje do Biura Międzynarodowego wraz z notą, w terminach wskazanych w Porozumieniu lub Protokole. Tryb przekazania, formę i język noty reguluje Porozumienie lub Protokół.
+- 1. Po bezskutecznym upływie terminu na wniesienie sprzeciwu, o którym mowa w art. 152⁶ᵃ ust. 1, Urząd Patentowy wydaje decyzję o uznaniu na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego (decyzja o uznaniu ochrony), chyba że stwierdził brak warunków wymaganych do uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego, z przyczyn, o których mowa w art. 129¹, art. 136¹, art. 138 ust. 3 i 4 oraz art. 141. Decyzję tę Urząd Patentowy przekazuje do Biura Międzynarodowego wraz z notą, w terminach wskazanych w Porozumieniu lub Protokole. Tryb przekazania, formę i język noty reguluje Porozumienie lub Protokół.
 - 2. Po prawomocnym zakończeniu wszystkich postępowań w sprawie sprzeciwu, Urząd Patentowy odmawia uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego w zakresie, w którym sprzeciwy uznane zostały za zasadne, a w pozostałym zakresie uznaje na terytorium Rzeczypospolitej Polskiej ochronę międzynarodowego znaku towarowego.
 
-**Art. 1526c.**
+**Art. 152⁶ᶜ.**
 
-- 1. Jeżeli Urząd Patentowy nie stwierdził przeszkód do udzielenia prawa ochronnego, o których mowa w art. 129¹ i art. 136¹, oraz spełnione zostały warunki, o których mowa w art. 138 ust. 3 i 4 oraz art. 141, a także nie wniesiono sprzeciwu, o którym mowa w art. 1526a ust. 1, wydaje, w terminach wskazanych w Porozumieniu lub Protokole, decyzję o uznaniu ochrony, którą przekazuje do Biura Międzynarodowego wraz z notą, której tryb przekazania, formę i język przewiduje Porozumienie lub Protokół.
-- 2. W przypadku, o którym mowa w ust. 1, decyzji o uznaniu ochrony nie doręcza się uprawnionemu. Art. 152⁷. Od decyzji w sprawie uznania ochrony służy stronie wniosek o ponowne rozpatrzenie sprawy w terminie 3 miesięcy od daty doręczenia decyzji uprawnionemu. Przepisy art. 244 ust. 1¹–1⁴ i 5, art. 244¹ oraz art. 245 stosuje się odpowiednio.
+- 1. Jeżeli Urząd Patentowy nie stwierdził przeszkód do udzielenia prawa ochronnego, o których mowa w art. 129¹ i art. 136¹, oraz spełnione zostały warunki, o których mowa w art. 138 ust. 3 i 4 oraz art. 141, a także nie wniesiono sprzeciwu, o którym mowa w art. 152⁶ᵃ ust. 1, wydaje, w terminach wskazanych w Porozumieniu lub Protokole, decyzję o uznaniu ochrony, którą przekazuje do Biura Międzynarodowego wraz z notą, której tryb przekazania, formę i język przewiduje Porozumienie lub Protokół.
+- 2. W przypadku, o którym mowa w ust. 1, decyzji o uznaniu ochrony nie doręcza się uprawnionemu.
 
-**Art. 1527a.** Po prawomocnym zakończeniu postępowania w sprawie uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego Urząd Patentowy przekazuje do Biura Międzynarodowego, w trybie, formie i języku przewidzianych w Porozumieniu lub Protokole, notę informującą o wydanej w tym postępowaniu decyzji, chyba że decyzja wraz z notą została przekazana na podstawie art. 1526b ust. 1. Art. 152⁸. (uchylony) Art. 152⁹. (uchylony) Art. 152¹⁰. (uchylony) Art. 152¹¹. (uchylony) Art. 152¹². 1. Na decyzję Urzędu Patentowego o definitywnej odmowie uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego w odniesieniu do wszystkich lub niektórych towarów, a także na decyzję o unieważnieniu uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego uprawnionemu z rejestracji tego znaku służy skarga do sądu administracyjnego. Przepisy art. 249 ust. 1 i art. 250 stosuje się odpowiednio.
+**Art. 152⁷.** Od decyzji w sprawie uznania ochrony służy stronie wniosek o ponowne rozpatrzenie sprawy w terminie 3 miesięcy od daty doręczenia decyzji uprawnionemu. Przepisy art. 244 ust. 1¹–1⁴ i 5, art. 244¹ oraz art. 245 stosuje się odpowiednio.
 
-- 2. (uchylony) Art. 152¹³. Do unieważnienia uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego przepisy art. 164–167 stosuje się odpowiednio. Art. 152¹⁴. 1. Urząd Patentowy przekazuje do Biura Międzynarodowego, w trybie, formie i języku przewidzianych w Porozumieniu lub Protokole, notę o prawomocnej decyzji o unieważnieniu uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego lub stwierdzeniu wygaśnięcia tej ochrony. 2. W uzasadnionych przypadkach, pod rygorem obciążenia kosztami tłumaczenia, Urząd Patentowy może wezwać uprawnionego z rejestracji międzynarodowego znaku towarowego, aby złożył tłumaczenie przysięgłe wykazu towarów międzynarodowego znaku towarowego objętego notą, o której mowa w ust. 1. Przepis ten stosuje się do odpisów wyroków przesyłanych Urzędowi Patentowemu na podstawie art. 479¹²⁸ § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2021 r. poz. 1805, z późn. zm.). Art. 152¹⁵. 1. Do stwierdzenia wygaśnięcia na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego przepisy art. 169– 172 stosuje się odpowiednio. 2. Okres, o którym mowa w art. 169 ust. 1 pkt 1, rozpoczyna swój bieg od dnia:
-  międzynarodowego znaku towarowego korzystającego z ochrony na terytorium Rzeczypospolitej Polskiej stosuje się odpowiednio przepisy art. 296–298, z tym że roszczeń tych można dochodzić od dnia ogłoszenia w „Wiadomościach Urzędu
-Patentowego” o uznaniu jego ochrony.
+**Art. 152⁷ᵃ.** Po prawomocnym zakończeniu postępowania w sprawie uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego Urząd Patentowy przekazuje do Biura Międzynarodowego, w trybie, formie i języku przewidzianych w Porozumieniu lub Protokole, notę informującą o wydanej w tym postępowaniu decyzji, chyba że decyzja wraz z notą została przekazana na podstawie art. 152⁶ᵇ ust. 1.
+
+**Art. 152⁸.** (uchylony)
+
+**Art. 152⁹.** (uchylony)
+
+**Art. 152¹⁰.** (uchylony)
+
+**Art. 152¹¹.** (uchylony)
+
+**Art. 152¹².**
+
+- 1. Na decyzję Urzędu Patentowego o definitywnej odmowie uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego w odniesieniu do wszystkich lub niektórych towarów, a także na decyzję o unieważnieniu uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego uprawnionemu z rejestracji tego znaku służy skarga do sądu administracyjnego. Przepisy art. 249 ust. 1 i art. 250 stosuje się odpowiednio.
+- 2. (uchylony)
+
+**Art. 152¹³.** Do unieważnienia uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego przepisy art. 164–167 stosuje się odpowiednio.
+
+**Art. 152¹⁴.**
+
+- 1. Urząd Patentowy przekazuje do Biura Międzynarodowego, w trybie, formie i języku przewidzianych w Porozumieniu lub Protokole, notę o prawomocnej decyzji o unieważnieniu uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego lub stwierdzeniu wygaśnięcia tej ochrony.
+- 2. W uzasadnionych przypadkach, pod rygorem obciążenia kosztami tłumaczenia, Urząd Patentowy może wezwać uprawnionego z rejestracji międzynarodowego znaku towarowego, aby złożył tłumaczenie przysięgłe wykazu towarów międzynarodowego znaku towarowego objętego notą, o której mowa w ust. 1. Przepis ten stosuje się do odpisów wyroków przesyłanych Urzędowi Patentowemu na podstawie art. 479¹²⁸ § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2021 r. poz. 1805, z późn. zm.).
+
+**Art. 152¹⁵.**
+
+- 1. Do stwierdzenia wygaśnięcia na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego przepisy art. 169– 172 stosuje się odpowiednio.
+- 2. Okres, o którym mowa w art. 169 ust. 1 pkt 1, rozpoczyna swój bieg od dnia:
   - 1) bezskutecznego upływu terminu wynikającego z Porozumienia lub Protokołu na wydanie wstępnej odmowy uznania ochrony, o której mowa w art. 152² ust. 1, lub
-  - 2) bezskutecznego upływu terminu na wniesienie sprzeciwu, o którym mowa w art. 1526a ust. 1, lub
-  - 3) cofnięcia sprzeciwu, o którym mowa w art. 1526a ust. 1, lub
-  - 4) uprawomocnienia się decyzji o uznaniu ochrony wydanej po rozpatrzeniu sprzeciwu, o którym mowa w art. 1526a ust. 1, lub
-  - 5) uprawomocnienia się decyzji o uznaniu ochrony wydanej po wstępnej odmowie uznania ochrony, o której mowa w art. 152² ust. 1. Art. 152¹⁶. Do roszczeń z tytułu naruszenia prawa z rejestracji
+  - 2) bezskutecznego upływu terminu na wniesienie sprzeciwu, o którym mowa w art. 152⁶ᵃ ust. 1, lub
+  - 3) cofnięcia sprzeciwu, o którym mowa w art. 152⁶ᵃ ust. 1, lub
+  - 4) uprawomocnienia się decyzji o uznaniu ochrony wydanej po rozpatrzeniu sprzeciwu, o którym mowa w art. 152⁶ᵃ ust. 1, lub
+  - 5) uprawomocnienia się decyzji o uznaniu ochrony wydanej po wstępnej odmowie uznania ochrony, o której mowa w art. 152² ust. 1.
+
+**Art. 152¹⁶.** Do roszczeń z tytułu naruszenia prawa z rejestracji międzynarodowego znaku towarowego korzystającego z ochrony na terytorium Rzeczypospolitej Polskiej stosuje się odpowiednio przepisy art. 296–298, z tym że roszczeń tych można dochodzić od dnia ogłoszenia w „Wiadomościach Urzędu
+Patentowego” o uznaniu jego ochrony.
 
 #### Rozdział 4² **Postępowanie w sprawie sprzeciwu**
 
@@ -1650,7 +1689,7 @@ Patentowego” o uznaniu jego ochrony.
 
 **Art. 233.** W „Wiadomościach Urzędu Patentowego” ogłasza się także informacje o podjętych decyzjach odmawiających udzielenia patentu, dodatkowego prawa ochronnego bądź prawa ochronnego, umarzających postępowanie albo stwierdzających wygaśnięcie decyzji o udzieleniu patentu, dodatkowego prawa ochronnego bądź prawa ochronnego, a także o złożonych wnioskach o udzielenie prawa ochronnego na wzór użytkowy (art. 38), w sprawach wynalazków i wzorów użytkowych oraz znaków towarowych, o których zgłoszeniu Urząd Patentowy uprzednio dokonał ogłoszenia w sposób przewidziany w ustawie, oraz o adresach, oprogramowaniu i formacie danych używanych w Urzędzie Patentowym dla zgłoszeń w postaci elektronicznej lub na informatycznym nośniku danych, a także o dokumentach, które mogą być przesłane w postaci elektronicznej lub na informatycznym nośniku danych.
 
-**Art. 233¹.** O zgłoszeniu wynalazku, wzoru użytkowego i znaku towarowego oraz o wyznaczeniu na terytorium Rzeczypospolitej Polskiej międzynarodowego znaku towarowego, w zakresie wskazanym w art. 146¹ ust. 1 i 3 oraz art. 1526b ust. 1 i 2, a także o wniesieniu sprzeciwu, o którym mowa w art. 1526a ust. 1 oraz art. 152¹⁷ ust. 1, ogłasza się w „Biuletynie Urzędu Patentowego”.
+**Art. 233¹.** O zgłoszeniu wynalazku, wzoru użytkowego i znaku towarowego oraz o wyznaczeniu na terytorium Rzeczypospolitej Polskiej międzynarodowego znaku towarowego, w zakresie wskazanym w art. 146¹ ust. 1 i 3 oraz art. 152⁶ᵇ ust. 1 i 2, a także o wniesieniu sprzeciwu, o którym mowa w art. 152⁶ᵃ ust. 1 oraz art. 152¹⁷ ust. 1, ogłasza się w „Biuletynie Urzędu Patentowego”.
 
 **Art. 234.** Inne niż wymienione w art. 232, art. 233 i art. 233¹ ogłoszenia określone w ustawie, akty o charakterze urzędowym oraz komunikaty zamieszcza się w „Wiadomościach Urzędu Patentowego”.
 
