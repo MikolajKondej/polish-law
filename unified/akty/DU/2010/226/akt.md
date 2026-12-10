@@ -3,7 +3,7 @@ id: "DU/2010/226"
 adres: "Dz.U. 2010 nr 40 poz. 226"
 tytul: "Ustawa z dnia 12 lutego 2010 r. o rekapitalizacji niektórych instytucji oraz o rządowych instrumentach stabilizacji finansowej"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 505, z 2026 r. poz. 176."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 505, z 2026 r. poz. 176, 1604."
 ---
 
 # Ustawa z dnia 12 lutego 2010 r. o rekapitalizacji niektórych instytucji oraz o rządowych instrumentach stabilizacji finansowej
@@ -166,7 +166,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 505, z 2026 r. poz
 
 - 1. Skuteczność gwarancji ostrożnościowej jest uzależniona od wniesienia przez instytucję opłaty prowizyjnej od tej gwarancji.
 - 2. Opłata prowizyjna jest naliczana od objętej gwarancją ostrożnościową kwoty zobowiązania.
-- 3. Opłata prowizyjna od gwarancji ostrożnościowej jest wpłacana na rachunek rezerw poręczeniowych i gwarancyjnych Skarbu Państwa prowadzony przez Bank Gospodarstwa Krajowego.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): zmiana w ust. 3 w art. 11*
+
+- 3. Opłata prowizyjna od gwarancji ostrożnościowej jest wpłacana na ~~[rachunek rezerw poręczeniowych i gwarancyjnych Skarbu Państwa prowadzony przez Bank Gospodarstwa Krajowego]~~ **<rachunek dochodów budżetu państwa właściwy dla obsługi długu Skarbu Państwa>**.
 
 **Art. 12.** Minister właściwy do spraw instytucji finansowych określi, w drodze rozporządzenia, sposób wyznaczenia współczynnika korygującego oraz naliczania i pobierania opłaty prowizyjnej od gwarancji ostrożnościowej oraz wysokość tej opłaty, uwzględniając:
 

@@ -1,0 +1,110 @@
+{
+  "schemat": 1,
+  "id": "DU/2003/594",
+  "tytul": "Ustawa z dnia 14 marca 2003 r. o Banku Gospodarstwa Krajowego",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T21:29:56+00:00",
+    "do": "2026-12-05T21:29:59+00:00",
+    "sha256": "07f65e817eea217a3898fbc31b8d1627a0ead4fc929839f168792c2b7e4e0743"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-10T18:36:12+00:00",
+    "do": "2026-12-10T18:36:16+00:00",
+    "sha256": "1aa8f7cfc329d76cd414e80785d2176b74825315f6cf6a123f44f085643c9b9d"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 4,
+    "usunieto": 2,
+    "zmieniono": 1
+  },
+  "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2003/594#art_5/ust_1/pkt_5",
+      "cytat": "art. 5 ust. 1 pkt 5",
+      "przed": "prowadzenie – bezpośrednio lub pośrednio – działalności gwarancyjnej lub poręczeniowej w ramach realizacji rządowych programów poręczeniowo-gwarancyjnych lub w imieniu i na rachunek Skarbu Państwa na podstawie ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, w szczególności dla sektora mikroprzedsiębiorców, małych i średnich przedsiębiorców;",
+      "po": "prowadzenie – bezpośrednio lub pośrednio – działalności gwarancyjnej lub poręczeniowej w ramach realizacji rządowych programów poręczeniowo-gwarancyjnych [lub w imieniu i na rachunek Skarbu Państwa] na podstawie ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, w szczególności dla sektora mikroprzedsiębiorców, małych i średnich przedsiębiorców;",
+      "slowa": [
+        [
+          "=",
+          "prowadzenie – bezpośrednio lub pośrednio – działalności gwarancyjnej lub poręczeniowej w ramach realizacji rządowych programów poręczeniowo-gwarancyjnych "
+        ],
+        [
+          "-",
+          "lub"
+        ],
+        [
+          "+",
+          "lub"
+        ],
+        [
+          "=",
+          " w imieniu i na rachunek Skarbu "
+        ],
+        [
+          "-",
+          "Państwa"
+        ],
+        [
+          "+",
+          "Państwa"
+        ],
+        [
+          "=",
+          " na podstawie ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, w szczególności dla sektora mikroprzedsiębiorców, małych i średnich przedsiębiorców;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2003/594#art_5/ust_2a@traci_moc",
+      "cytat": "art. 5 ust. 2a",
+      "przed": null,
+      "po": "[BGK może również pełnić rolę podmiotu wdrażającego instrument finansowy lub fundusz funduszy, o których mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiającym wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiającym przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylającym rozporządzenie Rady (WE) nr 1083/2006 (Dz. Urz. UE L 347 z 20.12.2013, str. 320).]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2003/594#art_5/ust_2a",
+      "cytat": "art. 5 ust. 2a",
+      "przed": "BGK może również pełnić rolę podmiotu wdrażającego instrument finansowy lub fundusz funduszy, o których mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiającym wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiającym przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylającym rozporządzenie Rady (WE) nr 1083/2006 (Dz. Urz. UE L 347 z 20.12.2013, str. 320).",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2003/594#art_5/ust_2a~nowe@wejdzie_w_zycie",
+      "cytat": "art. 5 ust. 2a",
+      "przed": null,
+      "po": "<BGK może również wdrażać instrumenty finansowe realizowane ze środków pochodzących z budżetu Unii Europejskiej lub środków wsparcia zwrotnego podlegających ponownemu wykorzystaniu pochodzących pierwotnie z budżetu Unii Europejskiej, które mogą mu być powierzane przez organy administracji rządowej, organy jednostek samorządu terytorialnego lub Komisję Europejską.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2003/594#art_5/ust_2b",
+      "cytat": "art. 5 ust. 2b",
+      "przed": "Zasady oraz warunki pełnienia roli, o której mowa w ust. 2a, określają odrębne przepisy oraz umowy zawarte z właściwymi organami administracji rządowej lub samorządu terytorialnego.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2003/594#art_5/ust_2b@traci_moc",
+      "cytat": "art. 5 ust. 2b",
+      "przed": null,
+      "po": "[Zasady oraz warunki pełnienia roli, o której mowa w ust. 2a, określają odrębne przepisy oraz umowy zawarte z właściwymi organami administracji rządowej lub samorządu terytorialnego.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2003/594#art_5/ust_2b~nowe@wejdzie_w_zycie",
+      "cytat": "art. 5 ust. 2b",
+      "przed": null,
+      "po": "<Zasady oraz warunki wdrażania instrumentów finansowych, o których mowa w ust. 2a, określają odrębne przepisy oraz umowy zawarte z właściwymi podmiotami.>",
+      "slowa": null
+    }
+  ]
+}

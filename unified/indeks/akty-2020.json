@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-09T12:39:34+00:00",
+  "wygenerowano": "2026-12-10T18:40:46+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -113,14 +113,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2020,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 3, 507.",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 3, 507, 1600.",
       "jednostek": 782,
-      "sha256": "e34122450cfb6691c765244bc58e324205f03668f6d57d39dfa89f13ca80a92b",
+      "sha256": "26305634cd4a884432f8c3f4c4d28b4c1ceba835087d2477a27603f4d22858b0",
       "katalog": "akty/DU/2020/2320",
       "md": "akty/DU/2020/2320/akt.md",
       "json": "akty/DU/2020/2320/akt.json",
       "jednostki": "akty/DU/2020/2320/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2020/321",
@@ -147,14 +147,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2020,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 764, 1806, z 2026 r. poz. 39, 635, 989, 1123.",
-      "jednostek": 2960,
-      "sha256": "bd51eaabfb468e3c8a6b3d78183b04f961ec8ab7d9ce7c2fcb1d2c2bba02552b",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 764, 1806, z 2026 r. poz. 39, 635, 989, 1123, 1604.",
+      "jednostek": 3019,
+      "sha256": "389dd0e8d6fed0f3e971322392957738682e068f3f14de760e8e020e4c62b5f6",
       "katalog": "akty/DU/2020/374",
       "md": "akty/DU/2020/374/akt.md",
       "json": "akty/DU/2020/374/akt.json",
       "jednostki": "akty/DU/2020/374/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2020/424",

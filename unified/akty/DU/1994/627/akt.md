@@ -3,7 +3,7 @@ id: "DU/1994/627"
 adres: "Dz.U. 1994 nr 127 poz. 627"
 tytul: "Ustawa z dnia 27 października 1994 r. o autostradach płatnych oraz o Krajowym Funduszu Drogowym"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 218, 635."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 218, 635, 1604."
 ---
 
 # Ustawa z dnia 27 października 1994 r. o autostradach płatnych oraz o Krajowym Funduszu Drogowym
@@ -412,9 +412,19 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 218, 635."
 - 1. Bank Gospodarstwa Krajowego może zaciągać kredyty, pożyczki lub emitować obligacje w kraju i za granicą na rzecz Funduszu i z przeznaczeniem na:
   - 1) finansowanie inwestycji realizowanych w ramach programów wieloletnich ustanawianych przez Radę Ministrów zgodnie z przepisami ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, 1844 i 1846) oraz inwestycji realizowanych z udziałem środków, o których mowa w art. 5 ust. 1 pkt 2 i 3 tej ustawy, a także zadań wynikających z planu finansowego Funduszu;
   - 2) spłatę zobowiązań z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji.
-- 2. Za zobowiązania Banku Gospodarstwa Krajowego, o których mowa w ust. 1, z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z tym że wymogu, o którym mowa w art. 7 ust. 2 pkt 2 tej ustawy, w zakresie, w jakim wymaga się, aby środki przeznaczone na spłatę kredytu pochodziły ze źródeł innych niż budżet państwa, nie stosuje się.
-- 3. Gwarancje i poręczenia, o których mowa w ust. 2, są zwolnione z opłat prowizyjnych.
-- 4. Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umowy poręczenia lub gwarancji na zasadach określonych przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z wyłączeniem art. 43 tej ustawy.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): zmiana w ust. 2 w art. 39d*
+
+- 2. Za zobowiązania Banku Gospodarstwa Krajowego, o których mowa w ust. 1, z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z tym że wymogu, o którym mowa w ~~[art. 7 ust. 2 pkt 2]~~ **<art. 7 ust. 2 pkt 1>** tej ustawy, w zakresie, w jakim wymaga się, aby środki przeznaczone na spłatę kredytu pochodziły ze źródeł innych niż budżet państwa, nie stosuje się.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie ust. 3 oraz przepis uchylający ust. 4 w art. 39d*
+
+- 3. ~~[Gwarancje i poręczenia, o których mowa w ust. 2, są zwolnione z opłat prowizyjnych.]~~
+- 3. **<Gwarancje i poręczenia, o których mowa w ust. 2, są zwolnione z opłat prowizyjnych oraz obowiązku ustanawiania zabezpieczeń.>**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie ust. 3 oraz przepis uchylający ust. 4 w art. 39d*
+
+- 4. ~~[Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umowy poręczenia lub gwarancji na zasadach określonych przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z wyłączeniem art. 43 tej ustawy.]~~
 - 5. Jeżeli odzyskanie wierzytelności Skarbu Państwa, powstałych z tytułu udzielonego poręczenia lub gwarancji, nie jest możliwe, Rada Ministrów, na wniosek ministra właściwego do spraw finansów publicznych, może umorzyć wierzytelność w całości lub części.
 
 **Art. 39e.** Wolne środki Funduszu w walutach obcych mogą być lokowane w bankach.
@@ -468,9 +478,15 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 218, 635."
 **Art. 39j.**
 
 - 1. Wypłaty ze środków Funduszu wynikające z umowy o budowę i eksploatację albo wyłącznie eksploatację autostrady mogą być gwarantowane i poręczane przez Skarb Państwa.
-- 2. Do gwarancji i poręczeń, o których mowa w ust. 1, nie stosuje się przepisów ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z wyjątkiem art. 2a ust. 1, art. 2b, art. 31, art. 44, art. 44a, art. 44b, art. 46 i art. 47.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): zmiana w ust. 2 w art. 39j*
+
+- 2. Do gwarancji i poręczeń, o których mowa w ust. 1, nie stosuje się przepisów ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z wyjątkiem ~~[art. 2a ust. 1, art. 2b, art. 31, art. 44, art. 44a, art. 44b, art. 46 i art. 47]~~ **<art. 2a ust. 1, art. 2b, art. 31, art. 43 ust. 1, 6 i 7, art. 43b, art. 44–44b, art. 46 i art. 47>**.
 - 3. Gwarancje i poręczenia, o których mowa w ust. 1, są udzielane przez Radę Ministrów na wniosek ministra właściwego do spraw finansów publicznych uzgodniony z ministrem właściwym do spraw transportu.
-- 4. Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umów poręczenia lub gwarancji, o których mowa w ust. 1, oraz dochodzi spłaty tych kwot ze środków Funduszu, z zastrzeżeniem ust. 5.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): przepis uchylający ust. 4 w art. 39j*
+
+- 4. ~~[Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umów poręczenia lub gwarancji, o których mowa w ust. 1, oraz dochodzi spłaty tych kwot ze środków Funduszu, z zastrzeżeniem ust. 5.]~~
 - 5. Jeżeli odzyskanie wierzytelności Skarbu Państwa, powstałych z tytułu udzielonego poręczenia lub gwarancji, nie jest możliwe, Rada Ministrów, na wniosek ministra właściwego do spraw finansów publicznych, może umorzyć wierzytelność w całości lub części.
 
 **Art. 39k.**

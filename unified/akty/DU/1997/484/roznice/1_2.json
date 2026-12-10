@@ -1,0 +1,3435 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/484",
+  "tytul": "Ustawa z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne.",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T20:34:43+00:00",
+    "do": "2026-12-09T11:48:50+00:00",
+    "sha256": "9f9435d5eb261ec6400802283f849d2c7089f099c611665d7459ae6673487461"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-10T18:32:48+00:00",
+    "do": "2026-12-10T18:32:52+00:00",
+    "sha256": "e6ddede771508e018005a131da2f7caf1de8087496ac2c13d52f17ee91af178c"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 231,
+    "usunieto": 122,
+    "zmieniono": 18
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_1@traci_moc",
+      "cytat": "art. 1",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_1",
+      "cytat": "art. 1",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_1/ust_1@traci_moc",
+      "cytat": "art. 1 ust. 1",
+      "przed": null,
+      "po": "[Ustawa reguluje zasady, ogólne warunki i tryb:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_1/ust_1",
+      "cytat": "art. 1 ust. 1",
+      "przed": "Ustawa reguluje zasady, ogólne warunki i tryb:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_1/ust_1/pkt_1@traci_moc",
+      "cytat": "art. 1 ust. 1 pkt 1",
+      "przed": null,
+      "po": "udzielania poręczeń i gwarancji przez Skarb Państwa, tworzenia zasobu majątkowego Skarbu Państwa oraz wykonywania zobowiązań z tych tytułów;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_1/ust_1/pkt_1",
+      "cytat": "art. 1 ust. 1 pkt 1",
+      "przed": "udzielania poręczeń i gwarancji przez Skarb Państwa, tworzenia zasobu majątkowego Skarbu Państwa oraz wykonywania zobowiązań z tych tytułów;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_1/ust_1/pkt_2@traci_moc",
+      "cytat": "art. 1 ust. 1 pkt 2",
+      "przed": null,
+      "po": "udzielania poręczeń i gwarancji przez niektóre osoby prawne;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_1/ust_1/pkt_2",
+      "cytat": "art. 1 ust. 1 pkt 2",
+      "przed": "udzielania poręczeń i gwarancji przez niektóre osoby prawne;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_1/ust_1/pkt_3@traci_moc",
+      "cytat": "art. 1 ust. 1 pkt 3",
+      "przed": null,
+      "po": "udzielania przez Bank Gospodarstwa Krajowego poręczeń i gwarancji w ramach rządowych programów poręczeniowo-gwarancyjnych.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_1/ust_1/pkt_3",
+      "cytat": "art. 1 ust. 1 pkt 3",
+      "przed": "udzielania przez Bank Gospodarstwa Krajowego poręczeń i gwarancji w ramach rządowych programów poręczeniowo-gwarancyjnych.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_1/ust_2@traci_moc",
+      "cytat": "art. 1 ust. 2",
+      "przed": null,
+      "po": "Poręczenia i gwarancje, o których mowa w ust. 1 pkt 1 i 3, stanowią jedyne dopuszczalne formy, w jakich organy państwa oraz Bank Gospodarstwa Krajowego, w zakresie określonym ustawą, mogą ustanawiać, w drodze umowy, odpowiedzialność majątkową Skarbu Państwa za zobowiązania innych podmiotów.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_1/ust_2",
+      "cytat": "art. 1 ust. 2",
+      "przed": "Poręczenia i gwarancje, o których mowa w ust. 1 pkt 1 i 3, stanowią jedyne dopuszczalne formy, w jakich organy państwa oraz Bank Gospodarstwa Krajowego, w zakresie określonym ustawą, mogą ustanawiać, w drodze umowy, odpowiedzialność majątkową Skarbu Państwa za zobowiązania innych podmiotów.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_1/ust_3@traci_moc",
+      "cytat": "art. 1 ust. 3",
+      "przed": null,
+      "po": "(uchylony)]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_1/ust_3",
+      "cytat": "art. 1 ust. 3",
+      "przed": "(uchylony)",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_1~nowe@wejdzie_w_zycie",
+      "cytat": "art. 1",
+      "przed": null,
+      "po": "<Ustawa reguluje:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_1~nowe/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 1 pkt 1",
+      "przed": null,
+      "po": "udzielanie poręczeń i gwarancji przez:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_1~nowe/pkt_1/lit_a@wejdzie_w_zycie",
+      "cytat": "art. 1 pkt 1 lit. a",
+      "przed": null,
+      "po": "Skarb Państwa,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2/ust_1/pkt_1",
+      "cytat": "art. 2 ust. 1 pkt 1",
+      "przed": "poręczeniach udzielanych przez Skarb Państwa – należy przez to rozumieć udzielane przez Radę Ministrów, ministra właściwego do spraw finansów publicznych lub Bank Gospodarstwa Krajowego, w imieniu i na rachunek Skarbu Państwa, poręczenia:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_1~nowe/pkt_1/lit_b@wejdzie_w_zycie",
+      "cytat": "art. 1 pkt 1 lit. b",
+      "przed": null,
+      "po": "Bank Gospodarstwa Krajowego w ramach rządowych programów poręczeniowo-gwarancyjnych,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2/ust_1/pkt_1/lit_a",
+      "cytat": "art. 2 ust. 1 pkt 1 lit. a",
+      "przed": "spłaty kredytów,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_1~nowe/pkt_1/lit_c@wejdzie_w_zycie",
+      "cytat": "art. 1 pkt 1 lit. c",
+      "przed": null,
+      "po": "niektóre osoby prawne;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2/ust_1/pkt_1/lit_b",
+      "cytat": "art. 2 ust. 1 pkt 1 lit. b",
+      "przed": "wykonania zobowiązań wynikających z obligacji,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_1~nowe/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 1 pkt 2",
+      "przed": null,
+      "po": "wykonywanie zobowiązań z tytułu poręczeń i gwarancji udzielonych przez podmioty wymienione w pkt 1 lit. a i b;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2/ust_1/pkt_1/lit_c",
+      "cytat": "art. 2 ust. 1 pkt 1 lit. c",
+      "przed": "wypłaty odszkodowania za zniszczone, uszkodzone lub skradzione eksponaty wystawowe,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_1~nowe/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 1 pkt 3",
+      "przed": null,
+      "po": "funkcjonowanie Krajowego Funduszu Gwarancyjnego.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2/ust_1/pkt_1/lit_d",
+      "cytat": "art. 2 ust. 1 pkt 1 lit. d",
+      "przed": "wykonania zobowiązań wynikających z transakcji zabezpieczających przed ryzykiem zmiany stopy procentowej lub ryzykiem walutowym, związanych z poręczonym lub gwarantowanym przez Skarb Państwa kredytem lub emisją obligacji;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2/ust_1/pkt_2",
+      "cytat": "art. 2 ust. 1 pkt 2",
+      "przed": "gwarancjach udzielanych przez Skarb Państwa – należy przez to rozumieć udzielane przez Radę Ministrów, ministra właściwego do spraw finansów publicznych lub Bank Gospodarstwa Krajowego, w imieniu i na rachunek Skarbu Państwa, gwarancje:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2/ust_1/pkt_2/lit_a",
+      "cytat": "art. 2 ust. 1 pkt 2 lit. a",
+      "przed": "spłaty kredytów,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_1@traci_moc",
+      "cytat": "art. 2 ust. 1 pkt 1",
+      "przed": null,
+      "po": "[poręczeniach udzielanych przez Skarb Państwa – należy przez to rozumieć udzielane przez Radę Ministrów, ministra właściwego do spraw finansów publicznych lub Bank Gospodarstwa Krajowego, w imieniu i na rachunek Skarbu Państwa, poręczenia:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2/ust_1/pkt_2/lit_b",
+      "cytat": "art. 2 ust. 1 pkt 2 lit. b",
+      "przed": "wykonania zobowiązań wynikających z obligacji,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_1/lit_a@traci_moc",
+      "cytat": "art. 2 ust. 1 pkt 1 lit. a",
+      "przed": null,
+      "po": "spłaty kredytów,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2/ust_1/pkt_2/lit_c",
+      "cytat": "art. 2 ust. 1 pkt 2 lit. c",
+      "przed": "wykonania zobowiązań wynikających z transakcji zabezpieczających przed ryzykiem zmiany stopy procentowej lub ryzykiem walutowym, związanych z poręczonym lub gwarantowanym przez Skarb Państwa kredytem lub emisją obligacji;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_1/lit_b@traci_moc",
+      "cytat": "art. 2 ust. 1 pkt 1 lit. b",
+      "przed": null,
+      "po": "wykonania zobowiązań wynikających z obligacji,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_1/lit_c@traci_moc",
+      "cytat": "art. 2 ust. 1 pkt 1 lit. c",
+      "przed": null,
+      "po": "wypłaty odszkodowania za zniszczone, uszkodzone lub skradzione eksponaty wystawowe,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_1/lit_d@traci_moc",
+      "cytat": "art. 2 ust. 1 pkt 1 lit. d",
+      "przed": null,
+      "po": "wykonania zobowiązań wynikających z transakcji zabezpieczających przed ryzykiem zmiany stopy procentowej lub ryzykiem walutowym, związanych z poręczonym lub gwarantowanym przez Skarb Państwa kredytem lub emisją obligacji;]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_1~nowe@wejdzie_w_zycie",
+      "cytat": "art. 2 ust. 1 pkt 1",
+      "przed": null,
+      "po": "<poręczeniach udzielanych przez Skarb Państwa – należy przez to rozumieć udzielane przez Radę Ministrów albo ministra właściwego do spraw finansów publicznych, w imieniu i na rachunek Skarbu Państwa, poręczenia:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_1~nowe/lit_a@wejdzie_w_zycie",
+      "cytat": "art. 2 ust. 1 pkt 1 lit. a",
+      "przed": null,
+      "po": "spłaty kredytów,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_1~nowe/lit_b@wejdzie_w_zycie",
+      "cytat": "art. 2 ust. 1 pkt 1 lit. b",
+      "przed": null,
+      "po": "wykonania zobowiązań wynikających z obligacji;>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_2@traci_moc",
+      "cytat": "art. 2 ust. 1 pkt 2",
+      "przed": null,
+      "po": "[gwarancjach udzielanych przez Skarb Państwa – należy przez to rozumieć udzielane przez Radę Ministrów, ministra właściwego do spraw finansów publicznych lub Bank Gospodarstwa Krajowego, w imieniu i na rachunek Skarbu Państwa, gwarancje:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_2/lit_a@traci_moc",
+      "cytat": "art. 2 ust. 1 pkt 2 lit. a",
+      "przed": null,
+      "po": "spłaty kredytów,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_2/lit_b@traci_moc",
+      "cytat": "art. 2 ust. 1 pkt 2 lit. b",
+      "przed": null,
+      "po": "wykonania zobowiązań wynikających z obligacji,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_2/lit_c@traci_moc",
+      "cytat": "art. 2 ust. 1 pkt 2 lit. c",
+      "przed": null,
+      "po": "wykonania zobowiązań wynikających z transakcji zabezpieczających przed ryzykiem zmiany stopy procentowej lub ryzykiem walutowym, związanych z poręczonym lub gwarantowanym przez Skarb Państwa kredytem lub emisją obligacji;]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_2~nowe@wejdzie_w_zycie",
+      "cytat": "art. 2 ust. 1 pkt 2",
+      "przed": null,
+      "po": "<gwarancjach udzielanych przez Skarb Państwa – należy przez to rozumieć udzielane przez Radę Ministrów albo ministra właściwego do spraw finansów publicznych, w imieniu i na rachunek Skarbu Państwa, gwarancje:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_2~nowe/lit_a@wejdzie_w_zycie",
+      "cytat": "art. 2 ust. 1 pkt 2 lit. a",
+      "przed": null,
+      "po": "spłaty kredytów,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_2~nowe/lit_b@wejdzie_w_zycie",
+      "cytat": "art. 2 ust. 1 pkt 2 lit. b",
+      "przed": null,
+      "po": "wykonania zobowiązań wynikających z obligacji,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_2~nowe/lit_c@wejdzie_w_zycie",
+      "cytat": "art. 2 ust. 1 pkt 2 lit. c",
+      "przed": null,
+      "po": "wypłaty odszkodowania za zniszczone, uszkodzone lub skradzione eksponaty wystawowe;>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2/ust_1/pkt_9a/lit_b",
+      "cytat": "art. 2 ust. 1 pkt 9a lit. b",
+      "przed": "załączniku I do rozporządzenia Komisji (UE) nr 702/2014 z dnia 25 czerwca 2014 r. uznającego niektóre kategorie pomocy w sektorach rolnym i leśnym oraz na obszarach wiejskich za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej (Dz. Urz. UE L 193 z 01.07.2014, str. 1, z późn. zm.) lub",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2/ust_1/pkt_9a/lit_c",
+      "cytat": "art. 2 ust. 1 pkt 9a lit. c",
+      "przed": "załączniku I do rozporządzenia Komisji (UE) nr 1388/2014 z dnia 16 grudnia 2014 r. uznającego niektóre kategorie pomocy udzielanej przedsiębiorstwom prowadzącym działalność w zakresie produkcji, przetwórstwa i wprowadzania do obrotu produktów rybołówstwa i akwakultury za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej (Dz. Urz. UE L 369 z 24.12.2014, str. 37);",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/484#art_2/ust_1/pkt_4",
+      "cytat": "art. 2 ust. 1 pkt 4",
+      "przed": "poręczeniach lub gwarancjach udzielanych przez Bank Gospodarstwa Krajowego – należy przez to rozumieć poręczenia lub gwarancje udzielane przez Bank Gospodarstwa Krajowego w ramach rządowych programów poręczeniowo-gwarancyjnych:",
+      "po": "[poręczeniach lub gwarancjach udzielanych przez Bank Gospodarstwa Krajowego – należy przez to rozumieć poręczenia lub gwarancje udzielane przez Bank Gospodarstwa Krajowego w ramach rządowych programów poręczeniowo-gwarancyjnych:] <poręczeniach lub gwarancjach Banku Gospodarstwa Krajowego – należy przez to rozumieć poręczenia lub gwarancje udzielane przez Bank Gospodarstwa Krajowego, we własnym imieniu i na własny rachunek, w ramach rządowych programów poręczeniowo-gwarancyjnych:>",
+      "slowa": [
+        [
+          "-",
+          "poręczeniach"
+        ],
+        [
+          "+",
+          "poręczeniach"
+        ],
+        [
+          "=",
+          " lub gwarancjach udzielanych przez Bank Gospodarstwa Krajowego – należy przez to rozumieć poręczenia lub gwarancje udzielane przez Bank Gospodarstwa Krajowego w ramach rządowych programów "
+        ],
+        [
+          "-",
+          "poręczeniowo-gwarancyjnych:"
+        ],
+        [
+          "+",
+          "poręczeniowo-gwarancyjnych:"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_9a/lit_b@traci_moc",
+      "cytat": "art. 2 ust. 1 pkt 9a lit. b",
+      "przed": null,
+      "po": "[załączniku I do rozporządzenia Komisji (UE) nr 702/2014 z dnia 25 czerwca 2014 r. uznającego niektóre kategorie pomocy w sektorach rolnym i leśnym oraz na obszarach wiejskich za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej (Dz. Urz. UE L 193 z 01.07.2014, str. 1, z późn. zm.2)) lub]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2c",
+      "cytat": "art. 2c",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_9a/lit_b~nowe@wejdzie_w_zycie",
+      "cytat": "art. 2 ust. 1 pkt 9a lit. b",
+      "przed": null,
+      "po": "<załączniku I do rozporządzenia Komisji (UE) 2022/2472 z dnia 14 grudnia 2022 r. uznającego niektóre kategorie pomocy w sektorach rolnym i leśnym oraz na obszarach wiejskich za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej (Dz. Urz. UE L 327 z 21.12.2022, str. 1, z późn. zm.),>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2c/ust_1",
+      "cytat": "art. 2c ust. 1",
+      "przed": "Skuteczność poręczenia lub gwarancji jest uzależniona od wniesienia opłaty prowizyjnej od poręczenia lub gwarancji, z zastrzeżeniem ust. 4.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_9a/lit_c@traci_moc",
+      "cytat": "art. 2 ust. 1 pkt 9a lit. c",
+      "przed": null,
+      "po": "[załączniku I do rozporządzenia Komisji (UE) nr 1388/2014 z dnia 16 grudnia 2014 r. uznającego niektóre kategorie pomocy udzielanej przedsiębiorstwom prowadzącym działalność w zakresie produkcji, przetwórstwa i wprowadzania do obrotu produktów rybołówstwa i akwakultury za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej (Dz. Urz. UE L 369 z 24.12.2014, str. 37);]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2c/ust_2",
+      "cytat": "art. 2c ust. 2",
+      "przed": "Opłata prowizyjna jest naliczana od objętej poręczeniem lub gwarancją kwoty zobowiązania, a w przypadku poręczeń i gwarancji udzielanych pod warunkiem przeznaczenia kredytu lub środków z emisji obligacji na cel, o którym mowa w art. 7 ust. 2 pkt 4 – od kwoty zwiększenia zobowiązania Skarbu Państwa, stanowiącej różnicę między kwotą zobowiązania obejmowanego poręczeniem lub gwarancją a kwotą istniejącego zobowiązania z tytułu udzielonego poręczenia lub gwarancji.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_9a/lit_c~nowe@wejdzie_w_zycie",
+      "cytat": "art. 2 ust. 1 pkt 9a lit. c",
+      "przed": null,
+      "po": "<załączniku I do rozporządzenia Komisji (UE) 2022/2473 z dnia 14 grudnia 2022 r. uznającego niektóre kategorie pomocy udzielanej przedsiębiorstwom prowadzącym działalność w zakresie produkcji, przetwórstwa i wprowadzania do obrotu produktów rybołówstwa i akwakultury za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej (Dz. Urz. UE L 327 z 21.12.2022, str. 82, z późn. zm.);>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2c/ust_3",
+      "cytat": "art. 2c ust. 3",
+      "przed": "Rada Ministrów określi, w drodze rozporządzenia, sposób naliczania i pobierania opłaty prowizyjnej od poręczenia i gwarancji oraz wysokość tej opłaty, uwzględniając w szczególności:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/484#art_2/ust_1/pkt_10",
+      "cytat": "art. 2 ust. 1 pkt 10",
+      "przed": "ustawie o obligacjach – należy przez to rozumieć ustawę z dnia 15 stycznia 2015 r. o obligacjach (Dz. U. z 2022 r. poz. 2244 oraz z 2023 r. poz. 825 i 1723).",
+      "po": "ustawie o obligacjach – należy przez to rozumieć ustawę z dnia 15 stycznia 2015 r. o obligacjach (Dz. U. z 2022 r. poz. 2244 oraz z 2023 r. poz. 825 i 1723);",
+      "slowa": [
+        [
+          "=",
+          "ustawie o obligacjach – należy przez to rozumieć ustawę z dnia 15 stycznia 2015 r. o obligacjach (Dz. U. z 2022 r. poz. 2244 oraz z 2023 r. poz. 825 i "
+        ],
+        [
+          "-",
+          "1723)."
+        ],
+        [
+          "+",
+          "1723)."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2c/ust_3/pkt_1",
+      "cytat": "art. 2c ust. 3 pkt 1",
+      "przed": "uzależnienie wysokości opłaty prowizyjnej, z wyjątkiem opłaty od poręczeń i gwarancji udzielanych pod warunkiem przeznaczenia kredytu lub środków z emisji obligacji na cele, o których mowa w art. 7 ust. 2 pkt 3, od okresu, na który jest udzielane poręczenie lub gwarancja;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2/ust_1/pkt_10a@wejdzie_w_zycie",
+      "cytat": "art. 2 ust. 1 pkt 10a",
+      "przed": null,
+      "po": "<międzynarodowej instytucji finansowej – należy przez to rozumieć międzynarodową instytucję finansową w rozumieniu art. 4 ust. 1 pkt 3 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm.).>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2c/ust_3/pkt_2",
+      "cytat": "art. 2c ust. 3 pkt 2",
+      "przed": "obniżenie wysokości opłaty prowizyjnej od poręczeń w stosunku do wysokości opłaty prowizyjnej od gwarancji;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2c/ust_3/pkt_3",
+      "cytat": "art. 2c ust. 3 pkt 3",
+      "przed": "obniżenie stawek opłaty prowizyjnej od poręczeń lub gwarancji, o których mowa w art. 3 ust. 2 i art. 12 ust. 2a, oraz od poręczeń lub gwarancji udzielanych pod warunkiem przeznaczenia kredytu lub środków z emisji obligacji na cele, o których mowa w art. 7 ust. 2 pkt 3;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2c/ust_3/pkt_4",
+      "cytat": "art. 2c ust. 3 pkt 4",
+      "przed": "ustalenie stawek opłaty prowizyjnej od poręczeń i gwarancji, których udzielenie nie stanowi pomocy publicznej w rozumieniu przepisów o pomocy publicznej.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2c/ust_4",
+      "cytat": "art. 2c ust. 4",
+      "przed": "Poręczenia i gwarancje udzielane pod warunkiem przeznaczenia kredytu lub środków z emisji obligacji na cele, o których mowa w art. 7 ust. 2 pkt 2 i 5, oraz poręczenia, o których mowa w art. 23 ust. 1, są wolne od opłaty prowizyjnej.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_2d",
+      "cytat": "art. 2d",
+      "przed": "Opłata prowizyjna od poręczenia lub gwarancji jest wpłacana na rachunek, o którym mowa w art. 30 ust. 1.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_3",
+      "cytat": "art. 3",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_3/ust_1",
+      "cytat": "art. 3 ust. 1",
+      "przed": "Rada Ministrów, na wniosek ministra właściwego do spraw finansów publicznych, minister właściwy do spraw finansów publicznych lub Bank Gospodarstwa Krajowego mogą, w imieniu i na rachunek Skarbu Państwa, udzielać kredytodawcom poręczenia lub gwarancji spłaty części lub całości kredytu wraz z odsetkami i innymi kosztami bezpośrednio związanymi z tym kredytem.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2c@traci_moc",
+      "cytat": "art. 2c",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_3/ust_2",
+      "cytat": "art. 3 ust. 2",
+      "przed": "W przypadku udzielenia poręczenia lub gwarancji, o których mowa w ust. 1, może być również udzielone poręczenie lub gwarancja wykonania zobowiązań wynikających z transakcji zabezpieczającej przed ryzykiem zmiany stopy procentowej lub ryzykiem walutowym, związanej z kredytem objętym poręczeniem lub gwarancją Skarbu Państwa, jeżeli transakcja taka odpowiada standardom określonym przez Międzynarodowe Stowarzyszenie Swapów i Instrumentów Pochodnych lub Związek Banków Polskich.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2c/ust_1@traci_moc",
+      "cytat": "art. 2c ust. 1",
+      "przed": null,
+      "po": "[Skuteczność poręczenia lub gwarancji jest uzależniona od wniesienia opłaty prowizyjnej od poręczenia lub gwarancji, z zastrzeżeniem ust. 4.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_3/ust_3",
+      "cytat": "art. 3 ust. 3",
+      "przed": "Poręczenie lub gwarancja mogą być udzielane również bankom lub międzynarodowym instytucjom finansowym, jeżeli taki bank lub instytucja udzieliły kredytodawcy poręczenia lub gwarancji za kredytobiorcę.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2c/ust_2@traci_moc",
+      "cytat": "art. 2c ust. 2",
+      "przed": null,
+      "po": "Opłata prowizyjna jest naliczana od objętej poręczeniem lub gwarancją kwoty zobowiązania, a w przypadku poręczeń i gwarancji udzielanych pod warunkiem przeznaczenia kredytu lub środków z emisji obligacji na cel, o którym mowa w art. 7 ust. 2 pkt 4 – od kwoty zwiększenia zobowiązania Skarbu Państwa, stanowiącej różnicę między kwotą zobowiązania obejmowanego poręczeniem lub gwarancją a kwotą istniejącego zobowiązania z tytułu udzielonego poręczenia lub gwarancji.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_3/ust_4",
+      "cytat": "art. 3 ust. 4",
+      "przed": "Minister właściwy do spraw finansów publicznych udziela poręczenia lub gwarancji powyżej kwoty stanowiącej równowartość 10 000 000 euro i do równowartości 30 000 000 euro, w przypadku gdy nie są spełnione warunki, o których mowa w ust. 6.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2c/ust_3@traci_moc",
+      "cytat": "art. 2c ust. 3",
+      "przed": null,
+      "po": "Rada Ministrów określi, w drodze rozporządzenia, sposób naliczania i pobierania opłaty prowizyjnej od poręczenia i gwarancji oraz wysokość tej opłaty, uwzględniając w szczególności:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_3/ust_5",
+      "cytat": "art. 3 ust. 5",
+      "przed": "Rada Ministrów udziela poręczenia lub gwarancji, jeżeli kwota poręczenia lub gwarancji przekracza równowartość 30 000 000 euro.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2c/ust_3/pkt_1@traci_moc",
+      "cytat": "art. 2c ust. 3 pkt 1",
+      "przed": null,
+      "po": "uzależnienie wysokości opłaty prowizyjnej, z wyjątkiem opłaty od poręczeń i gwarancji udzielanych pod warunkiem przeznaczenia kredytu lub środków z emisji obligacji na cele, o których mowa w art. 7 ust. 2 pkt 3, od okresu, na który jest udzielane poręczenie lub gwarancja;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_3/ust_6",
+      "cytat": "art. 3 ust. 6",
+      "przed": "Bank Gospodarstwa Krajowego udziela poręczenia lub gwarancji, w imieniu i na rachunek Skarbu Państwa, powyżej kwoty stanowiącej równowartość 10 000 000 euro i do równowartości 30 000 000 euro, jeżeli są spełnione następujące warunki:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2c/ust_3/pkt_2@traci_moc",
+      "cytat": "art. 2c ust. 3 pkt 2",
+      "przed": null,
+      "po": "obniżenie wysokości opłaty prowizyjnej od poręczeń w stosunku do wysokości opłaty prowizyjnej od gwarancji;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_3/ust_6/pkt_1",
+      "cytat": "art. 3 ust. 6 pkt 1",
+      "przed": "poręczenie lub gwarancja są udzielane za wynagrodzeniem odpowiadającym wynagrodzeniu rynkowemu;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2c/ust_3/pkt_3@traci_moc",
+      "cytat": "art. 2c ust. 3 pkt 3",
+      "przed": null,
+      "po": "obniżenie stawek opłaty prowizyjnej od poręczeń lub gwarancji, o których mowa w art. 3 ust. 2 i art. 12 ust. 2a, oraz od poręczeń lub gwarancji udzielanych pod warunkiem przeznaczenia kredytu lub środków z emisji obligacji na cele, o których mowa w art. 7 ust. 2 pkt 3;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_3/ust_6/pkt_2",
+      "cytat": "art. 3 ust. 6 pkt 2",
+      "przed": "poręczenie lub gwarancja są udzielane do wysokości 60% pozostającej do spłaty kwoty zobowiązania objętego poręczeniem lub gwarancją wraz z 60% należnych odsetek od tej kwoty i innych kosztów bezpośrednio związanych z tym zobowiązaniem.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2c/ust_3/pkt_4@traci_moc",
+      "cytat": "art. 2c ust. 3 pkt 4",
+      "przed": null,
+      "po": "ustalenie stawek opłaty prowizyjnej od poręczeń i gwarancji, których udzielenie nie stanowi pomocy publicznej w rozumieniu przepisów o pomocy publicznej.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_3/ust_7",
+      "cytat": "art. 3 ust. 7",
+      "przed": "Szczegółowe warunki i tryb udzielania, wykonywania i monitorowania poręczeń lub gwarancji, o których mowa w ust. 6, a także wysokość, warunki i tryb pobierania przez Bank Gospodarstwa Krajowego opłat prowizyjnych oraz wynagrodzenie Banku Gospodarstwa Krajowego za wykonywane czynności określi umowa zawarta między ministrem właściwym do spraw finansów publicznych a Bankiem Gospodarstwa Krajowego.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2c/ust_4@traci_moc",
+      "cytat": "art. 2c ust. 4",
+      "przed": null,
+      "po": "Poręczenia i gwarancje udzielane pod warunkiem przeznaczenia kredytu lub środków z emisji obligacji na cele, o których mowa w art. 7 ust. 2 pkt 2 i 5, oraz poręczenia, o których mowa w art. 23 ust. 1, są wolne od opłaty prowizyjnej.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2c~nowe@wejdzie_w_zycie",
+      "cytat": "art. 2c",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2c~nowe/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 2c ust. 1",
+      "przed": null,
+      "po": "<Od udzielenia poręczenia lub gwarancji jest pobierana opłata prowizyjna.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_5/ust_1",
+      "cytat": "art. 5 ust. 1",
+      "przed": "Rada Ministrów lub minister właściwy do spraw finansów publicznych mogą udzielać poręczenia lub gwarancji do wysokości 50% pozostającej do spłaty kwoty kredytu objętego poręczeniem lub gwarancją wraz z 50% należnych odsetek od tej kwoty i innych kosztów bezpośrednio związanych z tym kredytem.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2c~nowe/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 2c ust. 2",
+      "przed": null,
+      "po": "Opłata prowizyjna stanowi dochód budżetu państwa i jest wnoszona na rachunek dochodów budżetu państwa właściwy dla obsługi długu Skarbu Państwa.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2c~nowe/ust_3@wejdzie_w_zycie",
+      "cytat": "art. 2c ust. 3",
+      "przed": null,
+      "po": "Opłata prowizyjna jest naliczana od objętej poręczeniem lub gwarancją kwoty zobowiązania, a w przypadku poręczeń i gwarancji udzielanych pod warunkiem przeznaczenia kredytu lub środków z emisji obligacji na cel, o którym mowa w art. 7 ust. 2 pkt 2 – od kwoty zwiększenia zobowiązania Skarbu Państwa, stanowiącej różnicę między kwotą zobowiązania obejmowanego poręczeniem lub gwarancją a kwotą istniejącego zobowiązania z tytułu udzielonego poręczenia lub udzielonej gwarancji.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2c~nowe/ust_4@wejdzie_w_zycie",
+      "cytat": "art. 2c ust. 4",
+      "przed": null,
+      "po": "Poręczenia i gwarancje udzielane pod warunkiem przeznaczenia kredytu lub środków z emisji obligacji na cel, o którym mowa w art. 7 ust. 2 pkt 1, oraz gwarancje, o których mowa w art. 23 ust. 1, są wolne od opłaty prowizyjnej.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_7",
+      "cytat": "art. 7",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2c~nowe/ust_5@wejdzie_w_zycie",
+      "cytat": "art. 2c ust. 5",
+      "przed": null,
+      "po": "Rada Ministrów określi, w drodze rozporządzenia, sposób naliczania i wnoszenia opłaty prowizyjnej od udzielenia poręczenia lub gwarancji oraz wysokość tej opłaty, mając na względzie:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_7/ust_1",
+      "cytat": "art. 7 ust. 1",
+      "przed": "Poręczenie lub gwarancja mogą być udzielane pod warunkiem przeznaczenia objętego nimi kredytu na finansowanie przedsięwzięć inwestycyjnych zapewniających:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2c~nowe/ust_5/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 2c ust. 5 pkt 1",
+      "przed": null,
+      "po": "długość okresu, na który są udzielane poręczenie lub gwarancja;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_7/ust_1/pkt_1",
+      "cytat": "art. 7 ust. 1 pkt 1",
+      "przed": "rozwój lub utrzymanie infrastruktury;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2c~nowe/ust_5/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 2c ust. 5 pkt 2",
+      "przed": null,
+      "po": "że wysokość opłaty prowizyjnej od poręczeń powinna być niższa od wysokości opłaty prowizyjnej od gwarancji;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_7/ust_1/pkt_2",
+      "cytat": "art. 7 ust. 1 pkt 2",
+      "przed": "rozwój eksportu dóbr i usług;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2c~nowe/ust_5/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 2c ust. 5 pkt 3",
+      "przed": null,
+      "po": "w przypadku poręczeń i gwarancji udzielanych na warunkach zgodnych z rynkiem wewnętrznym, określonych w przepisach Unii Europejskiej – poziom ratingu kredytowego lub brak nadania tego ratingu w odniesieniu do podmiotu, za którego zobowiązania są udzielane poręczenie lub gwarancja, a także wycenę ryzyka związanego z udzielanym poręczeniem lub udzielaną gwarancją.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_7/ust_1/pkt_3",
+      "cytat": "art. 7 ust. 1 pkt 3",
+      "przed": "ochronę środowiska;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_2d@traci_moc",
+      "cytat": "art. 2d",
+      "przed": null,
+      "po": "[Opłata prowizyjna od poręczenia lub gwarancji jest wpłacana na rachunek, o którym mowa w art. 30 ust. 1.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_7/ust_1/pkt_4",
+      "cytat": "art. 7 ust. 1 pkt 4",
+      "przed": "tworzenie nowych miejsc pracy związanych z daną inwestycją w ramach pomocy regionalnej;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_7/ust_1/pkt_5",
+      "cytat": "art. 7 ust. 1 pkt 5",
+      "przed": "wdrażanie nowych rozwiązań technicznych lub technologicznych będących wynikiem badań naukowych lub prac rozwojowych;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_7/ust_1/pkt_6",
+      "cytat": "art. 7 ust. 1 pkt 6",
+      "przed": "restrukturyzację przedsiębiorstw.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_7/ust_2",
+      "cytat": "art. 7 ust. 2",
+      "przed": "Poręczenie lub gwarancja mogą być także udzielane pod warunkiem przeznaczenia objętego nimi kredytu na:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_7/ust_2/pkt_1",
+      "cytat": "art. 7 ust. 2 pkt 1",
+      "przed": "finansowanie zakupu materiałów lub wyrobów gotowych, przeznaczonych na realizację przedsięwzięć polegających na wykonaniu dóbr inwestycyjnych na eksport, o wartości kontraktowej powyżej 10 000 000 euro;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_7/ust_2/pkt_2",
+      "cytat": "art. 7 ust. 2 pkt 2",
+      "przed": "zasilenie funduszy utworzonych, na mocy odrębnych ustaw, w Banku Gospodarstwa Krajowego, jeżeli środki przeznaczone na spłatę kredytu pochodzą ze źródeł innych niż budżet państwa, z wyłączeniem środków budżetu państwa, które zostały wydatkowane na dopłaty do kredytu objętego preferencyjnym oprocentowaniem;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_3@traci_moc",
+      "cytat": "art. 3",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_7/ust_2/pkt_3",
+      "cytat": "art. 7 ust. 2 pkt 3",
+      "przed": "utworzenie przez banki linii kredytowych w celu:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_3/ust_1@traci_moc",
+      "cytat": "art. 3 ust. 1",
+      "przed": null,
+      "po": "[Rada Ministrów, na wniosek ministra właściwego do spraw finansów publicznych, minister właściwy do spraw finansów publicznych lub Bank Gospodarstwa Krajowego mogą, w imieniu i na rachunek Skarbu Państwa, udzielać kredytodawcom poręczenia lub gwarancji spłaty części lub całości kredytu wraz z odsetkami i innymi kosztami bezpośrednio związanymi z tym kredytem.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_7/ust_2/pkt_3/lit_a",
+      "cytat": "art. 7 ust. 2 pkt 3 lit. a",
+      "przed": "finansowania przedsięwzięć inwestycyjnych jednostek samorządu terytorialnego oraz mikroprzedsiębiorców, małych i średnich przedsiębiorców,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_3/ust_2@traci_moc",
+      "cytat": "art. 3 ust. 2",
+      "przed": null,
+      "po": "W przypadku udzielenia poręczenia lub gwarancji, o których mowa w ust. 1, może być również udzielone poręczenie lub gwarancja wykonania zobowiązań wynikających z transakcji zabezpieczającej przed ryzykiem zmiany stopy procentowej lub ryzykiem walutowym, związanej z kredytem objętym poręczeniem lub gwarancją Skarbu Państwa, jeżeli transakcja taka odpowiada standardom określonym przez Międzynarodowe Stowarzyszenie Swapów i Instrumentów Pochodnych lub Związek Banków Polskich.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_7/ust_2/pkt_3/lit_b",
+      "cytat": "art. 7 ust. 2 pkt 3 lit. b",
+      "przed": "współfinansowania programów lub projektów w ramach programów pomocowych Unii Europejskiej;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_3/ust_3@traci_moc",
+      "cytat": "art. 3 ust. 3",
+      "przed": null,
+      "po": "Poręczenie lub gwarancja mogą być udzielane również bankom lub międzynarodowym instytucjom finansowym, jeżeli taki bank lub instytucja udzieliły kredytodawcy poręczenia lub gwarancji za kredytobiorcę.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_7/ust_2/pkt_4",
+      "cytat": "art. 7 ust. 2 pkt 4",
+      "przed": "spłatę, objętego już poręczeniem lub gwarancją Skarbu Państwa, zobowiązania wraz z odsetkami i innymi kosztami bezpośrednio związanymi z tym zobowiązaniem;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_3/ust_4@traci_moc",
+      "cytat": "art. 3 ust. 4",
+      "przed": null,
+      "po": "Minister właściwy do spraw finansów publicznych udziela poręczenia lub gwarancji powyżej kwoty stanowiącej równowartość 10 000 000 euro i do równowartości 30 000 000 euro, w przypadku gdy nie są spełnione warunki, o których mowa w ust. 6.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_7/ust_2/pkt_5",
+      "cytat": "art. 7 ust. 2 pkt 5",
+      "przed": "wspieranie eksportu polskich towarów i usług w ramach realizacji programów rządowych.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_3/ust_5@traci_moc",
+      "cytat": "art. 3 ust. 5",
+      "przed": null,
+      "po": "Rada Ministrów udziela poręczenia lub gwarancji, jeżeli kwota poręczenia lub gwarancji przekracza równowartość 30 000 000 euro.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_7/ust_3",
+      "cytat": "art. 7 ust. 3",
+      "przed": "Przy udzielaniu poręczenia i gwarancji, o których mowa w ust. 2 pkt 2, nie stosuje się art. 2a ust. 2.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_3/ust_6@traci_moc",
+      "cytat": "art. 3 ust. 6",
+      "przed": null,
+      "po": "Bank Gospodarstwa Krajowego udziela poręczenia lub gwarancji, w imieniu i na rachunek Skarbu Państwa, powyżej kwoty stanowiącej równowartość 10 000 000 euro i do równowartości 30 000 000 euro, jeżeli są spełnione następujące warunki:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_7/ust_4",
+      "cytat": "art. 7 ust. 4",
+      "przed": "(uchylony)",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_3/ust_6/pkt_1@traci_moc",
+      "cytat": "art. 3 ust. 6 pkt 1",
+      "przed": null,
+      "po": "poręczenie lub gwarancja są udzielane za wynagrodzeniem odpowiadającym wynagrodzeniu rynkowemu;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_8",
+      "cytat": "art. 8",
+      "przed": "Warunkiem udzielenia poręczenia lub gwarancji jest ustanowienie przez kredytobiorcę zabezpieczenia na rzecz Skarbu Państwa, na wypadek roszczeń wynikających z tytułu wykonania obowiązków poręczyciela lub gwaranta.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_3/ust_6/pkt_2@traci_moc",
+      "cytat": "art. 3 ust. 6 pkt 2",
+      "przed": null,
+      "po": "poręczenie lub gwarancja są udzielane do wysokości 60% pozostającej do spłaty kwoty zobowiązania objętego poręczeniem lub gwarancją wraz z 60% należnych odsetek od tej kwoty i innych kosztów bezpośrednio związanych z tym zobowiązaniem.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_3/ust_7@traci_moc",
+      "cytat": "art. 3 ust. 7",
+      "przed": null,
+      "po": "Szczegółowe warunki i tryb udzielania, wykonywania i monitorowania poręczeń lub gwarancji, o których mowa w ust. 6, a także wysokość, warunki i tryb pobierania przez Bank Gospodarstwa Krajowego opłat prowizyjnych oraz wynagrodzenie Banku Gospodarstwa Krajowego za wykonywane czynności określi umowa zawarta między ministrem właściwym do spraw finansów publicznych a Bankiem Gospodarstwa Krajowego.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_3~nowe@wejdzie_w_zycie",
+      "cytat": "art. 3",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_3~nowe/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 3 ust. 1",
+      "przed": null,
+      "po": "<Rada Ministrów, na wniosek ministra właściwego do spraw finansów publicznych, albo minister właściwy do spraw finansów publicznych mogą, w imieniu i na rachunek Skarbu Państwa, udzielać kredytodawcom poręczenia lub gwarancji spłaty części albo całości kredytu wraz z odsetkami i innymi kosztami bezpośrednio związanymi z kredytem.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_3~nowe/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 3 ust. 2",
+      "przed": null,
+      "po": "Poręczenie lub gwarancja mogą być udzielane również bankom lub międzynarodowym instytucjom finansowym, jeżeli takie banki lub międzynarodowe instytucje finansowe udzieliły kredytodawcy poręczenia lub gwarancji za kredytobiorcę.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_3~nowe/ust_3@wejdzie_w_zycie",
+      "cytat": "art. 3 ust. 3",
+      "przed": null,
+      "po": "Minister właściwy do spraw finansów publicznych udziela poręczenia lub gwarancji powyżej kwoty stanowiącej równowartość 10 000 000 euro i do równowartości 30 000 000 euro.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_3~nowe/ust_4@wejdzie_w_zycie",
+      "cytat": "art. 3 ust. 4",
+      "przed": null,
+      "po": "Rada Ministrów udziela poręczenia lub gwarancji, jeżeli kwota poręczenia lub gwarancji przekracza równowartość 30 000 000 euro.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_3~nowe/ust_5@wejdzie_w_zycie",
+      "cytat": "art. 3 ust. 5",
+      "przed": null,
+      "po": "Poręczenie lub gwarancja mogą stanowić pomoc publiczną.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_12/ust_1",
+      "cytat": "art. 12 ust. 1",
+      "przed": "Rada Ministrów, na wniosek ministra właściwego do spraw finansów publicznych, minister właściwy do spraw finansów publicznych lub Bank Gospodarstwa Krajowego mogą, w imieniu Skarbu Państwa, udzielać poręczenia lub gwarancji spełnienia przez emitenta świadczeń pieniężnych wynikających z wyemitowanych przez niego obligacji.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_3~nowe/ust_6@wejdzie_w_zycie",
+      "cytat": "art. 3 ust. 6",
+      "przed": null,
+      "po": "W przypadku gdy poręczenie lub gwarancja stanowią pomoc publiczną, nie mogą one zostać udzielone za zobowiązania kredytobiorcy, na którym ciąży obowiązek zwrotu pomocy wynikający z decyzji Komisji Europejskiej uznającej taką pomoc za niezgodną z prawem oraz z rynkiem wewnętrznym, do czasu wykonania przez kredytobiorcę tego obowiązku.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_3~nowe/ust_7@wejdzie_w_zycie",
+      "cytat": "art. 3 ust. 7",
+      "przed": null,
+      "po": "Poręczenie lub gwarancja stanowiące pomoc publiczną lub udzielane na warunkach zgodnych z rynkiem wewnętrznym nie mogą zostać udzielone za zobowiązania kredytobiorcy znajdującego się w trudnej sytuacji, zgodnie z kryteriami określonymi w przepisach Unii Europejskiej, dotyczącymi pomocy udzielanej podmiotom znajdującym się w takiej sytuacji.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_3~nowe/ust_8@wejdzie_w_zycie",
+      "cytat": "art. 3 ust. 8",
+      "przed": null,
+      "po": "Zakaz, o którym mowa w ust. 7, nie dotyczy poręczeń lub gwarancji udzielanych w celu ochrony podstawowych interesów bezpieczeństwa Rzeczypospolitej Polskiej, o których mowa w art. 346 Traktatu o funkcjonowaniu Unii Europejskiej, oraz udzielania pomocy publicznej kredytobiorcom znajdującym się w trudnej sytuacji, gdy jest to dozwolone przepisami Unii Europejskiej.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_12/ust_2a",
+      "cytat": "art. 12 ust. 2a",
+      "przed": "W przypadku udzielenia poręczenia lub gwarancji, o których mowa w ust. 1, może być również udzielone poręczenie lub gwarancja wykonania zobowiązań wynikających z transakcji zabezpieczającej przed ryzykiem zmiany stopy procentowej lub ryzykiem walutowym, związanej z emisją obligacji objętą poręczeniem lub gwarancją Skarbu Państwa, jeżeli transakcja taka odpowiada standardom określonym przez Międzynarodowe Stowarzyszenie Swapów i Instrumentów Pochodnych lub Związek Banków Polskich.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_5/ust_1@traci_moc",
+      "cytat": "art. 5 ust. 1",
+      "przed": null,
+      "po": "[Rada Ministrów lub minister właściwy do spraw finansów publicznych mogą udzielać poręczenia lub gwarancji do wysokości 50% pozostającej do spłaty kwoty kredytu objętego poręczeniem lub gwarancją wraz z 50% należnych odsetek od tej kwoty i innych kosztów bezpośrednio związanych z tym kredytem.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_5/ust_1~nowe@wejdzie_w_zycie",
+      "cytat": "art. 5 ust. 1",
+      "przed": null,
+      "po": "<Rada Ministrów albo minister właściwy do spraw finansów publicznych mogą udzielać poręczenia lub gwarancji do wysokości 80 % pozostającej do spłaty kwoty kredytu objętego poręczeniem lub gwarancją wraz z 80 % należnych odsetek od tej kwoty i innych kosztów bezpośrednio związanych z tym kredytem.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_14",
+      "cytat": "art. 14",
+      "przed": "Poręczenie lub gwarancja mogą być udzielone pod warunkiem przeznaczenia środków pochodzących z emisji obligacji na cele określone w art. 7.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7@traci_moc",
+      "cytat": "art. 7",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7/ust_1@traci_moc",
+      "cytat": "art. 7 ust. 1",
+      "przed": null,
+      "po": "[Poręczenie lub gwarancja mogą być udzielane pod warunkiem przeznaczenia objętego nimi kredytu na finansowanie przedsięwzięć inwestycyjnych zapewniających:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7/ust_1/pkt_1@traci_moc",
+      "cytat": "art. 7 ust. 1 pkt 1",
+      "przed": null,
+      "po": "rozwój lub utrzymanie infrastruktury;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7/ust_1/pkt_2@traci_moc",
+      "cytat": "art. 7 ust. 1 pkt 2",
+      "przed": null,
+      "po": "rozwój eksportu dóbr i usług;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7/ust_1/pkt_3@traci_moc",
+      "cytat": "art. 7 ust. 1 pkt 3",
+      "przed": null,
+      "po": "ochronę środowiska;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7/ust_1/pkt_4@traci_moc",
+      "cytat": "art. 7 ust. 1 pkt 4",
+      "przed": null,
+      "po": "tworzenie nowych miejsc pracy związanych z daną inwestycją w ramach pomocy regionalnej;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#rozdz_5",
+      "cytat": "rozdz. 5",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7/ust_1/pkt_5@traci_moc",
+      "cytat": "art. 7 ust. 1 pkt 5",
+      "przed": null,
+      "po": "wdrażanie nowych rozwiązań technicznych lub technologicznych będących wynikiem badań naukowych lub prac rozwojowych;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_23",
+      "cytat": "art. 23",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7/ust_1/pkt_6@traci_moc",
+      "cytat": "art. 7 ust. 1 pkt 6",
+      "przed": null,
+      "po": "restrukturyzację przedsiębiorstw.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_23/ust_1",
+      "cytat": "art. 23 ust. 1",
+      "przed": "Rada Ministrów może udzielać, na wniosek ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego, w imieniu Skarbu Państwa, nierezydentom poręczeń wypłaty odszkodowania z tytułu zniszczenia, uszkodzenia lub kradzieży nieubezpieczonych eksponatów, których właścicielami lub uprawnionymi posiadaczami są te osoby, jeżeli eksponaty te składają się na wystawę artystyczną, organizowaną w Rzeczypospolitej Polskiej, a ich łączna wartość przekracza równowartość 500 000 euro.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7/ust_2@traci_moc",
+      "cytat": "art. 7 ust. 2",
+      "przed": null,
+      "po": "Poręczenie lub gwarancja mogą być także udzielane pod warunkiem przeznaczenia objętego nimi kredytu na:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_23/ust_2",
+      "cytat": "art. 23 ust. 2",
+      "przed": "Poręczenie jest udzielane na wniosek organizatora wystawy.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7/ust_2/pkt_1@traci_moc",
+      "cytat": "art. 7 ust. 2 pkt 1",
+      "przed": null,
+      "po": "finansowanie zakupu materiałów lub wyrobów gotowych, przeznaczonych na realizację przedsięwzięć polegających na wykonaniu dóbr inwestycyjnych na eksport, o wartości kontraktowej powyżej 10 000 000 euro;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7/ust_2/pkt_2@traci_moc",
+      "cytat": "art. 7 ust. 2 pkt 2",
+      "przed": null,
+      "po": "zasilenie funduszy utworzonych, na mocy odrębnych ustaw, w Banku Gospodarstwa Krajowego, jeżeli środki przeznaczone na spłatę kredytu pochodzą ze źródeł innych niż budżet państwa, z wyłączeniem środków budżetu państwa, które zostały wydatkowane na dopłaty do kredytu objętego preferencyjnym oprocentowaniem;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7/ust_2/pkt_3@traci_moc",
+      "cytat": "art. 7 ust. 2 pkt 3",
+      "przed": null,
+      "po": "utworzenie przez banki linii kredytowych w celu:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#rozdz_6",
+      "cytat": "rozdz. 6",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7/ust_2/pkt_3/lit_a@traci_moc",
+      "cytat": "art. 7 ust. 2 pkt 3 lit. a",
+      "przed": null,
+      "po": "finansowania przedsięwzięć inwestycyjnych jednostek samorządu terytorialnego oraz mikroprzedsiębiorców, małych i średnich przedsiębiorców,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_25",
+      "cytat": "art. 25",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7/ust_2/pkt_3/lit_b@traci_moc",
+      "cytat": "art. 7 ust. 2 pkt 3 lit. b",
+      "przed": null,
+      "po": "współfinansowania programów lub projektów w ramach programów pomocowych Unii Europejskiej;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_25/ust_1",
+      "cytat": "art. 25 ust. 1",
+      "przed": "Tworzy się zasób majątkowy Skarbu Państwa, zwany dalej „zasobem”, przeznaczony na zaspokojenie roszczeń z tytułu poręczeń i gwarancji udzielanych przez Skarb Państwa.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7/ust_2/pkt_4@traci_moc",
+      "cytat": "art. 7 ust. 2 pkt 4",
+      "przed": null,
+      "po": "spłatę, objętego już poręczeniem lub gwarancją Skarbu Państwa, zobowiązania wraz z odsetkami i innymi kosztami bezpośrednio związanymi z tym zobowiązaniem;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_25/ust_2",
+      "cytat": "art. 25 ust. 2",
+      "przed": "(uchylony)",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7/ust_2/pkt_5@traci_moc",
+      "cytat": "art. 7 ust. 2 pkt 5",
+      "przed": null,
+      "po": "wspieranie eksportu polskich towarów i usług w ramach realizacji programów rządowych.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_25/ust_3",
+      "cytat": "art. 25 ust. 3",
+      "przed": "Na zasób składają się akcje i udziały uzyskane w wyniku dochodzenia przez ministra właściwego do spraw finansów publicznych, w imieniu Skarbu Państwa, wierzytelności z tytułu udzielonych poręczeń i gwarancji oraz akcje i udziały w spółkach stanowiące własność Skarbu Państwa wyodrębnione przez Radę Ministrów do dnia 17 lipca 2009 r.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7/ust_3@traci_moc",
+      "cytat": "art. 7 ust. 3",
+      "przed": null,
+      "po": "Przy udzielaniu poręczenia i gwarancji, o których mowa w ust. 2 pkt 2, nie stosuje się art. 2a ust. 2.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_25/ust_4",
+      "cytat": "art. 25 ust. 4",
+      "przed": "(uchylony)",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7/ust_4@traci_moc",
+      "cytat": "art. 7 ust. 4",
+      "przed": null,
+      "po": "(uchylony)]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_25/ust_5",
+      "cytat": "art. 25 ust. 5",
+      "przed": "Prezes Rady Ministrów może wycofywać z zasobu akcje lub udziały, o których mowa w ust. 3, zastępując je jednocześnie innymi akcjami lub udziałami. Wartość akcji lub udziałów ustala się na podstawie ich wartości księgowej, a w przypadku akcji będących w obrocie zorganizowanym w rozumieniu ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2023 r. poz. 646, 825, 1723 i 1941) – na podstawie ich wartości rynkowej.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7~nowe@wejdzie_w_zycie",
+      "cytat": "art. 7",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_25a",
+      "cytat": "art. 25a",
+      "przed": "(uchylony)",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7~nowe/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 7 ust. 1",
+      "przed": null,
+      "po": "<Poręczenie lub gwarancja mogą być udzielane pod warunkiem przeznaczenia objętego nimi kredytu na finansowanie przedsięwzięć inwestycyjnych zapewniających:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_26",
+      "cytat": "art. 26",
+      "przed": "(uchylony)",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7~nowe/ust_1/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 7 ust. 1 pkt 1",
+      "przed": null,
+      "po": "rozwój lub utrzymanie infrastruktury;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_27",
+      "cytat": "art. 27",
+      "przed": "Środki uzyskane ze zbycia akcji (udziałów) składających się na zasób mogą być przeznaczone jedynie na zaspokojenie roszczeń z tytułu poręczeń i gwarancji udzielonych przez Skarb Państwa.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7~nowe/ust_1/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 7 ust. 1 pkt 2",
+      "przed": null,
+      "po": "ochronę środowiska;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_28",
+      "cytat": "art. 28",
+      "przed": "(uchylony)",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7~nowe/ust_1/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 7 ust. 1 pkt 3",
+      "przed": null,
+      "po": "wdrażanie nowych rozwiązań technicznych lub technologicznych będących wynikiem badań naukowych lub prac rozwojowych;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7~nowe/ust_1/pkt_4@wejdzie_w_zycie",
+      "cytat": "art. 7 ust. 1 pkt 4",
+      "przed": null,
+      "po": "realizację programów rządowych;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_29",
+      "cytat": "art. 29",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7~nowe/ust_1/pkt_5@wejdzie_w_zycie",
+      "cytat": "art. 7 ust. 1 pkt 5",
+      "przed": null,
+      "po": "wsparcie bezpieczeństwa, w tym bezpieczeństwa energetycznego i obronności państwa.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_29/ust_1",
+      "cytat": "art. 29 ust. 1",
+      "przed": "Minister właściwy do spraw finansów publicznych wykonuje, ze środków budżetu państwa, zobowiązania z tytułu udzielonych przez Skarb Państwa poręczeń lub gwarancji, z zastrzeżeniem ust. 2.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7~nowe/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 7 ust. 2",
+      "przed": null,
+      "po": "Poręczenie lub gwarancja mogą być udzielane także pod warunkiem przeznaczenia objętego nimi kredytu na:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_29/ust_2",
+      "cytat": "art. 29 ust. 2",
+      "przed": "W uzasadnionych przypadkach minister właściwy do spraw finansów publicznych wykonuje zobowiązania z tytułu poręczeń lub gwarancji udzielonych przez Skarb Państwa także ze środków zgromadzonych na rachunku rezerw poręczeniowych i gwarancyjnych Skarbu Państwa w Banku Gospodarstwa Krajowego.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7~nowe/ust_2/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 7 ust. 2 pkt 1",
+      "przed": null,
+      "po": "zasilenie funduszy utworzonych w Banku Gospodarstwa Krajowego, powierzonych lub przekazanych temu bankowi na podstawie odrębnych ustaw, jeżeli środki przeznaczone na spłatę zobowiązań pochodzą ze źródeł innych niż budżet państwa, z wyłączeniem środków budżetu państwa, które zostały wydatkowane na dopłaty do kredytu objętego preferencyjnym oprocentowaniem;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_29/ust_3",
+      "cytat": "art. 29 ust. 3",
+      "przed": "Gospodarka finansowa środkami gromadzonymi na rachunku, o którym mowa w ust. 2, prowadzona jest przez ministra właściwego do spraw finansów publicznych, w imieniu Skarbu Państwa, na zasadach określonych w przepisach ustawy.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7~nowe/ust_2/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 7 ust. 2 pkt 2",
+      "przed": null,
+      "po": "spłatę objętego już poręczeniem lub gwarancją Skarbu Państwa zobowiązania wraz z odsetkami i innymi kosztami bezpośrednio związanymi z tym zobowiązaniem.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_30",
+      "cytat": "art. 30",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_7~nowe/ust_3@wejdzie_w_zycie",
+      "cytat": "art. 7 ust. 3",
+      "przed": null,
+      "po": "W przypadku, o którym mowa w ust. 2 pkt 1, przepisu art. 2a ust. 2 nie stosuje się.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_30/ust_1",
+      "cytat": "art. 30 ust. 1",
+      "przed": "Minister właściwy do spraw finansów publicznych otworzy w Banku Gospodarstwa Krajowego rachunek rezerw poręczeniowych i gwarancyjnych Skarbu Państwa.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_8@traci_moc",
+      "cytat": "art. 8",
+      "przed": null,
+      "po": "[Warunkiem udzielenia poręczenia lub gwarancji jest ustanowienie przez kredytobiorcę zabezpieczenia na rzecz Skarbu Państwa, na wypadek roszczeń wynikających z tytułu wykonania obowiązków poręczyciela lub gwaranta.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_30/ust_1a",
+      "cytat": "art. 30 ust. 1a",
+      "przed": "(uchylony)",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_8~nowe@wejdzie_w_zycie",
+      "cytat": "art. 8",
+      "przed": null,
+      "po": "<Kredytobiorca jest obowiązany do ustanowienia zabezpieczenia na rzecz Skarbu Państwa na wypadek roszczeń wynikających z tytułu wykonania obowiązków poręczyciela lub gwaranta.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_30/ust_2",
+      "cytat": "art. 30 ust. 2",
+      "przed": "Na rachunku, o którym mowa w ust. 1, gromadzone są:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_30/ust_2/pkt_1",
+      "cytat": "art. 30 ust. 2 pkt 1",
+      "przed": "przychody ze sprzedaży akcji i udziałów, o których mowa w art. 25;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_30/ust_2/pkt_2",
+      "cytat": "art. 30 ust. 2 pkt 2",
+      "przed": "odsetki z tytułu oprocentowania środków zgromadzonych na tym rachunku;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/484#art_9/ust_2",
+      "cytat": "art. 9 ust. 2",
+      "przed": "Przepisu ust. 1 nie stosuje się do poręczeń, o których mowa w art. 2b ust. 2 oraz w art. 7 ust. 2 pkt 2.",
+      "po": "Przepisu ust. 1 nie stosuje się do poręczeń, o których mowa w art. 2b ust. 2 oraz w art. 7 ust. 2 [pkt 2] <pkt 1>.",
+      "slowa": [
+        [
+          "=",
+          "Przepisu ust. 1 nie stosuje się do poręczeń, o których mowa w art. 2b ust. 2 oraz w art. 7 ust. 2 "
+        ],
+        [
+          "-",
+          "pkt"
+        ],
+        [
+          "+",
+          "pkt"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "2."
+        ],
+        [
+          "+",
+          "2."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_30/ust_2/pkt_3",
+      "cytat": "art. 30 ust. 2 pkt 3",
+      "przed": "opłaty prowizyjne, o których mowa w art. 2c ust. 1.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_30/ust_2/pkt_4",
+      "cytat": "art. 30 ust. 2 pkt 4",
+      "przed": "(uchylony)",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_30/ust_3",
+      "cytat": "art. 30 ust. 3",
+      "przed": "Środki gromadzone na rachunku, o którym mowa w ust. 1, przeznaczane są na:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_30/ust_3/pkt_1",
+      "cytat": "art. 30 ust. 3 pkt 1",
+      "przed": "wykonywanie zobowiązań z tytułu poręczeń lub gwarancji udzielonych przez Skarb Państwa;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_30/ust_3/pkt_2",
+      "cytat": "art. 30 ust. 3 pkt 2",
+      "przed": "pokrycie kosztów dochodzenia wierzytelności Skarbu Państwa powstałych z tytułu wykonania umowy poręczenia lub gwarancji.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_12/ust_1@traci_moc",
+      "cytat": "art. 12 ust. 1",
+      "przed": null,
+      "po": "[Rada Ministrów, na wniosek ministra właściwego do spraw finansów publicznych, minister właściwy do spraw finansów publicznych lub Bank Gospodarstwa Krajowego mogą, w imieniu Skarbu Państwa, udzielać poręczenia lub gwarancji spełnienia przez emitenta świadczeń pieniężnych wynikających z wyemitowanych przez niego obligacji.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_30/ust_3/pkt_3",
+      "cytat": "art. 30 ust. 3 pkt 3",
+      "przed": "(uchylony)",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_12/ust_1~nowe@wejdzie_w_zycie",
+      "cytat": "art. 12 ust. 1",
+      "przed": null,
+      "po": "<Rada Ministrów, na wniosek ministra właściwego do spraw finansów publicznych, albo minister właściwy do spraw finansów publicznych mogą, w imieniu i na rachunek Skarbu Państwa, udzielać poręczenia lub gwarancji spełnienia przez emitenta świadczeń pieniężnych wynikających z wyemitowanych przez niego obligacji.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_30/ust_4",
+      "cytat": "art. 30 ust. 4",
+      "przed": "Środki gromadzone na rachunku, o którym mowa w ust. 1, mogą być wykorzystywane na sfinansowanie potrzeb pożyczkowych budżetu państwa oraz w związku z zarządzaniem długiem Skarbu Państwa.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_30/ust_5",
+      "cytat": "art. 30 ust. 5",
+      "przed": "W przypadkach, o których mowa w ust. 4, środki podlegają zwrotowi na rachunek, o którym mowa w ust. 1, w wysokości i terminie umożliwiających ich przeznaczenie na cele określone w ust. 3.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_12/ust_2a@traci_moc",
+      "cytat": "art. 12 ust. 2a",
+      "przed": null,
+      "po": "[W przypadku udzielenia poręczenia lub gwarancji, o których mowa w ust. 1, może być również udzielone poręczenie lub gwarancja wykonania zobowiązań wynikających z transakcji zabezpieczającej przed ryzykiem zmiany stopy procentowej lub ryzykiem walutowym, związanej z emisją obligacji objętą poręczeniem lub gwarancją Skarbu Państwa, jeżeli transakcja taka odpowiada standardom określonym przez Międzynarodowe Stowarzyszenie Swapów i Instrumentów Pochodnych lub Związek Banków Polskich.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_14@traci_moc",
+      "cytat": "art. 14",
+      "przed": null,
+      "po": "[Poręczenie lub gwarancja mogą być udzielone pod warunkiem przeznaczenia środków pochodzących z emisji obligacji na cele określone w art. 7.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/484#art_16",
+      "cytat": "art. 16",
+      "przed": "Do poręczenia i gwarancji stosuje się odpowiednio art. 3 ust. 4–7, art. 5 oraz art. 8.",
+      "po": "Do poręczenia i gwarancji stosuje się odpowiednio [art. 3 ust. 4–7, art. 5 oraz art. 8] <art. 3 ust. 2–8, art. 5, art. 7 oraz art. 8>.",
+      "slowa": [
+        [
+          "=",
+          "Do poręczenia i gwarancji stosuje się odpowiednio "
+        ],
+        [
+          "-",
+          "art."
+        ],
+        [
+          "+",
+          "art."
+        ],
+        [
+          "=",
+          " 3 ust. 4–7, art. 5 oraz art. "
+        ],
+        [
+          "-",
+          "8."
+        ],
+        [
+          "+",
+          "8."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#rozdz_5@traci_moc",
+      "cytat": "rozdz. 5",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_23@traci_moc",
+      "cytat": "art. 23",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_23/ust_1@traci_moc",
+      "cytat": "art. 23 ust. 1",
+      "przed": null,
+      "po": "Rada Ministrów może udzielać, na wniosek ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego, w imieniu Skarbu Państwa, nierezydentom [poręczeń] <gwarancji> wypłaty odszkodowania z tytułu zniszczenia, uszkodzenia lub kradzieży nieubezpieczonych eksponatów, których właścicielami lub uprawnionymi posiadaczami są te osoby, jeżeli eksponaty te składają się na wystawę artystyczną, organizowaną w Rzeczypospolitej Polskiej, a ich łączna wartość przekracza równowartość 500 000 euro.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#rozdz_8a",
+      "cytat": "rozdz. 8a",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_23/ust_2@traci_moc",
+      "cytat": "art. 23 ust. 2",
+      "przed": null,
+      "po": "[Poręczenie jest udzielane na wniosek organizatora wystawy.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34a",
+      "cytat": "art. 34a",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_23/ust_2~nowe@wejdzie_w_zycie",
+      "cytat": "art. 23 ust. 2",
+      "przed": null,
+      "po": "<Gwarancja jest udzielana na wniosek organizatora wystawy.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34a/ust_1",
+      "cytat": "art. 34a ust. 1",
+      "przed": "Bank Gospodarstwa Krajowego może udzielać, we własnym imieniu i na własny rachunek, poręczeń lub gwarancji w ramach rządowych programów poręczeniowo-gwarancyjnych, zwanych dalej „programami rządowymi”, obejmujących w szczególności projekty: – w tym realizowane z wykorzystaniem środków publicznych.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34a/ust_1/pkt_1",
+      "cytat": "art. 34a ust. 1 pkt 1",
+      "przed": "realizowane z wykorzystaniem środków pochodzących z funduszy Unii Europejskiej oraz międzynarodowych instytucji finansowych w rozumieniu art. 4 ust. 1 pkt 3 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2023 r. poz. 2488),",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34a/ust_1/pkt_2",
+      "cytat": "art. 34a ust. 1 pkt 2",
+      "przed": "infrastrukturalne,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#rozdz_6@traci_moc",
+      "cytat": "rozdz. 6",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34a/ust_1/pkt_3",
+      "cytat": "art. 34a ust. 1 pkt 3",
+      "przed": "związane z rozwojem sektora mikroprzedsiębiorców, małych i średnich przedsiębiorców,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_25@traci_moc",
+      "cytat": "art. 25",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34a/ust_1/pkt_4",
+      "cytat": "art. 34a ust. 1 pkt 4",
+      "przed": "z zakresu ochrony środowiska,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_25/ust_1@traci_moc",
+      "cytat": "art. 25 ust. 1",
+      "przed": null,
+      "po": "Tworzy się zasób majątkowy Skarbu Państwa, zwany dalej „zasobem”, przeznaczony na zaspokojenie roszczeń z tytułu poręczeń i gwarancji udzielanych przez Skarb Państwa.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34a/ust_1/pkt_5",
+      "cytat": "art. 34a ust. 1 pkt 5",
+      "przed": "w obszarze szkolnictwa wyższego i nauki,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_25/ust_2@traci_moc",
+      "cytat": "art. 25 ust. 2",
+      "przed": null,
+      "po": "(uchylony)",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34a/ust_1/pkt_6",
+      "cytat": "art. 34a ust. 1 pkt 6",
+      "przed": "z zakresu ochrony zdrowia",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_25/ust_3@traci_moc",
+      "cytat": "art. 25 ust. 3",
+      "przed": null,
+      "po": "Na zasób składają się akcje i udziały uzyskane w wyniku dochodzenia przez ministra właściwego do spraw finansów publicznych, w imieniu Skarbu Państwa, wierzytelności z tytułu udzielonych poręczeń i gwarancji oraz akcje i udziały w spółkach stanowiące własność Skarbu Państwa wyodrębnione przez Radę Ministrów do dnia 17 lipca 2009 r.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34a/ust_2",
+      "cytat": "art. 34a ust. 2",
+      "przed": "Poręczenie lub gwarancja, o których mowa w ust. 1, mogą stanowić pomoc publiczną, pomoc de minimis lub pomoc de minimis w rolnictwie lub rybołówstwie.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_25/ust_4@traci_moc",
+      "cytat": "art. 25 ust. 4",
+      "przed": null,
+      "po": "(uchylony)",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34a/ust_3",
+      "cytat": "art. 34a ust. 3",
+      "przed": "W ramach programów rządowych Bank Gospodarstwa Krajowego może obejmować, nabywać lub zbywać akcje (udziały) podmiotów udzielających poręczeń lub gwarancji za zobowiązania mikroprzedsiębiorców, małych i średnich przedsiębiorców, a także organizacji pożytku publicznego w rozumieniu przepisów ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2023 r. poz. 571) oraz obejmować lub zbywać akcje (udziały) we współtworzonych przez Bank Gospodarstwa Krajowego podmiotach mających udzielać poręczeń lub gwarancji za zobowiązania mikroprzedsiębiorców, małych i średnich przedsiębiorców, a także organizacji pożytku publicznego.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_25/ust_5@traci_moc",
+      "cytat": "art. 25 ust. 5",
+      "przed": null,
+      "po": "Prezes Rady Ministrów może wycofywać z zasobu akcje lub udziały, o których mowa w ust. 3, zastępując je jednocześnie innymi akcjami lub udziałami. Wartość akcji lub udziałów ustala się na podstawie ich wartości księgowej, a w przypadku akcji będących w obrocie zorganizowanym w rozumieniu ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2023 r. poz. 646, 825, 1723 i 1941) – na podstawie ich wartości rynkowej.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34a/ust_4",
+      "cytat": "art. 34a ust. 4",
+      "przed": "Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowe warunki oraz tryb udzielania w ramach programów rządowych w formie poręczeń lub gwarancji Banku Gospodarstwa Krajowego: – uwzględniając konieczność realizacji celów określonych w programach rządowych oraz efektywnego i skutecznego wykorzystania poszczególnych rodzajów pomocy, a także zapewnienia przejrzystości udzielania tej pomocy i jej zgodności z rynkiem wewnętrznym.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_25a@traci_moc",
+      "cytat": "art. 25a",
+      "przed": null,
+      "po": "(uchylony)",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34a/ust_4/pkt_1",
+      "cytat": "art. 34a ust. 4 pkt 1",
+      "przed": "pomocy publicznej,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_26@traci_moc",
+      "cytat": "art. 26",
+      "przed": null,
+      "po": "(uchylony)",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34a/ust_4/pkt_2",
+      "cytat": "art. 34a ust. 4 pkt 2",
+      "przed": "pomocy de minimis,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_27@traci_moc",
+      "cytat": "art. 27",
+      "przed": null,
+      "po": "Środki uzyskane ze zbycia akcji (udziałów) składających się na zasób mogą być przeznaczone jedynie na zaspokojenie roszczeń z tytułu poręczeń i gwarancji udzielonych przez Skarb Państwa.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34a/ust_4/pkt_3",
+      "cytat": "art. 34a ust. 4 pkt 3",
+      "przed": "pomocy de minimis w rolnictwie lub rybołówstwie",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_28@traci_moc",
+      "cytat": "art. 28",
+      "przed": null,
+      "po": "(uchylony)]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_29@traci_moc",
+      "cytat": "art. 29",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_29/ust_1@traci_moc",
+      "cytat": "art. 29 ust. 1",
+      "przed": null,
+      "po": "[Minister właściwy do spraw finansów publicznych wykonuje, ze środków budżetu państwa, zobowiązania z tytułu udzielonych przez Skarb Państwa poręczeń lub gwarancji, z zastrzeżeniem ust. 2.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_29/ust_2@traci_moc",
+      "cytat": "art. 29 ust. 2",
+      "przed": null,
+      "po": "W uzasadnionych przypadkach minister właściwy do spraw finansów publicznych wykonuje zobowiązania z tytułu poręczeń lub gwarancji udzielonych przez Skarb Państwa także ze środków zgromadzonych na rachunku rezerw poręczeniowych i gwarancyjnych Skarbu Państwa w Banku Gospodarstwa Krajowego.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_29/ust_3@traci_moc",
+      "cytat": "art. 29 ust. 3",
+      "przed": null,
+      "po": "Gospodarka finansowa środkami gromadzonymi na rachunku, o którym mowa w ust. 2, prowadzona jest przez ministra właściwego do spraw finansów publicznych, w imieniu Skarbu Państwa, na zasadach określonych w przepisach ustawy.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_29~nowe@wejdzie_w_zycie",
+      "cytat": "art. 29",
+      "przed": null,
+      "po": "<Minister właściwy do spraw finansów publicznych wykonuje ze środków budżetu państwa zobowiązania z tytułu udzielonych przez Skarb Państwa poręczeń lub gwarancji.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34ca",
+      "cytat": "art. 34ca",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_30@traci_moc",
+      "cytat": "art. 30",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34ca/ust_1",
+      "cytat": "art. 34ca ust. 1",
+      "przed": "Bank Gospodarstwa Krajowego:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_30/ust_1@traci_moc",
+      "cytat": "art. 30 ust. 1",
+      "przed": null,
+      "po": "[Minister właściwy do spraw finansów publicznych otworzy w Banku Gospodarstwa Krajowego rachunek rezerw poręczeniowych i gwarancyjnych Skarbu Państwa.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34ca/ust_1/pkt_1",
+      "cytat": "art. 34ca ust. 1 pkt 1",
+      "przed": "doszczegóławia na poziomie operacyjnym warunki udzielenia poręczeń i gwarancji w ramach programów rządowych, zawarte w umowie, o której mowa w art. 34c;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_30/ust_1a@traci_moc",
+      "cytat": "art. 30 ust. 1a",
+      "przed": null,
+      "po": "(uchylony)",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34ca/ust_1/pkt_2",
+      "cytat": "art. 34ca ust. 1 pkt 2",
+      "przed": "określa wzory wniosku o udzielenie poręczenia oraz wniosku o udzielenie gwarancji w ramach programów rządowych;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_30/ust_2@traci_moc",
+      "cytat": "art. 30 ust. 2",
+      "przed": null,
+      "po": "Na rachunku, o którym mowa w ust. 1, gromadzone są:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34ca/ust_1/pkt_3",
+      "cytat": "art. 34ca ust. 1 pkt 3",
+      "przed": "określa wzory umów poręczenia oraz gwarancji, udzielanych w ramach programów rządowych.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_30/ust_2/pkt_1@traci_moc",
+      "cytat": "art. 30 ust. 2 pkt 1",
+      "przed": null,
+      "po": "przychody ze sprzedaży akcji i udziałów, o których mowa w art. 25;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34ca/ust_2",
+      "cytat": "art. 34ca ust. 2",
+      "przed": "Do czynności związanych z udzielaniem poręczeń i gwarancji w ramach programów rządowych nie stosuje się przepisów ustawy z dnia 30 maja 2014 r. o prawach konsumenta (Dz. U. z 2023 r. poz. 2759) oraz przepisów art. 385¹–385⁵, art. 556¹–556⁵ i art. 576⁵ ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2023 r. poz. 1610, 1615, 1890 i 1933).",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_30/ust_2/pkt_2@traci_moc",
+      "cytat": "art. 30 ust. 2 pkt 2",
+      "przed": null,
+      "po": "odsetki z tytułu oprocentowania środków zgromadzonych na tym rachunku;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_30/ust_2/pkt_3@traci_moc",
+      "cytat": "art. 30 ust. 2 pkt 3",
+      "przed": null,
+      "po": "opłaty prowizyjne, o których mowa w art. 2c ust. 1.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_30/ust_2/pkt_4@traci_moc",
+      "cytat": "art. 30 ust. 2 pkt 4",
+      "przed": null,
+      "po": "(uchylony)",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_30/ust_3@traci_moc",
+      "cytat": "art. 30 ust. 3",
+      "przed": null,
+      "po": "Środki gromadzone na rachunku, o którym mowa w ust. 1, przeznaczane są na:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_30/ust_3/pkt_1@traci_moc",
+      "cytat": "art. 30 ust. 3 pkt 1",
+      "przed": null,
+      "po": "wykonywanie zobowiązań z tytułu poręczeń lub gwarancji udzielonych przez Skarb Państwa;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_30/ust_3/pkt_2@traci_moc",
+      "cytat": "art. 30 ust. 3 pkt 2",
+      "przed": null,
+      "po": "pokrycie kosztów dochodzenia wierzytelności Skarbu Państwa powstałych z tytułu wykonania umowy poręczenia lub gwarancji.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_30/ust_3/pkt_3@traci_moc",
+      "cytat": "art. 30 ust. 3 pkt 3",
+      "przed": null,
+      "po": "(uchylony)",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_30/ust_4@traci_moc",
+      "cytat": "art. 30 ust. 4",
+      "przed": null,
+      "po": "Środki gromadzone na rachunku, o którym mowa w ust. 1, mogą być wykorzystywane na sfinansowanie potrzeb pożyczkowych budżetu państwa oraz w związku z zarządzaniem długiem Skarbu Państwa.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_30/ust_5@traci_moc",
+      "cytat": "art. 30 ust. 5",
+      "przed": null,
+      "po": "W przypadkach, o których mowa w ust. 4, środki podlegają zwrotowi na rachunek, o którym mowa w ust. 1, w wysokości i terminie umożliwiających ich przeznaczenie na cele określone w ust. 3.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34f/ust_1",
+      "cytat": "art. 34f ust. 1",
+      "przed": "W związku z realizacją programów rządowych Bank Gospodarstwa Krajowego, w porozumieniu z ministrem właściwym do spraw finansów publicznych, przygotowuje roczny plan finansowy, odrębnie dla każdego programu rządowego.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34g/ust_2/pkt_1",
+      "cytat": "art. 34g ust. 2 pkt 1",
+      "przed": "pokrycie kosztów i wydatków związanych z udzielaniem poręczeń i gwarancji, w tym wypłat z tytułu udzielonych poręczeń i gwarancji stanowiących pomoc publiczną, pomoc de minimis lub pomoc de minimis w rolnictwie lub rybołówstwie, na rzecz mikroprzedsiębiorców, małych i średnich przedsiębiorców;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#rozdz_8a@traci_moc",
+      "cytat": "rozdz. 8a",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a@traci_moc",
+      "cytat": "art. 34a",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a/ust_1@traci_moc",
+      "cytat": "art. 34a ust. 1",
+      "przed": null,
+      "po": "[Bank Gospodarstwa Krajowego może udzielać, we własnym imieniu i na własny rachunek, poręczeń lub gwarancji w ramach rządowych programów poręczeniowo-gwarancyjnych, zwanych dalej „programami rządowymi”, obejmujących w szczególności projekty: – w tym realizowane z wykorzystaniem środków publicznych.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a/ust_1/pkt_1@traci_moc",
+      "cytat": "art. 34a ust. 1 pkt 1",
+      "przed": null,
+      "po": "realizowane z wykorzystaniem środków pochodzących z funduszy Unii Europejskiej oraz międzynarodowych instytucji finansowych w rozumieniu art. 4 ust. 1 pkt 3 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2023 r. poz. 2488),",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a/ust_1/pkt_2@traci_moc",
+      "cytat": "art. 34a ust. 1 pkt 2",
+      "przed": null,
+      "po": "infrastrukturalne,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a/ust_1/pkt_3@traci_moc",
+      "cytat": "art. 34a ust. 1 pkt 3",
+      "przed": null,
+      "po": "związane z rozwojem sektora mikroprzedsiębiorców, małych i średnich przedsiębiorców,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a/ust_1/pkt_4@traci_moc",
+      "cytat": "art. 34a ust. 1 pkt 4",
+      "przed": null,
+      "po": "z zakresu ochrony środowiska,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a/ust_1/pkt_5@traci_moc",
+      "cytat": "art. 34a ust. 1 pkt 5",
+      "przed": null,
+      "po": "w obszarze szkolnictwa wyższego i nauki,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a/ust_1/pkt_6@traci_moc",
+      "cytat": "art. 34a ust. 1 pkt 6",
+      "przed": null,
+      "po": "z zakresu ochrony zdrowia",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a/ust_2@traci_moc",
+      "cytat": "art. 34a ust. 2",
+      "przed": null,
+      "po": "Poręczenie lub gwarancja, o których mowa w ust. 1, mogą stanowić pomoc publiczną, pomoc de minimis lub pomoc de minimis w rolnictwie lub rybołówstwie.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a/ust_3@traci_moc",
+      "cytat": "art. 34a ust. 3",
+      "przed": null,
+      "po": "W ramach programów rządowych Bank Gospodarstwa Krajowego może obejmować, nabywać lub zbywać akcje (udziały) podmiotów udzielających poręczeń lub gwarancji za zobowiązania mikroprzedsiębiorców, małych i średnich przedsiębiorców, a także organizacji pożytku publicznego w rozumieniu przepisów ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2023 r. poz. 571) oraz obejmować lub zbywać akcje (udziały) we współtworzonych przez Bank Gospodarstwa Krajowego podmiotach mających udzielać poręczeń lub gwarancji za zobowiązania mikroprzedsiębiorców, małych i średnich przedsiębiorców, a także organizacji pożytku publicznego.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a/ust_4@traci_moc",
+      "cytat": "art. 34a ust. 4",
+      "przed": null,
+      "po": "Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowe warunki oraz tryb udzielania w ramach programów rządowych w formie poręczeń lub gwarancji Banku Gospodarstwa Krajowego: – uwzględniając konieczność realizacji celów określonych w programach rządowych oraz efektywnego i skutecznego wykorzystania poszczególnych rodzajów pomocy, a także zapewnienia przejrzystości udzielania tej pomocy i jej zgodności z rynkiem wewnętrznym.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a/ust_4/pkt_1@traci_moc",
+      "cytat": "art. 34a ust. 4 pkt 1",
+      "przed": null,
+      "po": "pomocy publicznej,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a/ust_4/pkt_2@traci_moc",
+      "cytat": "art. 34a ust. 4 pkt 2",
+      "przed": null,
+      "po": "pomocy de minimis,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a/ust_4/pkt_3@traci_moc",
+      "cytat": "art. 34a ust. 4 pkt 3",
+      "przed": null,
+      "po": "pomocy de minimis w rolnictwie lub rybołówstwie",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a~nowe@wejdzie_w_zycie",
+      "cytat": "art. 34a",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a~nowe/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 34a ust. 1",
+      "przed": null,
+      "po": "<Bank Gospodarstwa Krajowego może udzielać, we własnym imieniu i na własny rachunek, poręczeń lub gwarancji Banku Gospodarstwa Krajowego w ramach rządowych programów poręczeniowo-gwarancyjnych obejmujących w szczególności projekty: – w tym realizowane z wykorzystaniem środków publicznych.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a~nowe/ust_1/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 34a ust. 1 pkt 1",
+      "przed": null,
+      "po": "realizowane z wykorzystaniem środków pochodzących z funduszy Unii Europejskiej oraz międzynarodowych instytucji finansowych,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a~nowe/ust_1/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 34a ust. 1 pkt 2",
+      "przed": null,
+      "po": "infrastrukturalne,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a~nowe/ust_1/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 34a ust. 1 pkt 3",
+      "przed": null,
+      "po": "związane z rozwojem sektora mikroprzedsiębiorców, małych i średnich przedsiębiorców,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a~nowe/ust_1/pkt_4@wejdzie_w_zycie",
+      "cytat": "art. 34a ust. 1 pkt 4",
+      "przed": null,
+      "po": "z zakresu ochrony środowiska,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a~nowe/ust_1/pkt_5@wejdzie_w_zycie",
+      "cytat": "art. 34a ust. 1 pkt 5",
+      "przed": null,
+      "po": "w obszarze szkolnictwa wyższego i nauki,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a~nowe/ust_1/pkt_6@wejdzie_w_zycie",
+      "cytat": "art. 34a ust. 1 pkt 6",
+      "przed": null,
+      "po": "z zakresu ochrony zdrowia",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a~nowe/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 34a ust. 2",
+      "przed": null,
+      "po": "Poręczenia lub gwarancje Banku Gospodarstwa Krajowego mogą stanowić pomoc publiczną, pomoc de minimis lub pomoc de minimis w rolnictwie lub rybołówstwie.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a~nowe/ust_3@wejdzie_w_zycie",
+      "cytat": "art. 34a ust. 3",
+      "przed": null,
+      "po": "W ramach rządowych programów poręczeniowo-gwarancyjnych Bank Gospodarstwa Krajowego może obejmować, nabywać lub zbywać akcje (udziały) podmiotów udzielających poręczeń lub gwarancji za zobowiązania mikroprzedsiębiorców, małych i średnich przedsiębiorców, a także organizacji pożytku publicznego w rozumieniu przepisów ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338 oraz z 2026 r. poz. 1040) oraz obejmować lub zbywać akcje (udziały) we współtworzonych przez Bank Gospodarstwa Krajowego podmiotach mających udzielać poręczeń lub gwarancji za zobowiązania mikroprzedsiębiorców, małych i średnich przedsiębiorców, a także organizacji pożytku publicznego w rozumieniu przepisów ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a~nowe/ust_4@wejdzie_w_zycie",
+      "cytat": "art. 34a ust. 4",
+      "przed": null,
+      "po": "Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowe warunki i tryb udzielania poręczeń lub gwarancji Banku Gospodarstwa Krajowego stanowiących: – uwzględniając konieczność realizacji celów określonych w rządowych programach poręczeniowo-gwarancyjnych oraz efektywnego i skutecznego wykorzystania poszczególnych rodzajów pomocy, a także zapewnienia przejrzystości udzielania tej pomocy i jej zgodności z rynkiem wewnętrznym.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_34h/ust_2a",
+      "cytat": "art. 34h ust. 2a",
+      "przed": "Minister właściwy do spraw gospodarki w porozumieniu z ministrem właściwym do spraw finansów publicznych zatwierdza plan finansowy Funduszu w terminie do dnia 31 lipca roku poprzedzającego rok, którego dotyczy ten plan.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a~nowe/ust_4/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 34a ust. 4 pkt 1",
+      "przed": null,
+      "po": "pomoc publiczną,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a~nowe/ust_4/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 34a ust. 4 pkt 2",
+      "przed": null,
+      "po": "pomoc de minimis,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34a~nowe/ust_4/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 34a ust. 4 pkt 3",
+      "przed": null,
+      "po": "pomoc de minimis w rolnictwie lub rybołówstwie",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/484#art_34b",
+      "cytat": "art. 34b",
+      "przed": "Do poręczenia i gwarancji stosuje się odpowiednio art. 2b ust. 1.",
+      "po": "Do [poręczenia i gwarancji] <poręczeń lub gwarancji Banku Gospodarstwa Krajowego> stosuje się odpowiednio art. 2b ust. 1.",
+      "slowa": [
+        [
+          "=",
+          "Do "
+        ],
+        [
+          "-",
+          "poręczenia"
+        ],
+        [
+          "+",
+          "poręczenia"
+        ],
+        [
+          "=",
+          " i "
+        ],
+        [
+          "+",
+          "gwarancji stosuje się "
+        ],
+        [
+          "=",
+          "gwarancji"
+        ],
+        [
+          "+",
+          " art. 2b ust."
+        ],
+        [
+          "=",
+          " stosuje się odpowiednio art. 2b ust. 1."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/484#art_34c/pkt_1",
+      "cytat": "art. 34c pkt 1",
+      "przed": "szczegółowe warunki i tryb udzielania poręczeń i gwarancji;",
+      "po": "szczegółowe warunki i tryb udzielania [poręczeń i gwarancji] <poręczeń lub gwarancji Banku Gospodarstwa Krajowego>;",
+      "slowa": [
+        [
+          "=",
+          "szczegółowe warunki i tryb udzielania "
+        ],
+        [
+          "-",
+          "poręczeń"
+        ],
+        [
+          "+",
+          "poręczeń"
+        ],
+        [
+          "=",
+          " i "
+        ],
+        [
+          "-",
+          "gwarancji;"
+        ],
+        [
+          "+",
+          "gwarancji;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/484#art_34c/pkt_2",
+      "cytat": "art. 34c pkt 2",
+      "przed": "wysokość, warunki i tryb pobierania opłat prowizyjnych z tytułu udzielonych poręczeń i gwarancji;",
+      "po": "wysokość, warunki i tryb pobierania opłat prowizyjnych z tytułu udzielonych [poręczeń i gwarancji] <poręczeń lub gwarancji Banku Gospodarstwa Krajowego>;",
+      "slowa": [
+        [
+          "=",
+          "wysokość, warunki i tryb pobierania opłat prowizyjnych z tytułu udzielonych "
+        ],
+        [
+          "-",
+          "poręczeń"
+        ],
+        [
+          "+",
+          "poręczeń"
+        ],
+        [
+          "=",
+          " i "
+        ],
+        [
+          "-",
+          "gwarancji;"
+        ],
+        [
+          "+",
+          "gwarancji;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34ca@traci_moc",
+      "cytat": "art. 34ca",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34ca/ust_1@traci_moc",
+      "cytat": "art. 34ca ust. 1",
+      "przed": null,
+      "po": "[Bank Gospodarstwa Krajowego:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34ca/ust_1/pkt_1@traci_moc",
+      "cytat": "art. 34ca ust. 1 pkt 1",
+      "przed": null,
+      "po": "doszczegóławia na poziomie operacyjnym warunki udzielenia poręczeń i gwarancji w ramach programów rządowych, zawarte w umowie, o której mowa w art. 34c;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34ca/ust_1/pkt_2@traci_moc",
+      "cytat": "art. 34ca ust. 1 pkt 2",
+      "przed": null,
+      "po": "określa wzory wniosku o udzielenie poręczenia oraz wniosku o udzielenie gwarancji w ramach programów rządowych;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34ca/ust_1/pkt_3@traci_moc",
+      "cytat": "art. 34ca ust. 1 pkt 3",
+      "przed": null,
+      "po": "określa wzory umów poręczenia oraz gwarancji, udzielanych w ramach programów rządowych.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34ca/ust_2@traci_moc",
+      "cytat": "art. 34ca ust. 2",
+      "przed": null,
+      "po": "Do czynności związanych z udzielaniem poręczeń i gwarancji w ramach programów rządowych nie stosuje się przepisów ustawy z dnia 30 maja 2014 r. o prawach konsumenta (Dz. U. z 2023 r. poz. 2759) oraz przepisów art. 385¹–385⁵, art. 556¹–556⁵ i art. 576⁵ ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2023 r. poz. 1610, 1615, 1890 i 1933).",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/484#art_34ca/ust_5",
+      "cytat": "art. 34ca ust. 5",
+      "przed": "Roszczenia Banku Gospodarstwa Krajowego związane z poręczeniem lub gwarancją udzielonymi w ramach programów rządowych, w tym roszczenie o zwrot kwot z tytułu wypłaty poręczenia lub gwarancji przysługujące Bankowi Gospodarstwa Krajowego wobec podmiotu, za zobowiązanie którego udzielono poręczenia lub gwarancji, przedawniają się z upływem sześciu lat od dnia wypłaty poręczenia lub gwarancji.",
+      "po": "Roszczenia Banku Gospodarstwa Krajowego związane z poręczeniem lub gwarancją udzielonymi w ramach programów rządowych, w tym roszczenie o zwrot kwot z tytułu wypłaty poręczenia lub gwarancji przysługujące Bankowi Gospodarstwa Krajowego wobec podmiotu, za zobowiązanie którego udzielono poręczenia lub gwarancji, przedawniają się z upływem sześciu lat od dnia wypłaty poręczenia lub gwarancji.]",
+      "slowa": [
+        [
+          "=",
+          "Roszczenia Banku Gospodarstwa Krajowego związane z poręczeniem lub gwarancją udzielonymi w ramach programów rządowych, w tym roszczenie o zwrot kwot z tytułu wypłaty poręczenia lub gwarancji przysługujące Bankowi Gospodarstwa Krajowego wobec podmiotu, za zobowiązanie którego udzielono poręczenia lub gwarancji, przedawniają się z upływem sześciu lat od dnia wypłaty poręczenia lub "
+        ],
+        [
+          "-",
+          "gwarancji."
+        ],
+        [
+          "+",
+          "gwarancji."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34ca~nowe@wejdzie_w_zycie",
+      "cytat": "art. 34ca",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34ca~nowe/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 34ca ust. 1",
+      "przed": null,
+      "po": "<Bank Gospodarstwa Krajowego w zakresie poręczeń lub gwarancji Banku Gospodarstwa Krajowego:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34ca~nowe/ust_1/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 34ca ust. 1 pkt 1",
+      "przed": null,
+      "po": "uszczegóławia na poziomie operacyjnym warunki i tryb udzielania poręczeń lub gwarancji Banku Gospodarstwa Krajowego określone w umowie, o której mowa w art. 34c;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34ca~nowe/ust_1/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 34ca ust. 1 pkt 2",
+      "przed": null,
+      "po": "określa wzór wniosku o udzielenie poręczenia oraz wzór wniosku o udzielenie gwarancji;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34ca~nowe/ust_1/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 34ca ust. 1 pkt 3",
+      "przed": null,
+      "po": "określa wzór umowy poręczenia oraz wzór umowy gwarancji.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34ca~nowe/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 34ca ust. 2",
+      "przed": null,
+      "po": "Do czynności związanych z udzielaniem poręczeń lub gwarancji Banku Gospodarstwa Krajowego nie stosuje się przepisów ustawy z dnia 30 maja 2014 r. o prawach konsumenta (Dz. U. z 2026 r. poz. 1244 i 1353) oraz przepisów art. 385¹–385⁵ i art. 556¹–556⁵ ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795).",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34ca~nowe/ust_3@wejdzie_w_zycie",
+      "cytat": "art. 34ca ust. 3",
+      "przed": null,
+      "po": "Bank Gospodarstwa Krajowego może powierzyć dochodzenie roszczeń związanych z poręczeniami lub gwarancjami Banku Gospodarstwa Krajowego bankowi lub instytucji finansowej, przy czym wykonywanie przez bank lub instytucję finansową tych czynności nie wymaga zmiany statutu ani innego aktu stanowiącego podstawę działalności tych podmiotów.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34ca~nowe/ust_4@wejdzie_w_zycie",
+      "cytat": "art. 34ca ust. 4",
+      "przed": null,
+      "po": "Podmioty, o których mowa w ust. 3, w przypadku czynności w zakresie dochodzenia roszczeń związanych z poręczeniami lub gwarancjami Banku Gospodarstwa Krajowego mogą:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34ca~nowe/ust_4/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 34ca ust. 4 pkt 1",
+      "przed": null,
+      "po": "wykonywać je samodzielnie, w tym udzielając pełnomocnictwa procesowego do ich dochodzenia w imieniu Banku Gospodarstwa Krajowego swoim pracownikom, radcom prawnym lub adwokatom, lub",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34ca~nowe/ust_4/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 34ca ust. 4 pkt 2",
+      "przed": null,
+      "po": "powierzyć ich wykonywanie innemu podmiotowi, za zgodą Banku Gospodarstwa Krajowego.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34ca~nowe/ust_5@wejdzie_w_zycie",
+      "cytat": "art. 34ca ust. 5",
+      "przed": null,
+      "po": "Roszczenia Banku Gospodarstwa Krajowego związane z poręczeniami lub gwarancjami Banku Gospodarstwa Krajowego, w tym roszczenie o zwrot kwot z tytułu wypłaty poręczenia lub gwarancji przysługujące Bankowi Gospodarstwa Krajowego wobec podmiotu, za którego zobowiązanie udzielono poręczenia lub gwarancji, przedawniają się z upływem 6 lat od dnia wypłaty poręczenia lub gwarancji.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34ca~nowe/ust_6@wejdzie_w_zycie",
+      "cytat": "art. 34ca ust. 6",
+      "przed": null,
+      "po": "W przypadku stwierdzenia przez Bank Gospodarstwa Krajowego, że pomoc, o której mowa w art. 34a ust. 2, została udzielona z naruszeniem art. 108 ust. 3 Traktatu o funkcjonowaniu Unii Europejskiej, Bank Gospodarstwa Krajowego dochodzi od podmiotu, któremu taka pomoc została udzielona, zwrotu kwoty stanowiącej równowartość tej pomocy w zakresie, w jakim pomoc ta stanowi pomoc udzieloną z naruszeniem tego przepisu, wraz z odsetkami w wysokości określonej jak dla zaległości podatkowych, liczonymi od dnia jej udzielenia.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34ca~nowe/ust_7@wejdzie_w_zycie",
+      "cytat": "art. 34ca ust. 7",
+      "przed": null,
+      "po": "Roszczenie Banku Gospodarstwa Krajowego z tytułu pomocy, o której mowa w art. 34a ust. 2, udzielonej z naruszeniem art. 108 ust. 3 Traktatu o funkcjonowaniu Unii Europejskiej przedawnia się z upływem 10 lat od dnia udzielenia tej pomocy.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/484#art_34d/ust_1",
+      "cytat": "art. 34d ust. 1",
+      "przed": "Bank Gospodarstwa Krajowego przekazuje ministrowi właściwemu do spraw finansów publicznych półroczne informacje o udzielonych poręczeniach i gwarancjach.",
+      "po": "Bank Gospodarstwa Krajowego przekazuje ministrowi właściwemu do spraw finansów publicznych półroczne informacje o udzielonych [poręczeniach i gwarancjach] <poręczeniach lub gwarancjach Banku Gospodarstwa Krajowego>.",
+      "slowa": [
+        [
+          "=",
+          "Bank Gospodarstwa Krajowego przekazuje ministrowi właściwemu do spraw finansów publicznych półroczne informacje o udzielonych "
+        ],
+        [
+          "-",
+          "poręczeniach"
+        ],
+        [
+          "+",
+          "poręczeniach"
+        ],
+        [
+          "=",
+          " i "
+        ],
+        [
+          "-",
+          "gwarancjach."
+        ],
+        [
+          "+",
+          "gwarancjach."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/484#art_34e",
+      "cytat": "art. 34e",
+      "przed": "W celu realizacji programów rządowych minister właściwy do spraw finansów publicznych przekazuje środki na zwiększenie funduszu statutowego Banku Gospodarstwa Krajowego, mając na względzie konieczność pokrycia ryzyka działalności bankowej ponoszonego przez Bank Gospodarstwa Krajowego w związku z realizacją tych programów.",
+      "po": "W celu realizacji [programów rządowych] <rządowych programów poręczeniowo-gwarancyjnych> minister właściwy do spraw finansów publicznych przekazuje środki na zwiększenie funduszu statutowego Banku Gospodarstwa Krajowego, mając na względzie konieczność pokrycia ryzyka działalności bankowej ponoszonego przez Bank Gospodarstwa Krajowego w związku z realizacją tych programów.",
+      "slowa": [
+        [
+          "=",
+          "W celu realizacji "
+        ],
+        [
+          "+",
+          "programów rządowych minister "
+        ],
+        [
+          "=",
+          "programów "
+        ],
+        [
+          "-",
+          "rządowych"
+        ],
+        [
+          "+",
+          "do"
+        ],
+        [
+          "=",
+          " minister właściwy do spraw finansów publicznych przekazuje środki na zwiększenie funduszu statutowego Banku Gospodarstwa Krajowego, mając na względzie konieczność pokrycia ryzyka działalności bankowej ponoszonego przez Bank Gospodarstwa Krajowego w związku z realizacją tych programów."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34f/ust_1@traci_moc",
+      "cytat": "art. 34f ust. 1",
+      "przed": null,
+      "po": "[W związku z realizacją programów rządowych Bank Gospodarstwa Krajowego, w porozumieniu z ministrem właściwym do spraw finansów publicznych, przygotowuje roczny plan finansowy, odrębnie dla każdego programu rządowego.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34f/ust_1~nowe@wejdzie_w_zycie",
+      "cytat": "art. 34f ust. 1",
+      "przed": null,
+      "po": "<Bank Gospodarstwa Krajowego w porozumieniu z ministrem właściwym do spraw finansów publicznych opracowuje roczny plan finansowy, odrębnie dla każdego rządowego programu poręczeniowo-gwarancyjnego, w terminie do dnia 30 września roku poprzedzającego rok, którego dotyczy ten plan.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34f/ust_1a@wejdzie_w_zycie",
+      "cytat": "art. 34f ust. 1a",
+      "przed": null,
+      "po": "<Minister właściwy do spraw finansów publicznych zatwierdza plan finansowy, o którym mowa w ust. 1, w terminie do dnia 15 listopada roku poprzedzającego rok, którego dotyczy ten plan.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/484#art_34f/ust_2/pkt_1",
+      "cytat": "art. 34f ust. 2 pkt 1",
+      "przed": "łączną kwotę, do wysokości której Bank Gospodarstwa Krajowego może udzielać poręczeń i gwarancji;",
+      "po": "łączną kwotę, do wysokości której Bank Gospodarstwa Krajowego może udzielać [poręczeń i gwarancji] <poręczeń lub gwarancji Banku Gospodarstwa Krajowego>;",
+      "slowa": [
+        [
+          "=",
+          "łączną kwotę, do wysokości której Bank Gospodarstwa Krajowego może udzielać "
+        ],
+        [
+          "-",
+          "poręczeń"
+        ],
+        [
+          "+",
+          "poręczeń"
+        ],
+        [
+          "=",
+          " i "
+        ],
+        [
+          "-",
+          "gwarancji;"
+        ],
+        [
+          "+",
+          "gwarancji;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/484#art_34f/ust_2/pkt_2",
+      "cytat": "art. 34f ust. 2 pkt 2",
+      "przed": "przewidywaną kwotę kosztów i wydatków wynikających z udzielanych poręczeń i gwarancji;",
+      "po": "przewidywaną kwotę kosztów i wydatków wynikających z udzielanych [poręczeń i gwarancji] <poręczeń lub gwarancji Banku Gospodarstwa Krajowego>;",
+      "slowa": [
+        [
+          "=",
+          "przewidywaną kwotę kosztów i wydatków wynikających z udzielanych "
+        ],
+        [
+          "-",
+          "poręczeń"
+        ],
+        [
+          "+",
+          "poręczeń"
+        ],
+        [
+          "=",
+          " i "
+        ],
+        [
+          "-",
+          "gwarancji;"
+        ],
+        [
+          "+",
+          "gwarancji;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/484#art_34f/ust_2/pkt_3",
+      "cytat": "art. 34f ust. 2 pkt 3",
+      "przed": "planowaną kwotę zaangażowania Banku Gospodarstwa Krajowego w akcje (udziały) podmiotów, o których mowa w art. 34a ust. 3, o ile dany program przewiduje takie zaangażowanie;",
+      "po": "planowaną kwotę zaangażowania Banku Gospodarstwa Krajowego w akcje (udziały) podmiotów, o których mowa w art. 34a ust. 3, o ile dany [program] <rządowy program poręczeniowo-gwarancyjny> przewiduje takie zaangażowanie;",
+      "slowa": [
+        [
+          "=",
+          "planowaną kwotę zaangażowania Banku Gospodarstwa Krajowego w akcje (udziały) podmiotów, o których mowa w art. 34a ust. 3, o ile dany "
+        ],
+        [
+          "+",
+          "program przewiduje "
+        ],
+        [
+          "=",
+          "program"
+        ],
+        [
+          "+",
+          " zaangażowanie;"
+        ],
+        [
+          "=",
+          " przewiduje takie zaangażowanie;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/484#art_34f/ust_2/pkt_4",
+      "cytat": "art. 34f ust. 2 pkt 4",
+      "przed": "przewidywaną kwotę wypłat z tytułu udzielonych poręczeń i gwarancji.",
+      "po": "przewidywaną kwotę wypłat z tytułu udzielonych [poręczeń i gwarancji] <poręczeń lub gwarancji Banku Gospodarstwa Krajowego>.",
+      "slowa": [
+        [
+          "=",
+          "przewidywaną kwotę wypłat z tytułu udzielonych "
+        ],
+        [
+          "-",
+          "poręczeń"
+        ],
+        [
+          "+",
+          "poręczeń"
+        ],
+        [
+          "=",
+          " i "
+        ],
+        [
+          "-",
+          "gwarancji."
+        ],
+        [
+          "+",
+          "gwarancji."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34g/ust_2/pkt_1@traci_moc",
+      "cytat": "art. 34g ust. 2 pkt 1",
+      "przed": null,
+      "po": "[pokrycie kosztów i wydatków związanych z udzielaniem poręczeń i gwarancji, w tym wypłat z tytułu udzielonych poręczeń i gwarancji stanowiących pomoc publiczną, pomoc de minimis lub pomoc de minimis w rolnictwie lub rybołówstwie, na rzecz mikroprzedsiębiorców, małych i średnich przedsiębiorców;]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34g/ust_2/pkt_1~nowe@wejdzie_w_zycie",
+      "cytat": "art. 34g ust. 2 pkt 1",
+      "przed": null,
+      "po": "<pokrycie kosztów i wydatków związanych z udzielaniem poręczeń lub gwarancji Banku Gospodarstwa Krajowego, w tym wypłat z tytułu udzielonych poręczeń lub gwarancji Banku Gospodarstwa Krajowego stanowiących pomoc publiczną, pomoc de minimis lub pomoc de minimis w rolnictwie lub rybołówstwie, na rzecz mikroprzedsiębiorców, małych i średnich przedsiębiorców;>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/484#art_34g/ust_3/pkt_2",
+      "cytat": "art. 34g ust. 3 pkt 2",
+      "przed": "opłat prowizyjnych za poręczenia i gwarancje finansowane ze środków Funduszu;",
+      "po": "opłat prowizyjnych za [poręczenia i gwarancje] <poręczenia lub gwarancje Banku Gospodarstwa Krajowego> finansowane ze środków Funduszu;",
+      "slowa": [
+        [
+          "=",
+          "opłat prowizyjnych za "
+        ],
+        [
+          "-",
+          "poręczenia"
+        ],
+        [
+          "+",
+          "poręczenia"
+        ],
+        [
+          "=",
+          " i "
+        ],
+        [
+          "+",
+          "gwarancje finansowane ze "
+        ],
+        [
+          "=",
+          "gwarancje"
+        ],
+        [
+          "+",
+          " Funduszu;"
+        ],
+        [
+          "=",
+          " finansowane ze środków Funduszu;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/484#art_34ga/ust_3",
+      "cytat": "art. 34ga ust. 3",
+      "przed": "Za zobowiązania Banku Gospodarstwa Krajowego z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji, o których mowa w ust. 1, mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy, z zastrzeżeniem, że wymogu, o którym mowa w art. 7 ust. 2 pkt 2, w zakresie, w jakim wymaga się, aby środki przeznaczone na spłatę kredytu pochodziły ze źródeł innych niż budżet państwa, oraz art. 8 nie stosuje się.",
+      "po": "Za zobowiązania Banku Gospodarstwa Krajowego z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji, o których mowa w ust. 1, mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy, z zastrzeżeniem, że wymogu, o którym mowa w art. 7 ust. 2 [pkt 2] <pkt 1>, w zakresie, w jakim wymaga się, aby środki przeznaczone na spłatę kredytu pochodziły ze źródeł innych niż budżet państwa, oraz art. 8 nie stosuje się.",
+      "slowa": [
+        [
+          "=",
+          "Za zobowiązania Banku Gospodarstwa Krajowego z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji, o których mowa w ust. 1, mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy, z zastrzeżeniem, że wymogu, o którym mowa w art. 7 ust. 2 "
+        ],
+        [
+          "-",
+          "pkt"
+        ],
+        [
+          "+",
+          "pkt"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "2,"
+        ],
+        [
+          "+",
+          "2, w zakresie,"
+        ],
+        [
+          "=",
+          " w zakresie, w jakim wymaga się, aby środki przeznaczone na spłatę kredytu pochodziły ze źródeł innych niż budżet państwa, oraz art. 8 nie stosuje się."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_43/ust_1",
+      "cytat": "art. 43 ust. 1",
+      "przed": "Minister właściwy do spraw finansów publicznych, w imieniu Skarbu Państwa, wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umowy poręczenia lub gwarancji na zasadach, warunkach i w trybie określonych w innych ustawach, z zastrzeżeniem ust. 2.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34h/ust_2a@traci_moc",
+      "cytat": "art. 34h ust. 2a",
+      "przed": null,
+      "po": "[Minister właściwy do spraw gospodarki w porozumieniu z ministrem właściwym do spraw finansów publicznych zatwierdza plan finansowy Funduszu w terminie do dnia 31 lipca roku poprzedzającego rok, którego dotyczy ten plan.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34h/ust_2a~nowe@wejdzie_w_zycie",
+      "cytat": "art. 34h ust. 2a",
+      "przed": null,
+      "po": "<Minister właściwy do spraw finansów publicznych w porozumieniu z ministrem właściwym do spraw gospodarki zatwierdza plan finansowy Funduszu w terminie do dnia 31 lipca roku poprzedzającego rok, którego dotyczy ten plan.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i@wejdzie_w_zycie",
+      "cytat": "art. 34i",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 1",
+      "przed": null,
+      "po": "<Bank Gospodarstwa Krajowego przeprowadza badanie obejmujące ocenę efektywności i użyteczności udzielonych poręczeń lub gwarancji Banku Gospodarstwa Krajowego dotyczących zobowiązań zaciągniętych przez podmioty będące przedsiębiorcami w rozumieniu art. 4 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2026 r. poz. 1484 i 1542), w szczególności z uwzględnieniem ich wpływu na działalność podmiotów, za których zobowiązania udzielono poręczenia lub gwarancji Banku Gospodarstwa Krajowego, mając na uwadze gospodarność i zasadność wydatkowania środków publicznych na realizację rządowego programu poręczeniowo-gwarancyjnego i skuteczność tego programu, zwane dalej „badaniem ewaluacyjnym”.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 2",
+      "przed": null,
+      "po": "Badanie ewaluacyjne jest przeprowadzane w formie ankietowej, na podstawie pozyskiwanych od podmiotów, o których mowa w ust. 1, informacji dotyczących wpływu udzielonych tym podmiotom poręczeń lub gwarancji Banku Gospodarstwa Krajowego na ich działalność, w szczególności w zakresie wprowadzenia na rynek nowych produktów lub usług, pozyskania nowych rynków zbytu, wdrożenia innowacji, realizacji inwestycji, utrzymania lub poprawy płynności finansowej, utworzenia lub utrzymania miejsc pracy oraz dostępności i warunków finansowania działalności gospodarczej.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_3@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 3",
+      "przed": null,
+      "po": "Informacje, o których mowa w ust. 2, mogą obejmować informacje stanowiące tajemnicę przedsiębiorstwa w rozumieniu art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2026 r. poz. 85). Ujawnienie, wykorzystanie lub pozyskanie takich informacji w ramach badania ewaluacyjnego nie stanowi czynu nieuczciwej konkurencji w rozumieniu przepisów tej ustawy.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_4@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 4",
+      "przed": null,
+      "po": "Podmiot, za którego zobowiązania Bank Gospodarstwa Krajowego udzielił poręczenia lub gwarancji Banku Gospodarstwa Krajowego, jest obowiązany do poddania się badaniu ewaluacyjnemu, w tym przekazywania informacji, o których mowa w ust. 2, w zakresie określonym przez Bank Gospodarstwa Krajowego, niezbędnym do przeprowadzenia badania ewaluacyjnego.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_5@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 5",
+      "przed": null,
+      "po": "Kategorie informacji, o których mowa w ust. 2, Bank Gospodarstwa Krajowego określa we wzorach wniosków, o których mowa w art. 34ca ust. 1 pkt 2.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_6@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 6",
+      "przed": null,
+      "po": "Badanie ewaluacyjne jest przeprowadzane: – przy czym ostatnie badanie ewaluacyjne może być przeprowadzone niepóźniej niż w terminie roku od dnia upływu terminu ważności poręczenia lub gwarancji Banku Gospodarstwa Krajowego.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_6/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 6 pkt 1",
+      "przed": null,
+      "po": "w terminie określonym w umowie zawartej z podmiotem zarządzającym rządowym programem poręczeniowo-gwarancyjnym,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_6/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 6 pkt 2",
+      "przed": null,
+      "po": "nieczęściej niż raz w roku – w przypadku gdy umowa, o której mowa w pkt 1, nie określa terminu przeprowadzenia badania ewaluacyjnego",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_7@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 7",
+      "przed": null,
+      "po": "Bank Gospodarstwa Krajowego może zlecić przeprowadzenie badania ewaluacyjnego podmiotowi, który prowadzi takie badania.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_46/pkt_4",
+      "cytat": "art. 46 pkt 4",
+      "przed": "liczbie i wartości akcji (udziałów) składających się na zasób;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_8@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 8",
+      "przed": null,
+      "po": "Podmiot, któremu Bank Gospodarstwa Krajowego zlecił przeprowadzenie badania ewaluacyjnego, może przetwarzać dane podmiotu obowiązanego do poddania się badaniu ewaluacyjnemu, w tym dane osobowe obejmujące:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_46/pkt_5",
+      "cytat": "art. 46 pkt 5",
+      "przed": "wykorzystaniu środków gromadzonych na rachunku, o którym mowa w art. 29 ust. 2.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_8/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 8 pkt 1",
+      "przed": null,
+      "po": "imię (imiona) i nazwisko;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_8/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 8 pkt 2",
+      "przed": null,
+      "po": "numer identyfikacji podatkowej;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/484#art_47a",
+      "cytat": "art. 47a",
+      "przed": "W przypadku zapłaty przez Bank Gospodarstwa Krajowego kwoty z tytułu gwarancji lub poręczenia spłaty kredytu, udzielonych na podstawie art. 34a, Bank Gospodarstwa Krajowego wstępuje, z chwilą zapłaty, w prawa beneficjenta gwarancji lub poręczenia do wysokości dokonanej zapłaty.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_8/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 8 pkt 3",
+      "przed": null,
+      "po": "numer REGON;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_8/pkt_4@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 8 pkt 4",
+      "przed": null,
+      "po": "nazwę przedsiębiorstwa;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_8/pkt_5@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 8 pkt 5",
+      "przed": null,
+      "po": "dane teleadresowe;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_8/pkt_6@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 8 pkt 6",
+      "przed": null,
+      "po": "adres poczty elektronicznej.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_9@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 9",
+      "przed": null,
+      "po": "Bank Gospodarstwa Krajowego może przekazywać podmiotowi, któremu zlecił przeprowadzenie badania ewaluacyjnego, informacje stanowiące tajemnicę bankową lub tajemnicę przedsiębiorstwa w rozumieniu art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji o objęciu poręczeniem lub gwarancją Banku Gospodarstwa Krajowego zobowiązania podmiotu obowiązanego do poddania się badaniu ewaluacyjnemu oraz o rodzaju tego zobowiązania, bez zgody tego podmiotu.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_10@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 10",
+      "przed": null,
+      "po": "Prowadzenie badań ewaluacyjnych nie jest objęte zakazami, ograniczeniami lub warunkami dotyczącymi: – wynikającymi z odrębnych przepisów.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_10/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 10 pkt 1",
+      "przed": null,
+      "po": "przesyłania niezamówionej informacji handlowej w rozumieniu art. 2 pkt 2 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2024 r. poz. 1513 oraz z 2026 r. poz. 1296),",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_10/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 10 pkt 2",
+      "przed": null,
+      "po": "używania telekomunikacyjnych urządzeń końcowych i automatycznych systemów wywołujących dla celów przesyłania informacji handlowej, o której mowa w pkt 1",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_11@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 11",
+      "przed": null,
+      "po": "Z badania ewaluacyjnego Bank Gospodarstwa Krajowego sporządza, w terminie 6 miesięcy od dnia jego zakończenia, raport zawierający zagregowane dane i publikuje go na swojej stronie internetowej w terminie 3 miesięcy od dnia jego sporządzenia.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_34i/ust_12@wejdzie_w_zycie",
+      "cytat": "art. 34i ust. 12",
+      "przed": null,
+      "po": "Raport, o którym mowa w ust. 11, nie zawiera danych pozwalających na identyfikację podmiotów biorących udział w badaniu ewaluacyjnym.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_43/ust_1@traci_moc",
+      "cytat": "art. 43 ust. 1",
+      "przed": null,
+      "po": "[Minister właściwy do spraw finansów publicznych, w imieniu Skarbu Państwa, wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umowy poręczenia lub gwarancji na zasadach, warunkach i w trybie określonych w innych ustawach, z zastrzeżeniem ust. 2.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_43/ust_1~nowe@wejdzie_w_zycie",
+      "cytat": "art. 43 ust. 1",
+      "przed": null,
+      "po": "<Minister właściwy do spraw finansów publicznych, w imieniu Skarbu Państwa, wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umowy poręczenia lub gwarancji wraz z należnymi odsetkami, w tym odsetkami za opóźnienie, w wysokości określonej zgodnie z przepisami ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, na zasadach, warunkach i w trybie określonych w odrębnych przepisach.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_43/ust_6@wejdzie_w_zycie",
+      "cytat": "art. 43 ust. 6",
+      "przed": null,
+      "po": "<W przypadku gdy pomoc, o której mowa w art. 3 ust. 5, została udzielona z naruszeniem art. 108 ust. 3 Traktatu o funkcjonowaniu Unii Europejskiej, minister właściwy do spraw finansów publicznych dochodzi od podmiotu, któremu taka pomoc została udzielona, zwrotu kwoty stanowiącej równowartość tej pomocy w zakresie, w jakim pomoc ta stanowi pomoc udzieloną z naruszeniem tego przepisu, wraz z odsetkami w wysokości określonej jak dla zaległości podatkowych, liczonymi od dnia jej udzielenia.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_43/ust_7@wejdzie_w_zycie",
+      "cytat": "art. 43 ust. 7",
+      "przed": null,
+      "po": "Roszczenie ministra właściwego do spraw finansów publicznych z tytułu pomocy, o której mowa w art. 3 ust. 5, udzielonej z naruszeniem art. 108 ust. 3 Traktatu o funkcjonowaniu Unii Europejskiej przedawnia się z upływem 10 lat od dnia udzielenia tej pomocy.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/484#art_43b",
+      "cytat": "art. 43b",
+      "przed": "Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umowy poręczenia lub gwarancji zawartej pod warunkiem przeznaczenia kredytu lub środków pochodzących z emisji obligacji na cele, o których mowa w art. 7 ust. 2 pkt 2, dochodząc spłaty tych kwot ze środków funduszu, który został zasilony kredytem objętym tym poręczeniem lub gwarancją, lub środkami pochodzącymi z emisji obligacji objętej tym poręczeniem lub gwarancją.",
+      "po": "Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umowy poręczenia lub gwarancji zawartej pod warunkiem przeznaczenia kredytu lub środków pochodzących z emisji obligacji na cele, o których mowa w art. 7 ust. 2 [pkt 2,] <pkt 1, wraz z należnymi odsetkami, o których mowa w art. 43 ust. 1,> dochodząc spłaty tych kwot ze środków funduszu, który został zasilony kredytem objętym tym poręczeniem lub gwarancją, lub środkami pochodzącymi z emisji obligacji objętej tym poręczeniem lub gwarancją.",
+      "slowa": [
+        [
+          "=",
+          "Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umowy poręczenia lub gwarancji zawartej pod warunkiem przeznaczenia kredytu lub środków pochodzących z emisji obligacji na cele, o których mowa w art. 7 ust. 2 "
+        ],
+        [
+          "-",
+          "pkt"
+        ],
+        [
+          "+",
+          "pkt"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "2,"
+        ],
+        [
+          "+",
+          "2, dochodząc spłaty tych kwot ze środków funduszu, który został zasilony kredytem objętym tym poręczeniem"
+        ],
+        [
+          "=",
+          " dochodząc spłaty tych kwot ze środków funduszu, który został zasilony kredytem objętym tym poręczeniem lub gwarancją, lub środkami pochodzącymi z emisji obligacji objętej tym poręczeniem lub gwarancją."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/484#art_46/pkt_3",
+      "cytat": "art. 46 pkt 3",
+      "przed": "poręczeniach i gwarancjach udzielonych przez Bank Gospodarstwa Krajowego w ramach programów rządowych, Funduszu Gwarancji Płynnościowych, o którym mowa w art. 70 ust. 1 ustawy z dnia 31 marca 2020 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz niektórych innych ustaw (Dz. U. poz. 568, z późn. zm.), Rządowego Funduszu Mieszkaniowego, o którym mowa w art. 11 ust. 1 ustawy z dnia 1 października 2021 r. o rodzinnym kredycie mieszkaniowym i bezpiecznym kredycie 2% (Dz. U. z 2023 r. poz. 859 i 1114), i Funduszu Gwarancji Kryzysowych, o którym mowa w art. 21b ust. 1 ustawy z dnia 12 marca 2022 r. o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa (Dz. U. z 2024 r. poz. 167);",
+      "po": "[poręczeniach i gwarancjach udzielonych przez Bank Gospodarstwa Krajowego w ramach programów rządowych,] <poręczeniach lub gwarancjach Banku Gospodarstwa Krajowego udzielonych w ramach rządowych programów poręczeniowo-gwarancyjnych, a także w ramach> Funduszu Gwarancji Płynnościowych, o którym mowa w art. 70 ust. 1 ustawy z dnia 31 marca 2020 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz niektórych innych ustaw (Dz. U. poz. 568, z późn. zm.), Rządowego Funduszu Mieszkaniowego, o którym mowa w art. 11 ust. 1 ustawy z dnia 1 października 2021 r. o rodzinnym kredycie mieszkaniowym i bezpiecznym kredycie 2% (Dz. U. z 2023 r. poz. 859 i 1114), i Funduszu Gwarancji Kryzysowych, o którym mowa w art. 21b ust. 1 ustawy z dnia 12 marca 2022 r. o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa (Dz. U. z 2024 r. poz. 167);",
+      "slowa": [
+        [
+          "-",
+          "poręczeniach"
+        ],
+        [
+          "+",
+          "poręczeniach"
+        ],
+        [
+          "=",
+          " i gwarancjach udzielonych przez Bank Gospodarstwa Krajowego w ramach programów "
+        ],
+        [
+          "-",
+          "rządowych,"
+        ],
+        [
+          "+",
+          "rządowych, Funduszu Gwarancji Płynnościowych, o którym mowa w art. 70 ust. 1 ustawy z dnia 31 marca"
+        ],
+        [
+          "=",
+          " Funduszu Gwarancji Płynnościowych, o którym mowa w art. 70 ust. 1 ustawy z dnia 31 marca 2020 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz niektórych innych ustaw (Dz. U. poz. 568, z późn. zm.), Rządowego Funduszu Mieszkaniowego, o którym mowa w art. 11 ust. 1 ustawy z dnia 1 października 2021 r. o rodzinnym kredycie mieszkaniowym i bezpiecznym kredycie 2% (Dz. U. z 2023 r. poz. 859 i 1114), i Funduszu Gwarancji Kryzysowych, o którym mowa w art. 21b ust. 1 ustawy z dnia 12 marca 2022 r. o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa (Dz. U. z 2024 r. poz. 167);"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_46/pkt_4@traci_moc",
+      "cytat": "art. 46 pkt 4",
+      "przed": null,
+      "po": "[liczbie i wartości akcji (udziałów) składających się na zasób;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_46/pkt_5@traci_moc",
+      "cytat": "art. 46 pkt 5",
+      "przed": null,
+      "po": "wykorzystaniu środków gromadzonych na rachunku, o którym mowa w art. 29 ust. 2.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_47a@traci_moc",
+      "cytat": "art. 47a",
+      "przed": null,
+      "po": "[W przypadku zapłaty przez Bank Gospodarstwa Krajowego kwoty z tytułu gwarancji lub poręczenia spłaty kredytu, udzielonych na podstawie art. 34a, Bank Gospodarstwa Krajowego wstępuje, z chwilą zapłaty, w prawa beneficjenta gwarancji lub poręczenia do wysokości dokonanej zapłaty.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/484#art_47a~nowe@wejdzie_w_zycie",
+      "cytat": "art. 47a",
+      "przed": null,
+      "po": "<W przypadku zapłaty kwoty z tytułu udzielonego poręczenia lub gwarancji Banku Gospodarstwa Krajowego z chwilą tej zapłaty Bank Gospodarstwa Krajowego wstępuje w prawa beneficjenta poręczenia lub gwarancji do wysokości dokonanej zapłaty.>",
+      "slowa": null
+    }
+  ]
+}

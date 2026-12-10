@@ -1,0 +1,173 @@
+{
+  "schemat": 1,
+  "id": "DU/2022/1967",
+  "tytul": "Ustawa z dnia 15 września 2022 r. o szczególnych rozwiązaniach w zakresie niektórych źródeł ciepła w związku z sytuacją na rynku paliw",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-06T00:31:38+00:00",
+    "do": "2026-12-06T00:31:43+00:00",
+    "sha256": "7547111bfe0b99c6d26c1feea2848cb1fc983f1145348ac0af2f86ba87bc5487"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-10T18:39:31+00:00",
+    "do": "2026-12-10T18:39:34+00:00",
+    "sha256": "9f38119ba8389a2aa07bfa9812a5f1e83ab61a73c511da62a10933ed0108b809"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 2,
+    "usunieto": 2,
+    "zmieniono": 4
+  },
+  "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2022/1967#art_12b/ust_1c/pkt_1",
+      "cytat": "art. 12b ust. 1c pkt 1",
+      "przed": "zgodnie ze wzorem: (CM CMW KMOG = [(CC – CCW)× Wcw + (−) × Wmw + (CN – CNW)× Wnw 12 12 SOP SSOPW S) / (+ (SZOP -SZOPW)× Wupc + (–)× Wupm] × (1+T))",
+      "po": "zgodnie ze wzorem: (CM CMW KMOG = [(CC – CCW)× Wcw + (−) × Wmw + (CN – CNW)× Wnw 12 12 SOP SSOPW S) / (+ (SZOP -SZOPW)× Wupc + (–)× Wupm] × (1+T) 12 12)12 12",
+      "slowa": [
+        [
+          "=",
+          "zgodnie ze wzorem: (CM CMW KMOG = [(CC – CCW)× Wcw + (−) × Wmw + (CN – CNW)× Wnw 12 12 SOP SSOPW S) / (+ (SZOP -SZOPW)× Wupc + (–)× Wupm] × "
+        ],
+        [
+          "-",
+          "(1+T))"
+        ],
+        [
+          "+",
+          "(1+T))"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2022/1967#art_12b/ust_1c/pkt_2",
+      "cytat": "art. 12b ust. 1c pkt 2",
+      "przed": "a w przypadku stosowania stawki opłaty za1212 ciepło i stawki opłaty miesięcznej za zamówioną moc cieplną – zgodnie ze wzorem: KMOG = [(SC – SCW)× Wcw + (SM – SMW)× Wmw SSOP SSOPW + (SZOP -SZOPW)× Wupc + (–)× Wupm] 12 12 × (1+T), – gdzie poszczególne symbole oznaczają: KMOG – kwotę miesięcznej obniżki w danej grupie taryfowej wynikającą ze stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1, cen sprzedaży ciepła, mocy cieplnej i nośnika ciepła oraz stałych i zmiennych stawek opłat za usługi przesyłowe, ustalonych zgodnie z art. 3a albo art. 3b [zł], CC – cenę ciepła ze stosowanej w danym miesiącu taryfy dla ciepła [zł/GJ], CCW – cenę ciepła przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 [zł/GJ], Wcw – miesięczną ilość sprzedanego ciepła w danej grupie taryfowej odbiorcom, o których mowa w art. 4 ust. 1 [GJ], CM – cenę za zamówioną moc cieplną za rok ze stosowanej w danym miesiącu taryfy dla ciepła [zł/MW], CMW – cenę za zamówioną moc cieplną za rok przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 [zł/MW], Wmw – miesięczną wielkość zamówionej mocy cieplnej w danej grupie taryfowej przez odbiorców, o których mowa w art. 4 ust. 1 [MW], CN – cenę nośnika ciepła – wody dostarczonej do napełniania sieci ciepłowniczych i instalacji odbiorczych oraz do uzupełnienia ubytków wody poza źródłem ciepła lub niezwróconych skroplin ze stosowanej w danym miesiącu taryfy dla ciepła ‒ wyrażoną odpowiednio w złotych za metr sześcienny lub za tonę, CNW – cenę nośnika ciepła – wody dostarczonej do napełniania sieci ciepłowniczych i instalacji odbiorczych oraz do uzupełnienia ubytków wody poza źródłem ciepła lub niezwróconych skroplin przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 ‒ wyrażoną odpowiednio w złotych za metr sześcienny lub za tonę, Wnw – miesięczną ilość dostarczonego nośnika w danej grupie taryfowej do odbiorców, o których mowa w art. 4 ust. 1 [m³ lub t], SZOP – stawkę opłat zmiennych za usługi przesyłowe ze stosowanej w danym miesiącu taryfy dla ciepła [zł/GJ], SZOPW – stawkę opłat zmiennych za usługi przesyłowe przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 [zł/GJ], Wupc – miesięczną ilość ciepła dostarczonego do odbiorców usług przesyłowych w danej grupie taryfowej, o których mowa w art. 4 ust. 1 [GJ], SSOP – roczną stawkę opłat stałych za usługi przesyłowe ze stosowanej w danym miesiącu taryfy dla ciepła [zł/MW], SSOPW – roczną stawkę opłat stałych za usługi przesyłowe przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 [zł/MW], Wupm – miesięczną wielkość zamówionej mocy cieplnej przez odbiorców usług przesyłowych w danej grupie taryfowej, o których mowa w art. 4 ust. 1 [MW], T – stawkę podatku od towarów i usług dla dostaw ciepła [%], SC – stawkę opłaty za ciepło ze stosowanej w danym miesiącu taryfy dla ciepła [zł/GJ], SCW – stawkę opłaty za ciepło przyjętą i wprowadzoną do stosowania z odbiorcami, o których mowa w art. 4 ust. 1 [zł/GJ], SM – stawkę opłaty miesięcznej za zamówioną moc cieplną ze stosowanej w danym miesiącu taryfy dla ciepła [zł/MW], SMW – stawkę opłaty miesięcznej za zamówioną moc cieplną przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 [zł/MW]",
+      "po": "a w przypadku stosowania stawki opłaty za ciepło i stawki opłaty miesięcznej za zamówioną moc cieplną – zgodnie ze wzorem: KMOG = [(SC – SCW)× Wcw + (SM – SMW)× Wmw SSOP SSOPW + (SZOP -SZOPW)× Wupc + (–)× Wupm] 12 12 × (1+T), – gdzie poszczególne symbole oznaczają: KMOG – kwotę miesięcznej obniżki w danej grupie taryfowej wynikającą ze stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1, cen sprzedaży ciepła, mocy cieplnej i nośnika ciepła oraz stałych i zmiennych stawek opłat za usługi przesyłowe, ustalonych zgodnie z art. 3a albo art. 3b [zł], CC – cenę ciepła ze stosowanej w danym miesiącu taryfy dla ciepła [zł/GJ], CCW – cenę ciepła przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 [zł/GJ], Wcw – miesięczną ilość sprzedanego ciepła w danej grupie taryfowej odbiorcom, o których mowa w art. 4 ust. 1 [GJ], CM – cenę za zamówioną moc cieplną za rok ze stosowanej w danym miesiącu taryfy dla ciepła [zł/MW], CMW – cenę za zamówioną moc cieplną za rok przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 [zł/MW], Wmw – miesięczną wielkość zamówionej mocy cieplnej w danej grupie taryfowej przez odbiorców, o których mowa w art. 4 ust. 1 [MW], CN – cenę nośnika ciepła – wody dostarczonej do napełniania sieci ciepłowniczych i instalacji odbiorczych oraz do uzupełnienia ubytków wody poza źródłem ciepła lub niezwróconych skroplin ze stosowanej w danym miesiącu taryfy dla ciepła ‒ wyrażoną odpowiednio w złotych za metr sześcienny lub za tonę, CNW – cenę nośnika ciepła – wody dostarczonej do napełniania sieci ciepłowniczych i instalacji odbiorczych oraz do uzupełnienia ubytków wody poza źródłem ciepła lub niezwróconych skroplin przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 ‒ wyrażoną odpowiednio w złotych za metr sześcienny lub za tonę, Wnw – miesięczną ilość dostarczonego nośnika w danej grupie taryfowej do odbiorców, o których mowa w art. 4 ust. 1 [m³ lub t], SZOP – stawkę opłat zmiennych za usługi przesyłowe ze stosowanej w danym miesiącu taryfy dla ciepła [zł/GJ], SZOPW – stawkę opłat zmiennych za usługi przesyłowe przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 [zł/GJ], Wupc – miesięczną ilość ciepła dostarczonego do odbiorców usług przesyłowych w danej grupie taryfowej, o których mowa w art. 4 ust. 1 [GJ], SSOP – roczną stawkę opłat stałych za usługi przesyłowe ze stosowanej w danym miesiącu taryfy dla ciepła [zł/MW], SSOPW – roczną stawkę opłat stałych za usługi przesyłowe przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 [zł/MW], Wupm – miesięczną wielkość zamówionej mocy cieplnej przez odbiorców usług przesyłowych w danej grupie taryfowej, o których mowa w art. 4 ust. 1 [MW], T – stawkę podatku od towarów i usług dla dostaw ciepła [%], SC – stawkę opłaty za ciepło ze stosowanej w danym miesiącu taryfy dla ciepła [zł/GJ], SCW – stawkę opłaty za ciepło przyjętą i wprowadzoną do stosowania z odbiorcami, o których mowa w art. 4 ust. 1 [zł/GJ], SM – stawkę opłaty miesięcznej za zamówioną moc cieplną ze stosowanej w danym miesiącu taryfy dla ciepła [zł/MW], SMW – stawkę opłaty miesięcznej za zamówioną moc cieplną przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 [zł/MW]",
+      "slowa": [
+        [
+          "=",
+          "a w przypadku stosowania stawki opłaty "
+        ],
+        [
+          "-",
+          "za1212"
+        ],
+        [
+          "+",
+          "za1212"
+        ],
+        [
+          "=",
+          " ciepło i stawki opłaty miesięcznej za zamówioną moc cieplną – zgodnie ze wzorem: KMOG = [(SC – SCW)× Wcw + (SM – SMW)× Wmw SSOP SSOPW + (SZOP -SZOPW)× Wupc + (–)× Wupm] 12 12 × (1+T), – gdzie poszczególne symbole oznaczają: KMOG – kwotę miesięcznej obniżki w danej grupie taryfowej wynikającą ze stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1, cen sprzedaży ciepła, mocy cieplnej i nośnika ciepła oraz stałych i zmiennych stawek opłat za usługi przesyłowe, ustalonych zgodnie z art. 3a albo art. 3b [zł], CC – cenę ciepła ze stosowanej w danym miesiącu taryfy dla ciepła [zł/GJ], CCW – cenę ciepła przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 [zł/GJ], Wcw – miesięczną ilość sprzedanego ciepła w danej grupie taryfowej odbiorcom, o których mowa w art. 4 ust. 1 [GJ], CM – cenę za zamówioną moc cieplną za rok ze stosowanej w danym miesiącu taryfy dla ciepła [zł/MW], CMW – cenę za zamówioną moc cieplną za rok przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 [zł/MW], Wmw – miesięczną wielkość zamówionej mocy cieplnej w danej grupie taryfowej przez odbiorców, o których mowa w art. 4 ust. 1 [MW], CN – cenę nośnika ciepła – wody dostarczonej do napełniania sieci ciepłowniczych i instalacji odbiorczych oraz do uzupełnienia ubytków wody poza źródłem ciepła lub niezwróconych skroplin ze stosowanej w danym miesiącu taryfy dla ciepła ‒ wyrażoną odpowiednio w złotych za metr sześcienny lub za tonę, CNW – cenę nośnika ciepła – wody dostarczonej do napełniania sieci ciepłowniczych i instalacji odbiorczych oraz do uzupełnienia ubytków wody poza źródłem ciepła lub niezwróconych skroplin przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 ‒ wyrażoną odpowiednio w złotych za metr sześcienny lub za tonę, Wnw – miesięczną ilość dostarczonego nośnika w danej grupie taryfowej do odbiorców, o których mowa w art. 4 ust. 1 [m³ lub t], SZOP – stawkę opłat zmiennych za usługi przesyłowe ze stosowanej w danym miesiącu taryfy dla ciepła [zł/GJ], SZOPW – stawkę opłat zmiennych za usługi przesyłowe przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 [zł/GJ], Wupc – miesięczną ilość ciepła dostarczonego do odbiorców usług przesyłowych w danej grupie taryfowej, o których mowa w art. 4 ust. 1 [GJ], SSOP – roczną stawkę opłat stałych za usługi przesyłowe ze stosowanej w danym miesiącu taryfy dla ciepła [zł/MW], SSOPW – roczną stawkę opłat stałych za usługi przesyłowe przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 [zł/MW], Wupm – miesięczną wielkość zamówionej mocy cieplnej przez odbiorców usług przesyłowych w danej grupie taryfowej, o których mowa w art. 4 ust. 1 [MW], T – stawkę podatku od towarów i usług dla dostaw ciepła [%], SC – stawkę opłaty za ciepło ze stosowanej w danym miesiącu taryfy dla ciepła [zł/GJ], SCW – stawkę opłaty za ciepło przyjętą i wprowadzoną do stosowania z odbiorcami, o których mowa w art. 4 ust. 1 [zł/GJ], SM – stawkę opłaty miesięcznej za zamówioną moc cieplną ze stosowanej w danym miesiącu taryfy dla ciepła [zł/MW], SMW – stawkę opłaty miesięcznej za zamówioną moc cieplną przyjętą i wprowadzoną do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1 [zł/MW]"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2022/1967#art_34/ust_4",
+      "cytat": "art. 34 ust. 4",
+      "przed": "Do gwarancji, o której mowa w ust. 2, nie stosuje się przepisów ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680), z wyjątkiem przepisów art. 2b ust. 1, art. 44, art. 45 i art. 46 tej ustawy, które stosuje się odpowiednio.",
+      "po": "Do gwarancji, o której mowa w ust. 2, nie stosuje się przepisów ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680), z wyjątkiem przepisów art. 2b ust. 1, [art. 44, art. 45 i art. 46] <art. 43 ust. 1, 6 i 7 i art. 44–46> tej ustawy, które stosuje się odpowiednio.",
+      "slowa": [
+        [
+          "=",
+          "Do gwarancji, o której mowa w ust. 2, nie stosuje się przepisów ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680), z wyjątkiem przepisów art. 2b ust. 1, "
+        ],
+        [
+          "-",
+          "art."
+        ],
+        [
+          "+",
+          "art."
+        ],
+        [
+          "=",
+          " 44, art. 45 i art. "
+        ],
+        [
+          "-",
+          "46"
+        ],
+        [
+          "+",
+          "46 tej ustawy, które stosuje się odpowiednio."
+        ],
+        [
+          "=",
+          " tej ustawy, które stosuje się odpowiednio."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2022/1967#art_34/ust_10@traci_moc",
+      "cytat": "art. 34 ust. 10",
+      "przed": null,
+      "po": "[Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania gwarancji, o której mowa w ust. 2.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2022/1967#art_34/ust_10",
+      "cytat": "art. 34 ust. 10",
+      "przed": "Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania gwarancji, o której mowa w ust. 2.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2022/1967#art_35/ust_3",
+      "cytat": "art. 35 ust. 3",
+      "przed": "Do gwarancji, o której mowa w ust. 2, nie stosuje się przepisów ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z wyjątkiem przepisów art. 2b ust. 1, art. 45 i art. 46 tej ustawy, które stosuje się odpowiednio.",
+      "po": "Do gwarancji, o której mowa w ust. 2, nie stosuje się przepisów ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z wyjątkiem przepisów art. 2b ust. 1, [art. 45 i art. 46] < art. 43 ust. 1, 6 i 7, art. 45 i art. 46> tej ustawy, które stosuje się odpowiednio.",
+      "slowa": [
+        [
+          "=",
+          "Do gwarancji, o której mowa w ust. 2, nie stosuje się przepisów ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z wyjątkiem przepisów art. 2b ust. 1, "
+        ],
+        [
+          "+",
+          "art. 45 i art. 46 tej ustawy, które stosuje się odpowiednio."
+        ],
+        [
+          "=",
+          "art. 45 i art. "
+        ],
+        [
+          "-",
+          "46"
+        ],
+        [
+          "+",
+          ""
+        ],
+        [
+          "=",
+          " tej ustawy, które stosuje się odpowiednio."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2022/1967#art_35/ust_8@traci_moc",
+      "cytat": "art. 35 ust. 8",
+      "przed": null,
+      "po": "[Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania gwarancji, o której mowa w ust. 2.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2022/1967#art_35/ust_8",
+      "cytat": "art. 35 ust. 8",
+      "przed": "Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania gwarancji, o której mowa w ust. 2.",
+      "po": null,
+      "slowa": null
+    }
+  ]
+}

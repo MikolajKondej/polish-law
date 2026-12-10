@@ -3,7 +3,7 @@ id: "DU/2022/583"
 adres: "Dz.U. 2022 poz. 583"
 tytul: "Ustawa z dnia 12 marca 2022 r. o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1293."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1293, 1604."
 ---
 
 # Ustawa z dnia 12 marca 2022 r. o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa
@@ -212,7 +212,11 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1293."
 
 - 1. W związku ze skutkami konfliktu zbrojnego na terytorium Ukrainy Bank Gospodarstwa Krajowego może udzielać, we własnym imieniu i na własny rachunek, poręczeń i gwarancji spłaty kredytów lub innych zobowiązań, zaciągniętych przez przedsiębiorców w rozumieniu ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, z przeznaczeniem na zapewnienie płynności finansowej i finansowanie inwestycji.
 - 2. Poręczenie lub gwarancja mogą stanowić pomoc publiczną.
-- 3. Do poręczenia i gwarancji stosuje się art. 2b ust. 1 i odpowiednio art. 34ca ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie ust. 3 w art. 21a*
+
+- 3. ~~[Do poręczenia i gwarancji stosuje się art. 2b ust. 1 i odpowiednio art. 34ca ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne.]~~
+- 3. **<Do poręczenia i gwarancji stosuje się przepisy art. 2b ust. 1, art. 34ca, art. 34i i art. 47a ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne.>**
 - 4. Poręczenie lub gwarancja obejmują niewięcej niż 80 % pozostającej do spłaty kwoty kredytu lub innego zobowiązania, objętych poręczeniem lub gwarancją.
 - 5. W szczególnie uzasadnionych przypadkach, w szczególności ze względu na ważny interes gospodarczy lub społeczny, poręczenie lub gwarancja mogą zostać udzielone w wysokości do 90 % pozostającej do spłaty kwoty kredytu lub innego zobowiązania, objętych poręczeniem lub gwarancją.
 - 6. Poręczenie lub gwarancja są udzielane na wniosek przedsiębiorcy, o którym mowa w ust. 1.
@@ -239,7 +243,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1293."
 - 1. Bank Gospodarstwa Krajowego może zaciągać na rzecz FGK kredyty, pożyczki lub emitować obligacje w kraju i za granicą.
 - 2. Minister właściwy do spraw finansów publicznych przekazuje do FGK środki niezbędne do terminowej obsługi zobowiązań z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji, o których mowa w ust. 1, w przypadku gdy poziom środków FGK jest niewystarczający do obsługi tych zobowiązań.
 - 3. W przypadku gdy poziom środków FGK jest niewystarczający do terminowej obsługi działań, o których mowa w art. 21b ust. 2 pkt 1 i 2, finansowanie ich realizacji może odbywać się, po uzgodnieniu z ministrem właściwym do spraw finansów publicznych, ze środków własnych Banku Gospodarstwa Krajowego.
-- 4. Za zobowiązania Banku Gospodarstwa Krajowego z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji, o których mowa w ust. 1, mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z zastrzeżeniem, że przepisu art. 7 ust. 2 pkt 2 tej ustawy, w zakresie, w jakim wymaga się, aby środki przeznaczone na spłatę kredytu pochodziły ze źródeł innych niż budżet państwa, oraz art. 8 tej ustawy nie stosuje się.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): zmiana w ust. 4 w art. 21c*
+
+- 4. Za zobowiązania Banku Gospodarstwa Krajowego z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji, o których mowa w ust. 1, mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z zastrzeżeniem, że przepisu ~~[art. 7 ust. 2 pkt 2]~~ **<art. 7 ust. 2 pkt 1>** tej ustawy, w zakresie, w jakim wymaga się, aby środki przeznaczone na spłatę kredytu pochodziły ze źródeł innych niż budżet państwa, oraz art. 8 tej ustawy nie stosuje się.
 - 5. Gwarancje i poręczenia, o których mowa w ust. 4, mogą być udzielane do wysokości 100 % pozostającej do spłaty kwoty kredytu lub pożyczki objętych poręczeniem lub gwarancją lub 100 % pozostających do wypłaty świadczeń pieniężnych wynikających z wyemitowanych obligacji objętych poręczeniem lub gwarancją, wraz z 100 % należnych odsetek od tych kwot i innych kosztów bezpośrednio związanych odpowiednio z tym kredytem, pożyczką lub obligacjami.
 - 6. Gwarancje i poręczenia, o których mowa w ust. 4, są wolne od opłaty prowizyjnej.
 - 7. Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umowy poręczenia lub gwarancji, o których mowa w ust. 4, na zasadach określonych przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z wyłączeniem art. 43 tej ustawy.
@@ -252,7 +259,11 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1293."
   - 1) sporządza dla FGK odrębny bilans, rachunek zysków i strat oraz pozycji pozabilansowych;
   - 2) wyodrębnia plan finansowy FGK w planie finansowym Banku Gospodarstwa Krajowego.
 - 2. Plan finansowy FGK, o którym mowa w ust. 1 pkt 2, jest opracowywany przez Bank Gospodarstwa Krajowego w uzgodnieniu z ministrem właściwym do spraw finansów publicznych oraz ministrem właściwym do spraw gospodarki w terminie do dnia 15 czerwca roku poprzedzającego rok, w którym plan finansowy FGK ma obowiązywać.
-- 3. Minister właściwy do spraw gospodarki w porozumieniu z ministrem właściwym do spraw finansów publicznych zatwierdza plan finansowy FGK w terminie do dnia 31 lipca roku poprzedzającego rok, w którym plan finansowy FGK ma obowiązywać.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie ust. 3 w art. 21d*
+
+- 3. ~~[Minister właściwy do spraw gospodarki w porozumieniu z ministrem właściwym do spraw finansów publicznych zatwierdza plan finansowy FGK w terminie do dnia 31 lipca roku poprzedzającego rok, w którym plan finansowy FGK ma obowiązywać.]~~
+- 3. **<Minister właściwy do spraw finansów publicznych w porozumieniu z ministrem właściwym do spraw gospodarki zatwierdza plan finansowy FGK w terminie do dnia 31 lipca roku poprzedzającego rok, w którym plan finansowy FGK ma obowiązywać.>**
 - 4. Plan finansowy FGK określa w szczególności:
   - 1) łączną kwotę, do wysokości której Bank Gospodarstwa Krajowego może udzielać poręczeń i gwarancji;
   - 2) przewidywane koszty i wydatki wynikające z udzielanych przez Bank Gospodarstwa Krajowego poręczeń i gwarancji;
@@ -268,7 +279,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1293."
 - 4) okres, w jakim Bank Gospodarstwa Krajowego będzie udzielał gwarancji i poręczeń w ramach FGK;
 - 5) zasady udzielania finansowania, o którym mowa w art. 21c ust. 3, oraz zwrotu Bankowi Gospodarstwa Krajowego środków własnych, o których mowa w art. 21c ust. 3, wraz z wynagrodzeniem z tytułu tego finansowania.
 
-**Art. 21f.** W przypadku zapłaty przez Bank Gospodarstwa Krajowego kwoty z tytułu gwarancji lub poręczenia spłaty kredytu lub innego zobowiązania, udzielonych na podstawie art. 21a, Bank Gospodarstwa Krajowego wstępuje, z chwilą zapłaty, w prawa beneficjenta gwarancji lub poręczenia do wysokości dokonanej zapłaty.
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): przepis uchylający art. 21f*
+
+**Art. 21f.** ~~[W przypadku zapłaty przez Bank Gospodarstwa Krajowego kwoty z tytułu gwarancji lub poręczenia spłaty kredytu lub innego zobowiązania, udzielonych na podstawie art. 21a, Bank Gospodarstwa Krajowego wstępuje, z chwilą zapłaty, w prawa beneficjenta gwarancji lub poręczenia do wysokości dokonanej zapłaty.]~~
 
 **Art. 21g.** (uchylony)
 

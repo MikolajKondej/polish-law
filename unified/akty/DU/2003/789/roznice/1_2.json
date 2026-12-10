@@ -1,0 +1,87 @@
+{
+  "schemat": 1,
+  "id": "DU/2003/789",
+  "tytul": "Ustawa z dnia 28 marca 2003 r. o transporcie kolejowym",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T21:32:07+00:00",
+    "do": "2026-12-05T21:32:13+00:00",
+    "sha256": "60e097845e62fd0e131bccd8bbfde30e618598a72127b3523265e52973075754"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-10T18:36:52+00:00",
+    "do": "2026-12-10T18:36:56+00:00",
+    "sha256": "430a3b7ad38976860af14f6b53423ceeb932b782fc49ab24788f98c9319f6184"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 0,
+    "usunieto": 0,
+    "zmieniono": 2
+  },
+  "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2003/789#art_13/ust_2/pkt_4",
+      "cytat": "art. 13 ust. 2 pkt 4",
+      "przed": "prowadzenie spraw związanych z rozpatrywaniem wniosków o nadanie, zmianę lub wycofanie identyfikatora literowego dysponenta (VKM ) oraz przekazywanie informacji w tym zakresie Agencji;",
+      "po": "prowadzenie spraw związanych z rozpatrywaniem wniosków o nadanie, zmianę lub wycofanie identyfikatora literowego dysponenta (VKM) oraz przekazywanie informacji w tym zakresie Agencji;",
+      "slowa": [
+        [
+          "=",
+          "prowadzenie spraw związanych z rozpatrywaniem wniosków o nadanie, zmianę lub wycofanie identyfikatora literowego dysponenta "
+        ],
+        [
+          "-",
+          "(VKM )"
+        ],
+        [
+          "+",
+          "(VKM"
+        ],
+        [
+          "=",
+          " oraz przekazywanie informacji w tym zakresie Agencji;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2003/789#art_38/ust_10",
+      "cytat": "art. 38 ust. 10",
+      "przed": "Na zobowiązania PLK S.A. z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji z przeznaczeniem na finansowanie prac przygotowawczych oraz zadań inwestycyjnych, o których mowa w ust. 1 i 6b, mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680), z wyjątkiem art. 2a ust. 2 tej ustawy.",
+      "po": "Na zobowiązania PLK S.A. z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji z przeznaczeniem na finansowanie prac przygotowawczych oraz zadań inwestycyjnych, o których mowa w [ust. 1 i 6b] <ust. 1, 6b i 9>, mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680), z wyjątkiem art. 2a ust. 2 tej ustawy.",
+      "slowa": [
+        [
+          "=",
+          "Na zobowiązania PLK S.A. z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji z przeznaczeniem na finansowanie prac przygotowawczych oraz zadań inwestycyjnych, o których mowa w "
+        ],
+        [
+          "-",
+          "ust."
+        ],
+        [
+          "+",
+          "ust."
+        ],
+        [
+          "=",
+          " 1 i "
+        ],
+        [
+          "-",
+          "6b,"
+        ],
+        [
+          "+",
+          "6b, mogą być udzielane przez Skarb"
+        ],
+        [
+          "=",
+          " mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680), z wyjątkiem art. 2a ust. 2 tej ustawy."
+        ]
+      ]
+    }
+  ]
+}

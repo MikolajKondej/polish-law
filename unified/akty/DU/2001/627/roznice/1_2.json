@@ -1,0 +1,169 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/627",
+  "tytul": "Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środowiska.",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T21:07:06+00:00",
+    "do": "2026-12-09T12:26:39+00:00",
+    "sha256": "fbb0f3084005766734a307e78f2b7cf72c435f1bfb5a3da2c0e231bc1b583e13"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-10T18:35:59+00:00",
+    "do": "2026-12-10T18:36:05+00:00",
+    "sha256": "7af1aaade68da5a9b0c376d530513ff151ad05c9a3555e265a0b37ced30b2b87"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 4,
+    "usunieto": 4,
+    "zmieniono": 4
+  },
+  "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2001/627#art_1",
+      "cytat": "art. 1",
+      "przed": "Ustawa określa zasady ochrony środowiska oraz warunki korzystania z jego zasobów, z uwzględnieniem wymagań zrównoważonego rozwoju, a w szczególności:",
+      "po": "Ustawa określa zasady ochrony środowiska oraz warunki korzystania z jego zasobów, z uwzględnieniem wymagań zrównoważonego rozwoju, a w szczególności: obrotu nowymi samochodami osobowymi (Dz. Urz. WE L 12 z 18.01.2000, str. 16, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 5, str. 3); 7) dyrektywy Parlamentu Europejskiego i Rady 2000/53/WE z dnia 18 września 2000 r. w sprawie pojazdów wycofanych z eksploatacji (Dz. Urz. WE L 269 z 21.10.2000, str. 34, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 5, str. 224); 8) dyrektywy 2002/49/WE Parlamentu Europejskiego i Rady z dnia 25 czerwca 2002 r. odnoszącej się do oceny i zarządzania poziomem hałasu w środowisku (Dz. Urz. WE L 189 z 18.07.2002, str. 12, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 7, str. 101); 9) dyrektywy 2004/107/WE Parlamentu Europejskiego i Rady z dnia 15 grudnia 2004 r. w sprawie arsenu, kadmu, rtęci, niklu i wielopierścieniowych węglowodorów aromatycznych w otaczającym powietrzu (Dz. Urz. UE L 23 z 26.01.2005, str. 3, z późn. zm.); 10) dyrektywy Parlamentu Europejskiego i Rady 2008/50/WE z dnia 21 maja 2008 r. w sprawie jakości powietrza i czystszego powietrza dla Europy (Dz. Urz. UE L 152 z 11.06.2008, str. 1); 11) dyrektywy Parlamentu Europejskiego i Rady 2008/56/WE z dnia 17 czerwca 2008 r. ustanawiającej ramy działań Wspólnoty w dziedzinie polityki środowiska morskiego (dyrektywa ramowa w sprawie strategii morskiej) (Dz. Urz. UE L 164 z 25.06.2008, str. 19); 12) dyrektywy Parlamentu Europejskiego i Rady 2008/98/WE z dnia 19 listopada 2008 r. w sprawie odpadów oraz uchylającej niektóre dyrektywy (Dz. Urz. UE L 312 z 22.11.2008, str. 3); 13) dyrektywy Parlamentu Europejskiego i Rady 2009/147/WE z dnia 30 listopada 2009 r. w sprawie ochrony dzikiego ptactwa (Dz. Urz. UE L 20 z 26.01.2010, str. 7, z późn. zm.); 14) dyrektywy Parlamentu Europejskiego i Rady 2010/75/UE z dnia 24 listopada 2010 r. w sprawie emisji przemysłowych (zintegrowane zapobieganie zanieczyszczeniom i ich kontrola) (Dz. Urz. UE L 334 z 17.12.2010, str. 17); 15) częściowo dyrektywy Parlamentu Europejskiego i Rady (UE) 2018/2001 z dnia 11 grudnia 2018 r. w sprawie promowania stosowania energii ze źródeł odnawialnych (Dz. Urz. UE L 328 z 21.12.2018, str. 82, z późn. zm.); 16) dyrektywy Parlamentu Europejskiego i Rady 2012/18/UE z dnia 4 lipca 2012 r. w sprawie kontroli zagrożeń poważnymi awariami związanymi z substancjami niebezpiecznymi, zmieniającej, a następnie uchylającej dyrektywę Rady 96/82/WE (Dz. Urz. UE L 197 z 24.07.2012, str. 1); 17) dyrektywy Komisji (UE) 2015/996 z dnia 19 maja 2015 r. ustanawiającej wspólne metody oceny hałasu zgodnie z dyrektywą 2002/49/WE Parlamentu Europejskiego i Rady (Dz. Urz. UE L 168 z 01.07.2015, str. 1 i Dz. Urz. UE L 5 z 10.01.2018, str. 35). Niniejsza ustawa służy stosowaniu:",
+      "slowa": [
+        [
+          "=",
+          "Ustawa określa zasady ochrony środowiska oraz warunki korzystania z jego zasobów, z uwzględnieniem wymagań zrównoważonego rozwoju, a w szczególności:"
+        ],
+        [
+          "+",
+          ""
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2001/627#art_1/pkt_1",
+      "cytat": "art. 1 pkt 1",
+      "przed": "zasady ustalania:",
+      "po": "rozporządzenia (WE) nr 166/2006 Parlamentu Europejskiego i Rady z dnia 18 stycznia 2006 r. w sprawie ustanowienia Europejskiego Rejestru Uwalniania i Transferu Zanieczyszczeń i zmieniającego dyrektywę Rady 91/689/EWG i 96/61/WE (Dz. Urz. UE L 33 z 04.02.2006, str. 1 oraz Dz. Urz. UE L 188 z 18.07.2009, str. 14, z późn. zm.);",
+      "slowa": [
+        [
+          "-",
+          "zasady"
+        ],
+        [
+          "+",
+          "zasady"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "ustalania:"
+        ],
+        [
+          "+",
+          "ustalania:"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2001/627#art_1/pkt_2",
+      "cytat": "art. 1 pkt 2",
+      "przed": "(uchylony)",
+      "po": "rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1257/2013 z dnia 20 listopada 2013 r. w sprawie recyklingu statków oraz zmieniającego rozporządzenie (WE) nr 1013/2006 i dyrektywę 2009/16/WE (Dz. Urz. UE L 330 z 10.12.2013, str. 1);",
+      "slowa": [
+        [
+          "-",
+          "(uchylony)"
+        ],
+        [
+          "+",
+          "(uchylony)"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2001/627#art_1/pkt_1/lit_a",
+      "cytat": "art. 1 pkt 1 lit. a",
+      "przed": "warunków ochrony zasobów środowiska,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2001/627#art_1/pkt_3",
+      "cytat": "art. 1 pkt 3",
+      "przed": "(uchylony)",
+      "po": "rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/2405 z dnia 18 października 2023 r. w sprawie zapewnienia równych warunków działania dla zrównoważonego transportu lotniczego (ReFuelEU Aviation) (Dz. Urz. UE L 2023/2405 z 31.10.2023, Dz. Urz. UE L 2024/90126 z 26.02.2024 oraz Dz. Urz. UE L 2025/90825 z 16.10.2025). Niniejsza ustawa w zakresie swojej regulacji zapewnia wykonanie następujących decyzji: 1) decyzji wykonawczej Komisji (UE) 2018/1135 z dnia 10 sierpnia 2018 r. ustanawiającej rodzaj, format i częstotliwość przekazywania informacji, które mają być udostępniane przez państwa członkowskie na potrzeby sprawozdań z wdrożenia dyrektywy Parlamentu Europejskiego i Rady 2010/75/UE w sprawie emisji przemysłowych (Dz. Urz. UE L 205 z 14.08.2018, str. 40); 2) decyzji wykonawczej Komisji (UE) 2019/1741 z dnia 23 września 2019 r. określającej format i częstotliwość przekazywania danych, które mają być udostępniane przez państwa członkowskie na potrzeby sprawozdawczości na mocy rozporządzenia (WE) nr 166/2006 Parlamentu Europejskiego i Rady w sprawie ustanowienia Europejskiego Rejestru Uwalniania i Transferu Zanieczyszczeń i zmieniającego dyrektywę Rady 91/689/EWG i 96/61/WE (Dz. Urz. UE L 267 z 21.10.2019, str. 3). 1) zasady ustalania:",
+      "slowa": [
+        [
+          "-",
+          "(uchylony)"
+        ],
+        [
+          "+",
+          "(uchylony)"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2001/627#art_1/pkt_1/lit_b",
+      "cytat": "art. 1 pkt 1 lit. b",
+      "przed": "warunków wprowadzania substancji lub energii do środowiska, 8) dyrektywy 2002/49/WE Parlamentu Europejskiego i Rady z dnia 25 czerwca 2002 r. odnoszącej się do oceny i zarządzania poziomem hałasu w środowisku (Dz. Urz. WE L 189 z 18.07.2002, str. 12, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 7, str. 101); 9) dyrektywy 2004/107/WE Parlamentu Europejskiego i Rady z dnia 15 grudnia 2004 r. w sprawie arsenu, kadmu, rtęci, niklu i wielopierścieniowych węglowodorów aromatycznych w otaczającym powietrzu (Dz. Urz. UE L 23 z 26.01.2005, str. 3, z późn. zm.); 10) dyrektywy Parlamentu Europejskiego i Rady 2008/50/WE z dnia 21 maja 2008 r. w sprawie jakości powietrza i czystszego powietrza dla Europy (Dz. Urz. UE L 152 z 11.06.2008, str. 1); 11) dyrektywy Parlamentu Europejskiego i Rady 2008/56/WE z dnia 17 czerwca 2008 r. ustanawiającej ramy działań Wspólnoty w dziedzinie polityki środowiska morskiego (dyrektywa ramowa w sprawie strategii morskiej) (Dz. Urz. UE L 164 z 25.06.2008, str. 19); 12) dyrektywy Parlamentu Europejskiego i Rady 2008/98/WE z dnia 19 listopada 2008 r. w sprawie odpadów oraz uchylającej niektóre dyrektywy (Dz. Urz. UE L 312 z 22.11.2008, str. 3); 13) dyrektywy Parlamentu Europejskiego i Rady 2009/147/WE z dnia 30 listopada 2009 r. w sprawie ochrony dzikiego ptactwa (Dz. Urz. UE L 20 z 26.01.2010, str. 7, z późn. zm.); 14) dyrektywy Parlamentu Europejskiego i Rady 2010/75/UE z dnia 24 listopada 2010 r. w sprawie emisji przemysłowych (zintegrowane zapobieganie zanieczyszczeniom i ich kontrola) (Dz. Urz. UE L 334 z 17.12.2010, str. 17); 15) częściowo dyrektywy Parlamentu Europejskiego i Rady (UE) 2018/2001 z dnia 11 grudnia 2018 r. w sprawie promowania stosowania energii ze źródeł odnawialnych (Dz. Urz. UE L 328 z 21.12.2018, str. 82, z późn. zm.); 16) dyrektywy Parlamentu Europejskiego i Rady 2012/18/UE z dnia 4 lipca 2012 r. w sprawie kontroli zagrożeń poważnymi awariami związanymi z substancjami niebezpiecznymi, zmieniającej, a następnie uchylającej dyrektywę Rady 96/82/WE (Dz. Urz. UE L 197 z 24.07.2012, str. 1); 17) dyrektywy Komisji (UE) 2015/996 z dnia 19 maja 2015 r. ustanawiającej wspólne metody oceny hałasu zgodnie z dyrektywą 2002/49/WE Parlamentu Europejskiego i Rady (Dz. Urz. UE L 168 z 01.07.2015, str. 1 i Dz. Urz. UE L 5 z 10.01.2018, str. 35). Niniejsza ustawa służy stosowaniu: 1) rozporządzenia (WE) nr 166/2006 Parlamentu Europejskiego i Rady z dnia 18 stycznia 2006 r. w sprawie ustanowienia Europejskiego Rejestru Uwalniania i Transferu Zanieczyszczeń i zmieniającego dyrektywę Rady 91/689/EWG i 96/61/WE (Dz. Urz. UE L 33 z 04.02.2006, str. 1 oraz Dz. Urz. UE L 188 z 18.07.2009, str. 14, z późn. zm.); 2) rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1257/2013 z dnia 20 listopada 2013 r. w sprawie recyklingu statków oraz zmieniającego rozporządzenie (WE) nr 1013/2006 i dyrektywę 2009/16/WE (Dz. Urz. UE L 330 z 10.12.2013, str. 1); 3) rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/2405 z dnia 18 października 2023 r. w sprawie zapewnienia równych warunków działania dla zrównoważonego transportu lotniczego (ReFuelEU Aviation) (Dz. Urz. UE L 2023/2405 z 31.10.2023, Dz. Urz. UE L 2024/90126 z 26.02.2024 oraz Dz. Urz. UE L 2025/90825 z 16.10.2025). Niniejsza ustawa w zakresie swojej regulacji zapewnia wykonanie następujących decyzji: 1) decyzji wykonawczej Komisji (UE) 2018/1135 z dnia 10 sierpnia 2018 r. ustanawiającej rodzaj, format i częstotliwość przekazywania informacji, które mają być udostępniane przez państwa członkowskie na potrzeby sprawozdań z wdrożenia dyrektywy Parlamentu Europejskiego i Rady 2010/75/UE w sprawie emisji przemysłowych (Dz. Urz. UE L 205 z 14.08.2018, str. 40); 2) decyzji wykonawczej Komisji (UE) 2019/1741 z dnia 23 września 2019 r. określającej format i częstotliwość przekazywania danych, które mają być udostępniane przez państwa członkowskie na potrzeby sprawozdawczości na mocy rozporządzenia (WE) nr 166/2006 Parlamentu Europejskiego i Rady w sprawie ustanowienia Europejskiego Rejestru Uwalniania i Transferu Zanieczyszczeń i zmieniającego dyrektywę Rady 91/689/EWG i 96/61/WE (Dz. Urz. UE L 267 z 21.10.2019, str. 3).",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2001/627#art_1/pkt_3/lit_a",
+      "cytat": "art. 1 pkt 3 lit. a",
+      "przed": null,
+      "po": "warunków ochrony zasobów środowiska,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2001/627#art_1/pkt_1/lit_c",
+      "cytat": "art. 1 pkt 1 lit. c",
+      "przed": "kosztów korzystania ze środowiska;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2001/627#art_1/pkt_3/lit_b",
+      "cytat": "art. 1 pkt 3 lit. b",
+      "przed": null,
+      "po": "warunków wprowadzania substancji lub energii do środowiska,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2001/627#art_1/pkt_3/lit_c",
+      "cytat": "art. 1 pkt 3 lit. c",
+      "przed": null,
+      "po": "kosztów korzystania ze środowiska; 2) (uchylony) 3) (uchylony)",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2001/627#art_421l/ust_7@traci_moc",
+      "cytat": "art. 421l ust. 7",
+      "przed": null,
+      "po": "[W przypadku zapłaty przez Bank Gospodarstwa Krajowego kwoty z tytułu poręczenia lub gwarancji udzielonych w ramach Ekologicznego Funduszu Poręczeń i Gwarancji, Bank Gospodarstwa Krajowego wstępuje, z chwilą zapłaty, w prawa beneficjenta poręczenia lub gwarancji do wysokości dokonanej zapłaty.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2001/627#art_421l/ust_7",
+      "cytat": "art. 421l ust. 7",
+      "przed": "W przypadku zapłaty przez Bank Gospodarstwa Krajowego kwoty z tytułu poręczenia lub gwarancji udzielonych w ramach Ekologicznego Funduszu Poręczeń i Gwarancji, Bank Gospodarstwa Krajowego wstępuje, z chwilą zapłaty, w prawa beneficjenta poręczenia lub gwarancji do wysokości dokonanej zapłaty.",
+      "po": null,
+      "slowa": null
+    }
+  ]
+}

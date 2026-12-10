@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-09T12:39:34+00:00",
+  "wygenerowano": "2026-12-10T18:40:46+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -487,14 +487,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2001,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1453.",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1453, 1604.",
       "jednostek": 4202,
-      "sha256": "fbb0f3084005766734a307e78f2b7cf72c435f1bfb5a3da2c0e231bc1b583e13",
+      "sha256": "7af1aaade68da5a9b0c376d530513ff151ad05c9a3555e265a0b37ced30b2b87",
       "katalog": "akty/DU/2001/627",
       "md": "akty/DU/2001/627/akt.md",
       "json": "akty/DU/2001/627/akt.json",
       "jednostki": "akty/DU/2001/627/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2001/636",

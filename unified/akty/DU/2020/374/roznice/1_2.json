@@ -1,0 +1,1028 @@
+{
+  "schemat": 1,
+  "id": "DU/2020/374",
+  "tytul": "Ustawa z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-06T00:12:25+00:00",
+    "do": "2026-12-06T00:12:33+00:00",
+    "sha256": "bd51eaabfb468e3c8a6b3d78183b04f961ec8ab7d9ce7c2fcb1d2c2bba02552b"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-10T18:38:36+00:00",
+    "do": "2026-12-10T18:38:42+00:00",
+    "sha256": "389dd0e8d6fed0f3e971322392957738682e068f3f14de760e8e020e4c62b5f6"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 64,
+    "usunieto": 5,
+    "zmieniono": 19
+  },
+  "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2020/374#art_15zze-3/ust_4",
+      "cytat": "art. 15zze³ ust. 4",
+      "przed": "Główny Urząd Statystyczny udostępnia powiatowym urzędom pracy, w postaci elektronicznej, za pośrednictwem ministra właściwego do spraw pracy, wykaz obejmujący dane przedsiębiorców, którzy na dzień wskazany w art. 15zze⁴ ust. 1, art. 15zze4a ust. 1 lub w rozporządzeniu, o którym mowa w art. 15zze⁵ ust. 1, prowadzili działalność gospodarczą oznaczoną według Polskiej Klasyfikacji Działalności (PKD) 2007, jako rodzaj przeważającej działalności, kodami wskazanymi w art. 15zze⁴ ust. 1, art. 15zze4a ust. 1 lub w rozporządzeniu, o którym mowa w art. 15zze⁵ ust. 1. Wykaz zawiera imię i nazwisko, nazwę pełną oraz nazwę skróconą przedsiębiorcy, NIP, REGON oraz kod PKD.",
+      "po": "Główny Urząd Statystyczny udostępnia powiatowym urzędom pracy, w postaci elektronicznej, za pośrednictwem ministra właściwego do spraw pracy, wykaz obejmujący dane przedsiębiorców, którzy na dzień wskazany w art. 15zze⁴ ust. 1, art. 15zze⁴ᵃ ust. 1 lub w rozporządzeniu, o którym mowa w art. 15zze⁵ ust. 1, prowadzili działalność gospodarczą oznaczoną według Polskiej Klasyfikacji Działalności (PKD) 2007, jako rodzaj przeważającej działalności, kodami wskazanymi w art. 15zze⁴ ust. 1, art. 15zze⁴ᵃ ust. 1 lub w rozporządzeniu, o którym mowa w art. 15zze⁵ ust. 1. Wykaz zawiera imię i nazwisko, nazwę pełną oraz nazwę skróconą przedsiębiorcy, NIP, REGON oraz kod PKD.",
+      "slowa": [
+        [
+          "=",
+          "Główny Urząd Statystyczny udostępnia powiatowym urzędom pracy, w postaci elektronicznej, za pośrednictwem ministra właściwego do spraw pracy, wykaz obejmujący dane przedsiębiorców, którzy na dzień wskazany w art. 15zze⁴ ust. 1, art. "
+        ],
+        [
+          "-",
+          "15zze4a"
+        ],
+        [
+          "+",
+          "15zze4a"
+        ],
+        [
+          "=",
+          " ust. 1 lub w rozporządzeniu, o którym mowa w art. 15zze⁵ ust. 1, prowadzili działalność gospodarczą oznaczoną według Polskiej Klasyfikacji Działalności (PKD) 2007, jako rodzaj przeważającej działalności, kodami wskazanymi w art. 15zze⁴ ust. 1, art. "
+        ],
+        [
+          "-",
+          "15zze4a"
+        ],
+        [
+          "+",
+          "15zze4a"
+        ],
+        [
+          "=",
+          " ust. 1 lub w rozporządzeniu, o którym mowa w art. 15zze⁵ ust. 1. Wykaz zawiera imię i nazwisko, nazwę pełną oraz nazwę skróconą przedsiębiorcy, NIP, REGON oraz kod PKD."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2020/374#art_15zze-4/ust_19",
+      "cytat": "art. 15zze⁴ ust. 19",
+      "przed": "Środki pochodzące z dotacji nie podlegają egzekucji sądowej ani administracyjnej. Środki te, w razie ich przekazania na rachunek płatniczy, są wolne od zajęcia na podstawie sądowego lub administracyjnego tytułu wykonawczego. Art. 15zze4a. 1. W celu przeciwdziałania negatywnym skutkom COVID-19 starosta może, na podstawie umowy, udzielić ze środków Funduszu Pracy dotacji na pokrycie bieżących kosztów prowadzenia działalności gospodarczej mikroprzedsiębiorcy i małemu przedsiębiorcy, o których mowa odpowiednio w art. 7 ust. 1 pkt 1 i 2 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, którzy na dzień 30 września 2020 r. prowadzili działalność gospodarczą polegającą na sprzedaży środków spożywczych, papierniczych i piśmienniczych na rzecz uczniów, słuchaczy lub wychowanków na terenie jednostek systemu oświaty, o których mowa w art. 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, oznaczoną według Polskiej Klasyfikacji Działalności (PKD) 2007, jako rodzaj przeważającej działalności, kodami 47.11.Z albo 47.19.Z. Przepisy art. 15zze⁴ stosuje się, z uwzględnieniem przepisów ust. 2–10. 2. Oceny spełnienia warunku, o którym mowa w ust. 1, w zakresie oznaczenia prowadzonej działalności gospodarczej według Polskiej Klasyfikacji Działalności (PKD) 2007 dokonuje się na podstawie danych zawartych w rejestrze REGON w brzmieniu na dzień 30 września 2020 r. 3. Warunkiem przyznania dotacji jest wykazanie przez mikroprzedsiębiorcę lub małego przedsiębiorcę, o którym mowa w ust. 1, że jego przychód z działalności gospodarczej w rozumieniu przepisów prawa podatkowego był niższy co najmniej o 40 % odpowiednio w listopadzie 2020 r., grudniu 2020 r., styczniu 2021 r., lutym 2021 r. albo w marcu 2021 r. w stosunku do przychodu uzyskanego we wrześniu 2019 r. lub we wrześniu 2020 r. 4. Mikroprzedsiębiorcy lub małemu przedsiębiorcy, o którym mowa w ust. 1, dotacja jest udzielana w zależności od liczby miesięcy, w których był spełniony warunek, o którym mowa w ust. 3, jednak nie więcej niż pięciokrotnie. 5. Mikroprzedsiębiorca lub mały przedsiębiorca, o którym mowa w ust. 1, do wniosku oprócz oświadczeń, o których mowa w art. 15zze⁴ ust. 4 pkt 1 i 4, załącza oświadczenia: dłuższy niż 30 dni, liczonych od dnia doręczenia wezwania starosty.",
+      "po": "Środki pochodzące z dotacji nie podlegają egzekucji sądowej ani administracyjnej. Środki te, w razie ich przekazania na rachunek płatniczy, są wolne od zajęcia na podstawie sądowego lub administracyjnego tytułu wykonawczego.",
+      "slowa": [
+        [
+          "=",
+          "Środki pochodzące z dotacji nie podlegają egzekucji sądowej ani administracyjnej. Środki te, w razie ich przekazania na rachunek płatniczy, są wolne od zajęcia na podstawie sądowego lub administracyjnego tytułu wykonawczego."
+        ],
+        [
+          "-",
+          " Art. 15zze4a. 1. W celu przeciwdziałania negatywnym skutkom COVID-19 starosta może, na podstawie umowy, udzielić ze środków Funduszu Pracy dotacji na pokrycie bieżących kosztów prowadzenia działalności gospodarczej mikroprzedsiębiorcy i małemu przedsiębiorcy, o których mowa odpowiednio w art. 7 ust. 1 pkt 1 i 2 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, którzy na dzień 30 września 2020 r. prowadzili działalność gospodarczą polegającą na sprzedaży środków spożywczych, papierniczych i piśmienniczych na rzecz uczniów, słuchaczy lub wychowanków na terenie jednostek systemu oświaty, o których mowa w art. 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, oznaczoną według Polskiej Klasyfikacji Działalności (PKD) 2007, jako rodzaj przeważającej działalności, kodami 47.11.Z albo 47.19.Z. Przepisy art. 15zze⁴ stosuje się, z uwzględnieniem przepisów ust. 2–10. 2. Oceny spełnienia warunku, o którym mowa w ust. 1, w zakresie oznaczenia prowadzonej działalności gospodarczej według Polskiej Klasyfikacji Działalności (PKD) 2007 dokonuje się na podstawie danych zawartych w rejestrze REGON w brzmieniu na dzień 30 września 2020 r. 3. Warunkiem przyznania dotacji jest wykazanie przez mikroprzedsiębiorcę lub małego przedsiębiorcę, o którym mowa w ust. 1, że jego przychód z działalności gospodarczej w rozumieniu przepisów prawa podatkowego był niższy co najmniej o 40 % odpowiednio w listopadzie 2020 r., grudniu 2020 r., styczniu 2021 r., lutym 2021 r. albo w marcu 2021 r. w stosunku do przychodu uzyskanego we wrześniu 2019 r. lub we wrześniu 2020 r. 4. Mikroprzedsiębiorcy lub małemu przedsiębiorcy, o którym mowa w ust. 1, dotacja jest udzielana w zależności od liczby miesięcy, w których był spełniony warunek, o którym mowa w ust. 3, jednak nie więcej niż pięciokrotnie. 5. Mikroprzedsiębiorca lub mały przedsiębiorca, o którym mowa w ust. 1, do wniosku oprócz oświadczeń, o których mowa w art. 15zze⁴ ust. 4 pkt 1 i 4, załącza oświadczenia: dłuższy niż 30 dni, liczonych od dnia doręczenia wezwania starosty."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zze-4a",
+      "cytat": "art. 15zze⁴ᵃ",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2020/374#art_15zze-4/ust_19/pkt_1",
+      "cytat": "art. 15zze⁴ ust. 19 pkt 1",
+      "przed": "o posiadaniu pisemnego zaświadczenia wystawionego przez dyrektora jednostki systemu oświaty o tym, że był związany przez okres co najmniej 14 dni w miesiącu, w którym wystąpił spadek przychodów, o którym mowa w ust. 3, umową najmu powierzchni przeznaczonej do prowadzenia działalności gospodarczej, o której mowa w ust. 1;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zze-4a/ust_1",
+      "cytat": "art. 15zze⁴ᵃ ust. 1",
+      "przed": null,
+      "po": "W celu przeciwdziałania negatywnym skutkom COVID-19 starosta może, na podstawie umowy, udzielić ze środków Funduszu Pracy dotacji na pokrycie bieżących kosztów prowadzenia działalności gospodarczej mikroprzedsiębiorcy i małemu przedsiębiorcy, o których mowa odpowiednio w art. 7 ust. 1 pkt 1 i 2 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, którzy na dzień 30 września 2020 r. prowadzili działalność gospodarczą polegającą na sprzedaży środków spożywczych, papierniczych i piśmienniczych na rzecz uczniów, słuchaczy lub wychowanków na terenie jednostek systemu oświaty, o których mowa w art. 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, oznaczoną według Polskiej Klasyfikacji Działalności (PKD) 2007, jako rodzaj przeważającej działalności, kodami 47.11.Z albo 47.19.Z. Przepisy art. 15zze⁴ stosuje się, z uwzględnieniem przepisów ust. 2–10.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2020/374#art_15zze-4/ust_19/pkt_2",
+      "cytat": "art. 15zze⁴ ust. 19 pkt 2",
+      "przed": "o prowadzeniu na dzień 30 września 2020 r. przeważającej działalności gospodarczej, o której mowa w ust. 1;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zze-4a/ust_2",
+      "cytat": "art. 15zze⁴ᵃ ust. 2",
+      "przed": null,
+      "po": "Oceny spełnienia warunku, o którym mowa w ust. 1, w zakresie oznaczenia prowadzonej działalności gospodarczej według Polskiej Klasyfikacji Działalności (PKD) 2007 dokonuje się na podstawie danych zawartych w rejestrze REGON w brzmieniu na dzień 30 września 2020 r.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2020/374#art_15zze-4/ust_19/pkt_3",
+      "cytat": "art. 15zze⁴ ust. 19 pkt 3",
+      "przed": "że jego przychód z działalności gospodarczej w rozumieniu przepisów prawa podatkowego był niższy co najmniej o 40 % odpowiednio w listopadzie 2020 r., grudniu 2020 r., styczniu 2021 r., lutym 2021 r. albo w marcu 2021 r. w stosunku do przychodu uzyskanego we wrześniu 2019 r. lub we wrześniu 2020 r. 6. Oświadczenia, o których mowa w ust. 5, składa się pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia. Składający oświadczenia zawiera w nich klauzulę o treści: „Jestem świadomy odpowiedzialności\nkarnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu uprawnionego do odebrania oświadczenia o odpowiedzialności karnej za składanie fałszywych oświadczeń. 7. Wniosek, o którym mowa w ust. 5, mikroprzedsiębiorca i mały przedsiębiorca składają wyłącznie w formie elektronicznej do powiatowego urzędu pracy właściwego ze względu na swoją siedzibę, po ogłoszeniu naboru przez dyrektora powiatowego urzędu pracy, do dnia 30 września 2021 r. 8. W przypadku gdy dotacja została udzielona na podstawie wniosku, w którym wskazano miesiąc, w którym nastąpił spadek przychodów, zgodnie z ust. 3, ten sam miesiąc nie może zostać wskazany we wniosku o udzielenie kolejnej dotacji. 9. Dotacja podlega również zwrotowi przez mikroprzedsiębiorcę albo małego przedsiębiorcę w całości, wraz z odsetkami liczonymi od dnia udzielenia dotacji, na rachunek bankowy powiatowego urzędu pracy, z którego otrzymał dotację, jeżeli złożył niezgodne ze stanem faktycznym przynajmniej jedno z oświadczeń, o których mowa w ust. 5 i art. 15zze⁴ ust. 4 pkt 1 i 4. 10. W przypadku, o którym mowa w ust. 9, okres zwrotu dotacji nie może być",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zze-4a/ust_3",
+      "cytat": "art. 15zze⁴ᵃ ust. 3",
+      "przed": null,
+      "po": "Warunkiem przyznania dotacji jest wykazanie przez mikroprzedsiębiorcę lub małego przedsiębiorcę, o którym mowa w ust. 1, że jego przychód z działalności gospodarczej w rozumieniu przepisów prawa podatkowego był niższy co najmniej o 40 % odpowiednio w listopadzie 2020 r., grudniu 2020 r., styczniu 2021 r., lutym 2021 r. albo w marcu 2021 r. w stosunku do przychodu uzyskanego we wrześniu 2019 r. lub we wrześniu 2020 r.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zze-4a/ust_4",
+      "cytat": "art. 15zze⁴ᵃ ust. 4",
+      "przed": null,
+      "po": "Mikroprzedsiębiorcy lub małemu przedsiębiorcy, o którym mowa w ust. 1, dotacja jest udzielana w zależności od liczby miesięcy, w których był spełniony warunek, o którym mowa w ust. 3, jednak nie więcej niż pięciokrotnie.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zze-4a/ust_5",
+      "cytat": "art. 15zze⁴ᵃ ust. 5",
+      "przed": null,
+      "po": "Mikroprzedsiębiorca lub mały przedsiębiorca, o którym mowa w ust. 1, do wniosku oprócz oświadczeń, o których mowa w art. 15zze⁴ ust. 4 pkt 1 i 4, załącza oświadczenia:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zze-4a/ust_5/pkt_1",
+      "cytat": "art. 15zze⁴ᵃ ust. 5 pkt 1",
+      "przed": null,
+      "po": "o posiadaniu pisemnego zaświadczenia wystawionego przez dyrektora jednostki systemu oświaty o tym, że był związany przez okres co najmniej 14 dni w miesiącu, w którym wystąpił spadek przychodów, o którym mowa w ust. 3, umową najmu powierzchni przeznaczonej do prowadzenia działalności gospodarczej, o której mowa w ust. 1;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zze-4a/ust_5/pkt_2",
+      "cytat": "art. 15zze⁴ᵃ ust. 5 pkt 2",
+      "przed": null,
+      "po": "o prowadzeniu na dzień 30 września 2020 r. przeważającej działalności gospodarczej, o której mowa w ust. 1;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zze-4a/ust_5/pkt_3",
+      "cytat": "art. 15zze⁴ᵃ ust. 5 pkt 3",
+      "przed": null,
+      "po": "że jego przychód z działalności gospodarczej w rozumieniu przepisów prawa podatkowego był niższy co najmniej o 40 % odpowiednio w listopadzie 2020 r., grudniu 2020 r., styczniu 2021 r., lutym 2021 r. albo w marcu 2021 r. w stosunku do przychodu uzyskanego we wrześniu 2019 r. lub we wrześniu 2020 r.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zze-4a/ust_6",
+      "cytat": "art. 15zze⁴ᵃ ust. 6",
+      "przed": null,
+      "po": "Oświadczenia, o których mowa w ust. 5, składa się pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia. Składający oświadczenia zawiera w nich klauzulę o treści: „Jestem świadomy odpowiedzialności\nkarnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu uprawnionego do odebrania oświadczenia o odpowiedzialności karnej za składanie fałszywych oświadczeń.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zze-4a/ust_7",
+      "cytat": "art. 15zze⁴ᵃ ust. 7",
+      "przed": null,
+      "po": "Wniosek, o którym mowa w ust. 5, mikroprzedsiębiorca i mały przedsiębiorca składają wyłącznie w formie elektronicznej do powiatowego urzędu pracy właściwego ze względu na swoją siedzibę, po ogłoszeniu naboru przez dyrektora powiatowego urzędu pracy, do dnia 30 września 2021 r.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zze-4a/ust_8",
+      "cytat": "art. 15zze⁴ᵃ ust. 8",
+      "przed": null,
+      "po": "W przypadku gdy dotacja została udzielona na podstawie wniosku, w którym wskazano miesiąc, w którym nastąpił spadek przychodów, zgodnie z ust. 3, ten sam miesiąc nie może zostać wskazany we wniosku o udzielenie kolejnej dotacji.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zze-4a/ust_9",
+      "cytat": "art. 15zze⁴ᵃ ust. 9",
+      "przed": null,
+      "po": "Dotacja podlega również zwrotowi przez mikroprzedsiębiorcę albo małego przedsiębiorcę w całości, wraz z odsetkami liczonymi od dnia udzielenia dotacji, na rachunek bankowy powiatowego urzędu pracy, z którego otrzymał dotację, jeżeli złożył niezgodne ze stanem faktycznym przynajmniej jedno z oświadczeń, o których mowa w ust. 5 i art. 15zze⁴ ust. 4 pkt 1 i 4.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zze-4a/ust_10",
+      "cytat": "art. 15zze⁴ᵃ ust. 10",
+      "przed": null,
+      "po": "W przypadku, o którym mowa w ust. 9, okres zwrotu dotacji nie może być dłuższy niż 30 dni, liczonych od dnia doręczenia wezwania starosty.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2020/374#art_15zze-5/ust_1",
+      "cytat": "art. 15zze⁵ ust. 1",
+      "przed": "Rada Ministrów może, w celu przeciwdziałania COVID-19, w drodze rozporządzenia, nadać starostom uprawnienie do udzielania, na podstawie umowy, dotacji ze środków Funduszu Pracy na pokrycie bieżących kosztów prowadzenia działalności gospodarczej wszystkim bądź niektórym mikroprzedsiębiorcom oraz małym przedsiębiorcom, którzy otrzymali dotację zgodnie z art. 15zze⁴ albo art. 15zze4a, lub do udzielania tej dotacji innym mikroprzedsiębiorcom lub małym przedsiębiorcom, mając na względzie okres obowiązywania stanu zagrożenia epidemicznego lub stanu epidemii, skutki nimi wywołane, ograniczenia w prowadzeniu działalności gospodarczej wynikające z tych stanów oraz obszary życia gospodarczego i społecznego w szczególny sposób dotknięte konsekwencjami COVID-19.",
+      "po": "Rada Ministrów może, w celu przeciwdziałania COVID-19, w drodze rozporządzenia, nadać starostom uprawnienie do udzielania, na podstawie umowy, dotacji ze środków Funduszu Pracy na pokrycie bieżących kosztów prowadzenia działalności gospodarczej wszystkim bądź niektórym mikroprzedsiębiorcom oraz małym przedsiębiorcom, którzy otrzymali dotację zgodnie z art. 15zze⁴ albo art. 15zze⁴ᵃ, lub do udzielania tej dotacji innym mikroprzedsiębiorcom lub małym przedsiębiorcom, mając na względzie okres obowiązywania stanu zagrożenia epidemicznego lub stanu epidemii, skutki nimi wywołane, ograniczenia w prowadzeniu działalności gospodarczej wynikające z tych stanów oraz obszary życia gospodarczego i społecznego w szczególny sposób dotknięte konsekwencjami COVID-19.",
+      "slowa": [
+        [
+          "=",
+          "Rada Ministrów może, w celu przeciwdziałania COVID-19, w drodze rozporządzenia, nadać starostom uprawnienie do udzielania, na podstawie umowy, dotacji ze środków Funduszu Pracy na pokrycie bieżących kosztów prowadzenia działalności gospodarczej wszystkim bądź niektórym mikroprzedsiębiorcom oraz małym przedsiębiorcom, którzy otrzymali dotację zgodnie z art. 15zze⁴ albo art. "
+        ],
+        [
+          "-",
+          "15zze4a,"
+        ],
+        [
+          "+",
+          "15zze4a,"
+        ],
+        [
+          "=",
+          " lub do udzielania tej dotacji innym mikroprzedsiębiorcom lub małym przedsiębiorcom, mając na względzie okres obowiązywania stanu zagrożenia epidemicznego lub stanu epidemii, skutki nimi wywołane, ograniczenia w prowadzeniu działalności gospodarczej wynikające z tych stanów oraz obszary życia gospodarczego i społecznego w szczególny sposób dotknięte konsekwencjami COVID-19."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2020/374#art_15zze-5/ust_2/pkt_1",
+      "cytat": "art. 15zze⁵ ust. 2 pkt 1",
+      "przed": "innych warunków niż wskazane w przepisach art. 15zze⁴ ust. 1 lub art. 15zze4a ust. 3, w zakresie obniżenia przychodu z działalności, rodzaju działalności, z której przychód stanowi podstawę ustalenia, czy wystąpiło obniżenie przychodu, i okresu porównawczego, oraz art. 15zze⁴ ust. 2;",
+      "po": "innych warunków niż wskazane w przepisach art. 15zze⁴ ust. 1 lub art. 15zze⁴ᵃ ust. 3, w zakresie obniżenia przychodu z działalności, rodzaju działalności, z której przychód stanowi podstawę ustalenia, czy wystąpiło obniżenie przychodu, i okresu porównawczego, oraz art. 15zze⁴ ust. 2;",
+      "slowa": [
+        [
+          "=",
+          "innych warunków niż wskazane w przepisach art. 15zze⁴ ust. 1 lub art. "
+        ],
+        [
+          "-",
+          "15zze4a"
+        ],
+        [
+          "+",
+          "15zze4a"
+        ],
+        [
+          "=",
+          " ust. 3, w zakresie obniżenia przychodu z działalności, rodzaju działalności, z której przychód stanowi podstawę ustalenia, czy wystąpiło obniżenie przychodu, i okresu porównawczego, oraz art. 15zze⁴ ust. 2;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2020/374#art_15zze-5/ust_3/pkt_1",
+      "cytat": "art. 15zze⁵ ust. 3 pkt 1",
+      "przed": "inną niż wskazana w przepisach art. 15zze⁴ ust. 4 pkt 2–4 lub art. 15zze4a ust. 5 treść oświadczeń;",
+      "po": "inną niż wskazana w przepisach art. 15zze⁴ ust. 4 pkt 2–4 lub art. 15zze⁴ᵃ ust. 5 treść oświadczeń;",
+      "slowa": [
+        [
+          "=",
+          "inną niż wskazana w przepisach art. 15zze⁴ ust. 4 pkt 2–4 lub art. "
+        ],
+        [
+          "-",
+          "15zze4a"
+        ],
+        [
+          "+",
+          "15zze4a"
+        ],
+        [
+          "=",
+          " ust. 5 treść oświadczeń;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2020/374#art_15zze-5/ust_3/pkt_2",
+      "cytat": "art. 15zze⁵ ust. 3 pkt 2",
+      "przed": "inny niż wskazany w art. 15zze⁴ ust. 6 lub art. 15zze4a ust. 7 termin składania wniosku o ustalenie prawa do dotacji;",
+      "po": "inny niż wskazany w art. 15zze⁴ ust. 6 lub art. 15zze⁴ᵃ ust. 7 termin składania wniosku o ustalenie prawa do dotacji;",
+      "slowa": [
+        [
+          "=",
+          "inny niż wskazany w art. 15zze⁴ ust. 6 lub art. "
+        ],
+        [
+          "-",
+          "15zze4a"
+        ],
+        [
+          "+",
+          "15zze4a"
+        ],
+        [
+          "=",
+          " ust. 7 termin składania wniosku o ustalenie prawa do dotacji;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2020/374#art_15zze-6",
+      "cytat": "art. 15zze⁶",
+      "przed": "Starosta nie ma obowiązku uiszczania kosztów sądowych w sprawach dotyczących udzielania, przyznania, umorzenia lub zwrotu wsparcia, o którym mowa w art. 15zzb–15zze, art. 15zze², art. 15zze⁴ i art. 15zze4a.",
+      "po": "Starosta nie ma obowiązku uiszczania kosztów sądowych w sprawach dotyczących udzielania, przyznania, umorzenia lub zwrotu wsparcia, o którym mowa w art. 15zzb–15zze, art. 15zze², art. 15zze⁴ i art. 15zze⁴ᵃ.",
+      "slowa": [
+        [
+          "=",
+          "Starosta nie ma obowiązku uiszczania kosztów sądowych w sprawach dotyczących udzielania, przyznania, umorzenia lub zwrotu wsparcia, o którym mowa w art. 15zzb–15zze, art. 15zze², art. 15zze⁴ i art. "
+        ],
+        [
+          "-",
+          "15zze4a."
+        ],
+        [
+          "+",
+          "15zze4a."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2020/374#art_15zzu-10/pkt_4",
+      "cytat": "art. 15zzu¹⁰ pkt 4",
+      "przed": "inne przyczyny techniczne. 2. Istnienie przesłanek wymienionych w ust. 1 ocenia nadawca. Art. 15zzu10d. Przepisy mają zastosowanie do przesyłek poleconych, o których mowa w art. 15zzu10a ust. 4, nadawanych na podstawie zawartych z operatorem wyznaczonym umów, bez względu na tryb, w jakim zostały zawarte te umowy. Art. 15zzu10e. Dokument elektroniczny powstały w ramach realizacji usługi, o której mowa w art. 15zzu10a ust. 1, ma moc równą mocy dokumentu w postaci papierowej, z którego został przekształcony. Art. 15zzu10f. 1. Operator wyznaczony w ramach świadczenia usługi, o której mowa w art. 15zzu10a ust. 1: 1) jest obowiązany do zapewnienia jednoznacznej identyfikacji adresata będącego osobą fizyczną; 2) może zapewnić jednoznaczną identyfikację adresata lub osób uprawnionych do jego reprezentowania, w przypadku gdy adresat jest osobą prawną albo jednostką organizacyjną nieposiadającą osobowości prawnej, o ile operator wyznaczony ma takie możliwości techniczne. 2. Minister właściwy do spraw informatyzacji w okresie do dnia 30 września 2021 r. zapewnia adresatowi będącemu osobą fizyczną możliwość uwierzytelnienia w systemie operatora wyznaczonego za pomocą profilu zaufanego dla potrzeb korzystania z usługi, o której mowa w art. 15zzu10a ust. 1. Art. 15zzu10g. Operator wyznaczony świadczy usługę, o której mowa w art. 15zzu10a ust. 1, na podstawie regulaminu usługi. Regulamin, poza wymogami określonymi w ustawie z dnia 23 listopada 2012 r. – Prawo pocztowe, określa zasady identyfikacji adresata oraz zasady odbioru przesyłek. Art. 15zzu10h. 1. Do dnia 31 grudnia 2020 r. dodatkowe czynności związane z doręczeniem wynikające z upoważnienia, o którym mowa w art. 15zzu10b ust. 1, wykonywane w ramach usługi, o której mowa w art. 15zzu10a ust. 1, są zwolnione z opłaty. Operator wyznaczony, który nie pobrał opłaty, otrzymuje z Funduszu Przeciwdziałania COVID-19 środki związane z funkcjonowaniem usługi w okresie jej świadczenia, na pokrycie kosztów całkowitych tej usługi, powiększonych o wskaźnik zwrotu kosztu zaangażowanego kapitału dla operatora wyznaczonego. 2. Od dnia 1 stycznia 2021 r. do dnia 30 września 2021 r. dodatkowe czynności związane z doręczeniem wynikające z upoważnienia, o którym mowa w art. 15zzu10b ust. 1, wykonywane w ramach usługi, o której mowa w art. 15zzu10a ust. 1, są zwolnione z opłaty. Operator wyznaczony, który nie pobrał opłaty, otrzymuje dotację z budżetu państwa związaną z funkcjonowaniem usługi w okresie jej świadczenia, na pokrycie kosztów całkowitych tej usługi, powiększonych o wskaźnik zwrotu kosztu zaangażowanego kapitału dla operatora wyznaczonego. 3. Łączną kwotę dotacji, o której mowa w ust. 2, określa ustawa budżetowa. 4. Podstawę obliczenia należnych operatorowi wyznaczonemu środków, o których mowa w ust. 1, oraz należnej operatorowi wyznaczonemu dotacji, o której mowa w ust. 2, stanowi: 1) wartość poniesionych w okresie świadczenia usługi kosztów uzasadnionych rozumianych jako całkowity rzeczywisty koszt jednostkowy przesyłki hybrydowej, skalkulowany zgodnie z przepisami ustawy z dnia 29 września 1994 r. o rachunkowości i przepisami wydanymi na podstawie art. 104 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe oraz opisem kalkulacji kosztów zatwierdzanym przez Prezesa Urzędu Komunikacji Elektronicznej zgodnie z art. 97 ust. 2 tej ustawy, powiększonych o wskaźnik zwrotu kosztu zaangażowanego kapitału dla operatora wyznaczonego; 2) rzeczywisty wolumen przesyłek hybrydowych zrealizowanych w okresie świadczenia usługi. 5. Okresem rozliczeniowym środków, o których mowa w ust. 1, oraz dotacji, o której mowa w ust. 2, jest miesiąc kalendarzowy. 6. Środki, o których mowa w ust. 1, oraz dotacja, o w której mowa w ust. 2, stanowią pomoc publiczną i mogą być udzielone zgodnie z postanowieniami zawartymi w decyzji Komisji Europejskiej, wydanej w wyniku notyfikacji, w okresie obowiązywania tej decyzji. 7. W przypadku gdy przepisy Unii Europejskiej dotyczące pomocy publicznej dopuszczają zwolnienie z wymogu notyfikacji Komisji Europejskiej pomocy publicznej udzielanej zgodnie z ich postanowieniami, środki, o których mowa w ust. 1, oraz dotacja, o której mowa w ust. 2, mogą być również udzielone zgodnie z tymi przepisami. 8. Minister właściwy do spraw łączności określi, w drodze rozporządzenia, szczegółowe warunki udzielania środków, o których mowa w ust. 1, zwolnionych z wymogu notyfikacji Komisji Europejskiej, mając na uwadze potrzebę zapewnienia zgodności przyznawania tych środków z rynkiem wewnętrznym. 9. Minister właściwy do spraw łączności określi, w drodze rozporządzenia, szczegółowe warunki udzielania dotacji, o której mowa w ust. 2, zwolnionej z wymogu notyfikacji Komisji Europejskiej, mając na uwadze potrzebę zapewnienia zgodności przyznawania tych środków z rynkiem wewnętrznym. Art. 15zzu10i. W ramach doręczania, o którym mowa w art. 15zzu10a, operator wyznaczony zapewnia: 1) w toku przekształcenia, wykonanie z należytą starannością i jakością techniczną odwzorowania cyfrowego druku lub korespondencji zawartej w przesyłce listowej oraz koperty, umożliwiające zapoznanie się z treścią dokumentu elektronicznego bez potrzeby weryfikacji tej treści z dokumentem w postaci papierowej; 2) integralność dokumentu elektronicznego wytworzonego w wyniku przekształcenia. Art. 15zzu10j. 1. Przepisów art. 15zzu10a–15zzu10i nie stosuje się do przesyłek wysyłanych do oraz wysyłanych przez: 1) Sądy i Trybunały; 2) prokuraturę i inne organy ścigania; 3) komornika sądowego. 2. W przypadku przesyłek wysyłanych do oraz wysyłanych przez organy",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2020/374#art_15zzu-10",
+      "cytat": "art. 15zzu¹⁰",
+      "przed": "Przepisów art. 15zzu¹–15zzu⁹ nie stosuje się do przesyłek wysyłanych do ani wysyłanych przez: ścigania, o których mowa w ust. 1 pkt 2, warunkiem niestosowania przepisów art. 15zzu10a–15zzu10i jest oznaczenie przesyłki przez nadawcę napisem: „Nie podlega\ndigitalizacji”.",
+      "po": "Przepisów art. 15zzu¹–15zzu⁹ nie stosuje się do przesyłek wysyłanych do ani wysyłanych przez:",
+      "slowa": [
+        [
+          "=",
+          "Przepisów art. 15zzu¹–15zzu⁹ nie stosuje się do przesyłek wysyłanych do ani wysyłanych przez:"
+        ],
+        [
+          "-",
+          " ścigania, o których mowa w ust. 1 pkt 2, warunkiem niestosowania przepisów art. 15zzu10a–15zzu10i jest oznaczenie przesyłki przez nadawcę napisem: „Nie podlega\ndigitalizacji”."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2020/374#art_15zzu-10/pkt_3",
+      "cytat": "art. 15zzu¹⁰ pkt 3",
+      "przed": "komornika sądowego. Art. 15zzu10a. 1. Do dnia 30 września 2021 r., w ramach realizacji zadań przeciwdziałania COVID-19 powierza się operatorowi wyznaczonemu, o którym mowa w art. 3 pkt 13 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe, świadczenie usługi pocztowej, o której mowa w art. 2 ust. 1 pkt 3 tej ustawy, przy wykorzystaniu środków komunikacji elektronicznej na etapie doręczania. 2. Przez usługę pocztową, o której mowa w ust. 1, rozumie się przyjęcie przesyłki poleconej, a następnie jej przemieszczenie i doręczenie w postaci dokumentu elektronicznego do adresata bez konieczności składania własnoręcznego podpisu. 3. Usługa pocztowa, o której mowa w ust. 1, jest przeznaczona dla podmiotów posiadających profil zaufany w rozumieniu art. 3 pkt 14 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne. 4. Przez przesyłkę poleconą rozumie się również przesyłkę poleconą z potwierdzeniem odbioru, pokwitowaniem odbioru albo elektronicznym potwierdzeniem odbioru. Art. 15zzu10b. 1. Do dnia 30 września 2021 r. ilekroć w przepisach prawa jest mowa o przesyłce poleconej w rozumieniu art. 3 pkt 22 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe albo o doręczaniu pisma za pokwitowaniem przez operatora pocztowego w rozumieniu tej ustawy, doręczenie takiej przesyłki może nastąpić przy wykorzystaniu środków komunikacji elektronicznej, jeżeli adresat wyrazi na to zgodę i upoważni operatora wyznaczonego do odbioru przesyłek poleconych celem ich przetworzenia i doręczenia w postaci dokumentów elektronicznych na skrzynkę elektroniczną adresata. W upoważnieniu adresat uzgadnia z operatorem wyznaczonym sposób postępowania z odebranymi przesyłkami poleconymi. 2. Datą doręczenia przesyłki jest data zapoznania się przez odbiorcę z dokumentem zamieszczonym na skrzynce elektronicznej adresata. W przypadku braku zapoznania się dokument uznaje się za doręczony po upływie 14 dni od zamieszczenia dokumentu. 3. Operator wyznaczony przesyła na adres elektroniczny wskazany przez adresata zawiadomienie zawierające informację, że doręczono na skrzynkę elektroniczną adresata dokument elektroniczny. Art. 15zzu10c. 1. Przepisów art. 15zzu10a nie stosuje się w przypadkach, gdy korespondencja nie może być doręczona ze względu na: 1) konieczność doręczenia niepodlegającego przekształceniu dokumentu utrwalonego w postaci innej niż elektroniczna lub rzeczy; 2) ważny interes publiczny, w szczególności bezpieczeństwo państwa, obronność lub porządek publiczny; 3) opatrzenie tekstem plastycznym, odbitką pieczęci plastycznej, hologramem lub innym zabezpieczeniem, które nie może być odzwierciedlone w wyniku przekształcenia;",
+      "po": "komornika sądowego.",
+      "slowa": [
+        [
+          "=",
+          "komornika sądowego."
+        ],
+        [
+          "-",
+          " Art. 15zzu10a. 1. Do dnia 30 września 2021 r., w ramach realizacji zadań przeciwdziałania COVID-19 powierza się operatorowi wyznaczonemu, o którym mowa w art. 3 pkt 13 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe, świadczenie usługi pocztowej, o której mowa w art. 2 ust. 1 pkt 3 tej ustawy, przy wykorzystaniu środków komunikacji elektronicznej na etapie doręczania. 2. Przez usługę pocztową, o której mowa w ust. 1, rozumie się przyjęcie przesyłki poleconej, a następnie jej przemieszczenie i doręczenie w postaci dokumentu elektronicznego do adresata bez konieczności składania własnoręcznego podpisu. 3. Usługa pocztowa, o której mowa w ust. 1, jest przeznaczona dla podmiotów posiadających profil zaufany w rozumieniu art. 3 pkt 14 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne. 4. Przez przesyłkę poleconą rozumie się również przesyłkę poleconą z potwierdzeniem odbioru, pokwitowaniem odbioru albo elektronicznym potwierdzeniem odbioru. Art. 15zzu10b. 1. Do dnia 30 września 2021 r. ilekroć w przepisach prawa jest mowa o przesyłce poleconej w rozumieniu art. 3 pkt 22 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe albo o doręczaniu pisma za pokwitowaniem przez operatora pocztowego w rozumieniu tej ustawy, doręczenie takiej przesyłki może nastąpić przy wykorzystaniu środków komunikacji elektronicznej, jeżeli adresat wyrazi na to zgodę i upoważni operatora wyznaczonego do odbioru przesyłek poleconych celem ich przetworzenia i doręczenia w postaci dokumentów elektronicznych na skrzynkę elektroniczną adresata. W upoważnieniu adresat uzgadnia z operatorem wyznaczonym sposób postępowania z odebranymi przesyłkami poleconymi. 2. Datą doręczenia przesyłki jest data zapoznania się przez odbiorcę z dokumentem zamieszczonym na skrzynce elektronicznej adresata. W przypadku braku zapoznania się dokument uznaje się za doręczony po upływie 14 dni od zamieszczenia dokumentu. 3. Operator wyznaczony przesyła na adres elektroniczny wskazany przez adresata zawiadomienie zawierające informację, że doręczono na skrzynkę elektroniczną adresata dokument elektroniczny. Art. 15zzu10c. 1. Przepisów art. 15zzu10a nie stosuje się w przypadkach, gdy korespondencja nie może być doręczona ze względu na: 1) konieczność doręczenia niepodlegającego przekształceniu dokumentu utrwalonego w postaci innej niż elektroniczna lub rzeczy; 2) ważny interes publiczny, w szczególności bezpieczeństwo państwa, obronność lub porządek publiczny; 3) opatrzenie tekstem plastycznym, odbitką pieczęci plastycznej, hologramem lub innym zabezpieczeniem, które nie może być odzwierciedlone w wyniku przekształcenia;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10a",
+      "cytat": "art. 15zzu¹⁰ᵃ",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10a/ust_1",
+      "cytat": "art. 15zzu¹⁰ᵃ ust. 1",
+      "przed": null,
+      "po": "Do dnia 30 września 2021 r., w ramach realizacji zadań przeciwdziałania COVID-19 powierza się operatorowi wyznaczonemu, o którym mowa w art. 3 pkt 13 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe, świadczenie usługi pocztowej, o której mowa w art. 2 ust. 1 pkt 3 tej ustawy, przy wykorzystaniu środków komunikacji elektronicznej na etapie doręczania.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10a/ust_2",
+      "cytat": "art. 15zzu¹⁰ᵃ ust. 2",
+      "przed": null,
+      "po": "Przez usługę pocztową, o której mowa w ust. 1, rozumie się przyjęcie przesyłki poleconej, a następnie jej przemieszczenie i doręczenie w postaci dokumentu elektronicznego do adresata bez konieczności składania własnoręcznego podpisu.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10a/ust_3",
+      "cytat": "art. 15zzu¹⁰ᵃ ust. 3",
+      "przed": null,
+      "po": "Usługa pocztowa, o której mowa w ust. 1, jest przeznaczona dla podmiotów posiadających profil zaufany w rozumieniu art. 3 pkt 14 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10a/ust_4",
+      "cytat": "art. 15zzu¹⁰ᵃ ust. 4",
+      "przed": null,
+      "po": "Przez przesyłkę poleconą rozumie się również przesyłkę poleconą z potwierdzeniem odbioru, pokwitowaniem odbioru albo elektronicznym potwierdzeniem odbioru.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10b",
+      "cytat": "art. 15zzu¹⁰ᵇ",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10b/ust_1",
+      "cytat": "art. 15zzu¹⁰ᵇ ust. 1",
+      "przed": null,
+      "po": "Do dnia 30 września 2021 r. ilekroć w przepisach prawa jest mowa o przesyłce poleconej w rozumieniu art. 3 pkt 22 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe albo o doręczaniu pisma za pokwitowaniem przez operatora pocztowego w rozumieniu tej ustawy, doręczenie takiej przesyłki może nastąpić przy wykorzystaniu środków komunikacji elektronicznej, jeżeli adresat wyrazi na to zgodę i upoważni operatora wyznaczonego do odbioru przesyłek poleconych celem ich przetworzenia i doręczenia w postaci dokumentów elektronicznych na skrzynkę elektroniczną adresata. W upoważnieniu adresat uzgadnia z operatorem wyznaczonym sposób postępowania z odebranymi przesyłkami poleconymi.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10b/ust_2",
+      "cytat": "art. 15zzu¹⁰ᵇ ust. 2",
+      "przed": null,
+      "po": "Datą doręczenia przesyłki jest data zapoznania się przez odbiorcę z dokumentem zamieszczonym na skrzynce elektronicznej adresata. W przypadku braku zapoznania się dokument uznaje się za doręczony po upływie 14 dni od zamieszczenia dokumentu.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10b/ust_3",
+      "cytat": "art. 15zzu¹⁰ᵇ ust. 3",
+      "przed": null,
+      "po": "Operator wyznaczony przesyła na adres elektroniczny wskazany przez adresata zawiadomienie zawierające informację, że doręczono na skrzynkę elektroniczną adresata dokument elektroniczny.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10c",
+      "cytat": "art. 15zzu¹⁰ᶜ",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10c/ust_1",
+      "cytat": "art. 15zzu¹⁰ᶜ ust. 1",
+      "przed": null,
+      "po": "Przepisów art. 15zzu¹⁰ᵃ nie stosuje się w przypadkach, gdy korespondencja nie może być doręczona ze względu na:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10c/ust_1/pkt_1",
+      "cytat": "art. 15zzu¹⁰ᶜ ust. 1 pkt 1",
+      "przed": null,
+      "po": "konieczność doręczenia niepodlegającego przekształceniu dokumentu utrwalonego w postaci innej niż elektroniczna lub rzeczy;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10c/ust_1/pkt_2",
+      "cytat": "art. 15zzu¹⁰ᶜ ust. 1 pkt 2",
+      "przed": null,
+      "po": "ważny interes publiczny, w szczególności bezpieczeństwo państwa, obronność lub porządek publiczny;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10c/ust_1/pkt_3",
+      "cytat": "art. 15zzu¹⁰ᶜ ust. 1 pkt 3",
+      "przed": null,
+      "po": "opatrzenie tekstem plastycznym, odbitką pieczęci plastycznej, hologramem lub innym zabezpieczeniem, które nie może być odzwierciedlone w wyniku przekształcenia;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10c/ust_1/pkt_4",
+      "cytat": "art. 15zzu¹⁰ᶜ ust. 1 pkt 4",
+      "przed": null,
+      "po": "inne przyczyny techniczne.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10c/ust_2",
+      "cytat": "art. 15zzu¹⁰ᶜ ust. 2",
+      "przed": null,
+      "po": "Istnienie przesłanek wymienionych w ust. 1 ocenia nadawca.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10d",
+      "cytat": "art. 15zzu¹⁰ᵈ",
+      "przed": null,
+      "po": "Przepisy mają zastosowanie do przesyłek poleconych, o których mowa w art. 15zzu¹⁰ᵃ ust. 4, nadawanych na podstawie zawartych z operatorem wyznaczonym umów, bez względu na tryb, w jakim zostały zawarte te umowy.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10e",
+      "cytat": "art. 15zzu¹⁰ᵉ",
+      "przed": null,
+      "po": "Dokument elektroniczny powstały w ramach realizacji usługi, o której mowa w art. 15zzu¹⁰ᵃ ust. 1, ma moc równą mocy dokumentu w postaci papierowej, z którego został przekształcony.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10f",
+      "cytat": "art. 15zzu¹⁰ᶠ",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10f/ust_1",
+      "cytat": "art. 15zzu¹⁰ᶠ ust. 1",
+      "przed": null,
+      "po": "Operator wyznaczony w ramach świadczenia usługi, o której mowa w art. 15zzu¹⁰ᵃ ust. 1:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10f/ust_1/pkt_1",
+      "cytat": "art. 15zzu¹⁰ᶠ ust. 1 pkt 1",
+      "przed": null,
+      "po": "jest obowiązany do zapewnienia jednoznacznej identyfikacji adresata będącego osobą fizyczną;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10f/ust_1/pkt_2",
+      "cytat": "art. 15zzu¹⁰ᶠ ust. 1 pkt 2",
+      "przed": null,
+      "po": "może zapewnić jednoznaczną identyfikację adresata lub osób uprawnionych do jego reprezentowania, w przypadku gdy adresat jest osobą prawną albo jednostką organizacyjną nieposiadającą osobowości prawnej, o ile operator wyznaczony ma takie możliwości techniczne.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10f/ust_2",
+      "cytat": "art. 15zzu¹⁰ᶠ ust. 2",
+      "przed": null,
+      "po": "Minister właściwy do spraw informatyzacji w okresie do dnia 30 września 2021 r. zapewnia adresatowi będącemu osobą fizyczną możliwość uwierzytelnienia w systemie operatora wyznaczonego za pomocą profilu zaufanego dla potrzeb korzystania z usługi, o której mowa w art. 15zzu¹⁰ᵃ ust. 1.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10g",
+      "cytat": "art. 15zzu¹⁰ᵍ",
+      "przed": null,
+      "po": "Operator wyznaczony świadczy usługę, o której mowa w art. 15zzu¹⁰ᵃ ust. 1, na podstawie regulaminu usługi. Regulamin, poza wymogami określonymi w ustawie z dnia 23 listopada 2012 r. – Prawo pocztowe, określa zasady identyfikacji adresata oraz zasady odbioru przesyłek.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10h",
+      "cytat": "art. 15zzu¹⁰ʰ",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10h/ust_1",
+      "cytat": "art. 15zzu¹⁰ʰ ust. 1",
+      "przed": null,
+      "po": "Do dnia 31 grudnia 2020 r. dodatkowe czynności związane z doręczeniem wynikające z upoważnienia, o którym mowa w art. 15zzu ¹⁰ᵇ ust. 1, wykonywane w ramach usługi, o której mowa w art. 15zzu¹⁰ᵃ ust. 1, są zwolnione z opłaty. Operator wyznaczony, który nie pobrał opłaty, otrzymuje z Funduszu Przeciwdziałania COVID-19 środki związane z funkcjonowaniem usługi w okresie jej świadczenia, na pokrycie kosztów całkowitych tej usługi, powiększonych o wskaźnik zwrotu kosztu zaangażowanego kapitału dla operatora wyznaczonego.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10h/ust_2",
+      "cytat": "art. 15zzu¹⁰ʰ ust. 2",
+      "przed": null,
+      "po": "Od dnia 1 stycznia 2021 r. do dnia 30 września 2021 r. dodatkowe czynności związane z doręczeniem wynikające z upoważnienia, o którym mowa w art. 15zzu¹⁰ᵇ ust. 1, wykonywane w ramach usługi, o której mowa w art. 15zzu¹⁰ᵃ ust. 1, są zwolnione z opłaty. Operator wyznaczony, który nie pobrał opłaty, otrzymuje dotację z budżetu państwa związaną z funkcjonowaniem usługi w okresie jej świadczenia, na pokrycie kosztów całkowitych tej usługi, powiększonych o wskaźnik zwrotu kosztu zaangażowanego kapitału dla operatora wyznaczonego.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10h/ust_3",
+      "cytat": "art. 15zzu¹⁰ʰ ust. 3",
+      "przed": null,
+      "po": "Łączną kwotę dotacji, o której mowa w ust. 2, określa ustawa budżetowa.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2020/374#art_15zzzd/ust_3",
+      "cytat": "art. 15zzzd ust. 3",
+      "przed": "Do poręczenia i gwarancji stosuje się art. 2b ust. 1 i art. 34ca ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291) o poręczeniach i gwarancjach udzielanych przez BGK w ramach rządowych programów poręczeniowo-gwarancyjnych.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10h/ust_4",
+      "cytat": "art. 15zzu¹⁰ʰ ust. 4",
+      "przed": null,
+      "po": "Podstawę obliczenia należnych operatorowi wyznaczonemu środków, o których mowa w ust. 1, oraz należnej operatorowi wyznaczonemu dotacji, o której mowa w ust. 2, stanowi:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10h/ust_4/pkt_1",
+      "cytat": "art. 15zzu¹⁰ʰ ust. 4 pkt 1",
+      "przed": null,
+      "po": "wartość poniesionych w okresie świadczenia usługi kosztów uzasadnionych rozumianych jako całkowity rzeczywisty koszt jednostkowy przesyłki hybrydowej, skalkulowany zgodnie z przepisami ustawy z dnia 29 września 1994 r. o rachunkowości i przepisami wydanymi na podstawie art. 104 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe oraz opisem kalkulacji kosztów zatwierdzanym przez Prezesa Urzędu Komunikacji Elektronicznej zgodnie z art. 97 ust. 2 tej ustawy, powiększonych o wskaźnik zwrotu kosztu zaangażowanego kapitału dla operatora wyznaczonego;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10h/ust_4/pkt_2",
+      "cytat": "art. 15zzu¹⁰ʰ ust. 4 pkt 2",
+      "przed": null,
+      "po": "rzeczywisty wolumen przesyłek hybrydowych zrealizowanych w okresie świadczenia usługi.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10h/ust_5",
+      "cytat": "art. 15zzu¹⁰ʰ ust. 5",
+      "przed": null,
+      "po": "Okresem rozliczeniowym środków, o których mowa w ust. 1, oraz dotacji, o której mowa w ust. 2, jest miesiąc kalendarzowy.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10h/ust_6",
+      "cytat": "art. 15zzu¹⁰ʰ ust. 6",
+      "przed": null,
+      "po": "Środki, o których mowa w ust. 1, oraz dotacja, o w której mowa w ust. 2, stanowią pomoc publiczną i mogą być udzielone zgodnie z postanowieniami zawartymi w decyzji Komisji Europejskiej, wydanej w wyniku notyfikacji, w okresie obowiązywania tej decyzji.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10h/ust_7",
+      "cytat": "art. 15zzu¹⁰ʰ ust. 7",
+      "przed": null,
+      "po": "W przypadku gdy przepisy Unii Europejskiej dotyczące pomocy publicznej dopuszczają zwolnienie z wymogu notyfikacji Komisji Europejskiej pomocy publicznej udzielanej zgodnie z ich postanowieniami, środki, o których mowa w ust. 1, oraz dotacja, o której mowa w ust. 2, mogą być również udzielone zgodnie z tymi przepisami.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10h/ust_8",
+      "cytat": "art. 15zzu¹⁰ʰ ust. 8",
+      "przed": null,
+      "po": "Minister właściwy do spraw łączności określi, w drodze rozporządzenia, szczegółowe warunki udzielania środków, o których mowa w ust. 1, zwolnionych z wymogu notyfikacji Komisji Europejskiej, mając na uwadze potrzebę zapewnienia zgodności przyznawania tych środków z rynkiem wewnętrznym.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10h/ust_9",
+      "cytat": "art. 15zzu¹⁰ʰ ust. 9",
+      "przed": null,
+      "po": "Minister właściwy do spraw łączności określi, w drodze rozporządzenia, szczegółowe warunki udzielania dotacji, o której mowa w ust. 2, zwolnionej z wymogu notyfikacji Komisji Europejskiej, mając na uwadze potrzebę zapewnienia zgodności przyznawania tych środków z rynkiem wewnętrznym.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10i",
+      "cytat": "art. 15zzu¹⁰ⁱ",
+      "przed": null,
+      "po": "W ramach doręczania, o którym mowa w art. 15zzu¹⁰ᵃ, operator wyznaczony zapewnia:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10i/pkt_1",
+      "cytat": "art. 15zzu¹⁰ⁱ pkt 1",
+      "przed": null,
+      "po": "w toku przekształcenia, wykonanie z należytą starannością i jakością techniczną odwzorowania cyfrowego druku lub korespondencji zawartej w przesyłce listowej oraz koperty, umożliwiające zapoznanie się z treścią dokumentu elektronicznego bez potrzeby weryfikacji tej treści z dokumentem w postaci papierowej;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10i/pkt_2",
+      "cytat": "art. 15zzu¹⁰ⁱ pkt 2",
+      "przed": null,
+      "po": "integralność dokumentu elektronicznego wytworzonego w wyniku przekształcenia.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10j",
+      "cytat": "art. 15zzu¹⁰ʲ",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10j/ust_1",
+      "cytat": "art. 15zzu¹⁰ʲ ust. 1",
+      "przed": null,
+      "po": "Przepisów art. 15zzu¹⁰ᵃ–15zzu¹⁰ⁱ nie stosuje się do przesyłek wysyłanych do oraz wysyłanych przez:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10j/ust_1/pkt_1",
+      "cytat": "art. 15zzu¹⁰ʲ ust. 1 pkt 1",
+      "przed": null,
+      "po": "Sądy i Trybunały;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10j/ust_1/pkt_2",
+      "cytat": "art. 15zzu¹⁰ʲ ust. 1 pkt 2",
+      "przed": null,
+      "po": "prokuraturę i inne organy ścigania;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10j/ust_1/pkt_3",
+      "cytat": "art. 15zzu¹⁰ʲ ust. 1 pkt 3",
+      "przed": null,
+      "po": "komornika sądowego.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzu-10j/ust_2",
+      "cytat": "art. 15zzu¹⁰ʲ ust. 2",
+      "przed": null,
+      "po": "W przypadku przesyłek wysyłanych do oraz wysyłanych przez organy ścigania, o których mowa w ust. 1 pkt 2, warunkiem niestosowania przepisów art. 15zzu¹⁰ᵃ–15zzu¹⁰ⁱ jest oznaczenie przesyłki przez nadawcę napisem: „Nie podlega\ndigitalizacji”.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzzd/ust_3@traci_moc",
+      "cytat": "art. 15zzzd ust. 3",
+      "przed": null,
+      "po": "[Do poręczenia i gwarancji stosuje się art. 2b ust. 1 i art. 34ca ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291) o poręczeniach i gwarancjach udzielanych przez BGK w ramach rządowych programów poręczeniowo-gwarancyjnych.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_15zzzd/ust_3~nowe@wejdzie_w_zycie",
+      "cytat": "art. 15zzzd ust. 3",
+      "przed": null,
+      "po": "<Do poręczenia i gwarancji stosuje się przepisy art. 2b ust. 1, art. 34ca, art. 34i oraz art. 47a ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635, 680 i 1604).>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2020/374#art_31fa/ust_1/pkt_3",
+      "cytat": "art. 31fa ust. 1 pkt 3",
+      "przed": "umowy o kredyt w rozumieniu art. 69 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe – jeżeli kredytobiorcą jest konsument w rozumieniu art. 22¹ ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny.",
+      "po": "umowy o kredyt w rozumieniu art. 69 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe – jeżeli kredytobiorcą jest konsument w rozumieniu art. 22 ¹ ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny.",
+      "slowa": [
+        [
+          "=",
+          "umowy o kredyt w rozumieniu art. 69 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe – jeżeli kredytobiorcą jest konsument w rozumieniu art. "
+        ],
+        [
+          "-",
+          "22¹"
+        ],
+        [
+          "+",
+          "22¹ ustawy"
+        ],
+        [
+          "=",
+          " ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2020/374#art_31qa/ust_4",
+      "cytat": "art. 31qa ust. 4",
+      "przed": "Zadania, o których mowa w art. 15zze⁴ i art. 15zze4a, oraz koszty ich obsługi są finansowane w latach 2020 i 2021 ze środków Funduszu Pracy zasilonego środkami Funduszu Przeciwdziałania COVID-19, po dokonaniu odpowiednich zmian w planie finansowym Funduszu Pracy.",
+      "po": "Zadania, o których mowa w art. 15zze⁴ i art. 15zze⁴ᵃ, oraz koszty ich obsługi są finansowane w latach 2020 i 2021 ze środków Funduszu Pracy zasilonego środkami Funduszu Przeciwdziałania COVID-19, po dokonaniu odpowiednich zmian w planie finansowym Funduszu Pracy.",
+      "slowa": [
+        [
+          "=",
+          "Zadania, o których mowa w art. 15zze⁴ i art. "
+        ],
+        [
+          "-",
+          "15zze4a,"
+        ],
+        [
+          "+",
+          "15zze4a,"
+        ],
+        [
+          "=",
+          " oraz koszty ich obsługi są finansowane w latach 2020 i 2021 ze środków Funduszu Pracy zasilonego środkami Funduszu Przeciwdziałania COVID-19, po dokonaniu odpowiednich zmian w planie finansowym Funduszu Pracy."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2020/374#art_31qa/ust_4a",
+      "cytat": "art. 31qa ust. 4a",
+      "przed": "Zadania, o których mowa w art. 15zze⁴ i art. 15zze4a, oraz koszty ich obsługi są finansowane po roku 2021 ze środków Funduszu Pracy. Wydatki poniesione ze środków Funduszu Pracy podlegają zwrotowi ze środków Funduszu Przeciwdziałania COVID-19 lub z budżetu państwa.",
+      "po": "Zadania, o których mowa w art. 15zze⁴ i art. 15zze⁴ᵃ, oraz koszty ich obsługi są finansowane po roku 2021 ze środków Funduszu Pracy. Wydatki poniesione ze środków Funduszu Pracy podlegają zwrotowi ze środków Funduszu Przeciwdziałania COVID-19 lub z budżetu państwa.",
+      "slowa": [
+        [
+          "=",
+          "Zadania, o których mowa w art. 15zze⁴ i art. "
+        ],
+        [
+          "-",
+          "15zze4a,"
+        ],
+        [
+          "+",
+          "15zze4a,"
+        ],
+        [
+          "=",
+          " oraz koszty ich obsługi są finansowane po roku 2021 ze środków Funduszu Pracy. Wydatki poniesione ze środków Funduszu Pracy podlegają zwrotowi ze środków Funduszu Przeciwdziałania COVID-19 lub z budżetu państwa."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2020/374#art_31qa/ust_9",
+      "cytat": "art. 31qa ust. 9",
+      "przed": "Środki Funduszu Pracy, o których mowa w ust. 4, 4a i 7, przekazane samorządom powiatów w roku 2020 i latach następnych, niewykorzystane w okresie realizacji zadań, o których mowa w art. 15zze⁴ i art. 15zze4a, podlegają rozliczeniu i zwrotowi na rachunek bankowy dysponenta Funduszu Pracy w terminie 2 miesięcy od dnia zakończenia okresu realizacji zadań.",
+      "po": "Środki Funduszu Pracy, o których mowa w ust. 4, 4a i 7, przekazane samorządom powiatów w roku 2020 i latach następnych, niewykorzystane w okresie realizacji zadań, o których mowa w art. 15zze⁴ i art. 15zze⁴ᵃ, podlegają rozliczeniu i zwrotowi na rachunek bankowy dysponenta Funduszu Pracy w terminie 2 miesięcy od dnia zakończenia okresu realizacji zadań.",
+      "slowa": [
+        [
+          "=",
+          "Środki Funduszu Pracy, o których mowa w ust. 4, 4a i 7, przekazane samorządom powiatów w roku 2020 i latach następnych, niewykorzystane w okresie realizacji zadań, o których mowa w art. 15zze⁴ i art. "
+        ],
+        [
+          "-",
+          "15zze4a,"
+        ],
+        [
+          "+",
+          "15zze4a,"
+        ],
+        [
+          "=",
+          " podlegają rozliczeniu i zwrotowi na rachunek bankowy dysponenta Funduszu Pracy w terminie 2 miesięcy od dnia zakończenia okresu realizacji zadań."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2020/374#art_31qa/ust_11",
+      "cytat": "art. 31qa ust. 11",
+      "przed": "Środki zwrócone przez podmioty korzystające ze wsparcia, o którym mowa w art. 15zzb–15zze, art. 15zze², art. 15zze⁴ i art. 15zze4a, na rachunek bankowy samorządu powiatu, rozliczone przez powiatowy urząd pracy w danym miesiącu, podlegają zwrotowi na rachunek bankowy dysponenta Funduszu Pracy w terminie do 10. dnia następnego miesiąca.",
+      "po": "Środki zwrócone przez podmioty korzystające ze wsparcia, o którym mowa w art. 15zzb–15zze, art. 15zze², art. 15zze⁴ i art. 15zze⁴ᵃ, na rachunek bankowy samorządu powiatu, rozliczone przez powiatowy urząd pracy w danym miesiącu, podlegają zwrotowi na rachunek bankowy dysponenta Funduszu Pracy w terminie do 10. dnia następnego miesiąca.",
+      "slowa": [
+        [
+          "=",
+          "Środki zwrócone przez podmioty korzystające ze wsparcia, o którym mowa w art. 15zzb–15zze, art. 15zze², art. 15zze⁴ i art. "
+        ],
+        [
+          "-",
+          "15zze4a,"
+        ],
+        [
+          "+",
+          "15zze4a,"
+        ],
+        [
+          "=",
+          " na rachunek bankowy samorządu powiatu, rozliczone przez powiatowy urząd pracy w danym miesiącu, podlegają zwrotowi na rachunek bankowy dysponenta Funduszu Pracy w terminie do 10. dnia następnego miesiąca."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2020/374#art_31qa/ust_12",
+      "cytat": "art. 31qa ust. 12",
+      "przed": "Koszty realizacji zadań, o których mowa w art. 15zzb–15zze, art. 15zze², art. 15zze⁴ i art. 15zze4a, w roku 2022 i latach następnych są finansowane ze środków Funduszu Pracy.",
+      "po": "Koszty realizacji zadań, o których mowa w art. 15zzb–15zze, art. 15zze², art. 15zze⁴ i art. 15zze⁴ᵃ, w roku 2022 i latach następnych są finansowane ze środków Funduszu Pracy.",
+      "slowa": [
+        [
+          "=",
+          "Koszty realizacji zadań, o których mowa w art. 15zzb–15zze, art. 15zze², art. 15zze⁴ i art. "
+        ],
+        [
+          "-",
+          "15zze4a,"
+        ],
+        [
+          "+",
+          "15zze4a,"
+        ],
+        [
+          "=",
+          " w roku 2022 i latach następnych są finansowane ze środków Funduszu Pracy."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2020/374#art_31qa/ust_13",
+      "cytat": "art. 31qa ust. 13",
+      "przed": "Koszty rozbudowy systemów teleinformatycznych ministra właściwego do spraw pracy, wykorzystywanych do przyznawania i rozliczenia wsparcia, o którym mowa w art. 15zzb–15zze, art. 15zze², art. 15zze⁴ i art. 15zze4a, są finansowane ze środków Funduszu Pracy.",
+      "po": "Koszty rozbudowy systemów teleinformatycznych ministra właściwego do spraw pracy, wykorzystywanych do przyznawania i rozliczenia wsparcia, o którym mowa w art. 15zzb–15zze, art. 15zze², art. 15zze⁴ i art. 15zze⁴ᵃ, są finansowane ze środków Funduszu Pracy.",
+      "slowa": [
+        [
+          "=",
+          "Koszty rozbudowy systemów teleinformatycznych ministra właściwego do spraw pracy, wykorzystywanych do przyznawania i rozliczenia wsparcia, o którym mowa w art. 15zzb–15zze, art. 15zze², art. 15zze⁴ i art. "
+        ],
+        [
+          "-",
+          "15zze4a,"
+        ],
+        [
+          "+",
+          "15zze4a,"
+        ],
+        [
+          "=",
+          " są finansowane ze środków Funduszu Pracy."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2020/374#art_31zy-3/ust_5",
+      "cytat": "art. 31zy³ ust. 5",
+      "przed": "Do zasiłku, o którym mowa w ust. 1, nie stosuje się art. 29 ust. 13, 15 i 16 oraz art. 52 ust. 2 pkt 2 lit. b ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych. Art. 31zy3a. 1. Osobie podlegającej ubezpieczeniu społecznemu w razie choroby i macierzyństwa określonemu w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, u której stwierdzone zakażenie lub zachorowanie na chorobę, o której mowa w przepisach o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi, przy czym stwierdzone zakażenie lub zachorowanie powstało w związku z wykonywaniem zadań członka ochotniczej straży pożarnej w okresie ogłoszenia stanu zagrożenia epidemicznego lub stanu epidemii z powodu tej choroby, przysługuje zasiłek chorobowy, którego miesięczny wymiar wynosi 100 % podstawy wymiaru zasiłku obliczonej na podstawie przepisów ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa. 2. Osobie podlegającej ubezpieczeniu społecznemu w razie choroby i macierzyństwa określonemu w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, która na skutek podlegania obowiązkowej kwarantannie, izolacji lub izolacji w warunkach domowych, o których mowa w przepisach o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi, jeżeli podleganie tej kwarantannie lub izolacji powstało w związku z wykonywaniem zadań członka ochotniczej straży pożarnej w okresie ogłoszenia stanu zagrożenia epidemicznego lub stanu epidemii z powodu tej choroby, przysługuje zasiłek chorobowy, którego miesięczny wymiar wynosi 100 % podstawy wymiaru zasiłku obliczonej na podstawie ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa.",
+      "po": "Do zasiłku, o którym mowa w ust. 1, nie stosuje się art. 29 ust. 13, 15 i 16 oraz art. 52 ust. 2 pkt 2 lit. b ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.",
+      "slowa": [
+        [
+          "=",
+          "Do zasiłku, o którym mowa w ust. 1, nie stosuje się art. 29 ust. 13, 15 i 16 oraz art. 52 ust. 2 pkt 2 lit. b ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych."
+        ],
+        [
+          "-",
+          " Art. 31zy3a. 1. Osobie podlegającej ubezpieczeniu społecznemu w razie choroby i macierzyństwa określonemu w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, u której stwierdzone zakażenie lub zachorowanie na chorobę, o której mowa w przepisach o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi, przy czym stwierdzone zakażenie lub zachorowanie powstało w związku z wykonywaniem zadań członka ochotniczej straży pożarnej w okresie ogłoszenia stanu zagrożenia epidemicznego lub stanu epidemii z powodu tej choroby, przysługuje zasiłek chorobowy, którego miesięczny wymiar wynosi 100 % podstawy wymiaru zasiłku obliczonej na podstawie przepisów ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa. 2. Osobie podlegającej ubezpieczeniu społecznemu w razie choroby i macierzyństwa określonemu w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, która na skutek podlegania obowiązkowej kwarantannie, izolacji lub izolacji w warunkach domowych, o których mowa w przepisach o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi, jeżeli podleganie tej kwarantannie lub izolacji powstało w związku z wykonywaniem zadań członka ochotniczej straży pożarnej w okresie ogłoszenia stanu zagrożenia epidemicznego lub stanu epidemii z powodu tej choroby, przysługuje zasiłek chorobowy, którego miesięczny wymiar wynosi 100 % podstawy wymiaru zasiłku obliczonej na podstawie ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_31zy-3a",
+      "cytat": "art. 31zy³ᵃ",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_31zy-3a/ust_1",
+      "cytat": "art. 31zy³ᵃ ust. 1",
+      "przed": null,
+      "po": "Osobie podlegającej ubezpieczeniu społecznemu w razie choroby i macierzyństwa określonemu w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, u której stwierdzone zakażenie lub zachorowanie na chorobę, o której mowa w przepisach o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi, przy czym stwierdzone zakażenie lub zachorowanie powstało w związku z wykonywaniem zadań członka ochotniczej straży pożarnej w okresie ogłoszenia stanu zagrożenia epidemicznego lub stanu epidemii z powodu tej choroby, przysługuje zasiłek chorobowy, którego miesięczny wymiar wynosi 100 % podstawy wymiaru zasiłku obliczonej na podstawie przepisów ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2020/374#art_31zy-3a/ust_2",
+      "cytat": "art. 31zy³ᵃ ust. 2",
+      "przed": null,
+      "po": "Osobie podlegającej ubezpieczeniu społecznemu w razie choroby i macierzyństwa określonemu w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, która na skutek podlegania obowiązkowej kwarantannie, izolacji lub izolacji w warunkach domowych, o których mowa w przepisach o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi, jeżeli podleganie tej kwarantannie lub izolacji powstało w związku z wykonywaniem zadań członka ochotniczej straży pożarnej w okresie ogłoszenia stanu zagrożenia epidemicznego lub stanu epidemii z powodu tej choroby, przysługuje zasiłek chorobowy, którego miesięczny wymiar wynosi 100 % podstawy wymiaru zasiłku obliczonej na podstawie ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2020/374#art_34a/ust_1",
+      "cytat": "art. 34a ust. 1",
+      "przed": "Starosta, a w przypadku udzielenia upoważnienia, o którym mowa w art. 15zzb ust. 20, art. 15zzc ust. 18, art. 15zzd ust. 20, art. 15zzda ust. 19, art. 15zze ust. 20, art. 15zze² ust. 21 i art. 15zze⁴ ust. 14e, dyrektor powiatowego urzędu pracy sporządzają sprawozdania dotyczące decyzji wydanych w sprawach: – należności z tytułu otrzymanego wsparcia, o którym mowa w art. 15zzb ust. 1, art. 15zzc ust. 1, art. 15zzd ust. 1, art. 15zzda ust. 1, art. 15zze ust. 1, art. 15zze² ust. 1, art. 15zze⁴ ust. 1 oraz art. 15zze4a ust. 1, zwanych dalej „należnościami”.",
+      "po": "Starosta, a w przypadku udzielenia upoważnienia, o którym mowa w art. 15zzb ust. 20, art. 15zzc ust. 18, art. 15zzd ust. 20, art. 15zzda ust. 19, art. 15zze ust. 20, art. 15zze² ust. 21 i art. 15zze⁴ ust. 14e, dyrektor powiatowego urzędu pracy sporządzają sprawozdania dotyczące decyzji wydanych w sprawach: – należności z tytułu otrzymanego wsparcia, o którym mowa w art. 15zzb ust. 1, art. 15zzc ust. 1, art. 15zzd ust. 1, art. 15zzda ust. 1, art. 15zze ust. 1, art. 15zze² ust. 1, art. 15zze⁴ ust. 1 oraz art. 15zze⁴ᵃ ust. 1, zwanych dalej „należnościami”.",
+      "slowa": [
+        [
+          "=",
+          "Starosta, a w przypadku udzielenia upoważnienia, o którym mowa w art. 15zzb ust. 20, art. 15zzc ust. 18, art. 15zzd ust. 20, art. 15zzda ust. 19, art. 15zze ust. 20, art. 15zze² ust. 21 i art. 15zze⁴ ust. 14e, dyrektor powiatowego urzędu pracy sporządzają sprawozdania dotyczące decyzji wydanych w sprawach: – należności z tytułu otrzymanego wsparcia, o którym mowa w art. 15zzb ust. 1, art. 15zzc ust. 1, art. 15zzd ust. 1, art. 15zzda ust. 1, art. 15zze ust. 1, art. 15zze² ust. 1, art. 15zze⁴ ust. 1 oraz art. "
+        ],
+        [
+          "-",
+          "15zze4a"
+        ],
+        [
+          "+",
+          "15zze4a"
+        ],
+        [
+          "=",
+          " ust. 1, zwanych dalej „należnościami”."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2020/374#art_34a/ust_4",
+      "cytat": "art. 34a ust. 4",
+      "przed": "Sprawozdania, o których mowa w ust. 1, starosta, a w przypadku udzielenia upoważnienia, o którym mowa w art. 15zzb ust. 20, art. 15zzc ust. 18, art. 15zzd ust. 20, art. 15zzda ust. 19, art. 15zze ust. 20, art. 15zze² ust. 21 i art. 15zze⁴ ust. 14e, dyrektor powiatowego urzędu pracy przekazują właściwemu wojewodzie w terminie 30 dni od dnia zakończenia kwartału, którego dotyczy sprawozdanie.",
+      "po": "Sprawozdania, o których mowa w ust. 1, starosta, a w przypadku udzielenia upoważnienia, o którym mowa w art. 15zzb ust. 20, art. 15zzc ust. 18, art. 15zzd ust. 20, art. 15zzda ust. 19, art. 15zze ust. 20, art. 15zze² ust. 21 i art. 15zze ⁴ ust. 14e, dyrektor powiatowego urzędu pracy przekazują właściwemu wojewodzie w terminie 30 dni od dnia zakończenia kwartału, którego dotyczy sprawozdanie.",
+      "slowa": [
+        [
+          "=",
+          "Sprawozdania, o których mowa w ust. 1, starosta, a w przypadku udzielenia upoważnienia, o którym mowa w art. 15zzb ust. 20, art. 15zzc ust. 18, art. 15zzd ust. 20, art. 15zzda ust. 19, art. 15zze ust. 20, art. 15zze² ust. 21 i art. "
+        ],
+        [
+          "-",
+          "15zze⁴"
+        ],
+        [
+          "+",
+          "15zze⁴ ust."
+        ],
+        [
+          "=",
+          " ust. 14e, dyrektor powiatowego urzędu pracy przekazują właściwemu wojewodzie w terminie 30 dni od dnia zakończenia kwartału, którego dotyczy sprawozdanie."
+        ]
+      ]
+    }
+  ]
+}

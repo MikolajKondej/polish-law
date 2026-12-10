@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2022-03-12",
   "data_wejscia_w_zycie": "2022-03-12",
-  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1293.",
+  "data_ostatniej_zmiany": "2026-12-10T12:43:42",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1293, 1604.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20220583Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2022/583/text/U/D20220583Lj.pdf",
-    "sha256": "59edb9245eeca4f58bb479eeee381d769031b44da0bc261f2bd8ab69003fba66",
+    "sha256": "f26d28c36c5c05867a688b9d6aa70d988c7d0269e7bd88ff0dcdfe7431f6db9f",
     "strony": 59,
-    "jednostek": 716
+    "jednostek": 718
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -58,8 +58,12 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1293.",
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1293, 1604.",
     "Przepis uchylający pkt 8 w ust. 5 w art. 14 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 203).",
+    "Nowe brzmienie ust. 3 w art. 21a wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1604).",
+    "Zmiana w ust. 4 w art. 21c wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1604).",
+    "Nowe brzmienie ust. 3 w art. 21d wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1604).",
+    "Przepis uchylający art. 21f wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1604).",
     "Przepis uchylający art. 66a wejdzie w życie z dn. 5.03.2027 r. (Dz. U. z 2026 r. poz. 203).",
     "Przepis uchylający art. 110 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 203).",
     "Przepis uchylający art. 113 wejdzie w życie z dn. 5.03.2027 r. (Dz. U. z 2026 r. poz. 203)."

@@ -3,7 +3,7 @@ id: "DU/2006/61"
 adres: "Dz.U. 2006 nr 12 poz. 61"
 tytul: "Ustawa z dnia 16 grudnia 2005 r. o Funduszu Kolejowym"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1133, z 2026 r. poz. 635."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1133, z 2026 r. poz. 635, 1604."
 ---
 
 # Ustawa z dnia 16 grudnia 2005 r. o Funduszu Kolejowym
@@ -112,7 +112,11 @@ Państwowe” (Dz. U. z 2024 r. poz. 561).
 
 - 1. Bank Gospodarstwa Krajowego może zaciągać kredyty i pożyczki oraz emitować obligacje w kraju i za granicą na rzecz Funduszu, z przeznaczeniem na realizację zadań inwestycyjnych finansowanych ze środków Funduszu.
 - 2. W celu realizacji zadań wynikających z planu finansowego Funduszu, o którym mowa w art. 9a, na zobowiązania Banku Gospodarstwa Krajowego z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291).
-- 3. Gwarancje i poręczenia, o których mowa w ust. 2, są zwolnione z opłat prowizyjnych.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie ust. 3 w art. 7*
+
+- 3. ~~[Gwarancje i poręczenia, o których mowa w ust. 2, są zwolnione z opłat prowizyjnych.]~~
+- 3. **<Gwarancje i poręczenia, o których mowa w ust. 2, są zwolnione z opłat prowizyjnych oraz obowiązku ustanawiania zabezpieczeń.>**
 - 4. Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umowy poręczenia lub gwarancji zawartej pod warunkiem przeznaczenia kredytu, pożyczki lub środków pochodzących z emisji obligacji na realizację zadań wynikających z planu finansowego Funduszu, o którym mowa w art. 9a, na zasadach określonych w ustawie z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z wyłączeniem art. 43 tej ustawy, oraz dochodzi spłaty tych kwot ze środków Funduszu, z zastrzeżeniem ust. 5.
 - 5. Jeżeli odzyskanie wierzytelności Skarbu Państwa, powstałych z tytułu udzielonego poręczenia lub gwarancji, nie jest możliwe, Rada Ministrów, na wniosek ministra właściwego do spraw finansów publicznych, może umorzyć wierzytelność w całości lub części.
 - 6. (uchylony)

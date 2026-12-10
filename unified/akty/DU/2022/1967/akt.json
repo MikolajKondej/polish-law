@@ -8,13 +8,13 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2022-09-15",
   "data_wejscia_w_zycie": "2022-09-20",
-  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1260.",
+  "data_ostatniej_zmiany": "2026-12-10T11:58:18",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1260, 1604.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20221967Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2022/1967/text/U/D20221967Lj.pdf",
-    "sha256": "7547111bfe0b99c6d26c1feea2848cb1fc983f1145348ac0af2f86ba87bc5487",
+    "sha256": "9f38119ba8389a2aa07bfa9812a5f1e83ab61a73c511da62a10933ed0108b809",
     "strony": 88,
     "jednostek": 799
   },
@@ -78,6 +78,10 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1260."
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1260, 1604.",
+    "Zmiana w ust. 4 w art. 34 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1604).",
+    "Przepis uchylający ust. 10 w art. 34 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1604).",
+    "Zmiana w ust. 3 w art. 35 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1604).",
+    "Przepis uchylający ust. 8 w art. 35 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1604)."
   ]
 }

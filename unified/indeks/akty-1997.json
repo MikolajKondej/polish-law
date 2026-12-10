@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-09T12:39:34+00:00",
+  "wygenerowano": "2026-12-10T18:40:46+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -198,14 +198,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1997,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 291, z 2026 r. poz. 635.",
-      "jednostek": 352,
-      "sha256": "9f9435d5eb261ec6400802283f849d2c7089f099c611665d7459ae6673487461",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 291, z 2026 r. poz. 635, 680, 1604.",
+      "jednostek": 461,
+      "sha256": "e6ddede771508e018005a131da2f7caf1de8087496ac2c13d52f17ee91af178c",
       "katalog": "akty/DU/1997/484",
       "md": "akty/DU/1997/484/akt.md",
       "json": "akty/DU/1997/484/akt.json",
       "jednostki": "akty/DU/1997/484/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1997/539",
@@ -249,14 +249,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1997,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 490, 421, 638, 760, 882, 901.",
-      "jednostek": 4144,
-      "sha256": "011ddd5b0e0276c808bda12e0f3247d4eecdbe24bad3216cc43e613593e2934b",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 490, 421, 638, 760, 882, 901, 1600.",
+      "jednostek": 4145,
+      "sha256": "186f29b29f3f8e199fc5f25f8e2aeee9f266b772aaf38ff1ea0f2bf2d17b8f41",
       "katalog": "akty/DU/1997/555",
       "md": "akty/DU/1997/555/akt.md",
       "json": "akty/DU/1997/555/akt.json",
       "jednostki": "akty/DU/1997/555/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1997/557",
@@ -640,14 +640,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1997,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 38, 176, 331, 340, 644, 846, 1206.",
-      "jednostek": 3847,
-      "sha256": "fa91d8af01bf26b7f4527826dc257dbe31e469aa59557a11dee96acf87b76a46",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 38, 176, 331, 340, 644, 846, 1206, 1604.",
+      "jednostek": 3849,
+      "sha256": "a6bdb08c8b6641e2375f0b91a2a17689b0c52cec8df295c280b5ce915e85cb28",
       "katalog": "akty/DU/1997/939",
       "md": "akty/DU/1997/939/akt.md",
       "json": "akty/DU/1997/939/akt.json",
       "jednostki": "akty/DU/1997/939/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1997/940",

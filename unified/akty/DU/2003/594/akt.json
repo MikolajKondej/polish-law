@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2003-03-14",
   "data_wejscia_w_zycie": "2003-06-01",
-  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 195.",
+  "data_ostatniej_zmiany": "2026-12-10T13:03:19",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 195, 1604.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20030594Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/594/text/U/D20030594Lj.pdf",
-    "sha256": "07f65e817eea217a3898fbc31b8d1627a0ead4fc929839f168792c2b7e4e0743",
+    "sha256": "1aa8f7cfc329d76cd414e80785d2176b74825315f6cf6a123f44f085643c9b9d",
     "strony": 19,
-    "jednostek": 231
+    "jednostek": 233
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -46,6 +46,8 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 195."
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 195, 1604.",
+    "Zmiana (skreślenie wyrazów) w pkt 5 w ust. 1 w art. 5 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1604).",
+    "Nowe brzmienia ust. 2a i 2b w art. 5 wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1604)."
   ]
 }

@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2020-03-02",
   "data_wejscia_w_zycie": "2020-03-08",
-  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 764, 1806, z 2026 r. poz. 39, 635, 989, 1123.",
+  "data_ostatniej_zmiany": "2026-12-10T11:53:43",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 764, 1806, z 2026 r. poz. 39, 635, 989, 1123, 1604.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20200374Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2020/374/text/U/D20200374Lj.pdf",
-    "sha256": "bd51eaabfb468e3c8a6b3d78183b04f961ec8ab7d9ce7c2fcb1d2c2bba02552b",
-    "strony": 348,
-    "jednostek": 2960
+    "sha256": "389dd0e8d6fed0f3e971322392957738682e068f3f14de760e8e020e4c62b5f6",
+    "strony": 349,
+    "jednostek": 3019
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -130,7 +130,8 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 764, 1806, z 2026 r. poz. 39, 635, 989, 1123.",
-    "Nowe brzmienie art. 15e wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1123)."
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 764, 1806, z 2026 r. poz. 39, 635, 989, 1123, 1604.",
+    "Nowe brzmienie art. 15e wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1123).",
+    "Nowe brzmienie ust. 3 w art. 15zzzd wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1604)."
   ]
 }

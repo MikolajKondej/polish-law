@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-09T12:39:34+00:00",
+  "wygenerowano": "2026-12-10T18:40:46+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -487,14 +487,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2019,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1554, z 2026 r. poz. 635.",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1554, z 2026 r. poz. 635, 1604.",
       "jednostek": 157,
-      "sha256": "fb25adc8995cd0d5e1c4cfde543de492d0bc2a62c3f7225e0880c416b279feab",
+      "sha256": "b25fffa7cbb83d77b36a59d6e57e2ec50fb656ab3a2f63578e192c7aecc132b2",
       "katalog": "akty/DU/2019/823",
       "md": "akty/DU/2019/823/akt.md",
       "json": "akty/DU/2019/823/akt.json",
       "jednostki": "akty/DU/2019/823/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2019/848",

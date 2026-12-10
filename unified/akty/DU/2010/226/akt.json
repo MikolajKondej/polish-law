@@ -8,13 +8,13 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2010-02-12",
   "data_wejscia_w_zycie": "2010-03-16",
-  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 505, z 2026 r. poz. 176.",
+  "data_ostatniej_zmiany": "2026-12-10T12:53:20",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 505, z 2026 r. poz. 176, 1604.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20100226Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2010/226/text/U/D20100226Lj.pdf",
-    "sha256": "31b105ddc9ddee5224ef7365a369c702007cffc8180c02bdce961bc68c410316",
+    "sha256": "67a4d82736dc4ff0fd76e9b326fdd8fdb647950feaa1f0ba9e4496bf09ca7dc8",
     "strony": 23,
     "jednostek": 251
   },
@@ -34,7 +34,8 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 505, z 2026 r. poz. 176.",
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 505, z 2026 r. poz. 176, 1604.",
+    "Zmiana w ust. 3 w art. 11 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1604).",
     "Przepis uchylający pkt 3 w ust. 1a w art. 19d wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176)."
   ]
 }

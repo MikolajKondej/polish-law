@@ -3,7 +3,7 @@ id: "DU/2003/594"
 adres: "Dz.U. 2003 nr 65 poz. 594"
 tytul: "Ustawa z dnia 14 marca 2003 r. o Banku Gospodarstwa Krajowego"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 195."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 195, 1604."
 ---
 
 # Ustawa z dnia 14 marca 2003 r. o Banku Gospodarstwa Krajowego
@@ -117,7 +117,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 195."
     - a) dekretu z dnia 25 października 1948 r. o zasadach i trybie likwidacji niektórych przedsiębiorstw bankowych (Dz. U. poz. 410, z 1949 r. poz. 256 oraz z 1951 r. poz. 240),
     - b) dekretu z dnia 25 października 1948 r. o zasadach i trybie likwidacji niektórych instytucyj kredytu długoterminowego (Dz. U. poz. 411 oraz z 1951 r. poz. 241),
     - c) dekretu z dnia 25 października 1948 r. o reformie bankowej (Dz. U. z 1951 r. poz. 279, z 1957 r. poz. 136 oraz z 1958 r. poz. 356);
-  - 5) prowadzenie – bezpośrednio lub pośrednio – działalności gwarancyjnej lub poręczeniowej w ramach realizacji rządowych programów poręczeniowo-gwarancyjnych lub w imieniu i na rachunek Skarbu Państwa na podstawie ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, w szczególności dla sektora mikroprzedsiębiorców, małych i średnich przedsiębiorców;
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): zmiana (skreślenie wyrazów) w pkt 5 w ust. 1 w art. 5*
+
+  - 5) prowadzenie – bezpośrednio lub pośrednio – działalności gwarancyjnej lub poręczeniowej w ramach realizacji rządowych programów poręczeniowo-gwarancyjnych ~~[lub w imieniu i na rachunek Skarbu Państwa]~~ na podstawie ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, w szczególności dla sektora mikroprzedsiębiorców, małych i średnich przedsiębiorców;
   - 6) wydawanie oświadczeń mających moc dokumentu urzędowego w rozumieniu art. 95 ust. 1 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, umożliwiających wykreślenie wpisów ujawnionych w działach III i IV ksiąg wieczystych lub zbiorach dokumentów, dokonanych na rzecz:
     - a) instytucji kredytowych zlikwidowanych lub uznanych za zlikwidowane na podstawie dekretów, o których mowa w pkt 4,
     - b) Skarbu Państwa z tytułu:
@@ -126,8 +129,16 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 195."
     - c) Skarbu Państwa lub podmiotów, których następcą jest Skarb Państwa, dokonanych przed dniem 1 września 1939 r.;
   - 7) wspieranie rozwoju budownictwa mieszkaniowego, w szczególności budownictwa mającego na celu budowę lokali mieszkalnych na wynajem, zgodnie z odrębnymi przepisami lub w ramach realizacji rządowych programów.
 - 2. Szczegółowy zakres czynności, o których mowa w ust. 1, określają odrębne przepisy lub umowy zawarte z właściwymi ministrami.
-- 2a. BGK może również pełnić rolę podmiotu wdrażającego instrument finansowy lub fundusz funduszy, o których mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiającym wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiającym przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylającym rozporządzenie Rady (WE) nr 1083/2006 (Dz. Urz. UE L 347 z 20.12.2013, str. 320).
-- 2b. Zasady oraz warunki pełnienia roli, o której mowa w ust. 2a, określają odrębne przepisy oraz umowy zawarte z właściwymi organami administracji rządowej lub samorządu terytorialnego.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienia ust. 2a i 2b w art. 5*
+
+- 2a. ~~[BGK może również pełnić rolę podmiotu wdrażającego instrument finansowy lub fundusz funduszy, o których mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiającym wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiającym przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylającym rozporządzenie Rady (WE) nr 1083/2006 (Dz. Urz. UE L 347 z 20.12.2013, str. 320).]~~
+- 2a. **<BGK może również wdrażać instrumenty finansowe realizowane ze środków pochodzących z budżetu Unii Europejskiej lub środków wsparcia zwrotnego podlegających ponownemu wykorzystaniu pochodzących pierwotnie z budżetu Unii Europejskiej, które mogą mu być powierzane przez organy administracji rządowej, organy jednostek samorządu terytorialnego lub Komisję Europejską.>**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienia ust. 2a i 2b w art. 5*
+
+- 2b. ~~[Zasady oraz warunki pełnienia roli, o której mowa w ust. 2a, określają odrębne przepisy oraz umowy zawarte z właściwymi organami administracji rządowej lub samorządu terytorialnego.]~~
+- 2b. **<Zasady oraz warunki wdrażania instrumentów finansowych, o których mowa w ust. 2a, określają odrębne przepisy oraz umowy zawarte z właściwymi podmiotami.>**
 - 3. Oświadczenia, o których mowa w ust. 1 pkt 6, BGK wydaje na wniosek właścicieli nieruchomości obciążonych, po dokonaniu przez nich spłaty ujawnionej wierzytelności. BGK w celu określenia aktualnej wysokości ujawnionej wierzytelności uwzględnia odpowiednie przepisy dotyczące systemu pieniężnego, w tym przepisy dotyczące denominacji złotego.
 - 4. Minister właściwy do spraw finansów publicznych:
   - 1) przekazuje BGK, w celu realizacji programów rządowych, o których mowa w ust. 1:

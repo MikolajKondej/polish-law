@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "1997-08-29",
   "data_wejscia_w_zycie": "1998-01-01",
-  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 38, 176, 331, 340, 644, 846, 1206.",
+  "data_ostatniej_zmiany": "2026-12-10T12:16:50",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 38, 176, 331, 340, 644, 846, 1206, 1604.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D19970939Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/939/text/U/D19970939Lj.pdf",
-    "sha256": "fa91d8af01bf26b7f4527826dc257dbe31e469aa59557a11dee96acf87b76a46",
+    "sha256": "a6bdb08c8b6641e2375f0b91a2a17689b0c52cec8df295c280b5ce915e85cb28",
     "strony": 380,
-    "jednostek": 3847
+    "jednostek": 3849
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -110,7 +110,7 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 38, 176, 331, 340, 644, 846, 1206.",
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 38, 176, 331, 340, 644, 846, 1206, 1604.",
     "Nowe brzmienie pkt 1 w art. 1 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
     "Nowe brzmienie pkt 18 w art. 4 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
     "Przepis uchylający pkt 20 i dodany pkt 20a w ust. 1 w art. 4 wejdą w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
@@ -126,6 +126,8 @@
     "Dodane art. 41a– 41y wejdą w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
     "Zmiana w pkt 2 w ust. 4 w art. 42h wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
     "Zmiana w ust. 1 i 2 w art. 48k wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
+    "Dodany pkt 15 w ust. 2 w art. 104 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1604).",
+    "Dodany ust. 8 w art. 104 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1604).",
     "Zmiana we wprowadzeniu do wyliczenia w ust. 1 w art. 105d wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
     "Zmiany w ust. 2 i 3 w art. 105d wejdą w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
     "Zmiana we wprowadzeniu do wyliczenia w ust. 5 w art. 105d wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",

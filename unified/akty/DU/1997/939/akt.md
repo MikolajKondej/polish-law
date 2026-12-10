@@ -3,7 +3,7 @@ id: "DU/1997/939"
 adres: "Dz.U. 1997 nr 140 poz. 939"
 tytul: "Ustawa z dnia 29 sierpnia 1997 r. - Prawo bankowe."
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 38, 176, 331, 340, 644, 846, 1206."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 38, 176, 331, 340, 644, 846, 1206, 1604."
 ---
 
 # Ustawa z dnia 29 sierpnia 1997 r. - Prawo bankowe.
@@ -2824,7 +2824,11 @@ niepodlegającymi egzekucji”.
   - 12) ujawnienie informacji objętych tajemnicą bankową następuje na rzecz Bankowego Funduszu Gwarancyjnego, ministra właściwego do spraw finansów publicznych, jednostki zarządzającej systemem ochrony, o której mowa w art. 22d ust. 1 pkt 2 ustawy o funkcjonowaniu banków spółdzielczych, ich zrzeszaniu się i bankach zrzeszających, lub banku zrzeszającego i jest niezbędne do zawarcia lub wykonywania umów o ustanowienie zabezpieczenia finansowego na wierzytelnościach kredytowych, zgodnie z przepisami ustawy z dnia 2 kwietnia 2004 r. o niektórych zabezpieczeniach finansowych (Dz. U. z 2024 r. poz. 294);
   - 12a) ujawnienie informacji objętych tajemnicą bankową następuje na rzecz Komisji Nadzoru Finansowego w zakresie niezbędnym do wykonywania zadania określonego w art. 4 ust. 1 pkt 3b ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym;
   - 13) udzielenie przez Narodowy Bank Polski informacji objętych tajemnicą bankową następuje na rzecz Banku Gospodarstwa Krajowego w zakresie zlecenia spraw i czynności związanych z udzieleniem kredytów, o których mowa w art. 42 i art. 43 ustawy z dnia 29 sierpnia 1997 r. o Narodowym Banku Polskim, w tym związanych z zabezpieczeniem lub obsługą tych kredytów;
-  - 14) ujawnienie informacji objętych tajemnicą bankową jest niezbędne do zaspokojenia należności Skarbu Państwa z tytułu wypłaty gwarancji dla Narodowego Banku Polskiego, w przypadku, o którym mowa w art. 6 ust. 7 ustawy z dnia 12 lutego 2009 r. o udzielaniu przez Skarb Państwa wsparcia instytucjom finansowym (Dz. U. z 2023 r. poz. 776).
+  - 14) ujawnienie informacji objętych tajemnicą bankową jest niezbędne do zaspokojenia należności Skarbu Państwa z tytułu wypłaty gwarancji dla Narodowego Banku Polskiego, w przypadku, o którym mowa w art. 6 ust. 7 ustawy z dnia 12 lutego 2009 r. o udzielaniu przez Skarb Państwa wsparcia instytucjom finansowym (Dz. U. z 2023 r. poz. 776);
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): dodany pkt 15 w ust. 2 w art. 104*
+
+  - 15) **<udzielenie przez Bank Gospodarstwa Krajowego informacji objętych tajemnicą bankową jest niezbędne do przeprowadzenia badania, o którym mowa w art. 34i ust. 1 ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635, 680 i 1604), przez podmioty, którym Bank Gospodarstwa Krajowego zlecił przeprowadzenie takiego badania.>**
 - 3. Banku nie obowiązuje, z zastrzeżeniem ust. 4 i 4a, zachowanie tajemnicy bankowej wobec osoby, której dotyczą informacje objęte tajemnicą. Osobom trzecim informacje te mogą być ujawnione, z zastrzeżeniem art. 105, art. 106a i art. 106b, wyłącznie gdy osoba, której informacje te dotyczą, na piśmie upoważni bank do przekazania określonych informacji wskazanej przez siebie osobie lub jednostce organizacyjnej. Upoważnienie może być także wyrażone w postaci elektronicznej. W takim przypadku bank obowiązany jest do utrwalenia wyrażonego w ten sposób upoważnienia na informatycznym nośniku danych w rozumieniu art. 3 pkt 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.
 - 4. Bank, osoby w nim zatrudnione oraz osoby, za których pośrednictwem bank wykonuje czynności bankowe, są obowiązane zachować w tajemnicy informacje dotyczące udzielania Policji informacji na zasadach określonych w art. 20 ust. 4–10 ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2025 r. poz. 636, 718 i 1366) oraz dotyczące zawiadomienia, o którym mowa w art. 20 ust. 13 tej ustawy. Zachowanie tajemnicy obowiązuje wobec stron umowy, innych osób, których dotyczą informacje, oraz osób trzecich.
 - 4a. Przepis ust. 4 stosuje się odpowiednio do informacji udzielonych:
@@ -2837,6 +2841,10 @@ niepodlegającymi egzekucji”.
 - 5. Podmioty, oraz osoby w nich zatrudnione, którym, zgodnie z przepisem ust. 2 pkt 1, 2 oraz pkt 4–6, udzielono lub ujawniono informacje objęte tajemnicą bankową, mogą wykorzystać te informacje wyłącznie w celu zawarcia i wykonania umów, o których mowa w ust. 2 pkt 1, 2 oraz 4–6.
 - 6. Przepis ust. 5 stosuje się odpowiednio do adwokatów i radców prawnych, którym udzielono informacji objętych tajemnicą bankową w związku ze świadczeniem przez nich pomocy prawnej na rzecz banku.
 - 7. Organy państwowe, osoby zatrudnione w urzędach obsługujących te organy oraz osoby współpracujące z tymi organami, którym, zgodnie z ust. 2 pkt 14, ujawniono informacje objęte tajemnicą bankową, mogą wykorzystać te informacje wyłącznie w celu dochodzenia przez Skarb Państwa należności z tytułu wypłaty gwarancji dla Narodowego Banku Polskiego w przypadku, o którym mowa w art. 6 ust. 7 ustawy z dnia 12 lutego 2009 r. o udzielaniu przez Skarb Państwa wsparcia instytucjom finansowym.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): dodany ust. 8 w art. 104*
+
+- 8. **<Podmioty oraz osoby w nich zatrudnione, którym zgodnie z przepisem ust. 2 pkt 15 udzielono informacji objętych tajemnicą bankową lub je ujawniono, mogą wykorzystać te informacje wyłącznie w celu przeprowadzenia badania, o którym mowa w art. 34i ust. 1 ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne.>**
 
 **Art. 105.**
 

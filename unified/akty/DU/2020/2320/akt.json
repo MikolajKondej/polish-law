@@ -8,13 +8,13 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2020-11-18",
   "data_wejscia_w_zycie": "2021-10-05",
-  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 3, 507.",
+  "data_ostatniej_zmiany": "2026-12-10T10:06:13",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 3, 507, 1600.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20202320Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2020/2320/text/U/D20202320Lj.pdf",
-    "sha256": "e34122450cfb6691c765244bc58e324205f03668f6d57d39dfa89f13ca80a92b",
+    "sha256": "26305634cd4a884432f8c3f4c4d28b4c1ceba835087d2477a27603f4d22858b0",
     "strony": 59,
     "jednostek": 782
   },
@@ -74,7 +74,7 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 3, 507.",
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 3, 507, 1600.",
     "Pkt 9 w ust. 1 w art. 9 wejdzie w życie z dniem 1 października 2026 r., na podstawie art. 166 pkt 9 niniejszej ustawy.",
     "Art. 159 wejdzie w życie z dniem 1 października 2028 r., na podstawie art. 166 pkt 10 niniejszej ustawy.",
     "Art. 162 wejdzie w życie z dniem 1 października 2029 r., na podstawie art. 166 pkt 11 niniejszej ustawy."

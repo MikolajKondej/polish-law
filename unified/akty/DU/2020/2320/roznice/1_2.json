@@ -1,0 +1,24 @@
+{
+  "schemat": 1,
+  "id": "DU/2020/2320",
+  "tytul": "Ustawa z dnia 18 listopada 2020 r. o doręczeniach elektronicznych",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-06T00:16:54+00:00",
+    "do": "2026-12-06T00:16:59+00:00",
+    "sha256": "e34122450cfb6691c765244bc58e324205f03668f6d57d39dfa89f13ca80a92b"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-10T18:38:54+00:00",
+    "do": "2026-12-10T18:38:58+00:00",
+    "sha256": "26305634cd4a884432f8c3f4c4d28b4c1ceba835087d2477a27603f4d22858b0"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 0,
+    "usunieto": 0,
+    "zmieniono": 0
+  },
+  "zmiany": []
+}

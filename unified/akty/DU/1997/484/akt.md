@@ -3,7 +3,7 @@ id: "DU/1997/484"
 adres: "Dz.U. 1997 nr 79 poz. 484"
 tytul: "Ustawa z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne."
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 291, z 2026 r. poz. 635."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 291, z 2026 r. poz. 635, 680, 1604."
 ---
 
 # Ustawa z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne.
@@ -12,34 +12,61 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 291, z 2026 r. poz
 
 ## Rozdział 1 **Przepisy ogólne**
 
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie art. 1*
+
 **Art. 1.**
 
-- 1. Ustawa reguluje zasady, ogólne warunki i tryb:
-  - 1) udzielania poręczeń i gwarancji przez Skarb Państwa, tworzenia zasobu majątkowego Skarbu Państwa oraz wykonywania zobowiązań z tych tytułów;
-  - 2) udzielania poręczeń i gwarancji przez niektóre osoby prawne;
-  - 3) udzielania przez Bank Gospodarstwa Krajowego poręczeń i gwarancji w ramach rządowych programów poręczeniowo-gwarancyjnych.
-- 2. Poręczenia i gwarancje, o których mowa w ust. 1 pkt 1 i 3, stanowią jedyne dopuszczalne formy, w jakich organy państwa oraz Bank Gospodarstwa Krajowego, w zakresie określonym ustawą, mogą ustanawiać, w drodze umowy, odpowiedzialność majątkową Skarbu Państwa za zobowiązania innych podmiotów.
-- 3. (uchylony)
+- 1. ~~[Ustawa reguluje zasady, ogólne warunki i tryb:~~
+  - 1) ~~udzielania poręczeń i gwarancji przez Skarb Państwa, tworzenia zasobu majątkowego Skarbu Państwa oraz wykonywania zobowiązań z tych tytułów;~~
+  - 2) ~~udzielania poręczeń i gwarancji przez niektóre osoby prawne;~~
+  - 3) ~~udzielania przez Bank Gospodarstwa Krajowego poręczeń i gwarancji w ramach rządowych programów poręczeniowo-gwarancyjnych.~~
+- 2. ~~Poręczenia i gwarancje, o których mowa w ust. 1 pkt 1 i 3, stanowią jedyne dopuszczalne formy, w jakich organy państwa oraz Bank Gospodarstwa Krajowego, w zakresie określonym ustawą, mogą ustanawiać, w drodze umowy, odpowiedzialność majątkową Skarbu Państwa za zobowiązania innych podmiotów.~~
+- 3. ~~(uchylony)]~~
+
+**Art. 1.** **<Ustawa reguluje:**
+
+- 1) **udzielanie poręczeń i gwarancji przez:**
+  - a) **Skarb Państwa,**
+  - b) **Bank Gospodarstwa Krajowego w ramach rządowych programów poręczeniowo-gwarancyjnych,**
+  - c) **niektóre osoby prawne;**
+- 2) **wykonywanie zobowiązań z tytułu poręczeń i gwarancji udzielonych przez podmioty wymienione w pkt 1 lit. a i b;**
+- 3) **funkcjonowanie Krajowego Funduszu Gwarancyjnego.>**
 
 **Art. 2.**
 
 - 1. Ilekroć w ustawie jest mowa o:
-  - 1) poręczeniach udzielanych przez Skarb Państwa – należy przez to rozumieć udzielane przez Radę Ministrów, ministra właściwego do spraw finansów publicznych lub Bank Gospodarstwa Krajowego, w imieniu i na rachunek Skarbu Państwa, poręczenia:
-    - a) spłaty kredytów,
-    - b) wykonania zobowiązań wynikających z obligacji,
-    - c) wypłaty odszkodowania za zniszczone, uszkodzone lub skradzione eksponaty wystawowe,
-    - d) wykonania zobowiązań wynikających z transakcji zabezpieczających przed ryzykiem zmiany stopy procentowej lub ryzykiem walutowym, związanych z poręczonym lub gwarantowanym przez Skarb Państwa kredytem lub emisją obligacji;
-  - 2) gwarancjach udzielanych przez Skarb Państwa – należy przez to rozumieć udzielane przez Radę Ministrów, ministra właściwego do spraw finansów publicznych lub Bank Gospodarstwa Krajowego, w imieniu i na rachunek Skarbu Państwa, gwarancje:
-    - a) spłaty kredytów,
-    - b) wykonania zobowiązań wynikających z obligacji,
-    - c) wykonania zobowiązań wynikających z transakcji zabezpieczających przed ryzykiem zmiany stopy procentowej lub ryzykiem walutowym, związanych z poręczonym lub gwarantowanym przez Skarb Państwa kredytem lub emisją obligacji;
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienia pkt 1 i 2 w ust. 1 w art. 2*
+
+  - 1) ~~[poręczeniach udzielanych przez Skarb Państwa – należy przez to rozumieć udzielane przez Radę Ministrów, ministra właściwego do spraw finansów publicznych lub Bank Gospodarstwa Krajowego, w imieniu i na rachunek Skarbu Państwa, poręczenia:~~
+    - a) ~~spłaty kredytów,~~
+    - b) ~~wykonania zobowiązań wynikających z obligacji,~~
+    - c) ~~wypłaty odszkodowania za zniszczone, uszkodzone lub skradzione eksponaty wystawowe,~~
+    - d) ~~wykonania zobowiązań wynikających z transakcji zabezpieczających przed ryzykiem zmiany stopy procentowej lub ryzykiem walutowym, związanych z poręczonym lub gwarantowanym przez Skarb Państwa kredytem lub emisją obligacji;]~~
+  - 1) **<poręczeniach udzielanych przez Skarb Państwa – należy przez to rozumieć udzielane przez Radę Ministrów albo ministra właściwego do spraw finansów publicznych, w imieniu i na rachunek Skarbu Państwa, poręczenia:**
+    - a) **spłaty kredytów,**
+    - b) **wykonania zobowiązań wynikających z obligacji;>**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienia pkt 1 i 2 w ust. 1 w art. 2*
+
+  - 2) ~~[gwarancjach udzielanych przez Skarb Państwa – należy przez to rozumieć udzielane przez Radę Ministrów, ministra właściwego do spraw finansów publicznych lub Bank Gospodarstwa Krajowego, w imieniu i na rachunek Skarbu Państwa, gwarancje:~~
+    - a) ~~spłaty kredytów,~~
+    - b) ~~wykonania zobowiązań wynikających z obligacji,~~
+    - c) ~~wykonania zobowiązań wynikających z transakcji zabezpieczających przed ryzykiem zmiany stopy procentowej lub ryzykiem walutowym, związanych z poręczonym lub gwarantowanym przez Skarb Państwa kredytem lub emisją obligacji;]~~
+  - 2) **<gwarancjach udzielanych przez Skarb Państwa – należy przez to rozumieć udzielane przez Radę Ministrów albo ministra właściwego do spraw finansów publicznych, w imieniu i na rachunek Skarbu Państwa, gwarancje:**
+    - a) **spłaty kredytów,**
+    - b) **wykonania zobowiązań wynikających z obligacji,**
+    - c) **wypłaty odszkodowania za zniszczone, uszkodzone lub skradzione eksponaty wystawowe;>**
   - 3) poręczeniach lub gwarancjach udzielanych przez niektóre osoby prawne – należy przez to rozumieć poręczenia lub gwarancje udzielane przez niebędące bankami oraz zakładami ubezpieczeń następujące podmioty, uprawnione na podstawie odrębnych przepisów do udzielania poręczeń lub gwarancji w ramach powierzonych im zadań publicznych lub w zakresie wykonywanej przez nie działalności gospodarczej:
     - a) państwowe osoby prawne utworzone w drodze ustawy,
     - b) (uchylona)
     - c) (uchylona)
     - d) (uchylona)
     - e) fundacje, w których fundatorami są osoby prawne, o których mowa w lit. a;
-  - 4) poręczeniach lub gwarancjach udzielanych przez Bank Gospodarstwa Krajowego – należy przez to rozumieć poręczenia lub gwarancje udzielane przez Bank Gospodarstwa Krajowego w ramach rządowych programów poręczeniowo-gwarancyjnych:
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie wprowadz. do wylicz. w pkt 4 w ust. 1 w art. 2*
+
+  - 4) ~~[poręczeniach lub gwarancjach udzielanych przez Bank Gospodarstwa Krajowego – należy przez to rozumieć poręczenia lub gwarancje udzielane przez Bank Gospodarstwa Krajowego w ramach rządowych programów poręczeniowo-gwarancyjnych:]~~ **<poręczeniach lub gwarancjach Banku Gospodarstwa Krajowego – należy przez to rozumieć poręczenia lub gwarancje udzielane przez Bank Gospodarstwa Krajowego, we własnym imieniu i na własny rachunek, w ramach rządowych programów poręczeniowo-gwarancyjnych:>**
     - a) spłaty kredytów i pożyczek,
     - b) wykonania zobowiązań wynikających z obligacji,
     - c) wykonania innych zobowiązań, w szczególności należytego wykonania umowy lub wniesienia wadium;
@@ -50,9 +77,21 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 291, z 2026 r. poz
   - 9) (uchylony)
   - 9a) mikroprzedsiębiorcy, małym i średnim przedsiębiorcy – należy przez to rozumieć mikroprzedsiębiorcę, małego i średniego przedsiębiorcę spełniającego warunki określone odpowiednio w:
     - a) załączniku I do rozporządzenia Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznającego niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu (Dz. Urz. UE L 187 z 26.06.2014, str. 1, z późn. zm.),
-    - b) załączniku I do rozporządzenia Komisji (UE) nr 702/2014 z dnia 25 czerwca 2014 r. uznającego niektóre kategorie pomocy w sektorach rolnym i leśnym oraz na obszarach wiejskich za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej (Dz. Urz. UE L 193 z 01.07.2014, str. 1, z późn. zm.) lub
-    - c) załączniku I do rozporządzenia Komisji (UE) nr 1388/2014 z dnia 16 grudnia 2014 r. uznającego niektóre kategorie pomocy udzielanej przedsiębiorstwom prowadzącym działalność w zakresie produkcji, przetwórstwa i wprowadzania do obrotu produktów rybołówstwa i akwakultury za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej (Dz. Urz. UE L 369 z 24.12.2014, str. 37);
-  - 10) ustawie o obligacjach – należy przez to rozumieć ustawę z dnia 15 stycznia 2015 r. o obligacjach (Dz. U. z 2022 r. poz. 2244 oraz z 2023 r. poz. 825 i 1723).
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienia lit. b i c w pkt 9a w ust. 1 w art. 2*
+
+    - b) ~~[załączniku I do rozporządzenia Komisji (UE) nr 702/2014 z dnia 25 czerwca 2014 r. uznającego niektóre kategorie pomocy w sektorach rolnym i leśnym oraz na obszarach wiejskich za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej (Dz. Urz. UE L 193 z 01.07.2014, str. 1, z późn. zm.2)) lub]~~
+    - b) **<załączniku I do rozporządzenia Komisji (UE) 2022/2472 z dnia 14 grudnia 2022 r. uznającego niektóre kategorie pomocy w sektorach rolnym i leśnym oraz na obszarach wiejskich za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej (Dz. Urz. UE L 327 z 21.12.2022, str. 1, z późn. zm.),>**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienia lit. b i c w pkt 9a w ust. 1 w art. 2*
+
+    - c) ~~[załączniku I do rozporządzenia Komisji (UE) nr 1388/2014 z dnia 16 grudnia 2014 r. uznającego niektóre kategorie pomocy udzielanej przedsiębiorstwom prowadzącym działalność w zakresie produkcji, przetwórstwa i wprowadzania do obrotu produktów rybołówstwa i akwakultury za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej (Dz. Urz. UE L 369 z 24.12.2014, str. 37);]~~
+    - c) **<załączniku I do rozporządzenia Komisji (UE) 2022/2473 z dnia 14 grudnia 2022 r. uznającego niektóre kategorie pomocy udzielanej przedsiębiorstwom prowadzącym działalność w zakresie produkcji, przetwórstwa i wprowadzania do obrotu produktów rybołówstwa i akwakultury za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej (Dz. Urz. UE L 327 z 21.12.2022, str. 82, z późn. zm.);>**
+  - 10) ustawie o obligacjach – należy przez to rozumieć ustawę z dnia 15 stycznia 2015 r. o obligacjach (Dz. U. z 2022 r. poz. 2244 oraz z 2023 r. poz. 825 i 1723);
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): dodany pkt 10a w ust. 1 w art. 2*
+
+  - 10a) **<międzynarodowej instytucji finansowej – należy przez to rozumieć międzynarodową instytucję finansową w rozumieniu art. 4 ust. 1 pkt 3 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm.).>**
   - 11) (uchylony)
   - 12) (uchylony)
   - 13) (uchylony)
@@ -70,18 +109,33 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 291, z 2026 r. poz
 - 1. Poręczenie i gwarancja są, z zastrzeżeniem ust. 2, terminowe i udzielane do kwoty z góry oznaczonej.
 - 2. W przypadku poręczenia lub gwarancji udzielanych międzynarodowej instytucji finansowej, której Rzeczpospolita Polska jest członkiem lub z którą podpisała umowę o współpracy, Rada Ministrów, na wniosek ministra właściwego do spraw finansów publicznych, może odstąpić od wymogu, o którym mowa w ust. 1.
 
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie art. 2c*
+
 **Art. 2c.**
 
-- 1. Skuteczność poręczenia lub gwarancji jest uzależniona od wniesienia opłaty prowizyjnej od poręczenia lub gwarancji, z zastrzeżeniem ust. 4.
-- 2. Opłata prowizyjna jest naliczana od objętej poręczeniem lub gwarancją kwoty zobowiązania, a w przypadku poręczeń i gwarancji udzielanych pod warunkiem przeznaczenia kredytu lub środków z emisji obligacji na cel, o którym mowa w art. 7 ust. 2 pkt 4 – od kwoty zwiększenia zobowiązania Skarbu Państwa, stanowiącej różnicę między kwotą zobowiązania obejmowanego poręczeniem lub gwarancją a kwotą istniejącego zobowiązania z tytułu udzielonego poręczenia lub gwarancji.
-- 3. Rada Ministrów określi, w drodze rozporządzenia, sposób naliczania i pobierania opłaty prowizyjnej od poręczenia i gwarancji oraz wysokość tej opłaty, uwzględniając w szczególności:
-  - 1) uzależnienie wysokości opłaty prowizyjnej, z wyjątkiem opłaty od poręczeń i gwarancji udzielanych pod warunkiem przeznaczenia kredytu lub środków z emisji obligacji na cele, o których mowa w art. 7 ust. 2 pkt 3, od okresu, na który jest udzielane poręczenie lub gwarancja;
-  - 2) obniżenie wysokości opłaty prowizyjnej od poręczeń w stosunku do wysokości opłaty prowizyjnej od gwarancji;
-  - 3) obniżenie stawek opłaty prowizyjnej od poręczeń lub gwarancji, o których mowa w art. 3 ust. 2 i art. 12 ust. 2a, oraz od poręczeń lub gwarancji udzielanych pod warunkiem przeznaczenia kredytu lub środków z emisji obligacji na cele, o których mowa w art. 7 ust. 2 pkt 3;
-  - 4) ustalenie stawek opłaty prowizyjnej od poręczeń i gwarancji, których udzielenie nie stanowi pomocy publicznej w rozumieniu przepisów o pomocy publicznej.
-- 4. Poręczenia i gwarancje udzielane pod warunkiem przeznaczenia kredytu lub środków z emisji obligacji na cele, o których mowa w art. 7 ust. 2 pkt 2 i 5, oraz poręczenia, o których mowa w art. 23 ust. 1, są wolne od opłaty prowizyjnej.
+- 1. ~~[Skuteczność poręczenia lub gwarancji jest uzależniona od wniesienia opłaty prowizyjnej od poręczenia lub gwarancji, z zastrzeżeniem ust. 4.~~
+- 2. ~~Opłata prowizyjna jest naliczana od objętej poręczeniem lub gwarancją kwoty zobowiązania, a w przypadku poręczeń i gwarancji udzielanych pod warunkiem przeznaczenia kredytu lub środków z emisji obligacji na cel, o którym mowa w art. 7 ust. 2 pkt 4 – od kwoty zwiększenia zobowiązania Skarbu Państwa, stanowiącej różnicę między kwotą zobowiązania obejmowanego poręczeniem lub gwarancją a kwotą istniejącego zobowiązania z tytułu udzielonego poręczenia lub gwarancji.~~
+- 3. ~~Rada Ministrów określi, w drodze rozporządzenia, sposób naliczania i pobierania opłaty prowizyjnej od poręczenia i gwarancji oraz wysokość tej opłaty, uwzględniając w szczególności:~~
+  - 1) ~~uzależnienie wysokości opłaty prowizyjnej, z wyjątkiem opłaty od poręczeń i gwarancji udzielanych pod warunkiem przeznaczenia kredytu lub środków z emisji obligacji na cele, o których mowa w art. 7 ust. 2 pkt 3, od okresu, na który jest udzielane poręczenie lub gwarancja;~~
+  - 2) ~~obniżenie wysokości opłaty prowizyjnej od poręczeń w stosunku do wysokości opłaty prowizyjnej od gwarancji;~~
+  - 3) ~~obniżenie stawek opłaty prowizyjnej od poręczeń lub gwarancji, o których mowa w art. 3 ust. 2 i art. 12 ust. 2a, oraz od poręczeń lub gwarancji udzielanych pod warunkiem przeznaczenia kredytu lub środków z emisji obligacji na cele, o których mowa w art. 7 ust. 2 pkt 3;~~
+  - 4) ~~ustalenie stawek opłaty prowizyjnej od poręczeń i gwarancji, których udzielenie nie stanowi pomocy publicznej w rozumieniu przepisów o pomocy publicznej.~~
+- 4. ~~Poręczenia i gwarancje udzielane pod warunkiem przeznaczenia kredytu lub środków z emisji obligacji na cele, o których mowa w art. 7 ust. 2 pkt 2 i 5, oraz poręczenia, o których mowa w art. 23 ust. 1, są wolne od opłaty prowizyjnej.]~~
 
-**Art. 2d.** Opłata prowizyjna od poręczenia lub gwarancji jest wpłacana na rachunek, o którym mowa w art. 30 ust. 1.
+**Art. 2c.**
+
+- 1. **<Od udzielenia poręczenia lub gwarancji jest pobierana opłata prowizyjna.**
+- 2. **Opłata prowizyjna stanowi dochód budżetu państwa i jest wnoszona na rachunek dochodów budżetu państwa właściwy dla obsługi długu Skarbu Państwa.**
+- 3. **Opłata prowizyjna jest naliczana od objętej poręczeniem lub gwarancją kwoty zobowiązania, a w przypadku poręczeń i gwarancji udzielanych pod warunkiem przeznaczenia kredytu lub środków z emisji obligacji na cel, o którym mowa w art. 7 ust. 2 pkt 2 – od kwoty zwiększenia zobowiązania Skarbu Państwa, stanowiącej różnicę między kwotą zobowiązania obejmowanego poręczeniem lub gwarancją a kwotą istniejącego zobowiązania z tytułu udzielonego poręczenia lub udzielonej gwarancji.**
+- 4. **Poręczenia i gwarancje udzielane pod warunkiem przeznaczenia kredytu lub środków z emisji obligacji na cel, o którym mowa w art. 7 ust. 2 pkt 1, oraz gwarancje, o których mowa w art. 23 ust. 1, są wolne od opłaty prowizyjnej.**
+- 5. **Rada Ministrów określi, w drodze rozporządzenia, sposób naliczania i wnoszenia opłaty prowizyjnej od udzielenia poręczenia lub gwarancji oraz wysokość tej opłaty, mając na względzie:**
+  - 1) **długość okresu, na który są udzielane poręczenie lub gwarancja;**
+  - 2) **że wysokość opłaty prowizyjnej od poręczeń powinna być niższa od wysokości opłaty prowizyjnej od gwarancji;**
+  - 3) **w przypadku poręczeń i gwarancji udzielanych na warunkach zgodnych z rynkiem wewnętrznym, określonych w przepisach Unii Europejskiej – poziom ratingu kredytowego lub brak nadania tego ratingu w odniesieniu do podmiotu, za którego zobowiązania są udzielane poręczenie lub gwarancja, a także wycenę ryzyka związanego z udzielanym poręczeniem lub udzielaną gwarancją.>**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): przepis uchylający art. 2d*
+
+**Art. 2d.** ~~[Opłata prowizyjna od poręczenia lub gwarancji jest wpłacana na rachunek, o którym mowa w art. 30 ust. 1.]~~
 
 **Art. 2e.**
 
@@ -93,53 +147,91 @@ złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organ
 
 ## Rozdział 2 **Poręczenia i gwarancje spłaty kredytów**
 
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie art. 3*
+
 **Art. 3.**
 
-- 1. Rada Ministrów, na wniosek ministra właściwego do spraw finansów publicznych, minister właściwy do spraw finansów publicznych lub Bank Gospodarstwa Krajowego mogą, w imieniu i na rachunek Skarbu Państwa, udzielać kredytodawcom poręczenia lub gwarancji spłaty części lub całości kredytu wraz z odsetkami i innymi kosztami bezpośrednio związanymi z tym kredytem.
-- 2. W przypadku udzielenia poręczenia lub gwarancji, o których mowa w ust. 1, może być również udzielone poręczenie lub gwarancja wykonania zobowiązań wynikających z transakcji zabezpieczającej przed ryzykiem zmiany stopy procentowej lub ryzykiem walutowym, związanej z kredytem objętym poręczeniem lub gwarancją Skarbu Państwa, jeżeli transakcja taka odpowiada standardom określonym przez Międzynarodowe Stowarzyszenie Swapów i Instrumentów Pochodnych lub Związek Banków Polskich.
-- 3. Poręczenie lub gwarancja mogą być udzielane również bankom lub międzynarodowym instytucjom finansowym, jeżeli taki bank lub instytucja udzieliły kredytodawcy poręczenia lub gwarancji za kredytobiorcę.
-- 4. Minister właściwy do spraw finansów publicznych udziela poręczenia lub gwarancji powyżej kwoty stanowiącej równowartość 10 000 000 euro i do równowartości 30 000 000 euro, w przypadku gdy nie są spełnione warunki, o których mowa w ust. 6.
-- 5. Rada Ministrów udziela poręczenia lub gwarancji, jeżeli kwota poręczenia lub gwarancji przekracza równowartość 30 000 000 euro.
-- 6. Bank Gospodarstwa Krajowego udziela poręczenia lub gwarancji, w imieniu i na rachunek Skarbu Państwa, powyżej kwoty stanowiącej równowartość 10 000 000 euro i do równowartości 30 000 000 euro, jeżeli są spełnione następujące warunki:
-  - 1) poręczenie lub gwarancja są udzielane za wynagrodzeniem odpowiadającym wynagrodzeniu rynkowemu;
-  - 2) poręczenie lub gwarancja są udzielane do wysokości 60% pozostającej do spłaty kwoty zobowiązania objętego poręczeniem lub gwarancją wraz z 60% należnych odsetek od tej kwoty i innych kosztów bezpośrednio związanych z tym zobowiązaniem.
-- 7. Szczegółowe warunki i tryb udzielania, wykonywania i monitorowania poręczeń lub gwarancji, o których mowa w ust. 6, a także wysokość, warunki i tryb pobierania przez Bank Gospodarstwa Krajowego opłat prowizyjnych oraz wynagrodzenie Banku Gospodarstwa Krajowego za wykonywane czynności określi umowa zawarta między ministrem właściwym do spraw finansów publicznych a Bankiem Gospodarstwa Krajowego.
+- 1. ~~[Rada Ministrów, na wniosek ministra właściwego do spraw finansów publicznych, minister właściwy do spraw finansów publicznych lub Bank Gospodarstwa Krajowego mogą, w imieniu i na rachunek Skarbu Państwa, udzielać kredytodawcom poręczenia lub gwarancji spłaty części lub całości kredytu wraz z odsetkami i innymi kosztami bezpośrednio związanymi z tym kredytem.~~
+- 2. ~~W przypadku udzielenia poręczenia lub gwarancji, o których mowa w ust. 1, może być również udzielone poręczenie lub gwarancja wykonania zobowiązań wynikających z transakcji zabezpieczającej przed ryzykiem zmiany stopy procentowej lub ryzykiem walutowym, związanej z kredytem objętym poręczeniem lub gwarancją Skarbu Państwa, jeżeli transakcja taka odpowiada standardom określonym przez Międzynarodowe Stowarzyszenie Swapów i Instrumentów Pochodnych lub Związek Banków Polskich.~~
+- 3. ~~Poręczenie lub gwarancja mogą być udzielane również bankom lub międzynarodowym instytucjom finansowym, jeżeli taki bank lub instytucja udzieliły kredytodawcy poręczenia lub gwarancji za kredytobiorcę.~~
+- 4. ~~Minister właściwy do spraw finansów publicznych udziela poręczenia lub gwarancji powyżej kwoty stanowiącej równowartość 10 000 000 euro i do równowartości 30 000 000 euro, w przypadku gdy nie są spełnione warunki, o których mowa w ust. 6.~~
+- 5. ~~Rada Ministrów udziela poręczenia lub gwarancji, jeżeli kwota poręczenia lub gwarancji przekracza równowartość 30 000 000 euro.~~
+- 6. ~~Bank Gospodarstwa Krajowego udziela poręczenia lub gwarancji, w imieniu i na rachunek Skarbu Państwa, powyżej kwoty stanowiącej równowartość 10 000 000 euro i do równowartości 30 000 000 euro, jeżeli są spełnione następujące warunki:~~
+  - 1) ~~poręczenie lub gwarancja są udzielane za wynagrodzeniem odpowiadającym wynagrodzeniu rynkowemu;~~
+  - 2) ~~poręczenie lub gwarancja są udzielane do wysokości 60% pozostającej do spłaty kwoty zobowiązania objętego poręczeniem lub gwarancją wraz z 60% należnych odsetek od tej kwoty i innych kosztów bezpośrednio związanych z tym zobowiązaniem.~~
+- 7. ~~Szczegółowe warunki i tryb udzielania, wykonywania i monitorowania poręczeń lub gwarancji, o których mowa w ust. 6, a także wysokość, warunki i tryb pobierania przez Bank Gospodarstwa Krajowego opłat prowizyjnych oraz wynagrodzenie Banku Gospodarstwa Krajowego za wykonywane czynności określi umowa zawarta między ministrem właściwym do spraw finansów publicznych a Bankiem Gospodarstwa Krajowego.]~~
+
+**Art. 3.**
+
+- 1. **<Rada Ministrów, na wniosek ministra właściwego do spraw finansów publicznych, albo minister właściwy do spraw finansów publicznych mogą, w imieniu i na rachunek Skarbu Państwa, udzielać kredytodawcom poręczenia lub gwarancji spłaty części albo całości kredytu wraz z odsetkami i innymi kosztami bezpośrednio związanymi z kredytem.**
+- 2. **Poręczenie lub gwarancja mogą być udzielane również bankom lub międzynarodowym instytucjom finansowym, jeżeli takie banki lub międzynarodowe instytucje finansowe udzieliły kredytodawcy poręczenia lub gwarancji za kredytobiorcę.**
+- 3. **Minister właściwy do spraw finansów publicznych udziela poręczenia lub gwarancji powyżej kwoty stanowiącej równowartość 10 000 000 euro i do równowartości 30 000 000 euro.**
+- 4. **Rada Ministrów udziela poręczenia lub gwarancji, jeżeli kwota poręczenia lub gwarancji przekracza równowartość 30 000 000 euro.**
+- 5. **Poręczenie lub gwarancja mogą stanowić pomoc publiczną.**
+- 6. **W przypadku gdy poręczenie lub gwarancja stanowią pomoc publiczną, nie mogą one zostać udzielone za zobowiązania kredytobiorcy, na którym ciąży obowiązek zwrotu pomocy wynikający z decyzji Komisji Europejskiej uznającej taką pomoc za niezgodną z prawem oraz z rynkiem wewnętrznym, do czasu wykonania przez kredytobiorcę tego obowiązku.**
+- 7. **Poręczenie lub gwarancja stanowiące pomoc publiczną lub udzielane na warunkach zgodnych z rynkiem wewnętrznym nie mogą zostać udzielone za zobowiązania kredytobiorcy znajdującego się w trudnej sytuacji, zgodnie z kryteriami określonymi w przepisach Unii Europejskiej, dotyczącymi pomocy udzielanej podmiotom znajdującym się w takiej sytuacji.**
+- 8. **Zakaz, o którym mowa w ust. 7, nie dotyczy poręczeń lub gwarancji udzielanych w celu ochrony podstawowych interesów bezpieczeństwa Rzeczypospolitej Polskiej, o których mowa w art. 346 Traktatu o funkcjonowaniu Unii Europejskiej, oraz udzielania pomocy publicznej kredytobiorcom znajdującym się w trudnej sytuacji, gdy jest to dozwolone przepisami Unii Europejskiej.>**
 
 **Art. 4.** (uchylony)
 
 **Art. 5.**
 
-- 1. Rada Ministrów lub minister właściwy do spraw finansów publicznych mogą udzielać poręczenia lub gwarancji do wysokości 50% pozostającej do spłaty kwoty kredytu objętego poręczeniem lub gwarancją wraz z 50% należnych odsetek od tej kwoty i innych kosztów bezpośrednio związanych z tym kredytem.
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie ust. 1 w art. 5*
+
+- 1. ~~[Rada Ministrów lub minister właściwy do spraw finansów publicznych mogą udzielać poręczenia lub gwarancji do wysokości 50% pozostającej do spłaty kwoty kredytu objętego poręczeniem lub gwarancją wraz z 50% należnych odsetek od tej kwoty i innych kosztów bezpośrednio związanych z tym kredytem.]~~
+- 1. **<Rada Ministrów albo minister właściwy do spraw finansów publicznych mogą udzielać poręczenia lub gwarancji do wysokości 80 % pozostającej do spłaty kwoty kredytu objętego poręczeniem lub gwarancją wraz z 80 % należnych odsetek od tej kwoty i innych kosztów bezpośrednio związanych z tym kredytem.>**
 - 2. Rada Ministrów może udzielić poręczenia lub gwarancji do wysokości wyższej niż określona w ust. 1 w przypadku przedsięwzięcia o szczególnym znaczeniu dla gospodarki narodowej, bezpieczeństwa lub obronności państwa.
 
 **Art. 6.** (uchylony)
 
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie art. 7*
+
 **Art. 7.**
 
-- 1. Poręczenie lub gwarancja mogą być udzielane pod warunkiem przeznaczenia objętego nimi kredytu na finansowanie przedsięwzięć inwestycyjnych zapewniających:
-  - 1) rozwój lub utrzymanie infrastruktury;
-  - 2) rozwój eksportu dóbr i usług;
-  - 3) ochronę środowiska;
-  - 4) tworzenie nowych miejsc pracy związanych z daną inwestycją w ramach pomocy regionalnej;
-  - 5) wdrażanie nowych rozwiązań technicznych lub technologicznych będących wynikiem badań naukowych lub prac rozwojowych;
-  - 6) restrukturyzację przedsiębiorstw.
-- 2. Poręczenie lub gwarancja mogą być także udzielane pod warunkiem przeznaczenia objętego nimi kredytu na:
-  - 1) finansowanie zakupu materiałów lub wyrobów gotowych, przeznaczonych na realizację przedsięwzięć polegających na wykonaniu dóbr inwestycyjnych na eksport, o wartości kontraktowej powyżej 10 000 000 euro;
-  - 2) zasilenie funduszy utworzonych, na mocy odrębnych ustaw, w Banku Gospodarstwa Krajowego, jeżeli środki przeznaczone na spłatę kredytu pochodzą ze źródeł innych niż budżet państwa, z wyłączeniem środków budżetu państwa, które zostały wydatkowane na dopłaty do kredytu objętego preferencyjnym oprocentowaniem;
-  - 3) utworzenie przez banki linii kredytowych w celu:
-    - a) finansowania przedsięwzięć inwestycyjnych jednostek samorządu terytorialnego oraz mikroprzedsiębiorców, małych i średnich przedsiębiorców,
-    - b) współfinansowania programów lub projektów w ramach programów pomocowych Unii Europejskiej;
-  - 4) spłatę, objętego już poręczeniem lub gwarancją Skarbu Państwa, zobowiązania wraz z odsetkami i innymi kosztami bezpośrednio związanymi z tym zobowiązaniem;
-  - 5) wspieranie eksportu polskich towarów i usług w ramach realizacji programów rządowych.
-- 3. Przy udzielaniu poręczenia i gwarancji, o których mowa w ust. 2 pkt 2, nie stosuje się art. 2a ust. 2.
-- 4. (uchylony)
+- 1. ~~[Poręczenie lub gwarancja mogą być udzielane pod warunkiem przeznaczenia objętego nimi kredytu na finansowanie przedsięwzięć inwestycyjnych zapewniających:~~
+  - 1) ~~rozwój lub utrzymanie infrastruktury;~~
+  - 2) ~~rozwój eksportu dóbr i usług;~~
+  - 3) ~~ochronę środowiska;~~
+  - 4) ~~tworzenie nowych miejsc pracy związanych z daną inwestycją w ramach pomocy regionalnej;~~
+  - 5) ~~wdrażanie nowych rozwiązań technicznych lub technologicznych będących wynikiem badań naukowych lub prac rozwojowych;~~
+  - 6) ~~restrukturyzację przedsiębiorstw.~~
+- 2. ~~Poręczenie lub gwarancja mogą być także udzielane pod warunkiem przeznaczenia objętego nimi kredytu na:~~
+  - 1) ~~finansowanie zakupu materiałów lub wyrobów gotowych, przeznaczonych na realizację przedsięwzięć polegających na wykonaniu dóbr inwestycyjnych na eksport, o wartości kontraktowej powyżej 10 000 000 euro;~~
+  - 2) ~~zasilenie funduszy utworzonych, na mocy odrębnych ustaw, w Banku Gospodarstwa Krajowego, jeżeli środki przeznaczone na spłatę kredytu pochodzą ze źródeł innych niż budżet państwa, z wyłączeniem środków budżetu państwa, które zostały wydatkowane na dopłaty do kredytu objętego preferencyjnym oprocentowaniem;~~
+  - 3) ~~utworzenie przez banki linii kredytowych w celu:~~
+    - a) ~~finansowania przedsięwzięć inwestycyjnych jednostek samorządu terytorialnego oraz mikroprzedsiębiorców, małych i średnich przedsiębiorców,~~
+    - b) ~~współfinansowania programów lub projektów w ramach programów pomocowych Unii Europejskiej;~~
+  - 4) ~~spłatę, objętego już poręczeniem lub gwarancją Skarbu Państwa, zobowiązania wraz z odsetkami i innymi kosztami bezpośrednio związanymi z tym zobowiązaniem;~~
+  - 5) ~~wspieranie eksportu polskich towarów i usług w ramach realizacji programów rządowych.~~
+- 3. ~~Przy udzielaniu poręczenia i gwarancji, o których mowa w ust. 2 pkt 2, nie stosuje się art. 2a ust. 2.~~
+- 4. ~~(uchylony)]~~
 
-**Art. 8.** Warunkiem udzielenia poręczenia lub gwarancji jest ustanowienie przez kredytobiorcę zabezpieczenia na rzecz Skarbu Państwa, na wypadek roszczeń wynikających z tytułu wykonania obowiązków poręczyciela lub gwaranta.
+**Art. 7.**
+
+- 1. **<Poręczenie lub gwarancja mogą być udzielane pod warunkiem przeznaczenia objętego nimi kredytu na finansowanie przedsięwzięć inwestycyjnych zapewniających:**
+  - 1) **rozwój lub utrzymanie infrastruktury;**
+  - 2) **ochronę środowiska;**
+  - 3) **wdrażanie nowych rozwiązań technicznych lub technologicznych będących wynikiem badań naukowych lub prac rozwojowych;**
+  - 4) **realizację programów rządowych;**
+  - 5) **wsparcie bezpieczeństwa, w tym bezpieczeństwa energetycznego i obronności państwa.**
+- 2. **Poręczenie lub gwarancja mogą być udzielane także pod warunkiem przeznaczenia objętego nimi kredytu na:**
+  - 1) **zasilenie funduszy utworzonych w Banku Gospodarstwa Krajowego, powierzonych lub przekazanych temu bankowi na podstawie odrębnych ustaw, jeżeli środki przeznaczone na spłatę zobowiązań pochodzą ze źródeł innych niż budżet państwa, z wyłączeniem środków budżetu państwa, które zostały wydatkowane na dopłaty do kredytu objętego preferencyjnym oprocentowaniem;**
+  - 2) **spłatę objętego już poręczeniem lub gwarancją Skarbu Państwa zobowiązania wraz z odsetkami i innymi kosztami bezpośrednio związanymi z tym zobowiązaniem.**
+- 3. **W przypadku, o którym mowa w ust. 2 pkt 1, przepisu art. 2a ust. 2 nie stosuje się.>**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie art. 8*
+
+**Art. 8.** ~~[Warunkiem udzielenia poręczenia lub gwarancji jest ustanowienie przez kredytobiorcę zabezpieczenia na rzecz Skarbu Państwa, na wypadek roszczeń wynikających z tytułu wykonania obowiązków poręczyciela lub gwaranta.]~~
+
+**Art. 8.** **<Kredytobiorca jest obowiązany do ustanowienia zabezpieczenia na rzecz Skarbu Państwa na wypadek roszczeń wynikających z tytułu wykonania obowiązków poręczyciela lub gwaranta.>**
 
 **Art. 9.**
 
 - 1. Wykonanie zobowiązań z tytułu poręczenia następuje na wniosek kredytodawcy w przypadku utraty przez kredytobiorcę zdolności kredytowej, po przedstawieniu przez kredytodawcę dokumentów i informacji potwierdzających brak tej zdolności.
-- 2. Przepisu ust. 1 nie stosuje się do poręczeń, o których mowa w art. 2b ust. 2 oraz w art. 7 ust. 2 pkt 2.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): zmiana w ust. 2 w art. 9*
+
+- 2. Przepisu ust. 1 nie stosuje się do poręczeń, o których mowa w art. 2b ust. 2 oraz w art. 7 ust. 2 ~~[pkt 2]~~ **<pkt 1>**.
 
 **Art. 10.** (uchylony)
 
@@ -149,20 +241,30 @@ złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organ
 
 **Art. 12.**
 
-- 1. Rada Ministrów, na wniosek ministra właściwego do spraw finansów publicznych, minister właściwy do spraw finansów publicznych lub Bank Gospodarstwa Krajowego mogą, w imieniu Skarbu Państwa, udzielać poręczenia lub gwarancji spełnienia przez emitenta świadczeń pieniężnych wynikających z wyemitowanych przez niego obligacji.
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie ust. 1 w art. 12*
+
+- 1. ~~[Rada Ministrów, na wniosek ministra właściwego do spraw finansów publicznych, minister właściwy do spraw finansów publicznych lub Bank Gospodarstwa Krajowego mogą, w imieniu Skarbu Państwa, udzielać poręczenia lub gwarancji spełnienia przez emitenta świadczeń pieniężnych wynikających z wyemitowanych przez niego obligacji.]~~
+- 1. **<Rada Ministrów, na wniosek ministra właściwego do spraw finansów publicznych, albo minister właściwy do spraw finansów publicznych mogą, w imieniu i na rachunek Skarbu Państwa, udzielać poręczenia lub gwarancji spełnienia przez emitenta świadczeń pieniężnych wynikających z wyemitowanych przez niego obligacji.>**
 - 1a. (uchylony)
 - 2. Poręczenie lub gwarancja mogą obejmować zapłatę należności głównej lub należności ubocznych albo obu tych należności.
-- 2a. W przypadku udzielenia poręczenia lub gwarancji, o których mowa w ust. 1, może być również udzielone poręczenie lub gwarancja wykonania zobowiązań wynikających z transakcji zabezpieczającej przed ryzykiem zmiany stopy procentowej lub ryzykiem walutowym, związanej z emisją obligacji objętą poręczeniem lub gwarancją Skarbu Państwa, jeżeli transakcja taka odpowiada standardom określonym przez Międzynarodowe Stowarzyszenie Swapów i Instrumentów Pochodnych lub Związek Banków Polskich.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): przepis uchylający ust. 2a w art. 12*
+
+- 2a. ~~[W przypadku udzielenia poręczenia lub gwarancji, o których mowa w ust. 1, może być również udzielone poręczenie lub gwarancja wykonania zobowiązań wynikających z transakcji zabezpieczającej przed ryzykiem zmiany stopy procentowej lub ryzykiem walutowym, związanej z emisją obligacji objętą poręczeniem lub gwarancją Skarbu Państwa, jeżeli transakcja taka odpowiada standardom określonym przez Międzynarodowe Stowarzyszenie Swapów i Instrumentów Pochodnych lub Związek Banków Polskich.]~~
 - 3. Poręczenie lub gwarancja są udzielane na wniosek emitenta obligacji.
 - 4. Poręczenie lub gwarancja stanowią zabezpieczenie całkowite lub zabezpieczenie częściowe w rozumieniu ustawy o obligacjach.
 
 **Art. 13.** (uchylony)
 
-**Art. 14.** Poręczenie lub gwarancja mogą być udzielone pod warunkiem przeznaczenia środków pochodzących z emisji obligacji na cele określone w art. 7.
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): przepis uchylający art. 14*
+
+**Art. 14.** ~~[Poręczenie lub gwarancja mogą być udzielone pod warunkiem przeznaczenia środków pochodzących z emisji obligacji na cele określone w art. 7.]~~
 
 **Art. 15.** (uchylony)
 
-**Art. 16.** Do poręczenia i gwarancji stosuje się odpowiednio art. 3 ust. 4–7, art. 5 oraz art. 8.
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): zmiana w art. 16*
+
+**Art. 16.** Do poręczenia i gwarancji stosuje się odpowiednio ~~[art. 3 ust. 4–7, art. 5 oraz art. 8]~~ **<art. 3 ust. 2–8, art. 5, art. 7 oraz art. 8>**.
 
 **Art. 17.**
 
@@ -173,57 +275,68 @@ złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organ
 
 ## Rozdział 4 (uchylony)
 
-## Rozdział 5 **Poręczenia wypłaty odszkodowania za zniszczone, uszkodzone lub skradzione eksponaty wystawowe**
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): zmiana w tytule rozdziału 5*
+
+## Rozdział 5 **[Poręczenia] <Gwarancje> wypłaty odszkodowania za zniszczone, uszkodzone lub skradzione eksponaty wystawowe**
 
 **Art. 23.**
 
-- 1. Rada Ministrów może udzielać, na wniosek ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego, w imieniu Skarbu Państwa, nierezydentom poręczeń wypłaty odszkodowania z tytułu zniszczenia, uszkodzenia lub kradzieży nieubezpieczonych eksponatów, których właścicielami lub uprawnionymi posiadaczami są te osoby, jeżeli eksponaty te składają się na wystawę artystyczną, organizowaną w Rzeczypospolitej Polskiej, a ich łączna wartość przekracza równowartość 500 000 euro.
-- 2. Poręczenie jest udzielane na wniosek organizatora wystawy.
+- 1. ~~Rada Ministrów może udzielać, na wniosek ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego, w imieniu Skarbu Państwa, nierezydentom [poręczeń] <gwarancji> wypłaty odszkodowania z tytułu zniszczenia, uszkodzenia lub kradzieży nieubezpieczonych eksponatów, których właścicielami lub uprawnionymi posiadaczami są te osoby, jeżeli eksponaty te składają się na wystawę artystyczną, organizowaną w Rzeczypospolitej Polskiej, a ich łączna wartość przekracza równowartość 500 000 euro.~~
+- 2. ~~[Poręczenie jest udzielane na wniosek organizatora wystawy.]~~
+- 2. **<Gwarancja jest udzielana na wniosek organizatora wystawy.>**
 - 3. (uchylony)
 
 **Art. 24.** (uchylony)
 
-## Rozdział 6 **Zasady tworzenia zasobu majątkowego i środki przeznaczone na zaspokojenie roszczeń z tytułu poręczeń i gwarancji udzielanych przez Skarb Państwa**
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): przepis uchylający rozdział 6*
+
+## Rozdział 6 **[Zasady tworzenia zasobu majątkowego i środki przeznaczone na zaspokojenie roszczeń z tytułu poręczeń i gwarancji udzielanych przez Skarb Państwa**
 
 **Art. 25.**
 
-- 1. Tworzy się zasób majątkowy Skarbu Państwa, zwany dalej „zasobem”, przeznaczony na zaspokojenie roszczeń z tytułu poręczeń i gwarancji udzielanych przez Skarb Państwa.
-- 2. (uchylony)
-- 3. Na zasób składają się akcje i udziały uzyskane w wyniku dochodzenia przez ministra właściwego do spraw finansów publicznych, w imieniu Skarbu Państwa, wierzytelności z tytułu udzielonych poręczeń i gwarancji oraz akcje i udziały w spółkach stanowiące własność Skarbu Państwa wyodrębnione przez Radę Ministrów do dnia 17 lipca 2009 r.
-- 4. (uchylony)
-- 5. Prezes Rady Ministrów może wycofywać z zasobu akcje lub udziały, o których mowa w ust. 3, zastępując je jednocześnie innymi akcjami lub udziałami. Wartość akcji lub udziałów ustala się na podstawie ich wartości księgowej, a w przypadku akcji będących w obrocie zorganizowanym w rozumieniu ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2023 r. poz. 646, 825, 1723 i 1941) – na podstawie ich wartości rynkowej.
+- 1. ~~Tworzy się zasób majątkowy Skarbu Państwa, zwany dalej „zasobem”, przeznaczony na zaspokojenie roszczeń z tytułu poręczeń i gwarancji udzielanych przez Skarb Państwa.~~
+- 2. ~~(uchylony)~~
+- 3. ~~Na zasób składają się akcje i udziały uzyskane w wyniku dochodzenia przez ministra właściwego do spraw finansów publicznych, w imieniu Skarbu Państwa, wierzytelności z tytułu udzielonych poręczeń i gwarancji oraz akcje i udziały w spółkach stanowiące własność Skarbu Państwa wyodrębnione przez Radę Ministrów do dnia 17 lipca 2009 r.~~
+- 4. ~~(uchylony)~~
+- 5. ~~Prezes Rady Ministrów może wycofywać z zasobu akcje lub udziały, o których mowa w ust. 3, zastępując je jednocześnie innymi akcjami lub udziałami. Wartość akcji lub udziałów ustala się na podstawie ich wartości księgowej, a w przypadku akcji będących w obrocie zorganizowanym w rozumieniu ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2023 r. poz. 646, 825, 1723 i 1941) – na podstawie ich wartości rynkowej.~~
 
-**Art. 25a.** (uchylony)
+**Art. 25a.** ~~(uchylony)~~
 
-**Art. 26.** (uchylony)
+**Art. 26.** ~~(uchylony)~~
 
-**Art. 27.** Środki uzyskane ze zbycia akcji (udziałów) składających się na zasób mogą być przeznaczone jedynie na zaspokojenie roszczeń z tytułu poręczeń i gwarancji udzielonych przez Skarb Państwa.
+**Art. 27.** ~~Środki uzyskane ze zbycia akcji (udziałów) składających się na zasób mogą być przeznaczone jedynie na zaspokojenie roszczeń z tytułu poręczeń i gwarancji udzielonych przez Skarb Państwa.~~
 
-**Art. 28.** (uchylony)
+**Art. 28.** ~~(uchylony)]~~
 
 ## Rozdział 7 **Ustalanie limitu i wykonywanie zobowiązań z tytułu poręczeń i gwarancji udzielanych przez Skarb Państwa**
 
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie art. 29*
+
 **Art. 29.**
 
-- 1. Minister właściwy do spraw finansów publicznych wykonuje, ze środków budżetu państwa, zobowiązania z tytułu udzielonych przez Skarb Państwa poręczeń lub gwarancji, z zastrzeżeniem ust. 2.
-- 2. W uzasadnionych przypadkach minister właściwy do spraw finansów publicznych wykonuje zobowiązania z tytułu poręczeń lub gwarancji udzielonych przez Skarb Państwa także ze środków zgromadzonych na rachunku rezerw poręczeniowych i gwarancyjnych Skarbu Państwa w Banku Gospodarstwa Krajowego.
-- 3. Gospodarka finansowa środkami gromadzonymi na rachunku, o którym mowa w ust. 2, prowadzona jest przez ministra właściwego do spraw finansów publicznych, w imieniu Skarbu Państwa, na zasadach określonych w przepisach ustawy.
+- 1. ~~[Minister właściwy do spraw finansów publicznych wykonuje, ze środków budżetu państwa, zobowiązania z tytułu udzielonych przez Skarb Państwa poręczeń lub gwarancji, z zastrzeżeniem ust. 2.~~
+- 2. ~~W uzasadnionych przypadkach minister właściwy do spraw finansów publicznych wykonuje zobowiązania z tytułu poręczeń lub gwarancji udzielonych przez Skarb Państwa także ze środków zgromadzonych na rachunku rezerw poręczeniowych i gwarancyjnych Skarbu Państwa w Banku Gospodarstwa Krajowego.~~
+- 3. ~~Gospodarka finansowa środkami gromadzonymi na rachunku, o którym mowa w ust. 2, prowadzona jest przez ministra właściwego do spraw finansów publicznych, w imieniu Skarbu Państwa, na zasadach określonych w przepisach ustawy.]~~
+
+**Art. 29.** **<Minister właściwy do spraw finansów publicznych wykonuje ze środków budżetu państwa zobowiązania z tytułu udzielonych przez Skarb Państwa poręczeń lub gwarancji.>**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): przepis uchylający art. 30*
 
 **Art. 30.**
 
-- 1. Minister właściwy do spraw finansów publicznych otworzy w Banku Gospodarstwa Krajowego rachunek rezerw poręczeniowych i gwarancyjnych Skarbu Państwa.
-- 1a. (uchylony)
-- 2. Na rachunku, o którym mowa w ust. 1, gromadzone są:
-  - 1) przychody ze sprzedaży akcji i udziałów, o których mowa w art. 25;
-  - 2) odsetki z tytułu oprocentowania środków zgromadzonych na tym rachunku;
-  - 3) opłaty prowizyjne, o których mowa w art. 2c ust. 1.
-  - 4) (uchylony)
-- 3. Środki gromadzone na rachunku, o którym mowa w ust. 1, przeznaczane są na:
-  - 1) wykonywanie zobowiązań z tytułu poręczeń lub gwarancji udzielonych przez Skarb Państwa;
-  - 2) pokrycie kosztów dochodzenia wierzytelności Skarbu Państwa powstałych z tytułu wykonania umowy poręczenia lub gwarancji.
-  - 3) (uchylony)
-- 4. Środki gromadzone na rachunku, o którym mowa w ust. 1, mogą być wykorzystywane na sfinansowanie potrzeb pożyczkowych budżetu państwa oraz w związku z zarządzaniem długiem Skarbu Państwa.
-- 5. W przypadkach, o których mowa w ust. 4, środki podlegają zwrotowi na rachunek, o którym mowa w ust. 1, w wysokości i terminie umożliwiających ich przeznaczenie na cele określone w ust. 3.
+- 1. ~~[Minister właściwy do spraw finansów publicznych otworzy w Banku Gospodarstwa Krajowego rachunek rezerw poręczeniowych i gwarancyjnych Skarbu Państwa.~~
+- 1a. ~~(uchylony)~~
+- 2. ~~Na rachunku, o którym mowa w ust. 1, gromadzone są:~~
+  - 1) ~~przychody ze sprzedaży akcji i udziałów, o których mowa w art. 25;~~
+  - 2) ~~odsetki z tytułu oprocentowania środków zgromadzonych na tym rachunku;~~
+  - 3) ~~opłaty prowizyjne, o których mowa w art. 2c ust. 1.~~
+  - 4) ~~(uchylony)~~
+- 3. ~~Środki gromadzone na rachunku, o którym mowa w ust. 1, przeznaczane są na:~~
+  - 1) ~~wykonywanie zobowiązań z tytułu poręczeń lub gwarancji udzielonych przez Skarb Państwa;~~
+  - 2) ~~pokrycie kosztów dochodzenia wierzytelności Skarbu Państwa powstałych z tytułu wykonania umowy poręczenia lub gwarancji.~~
+  - 3) ~~(uchylony)~~
+- 4. ~~Środki gromadzone na rachunku, o którym mowa w ust. 1, mogą być wykorzystywane na sfinansowanie potrzeb pożyczkowych budżetu państwa oraz w związku z zarządzaniem długiem Skarbu Państwa.~~
+- 5. ~~W przypadkach, o których mowa w ust. 4, środki podlegają zwrotowi na rachunek, o którym mowa w ust. 1, w wysokości i terminie umożliwiających ich przeznaczenie na cele określone w ust. 3.]~~
 
 **Art. 31.**
 
@@ -248,67 +361,136 @@ złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organ
   - 4) przebiegu dochodzenia wierzytelności powstałych w związku z wykonaniem udzielonych poręczeń i gwarancji.
 - 2. Informacje, o których mowa w ust. 1, są przekazywane w terminie 30 dni po upływie półrocza.
 
-## Rozdział 8a **Poręczenia i gwarancje udzielane przez Bank Gospodarstwa Krajowego w ramach rządowych programów poręczeniowo-gwarancyjnych oraz funkcjonowanie Krajowego Funduszu Gwarancyjnego**
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie tytułu rozdziału 8a*
+
+## Rozdział 8a **[Poręczenia i gwarancje udzielane przez Bank Gospodarstwa Krajowego w ramach rządowych programów poręczeniowo-gwarancyjnych oraz funkcjonowanie Krajowego Funduszu Gwarancyjnego] < Poręczenia lub gwarancje Banku Gospodarstwa Krajowego oraz funkcjonowanie Krajowego Funduszu Gwarancyjnego>**
 
 **Art. 34a.**
 
-- 1. Bank Gospodarstwa Krajowego może udzielać, we własnym imieniu i na własny rachunek, poręczeń lub gwarancji w ramach rządowych programów poręczeniowo-gwarancyjnych, zwanych dalej „programami rządowymi”, obejmujących w szczególności projekty:
-  – w tym realizowane z wykorzystaniem środków publicznych.
-  - 1) realizowane z wykorzystaniem środków pochodzących z funduszy Unii Europejskiej oraz międzynarodowych instytucji finansowych w rozumieniu art. 4 ust. 1 pkt 3 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2023 r. poz. 2488),
-  - 2) infrastrukturalne,
-  - 3) związane z rozwojem sektora mikroprzedsiębiorców, małych i średnich przedsiębiorców,
-  - 4) z zakresu ochrony środowiska,
-  - 5) w obszarze szkolnictwa wyższego i nauki,
-  - 6) z zakresu ochrony zdrowia
-- 2. Poręczenie lub gwarancja, o których mowa w ust. 1, mogą stanowić pomoc publiczną, pomoc de minimis lub pomoc de minimis w rolnictwie lub rybołówstwie.
-- 3. W ramach programów rządowych Bank Gospodarstwa Krajowego może obejmować, nabywać lub zbywać akcje (udziały) podmiotów udzielających poręczeń lub gwarancji za zobowiązania mikroprzedsiębiorców, małych i średnich przedsiębiorców, a także organizacji pożytku publicznego w rozumieniu przepisów ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2023 r. poz. 571) oraz obejmować lub zbywać akcje (udziały) we współtworzonych przez Bank Gospodarstwa Krajowego podmiotach mających udzielać poręczeń lub gwarancji za zobowiązania mikroprzedsiębiorców, małych i średnich przedsiębiorców, a także organizacji pożytku publicznego.
-- 4. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowe warunki oraz tryb udzielania w ramach programów rządowych w formie poręczeń lub gwarancji Banku Gospodarstwa Krajowego:
-  – uwzględniając konieczność realizacji celów określonych w programach rządowych oraz efektywnego i skutecznego wykorzystania poszczególnych rodzajów pomocy, a także zapewnienia przejrzystości udzielania tej pomocy i jej zgodności z rynkiem wewnętrznym.
-  - 1) pomocy publicznej,
-  - 2) pomocy de minimis,
-  - 3) pomocy de minimis w rolnictwie lub rybołówstwie
+- 1. ~~[Bank Gospodarstwa Krajowego może udzielać, we własnym imieniu i na własny rachunek, poręczeń lub gwarancji w ramach rządowych programów poręczeniowo-gwarancyjnych, zwanych dalej „programami rządowymi”, obejmujących w szczególności projekty:~~
+  ~~– w tym realizowane z wykorzystaniem środków publicznych.~~
+  - 1) ~~realizowane z wykorzystaniem środków pochodzących z funduszy Unii Europejskiej oraz międzynarodowych instytucji finansowych w rozumieniu art. 4 ust. 1 pkt 3 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2023 r. poz. 2488),~~
+  - 2) ~~infrastrukturalne,~~
+  - 3) ~~związane z rozwojem sektora mikroprzedsiębiorców, małych i średnich przedsiębiorców,~~
+  - 4) ~~z zakresu ochrony środowiska,~~
+  - 5) ~~w obszarze szkolnictwa wyższego i nauki,~~
+  - 6) ~~z zakresu ochrony zdrowia~~
+- 2. ~~Poręczenie lub gwarancja, o których mowa w ust. 1, mogą stanowić pomoc publiczną, pomoc de minimis lub pomoc de minimis w rolnictwie lub rybołówstwie.~~
+- 3. ~~W ramach programów rządowych Bank Gospodarstwa Krajowego może obejmować, nabywać lub zbywać akcje (udziały) podmiotów udzielających poręczeń lub gwarancji za zobowiązania mikroprzedsiębiorców, małych i średnich przedsiębiorców, a także organizacji pożytku publicznego w rozumieniu przepisów ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2023 r. poz. 571) oraz obejmować lub zbywać akcje (udziały) we współtworzonych przez Bank Gospodarstwa Krajowego podmiotach mających udzielać poręczeń lub gwarancji za zobowiązania mikroprzedsiębiorców, małych i średnich przedsiębiorców, a także organizacji pożytku publicznego.~~
+- 4. ~~Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowe warunki oraz tryb udzielania w ramach programów rządowych w formie poręczeń lub gwarancji Banku Gospodarstwa Krajowego:~~
+  ~~– uwzględniając konieczność realizacji celów określonych w programach rządowych oraz efektywnego i skutecznego wykorzystania poszczególnych rodzajów pomocy, a także zapewnienia przejrzystości udzielania tej pomocy i jej zgodności z rynkiem wewnętrznym.]~~
+  - 1) ~~pomocy publicznej,~~
+  - 2) ~~pomocy de minimis,~~
+  - 3) ~~pomocy de minimis w rolnictwie lub rybołówstwie~~
 
-**Art. 34b.** Do poręczenia i gwarancji stosuje się odpowiednio art. 2b ust. 1.
+**Art. 34a.**
+
+- 1. **<Bank Gospodarstwa Krajowego może udzielać, we własnym imieniu i na własny rachunek, poręczeń lub gwarancji Banku Gospodarstwa Krajowego w ramach rządowych programów poręczeniowo-gwarancyjnych obejmujących w szczególności projekty:**
+  **– w tym realizowane z wykorzystaniem środków publicznych.**
+  - 1) **realizowane z wykorzystaniem środków pochodzących z funduszy Unii Europejskiej oraz międzynarodowych instytucji finansowych,**
+  - 2) **infrastrukturalne,**
+  - 3) **związane z rozwojem sektora mikroprzedsiębiorców, małych i średnich przedsiębiorców,**
+  - 4) **z zakresu ochrony środowiska,**
+  - 5) **w obszarze szkolnictwa wyższego i nauki,**
+  - 6) **z zakresu ochrony zdrowia**
+- 2. **Poręczenia lub gwarancje Banku Gospodarstwa Krajowego mogą stanowić pomoc publiczną, pomoc de minimis lub pomoc de minimis w rolnictwie lub rybołówstwie.**
+- 3. **W ramach rządowych programów poręczeniowo-gwarancyjnych Bank Gospodarstwa Krajowego może obejmować, nabywać lub zbywać akcje (udziały) podmiotów udzielających poręczeń lub gwarancji za zobowiązania mikroprzedsiębiorców, małych i średnich przedsiębiorców, a także organizacji pożytku publicznego w rozumieniu przepisów ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338 oraz z 2026 r. poz. 1040) oraz obejmować lub zbywać akcje (udziały) we współtworzonych przez Bank Gospodarstwa Krajowego podmiotach mających udzielać poręczeń lub gwarancji za zobowiązania mikroprzedsiębiorców, małych i średnich przedsiębiorców, a także organizacji pożytku publicznego w rozumieniu przepisów ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie.**
+- 4. **Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowe warunki i tryb udzielania poręczeń lub gwarancji Banku Gospodarstwa Krajowego stanowiących:**
+  **– uwzględniając konieczność realizacji celów określonych w rządowych programach poręczeniowo-gwarancyjnych oraz efektywnego i skutecznego wykorzystania poszczególnych rodzajów pomocy, a także zapewnienia przejrzystości udzielania tej pomocy i jej zgodności z rynkiem wewnętrznym.>**
+  - 1) **pomoc publiczną,**
+  - 2) **pomoc de minimis,**
+  - 3) **pomoc de minimis w rolnictwie lub rybołówstwie**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): zmiana w art. 34b*
+
+**Art. 34b.** Do ~~[poręczenia i gwarancji]~~ **<poręczeń lub gwarancji Banku Gospodarstwa Krajowego>** stosuje się odpowiednio art. 2b ust. 1.
 
 **Art. 34c.** Minister właściwy do spraw finansów publicznych zawiera z Bankiem Gospodarstwa Krajowego umowę, która określa w szczególności:
 
-- 1) szczegółowe warunki i tryb udzielania poręczeń i gwarancji;
-- 2) wysokość, warunki i tryb pobierania opłat prowizyjnych z tytułu udzielonych poręczeń i gwarancji;
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie tytułu rozdziału 8a*
+
+- 1) szczegółowe warunki i tryb udzielania ~~[poręczeń i gwarancji]~~ **<poręczeń lub gwarancji Banku Gospodarstwa Krajowego>**;
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie tytułu rozdziału 8a*
+
+- 2) wysokość, warunki i tryb pobierania opłat prowizyjnych z tytułu udzielonych ~~[poręczeń i gwarancji]~~ **<poręczeń lub gwarancji Banku Gospodarstwa Krajowego>**;
 - 3) warunki i terminy przekazywania środków, o których mowa w art. 34g ust. 3 pkt 5 i art. 34ga ust. 2;
 - 4) zasady udzielania finansowania, o którym mowa w art. 34ga ust. 2a, oraz zwrotu Bankowi Gospodarstwa Krajowego środków własnych, o których mowa w art. 34ga ust. 2a, wraz z wynagrodzeniem z tytułu tego finansowania.
 
 **Art. 34ca.**
 
-- 1. Bank Gospodarstwa Krajowego:
-  - 1) doszczegóławia na poziomie operacyjnym warunki udzielenia poręczeń i gwarancji w ramach programów rządowych, zawarte w umowie, o której mowa w art. 34c;
-  - 2) określa wzory wniosku o udzielenie poręczenia oraz wniosku o udzielenie gwarancji w ramach programów rządowych;
-  - 3) określa wzory umów poręczenia oraz gwarancji, udzielanych w ramach programów rządowych.
-- 2. Do czynności związanych z udzielaniem poręczeń i gwarancji w ramach programów rządowych nie stosuje się przepisów ustawy z dnia 30 maja 2014 r. o prawach konsumenta (Dz. U. z 2023 r. poz. 2759) oraz przepisów art. 385¹–385⁵, art. 556¹–556⁵ i art. 576⁵ ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2023 r. poz. 1610, 1615, 1890 i 1933).
+- 1. ~~[Bank Gospodarstwa Krajowego:~~
+  - 1) ~~doszczegóławia na poziomie operacyjnym warunki udzielenia poręczeń i gwarancji w ramach programów rządowych, zawarte w umowie, o której mowa w art. 34c;~~
+  - 2) ~~określa wzory wniosku o udzielenie poręczenia oraz wniosku o udzielenie gwarancji w ramach programów rządowych;~~
+  - 3) ~~określa wzory umów poręczenia oraz gwarancji, udzielanych w ramach programów rządowych.~~
+- 2. ~~Do czynności związanych z udzielaniem poręczeń i gwarancji w ramach programów rządowych nie stosuje się przepisów ustawy z dnia 30 maja 2014 r. o prawach konsumenta (Dz. U. z 2023 r. poz. 2759) oraz przepisów art. 385¹–385⁵, art. 556¹–556⁵ i art. 576⁵ ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2023 r. poz. 1610, 1615, 1890 i 1933).~~
 - 3. Bank Gospodarstwa Krajowego może powierzyć dochodzenie roszczeń związanych z poręczeniami i gwarancjami udzielonymi w ramach programów rządowych bankowi lub innej instytucji finansowej. Wykonywanie przez bank lub inną instytucję finansową czynności, o których mowa w zdaniu poprzednim, nie wymaga zmiany statutu ani innego aktu stanowiącego podstawę działalności tych podmiotów.
 - 4. Podmioty, o których mowa w ust. 3, mogą wykonywać czynności związane z dochodzeniem roszczeń samodzielnie lub, za zgodą Banku Gospodarstwa Krajowego, powierzyć ich wykonywanie innemu podmiotowi.
-- 5. Roszczenia Banku Gospodarstwa Krajowego związane z poręczeniem lub gwarancją udzielonymi w ramach programów rządowych, w tym roszczenie o zwrot kwot z tytułu wypłaty poręczenia lub gwarancji przysługujące Bankowi Gospodarstwa Krajowego wobec podmiotu, za zobowiązanie którego udzielono poręczenia lub gwarancji, przedawniają się z upływem sześciu lat od dnia wypłaty poręczenia lub gwarancji.
+- 5. Roszczenia Banku Gospodarstwa Krajowego związane z poręczeniem lub gwarancją udzielonymi w ramach programów rządowych, w tym roszczenie o zwrot kwot z tytułu wypłaty poręczenia lub gwarancji przysługujące Bankowi Gospodarstwa Krajowego wobec podmiotu, za zobowiązanie którego udzielono poręczenia lub gwarancji, przedawniają się z upływem sześciu lat od dnia wypłaty poręczenia lub gwarancji.]
+
+**Art. 34ca.**
+
+- 1. **<Bank Gospodarstwa Krajowego w zakresie poręczeń lub gwarancji Banku Gospodarstwa Krajowego:**
+  - 1) **uszczegóławia na poziomie operacyjnym warunki i tryb udzielania poręczeń lub gwarancji Banku Gospodarstwa Krajowego określone w umowie, o której mowa w art. 34c;**
+  - 2) **określa wzór wniosku o udzielenie poręczenia oraz wzór wniosku o udzielenie gwarancji;**
+  - 3) **określa wzór umowy poręczenia oraz wzór umowy gwarancji.**
+- 2. **Do czynności związanych z udzielaniem poręczeń lub gwarancji Banku Gospodarstwa Krajowego nie stosuje się przepisów ustawy z dnia 30 maja 2014 r. o prawach konsumenta (Dz. U. z 2026 r. poz. 1244 i 1353) oraz przepisów art. 385¹–385⁵ i art. 556¹–556⁵ ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795).**
+- 3. **Bank Gospodarstwa Krajowego może powierzyć dochodzenie roszczeń związanych z poręczeniami lub gwarancjami Banku Gospodarstwa Krajowego bankowi lub instytucji finansowej, przy czym wykonywanie przez bank lub instytucję finansową tych czynności nie wymaga zmiany statutu ani innego aktu stanowiącego podstawę działalności tych podmiotów.**
+- 4. **Podmioty, o których mowa w ust. 3, w przypadku czynności w zakresie dochodzenia roszczeń związanych z poręczeniami lub gwarancjami Banku Gospodarstwa Krajowego mogą:**
+  - 1) **wykonywać je samodzielnie, w tym udzielając pełnomocnictwa procesowego do ich dochodzenia w imieniu Banku Gospodarstwa Krajowego swoim pracownikom, radcom prawnym lub adwokatom, lub**
+  - 2) **powierzyć ich wykonywanie innemu podmiotowi, za zgodą Banku Gospodarstwa Krajowego.**
+- 5. **Roszczenia Banku Gospodarstwa Krajowego związane z poręczeniami lub gwarancjami Banku Gospodarstwa Krajowego, w tym roszczenie o zwrot kwot z tytułu wypłaty poręczenia lub gwarancji przysługujące Bankowi Gospodarstwa Krajowego wobec podmiotu, za którego zobowiązanie udzielono poręczenia lub gwarancji, przedawniają się z upływem 6 lat od dnia wypłaty poręczenia lub gwarancji.**
+- 6. **W przypadku stwierdzenia przez Bank Gospodarstwa Krajowego, że pomoc, o której mowa w art. 34a ust. 2, została udzielona z naruszeniem art. 108 ust. 3 Traktatu o funkcjonowaniu Unii Europejskiej, Bank Gospodarstwa Krajowego dochodzi od podmiotu, któremu taka pomoc została udzielona, zwrotu kwoty stanowiącej równowartość tej pomocy w zakresie, w jakim pomoc ta stanowi pomoc udzieloną z naruszeniem tego przepisu, wraz z odsetkami w wysokości określonej jak dla zaległości podatkowych, liczonymi od dnia jej udzielenia.**
+- 7. **Roszczenie Banku Gospodarstwa Krajowego z tytułu pomocy, o której mowa w art. 34a ust. 2, udzielonej z naruszeniem art. 108 ust. 3 Traktatu o funkcjonowaniu Unii Europejskiej przedawnia się z upływem 10 lat od dnia udzielenia tej pomocy.>**
 
 **Art. 34d.**
 
-- 1. Bank Gospodarstwa Krajowego przekazuje ministrowi właściwemu do spraw finansów publicznych półroczne informacje o udzielonych poręczeniach i gwarancjach.
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): zmiana w ust. 1 w art. 34d*
+
+- 1. Bank Gospodarstwa Krajowego przekazuje ministrowi właściwemu do spraw finansów publicznych półroczne informacje o udzielonych ~~[poręczeniach i gwarancjach]~~ **<poręczeniach lub gwarancjach Banku Gospodarstwa Krajowego>**.
 - 2. Informacje, o których mowa w ust. 1, są przekazywane w terminie 90 dni po upływie półrocza.
 
-**Art. 34e.** W celu realizacji programów rządowych minister właściwy do spraw finansów publicznych przekazuje środki na zwiększenie funduszu statutowego Banku Gospodarstwa Krajowego, mając na względzie konieczność pokrycia ryzyka działalności bankowej ponoszonego przez Bank Gospodarstwa Krajowego w związku z realizacją tych programów.
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): zmiana w art. 34e*
+
+**Art. 34e.** W celu realizacji ~~[programów rządowych]~~ **<rządowych programów poręczeniowo-gwarancyjnych>** minister właściwy do spraw finansów publicznych przekazuje środki na zwiększenie funduszu statutowego Banku Gospodarstwa Krajowego, mając na względzie konieczność pokrycia ryzyka działalności bankowej ponoszonego przez Bank Gospodarstwa Krajowego w związku z realizacją tych programów.
 
 **Art. 34f.**
 
-- 1. W związku z realizacją programów rządowych Bank Gospodarstwa Krajowego, w porozumieniu z ministrem właściwym do spraw finansów publicznych, przygotowuje roczny plan finansowy, odrębnie dla każdego programu rządowego.
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie ust. 1 oraz dodany ust. 1a w art. 34f*
+
+- 1. ~~[W związku z realizacją programów rządowych Bank Gospodarstwa Krajowego, w porozumieniu z ministrem właściwym do spraw finansów publicznych, przygotowuje roczny plan finansowy, odrębnie dla każdego programu rządowego.]~~
+- 1. **<Bank Gospodarstwa Krajowego w porozumieniu z ministrem właściwym do spraw finansów publicznych opracowuje roczny plan finansowy, odrębnie dla każdego rządowego programu poręczeniowo-gwarancyjnego, w terminie do dnia 30 września roku poprzedzającego rok, którego dotyczy ten plan.>**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie ust. 1 oraz dodany ust. 1a w art. 34f*
+
+- 1a. **<Minister właściwy do spraw finansów publicznych zatwierdza plan finansowy, o którym mowa w ust. 1, w terminie do dnia 15 listopada roku poprzedzającego rok, którego dotyczy ten plan.>**
 - 2. Plan finansowy określa w szczególności:
-  - 1) łączną kwotę, do wysokości której Bank Gospodarstwa Krajowego może udzielać poręczeń i gwarancji;
-  - 2) przewidywaną kwotę kosztów i wydatków wynikających z udzielanych poręczeń i gwarancji;
-  - 3) planowaną kwotę zaangażowania Banku Gospodarstwa Krajowego w akcje (udziały) podmiotów, o których mowa w art. 34a ust. 3, o ile dany program przewiduje takie zaangażowanie;
-  - 4) przewidywaną kwotę wypłat z tytułu udzielonych poręczeń i gwarancji.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): zmiany w pkt 1, 2, 3 i 4 w ust. 2 w art. 34f*
+
+  - 1) łączną kwotę, do wysokości której Bank Gospodarstwa Krajowego może udzielać ~~[poręczeń i gwarancji]~~ **<poręczeń lub gwarancji Banku Gospodarstwa Krajowego>**;
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): zmiany w pkt 1, 2, 3 i 4 w ust. 2 w art. 34f*
+
+  - 2) przewidywaną kwotę kosztów i wydatków wynikających z udzielanych ~~[poręczeń i gwarancji]~~ **<poręczeń lub gwarancji Banku Gospodarstwa Krajowego>**;
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): zmiany w pkt 1, 2, 3 i 4 w ust. 2 w art. 34f*
+
+  - 3) planowaną kwotę zaangażowania Banku Gospodarstwa Krajowego w akcje (udziały) podmiotów, o których mowa w art. 34a ust. 3, o ile dany [program] **<rządowy program poręczeniowo-gwarancyjny>** przewiduje takie zaangażowanie;
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): zmiany w pkt 1, 2, 3 i 4 w ust. 2 w art. 34f*
+
+  - 4) przewidywaną kwotę wypłat z tytułu udzielonych ~~[poręczeń i gwarancji]~~ **<poręczeń lub gwarancji Banku Gospodarstwa Krajowego>**.
 
 **Art. 34g.**
 
 - 1. W Banku Gospodarstwa Krajowego działa Krajowy Fundusz Gwarancyjny, zwany dalej „Funduszem”.
 - 2. Środki Funduszu przeznacza się na:
-  - 1) pokrycie kosztów i wydatków związanych z udzielaniem poręczeń i gwarancji, w tym wypłat z tytułu udzielonych poręczeń i gwarancji stanowiących pomoc publiczną, pomoc de minimis lub pomoc de minimis w rolnictwie lub rybołówstwie, na rzecz mikroprzedsiębiorców, małych i średnich przedsiębiorców;
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie pkt 1 w ust. w art. 34g*
+
+  - 1) ~~[pokrycie kosztów i wydatków związanych z udzielaniem poręczeń i gwarancji, w tym wypłat z tytułu udzielonych poręczeń i gwarancji stanowiących pomoc publiczną, pomoc de minimis lub pomoc de minimis w rolnictwie lub rybołówstwie, na rzecz mikroprzedsiębiorców, małych i średnich przedsiębiorców;]~~
+  - 1) **<pokrycie kosztów i wydatków związanych z udzielaniem poręczeń lub gwarancji Banku Gospodarstwa Krajowego, w tym wypłat z tytułu udzielonych poręczeń lub gwarancji Banku Gospodarstwa Krajowego stanowiących pomoc publiczną, pomoc de minimis lub pomoc de minimis w rolnictwie lub rybołówstwie, na rzecz mikroprzedsiębiorców, małych i średnich przedsiębiorców;>**
   - 2) spłatę zobowiązań z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji, o których mowa w art. 34ga ust. 1, w tym na pokrycie kosztów emisji obligacji;
   - 3) zwrot Bankowi Gospodarstwa Krajowego środków własnych, wydatkowanych zgodnie z art. 34ga ust. 2a na finansowanie terminowej obsługi działań, o których mowa w pkt 1 i 2, wraz z wynagrodzeniem z tytułu tego finansowania, w wysokości uzgodnionej z ministrem właściwym do spraw finansów publicznych.
 - 3. Środki Funduszu pochodzą z:
@@ -316,7 +498,10 @@ złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organ
   - 1a) (uchylony)
   - 1b) środków finansowych, o których mowa w art. 32 ust. 2 pkt 1 ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027 (Dz. U. poz. 1079);
   - 1c) środków finansowych, odsetek i innych przychodów, a także zysków, o których mowa w art. 110 ust. 1 ustawy z dnia 8 lutego 2023 r. o Planie Strategicznym dla Wspólnej Polityki Rolnej na lata 2023–2027 (Dz. U. poz. 412 i 1530);
-  - 2) opłat prowizyjnych za poręczenia i gwarancje finansowane ze środków Funduszu;
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): zmiana w pkt 2 w ust. 3 w art. 34g*
+
+  - 2) opłat prowizyjnych za ~~[poręczenia i gwarancje]~~ **<poręczenia lub gwarancje Banku Gospodarstwa Krajowego>** finansowane ze środków Funduszu;
   - 3) wpływów z tytułu odzyskanych kwot zapłaconych przez Bank Gospodarstwa Krajowego w wykonaniu umowy poręczenia lub gwarancji finansowanej ze środków Funduszu;
   - 4) odsetek od wolnych środków Funduszu przekazanych w depozyt, o którym mowa w art. 48 ust. 4a ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, 1844 i 1846 oraz z 2026 r. poz. 426 i 635);
   - 5) środków z budżetu państwa przekazywanych przez ministra właściwego do spraw finansów publicznych w wysokości umożliwiającej pokrycie kosztów i wydatków, o których mowa w ust. 2, i które nie znajdują pokrycia ze środków, o których mowa w pkt 1–4 oraz 6–8;
@@ -331,7 +516,10 @@ złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organ
 - 1. Bank Gospodarstwa Krajowego może zaciągać na rzecz Funduszu kredyty, pożyczki lub emitować obligacje w kraju i za granicą.
 - 2. Minister właściwy do spraw finansów publicznych przekazuje do Funduszu środki niezbędne do terminowej obsługi zobowiązań z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji, o których mowa w ust. 1, w przypadku gdy poziom środków Funduszu jest niewystarczający do obsługi tych zobowiązań.
 - 2a. W przypadku gdy poziom środków Funduszu jest niewystarczający do terminowej obsługi działań, o których mowa w art. 34g ust. 2 pkt 1 i 2, finansowanie ich realizacji może odbywać się, po uzgodnieniu z ministrem właściwym do spraw finansów publicznych, ze środków własnych Banku Gospodarstwa Krajowego.
-- 3. Za zobowiązania Banku Gospodarstwa Krajowego z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji, o których mowa w ust. 1, mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy, z zastrzeżeniem, że wymogu, o którym mowa w art. 7 ust. 2 pkt 2, w zakresie, w jakim wymaga się, aby środki przeznaczone na spłatę kredytu pochodziły ze źródeł innych niż budżet państwa, oraz art. 8 nie stosuje się.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): zmiana w ust. 3 w art. 34ga*
+
+- 3. Za zobowiązania Banku Gospodarstwa Krajowego z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji, o których mowa w ust. 1, mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy, z zastrzeżeniem, że wymogu, o którym mowa w art. 7 ust. 2 ~~[pkt 2]~~ **<pkt 1>**, w zakresie, w jakim wymaga się, aby środki przeznaczone na spłatę kredytu pochodziły ze źródeł innych niż budżet państwa, oraz art. 8 nie stosuje się.
 - 4. Gwarancje i poręczenia, o których mowa w ust. 3, mogą być udzielane do wysokości 100% pozostającej do spłaty kwoty kredytu lub pożyczki objętych poręczeniem lub gwarancją lub 100% pozostających do wypłaty świadczeń pieniężnych wynikających z wyemitowanych obligacji objętych poręczeniem lub gwarancją, wraz ze 100% należnych odsetek od tych kwot i innych kosztów bezpośrednio związanych odpowiednio z tym kredytem, pożyczką lub obligacjami.
 - 5. Gwarancje i poręczenia, o których mowa w ust. 3, są wolne od opłaty prowizyjnej.
 - 6. Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umowy poręczenia lub gwarancji na zasadach określonych przepisami ustawy, z wyłączeniem art. 43.
@@ -344,13 +532,44 @@ złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organ
   - 1) sporządza dla Funduszu odrębny bilans, rachunek zysków i strat oraz pozycji pozabilansowych;
   - 2) wyodrębnia plan finansowy Funduszu w planie finansowym Banku Gospodarstwa Krajowego.
 - 2. Plan finansowy Funduszu, o którym mowa w ust. 1 pkt 2, jest opracowywany przez Bank Gospodarstwa Krajowego w porozumieniu z ministrem właściwym do spraw finansów publicznych oraz ministrem właściwym do spraw gospodarki, w terminie do dnia 15 czerwca roku poprzedzającego rok, w którym plan finansowy Funduszu ma obowiązywać.
-- 2a. Minister właściwy do spraw gospodarki w porozumieniu z ministrem właściwym do spraw finansów publicznych zatwierdza plan finansowy Funduszu w terminie do dnia 31 lipca roku poprzedzającego rok, którego dotyczy ten plan.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie ust. 2a w art. 34h*
+
+- 2a. ~~[Minister właściwy do spraw gospodarki w porozumieniu z ministrem właściwym do spraw finansów publicznych zatwierdza plan finansowy Funduszu w terminie do dnia 31 lipca roku poprzedzającego rok, którego dotyczy ten plan.]~~
+- 2a. **<Minister właściwy do spraw finansów publicznych w porozumieniu z ministrem właściwym do spraw gospodarki zatwierdza plan finansowy Funduszu w terminie do dnia 31 lipca roku poprzedzającego rok, którego dotyczy ten plan.>**
 - 3. Plan finansowy Funduszu określa w szczególności:
   - 1) łączną kwotę, do wysokości której Bank Gospodarstwa Krajowego może udzielać poręczeń i gwarancji stanowiących pomoc publiczną, pomoc de minimis lub pomoc de minimis w rolnictwie lub rybołówstwie;
   - 2) przewidywane koszty i wydatki wynikające z udzielanych przez Bank Gospodarstwa Krajowego poręczeń i gwarancji stanowiących pomoc publiczną, pomoc de minimis lub pomoc de minimis w rolnictwie lub rybołówstwie;
   - 3) przewidywaną kwotę wypłat z tytułu udzielonych poręczeń i gwarancji stanowiących pomoc publiczną, pomoc de minimis lub pomoc de minimis w rolnictwie lub rybołówstwie;
   - 4) przewidywaną wysokość zasilenia Funduszu z poszczególnych źródeł.
 - 4. Bank Gospodarstwa Krajowego przekazuje ministrom, o których mowa w ust. 2, półroczne informacje o realizacji planu finansowego Funduszu w terminie 90 dni po upływie półrocza.
+
+**Art. 34i.**
+
+- 1. **<Bank Gospodarstwa Krajowego przeprowadza badanie obejmujące ocenę efektywności i użyteczności udzielonych poręczeń lub gwarancji Banku Gospodarstwa Krajowego dotyczących zobowiązań zaciągniętych przez podmioty będące przedsiębiorcami w rozumieniu art. 4 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2026 r. poz. 1484 i 1542), w szczególności z uwzględnieniem ich wpływu na działalność podmiotów, za których zobowiązania udzielono poręczenia lub gwarancji Banku Gospodarstwa Krajowego, mając na uwadze gospodarność i zasadność wydatkowania środków publicznych na realizację rządowego programu poręczeniowo-gwarancyjnego i skuteczność tego programu, zwane dalej „badaniem ewaluacyjnym”.**
+- 2. **Badanie ewaluacyjne jest przeprowadzane w formie ankietowej, na podstawie pozyskiwanych od podmiotów, o których mowa w ust. 1, informacji dotyczących wpływu udzielonych tym podmiotom poręczeń lub gwarancji Banku Gospodarstwa Krajowego na ich działalność, w szczególności w zakresie wprowadzenia na rynek nowych produktów lub usług, pozyskania nowych rynków zbytu, wdrożenia innowacji, realizacji inwestycji, utrzymania lub poprawy płynności finansowej, utworzenia lub utrzymania miejsc pracy oraz dostępności i warunków finansowania działalności gospodarczej.**
+- 3. **Informacje, o których mowa w ust. 2, mogą obejmować informacje stanowiące tajemnicę przedsiębiorstwa w rozumieniu art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2026 r. poz. 85). Ujawnienie, wykorzystanie lub pozyskanie takich informacji w ramach badania ewaluacyjnego nie stanowi czynu nieuczciwej konkurencji w rozumieniu przepisów tej ustawy.**
+- 4. **Podmiot, za którego zobowiązania Bank Gospodarstwa Krajowego udzielił poręczenia lub gwarancji Banku Gospodarstwa Krajowego, jest obowiązany do poddania się badaniu ewaluacyjnemu, w tym przekazywania informacji, o których mowa w ust. 2, w zakresie określonym przez Bank Gospodarstwa Krajowego, niezbędnym do przeprowadzenia badania ewaluacyjnego.**
+- 5. **Kategorie informacji, o których mowa w ust. 2, Bank Gospodarstwa Krajowego określa we wzorach wniosków, o których mowa w art. 34ca ust. 1 pkt 2.**
+- 6. **Badanie ewaluacyjne jest przeprowadzane:**
+  **– przy czym ostatnie badanie ewaluacyjne może być przeprowadzone niepóźniej niż w terminie roku od dnia upływu terminu ważności poręczenia lub gwarancji Banku Gospodarstwa Krajowego.**
+  - 1) **w terminie określonym w umowie zawartej z podmiotem zarządzającym rządowym programem poręczeniowo-gwarancyjnym,**
+  - 2) **nieczęściej niż raz w roku – w przypadku gdy umowa, o której mowa w pkt 1, nie określa terminu przeprowadzenia badania ewaluacyjnego**
+- 7. **Bank Gospodarstwa Krajowego może zlecić przeprowadzenie badania ewaluacyjnego podmiotowi, który prowadzi takie badania.**
+- 8. **Podmiot, któremu Bank Gospodarstwa Krajowego zlecił przeprowadzenie badania ewaluacyjnego, może przetwarzać dane podmiotu obowiązanego do poddania się badaniu ewaluacyjnemu, w tym dane osobowe obejmujące:**
+  - 1) **imię (imiona) i nazwisko;**
+  - 2) **numer identyfikacji podatkowej;**
+  - 3) **numer REGON;**
+  - 4) **nazwę przedsiębiorstwa;**
+  - 5) **dane teleadresowe;**
+  - 6) **adres poczty elektronicznej.**
+- 9. **Bank Gospodarstwa Krajowego może przekazywać podmiotowi, któremu zlecił przeprowadzenie badania ewaluacyjnego, informacje stanowiące tajemnicę bankową lub tajemnicę przedsiębiorstwa w rozumieniu art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji o objęciu poręczeniem lub gwarancją Banku Gospodarstwa Krajowego zobowiązania podmiotu obowiązanego do poddania się badaniu ewaluacyjnemu oraz o rodzaju tego zobowiązania, bez zgody tego podmiotu.**
+- 10. **Prowadzenie badań ewaluacyjnych nie jest objęte zakazami, ograniczeniami lub warunkami dotyczącymi:**
+  **– wynikającymi z odrębnych przepisów.**
+  - 1) **przesyłania niezamówionej informacji handlowej w rozumieniu art. 2 pkt 2 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2024 r. poz. 1513 oraz z 2026 r. poz. 1296),**
+  - 2) **używania telekomunikacyjnych urządzeń końcowych i automatycznych systemów wywołujących dla celów przesyłania informacji handlowej, o której mowa w pkt 1**
+- 11. **Z badania ewaluacyjnego Bank Gospodarstwa Krajowego sporządza, w terminie 6 miesięcy od dnia jego zakończenia, raport zawierający zagregowane dane i publikuje go na swojej stronie internetowej w terminie 3 miesięcy od dnia jego sporządzenia.**
+- 12. **Raport, o którym mowa w ust. 11, nie zawiera danych pozwalających na identyfikację podmiotów biorących udział w badaniu ewaluacyjnym.>**
 
 ## Rozdział 9 (uchylony)
 
@@ -434,15 +653,28 @@ złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organ
 
 **Art. 43.**
 
-- 1. Minister właściwy do spraw finansów publicznych, w imieniu Skarbu Państwa, wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umowy poręczenia lub gwarancji na zasadach, warunkach i w trybie określonych w innych ustawach, z zastrzeżeniem ust. 2.
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie ust. 1 w art. 43*
+
+- 1. ~~[Minister właściwy do spraw finansów publicznych, w imieniu Skarbu Państwa, wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umowy poręczenia lub gwarancji na zasadach, warunkach i w trybie określonych w innych ustawach, z zastrzeżeniem ust. 2.]~~
+- 1. **<Minister właściwy do spraw finansów publicznych, w imieniu Skarbu Państwa, wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umowy poręczenia lub gwarancji wraz z należnymi odsetkami, w tym odsetkami za opóźnienie, w wysokości określonej zgodnie z przepisami ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, na zasadach, warunkach i w trybie określonych w odrębnych przepisach.>**
 - 2. Rada Ministrów określi, w drodze rozporządzenia, warunki i tryb sprzedaży wierzytelności Skarbu Państwa z tytułu udzielonych poręczeń i gwarancji, zamiany tych wierzytelności na akcje (udziały), rozłożenia ich spłaty na raty oraz umorzenia wierzytelności w całości lub w części, z uwzględnieniem zróżnicowanej sytuacji finansowo-ekonomicznej dłużników, ich znaczenia dla gospodarki narodowej lub dla regionu kraju.
 - 3. Minister właściwy do spraw finansów publicznych może upoważnić Bank Gospodarstwa Krajowego do wykonywania czynności, o których mowa w ust. 1.
 - 4. Z tytułu wykonywania czynności, o których mowa w ust. 1, Bank Gospodarstwa Krajowego otrzymuje prowizję w wysokości określonej w umowie zawartej pomiędzy ministrem właściwym do spraw finansów publicznych a Bankiem Gospodarstwa Krajowego.
 - 5. (uchylony)
 
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): dodane ust. 6 i 7 w art. 43*
+
+- 6. **<W przypadku gdy pomoc, o której mowa w art. 3 ust. 5, została udzielona z naruszeniem art. 108 ust. 3 Traktatu o funkcjonowaniu Unii Europejskiej, minister właściwy do spraw finansów publicznych dochodzi od podmiotu, któremu taka pomoc została udzielona, zwrotu kwoty stanowiącej równowartość tej pomocy w zakresie, w jakim pomoc ta stanowi pomoc udzieloną z naruszeniem tego przepisu, wraz z odsetkami w wysokości określonej jak dla zaległości podatkowych, liczonymi od dnia jej udzielenia.**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): dodane ust. 6 i 7 w art. 43*
+
+- 7. **Roszczenie ministra właściwego do spraw finansów publicznych z tytułu pomocy, o której mowa w art. 3 ust. 5, udzielonej z naruszeniem art. 108 ust. 3 Traktatu o funkcjonowaniu Unii Europejskiej przedawnia się z upływem 10 lat od dnia udzielenia tej pomocy.>**
+
 **Art. 43a.** Jeżeli odzyskanie wierzytelności Skarbu Państwa, powstałych z tytułu udzielonego poręczenia lub gwarancji, nie jest możliwe w pełnej wysokości, Rada Ministrów może wyrazić zgodę na ich sprzedaż poniżej kwoty wynikającej z prawidłowego obliczenia.
 
-**Art. 43b.** Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umowy poręczenia lub gwarancji zawartej pod warunkiem przeznaczenia kredytu lub środków pochodzących z emisji obligacji na cele, o których mowa w art. 7 ust. 2 pkt 2, dochodząc spłaty tych kwot ze środków funduszu, który został zasilony kredytem objętym tym poręczeniem lub gwarancją, lub środkami pochodzącymi z emisji obligacji objętej tym poręczeniem lub gwarancją.
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): zmiana w art. 43b*
+
+**Art. 43b.** Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umowy poręczenia lub gwarancji zawartej pod warunkiem przeznaczenia kredytu lub środków pochodzących z emisji obligacji na cele, o których mowa w art. 7 ust. 2 ~~[pkt 2,]~~ **<pkt 1, wraz z należnymi odsetkami, o których mowa w art. 43 ust. 1,>** dochodząc spłaty tych kwot ze środków funduszu, który został zasilony kredytem objętym tym poręczeniem lub gwarancją, lub środkami pochodzącymi z emisji obligacji objętej tym poręczeniem lub gwarancją.
 
 **Art. 44.**
 
@@ -470,13 +702,26 @@ złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organ
 
 - 1) poręczeniach i gwarancjach udzielonych przez Skarb Państwa;
 - 2) poręczeniach i gwarancjach udzielonych przez niektóre osoby prawne;
-- 3) poręczeniach i gwarancjach udzielonych przez Bank Gospodarstwa Krajowego w ramach programów rządowych, Funduszu Gwarancji Płynnościowych, o którym mowa w art. 70 ust. 1 ustawy z dnia 31 marca 2020 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz niektórych innych ustaw (Dz. U. poz. 568, z późn. zm.), Rządowego Funduszu Mieszkaniowego, o którym mowa w art. 11 ust. 1 ustawy z dnia 1 października 2021 r. o rodzinnym kredycie mieszkaniowym i bezpiecznym kredycie 2% (Dz. U. z 2023 r. poz. 859 i 1114), i Funduszu Gwarancji Kryzysowych, o którym mowa w art. 21b ust. 1 ustawy z dnia 12 marca 2022 r. o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa (Dz. U. z 2024 r. poz. 167);
-- 4) liczbie i wartości akcji (udziałów) składających się na zasób;
-- 5) wykorzystaniu środków gromadzonych na rachunku, o którym mowa w art. 29 ust. 2.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): zmiana w pkt 3 w art. 46*
+
+- 3) ~~[poręczeniach i gwarancjach udzielonych przez Bank Gospodarstwa Krajowego w ramach programów rządowych,]~~ **<poręczeniach lub gwarancjach Banku Gospodarstwa Krajowego udzielonych w ramach rządowych programów poręczeniowo-gwarancyjnych, a także w ramach>** Funduszu Gwarancji Płynnościowych, o którym mowa w art. 70 ust. 1 ustawy z dnia 31 marca 2020 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz niektórych innych ustaw (Dz. U. poz. 568, z późn. zm.), Rządowego Funduszu Mieszkaniowego, o którym mowa w art. 11 ust. 1 ustawy z dnia 1 października 2021 r. o rodzinnym kredycie mieszkaniowym i bezpiecznym kredycie 2% (Dz. U. z 2023 r. poz. 859 i 1114), i Funduszu Gwarancji Kryzysowych, o którym mowa w art. 21b ust. 1 ustawy z dnia 12 marca 2022 r. o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa (Dz. U. z 2024 r. poz. 167);
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): przepisy uchylające pkt 4 i 5 w art. 46*
+
+- 4) ~~[liczbie i wartości akcji (udziałów) składających się na zasób;~~
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): przepisy uchylające pkt 4 i 5 w art. 46*
+
+- 5) ~~wykorzystaniu środków gromadzonych na rachunku, o którym mowa w art. 29 ust. 2.]~~
 
 **Art. 47.** Poręczenia i gwarancje udzielane przez Skarb Państwa zwalnia się z opłaty skarbowej.
 
-**Art. 47a.** W przypadku zapłaty przez Bank Gospodarstwa Krajowego kwoty z tytułu gwarancji lub poręczenia spłaty kredytu, udzielonych na podstawie art. 34a, Bank Gospodarstwa Krajowego wstępuje, z chwilą zapłaty, w prawa beneficjenta gwarancji lub poręczenia do wysokości dokonanej zapłaty.
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): nowe brzmienie art. 47a*
+
+**Art. 47a.** ~~[W przypadku zapłaty przez Bank Gospodarstwa Krajowego kwoty z tytułu gwarancji lub poręczenia spłaty kredytu, udzielonych na podstawie art. 34a, Bank Gospodarstwa Krajowego wstępuje, z chwilą zapłaty, w prawa beneficjenta gwarancji lub poręczenia do wysokości dokonanej zapłaty.]~~
+
+**Art. 47a.** **<W przypadku zapłaty kwoty z tytułu udzielonego poręczenia lub gwarancji Banku Gospodarstwa Krajowego z chwilą tej zapłaty Bank Gospodarstwa Krajowego wstępuje w prawa beneficjenta poręczenia lub gwarancji do wysokości dokonanej zapłaty.>**
 
 **Art. 48–58.** (pominięte)
 

@@ -3,7 +3,7 @@ id: "DU/2020/2320"
 adres: "Dz.U. 2020 poz. 2320"
 tytul: "Ustawa z dnia 18 listopada 2020 r. o doręczeniach elektronicznych"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 3, 507."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 3, 507, 1600."
 ---
 
 # Ustawa z dnia 18 listopada 2020 r. o doręczeniach elektronicznych

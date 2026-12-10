@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-09T12:39:34+00:00",
+  "wygenerowano": "2026-12-10T18:40:46+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -164,14 +164,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2022,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1260.",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1260, 1604.",
       "jednostek": 799,
-      "sha256": "7547111bfe0b99c6d26c1feea2848cb1fc983f1145348ac0af2f86ba87bc5487",
+      "sha256": "9f38119ba8389a2aa07bfa9812a5f1e83ab61a73c511da62a10933ed0108b809",
       "katalog": "akty/DU/2022/1967",
       "md": "akty/DU/2022/1967/akt.md",
       "json": "akty/DU/2022/1967/akt.json",
       "jednostki": "akty/DU/2022/1967/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2022/2014",
@@ -436,14 +436,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2022,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1293.",
-      "jednostek": 716,
-      "sha256": "59edb9245eeca4f58bb479eeee381d769031b44da0bc261f2bd8ab69003fba66",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1293, 1604.",
+      "jednostek": 718,
+      "sha256": "f26d28c36c5c05867a688b9d6aa70d988c7d0269e7bd88ff0dcdfe7431f6db9f",
       "katalog": "akty/DU/2022/583",
       "md": "akty/DU/2022/583/akt.md",
       "json": "akty/DU/2022/583/akt.json",
       "jednostki": "akty/DU/2022/583/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2022/655",

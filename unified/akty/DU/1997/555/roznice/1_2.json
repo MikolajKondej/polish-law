@@ -1,0 +1,847 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/555",
+  "tytul": "Ustawa z dnia 6 czerwca 1997 r. - Kodeks postępowania karnego.",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T20:36:40+00:00",
+    "do": "2026-12-09T11:51:05+00:00",
+    "sha256": "011ddd5b0e0276c808bda12e0f3247d4eecdbe24bad3216cc43e613593e2934b"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-10T18:34:00+00:00",
+    "do": "2026-12-10T18:34:06+00:00",
+    "sha256": "186f29b29f3f8e199fc5f25f8e2aeee9f266b772aaf38ff1ea0f2bf2d17b8f41"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 1,
+    "usunieto": 0,
+    "zmieniono": 22
+  },
+  "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_81a/par_3/pkt_1",
+      "cytat": "art. 81a § 3 pkt 1",
+      "przed": "wniosek o wyznaczenie obrońcy oraz inne dokumenty niezbędne do rozpoznania wniosku mogą być przekazane przez organ prowadzący postępowanie przygotowawcze do właściwego sądu za pośrednictwem telefaksu lub poczty elektronicznej;",
+      "po": "wniosek o wyznaczenie obrońcy oraz inne dokumenty niezbędne do rozpoznania wniosku mogą być przekazane przez organ prowadzący postępowanie przygotowawcze do właściwego sądu za pośrednictwem poczty elektronicznej;",
+      "slowa": [
+        [
+          "=",
+          "wniosek o wyznaczenie obrońcy oraz inne dokumenty niezbędne do rozpoznania wniosku mogą być przekazane przez organ prowadzący postępowanie przygotowawcze do właściwego sądu za pośrednictwem "
+        ],
+        [
+          "-",
+          "telefaksu lub "
+        ],
+        [
+          "=",
+          "poczty elektronicznej;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_119/par_1/pkt_2@traci_moc",
+      "cytat": "art. 119 § 1 pkt 2",
+      "przed": "[oznaczenie oraz adres wnoszącego pismo, a także – w pierwszym piśmie złożonym w sprawie – numer telefonu, telefaksu i adres poczty elektronicznej lub oświadczenie o ich nieposiadaniu;]",
+      "po": "[oznaczenie oraz adres wnoszącego pismo, a także – w pierwszym piśmie złożonym w sprawie – numer telefonu i adres poczty elektronicznej lub oświadczenie o ich nieposiadaniu;]",
+      "slowa": [
+        [
+          "=",
+          "[oznaczenie oraz adres wnoszącego pismo, a także – w pierwszym piśmie złożonym w sprawie – numer "
+        ],
+        [
+          "-",
+          "telefonu, telefaksu"
+        ],
+        [
+          "+",
+          "telefonu,"
+        ],
+        [
+          "=",
+          " i adres poczty elektronicznej lub oświadczenie o ich nieposiadaniu;]"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_119/par_1/pkt_2~nowe/lit_a@wejdzie_w_zycie",
+      "cytat": "art. 119 § 1 pkt 2 lit. a",
+      "przed": "oświadczenie wnoszącego pismo będącego podmiotem niepublicznym, o którym mowa w art. 2 pkt 5 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych, o wyrażeniu zgody na dokonywanie doręczeń na adres do doręczeń elektronicznych, wraz ze wskazaniem tego adresu albo braku takiej zgody, chyba że takie oświadczenie już zostało przez niego w tym postępowaniu złożone,",
+      "po": "oświadczenie wnoszącego pismo będącego podmiotem niepublicznym, o którym mowa w art. 2 pkt 5 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych, o wyrażeniu zgody na dokonywanie doręczeń na adres do doręczeń elektronicznych, wraz ze wskazaniem tego adresu, albo braku takiej zgody, chyba że takie oświadczenie już zostało przez niego w tym postępowaniu złożone,",
+      "slowa": [
+        [
+          "=",
+          "oświadczenie wnoszącego pismo będącego podmiotem niepublicznym, o którym mowa w art. 2 pkt 5 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych, o wyrażeniu zgody na dokonywanie doręczeń na adres do doręczeń elektronicznych, wraz ze wskazaniem tego "
+        ],
+        [
+          "-",
+          "adresu"
+        ],
+        [
+          "+",
+          "adresu"
+        ],
+        [
+          "=",
+          " albo braku takiej zgody, chyba że takie oświadczenie już zostało przez niego w tym postępowaniu złożone,"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_119/par_1/pkt_2~nowe/lit_b@wejdzie_w_zycie",
+      "cytat": "art. 119 § 1 pkt 2 lit. b",
+      "przed": "numer telefonu, telefaksu i adres poczty elektronicznej lub oświadczenie o ich nieposiadaniu;>",
+      "po": "numer telefonu i adres poczty elektronicznej lub oświadczenie o ich nieposiadaniu;>",
+      "slowa": [
+        [
+          "=",
+          "numer "
+        ],
+        [
+          "-",
+          "telefonu, telefaksu"
+        ],
+        [
+          "+",
+          "telefonu,"
+        ],
+        [
+          "=",
+          " i adres poczty elektronicznej lub oświadczenie o ich nieposiadaniu;>"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_132/par_3",
+      "cytat": "art. 132 § 3",
+      "przed": "Pismo może być także doręczone za pośrednictwem telefaksu lub poczty elektronicznej. W takim wypadku dowodem doręczenia jest potwierdzenie transmisji danych.",
+      "po": "Pismo może być także doręczone za pośrednictwem poczty elektronicznej. W takim wypadku dowodem doręczenia jest potwierdzenie transmisji danych.",
+      "slowa": [
+        [
+          "=",
+          "Pismo może być także doręczone za pośrednictwem"
+        ],
+        [
+          "-",
+          " telefaksu lub"
+        ],
+        [
+          "=",
+          " poczty elektronicznej. W takim wypadku dowodem doręczenia jest potwierdzenie transmisji danych."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_148a/par_1@traci_moc",
+      "cytat": "art. 148a § 1",
+      "przed": "[W protokole nie zamieszcza się danych dotyczących miejsca zamieszkania i miejsca pracy, a także numeru telefonu, telefaksu ani adresu poczty elektronicznej pokrzywdzonych i świadków uczestniczących w czynności. Dane te, niezamieszczone w protokole, zamieszcza się w załączniku do protokołu, który przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie.]",
+      "po": "[W protokole nie zamieszcza się danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, adresu poczty elektronicznej, numeru PESEL oraz nazwy i numeru dokumentu stwierdzającego tożsamość, jak również nazwy organu wydającego ten dokument, pokrzywdzonych i świadków uczestniczących w czynności. Dane te, niezamieszczone w protokole, zamieszcza się w załączniku do protokołu, który przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie.]",
+      "slowa": [
+        [
+          "=",
+          "[W protokole nie zamieszcza się danych dotyczących miejsca "
+        ],
+        [
+          "-",
+          "zamieszkania i"
+        ],
+        [
+          "+",
+          "zamieszkania"
+        ],
+        [
+          "=",
+          " miejsca pracy, "
+        ],
+        [
+          "-",
+          "a także "
+        ],
+        [
+          "=",
+          "numeru telefonu,"
+        ],
+        [
+          "-",
+          " telefaksu ani"
+        ],
+        [
+          "=",
+          " adresu poczty "
+        ],
+        [
+          "-",
+          "elektronicznej"
+        ],
+        [
+          "+",
+          "telefonu, telefaksu ani adresu poczty elektronicznej pokrzywdzonych i świadków uczestniczących w czynności. Dane te, niezamieszczone w protokole,"
+        ],
+        [
+          "=",
+          " pokrzywdzonych i świadków uczestniczących w czynności. Dane te, niezamieszczone w protokole, zamieszcza się w załączniku do protokołu, który przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie.]"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_148a/par_1~nowe@wejdzie_w_zycie",
+      "cytat": "art. 148a § 1",
+      "przed": "<W protokole nie zamieszcza się danych dotyczących miejsca zamieszkania i miejsca pracy, a także numeru telefonu, telefaksu ani adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonych i świadków uczestniczących w czynności. Dane te, niezamieszczone w protokole, zamieszcza się w załączniku do protokołu, który przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie.>",
+      "po": "<W protokole nie zamieszcza się danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, adresu poczty elektronicznej, adresu do doręczeń elektronicznych, numeru PESEL oraz nazwy i numeru dokumentu stwierdzającego tożsamość, jak również nazwy organu wydającego ten dokument, pokrzywdzonych i świadków uczestniczących w czynności. Dane te, niezamieszczone w protokole, zamieszcza się w załączniku do protokołu, który przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie.>",
+      "slowa": [
+        [
+          "=",
+          "<W protokole nie zamieszcza się danych dotyczących miejsca "
+        ],
+        [
+          "-",
+          "zamieszkania i"
+        ],
+        [
+          "+",
+          "zamieszkania"
+        ],
+        [
+          "=",
+          " miejsca pracy, "
+        ],
+        [
+          "-",
+          "a także "
+        ],
+        [
+          "=",
+          "numeru telefonu,"
+        ],
+        [
+          "-",
+          " telefaksu ani"
+        ],
+        [
+          "=",
+          " adresu poczty "
+        ],
+        [
+          "-",
+          "elektronicznej i"
+        ],
+        [
+          "+",
+          "telefonu,"
+        ],
+        [
+          "=",
+          " adresu do doręczeń "
+        ],
+        [
+          "-",
+          "elektronicznych"
+        ],
+        [
+          "+",
+          "poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonych i świadków uczestniczących w czynności. Dane te, niezamieszczone w"
+        ],
+        [
+          "=",
+          " pokrzywdzonych i świadków uczestniczących w czynności. Dane te, niezamieszczone w protokole, zamieszcza się w załączniku do protokołu, który przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie.>"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_148a/par_3@traci_moc",
+      "cytat": "art. 148a § 3",
+      "przed": "[Jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu i adresu poczty elektronicznej pokrzywdzonych i świadków zawarte są w dokumentach innych niż protokół, o którym mowa w § 1, dokumenty, w całości lub w części, w jakiej zawierają te dane, przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie. Do akt sprawy załącza się uwierzytelnione kserokopie dokumentów lub ich części, sporządzone w sposób uniemożliwiający zapoznanie się z tymi danymi.]",
+      "po": "[Jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu, adresu poczty elektronicznej, numeru PESEL oraz nazwy i numeru dokumentu stwierdzającego tożsamość, jak również nazwy organu wydającego ten dokument, pokrzywdzonych i świadków są zawarte w dokumentach innych niż protokół, o którym mowa w § 1, dokumenty, w całości lub w części, w jakiej zawierają te dane, przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie. Do akt sprawy załącza się uwierzytelnione kserokopie dokumentów lub ich części, sporządzone w sposób uniemożliwiający zapoznanie się z tymi danymi.]",
+      "slowa": [
+        [
+          "=",
+          "[Jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu, "
+        ],
+        [
+          "-",
+          "telefaksu i "
+        ],
+        [
+          "=",
+          "adresu poczty "
+        ],
+        [
+          "-",
+          "elektronicznej"
+        ],
+        [
+          "+",
+          "adresu poczty elektronicznej pokrzywdzonych i świadków zawarte są w dokumentach innych niż protokół, o którym mowa w"
+        ],
+        [
+          "=",
+          " pokrzywdzonych i świadków "
+        ],
+        [
+          "+",
+          "w "
+        ],
+        [
+          "=",
+          "zawarte"
+        ],
+        [
+          "-",
+          " są"
+        ],
+        [
+          "=",
+          " w dokumentach innych niż protokół, o którym mowa w § 1, dokumenty, w całości lub w części, w jakiej zawierają te dane, przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie. Do akt sprawy załącza się uwierzytelnione kserokopie dokumentów lub ich części, sporządzone w sposób uniemożliwiający zapoznanie się z tymi danymi.]"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_148a/par_3~nowe@wejdzie_w_zycie",
+      "cytat": "art. 148a § 3",
+      "przed": "<Jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu, adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonych i świadków zawarte są w dokumentach innych niż protokół, o którym mowa w § 1, dokumenty, w całości lub w części, w jakiej zawierają te dane, przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie. Do akt sprawy załącza się uwierzytelnione kserokopie dokumentów lub ich części, sporządzone w sposób uniemożliwiający zapoznanie się z tymi danymi.>",
+      "po": "<Jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu, adresu poczty elektronicznej, adresu do doręczeń elektronicznych, numeru PESEL oraz nazwy i numeru dokumentu stwierdzającego tożsamość, jak również nazwy organu wydającego ten dokument, pokrzywdzonych i świadków są zawarte w dokumentach innych niż protokół, o którym mowa w § 1, dokumenty, w całości lub w części, w jakiej zawierają te dane, przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie. Do akt sprawy załącza się uwierzytelnione kserokopie dokumentów lub ich części, sporządzone w sposób uniemożliwiający zapoznanie się z tymi danymi.>",
+      "slowa": [
+        [
+          "=",
+          "<Jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu, "
+        ],
+        [
+          "-",
+          "telefaksu, "
+        ],
+        [
+          "=",
+          "adresu poczty "
+        ],
+        [
+          "-",
+          "elektronicznej i"
+        ],
+        [
+          "+",
+          "poczty"
+        ],
+        [
+          "=",
+          " adresu do doręczeń "
+        ],
+        [
+          "-",
+          "elektronicznych"
+        ],
+        [
+          "+",
+          "do doręczeń elektronicznych pokrzywdzonych i świadków zawarte są w dokumentach innych niż protokół, o którym mowa w"
+        ],
+        [
+          "=",
+          " pokrzywdzonych i świadków "
+        ],
+        [
+          "+",
+          "w "
+        ],
+        [
+          "=",
+          "zawarte"
+        ],
+        [
+          "-",
+          " są"
+        ],
+        [
+          "=",
+          " w dokumentach innych niż protokół, o którym mowa w § 1, dokumenty, w całości lub w części, w jakiej zawierają te dane, przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie. Do akt sprawy załącza się uwierzytelnione kserokopie dokumentów lub ich części, sporządzone w sposób uniemożliwiający zapoznanie się z tymi danymi.>"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_148a/par_4/pkt_1@traci_moc",
+      "cytat": "art. 148a § 4 pkt 1",
+      "przed": "jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu lub adresu poczty elektronicznej pokrzywdzonego lub świadka są oskarżonemu znane;",
+      "po": "jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu lub adresu poczty elektronicznej pokrzywdzonego lub świadka są oskarżonemu znane;",
+      "slowa": [
+        [
+          "=",
+          "jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru "
+        ],
+        [
+          "-",
+          "telefonu, telefaksu"
+        ],
+        [
+          "+",
+          "telefonu,"
+        ],
+        [
+          "=",
+          " lub adresu poczty elektronicznej pokrzywdzonego lub świadka są oskarżonemu znane;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_148a/par_4/pkt_2@traci_moc",
+      "cytat": "art. 148a § 4 pkt 2",
+      "przed": "w odniesieniu do danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu lub adresu poczty elektronicznej pokrzywdzonego lub świadka, jeżeli dane te są związane z miejscem prowadzenia działalności gospodarczej przez pokrzywdzonego lub świadka i zostały przekazane do publicznej wiadomości do właściwego rejestru lub ewidencji;",
+      "po": "w odniesieniu do danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, adresu poczty elektronicznej oraz numeru PESEL pokrzywdzonego lub świadka, jeżeli dane te są związane z miejscem prowadzenia działalności gospodarczej przez pokrzywdzonego lub świadka i zostały przekazane do wiadomości publicznej do właściwego rejestru lub właściwej ewidencji;",
+      "slowa": [
+        [
+          "=",
+          "w odniesieniu do danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, "
+        ],
+        [
+          "-",
+          "telefaksu lub "
+        ],
+        [
+          "=",
+          "adresu poczty elektronicznej"
+        ],
+        [
+          "+",
+          " poczty elektronicznej pokrzywdzonego"
+        ],
+        [
+          "=",
+          " pokrzywdzonego lub świadka, jeżeli dane te są związane z miejscem prowadzenia działalności gospodarczej przez pokrzywdzonego lub świadka i zostały przekazane do "
+        ],
+        [
+          "+",
+          "wiadomości "
+        ],
+        [
+          "=",
+          "publicznej"
+        ],
+        [
+          "-",
+          " wiadomości"
+        ],
+        [
+          "=",
+          " do właściwego rejestru lub "
+        ],
+        [
+          "+",
+          ""
+        ],
+        [
+          "=",
+          "ewidencji;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_148a/par_4/pkt_3@traci_moc",
+      "cytat": "art. 148a § 4 pkt 3",
+      "przed": "z powodu oczywistego braku potrzeby ochrony danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu lub adresu poczty elektronicznej pokrzywdzonego lub świadka z uwagi na charakter sprawy.]",
+      "po": "z powodu oczywistego braku potrzeby ochrony danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu lub adresu poczty elektronicznej pokrzywdzonego lub świadka z uwagi na charakter sprawy.]",
+      "slowa": [
+        [
+          "=",
+          "z powodu oczywistego braku potrzeby ochrony danych dotyczących miejsca zamieszkania, miejsca pracy, numeru "
+        ],
+        [
+          "-",
+          "telefonu, telefaksu"
+        ],
+        [
+          "+",
+          "telefonu,"
+        ],
+        [
+          "=",
+          " lub adresu poczty elektronicznej pokrzywdzonego lub świadka z uwagi na charakter sprawy.]"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_148a/par_4~nowe/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 148a § 4 pkt 1",
+      "przed": "jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu lub adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonego lub świadka są oskarżonemu znane;",
+      "po": "jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu, adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonego lub świadka są oskarżonemu znane;",
+      "slowa": [
+        [
+          "=",
+          "jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu,"
+        ],
+        [
+          "-",
+          " telefaksu lub"
+        ],
+        [
+          "=",
+          " adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonego lub świadka są oskarżonemu znane;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_148a/par_4~nowe/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 148a § 4 pkt 2",
+      "przed": "w odniesieniu do danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu lub adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonego lub świadka, jeżeli dane te są związane z miejscem prowadzenia działalności gospodarczej przez pokrzywdzonego lub świadka i zostały przekazane do publicznej wiadomości do właściwego rejestru lub ewidencji;",
+      "po": "w odniesieniu do danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, adresu poczty elektronicznej, adresu do doręczeń elektronicznych oraz numeru PESEL pokrzywdzonego lub świadka, jeżeli dane te są związane z miejscem prowadzenia działalności gospodarczej przez pokrzywdzonego lub świadka i zostały przekazane do wiadomości publicznej do właściwego rejestru lub właściwej ewidencji;",
+      "slowa": [
+        [
+          "=",
+          "w odniesieniu do danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, "
+        ],
+        [
+          "-",
+          "telefaksu lub "
+        ],
+        [
+          "=",
+          "adresu poczty "
+        ],
+        [
+          "-",
+          "elektronicznej i"
+        ],
+        [
+          "+",
+          "adresu"
+        ],
+        [
+          "=",
+          " adresu do doręczeń elektronicznych"
+        ],
+        [
+          "+",
+          " do doręczeń elektronicznych"
+        ],
+        [
+          "=",
+          " pokrzywdzonego lub świadka, jeżeli dane te są związane z miejscem prowadzenia działalności gospodarczej przez pokrzywdzonego lub świadka i zostały przekazane do "
+        ],
+        [
+          "+",
+          "publicznej "
+        ],
+        [
+          "=",
+          "publicznej"
+        ],
+        [
+          "-",
+          " wiadomości"
+        ],
+        [
+          "=",
+          " do właściwego rejestru lub "
+        ],
+        [
+          "+",
+          "ewidencji;"
+        ],
+        [
+          "=",
+          "ewidencji;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_148a/par_4~nowe/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 148a § 4 pkt 3",
+      "przed": "z powodu oczywistego braku potrzeby ochrony danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu lub adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonego lub świadka z uwagi na charakter sprawy.>",
+      "po": "z powodu oczywistego braku potrzeby ochrony danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu lub adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonego lub świadka z uwagi na charakter sprawy.>",
+      "slowa": [
+        [
+          "=",
+          "z powodu oczywistego braku potrzeby ochrony danych dotyczących miejsca zamieszkania, miejsca pracy, numeru "
+        ],
+        [
+          "-",
+          "telefonu, telefaksu"
+        ],
+        [
+          "+",
+          "telefonu,"
+        ],
+        [
+          "=",
+          " lub adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonego lub świadka z uwagi na charakter sprawy.>"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/555#art_148a/par_4a",
+      "cytat": "art. 148a § 4a",
+      "przed": null,
+      "po": "Zarządzenie o odstąpieniu, w całości lub w części, od stosowania przepisów § 1 lub 3 wymaga uzasadnienia.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_191/par_1a",
+      "cytat": "art. 191 § 1a",
+      "przed": "Miejsce zamieszkania świadka ustala się na podstawie dokumentu tożsamości lub pisemnego oświadczenia świadka.",
+      "po": "Numer PESEL świadka ustala się na podstawie dokumentu tożsamości albo powiadomienia o nadaniu numeru PESEL, wydanego przez właściwy organ gminy. W przypadku świadka nieposiadającego numeru PESEL nazwę i numer dokumentu stwierdzającego tożsamość oraz nazwę organu wydającego ten dokument ustala się na podstawie dokumentu tożsamości. Miejsce zamieszkania oraz numer telefonu i adres poczty elektronicznej świadka ustala się na podstawie pisemnego oświadczenia świadka.",
+      "slowa": [
+        [
+          "-",
+          "Miejsce"
+        ],
+        [
+          "+",
+          "Miejsce"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "zamieszkania"
+        ],
+        [
+          "+",
+          "zamieszkania"
+        ],
+        [
+          "=",
+          " świadka ustala się na podstawie dokumentu tożsamości "
+        ],
+        [
+          "-",
+          "lub"
+        ],
+        [
+          "+",
+          "lub pisemnego oświadczenia świadka."
+        ],
+        [
+          "=",
+          " pisemnego oświadczenia świadka."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_192a/par_1",
+      "cytat": "art. 192a § 1",
+      "przed": "W celu ograniczenia kręgu osób podejrzanych lub ustalenia wartości dowodowej ujawnionych śladów można pobrać odciski daktyloskopijne, wymaz ze śluzówki policzków, włosy, ślinę, próby pisma, zapach, wykonać fotografię osoby lub dokonać utrwalenia głosu. Po wykorzystaniu w sprawie, w której dokonano pobrania lub utrwalenia, pobrany lub utrwalony materiał zbędny dla postępowania należy niezwłocznie usunąć z akt i zniszczyć.",
+      "po": "W celu ograniczenia kręgu osób podejrzanych lub ustalenia wartości dowodowej ujawnionych śladów można pobrać odciski linii papilarnych, wymaz ze śluzówki policzków, włosy, ślinę, próby pisma, zapach, wykonać fotografię osoby lub dokonać utrwalenia głosu. Po wykorzystaniu w sprawie, w której dokonano pobrania lub utrwalenia, pobrany lub utrwalony materiał zbędny dla postępowania należy niezwłocznie usunąć z akt i zniszczyć.",
+      "slowa": [
+        [
+          "=",
+          "W celu ograniczenia kręgu osób podejrzanych lub ustalenia wartości dowodowej ujawnionych śladów można pobrać odciski "
+        ],
+        [
+          "-",
+          "daktyloskopijne,"
+        ],
+        [
+          "+",
+          "daktyloskopijne, wymaz"
+        ],
+        [
+          "=",
+          " wymaz ze śluzówki policzków, włosy, ślinę, próby pisma, zapach, wykonać fotografię osoby lub dokonać utrwalenia głosu. Po wykorzystaniu w sprawie, w której dokonano pobrania lub utrwalenia, pobrany lub utrwalony materiał zbędny dla postępowania należy niezwłocznie usunąć z akt i zniszczyć."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_299a/par_2@traci_moc",
+      "cytat": "art. 299a § 2",
+      "przed": "[Na wniosek pokrzywdzonego zgłoszony w postępowaniu przygotowawczym sąd powiadamia go o sposobie zakończenia sprawy listem zwykłym, przesłanym na wskazany przez pokrzywdzonego adres, za pośrednictwem telefaksu lub poczty elektronicznej wraz z odpisem prawomocnego orzeczenia kończącego postępowanie w sprawie lub jego wyciągiem, które mogą być przesłane w postaci elektronicznej.]",
+      "po": "[Na wniosek pokrzywdzonego zgłoszony w postępowaniu przygotowawczym sąd powiadamia go o sposobie zakończenia sprawy listem zwykłym, przesłanym na wskazany przez pokrzywdzonego adres, lub za pośrednictwem poczty elektronicznej wraz z odpisem prawomocnego orzeczenia kończącego postępowanie w sprawie lub jego wyciągiem, które mogą być przesłane w postaci elektronicznej.]",
+      "slowa": [
+        [
+          "=",
+          "[Na wniosek pokrzywdzonego zgłoszony w postępowaniu przygotowawczym sąd powiadamia go o sposobie zakończenia sprawy listem zwykłym, przesłanym na wskazany przez pokrzywdzonego adres, "
+        ],
+        [
+          "+",
+          "za "
+        ],
+        [
+          "=",
+          "za pośrednictwem"
+        ],
+        [
+          "-",
+          " telefaksu lub"
+        ],
+        [
+          "=",
+          " poczty elektronicznej wraz z odpisem prawomocnego orzeczenia kończącego postępowanie w sprawie lub jego wyciągiem, które mogą być przesłane w postaci elektronicznej.]"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_332/par_1/pkt_1",
+      "cytat": "art. 332 § 1 pkt 1",
+      "przed": "imię i nazwisko oskarżonego, inne dane o jego osobie, w tym numer telefonu, telefaksu i adres poczty elektronicznej lub informację o ich nieposiadaniu przez oskarżonego lub niemożności ich ustalenia, dane o zastosowaniu środka zapobiegawczego oraz zabezpieczenia majątkowego;",
+      "po": "imię i nazwisko oskarżonego, inne dane o jego osobie, w tym numer telefonu i adres poczty elektronicznej lub informację o ich nieposiadaniu przez oskarżonego lub niemożności ich ustalenia, dane o zastosowaniu środka zapobiegawczego oraz zabezpieczenia majątkowego;",
+      "slowa": [
+        [
+          "=",
+          "imię i nazwisko oskarżonego, inne dane o jego osobie, w tym numer "
+        ],
+        [
+          "-",
+          "telefonu, telefaksu"
+        ],
+        [
+          "+",
+          "telefonu,"
+        ],
+        [
+          "=",
+          " i adres poczty elektronicznej lub informację o ich nieposiadaniu przez oskarżonego lub niemożności ich ustalenia, dane o zastosowaniu środka zapobiegawczego oraz zabezpieczenia majątkowego;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_333/par_3",
+      "cytat": "art. 333 § 3",
+      "przed": "Do aktu oskarżenia dołącza się, do wiadomości sądu, listę ujawnionych osób pokrzywdzonych z podaniem ich adresów, a także adresy osób, o których mowa w § 1 pkt 1. [Należy również podać numery telefonów, telefaksów i adresy poczty elektronicznej osób wskazanych w zdaniu pierwszym, chyba że informacji tych nie można ustalić.] <Należy również podać numery telefonów, telefaksów, adresy poczty elektronicznej osób wskazanych w zdaniu pierwszym, chyba że informacji tych nie można ustalić, oraz adresy do doręczeń elektronicznych, jeżeli osoby te wyraziły zgodę na dokonywanie doręczeń na ten adres.>",
+      "po": "Do aktu oskarżenia dołącza się, do wiadomości sądu, listę ujawnionych osób pokrzywdzonych z podaniem ich adresów, a także adresy osób, o których mowa w § 1 pkt 1. [Należy również podać numery telefonów i adresy poczty elektronicznej osób wskazanych w zdaniu pierwszym, chyba że informacji tych nie można ustalić.] < Należy również podać numery telefonów i adresy poczty elektronicznej osób wskazanych w zdaniu pierwszym, chyba że informacji tych nie można ustalić, oraz adresy do doręczeń elektronicznych, jeżeli osoby te wyraziły zgodę na dokonywanie doręczeń na te adresy.>",
+      "slowa": [
+        [
+          "=",
+          "Do aktu oskarżenia dołącza się, do wiadomości sądu, listę ujawnionych osób pokrzywdzonych z podaniem ich adresów, a także adresy osób, o których mowa w § 1 pkt 1. [Należy również podać numery "
+        ],
+        [
+          "-",
+          "telefonów, telefaksów"
+        ],
+        [
+          "+",
+          "telefonów,"
+        ],
+        [
+          "=",
+          " i adresy poczty elektronicznej osób wskazanych w zdaniu pierwszym, chyba że informacji tych nie można ustalić.] "
+        ],
+        [
+          "-",
+          "<Należy"
+        ],
+        [
+          "+",
+          "ustalić.] <Należy"
+        ],
+        [
+          "=",
+          " również podać numery "
+        ],
+        [
+          "-",
+          "telefonów,"
+        ],
+        [
+          "+",
+          "telefonów,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "telefaksów,"
+        ],
+        [
+          "+",
+          "telefaksów,"
+        ],
+        [
+          "=",
+          " adresy poczty elektronicznej osób wskazanych w zdaniu pierwszym, chyba że informacji tych nie można ustalić, oraz adresy do doręczeń elektronicznych, jeżeli osoby te wyraziły zgodę na dokonywanie doręczeń na "
+        ],
+        [
+          "-",
+          "ten"
+        ],
+        [
+          "+",
+          "ten"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "adres.>"
+        ],
+        [
+          "+",
+          "adres.>"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_589y/par_1/pkt_1",
+      "cytat": "art. 589y § 1 pkt 1",
+      "przed": "oznaczenie organu wydającego END i zatwierdzającego END, ze wskazaniem ich adresów, numerów telefonów, telefaksów i adresów poczty elektronicznej;",
+      "po": "oznaczenie organu wydającego END i zatwierdzającego END, ze wskazaniem ich adresów, numerów telefonów i adresów poczty elektronicznej;",
+      "slowa": [
+        [
+          "=",
+          "oznaczenie organu wydającego END i zatwierdzającego END, ze wskazaniem ich adresów, numerów "
+        ],
+        [
+          "-",
+          "telefonów, telefaksów"
+        ],
+        [
+          "+",
+          "telefonów,"
+        ],
+        [
+          "=",
+          " i adresów poczty elektronicznej;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_607c/par_1/pkt_1",
+      "cytat": "art. 607c § 1 pkt 1",
+      "przed": "oznaczenie sądu występującego, ze wskazaniem jego adresu, numeru telefonu, telefaksu i adresu poczty elektronicznej;",
+      "po": "oznaczenie sądu występującego, ze wskazaniem jego adresu, numeru telefonu i adresu poczty elektronicznej;",
+      "slowa": [
+        [
+          "=",
+          "oznaczenie sądu występującego, ze wskazaniem jego adresu, numeru "
+        ],
+        [
+          "-",
+          "telefonu, telefaksu"
+        ],
+        [
+          "+",
+          "telefonu,"
+        ],
+        [
+          "=",
+          " i adresu poczty elektronicznej;"
+        ]
+      ]
+    }
+  ]
+}

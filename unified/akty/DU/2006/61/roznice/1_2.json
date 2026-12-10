@@ -1,0 +1,49 @@
+{
+  "schemat": 1,
+  "id": "DU/2006/61",
+  "tytul": "Ustawa z dnia 16 grudnia 2005 r. o Funduszu Kolejowym",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T21:55:06+00:00",
+    "do": "2026-12-05T21:55:10+00:00",
+    "sha256": "e7408a7566db91aeaa20e67009ce92ed638c39c630708150bc542ac0ccc92616"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-10T18:37:03+00:00",
+    "do": "2026-12-10T18:37:06+00:00",
+    "sha256": "10ff3c7df8c0ac415c79577a0760599ba30f4445d08454deacfc4975c8b733f2"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 2,
+    "usunieto": 1,
+    "zmieniono": 0
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2006/61#art_7/ust_3@traci_moc",
+      "cytat": "art. 7 ust. 3",
+      "przed": null,
+      "po": "[Gwarancje i poręczenia, o których mowa w ust. 2, są zwolnione z opłat prowizyjnych.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2006/61#art_7/ust_3",
+      "cytat": "art. 7 ust. 3",
+      "przed": "Gwarancje i poręczenia, o których mowa w ust. 2, są zwolnione z opłat prowizyjnych.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2006/61#art_7/ust_3~nowe@wejdzie_w_zycie",
+      "cytat": "art. 7 ust. 3",
+      "przed": null,
+      "po": "<Gwarancje i poręczenia, o których mowa w ust. 2, są zwolnione z opłat prowizyjnych oraz obowiązku ustanawiania zabezpieczeń.>",
+      "slowa": null
+    }
+  ]
+}

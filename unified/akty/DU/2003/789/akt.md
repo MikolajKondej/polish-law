@@ -3,7 +3,7 @@ id: "DU/2003/789"
 adres: "Dz.U. 2003 nr 86 poz. 789"
 tytul: "Ustawa z dnia 28 marca 2003 r. o transporcie kolejowym"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1324."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1324, 1604."
 ---
 
 # Ustawa z dnia 28 marca 2003 r. o transporcie kolejowym
@@ -781,7 +781,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1324."
   - 2b) kontrola na terytorium Rzeczypospolitej Polskiej zgodności składników interoperacyjności z zasadniczymi wymaganiami systemu kolei;
   - 3) wydawanie, odmowa wydania i cofanie świadectw dopuszczenia do eksploatacji typu oraz prowadzenie i aktualizacja rejestru tych świadectw;
   - 3a) autoryzacja jednostek oceniających zgodność ubiegających się o notyfikację;
-  - 4) prowadzenie spraw związanych z rozpatrywaniem wniosków o nadanie, zmianę lub wycofanie identyfikatora literowego dysponenta (VKM ) oraz przekazywanie informacji w tym zakresie Agencji;
+  - 4) prowadzenie spraw związanych z rozpatrywaniem wniosków o nadanie, zmianę lub wycofanie identyfikatora literowego dysponenta (VKM) oraz przekazywanie informacji w tym zakresie Agencji;
   - 5) kontrola przewozu koleją towarów niebezpiecznych;
   - 6) (uchylony)
   - 7) nadawanie i zmiana europejskich numerów pojazdom kolejowym (EVN), wyrejestrowywanie pojazdów kolejowych oraz dokonywanie zmian pozostałych danych rejestrowych w europejskim rejestrze pojazdów kolejowych (EVR);
@@ -3223,7 +3223,10 @@ pociągów”.
 - 7. Ze środków publicznych mogą być finansowane lub współfinansowane inwestycje kolejowe, wynikające z programów rozwoju infrastruktury transportowej, oraz zakup pojazdów kolejowych przeznaczonych do przewozu rzeczy na podstawie jednej umowy o przewóz przy użyciu co najmniej dwóch różnych gałęzi transportu (transport intermodalny).
 - 8. Minister właściwy do spraw transportu w porozumieniu z ministrem właściwym do spraw finansów publicznych określi, w drodze rozporządzenia, tryb, sposób i warunki finansowania, współfinansowania inwestycji, o których mowa w ust. 6 i 7, kierując się zasadami uczciwej konkurencji, zrównoważonego rozwoju transportu i efektywności ekonomicznej.
 - 9. Zarządca może zaciągnąć kredyty, pożyczki lub może emitować obligacje w kraju i za granicą, z przeznaczeniem na finansowanie prac przygotowawczych oraz zadań inwestycyjnych realizowanych w ramach programu wieloletniego, o którym mowa w art. 38c.
-- 10. Na zobowiązania PLK S.A. z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji z przeznaczeniem na finansowanie prac przygotowawczych oraz zadań inwestycyjnych, o których mowa w ust. 1 i 6b, mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680), z wyjątkiem art. 2a ust. 2 tej ustawy.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): zmiana w ust. 10 w art. 38*
+
+- 10. Na zobowiązania PLK S.A. z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji z przeznaczeniem na finansowanie prac przygotowawczych oraz zadań inwestycyjnych, o których mowa w ~~[ust. 1 i 6b]~~ **<ust. 1, 6b i 9>**, mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680), z wyjątkiem art. 2a ust. 2 tej ustawy.
 - 11. Gwarancje i poręczenia, o których mowa w ust. 10, są zwolnione z opłat prowizyjnych.
 
 **Art. 38a.**

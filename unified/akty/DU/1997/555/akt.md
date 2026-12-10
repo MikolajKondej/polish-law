@@ -3,7 +3,7 @@ id: "DU/1997/555"
 adres: "Dz.U. 1997 nr 89 poz. 555"
 tytul: "Ustawa z dnia 6 czerwca 1997 r. - Kodeks postępowania karnego."
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 490, 421, 638, 760, 882, 901."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 490, 421, 638, 760, 882, 901, 1600."
 ---
 
 # Ustawa z dnia 6 czerwca 1997 r. - Kodeks postępowania karnego.
@@ -503,7 +503,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 490, 421, 638, 760
 - § 1. Obrońca z urzędu wyznaczany jest z listy obrońców.
 - § 2. Wniosek o wyznaczenie obrońcy z urzędu prezes sądu, sąd lub referendarz sądowy rozpoznaje niezwłocznie.
 - § 3. Jeżeli okoliczności wskazują na konieczność natychmiastowego podjęcia obrony:
-  - 1) wniosek o wyznaczenie obrońcy oraz inne dokumenty niezbędne do rozpoznania wniosku mogą być przekazane przez organ prowadzący postępowanie przygotowawcze do właściwego sądu za pośrednictwem telefaksu lub poczty elektronicznej;
+  - 1) wniosek o wyznaczenie obrońcy oraz inne dokumenty niezbędne do rozpoznania wniosku mogą być przekazane przez organ prowadzący postępowanie przygotowawcze do właściwego sądu za pośrednictwem poczty elektronicznej;
   - 2) prezes sądu, sąd lub referendarz sądowy, w sposób wskazany w art. 137, powiadamia oskarżonego oraz obrońcę o wyznaczeniu obrońcy z urzędu.
 - § 4. Minister Sprawiedliwości określi, w drodze rozporządzenia:
   – mając na uwadze konieczność zapewnienia prawidłowego toku postępowania oraz prawidłowej realizacji prawa do obrony.
@@ -787,10 +787,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 490, 421, 638, 760
 
 *Zmiana od 1.10.2029 r. (Dz. U. 2020 poz. 2320): nowe brzmienie pkt 2 w § 1 w art. 119*
 
-  - 2) ~~[oznaczenie oraz adres wnoszącego pismo, a także – w pierwszym piśmie złożonym w sprawie – numer telefonu, telefaksu i adres poczty elektronicznej lub oświadczenie o ich nieposiadaniu;]~~
+  - 2) ~~[oznaczenie oraz adres wnoszącego pismo, a także – w pierwszym piśmie złożonym w sprawie – numer telefonu i adres poczty elektronicznej lub oświadczenie o ich nieposiadaniu;]~~
   - 2) **<oznaczenie oraz adres wnoszącego pismo, a także – w pierwszym piśmie złożonym w sprawie:**
-    - a) **oświadczenie wnoszącego pismo będącego podmiotem niepublicznym, o którym mowa w art. 2 pkt 5 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych, o wyrażeniu zgody na dokonywanie doręczeń na adres do doręczeń elektronicznych, wraz ze wskazaniem tego adresu albo braku takiej zgody, chyba że takie oświadczenie już zostało przez niego w tym postępowaniu złożone,**
-    - b) **numer telefonu, telefaksu i adres poczty elektronicznej lub oświadczenie o ich nieposiadaniu;>**
+    - a) **oświadczenie wnoszącego pismo będącego podmiotem niepublicznym, o którym mowa w art. 2 pkt 5 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych, o wyrażeniu zgody na dokonywanie doręczeń na adres do doręczeń elektronicznych, wraz ze wskazaniem tego adresu, albo braku takiej zgody, chyba że takie oświadczenie już zostało przez niego w tym postępowaniu złożone,**
+    - b) **numer telefonu i adres poczty elektronicznej lub oświadczenie o ich nieposiadaniu;>**
   - 2a) numer wpisu na właściwą listę adwokatów lub radców prawnych – w przypadku obrońcy lub pełnomocnika będącego adwokatem lub radcą prawnym;
   - 3) treść wniosku lub oświadczenia, w miarę potrzeby z uzasadnieniem;
   - 4) datę i podpis składającego pismo.
@@ -929,7 +929,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 490, 421, 638, 760
 
 - § 1a. Na wniosek adresata doręczenie może być dokonane na wskazany przez niego adres skrytki pocztowej. ~~[W tym wypadku pismo przesłane za pośrednictwem operatora pocztowego, o którym mowa w art. 131 § 1 pkt 1, składa się w placówce pocztowej tego operatora, umieszczając zawiadomienie o tym w skrytce pocztowej adresata.]~~ **<W tym wypadku pismo przesłane za pośrednictwem operatora, o którym mowa w art. 131 § 1a pkt 1 lub 2, składa się w placówce pocztowej operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe, umieszczając zawiadomienie o tym w skrytce pocztowej adresata.>**
 - § 2. W razie chwilowej nieobecności adresata w jego mieszkaniu pismo doręcza się dorosłemu domownikowi. W razie nieobecności domownika pismo doręcza się administracji domu, dozorcy domu lub sołtysowi, jeżeli podejmą się oddać pismo adresatowi. Przepis art. 133 § 2 stosuje się odpowiednio.
-- § 3. Pismo może być także doręczone za pośrednictwem telefaksu lub poczty elektronicznej. W takim wypadku dowodem doręczenia jest potwierdzenie transmisji danych.
+- § 3. Pismo może być także doręczone za pośrednictwem poczty elektronicznej. W takim wypadku dowodem doręczenia jest potwierdzenie transmisji danych.
 - § 4. Przepisów § 2 i 3 oraz art. 133 § 3 nie stosuje się do doręczenia oskarżonemu zawiadomienia o pierwszym terminie rozprawy głównej, terminie posiedzenia, o którym mowa w art. 341 § 1, art. 343 § 5, art. 343a i art. 420 § 1, oraz doręczenia wyroku, o którym mowa w art. 500 § 1.
 
 **Art. 133.**
@@ -1069,25 +1069,26 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 490, 421, 638, 760
 
 *Zmiana od 1.10.2029 r. (Dz. U. 2020 poz. 2320): nowe brzmienie § 1 i 3 w art. 148a*
 
-- § 1. ~~[W protokole nie zamieszcza się danych dotyczących miejsca zamieszkania i miejsca pracy, a także numeru telefonu, telefaksu ani adresu poczty elektronicznej pokrzywdzonych i świadków uczestniczących w czynności. Dane te, niezamieszczone w protokole, zamieszcza się w załączniku do protokołu, który przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie.]~~
-- § 1. **<W protokole nie zamieszcza się danych dotyczących miejsca zamieszkania i miejsca pracy, a także numeru telefonu, telefaksu ani adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonych i świadków uczestniczących w czynności. Dane te, niezamieszczone w protokole, zamieszcza się w załączniku do protokołu, który przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie.>**
+- § 1. ~~[W protokole nie zamieszcza się danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, adresu poczty elektronicznej, numeru PESEL oraz nazwy i numeru dokumentu stwierdzającego tożsamość, jak również nazwy organu wydającego ten dokument, pokrzywdzonych i świadków uczestniczących w czynności. Dane te, niezamieszczone w protokole, zamieszcza się w załączniku do protokołu, który przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie.]~~
+- § 1. **<W protokole nie zamieszcza się danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, adresu poczty elektronicznej, adresu do doręczeń elektronicznych, numeru PESEL oraz nazwy i numeru dokumentu stwierdzającego tożsamość, jak również nazwy organu wydającego ten dokument, pokrzywdzonych i świadków uczestniczących w czynności. Dane te, niezamieszczone w protokole, zamieszcza się w załączniku do protokołu, który przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie.>**
 - § 2. Przepis § 1 zdanie pierwsze nie dotyczy miejsca pracy świadka będącego funkcjonariuszem publicznym, składającego zeznania w związku z pełnioną funkcją, chyba że przeprowadzający czynność w postępowaniu przygotowawczym albo przewodniczący składu orzekającego przeprowadzającego czynność uzna, iż dla dobra postępowania karnego nie powinno ono zostać zamieszczone w protokole.
 
 *Zmiana od 1.10.2029 r. (Dz. U. 2020 poz. 2320): nowe brzmienie § 1 i 3 w art. 148a*
 
-- § 3. ~~[Jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu i adresu poczty elektronicznej pokrzywdzonych i świadków zawarte są w dokumentach innych niż protokół, o którym mowa w § 1, dokumenty, w całości lub w części, w jakiej zawierają te dane, przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie. Do akt sprawy załącza się uwierzytelnione kserokopie dokumentów lub ich części, sporządzone w sposób uniemożliwiający zapoznanie się z tymi danymi.]~~
-- § 3. **<Jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu, adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonych i świadków zawarte są w dokumentach innych niż protokół, o którym mowa w § 1, dokumenty, w całości lub w części, w jakiej zawierają te dane, przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie. Do akt sprawy załącza się uwierzytelnione kserokopie dokumentów lub ich części, sporządzone w sposób uniemożliwiający zapoznanie się z tymi danymi.>**
+- § 3. ~~[Jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu, adresu poczty elektronicznej, numeru PESEL oraz nazwy i numeru dokumentu stwierdzającego tożsamość, jak również nazwy organu wydającego ten dokument, pokrzywdzonych i świadków są zawarte w dokumentach innych niż protokół, o którym mowa w § 1, dokumenty, w całości lub w części, w jakiej zawierają te dane, przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie. Do akt sprawy załącza się uwierzytelnione kserokopie dokumentów lub ich części, sporządzone w sposób uniemożliwiający zapoznanie się z tymi danymi.]~~
+- § 3. **<Jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu, adresu poczty elektronicznej, adresu do doręczeń elektronicznych, numeru PESEL oraz nazwy i numeru dokumentu stwierdzającego tożsamość, jak również nazwy organu wydającego ten dokument, pokrzywdzonych i świadków są zawarte w dokumentach innych niż protokół, o którym mowa w § 1, dokumenty, w całości lub w części, w jakiej zawierają te dane, przechowuje się w załączniku adresowym do akt sprawy, do wiadomości organu prowadzącego postępowanie. Do akt sprawy załącza się uwierzytelnione kserokopie dokumentów lub ich części, sporządzone w sposób uniemożliwiający zapoznanie się z tymi danymi.>**
 
 *Zmiana od 1.10.2029 r. (Dz. U. 2020 poz. 2320): nowe brzmienie § 4 w art. 148a*
 
 - § 4. ~~[Przeprowadzający czynność w postępowaniu przygotowawczym albo przewodniczący składu sądu – w odniesieniu do protokołu, o którym mowa w § 1, a w odniesieniu do innych dokumentów – organ prowadzący postępowanie przygotowawcze albo prezes sądu lub przewodniczący składu sądu, może zarządzić o odstąpieniu, w całości lub w części, od stosowania przepisów § 1 lub 3:~~
-  - 1) ~~jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu lub adresu poczty elektronicznej pokrzywdzonego lub świadka są oskarżonemu znane;~~
-  - 2) ~~w odniesieniu do danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu lub adresu poczty elektronicznej pokrzywdzonego lub świadka, jeżeli dane te są związane z miejscem prowadzenia działalności gospodarczej przez pokrzywdzonego lub świadka i zostały przekazane do publicznej wiadomości do właściwego rejestru lub ewidencji;~~
-  - 3) ~~z powodu oczywistego braku potrzeby ochrony danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu lub adresu poczty elektronicznej pokrzywdzonego lub świadka z uwagi na charakter sprawy.]~~
+  - 1) ~~jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu lub adresu poczty elektronicznej pokrzywdzonego lub świadka są oskarżonemu znane;~~
+  - 2) ~~w odniesieniu do danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, adresu poczty elektronicznej oraz numeru PESEL pokrzywdzonego lub świadka, jeżeli dane te są związane z miejscem prowadzenia działalności gospodarczej przez pokrzywdzonego lub świadka i zostały przekazane do wiadomości publicznej do właściwego rejestru lub właściwej ewidencji;~~
+  - 3) ~~z powodu oczywistego braku potrzeby ochrony danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu lub adresu poczty elektronicznej pokrzywdzonego lub świadka z uwagi na charakter sprawy.]~~
 - § 4. **<Przeprowadzający czynność w postępowaniu przygotowawczym albo przewodniczący składu sądu – w odniesieniu do protokołu, o którym mowa w § 1, a w odniesieniu do innych dokumentów – organ prowadzący postępowanie przygotowawcze albo prezes sądu lub przewodniczący składu sądu, może zarządzić o odstąpieniu, w całości lub w części, od stosowania przepisów § 1 lub 3:**
-  - 1) **jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu lub adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonego lub świadka są oskarżonemu znane;**
-  - 2) **w odniesieniu do danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu lub adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonego lub świadka, jeżeli dane te są związane z miejscem prowadzenia działalności gospodarczej przez pokrzywdzonego lub świadka i zostały przekazane do publicznej wiadomości do właściwego rejestru lub ewidencji;**
-  - 3) **z powodu oczywistego braku potrzeby ochrony danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, telefaksu lub adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonego lub świadka z uwagi na charakter sprawy.>**
+  - 1) **jeżeli dane dotyczące miejsca zamieszkania, miejsca pracy, numeru telefonu, adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonego lub świadka są oskarżonemu znane;**
+  - 2) **w odniesieniu do danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu, adresu poczty elektronicznej, adresu do doręczeń elektronicznych oraz numeru PESEL pokrzywdzonego lub świadka, jeżeli dane te są związane z miejscem prowadzenia działalności gospodarczej przez pokrzywdzonego lub świadka i zostały przekazane do wiadomości publicznej do właściwego rejestru lub właściwej ewidencji;**
+  - 3) **z powodu oczywistego braku potrzeby ochrony danych dotyczących miejsca zamieszkania, miejsca pracy, numeru telefonu lub adresu poczty elektronicznej i adresu do doręczeń elektronicznych pokrzywdzonego lub świadka z uwagi na charakter sprawy.>**
+- § 4a. Zarządzenie o odstąpieniu, w całości lub w części, od stosowania przepisów § 1 lub 3 wymaga uzasadnienia.
 - § 5. Sąd lub organ prowadzący postępowanie przygotowawcze może ujawnić w niezbędnym zakresie dane, o których mowa w § 1, lub oryginały dokumentów, o których mowa w § 3, jeżeli mają one znaczenie dla rozstrzygnięcia sprawy.
 
 **Art. 149.**
@@ -1401,7 +1402,7 @@ wiadome”.
 **Art. 191.**
 
 - § 1. Przesłuchanie rozpoczyna się od zapytania świadka o imię, nazwisko, wiek, zajęcie, karalność za fałszywe zeznanie lub oskarżenie oraz stosunek do stron.
-- § 1a. Miejsce zamieszkania świadka ustala się na podstawie dokumentu tożsamości lub pisemnego oświadczenia świadka.
+- § 1a. Numer PESEL świadka ustala się na podstawie dokumentu tożsamości albo powiadomienia o nadaniu numeru PESEL, wydanego przez właściwy organ gminy. W przypadku świadka nieposiadającego numeru PESEL nazwę i numer dokumentu stwierdzającego tożsamość oraz nazwę organu wydającego ten dokument ustala się na podstawie dokumentu tożsamości. Miejsce zamieszkania oraz numer telefonu i adres poczty elektronicznej świadka ustala się na podstawie pisemnego oświadczenia świadka.
 - § 1b. Pytania zadawane świadkowi nie mogą zmierzać do ujawnienia jego miejsca zamieszkania ani miejsca pracy, chyba że ma to znaczenie dla rozstrzygnięcia sprawy.
 - § 2. Świadka należy uprzedzić o treści art. 182, a o treści art. 183 oraz art. 185, jeżeli ujawnią się okoliczności objęte tymi przepisami.
 - § 3. (uchylony)
@@ -1415,7 +1416,7 @@ wiadome”.
 
 **Art. 192a.**
 
-- § 1. W celu ograniczenia kręgu osób podejrzanych lub ustalenia wartości dowodowej ujawnionych śladów można pobrać odciski daktyloskopijne, wymaz ze śluzówki policzków, włosy, ślinę, próby pisma, zapach, wykonać fotografię osoby lub dokonać utrwalenia głosu. Po wykorzystaniu w sprawie, w której dokonano pobrania lub utrwalenia, pobrany lub utrwalony materiał zbędny dla postępowania należy niezwłocznie usunąć z akt i zniszczyć.
+- § 1. W celu ograniczenia kręgu osób podejrzanych lub ustalenia wartości dowodowej ujawnionych śladów można pobrać odciski linii papilarnych, wymaz ze śluzówki policzków, włosy, ślinę, próby pisma, zapach, wykonać fotografię osoby lub dokonać utrwalenia głosu. Po wykorzystaniu w sprawie, w której dokonano pobrania lub utrwalenia, pobrany lub utrwalony materiał zbędny dla postępowania należy niezwłocznie usunąć z akt i zniszczyć.
 - § 2. W wypadkach, o których mowa w § 1, za zgodą osoby badanej biegły może również zastosować środki techniczne mające na celu kontrolę nieświadomych reakcji organizmu tej osoby.
 - § 3. Badania i czynności, o których mowa w § 1 i art. 192 § 1, wykonuje się odpowiednio w warunkach i w sposób określony w przepisach wydanych na podstawie art. 74 § 4.
 
@@ -2213,7 +2214,7 @@ sumiennością i bezstronnością”.
 
 *Zmiana od 1.10.2029 r. (Dz. U. 2020 poz. 2320): zmiana w § 2 w art. 299a*
 
-- § 2. ~~[Na wniosek pokrzywdzonego zgłoszony w postępowaniu przygotowawczym sąd powiadamia go o sposobie zakończenia sprawy listem zwykłym, przesłanym na wskazany przez pokrzywdzonego adres, za pośrednictwem telefaksu lub poczty elektronicznej wraz z odpisem prawomocnego orzeczenia kończącego postępowanie w sprawie lub jego wyciągiem, które mogą być przesłane w postaci elektronicznej.]~~
+- § 2. ~~[Na wniosek pokrzywdzonego zgłoszony w postępowaniu przygotowawczym sąd powiadamia go o sposobie zakończenia sprawy listem zwykłym, przesłanym na wskazany przez pokrzywdzonego adres, lub za pośrednictwem poczty elektronicznej wraz z odpisem prawomocnego orzeczenia kończącego postępowanie w sprawie lub jego wyciągiem, które mogą być przesłane w postaci elektronicznej.]~~
 - § 2. **<Na wniosek pokrzywdzonego zgłoszony w postępowaniu przygotowawczym sąd powiadamia go o sposobie zakończenia sprawy listem zwykłym, przesłanym na wskazany przez pokrzywdzonego adres, za pośrednictwem telefaksu lub poczty elektronicznej wraz z kopią prawomocnego orzeczenia kończącego postępowanie w sprawie lub jego wyciągiem, które mogą być przesłane w postaci elektronicznej.>**
 
 **Art. 299b.** Podczas czynności z udziałem podejrzanego, który nie ukończył 18 lat, w postępowaniu przygotowawczym może być obecny jego przedstawiciel ustawowy lub osoba, pod której pieczą podejrzany pozostaje, chyba że udział tych osób może prowadzić do naruszenia praw lub interesów podejrzanego, jest niecelowy ze względu na jego dobro, uniemożliwia przeprowadzenie czynności albo utrudnia ją w istotny sposób. Jeżeli podejrzany nie posiada przedstawiciela ustawowego lub osoby, pod której pieczą pozostaje, albo jeżeli zaistniały okoliczności wyłączające udział w czynności tych osób, podejrzany może wskazać inną osobę pełnoletnią, chyba że udział tej osoby może prowadzić do naruszenia praw lub interesów podejrzanego, jest niecelowy ze względu na jego dobro, uniemożliwia przeprowadzenie czynności albo utrudnia ją w istotny sposób.
@@ -2496,7 +2497,7 @@ sumiennością i bezstronnością”.
 **Art. 332.**
 
 - § 1. Akt oskarżenia powinien zawierać:
-  - 1) imię i nazwisko oskarżonego, inne dane o jego osobie, w tym numer telefonu, telefaksu i adres poczty elektronicznej lub informację o ich nieposiadaniu przez oskarżonego lub niemożności ich ustalenia, dane o zastosowaniu środka zapobiegawczego oraz zabezpieczenia majątkowego;
+  - 1) imię i nazwisko oskarżonego, inne dane o jego osobie, w tym numer telefonu i adres poczty elektronicznej lub informację o ich nieposiadaniu przez oskarżonego lub niemożności ich ustalenia, dane o zastosowaniu środka zapobiegawczego oraz zabezpieczenia majątkowego;
 
 *Zmiana od 1.10.2029 r. (Dz. U. 2020 poz. 2320): dodany pkt 1a w § 1 w art. 332*
 
@@ -2520,7 +2521,7 @@ sumiennością i bezstronnością”.
 
 *Zmiana od 1.10.2029 r. (Dz. U. 2020 poz. 2320): nowe brzmienie zd. drugiego w § 3 w art. 333*
 
-- § 3. Do aktu oskarżenia dołącza się, do wiadomości sądu, listę ujawnionych osób pokrzywdzonych z podaniem ich adresów, a także adresy osób, o których mowa w § 1 pkt 1. ~~[Należy również podać numery telefonów, telefaksów i adresy poczty elektronicznej osób wskazanych w zdaniu pierwszym, chyba że informacji tych nie można ustalić.]~~ **<Należy również podać numery telefonów, telefaksów, adresy poczty elektronicznej osób wskazanych w zdaniu pierwszym, chyba że informacji tych nie można ustalić, oraz adresy do doręczeń elektronicznych, jeżeli osoby te wyraziły zgodę na dokonywanie doręczeń na ten adres.>**
+- § 3. Do aktu oskarżenia dołącza się, do wiadomości sądu, listę ujawnionych osób pokrzywdzonych z podaniem ich adresów, a także adresy osób, o których mowa w § 1 pkt 1. ~~[Należy również podać numery telefonów i adresy poczty elektronicznej osób wskazanych w zdaniu pierwszym, chyba że informacji tych nie można ustalić.]~~ **< Należy również podać numery telefonów i adresy poczty elektronicznej osób wskazanych w zdaniu pierwszym, chyba że informacji tych nie można ustalić, oraz adresy do doręczeń elektronicznych, jeżeli osoby te wyraziły zgodę na dokonywanie doręczeń na te adresy.>**
 - § 3a. Do aktu oskarżenia dołącza się listę pokrzywdzonych, którzy złożyli wnioski na podstawie art. 299a § 2.
 - § 4. (uchylony)
 - § 5. Prokurator może także dołączyć do aktu oskarżenia wniosek o orzeczenie wobec podmiotu zobowiązanego określonego w art. 91a zwrotu korzyści majątkowej albo jej równowartości uprawnionemu podmiotowi lub orzeczenie przepadku świadczenia albo jego równowartości na rzecz Skarbu Państwa. Wniosek powinien zawierać uzasadnienie.
@@ -4294,7 +4295,7 @@ wykonania orzeczenia”, sąd, przed którym sprawa się toczy, albo prokurator 
 **Art. 589y.**
 
 - § 1. END zawiera:
-  - 1) oznaczenie organu wydającego END i zatwierdzającego END, ze wskazaniem ich adresów, numerów telefonów, telefaksów i adresów poczty elektronicznej;
+  - 1) oznaczenie organu wydającego END i zatwierdzającego END, ze wskazaniem ich adresów, numerów telefonów i adresów poczty elektronicznej;
   - 2) datę oraz wskazanie miejsca wydania END;
   - 3) określenie żądanej czynności dochodzeniowej podlegającej END lub dowodu, który należy uzyskać, lub okoliczności, jakie mają zostać ustalone w wyniku czynności dochodzeniowej;
   - 4) dostępne dane określające tożsamość i obywatelstwo osoby, której dotyczy END, a także adres zamieszkania lub inny adres, w tym adres zakładu karnego, jeżeli ta osoba w nim przebywa;
@@ -4651,7 +4652,7 @@ wykonania orzeczenia”, sąd, przed którym sprawa się toczy, albo prokurator 
 **Art. 607c.**
 
 - § 1. Nakaz powinien zawierać:
-  - 1) oznaczenie sądu występującego, ze wskazaniem jego adresu, numeru telefonu, telefaksu i adresu poczty elektronicznej;
+  - 1) oznaczenie sądu występującego, ze wskazaniem jego adresu, numeru telefonu i adresu poczty elektronicznej;
   - 2) datę oraz miejsce wydania nakazu;
   - 3) dane określające tożsamość i obywatelstwo osoby ściganej;
   - 4) sygnaturę, rodzaj i treść prawomocnego albo podlegającego wykonaniu orzeczenia sądu, w związku z którym nakaz został wydany;

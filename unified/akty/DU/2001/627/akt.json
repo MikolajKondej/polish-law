@@ -8,13 +8,13 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2001-04-27",
   "data_wejscia_w_zycie": "2001-10-01",
-  "data_ostatniej_zmiany": "2026-12-07T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1453.",
+  "data_ostatniej_zmiany": "2026-12-10T12:08:24",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1453, 1604.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20010627Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/627/text/U/D20010627Lj.pdf",
-    "sha256": "fbb0f3084005766734a307e78f2b7cf72c435f1bfb5a3da2c0e231bc1b583e13",
+    "sha256": "7af1aaade68da5a9b0c376d530513ff151ad05c9a3555e265a0b37ced30b2b87",
     "strony": 350,
     "jednostek": 4202
   },
@@ -22,7 +22,7 @@
   "przypisy": [
     {
       "numer": 1,
-      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia następujących dyrektyw Unii Europejskiej: 1) dyrektywy Rady 87/217/EWG z dnia 19 marca 1987 r. w sprawie ograniczania zanieczyszczenia środowiska azbestem i zapobiegania temu zanieczyszczeniu (Dz. Urz. WE L 85 z 28.03.1987, str. 40, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 13, t. 8, str. 269); 2) dyrektywy Rady 91/692/EWG z dnia 23 grudnia 1991 r. normalizującej i racjonalizującej sprawozdania w sprawie wykonywania niektórych dyrektyw odnoszących się do środowiska (Dz. Urz. WE L 377 z 31.12.1991, str. 48, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 5, t. 2, str. 10); 3) dyrektywy Rady 92/43/EWG z dnia 21 maja 1992 r. w sprawie ochrony siedlisk przyrodniczych oraz dzikiej fauny i flory (Dz. Urz. WE L 206 z 22.07.1992, str. 7, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 2, str. 102); 4) dyrektywy Rady 96/59/WE z dnia 16 września 1996 r. w sprawie unieszkodliwiania polichlorowanych bifenyli i polichlorowanych trifenyli (PCB/PCT) (Dz. Urz. WE L 243 z 24.09.1996, str. 31, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 3, str. 75); 5) (uchylony) 6) dyrektywy 1999/94/WE Parlamentu Europejskiego i Rady z dnia 13 grudnia 1999 r. odnoszącej się do dostępności dla konsumentów informacji o zużyciu paliwa i emisjach CO2 w odniesieniu do obrotu nowymi samochodami osobowymi (Dz. Urz. WE L 12 z 18.01.2000, str. 16, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 5, str. 3); 7) dyrektywy Parlamentu Europejskiego i Rady 2000/53/WE z dnia 18 września 2000 r. w sprawie pojazdów wycofanych z eksploatacji (Dz. Urz. WE L 269 z 21.10.2000, str. 34, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 5, str. 224);"
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia następujących dyrektyw Unii Europejskiej: 1) dyrektywy Rady 87/217/EWG z dnia 19 marca 1987 r. w sprawie ograniczania zanieczyszczenia środowiska azbestem i zapobiegania temu zanieczyszczeniu (Dz. Urz. WE L 85 z 28.03.1987, str. 40, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 13, t. 8, str. 269); 2) dyrektywy Rady 91/692/EWG z dnia 23 grudnia 1991 r. normalizującej i racjonalizującej sprawozdania w sprawie wykonywania niektórych dyrektyw odnoszących się do środowiska (Dz. Urz. WE L 377 z 31.12.1991, str. 48, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 5, t. 2, str. 10); 3) dyrektywy Rady 92/43/EWG z dnia 21 maja 1992 r. w sprawie ochrony siedlisk przyrodniczych oraz dzikiej fauny i flory (Dz. Urz. WE L 206 z 22.07.1992, str. 7, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 2, str. 102); 4) dyrektywy Rady 96/59/WE z dnia 16 września 1996 r. w sprawie unieszkodliwiania polichlorowanych bifenyli i polichlorowanych trifenyli (PCB/PCT) (Dz. Urz. WE L 243 z 24.09.1996, str. 31, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 3, str. 75); 5) (uchylony) 6) dyrektywy 1999/94/WE Parlamentu Europejskiego i Rady z dnia 13 grudnia 1999 r. odnoszącej się do dostępności dla konsumentów informacji o zużyciu paliwa i emisjach CO2 w odniesieniu do"
     },
     {
       "numer": 2,
@@ -130,10 +130,11 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1453.",
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1453, 1604.",
     "Przepis uchylający pkt 18 i 19 w art. 401 wejdzie w życie z dn. 1.01.2030 r. (Dz. U. z 2025 r. poz. 303).",
     "Zmiana we wprow. do wyliczenia w ust. 9c w art, 401c wejdzie w życie z dn. 1.01.2030 r. (Dz. U. z 2025 r. poz. 303).",
     "Przepis uchylający ust. 1 oraz nowe brzmienie ust. 3 i 4 w art. 421d wejdą w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
-    "Nowe brzmienie ust. 5 w art. 421d wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176)."
+    "Nowe brzmienie ust. 5 w art. 421d wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Przepis uchylający ust. 7 w art. 421l wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1604)."
   ]
 }

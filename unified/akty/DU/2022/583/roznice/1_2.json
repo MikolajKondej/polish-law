@@ -1,0 +1,130 @@
+{
+  "schemat": 1,
+  "id": "DU/2022/583",
+  "tytul": "Ustawa z dnia 12 marca 2022 r. o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-06T00:24:46+00:00",
+    "do": "2026-12-06T00:24:52+00:00",
+    "sha256": "59edb9245eeca4f58bb479eeee381d769031b44da0bc261f2bd8ab69003fba66"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-10T18:39:10+00:00",
+    "do": "2026-12-10T18:39:13+00:00",
+    "sha256": "f26d28c36c5c05867a688b9d6aa70d988c7d0269e7bd88ff0dcdfe7431f6db9f"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 5,
+    "usunieto": 3,
+    "zmieniono": 1
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2022/583#art_21a/ust_3@traci_moc",
+      "cytat": "art. 21a ust. 3",
+      "przed": null,
+      "po": "[Do poręczenia i gwarancji stosuje się art. 2b ust. 1 i odpowiednio art. 34ca ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2022/583#art_21a/ust_3",
+      "cytat": "art. 21a ust. 3",
+      "przed": "Do poręczenia i gwarancji stosuje się art. 2b ust. 1 i odpowiednio art. 34ca ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2022/583#art_21a/ust_3~nowe@wejdzie_w_zycie",
+      "cytat": "art. 21a ust. 3",
+      "przed": null,
+      "po": "<Do poręczenia i gwarancji stosuje się przepisy art. 2b ust. 1, art. 34ca, art. 34i i art. 47a ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2022/583#art_21c/ust_4",
+      "cytat": "art. 21c ust. 4",
+      "przed": "Za zobowiązania Banku Gospodarstwa Krajowego z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji, o których mowa w ust. 1, mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z zastrzeżeniem, że przepisu art. 7 ust. 2 pkt 2 tej ustawy, w zakresie, w jakim wymaga się, aby środki przeznaczone na spłatę kredytu pochodziły ze źródeł innych niż budżet państwa, oraz art. 8 tej ustawy nie stosuje się.",
+      "po": "Za zobowiązania Banku Gospodarstwa Krajowego z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji, o których mowa w ust. 1, mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z zastrzeżeniem, że przepisu [art. 7 ust. 2 pkt 2] <art. 7 ust. 2 pkt 1> tej ustawy, w zakresie, w jakim wymaga się, aby środki przeznaczone na spłatę kredytu pochodziły ze źródeł innych niż budżet państwa, oraz art. 8 tej ustawy nie stosuje się.",
+      "slowa": [
+        [
+          "=",
+          "Za zobowiązania Banku Gospodarstwa Krajowego z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji, o których mowa w ust. 1, mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z zastrzeżeniem, że przepisu "
+        ],
+        [
+          "-",
+          "art."
+        ],
+        [
+          "+",
+          "art."
+        ],
+        [
+          "=",
+          " 7 ust. 2 pkt "
+        ],
+        [
+          "+",
+          "2 tej ustawy, w "
+        ],
+        [
+          "=",
+          "2"
+        ],
+        [
+          "+",
+          " w jakim"
+        ],
+        [
+          "=",
+          " tej ustawy, w zakresie, w jakim wymaga się, aby środki przeznaczone na spłatę kredytu pochodziły ze źródeł innych niż budżet państwa, oraz art. 8 tej ustawy nie stosuje się."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2022/583#art_21d/ust_3",
+      "cytat": "art. 21d ust. 3",
+      "przed": "Minister właściwy do spraw gospodarki w porozumieniu z ministrem właściwym do spraw finansów publicznych zatwierdza plan finansowy FGK w terminie do dnia 31 lipca roku poprzedzającego rok, w którym plan finansowy FGK ma obowiązywać.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2022/583#art_21d/ust_3@traci_moc",
+      "cytat": "art. 21d ust. 3",
+      "przed": null,
+      "po": "[Minister właściwy do spraw gospodarki w porozumieniu z ministrem właściwym do spraw finansów publicznych zatwierdza plan finansowy FGK w terminie do dnia 31 lipca roku poprzedzającego rok, w którym plan finansowy FGK ma obowiązywać.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2022/583#art_21d/ust_3~nowe@wejdzie_w_zycie",
+      "cytat": "art. 21d ust. 3",
+      "przed": null,
+      "po": "<Minister właściwy do spraw finansów publicznych w porozumieniu z ministrem właściwym do spraw gospodarki zatwierdza plan finansowy FGK w terminie do dnia 31 lipca roku poprzedzającego rok, w którym plan finansowy FGK ma obowiązywać.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2022/583#art_21f",
+      "cytat": "art. 21f",
+      "przed": "W przypadku zapłaty przez Bank Gospodarstwa Krajowego kwoty z tytułu gwarancji lub poręczenia spłaty kredytu lub innego zobowiązania, udzielonych na podstawie art. 21a, Bank Gospodarstwa Krajowego wstępuje, z chwilą zapłaty, w prawa beneficjenta gwarancji lub poręczenia do wysokości dokonanej zapłaty.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2022/583#art_21f@traci_moc",
+      "cytat": "art. 21f",
+      "przed": null,
+      "po": "[W przypadku zapłaty przez Bank Gospodarstwa Krajowego kwoty z tytułu gwarancji lub poręczenia spłaty kredytu lub innego zobowiązania, udzielonych na podstawie art. 21a, Bank Gospodarstwa Krajowego wstępuje, z chwilą zapłaty, w prawa beneficjenta gwarancji lub poręczenia do wysokości dokonanej zapłaty.]",
+      "slowa": null
+    }
+  ]
+}

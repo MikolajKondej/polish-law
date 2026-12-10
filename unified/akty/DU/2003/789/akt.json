@@ -8,14 +8,14 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2003-03-28",
   "data_wejscia_w_zycie": "2003-06-01",
-  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1324.",
+  "data_ostatniej_zmiany": "2026-12-10T12:15:04",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1324, 1604.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20030789Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/789/text/U/D20030789Lj.pdf",
-    "sha256": "60e097845e62fd0e131bccd8bbfde30e618598a72127b3523265e52973075754",
-    "strony": 250,
+    "sha256": "430a3b7ad38976860af14f6b53423ceeb932b782fc49ab24788f98c9319f6184",
+    "strony": 245,
     "jednostek": 3066
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
@@ -106,6 +106,7 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1324."
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1324, 1604.",
+    "Zmiana w ust. 10 w art. 38 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1604)."
   ]
 }
