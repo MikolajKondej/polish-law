@@ -1,0 +1,441 @@
+{
+  "schemat": 1,
+  "id": "DU/2021/464",
+  "tytul": "Ustawa z dnia 21 stycznia 2021 r. o służbie zagranicznej",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-06T00:19:23+00:00",
+    "do": "2026-12-06T00:19:27+00:00",
+    "sha256": "a71bff2b156d83fa01d692c33071c483eb6e421b6d7883fe8ee3c2559eeb8e91"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-11T19:50:08+00:00",
+    "do": "2026-12-11T19:50:12+00:00",
+    "sha256": "1983efc28f59ef09669734cb236accfe212360379a5e8b56ddc9691ec7cc2eb6"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 27,
+    "usunieto": 6,
+    "zmieniono": 4
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_13/pkt_2a@wejdzie_w_zycie",
+      "cytat": "art. 13 pkt 2a",
+      "przed": null,
+      "po": "<personel pomocniczy i personel obsługi, który stanowią:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/464#art_13/pkt_3",
+      "cytat": "art. 13 pkt 3",
+      "przed": "personel pomocniczy;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_13/pkt_2a/lit_a@wejdzie_w_zycie",
+      "cytat": "art. 13 pkt 2a lit. a",
+      "przed": null,
+      "po": "pracownicy krajowi,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/464#art_13/pkt_4",
+      "cytat": "art. 13 pkt 4",
+      "przed": "personel obsługi.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_13/pkt_2a/lit_b@wejdzie_w_zycie",
+      "cytat": "art. 13 pkt 2a lit. b",
+      "przed": null,
+      "po": "pracownicy delegowani.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_13/pkt_3@traci_moc",
+      "cytat": "art. 13 pkt 3",
+      "przed": null,
+      "po": "[personel pomocniczy;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_13/pkt_4@traci_moc",
+      "cytat": "art. 13 pkt 4",
+      "przed": null,
+      "po": "personel obsługi.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/464#art_23/ust_1",
+      "cytat": "art. 23 ust. 1",
+      "przed": "Stopień dyplomatyczny, na czas wykonywania zadań w placówce zagranicznej, nadaje dyplomacie delegowanemu, który spełnia warunki, o których mowa w art. 31 ust. 1 pkt 1 i 5–7, Szef Służby Zagranicznej, w terminie miesiąca od dnia złożenia wniosku. Pracodawca będący jednostką sektora finansów publicznych, występując do Szefa Służby Zagranicznej o nadanie stopnia dyplomatycznego, bierze pod uwagę kwalifikacje, umiejętności oraz przebieg kariery zawodowej dyplomaty delegowanego.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/464#art_23/ust_2",
+      "cytat": "art. 23 ust. 2",
+      "przed": "Czynności z zakresu prawa pracy wobec dyplomatów delegowanych i pracowników delegowanych wykonuje dyrektor generalny urzędu delegującego albo osoba wyznaczona do wykonywania czynności z zakresu prawa pracy w delegującej jednostce sektora finansów publicznych.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/464#art_23/ust_3",
+      "cytat": "art. 23 ust. 3",
+      "przed": "Dyplomaci delegowani otrzymują wynagrodzenie i inne świadczenia określone w ustawie na zasadach przewidzianych dla dyplomatów zawodowych.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_23/ust_1@traci_moc",
+      "cytat": "art. 23 ust. 1",
+      "przed": null,
+      "po": "[Stopień dyplomatyczny, na czas wykonywania zadań w placówce zagranicznej, nadaje dyplomacie delegowanemu, który spełnia warunki, o których mowa w art. 31 ust. 1 pkt 1 i 5–7, Szef Służby Zagranicznej, w terminie miesiąca od dnia złożenia wniosku. Pracodawca będący jednostką sektora finansów publicznych, występując do Szefa Służby Zagranicznej o nadanie stopnia dyplomatycznego, bierze pod uwagę kwalifikacje, umiejętności oraz przebieg kariery zawodowej dyplomaty delegowanego.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/464#art_23/ust_4",
+      "cytat": "art. 23 ust. 4",
+      "przed": "Pracownicy delegowani otrzymują wynagrodzenie i inne świadczenia określone w ustawie na zasadach przewidzianych odpowiednio dla personelu pomocniczego lub personelu obsługi.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_23/ust_1~nowe@wejdzie_w_zycie",
+      "cytat": "art. 23 ust. 1",
+      "przed": null,
+      "po": "<Szef Służby Zagranicznej nadaje dyplomacie delegowanemu, który spełnia warunki, o których mowa w art. 31 ust. 1 pkt 1 i 5–7, stopień dyplomatyczny na czas wykonywania zadań w placówce zagranicznej, w terminie miesiąca od dnia złożenia wniosku przez osobę wykonującą czynności z zakresu prawa pracy w jednostce delegującej. Występując do Szefa Służby Zagranicznej o nadanie stopnia dyplomatycznego, osoba wykonująca czynności z zakresu prawa pracy w jednostce delegującej bierze pod uwagę kwalifikacje, umiejętności oraz przebieg kariery zawodowej dyplomaty delegowanego.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_23/ust_2@traci_moc",
+      "cytat": "art. 23 ust. 2",
+      "przed": null,
+      "po": "[Czynności z zakresu prawa pracy wobec dyplomatów delegowanych i pracowników delegowanych wykonuje dyrektor generalny urzędu delegującego albo osoba wyznaczona do wykonywania czynności z zakresu prawa pracy w delegującej jednostce sektora finansów publicznych.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_23/ust_2~nowe@wejdzie_w_zycie",
+      "cytat": "art. 23 ust. 2",
+      "przed": null,
+      "po": "<Czynności z zakresu prawa pracy wobec dyplomatów delegowanych i pracowników delegowanych wykonuje dyrektor generalny służby zagranicznej w ramach środków finansowych na ten cel, będących w dyspozycji ministra właściwego do spraw zagranicznych.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_23/ust_2a@wejdzie_w_zycie",
+      "cytat": "art. 23 ust. 2a",
+      "przed": null,
+      "po": "<Przepisu ust. 2 nie stosuje się do dyplomatów delegowanych i pracowników delegowanych zatrudnionych w wydziałach lub w zespołach zadaniowych podległych ministrowi innemu niż minister właściwy do spraw zagranicznych, będących odrębnymi jednostkami budżetowymi działającymi w strukturze placówek zagranicznych.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_23/ust_2b@wejdzie_w_zycie",
+      "cytat": "art. 23 ust. 2b",
+      "przed": null,
+      "po": "Czynności z zakresu prawa pracy wobec osób, o których mowa w ust. 2a, wykonuje dyrektor generalny jednostki delegującej w ramach posiadanych środków finansowych.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_23/ust_3@traci_moc",
+      "cytat": "art. 23 ust. 3",
+      "przed": null,
+      "po": "[Dyplomaci delegowani otrzymują wynagrodzenie i inne świadczenia określone w ustawie na zasadach przewidzianych dla dyplomatów zawodowych.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_23/ust_3~nowe@wejdzie_w_zycie",
+      "cytat": "art. 23 ust. 3",
+      "przed": null,
+      "po": "<Dyplomaci delegowani otrzymują wynagrodzenie, urlopy dodatkowe, o których mowa w art. 53i ust. 1 pkt 1 oraz w art. 58 ust. 3 i 5, i inne świadczenia określone w ustawie na zasadach przewidzianych dla dyplomatów zawodowych.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_23/ust_4@traci_moc",
+      "cytat": "art. 23 ust. 4",
+      "przed": null,
+      "po": "[Pracownicy delegowani otrzymują wynagrodzenie i inne świadczenia określone w ustawie na zasadach przewidzianych odpowiednio dla personelu pomocniczego lub personelu obsługi.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_23/ust_4~nowe@wejdzie_w_zycie",
+      "cytat": "art. 23 ust. 4",
+      "przed": null,
+      "po": "<Pracownicy delegowani otrzymują wynagrodzenie, urlopy dodatkowe, o których mowa w art. 53i ust. 1 pkt 1 oraz w art. 58 ust. 3 i 5, i inne świadczenia określone w ustawie na zasadach przewidzianych odpowiednio dla personelu pomocniczego i personelu obsługi.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2021/464#art_23/ust_5",
+      "cytat": "art. 23 ust. 5",
+      "przed": "Pracodawca, o którym mowa w ust. 1, może wystąpić do Szefa Służby Zagranicznej o nadanie dyplomacie delegowanemu wyższego stopnia dyplomatycznego, jeżeli uzasadnia to przebieg jego pracy zawodowej, z tym że takie wystąpienie może nastąpić niewcześniej niż po upływie 2 lat od nadania ostatniego stopnia. Szef Służby Zagranicznej nadaje wyższy stopień dyplomatyczny w terminie miesiąca od dnia złożenia wniosku.",
+      "po": "[Pracodawca, o którym mowa w ust. 1,] <Osoba wykonująca czynności z zakresu prawa pracy w jednostce delegującej> może wystąpić do Szefa Służby Zagranicznej o nadanie dyplomacie delegowanemu wyższego stopnia dyplomatycznego, jeżeli uzasadnia to przebieg jego pracy zawodowej, z tym że takie wystąpienie może nastąpić niewcześniej niż po upływie 2 lat od nadania ostatniego stopnia. Szef Służby Zagranicznej nadaje wyższy stopień dyplomatyczny w terminie miesiąca od dnia złożenia wniosku.",
+      "slowa": [
+        [
+          "-",
+          "Pracodawca,"
+        ],
+        [
+          "+",
+          "Pracodawca,"
+        ],
+        [
+          "=",
+          " o którym mowa w ust. "
+        ],
+        [
+          "-",
+          "1,"
+        ],
+        [
+          "+",
+          "1, może wystąpić do Szefa Służby Zagranicznej o nadanie dyplomacie delegowanemu"
+        ],
+        [
+          "=",
+          " może wystąpić do Szefa Służby Zagranicznej o nadanie dyplomacie delegowanemu wyższego stopnia dyplomatycznego, jeżeli uzasadnia to przebieg jego pracy zawodowej, z tym że takie wystąpienie może nastąpić niewcześniej niż po upływie 2 lat od nadania ostatniego stopnia. Szef Służby Zagranicznej nadaje wyższy stopień dyplomatyczny w terminie miesiąca od dnia złożenia wniosku."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_42b@wejdzie_w_zycie",
+      "cytat": "art. 42b",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_42b/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 42b ust. 1",
+      "przed": null,
+      "po": "<Minister właściwy do spraw zagranicznych może zapewnić wspólną obsługę finansową placówek zagranicznych i powierzyć ją, w drodze zarządzenia, jednostkom mu podległym lub urzędowi, który zapewnia jego obsługę, zwanym dalej „jednostkami obsługującymi”.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_42b/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 42b ust. 2",
+      "przed": null,
+      "po": "Minister właściwy do spraw zagranicznych w zarządzeniu określa w szczególności:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_42b/ust_2/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 42b ust. 2 pkt 1",
+      "przed": null,
+      "po": "placówki zagraniczne objęte wspólną obsługą finansową, zwane dalej „jednostkami obsługiwanymi”;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_42b/ust_2/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 42b ust. 2 pkt 2",
+      "przed": null,
+      "po": "jednostki obsługujące;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_42b/ust_2/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 42b ust. 2 pkt 3",
+      "przed": null,
+      "po": "zakres obowiązków powierzonych jednostkom obsługującym.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_42c@wejdzie_w_zycie",
+      "cytat": "art. 42c",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_42c/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 42c ust. 1",
+      "przed": null,
+      "po": "Zakres wspólnej obsługi finansowej nie może obejmować kompetencji kierowników jednostek obsługiwanych do dysponowania środkami publicznymi oraz zaciągania zobowiązań, a także sporządzania i zatwierdzania planu finansowego oraz dokonywania przeniesień wydatków w tym planie.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_42c/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 42c ust. 2",
+      "przed": null,
+      "po": "W przypadku powierzenia jednostce obsługującej obowiązków z zakresu rachunkowości i sprawozdawczości jednostek obsługiwanych obowiązki te są powierzane w całości.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_42c/ust_3@wejdzie_w_zycie",
+      "cytat": "art. 42c ust. 3",
+      "przed": null,
+      "po": "Jednostka obsługująca ma prawo żądania od jednostki obsługiwanej informacji oraz wglądu w dokumentację w zakresie niezbędnym do wykonywania zadań w ramach wspólnej obsługi finansowej tej jednostki.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_42c/ust_4@wejdzie_w_zycie",
+      "cytat": "art. 42c ust. 4",
+      "przed": null,
+      "po": "Jednostka obsługiwana ma prawo żądania od jednostki obsługującej informacji oraz wglądu w dokumentację w zakresie zadań wykonywanych przez jednostkę obsługującą w ramach wspólnej obsługi finansowej.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/464#art_42c/ust_5@wejdzie_w_zycie",
+      "cytat": "art. 42c ust. 5",
+      "przed": null,
+      "po": "Jednostka obsługująca jest uprawniona do przetwarzania danych osobowych przetwarzanych przez jednostkę obsługiwaną w zakresie i w celu niezbędnych do wykonywania zadań w ramach wspólnej obsługi finansowej tej jednostki.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2021/464#art_58/ust_5",
+      "cytat": "art. 58 ust. 5",
+      "przed": "Członkowi służby zagranicznej, dyplomacie delegowanemu oraz pracownikowi delegowanemu przysługuje jednorazowy urlop dodatkowy w wymiarze 5 dni:",
+      "po": "Członkowi służby zagranicznej [, dyplomacie delegowanemu oraz pracownikowi delegowanemu] przysługuje jednorazowy urlop dodatkowy w wymiarze 5 dni:",
+      "slowa": [
+        [
+          "=",
+          "Członkowi służby "
+        ],
+        [
+          "-",
+          "zagranicznej,"
+        ],
+        [
+          "+",
+          "zagranicznej, dyplomacie"
+        ],
+        [
+          "=",
+          " dyplomacie delegowanemu oraz pracownikowi "
+        ],
+        [
+          "-",
+          "delegowanemu"
+        ],
+        [
+          "+",
+          "przysługuje"
+        ],
+        [
+          "=",
+          " przysługuje jednorazowy urlop dodatkowy w wymiarze 5 dni:"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2021/464#art_58/ust_6",
+      "cytat": "art. 58 ust. 6",
+      "przed": "Do urlopu wypoczynkowego członka służby zagranicznej wykonującego obowiązki służbowe w placówce zagranicznej, dyplomaty delegowanego oraz pracownika delegowanego nie wlicza się przypadających w tym okresie dni niebędących dniami pracy w państwie przyjmującym.",
+      "po": "Do urlopu wypoczynkowego członka służby zagranicznej wykonującego obowiązki służbowe w placówce zagranicznej [, dyplomaty delegowanego oraz pracownika delegowanego] nie wlicza się przypadających w tym okresie dni niebędących dniami pracy w państwie przyjmującym.",
+      "slowa": [
+        [
+          "=",
+          "Do urlopu wypoczynkowego członka służby zagranicznej wykonującego obowiązki służbowe w placówce "
+        ],
+        [
+          "-",
+          "zagranicznej,"
+        ],
+        [
+          "+",
+          "zagranicznej, dyplomaty"
+        ],
+        [
+          "=",
+          " dyplomaty delegowanego oraz pracownika "
+        ],
+        [
+          "-",
+          "delegowanego"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " nie wlicza się przypadających w tym okresie dni niebędących dniami pracy w państwie przyjmującym."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2021/464#art_76/ust_3",
+      "cytat": "art. 76 ust. 3",
+      "przed": "Pracodawcą osób, o których mowa w ust. 2, staje się delegujące ministerstwo lub jednostka sektora finansów publicznych. Osoby te zachowują posiadany stopień dyplomatyczny.",
+      "po": "[Pracodawcą osób, o których mowa w ust. 2, staje się delegujące ministerstwo lub jednostka sektora finansów publicznych.] Osoby [te] <, o których mowa w ust. 2,> zachowują posiadany stopień dyplomatyczny.",
+      "slowa": [
+        [
+          "-",
+          "Pracodawcą"
+        ],
+        [
+          "+",
+          "Pracodawcą"
+        ],
+        [
+          "=",
+          " osób, o których mowa w ust. 2, staje się delegujące ministerstwo lub jednostka sektora finansów "
+        ],
+        [
+          "-",
+          "publicznych."
+        ],
+        [
+          "+",
+          "publicznych."
+        ],
+        [
+          "=",
+          " Osoby "
+        ],
+        [
+          "-",
+          "te"
+        ],
+        [
+          "+",
+          "te zachowują posiadany stopień dyplomatyczny."
+        ],
+        [
+          "=",
+          " zachowują posiadany stopień dyplomatyczny."
+        ]
+      ]
+    }
+  ]
+}

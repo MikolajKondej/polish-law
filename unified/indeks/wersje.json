@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-10T18:40:46+00:00",
+  "wygenerowano": "2026-12-11T19:51:25+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": {
     "DU/2025/621": [
@@ -1194,7 +1194,7 @@
     "DU/2021/464": [
       {
         "wersja": 1,
-        "aktualna": true,
+        "aktualna": false,
         "od": "2026-12-06T00:19:23+00:00",
         "do": "2026-12-06T00:19:27+00:00",
         "sha256": "a71bff2b156d83fa01d692c33071c483eb6e421b6d7883fe8ee3c2559eeb8e91",
@@ -1203,9 +1203,25 @@
         "daty_szacowane": false,
         "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 788.",
         "jednostek": 609,
+        "md": "akty/DU/2021/464/wersje/1.md",
+        "jsonl": "akty/DU/2021/464/wersje/1.jsonl",
+        "roznice": null
+      },
+      {
+        "wersja": 2,
+        "aktualna": true,
+        "od": "2026-12-11T19:50:08+00:00",
+        "do": "2026-12-11T19:50:12+00:00",
+        "sha256": "1983efc28f59ef09669734cb236accfe212360379a5e8b56ddc9691ec7cc2eb6",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2021/464/text/U/D20210464Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-11T14:33:44",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 788, 1590.",
+        "jednostek": 630,
         "md": "akty/DU/2021/464/akt.md",
         "jsonl": "akty/DU/2021/464/jednostki.jsonl",
-        "roznice": null
+        "roznice": "akty/DU/2021/464/roznice/1_2.md",
+        "roznice_json": "akty/DU/2021/464/roznice/1_2.json"
       }
     ],
     "DU/2021/432": [
@@ -11400,7 +11416,7 @@
     "DU/1997/557": [
       {
         "wersja": 1,
-        "aktualna": true,
+        "aktualna": false,
         "od": "2026-12-05T20:37:45+00:00",
         "do": "2026-12-09T11:52:16+00:00",
         "sha256": "9c87e2d4630b51454977cbf1df4dd2c6d7c00d12bf489a32ab7d1e75f284ce58",
@@ -11409,9 +11425,25 @@
         "daty_szacowane": false,
         "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1307.",
         "jednostek": 2430,
+        "md": "akty/DU/1997/557/wersje/1.md",
+        "jsonl": "akty/DU/1997/557/wersje/1.jsonl",
+        "roznice": null
+      },
+      {
+        "wersja": 2,
+        "aktualna": true,
+        "od": "2026-12-11T19:49:54+00:00",
+        "do": "2026-12-11T19:49:58+00:00",
+        "sha256": "782450d5672c7ddf134b2551ba1fe5bd86a13ae9a502c57d3ba31826543fd48a",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/557/text/U/D19970557Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-11T14:31:43",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1307, 1592.",
+        "jednostek": 2432,
         "md": "akty/DU/1997/557/akt.md",
         "jsonl": "akty/DU/1997/557/jednostki.jsonl",
-        "roznice": null
+        "roznice": "akty/DU/1997/557/roznice/1_2.md",
+        "roznice_json": "akty/DU/1997/557/roznice/1_2.json"
       }
     ],
     "DU/1997/555": [

@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-10T18:40:46+00:00",
+  "wygenerowano": "2026-12-11T19:51:25+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -283,14 +283,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2021,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 788.",
-      "jednostek": 609,
-      "sha256": "a71bff2b156d83fa01d692c33071c483eb6e421b6d7883fe8ee3c2559eeb8e91",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 788, 1590.",
+      "jednostek": 630,
+      "sha256": "1983efc28f59ef09669734cb236accfe212360379a5e8b56ddc9691ec7cc2eb6",
       "katalog": "akty/DU/2021/464",
       "md": "akty/DU/2021/464/akt.md",
       "json": "akty/DU/2021/464/akt.json",
       "jednostki": "akty/DU/2021/464/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2021/97",

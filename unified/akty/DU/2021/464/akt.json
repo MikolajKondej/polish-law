@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2021-01-21",
   "data_wejscia_w_zycie": "2021-06-16",
-  "data_ostatniej_zmiany": "2026-12-01T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 788.",
+  "data_ostatniej_zmiany": "2026-12-11T14:33:44",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 788, 1590.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20210464Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2021/464/text/U/D20210464Lj.pdf",
-    "sha256": "a71bff2b156d83fa01d692c33071c483eb6e421b6d7883fe8ee3c2559eeb8e91",
-    "strony": 50,
-    "jednostek": 609
+    "sha256": "1983efc28f59ef09669734cb236accfe212360379a5e8b56ddc9691ec7cc2eb6",
+    "strony": 52,
+    "jednostek": 630
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -34,6 +34,14 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 788."
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 788, 1590.",
+    "Dodany pkt 2a i przepisy uchylające pkt 3 i 4 w art. 13 wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1590).",
+    "Nowe brzmienia ust. 1 i 2 w art. 23 wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1590).",
+    "Dodane ust. 2a i 2b w art. 23 wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1590).",
+    "Nowe brzmienia ust. 3 i 4 w art. 23 wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1590).",
+    "Zmiana w ust. 5 w art. 23 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1590).",
+    "Dodane art. 42b i 42c wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1590).",
+    "Zmiany (skreślenie wyrazów) we wprowadz. do wylicz. w ust. 5 i w ust. 6 w art. 58 wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1590).",
+    "Skreślenie zd. pierwszego oraz zmiana w zd. drugim w ust. 3 w art. 76 wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1590)."
   ]
 }

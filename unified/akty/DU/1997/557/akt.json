@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "1997-06-06",
   "data_wejscia_w_zycie": "1998-09-01",
-  "data_ostatniej_zmiany": "2026-12-02T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1307.",
+  "data_ostatniej_zmiany": "2026-12-11T14:31:43",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1307, 1592.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D19970557Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/557/text/U/D19970557Lj.pdf",
-    "sha256": "9c87e2d4630b51454977cbf1df4dd2c6d7c00d12bf489a32ab7d1e75f284ce58",
-    "strony": 200,
-    "jednostek": 2430
+    "sha256": "782450d5672c7ddf134b2551ba1fe5bd86a13ae9a502c57d3ba31826543fd48a",
+    "strony": 195,
+    "jednostek": 2432
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -42,6 +42,8 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1307."
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1307, 1592.",
+    "Nowe brzmienie pkt 1 w § 1 w art. 43la wejdzie w życie z dn. 3.06.2027 r. (Dz. U. z 2026 r. poz. 1592).",
+    "Nowe brzmienia pkt 2 oraz części wspólnej w § 6 w art. 43la wejdą w życie z dn. 3.06.2027 r. (Dz. U. z 2026 r. poz. 1592)."
   ]
 }
