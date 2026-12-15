@@ -1,0 +1,3318 @@
+{
+  "schemat": 1,
+  "id": "DU/2025/621",
+  "tytul": "Ustawa z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-06T00:45:59+00:00",
+    "do": "2026-12-06T00:46:03+00:00",
+    "sha256": "62cb831058c5d3e3efe99669b1115b53007b34af8ad6f79fbaad5b7410d12002"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-15T23:45:53+00:00",
+    "do": "2026-12-15T23:45:59+00:00",
+    "sha256": "16656c0e1b93b442d4c010d3b808cd0cb4db726f1a63609356658dd08e000407"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 5,
+    "usunieto": 123,
+    "zmieniono": 69
+  },
+  "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_1/ust_3",
+      "cytat": "art. 1 ust. 3",
+      "przed": "Ustawa określa również szczególne działania w zakresie aktywizacji zawodowej i integracji społecznej cudzoziemców finansowane ze środków Funduszu Pracy, o którym mowa w art. 257 ust. 1 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620).",
+      "po": "Ustawa określa również szczególne działania w zakresie aktywizacji zawodowej i integracji społecznej cudzoziemców finansowane ze środków Funduszu Pracy, o którym mowa w art. 257 ust. 1 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620, z późn. zm.).",
+      "slowa": [
+        [
+          "=",
+          "Ustawa określa również szczególne działania w zakresie aktywizacji zawodowej i integracji społecznej cudzoziemców finansowane ze środków Funduszu Pracy, o którym mowa w art. 257 ust. 1 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. "
+        ],
+        [
+          "-",
+          "620)."
+        ],
+        [
+          "+",
+          "620)."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_1/ust_4/pkt_3",
+      "cytat": "art. 1 ust. 4 pkt 3",
+      "przed": "świadczeń wolontariuszy wykonywanych na zasadach określonych w ustawie z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2024 r. poz. 1491, 1761 i 1940);",
+      "po": "świadczeń wolontariuszy wykonywanych na zasadach określonych w ustawie z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338 oraz z 2026 r. poz. 1040);",
+      "slowa": [
+        [
+          "=",
+          "świadczeń wolontariuszy wykonywanych na zasadach określonych w ustawie z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "1491,"
+        ],
+        [
+          "+",
+          "1491,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "1761"
+        ],
+        [
+          "+",
+          "1761"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "i"
+        ],
+        [
+          "+",
+          "i"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "1940);"
+        ],
+        [
+          "+",
+          "1940);"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_1/ust_4/pkt_4",
+      "cytat": "art. 1 ust. 4 pkt 4",
+      "przed": "wykonywania zadań w ramach stażu, o którym mowa w art. 3 pkt 16a ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2024 r. poz. 769, 1222 i 1688 oraz z 2025 r. poz. 619), przez cudzoziemca, który przebywa na terytorium Rzeczypospolitej Polskiej na podstawie wizy wydanej w celu, o którym mowa w art. 60 ust. 1 pkt 13a tej ustawy, lub posiada zezwolenie na pobyt czasowy dla stażysty, o którym mowa w art. 157a tej ustawy;",
+      "po": "wykonywania zadań w ramach stażu, o którym mowa w art. 3 pkt 16a ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. 1079 i 1794 oraz z 2026 r. poz. 203), przez cudzoziemca, który przebywa na terytorium Rzeczypospolitej Polskiej na podstawie wizy wydanej w celu, o którym mowa w art. 60 ust. 1 pkt 13a tej ustawy, lub posiada zezwolenie na pobyt czasowy dla stażysty, o którym mowa w art. 157a tej ustawy;",
+      "slowa": [
+        [
+          "=",
+          "wykonywania zadań w ramach stażu, o którym mowa w art. 3 pkt 16a ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024 r. poz. 769, 1222 i 1688 oraz z "
+        ],
+        [
+          "=",
+          "2025 r. poz. "
+        ],
+        [
+          "-",
+          "619),"
+        ],
+        [
+          "+",
+          "769, 1222 i 1688 oraz z 2025 r. poz."
+        ],
+        [
+          "=",
+          " przez cudzoziemca, który przebywa na terytorium Rzeczypospolitej Polskiej na podstawie wizy wydanej w celu, o którym mowa w art. 60 ust. 1 pkt 13a tej ustawy, lub posiada zezwolenie na pobyt czasowy dla stażysty, o którym mowa w art. 157a tej ustawy;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_3/ust_1/pkt_1",
+      "cytat": "art. 3 ust. 1 pkt 1",
+      "przed": "jest członkiem rodziny, w rozumieniu art. 2 pkt 4 lit. a ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2024 r. poz. 633 i 1688 oraz z 2025 r. poz. 619), obywatela państwa członkowskiego Unii Europejskiej lub państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, przebywającym z nim na terytorium Rzeczypospolitej Polskiej;",
+      "po": "jest członkiem rodziny, w rozumieniu art. 2 pkt 4 lit. a ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2026 r. poz. 1065), obywatela państwa członkowskiego Unii Europejskiej lub państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, przebywającym z nim na terytorium Rzeczypospolitej Polskiej;",
+      "slowa": [
+        [
+          "=",
+          "jest członkiem rodziny, w rozumieniu art. 2 pkt 4 lit. a ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "633 i 1688 oraz z 2025 r. poz. 619),"
+        ],
+        [
+          "+",
+          "633"
+        ],
+        [
+          "=",
+          " obywatela państwa członkowskiego Unii Europejskiej lub państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, przebywającym z nim na terytorium Rzeczypospolitej Polskiej;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_3/ust_1/pkt_13",
+      "cytat": "art. 3 ust. 1 pkt 13",
+      "przed": "posiada ważne zaświadczenie wydane na podstawie art. 35 ust. 1 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 223, 389 i 619);",
+      "po": "posiada ważne zaświadczenie wydane na podstawie art. 35 ust. 1 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2026 r. poz. 862);",
+      "slowa": [
+        [
+          "=",
+          "posiada ważne zaświadczenie wydane na podstawie art. 35 ust. 1 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej (Dz. U. z "
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "223, 389 i 619);"
+        ],
+        [
+          "+",
+          "223,"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2025/621#art_3/ust_1/pkt_18",
+      "cytat": "art. 3 ust. 1 pkt 18",
+      "przed": null,
+      "po": "przebywa na terytorium Rzeczypospolitej Polskiej na podstawie art. 108 ust. 1 pkt 2, art. 206 ust. 1 pkt 2 lub art. 222a ust. 1 pkt 2 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, jeżeli bezpośrednio przed złożeniem wniosku spełniał warunki, o których mowa w pkt 14–17.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_3/ust_1/pkt_18@traci_moc",
+      "cytat": "art. 3 ust. 1 pkt 18",
+      "przed": "[przebywa na terytorium Rzeczypospolitej Polskiej na podstawie art. 108 ust. 1 pkt 2 lub art. 206 ust. 1 pkt 2 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach lub na podstawie umieszczonego w dokumencie podróży odcisku stempla, który potwierdza złożenie wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego Unii Europejskiej, jeżeli bezpośrednio przed złożeniem wniosku spełniał warunki, o których mowa w pkt 14–17.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_3/ust_1/pkt_18~nowe@wejdzie_w_zycie",
+      "cytat": "art. 3 ust. 1 pkt 18",
+      "przed": "<przebywa na terytorium Rzeczypospolitej Polskiej na podstawie art. 108 ust. 1 pkt 2, art. 206 ust. 1 pkt 2 lub art. 222a ust. 1 pkt 2 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, jeżeli bezpośrednio przed złożeniem wniosku spełniał warunki, o których mowa w pkt 14–17.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_3/ust_2/pkt_6/lit_d",
+      "cytat": "art. 3 ust. 2 pkt 6 lit. d",
+      "przed": "wykonuje pracę w zawodzie wymagającym wysokich kwalifikacji na rzecz podmiotu powierzającego mu pracę, z którym zawarł na okres przynajmniej 6 miesięcy umowę o pracę, umowę o pracę nakładczą lub umowę cywilnoprawną, na podstawie której wykonuje pracę, świadczy usługi lub pozostaje w stosunku służbowym, i złożył wniosek o udzielenie zezwolenia na pobyt czasowy, o którym mowa w art. 137a tej ustawy.",
+      "po": "wykonuje pracę w zawodzie wymagającym wysokich kwalifikacji na rzecz podmiotu powierzającego mu pracę, z którym zawarł na okres przynajmniej 6 miesięcy umowę o pracę, umowę o pracę nakładczą lub umowę cywilno-prawną, na podstawie której wykonuje pracę, świadczy usługi lub pozostaje w stosunku służbowym, i złożył wniosek o udzielenie zezwolenia na pobyt czasowy, o którym mowa w art. 137a tej ustawy.",
+      "slowa": [
+        [
+          "=",
+          "wykonuje pracę w zawodzie wymagającym wysokich kwalifikacji na rzecz podmiotu powierzającego mu pracę, z którym zawarł na okres przynajmniej 6 miesięcy umowę o pracę, umowę o pracę nakładczą lub umowę "
+        ],
+        [
+          "-",
+          "cywilnoprawną,"
+        ],
+        [
+          "+",
+          "cywilnoprawną,"
+        ],
+        [
+          "=",
+          " na podstawie której wykonuje pracę, świadczy usługi lub pozostaje w stosunku służbowym, i złożył wniosek o udzielenie zezwolenia na pobyt czasowy, o którym mowa w art. 137a tej ustawy."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2025/621#art_3/ust_3/pkt_2",
+      "cytat": "art. 3 ust. 3 pkt 2",
+      "przed": null,
+      "po": "na podstawie art. 108 ust. 1 pkt 2, art. 206 ust. 1 pkt 2 lub art. 222a ust. 1 pkt 2 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, jeżeli bezpośrednio przed złożeniem wniosku był uprawniony do wykonywania pracy na terytorium Rzeczypospolitej Polskiej, lub",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_3/ust_3/pkt_2@traci_moc",
+      "cytat": "art. 3 ust. 3 pkt 2",
+      "przed": "[na podstawie art. 108 ust. 1 pkt 2 lub art. 206 ust. 1 pkt 2 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, lub na podstawie umieszczonego w dokumencie podróży odcisku stempla, który potwierdza złożenie wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego Unii Europejskiej, jeżeli bezpośrednio przed złożeniem wniosku był uprawniony do wykonywania pracy na terytorium Rzeczypospolitej Polskiej, lub]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_3/ust_3/pkt_2~nowe@wejdzie_w_zycie",
+      "cytat": "art. 3 ust. 3 pkt 2",
+      "przed": "<na podstawie art. 108 ust. 1 pkt 2, art. 206 ust. 1 pkt 2 lub art. 222a ust. 1 pkt 2 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, jeżeli bezpośrednio przed złożeniem wniosku był uprawniony do wykonywania pracy na terytorium Rzeczypospolitej Polskiej, lub >",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_3/ust_5/pkt_2",
+      "cytat": "art. 3 ust. 5 pkt 2",
+      "przed": "jest absolwentem szkoły ponadpodstawowej, o której mowa w art. 18 ust. 1 pkt 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2024 r. poz. 737, z późn. zm.), oraz posiada uzyskane w Rzeczypospolitej Polskiej dokumenty potwierdzające posiadanie kwalifikacji zawodowych, lub",
+      "po": "jest absolwentem szkoły ponadpodstawowej, o której mowa w art. 18 ust. 1 pkt 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2026 r. poz. 820, 904, 982, 1036 i 1123), oraz posiada uzyskane w Rzeczypospolitej Polskiej dokumenty potwierdzające posiadanie kwalifikacji zawodowych, lub",
+      "slowa": [
+        [
+          "=",
+          "jest absolwentem szkoły ponadpodstawowej, o której mowa w art. 18 ust. 1 pkt 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "737,"
+        ],
+        [
+          "+",
+          "737,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "z"
+        ],
+        [
+          "+",
+          "z"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "późn."
+        ],
+        [
+          "+",
+          "późn."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "zm.),"
+        ],
+        [
+          "+",
+          "zm.), oraz posiada"
+        ],
+        [
+          "=",
+          " oraz posiada uzyskane w Rzeczypospolitej Polskiej dokumenty potwierdzające posiadanie kwalifikacji zawodowych, lub"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_3/ust_5/pkt_3",
+      "cytat": "art. 3 ust. 5 pkt 3",
+      "przed": "jest absolwentem studiów, o którym mowa w art. 77 ust. 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, 1871 i 1897 oraz z 2025 r. poz. 619 i 620), który ukończył studia w uczelni mającej siedzibę na terytorium Rzeczypospolitej Polskiej, lub",
+      "po": "jest absolwentem studiów, o którym mowa w art. 77 ust. 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2026 r. poz. 1362), który ukończył studia w uczelni mającej siedzibę na terytorium Rzeczypospolitej Polskiej, lub",
+      "slowa": [
+        [
+          "=",
+          "jest absolwentem studiów, o którym mowa w art. 77 ust. 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "1571, 1871 i 1897 oraz z 2025 r. poz. 619 i 620),"
+        ],
+        [
+          "+",
+          "1571,"
+        ],
+        [
+          "=",
+          " który ukończył studia w uczelni mającej siedzibę na terytorium Rzeczypospolitej Polskiej, lub"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_4/ust_4",
+      "cytat": "art. 4 ust. 4",
+      "przed": "Podmiot powierzający pracę cudzoziemcowi przechowuje kopie dokumentów uprawniających do pobytu na tery-torium Rzeczypospolitej Polskiej przez cały okres wykonywania pracy przez cudzoziemca oraz przez okres, o którym mowa w ust. 6.",
+      "po": "Podmiot powierzający pracę cudzoziemcowi przechowuje kopie dokumentów uprawniających do pobytu na terytorium Rzeczypospolitej Polskiej przez cały okres wykonywania pracy przez cudzoziemca oraz przez okres, o którym mowa w ust. 6.",
+      "slowa": [
+        [
+          "=",
+          "Podmiot powierzający pracę cudzoziemcowi przechowuje kopie dokumentów uprawniających do pobytu na "
+        ],
+        [
+          "-",
+          "tery-torium"
+        ],
+        [
+          "+",
+          "tery-torium"
+        ],
+        [
+          "=",
+          " Rzeczypospolitej Polskiej przez cały okres wykonywania pracy przez cudzoziemca oraz przez okres, o którym mowa w ust. 6."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_5/ust_4",
+      "cytat": "art. 5 ust. 4",
+      "przed": "Podmiot powierzający pracę cudzoziemcowi na podstawie stosunku pracy, stosunku służbowego, umowy o pracę nakładczą, umowy cywilnoprawnej lub w okresie członkostwa w rolniczej spółdzielni produkcyjnej, spółdzielni kółek rolniczych lub spółdzielni usług rolniczych, informuje go w formie pisemnej, w języku zrozumiałym dla cudzoziemca, o prawie wstępowania do związków zawodowych, przysługującym mu na podstawie ustawy z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2025 r. poz. 440). Przepisy ust. 2 i 3 stosuje się odpowiednio.",
+      "po": "Podmiot powierzający pracę cudzoziemcowi na podstawie stosunku pracy, stosunku służbowego, umowy o pracę nakładczą, umowy cywilnoprawnej lub w okresie członkostwa w rolniczej spółdzielni produkcyjnej, spółdzielni kółek rolniczych lub spółdzielni usług rolniczych, informuje go w formie pisemnej, w języku zrozumiałym dla cudzoziemca, o prawie wstępowania do związków zawodowych, przysługującym mu na podstawie ustawy z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2026 r. poz. 549 i 1340). Przepisy ust. 2 i 3 stosuje się odpowiednio.",
+      "slowa": [
+        [
+          "=",
+          "Podmiot powierzający pracę cudzoziemcowi na podstawie stosunku pracy, stosunku służbowego, umowy o pracę nakładczą, umowy cywilnoprawnej lub w okresie członkostwa w rolniczej spółdzielni produkcyjnej, spółdzielni kółek rolniczych lub spółdzielni usług rolniczych, informuje go w formie pisemnej, w języku zrozumiałym dla cudzoziemca, o prawie wstępowania do związków zawodowych, przysługującym mu na podstawie ustawy z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z "
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "440)."
+        ],
+        [
+          "+",
+          "440). Przepisy ust."
+        ],
+        [
+          "=",
+          " Przepisy ust. 2 i 3 stosuje się odpowiednio."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_5a/ust_9",
+      "cytat": "art. 5a ust. 9",
+      "przed": "Zakład Ubezpieczeń Społecznych udostępnia dane o objęciu ubezpieczeniami społecznymi cudzoziemca, którego dotyczy powiadomienie o powierzeniu pracy cudzoziemcowi, lub o zgłoszeniu umowy o dzieło, o której mowa w art. 36 ust. 17 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199), zawartej z tym cudzoziemcem, w drodze teletransmisji danych: – w celu realizacji ich zadań ustawowych.",
+      "po": "Zakład Ubezpieczeń Społecznych udostępnia dane o objęciu ubezpieczeniami społecznymi cudzoziemca, którego dotyczy powiadomienie o powierzeniu pracy cudzoziemcowi, lub o zgłoszeniu umowy o dzieło, o której mowa w art. 36 ust. 17 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 1474), zawartej z tym cudzoziemcem, w drodze teletransmisji danych: – w celu realizacji ich zadań ustawowych.",
+      "slowa": [
+        [
+          "=",
+          "Zakład Ubezpieczeń Społecznych udostępnia dane o objęciu ubezpieczeniami społecznymi cudzoziemca, którego dotyczy powiadomienie o powierzeniu pracy cudzoziemcowi, lub o zgłoszeniu umowy o dzieło, o której mowa w art. 36 ust. 17 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. "
+        ],
+        [
+          "-",
+          "199),"
+        ],
+        [
+          "+",
+          "199),"
+        ],
+        [
+          "=",
+          " zawartej z tym cudzoziemcem, w drodze teletransmisji danych: – w celu realizacji ich zadań ustawowych."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_6/ust_3",
+      "cytat": "art. 6 ust. 3",
+      "przed": "W sprawach, w których organem właściwym jest starosta, może on, w formie pisemnej, upoważnić dyrektora powiatowego urzędu pracy lub na jego wniosek innych pracowników tego urzędu do załatwiania w jego imieniu spraw określonych w ustawie, w tym wydawania decyzji administracyjnych i postanowień w trybie przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572).",
+      "po": "W sprawach, w których organem właściwym jest starosta, może on, w formie pisemnej, upoważnić dyrektora powiatowego urzędu pracy lub na jego wniosek innych pracowników tego urzędu do załatwiania w jego imieniu spraw określonych w ustawie, w tym wydawania decyzji administracyjnych i postanowień w trybie przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).",
+      "slowa": [
+        [
+          "=",
+          "W sprawach, w których organem właściwym jest starosta, może on, w formie pisemnej, upoważnić dyrektora powiatowego urzędu pracy lub na jego wniosek innych pracowników tego urzędu do załatwiania w jego imieniu spraw określonych w ustawie, w tym wydawania decyzji administracyjnych i postanowień w trybie przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "572)."
+        ],
+        [
+          "+",
+          "572)."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_9/ust_1/pkt_1/lit_j",
+      "cytat": "art. 9 ust. 1 pkt 1 lit. j",
+      "przed": "rodzaj działalności, w zakresie której cudzoziemiec będzie wykonywał pracę, określony według klasyfikacji ustalonej w przepisach wydanych na podstawie art. 40 ust. 2 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799);",
+      "po": "rodzaj działalności, w zakresie której cudzoziemiec będzie wykonywał pracę, określony według klasyfikacji ustalonej w przepisach wydanych na podstawie art. 40 ust. 2 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2026 r. poz. 851);",
+      "slowa": [
+        [
+          "=",
+          "rodzaj działalności, w zakresie której cudzoziemiec będzie wykonywał pracę, określony według klasyfikacji ustalonej w przepisach wydanych na podstawie art. 40 ust. 2 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "1799);"
+        ],
+        [
+          "+",
+          "1799);"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_9/ust_6",
+      "cytat": "art. 9 ust. 6",
+      "przed": "Oświadczenie, o którym mowa w ust. 4 pkt 1, podmiot powierzający pracę cudzoziemcowi podpisuje nie wcześniej niż 30 dni przed dniem złożenia wniosku o wydanie zezwolenia na pracę.",
+      "po": "Oświadczenie, o którym mowa w ust. 4 pkt 1, podmiot powierzający pracę cudzoziemcowi podpisuje niewcześniej niż 30 dni przed dniem złożenia wniosku o wydanie zezwolenia na pracę.",
+      "slowa": [
+        [
+          "=",
+          "Oświadczenie, o którym mowa w ust. 4 pkt 1, podmiot powierzający pracę cudzoziemcowi podpisuje "
+        ],
+        [
+          "-",
+          "nie wcześniej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 30 dni przed dniem złożenia wniosku o wydanie zezwolenia na pracę."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_10/ust_5",
+      "cytat": "art. 10 ust. 5",
+      "przed": "Minister właściwy do spraw pracy określi, w drodze rozporządzenia, wysokość opłaty, o której mowa w ust. 1, nie większą niż: – biorąc pod uwagę okres wykonywania pracy przez cudzoziemca oraz szacowany przeciętny koszt postępowania w sprawie wydania zezwolenia na pracę.",
+      "po": "Minister właściwy do spraw pracy określi, w drodze rozporządzenia, wysokość opłaty, o której mowa w ust. 1, niewiększą niż: – biorąc pod uwagę okres wykonywania pracy przez cudzoziemca oraz szacowany przeciętny koszt postępowania w sprawie wydania zezwolenia na pracę.",
+      "slowa": [
+        [
+          "=",
+          "Minister właściwy do spraw pracy określi, w drodze rozporządzenia, wysokość opłaty, o której mowa w ust. 1, "
+        ],
+        [
+          "-",
+          "nie większą"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż: – biorąc pod uwagę okres wykonywania pracy przez cudzoziemca oraz szacowany przeciętny koszt postępowania w sprawie wydania zezwolenia na pracę."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_13/ust_1/pkt_1/lit_e",
+      "cytat": "art. 13 ust. 1 pkt 1 lit. e",
+      "przed": "został prawomocnie skazany za przestępstwo, o którym mowa w art. 218– 221 lub art. 225 § 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383), lub",
+      "po": "został prawomocnie skazany za przestępstwo, o którym mowa w art. 218– 221 lub art. 225 § 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2026 r. poz. 1342 i 1466), lub",
+      "slowa": [
+        [
+          "=",
+          "został prawomocnie skazany za przestępstwo, o którym mowa w art. 218– 221 lub art. 225 § 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z "
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "383),"
+        ],
+        [
+          "+",
+          "383), lub"
+        ],
+        [
+          "=",
+          " lub"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_15",
+      "cytat": "art. 15",
+      "przed": "Zezwolenie na pracę wydaje się na czas określony nie dłuższy niż 3 lata.",
+      "po": "Zezwolenie na pracę wydaje się na czas określony niedłuższy niż 3 lata.",
+      "slowa": [
+        [
+          "=",
+          "Zezwolenie na pracę wydaje się na czas określony "
+        ],
+        [
+          "-",
+          "nie dłuższy"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 3 lata."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_17/ust_1/pkt_3",
+      "cytat": "art. 17 ust. 1 pkt 3",
+      "przed": "w przypadku, o którym mowa w art. 6 ust. 1 pkt 1, dostosowuje wysokość wynagrodzenia cudzoziemca do kwoty nie niższej niż aktualna wysokość minimalnego wynagrodzenia za pracę lub kwota określona według minimalnej stawki godzinowej, o których mowa w przepisach o minimalnym wynagrodzeniu za pracę;",
+      "po": "w przypadku, o którym mowa w art. 6 ust. 1 pkt 1, dostosowuje wysokość wynagrodzenia cudzoziemca do kwoty nieniższej niż aktualna wysokość minimalnego wynagrodzenia za pracę lub kwota określona według minimalnej stawki godzinowej, o których mowa w przepisach o minimalnym wynagrodzeniu za pracę;",
+      "slowa": [
+        [
+          "=",
+          "w przypadku, o którym mowa w art. 6 ust. 1 pkt 1, dostosowuje wysokość wynagrodzenia cudzoziemca do kwoty "
+        ],
+        [
+          "-",
+          "nie niższej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż aktualna wysokość minimalnego wynagrodzenia za pracę lub kwota określona według minimalnej stawki godzinowej, o których mowa w przepisach o minimalnym wynagrodzeniu za pracę;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_17/ust_1/pkt_4",
+      "cytat": "art. 17 ust. 1 pkt 4",
+      "przed": "w przypadku, o którym mowa w art. 6 ust. 1 pkt 3, dostosowuje wysokość wynagrodzenia cudzoziemca do kwoty nie niższej niż 70 % aktualnej wysokości przeciętnego miesięcznego wynagrodzenia w województwie, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 30 ust. 2 ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa (Dz. U. z 2024 r. poz. 1440 i 1635);",
+      "po": "w przypadku, o którym mowa w art. 6 ust. 1 pkt 3, dostosowuje wysokość wynagrodzenia cudzoziemca do kwoty nieniższej niż 70 % aktualnej wysokości przeciętnego miesięcznego wynagrodzenia w województwie, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 30 ust. 2 ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa (Dz. U. z 2026 r. poz. 1242);",
+      "slowa": [
+        [
+          "=",
+          "w przypadku, o którym mowa w art. 6 ust. 1 pkt 3, dostosowuje wysokość wynagrodzenia cudzoziemca do kwoty "
+        ],
+        [
+          "-",
+          "nie niższej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 70 % aktualnej wysokości przeciętnego miesięcznego wynagrodzenia w województwie, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 30 ust. 2 ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "z"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "1440 i 1635);"
+        ],
+        [
+          "+",
+          "poz."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_27/pkt_2",
+      "cytat": "art. 27 pkt 2",
+      "przed": "o wydanie kolejnego zezwolenia na pracę dla tego samego polskiego podmiotu powierzającego pracę cudzoziemcowi i dla tego samego cudzoziemca w wymiarze czasu pracy nie niższym i za wynagrodzeniem nie niższym niż określone w uprzednio wydanym zezwoleniu na pracę, ważnym w dniu złożenia kolejnego wniosku o wydanie zezwolenia na pracę;",
+      "po": "o wydanie kolejnego zezwolenia na pracę dla tego samego polskiego podmiotu powierzającego pracę cudzoziemcowi i dla tego samego cudzoziemca w wymiarze czasu pracy nieniższym i za wynagrodzeniem nieniższym niż określone w uprzednio wydanym zezwoleniu na pracę, ważnym w dniu złożenia kolejnego wniosku o wydanie zezwolenia na pracę;",
+      "slowa": [
+        [
+          "=",
+          "o wydanie kolejnego zezwolenia na pracę dla tego samego polskiego podmiotu powierzającego pracę cudzoziemcowi i dla tego samego cudzoziemca w wymiarze czasu pracy "
+        ],
+        [
+          "-",
+          "nie niższym"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " i za wynagrodzeniem "
+        ],
+        [
+          "-",
+          "nie niższym"
+        ],
+        [
+          "+",
+          "wynagrodzeniem"
+        ],
+        [
+          "=",
+          " niż określone w uprzednio wydanym zezwoleniu na pracę, ważnym w dniu złożenia kolejnego wniosku o wydanie zezwolenia na pracę;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_28/ust_3/pkt_1",
+      "cytat": "art. 28 ust. 3 pkt 1",
+      "przed": "przedsiębiorców korzystających ze wsparcia inwestycji o istotnym znaczeniu dla gospodarki na podstawie przepisów wydanych na podstawie art. 19 ust. 2 ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198),",
+      "po": "przedsiębiorców korzystających ze wsparcia inwestycji o istotnym znaczeniu dla gospodarki na podstawie przepisów wydanych na podstawie art. 19 ust. 2 ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2026 r. poz. 1366),",
+      "slowa": [
+        [
+          "=",
+          "przedsiębiorców korzystających ze wsparcia inwestycji o istotnym znaczeniu dla gospodarki na podstawie przepisów wydanych na podstawie art. 19 ust. 2 ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z "
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "198),"
+        ],
+        [
+          "+",
+          "198),"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_28/ust_3/pkt_3",
+      "cytat": "art. 28 ust. 3 pkt 3",
+      "przed": "przedsiębiorców korzystających ze wsparcia na projekty inwestycyjne o znaczeniu strategicznym dla przejścia na gospodarkę o zerowej emisji netto w rozumieniu art. 53 ust. 2 ustawy z dnia 7 lipca 2023 r. o przygotowaniu i realizacji inwestycji w zakresie Krajowego Centrum Przetwarzania Danych (Dz. U. poz. 1501)",
+      "po": "przedsiębiorców korzystających ze wsparcia na projekty inwestycyjne o znaczeniu strategicznym dla przejścia na gospodarkę o zerowej emisji netto w rozumieniu art. 53 ust. 2 ustawy z dnia 7 lipca 2023 r. o przygotowaniu i realizacji inwestycji w zakresie Krajowego Centrum Przetwarzania Danych (Dz. U. poz. 1501 oraz z 2026 r. poz. 815)",
+      "slowa": [
+        [
+          "=",
+          "przedsiębiorców korzystających ze wsparcia na projekty inwestycyjne o znaczeniu strategicznym dla przejścia na gospodarkę o zerowej emisji netto w rozumieniu art. 53 ust. 2 ustawy z dnia 7 lipca 2023 r. o przygotowaniu i realizacji inwestycji w zakresie Krajowego Centrum Przetwarzania Danych (Dz. U. poz. "
+        ],
+        [
+          "-",
+          "1501)"
+        ],
+        [
+          "+",
+          "1501)"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_33/ust_2/pkt_1",
+      "cytat": "art. 33 ust. 2 pkt 1",
+      "przed": "nastąpiła zmiana warunków pracy cudzoziemca na zasadach określonych przepisami art. 9¹ lub art. 231a ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277) lub art. 4 ustawy z dnia 11 października 2013 r. o szczególnych rozwiązaniach związanych z ochroną miejsc pracy (Dz. U. z 2025 r. poz. 5 i 620);",
+      "po": "nastąpiła zmiana warunków pracy cudzoziemca na zasadach określonych przepisami art. 9¹ lub art. 23¹ᵃ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245) lub art. 4 ustawy z dnia 11 października 2013 r. o szczególnych rozwiązaniach związanych z ochroną miejsc pracy (Dz. U. z 2025 r. poz. 1694);",
+      "slowa": [
+        [
+          "=",
+          "nastąpiła zmiana warunków pracy cudzoziemca na zasadach określonych przepisami art. 9¹ lub art. "
+        ],
+        [
+          "-",
+          "231a"
+        ],
+        [
+          "+",
+          "231a"
+        ],
+        [
+          "=",
+          " ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z "
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "277)"
+        ],
+        [
+          "+",
+          "277)"
+        ],
+        [
+          "=",
+          " lub art. 4 ustawy z dnia 11 października 2013 r. o szczególnych rozwiązaniach związanych z ochroną miejsc pracy (Dz. U. z 2025 r. poz. "
+        ],
+        [
+          "-",
+          "5 i 620);"
+        ],
+        [
+          "+",
+          "5"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_33/ust_2/pkt_2",
+      "cytat": "art. 33 ust. 2 pkt 2",
+      "przed": "zwiększono wymiar czasu pracy określony w zezwoleniu na pracę nie więcej niż do pełnego wymiaru czasu pracy, przy jednoczesnym proporcjonalnym zwiększeniu wynagrodzenia;",
+      "po": "zwiększono wymiar czasu pracy określony w zezwoleniu na pracę niewięcej niż do pełnego wymiaru czasu pracy, przy jednoczesnym proporcjonalnym zwiększeniu wynagrodzenia;",
+      "slowa": [
+        [
+          "=",
+          "zwiększono wymiar czasu pracy określony w zezwoleniu na pracę "
+        ],
+        [
+          "-",
+          "nie więcej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż do pełnego wymiaru czasu pracy, przy jednoczesnym proporcjonalnym zwiększeniu wynagrodzenia;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2025/621#art_33/ust_2/pkt_3",
+      "cytat": "art. 33 ust. 2 pkt 3",
+      "przed": null,
+      "po": "polski podmiot powierzający pracę cudzoziemcowi i cudzoziemiec zawarli umowę o pracę zamiast umowy cywilnoprawnej albo w decyzji, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy (Dz. U. z 2024 r. poz. 1712, z późn. zm.), stwierdzono istnienie stosunku pracy.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_34/ust_1",
+      "cytat": "art. 34 ust. 1",
+      "przed": "Zezwolenie na pracę cudzoziemca na rzecz polskiego podmiotu powierzającego pracę cudzoziemcowi wydaje się na czas określony, nie dłuższy niż 1 rok, jeżeli:",
+      "po": "Zezwolenie na pracę cudzoziemca na rzecz polskiego podmiotu powierzającego pracę cudzoziemcowi wydaje się na czas określony, niedłuższy niż 1 rok, jeżeli:",
+      "slowa": [
+        [
+          "=",
+          "Zezwolenie na pracę cudzoziemca na rzecz polskiego podmiotu powierzającego pracę cudzoziemcowi wydaje się na czas określony, "
+        ],
+        [
+          "-",
+          "nie dłuższy"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 1 rok, jeżeli:"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_33/ust_2/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 33 ust. 2 pkt 3",
+      "przed": "<polski podmiot powierzający pracę cudzoziemcowi i cudzoziemiec zawarli umowę o pracę zamiast umowy cywilnoprawnej albo w decyzji, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy (Dz. U. z 2024 r. poz. 1712, z późn. zm.5)), stwierdzono istnienie stosunku pracy.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_34/ust_2",
+      "cytat": "art. 34 ust. 2",
+      "przed": "Zezwolenie na pracę cudzoziemca w charakterze pracownika tymczasowego wydaje się na czas nie dłuższy niż określony przepisami art. 20 ustawy z dnia 9 lipca 2003 r. o zatrudnianiu pracowników tymczasowych.",
+      "po": "Zezwolenie na pracę cudzoziemca w charakterze pracownika tymczasowego wydaje się na czas niedłuższy niż określony przepisami art. 20 ustawy z dnia 9 lipca 2003 r. o zatrudnianiu pracowników tymczasowych.",
+      "slowa": [
+        [
+          "=",
+          "Zezwolenie na pracę cudzoziemca w charakterze pracownika tymczasowego wydaje się na czas "
+        ],
+        [
+          "-",
+          "nie dłuższy"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż określony przepisami art. 20 ustawy z dnia 9 lipca 2003 r. o zatrudnianiu pracowników tymczasowych."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_36/ust_2/pkt_1",
+      "cytat": "art. 36 ust. 2 pkt 1",
+      "przed": "w roku podatkowym poprzedzającym złożenie wniosku o wydanie zezwolenia na pracę osiągnął dochód nie niższy niż 12-krotność aktualnego w dniu złożenia wniosku, przeciętnego miesięcznego wynagrodzenia w województwie, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 30 ust. 2 ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa, oraz",
+      "po": "w roku podatkowym poprzedzającym złożenie wniosku o wydanie zezwolenia na pracę osiągnął dochód nieniższy niż 12-krotność aktualnego w dniu złożenia wniosku, przeciętnego miesięcznego wynagrodzenia w województwie, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 30 ust. 2 ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa, oraz",
+      "slowa": [
+        [
+          "=",
+          "w roku podatkowym poprzedzającym złożenie wniosku o wydanie zezwolenia na pracę osiągnął dochód "
+        ],
+        [
+          "-",
+          "nie niższy"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 12-krotność aktualnego w dniu złożenia wniosku, przeciętnego miesięcznego wynagrodzenia w województwie, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 30 ust. 2 ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa, oraz"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_38",
+      "cytat": "art. 38",
+      "przed": "Zezwolenie na pracę w związku z pełnieniem określonej funkcji wydaje się na czas określony, nie dłuższy niż 1 rok, jeżeli polski podmiot powierzający pracę cudzoziemcowi prowadzi działalność gospodarczą na terytorium Rzeczypospolitej Polskiej przez okres krótszy niż 1 rok lub nie spełnia warunków, o których mowa w art. 36 ust. 2.",
+      "po": "Zezwolenie na pracę w związku z pełnieniem określonej funkcji wydaje się na czas określony, niedłuższy niż 1 rok, jeżeli polski podmiot powierzający pracę cudzoziemcowi prowadzi działalność gospodarczą na terytorium Rzeczypospolitej Polskiej przez okres krótszy niż 1 rok lub nie spełnia warunków, o których mowa w art. 36 ust. 2.",
+      "slowa": [
+        [
+          "=",
+          "Zezwolenie na pracę w związku z pełnieniem określonej funkcji wydaje się na czas określony, "
+        ],
+        [
+          "-",
+          "nie dłuższy"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 1 rok, jeżeli polski podmiot powierzający pracę cudzoziemcowi prowadzi działalność gospodarczą na terytorium Rzeczypospolitej Polskiej przez okres krótszy niż 1 rok lub nie spełnia warunków, o których mowa w art. 36 ust. 2."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_40/ust_1/pkt_1",
+      "cytat": "art. 40 ust. 1 pkt 1",
+      "przed": "w oddziale, zakładzie lub przedstawicielstwie podmiotu zagranicznego albo w podmiocie pozostającym z podmiotem zagranicznym w stosunku dominacji lub zależności, lub w stosunku powiązania w rozumieniu art. 4 § 1 pkt 4 i 5 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96);",
+      "po": "w oddziale, zakładzie lub przedstawicielstwie podmiotu zagranicznego albo w podmiocie pozostającym z podmiotem zagranicznym w stosunku dominacji lub zależności, lub w stosunku powiązania w rozumieniu art. 4 § 1 pkt 4 i 5 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96 oraz z 2026 r. poz. 176, 187, 644 i 1440);",
+      "slowa": [
+        [
+          "=",
+          "w oddziale, zakładzie lub przedstawicielstwie podmiotu zagranicznego albo w podmiocie pozostającym z podmiotem zagranicznym w stosunku dominacji lub zależności, lub w stosunku powiązania w rozumieniu art. 4 § 1 pkt 4 i 5 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i "
+        ],
+        [
+          "-",
+          "96);"
+        ],
+        [
+          "+",
+          "96);"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_40/ust_3",
+      "cytat": "art. 40 ust. 3",
+      "przed": "Usługa eksportowa, o której mowa w ust. 1 pkt 2, oznacza usługę o charakterze tymczasowym i okazjonalnym wykonywaną przez podmiot zagraniczny, który na terytorium Rzeczypospolitej Polskiej nie prowadzi działalności gospodarczej w rozumieniu art. 3 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, 1222 i 1871 oraz z 2025 r. poz. 222).",
+      "po": "Usługa eksportowa, o której mowa w ust. 1 pkt 2, oznacza usługę o charakterze tymczasowym i okazjonalnym wykonywaną przez podmiot zagraniczny, który na terytorium Rzeczypospolitej Polskiej nie prowadzi działalności gospodarczej w rozumieniu art. 3 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2026 r. poz. 1484).",
+      "slowa": [
+        [
+          "=",
+          "Usługa eksportowa, o której mowa w ust. 1 pkt 2, oznacza usługę o charakterze tymczasowym i okazjonalnym wykonywaną przez podmiot zagraniczny, który na terytorium Rzeczypospolitej Polskiej nie prowadzi działalności gospodarczej w rozumieniu art. 3 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "236, 1222 i 1871 oraz z 2025 r. poz. 222)."
+        ],
+        [
+          "+",
+          "236,"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_41/pkt_1",
+      "cytat": "art. 41 pkt 1",
+      "przed": "wykonywanie pracy przez cudzoziemca będzie odbywało się na warunkach zgodnych z art. 4 ust. 1 i ust. 2 pkt 1–8 oraz art. 5 ustawy z dnia 10 czerwca 2016 r. o delegowaniu pracowników w ramach świadczenia usług (Dz. U. z 2024 r. poz. 73);",
+      "po": "wykonywanie pracy przez cudzoziemca będzie odbywało się na warunkach zgodnych z art. 4 ust. 1 i ust. 2 pkt 1–8 oraz art. 5 ustawy z dnia 10 czerwca 2016 r. o delegowaniu pracowników w ramach świadczenia usług (Dz. U. z 2025 r. poz. 1682);",
+      "slowa": [
+        [
+          "=",
+          "wykonywanie pracy przez cudzoziemca będzie odbywało się na warunkach zgodnych z art. 4 ust. 1 i ust. 2 pkt 1–8 oraz art. 5 ustawy z dnia 10 czerwca 2016 r. o delegowaniu pracowników w ramach świadczenia usług (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "73);"
+        ],
+        [
+          "+",
+          "73);"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_43",
+      "cytat": "art. 43",
+      "przed": "W przypadku gdy cudzoziemiec będzie delegowany do oddziału, zakładu lub przedstawicielstwa podmiotu zagranicznego albo do podmiotu pozostającego z podmiotem zagranicznym w stosunku dominacji lub zależności, lub w stosunku powiązania w rozumieniu art. 4 § 1 pkt 4 i 5 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych, prowadzącego działalność gospodarczą na terytorium Rzeczypospolitej Polskiej przez okres krótszy niż 1 rok, zezwolenie na pracę wydaje się na czas określony, nie dłuższy niż 1 rok.",
+      "po": "W przypadku gdy cudzoziemiec będzie delegowany do oddziału, zakładu lub przedstawicielstwa podmiotu zagranicznego albo do podmiotu pozostającego z podmiotem zagranicznym w stosunku dominacji lub zależności, lub w stosunku powiązania w rozumieniu art. 4 § 1 pkt 4 i 5 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych, prowadzącego działalność gospodarczą na terytorium Rzeczypospolitej Polskiej przez okres krótszy niż 1 rok, zezwolenie na pracę wydaje się na czas określony, niedłuższy niż 1 rok.",
+      "slowa": [
+        [
+          "=",
+          "W przypadku gdy cudzoziemiec będzie delegowany do oddziału, zakładu lub przedstawicielstwa podmiotu zagranicznego albo do podmiotu pozostającego z podmiotem zagranicznym w stosunku dominacji lub zależności, lub w stosunku powiązania w rozumieniu art. 4 § 1 pkt 4 i 5 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych, prowadzącego działalność gospodarczą na terytorium Rzeczypospolitej Polskiej przez okres krótszy niż 1 rok, zezwolenie na pracę wydaje się na czas określony, "
+        ],
+        [
+          "-",
+          "nie dłuższy"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 1 rok."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_49",
+      "cytat": "art. 49",
+      "przed": "Jeżeli wniosek o wydanie zezwolenia na pracę sezonową dotyczy cudzoziemca przebywającego na terytorium Rzeczypospolitej Polskiej na podstawie innego dokumentu niż wiza wydana w celu wykonywania pracy sezonowej lub w ramach ruchu bezwizowego bez związku z wnioskiem wpisanym do ewidencji wniosków w sprawie pracy sezonowej, o której mowa w art. 73 ust. 2, zwanej dalej „ewidencją wniosków”, pracę cudzoziemca na warunkach określonych we wniosku o wydanie zezwolenia na pracę sezonową uważa się za legalną od dnia złożenia wniosku, który nie zawiera braków formalnych, do dnia doręczenia decyzji starosty w sprawie zezwolenia na pracę sezonową, nie dłużej jednak niż przez okres 30 dni.",
+      "po": "Jeżeli wniosek o wydanie zezwolenia na pracę sezonową dotyczy cudzoziemca przebywającego na terytorium Rzeczypospolitej Polskiej na podstawie innego dokumentu niż wiza wydana w celu wykonywania pracy sezonowej lub w ramach ruchu bezwizowego bez związku z wnioskiem wpisanym do ewidencji wniosków w sprawie pracy sezonowej, o której mowa w art. 73 ust. 2, zwanej dalej „ewidencją wniosków”, pracę cudzoziemca na warunkach określonych we wniosku o wydanie zezwolenia na pracę sezonową uważa się za legalną od dnia złożenia wniosku, który nie zawiera braków formalnych, do dnia doręczenia decyzji starosty w sprawie zezwolenia na pracę sezonową, niedłużej jednak niż przez okres 30 dni.",
+      "slowa": [
+        [
+          "=",
+          "Jeżeli wniosek o wydanie zezwolenia na pracę sezonową dotyczy cudzoziemca przebywającego na terytorium Rzeczypospolitej Polskiej na podstawie innego dokumentu niż wiza wydana w celu wykonywania pracy sezonowej lub w ramach ruchu bezwizowego bez związku z wnioskiem wpisanym do ewidencji wniosków w sprawie pracy sezonowej, o której mowa w art. 73 ust. 2, zwanej dalej „ewidencją wniosków”, pracę cudzoziemca na warunkach określonych we wniosku o wydanie zezwolenia na pracę sezonową uważa się za legalną od dnia złożenia wniosku, który nie zawiera braków formalnych, do dnia doręczenia decyzji starosty w sprawie zezwolenia na pracę sezonową, "
+        ],
+        [
+          "-",
+          "nie dłużej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " jednak niż przez okres 30 dni."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_50/ust_5",
+      "cytat": "art. 50 ust. 5",
+      "przed": "Jeżeli wniosek o wydanie zezwolenia na pracę sezonową nie spełnia wymagań ustalonych przepisami prawa, starosta wzywa wnioskodawcę, w terminie nie dłuższym niż 7 dni od dnia złożenia wniosku, do usunięcia braków formalnych.",
+      "po": "Jeżeli wniosek o wydanie zezwolenia na pracę sezonową nie spełnia wymagań ustalonych przepisami prawa, starosta wzywa wnioskodawcę, w terminie niedłuższym niż 7 dni od dnia złożenia wniosku, do usunięcia braków formalnych.",
+      "slowa": [
+        [
+          "=",
+          "Jeżeli wniosek o wydanie zezwolenia na pracę sezonową nie spełnia wymagań ustalonych przepisami prawa, starosta wzywa wnioskodawcę, w terminie "
+        ],
+        [
+          "-",
+          "nie dłuższym"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 7 dni od dnia złożenia wniosku, do usunięcia braków formalnych."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_53",
+      "cytat": "art. 53",
+      "przed": "Na wniosek polskiego podmiotu powierzającego pracę cudzoziemcowi właściwy starosta może dokonać wpisu wniosku o wydanie zezwolenia na pracę sezonową do ewidencji wniosków, na okresy nie dłuższe niż 9 miesięcy w ciągu roku kalendarzowego, przypadające odpowiednio w ciągu nie więcej niż 3 kolejnych lat kalendarzowych, jeżeli cudzoziemiec jest obywatelem państwa określonego w przepisach wydanych na podstawie art. 3 ust. 8 pkt 2, a polski podmiot powierzający pracę cudzoziemcowi powierzał pracę cudzoziemcowi, którego dotyczy wniosek, zgodnie z zezwoleniem na pracę sezonową, co najmniej raz w okresie 5 lat poprzedzających dzień złożenia wniosku.",
+      "po": "Na wniosek polskiego podmiotu powierzającego pracę cudzoziemcowi właściwy starosta może dokonać wpisu wniosku o wydanie zezwolenia na pracę sezonową do ewidencji wniosków, na okresy niedłuższe niż 9 miesięcy w ciągu roku kalendarzowego, przypadające odpowiednio w ciągu niewięcej niż 3 kolejnych lat kalendarzowych, jeżeli cudzoziemiec jest obywatelem państwa określonego w przepisach wydanych na podstawie art. 3 ust. 8 pkt 2, a polski podmiot powierzający pracę cudzoziemcowi powierzał pracę cudzoziemcowi, którego dotyczy wniosek, zgodnie z zezwoleniem na pracę sezonową, co najmniej raz w okresie 5 lat poprzedzających dzień złożenia wniosku.",
+      "slowa": [
+        [
+          "=",
+          "Na wniosek polskiego podmiotu powierzającego pracę cudzoziemcowi właściwy starosta może dokonać wpisu wniosku o wydanie zezwolenia na pracę sezonową do ewidencji wniosków, na okresy "
+        ],
+        [
+          "-",
+          "nie dłuższe"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 9 miesięcy w ciągu roku kalendarzowego, przypadające odpowiednio w ciągu "
+        ],
+        [
+          "-",
+          "nie więcej"
+        ],
+        [
+          "+",
+          "ciągu"
+        ],
+        [
+          "=",
+          " niż 3 kolejnych lat kalendarzowych, jeżeli cudzoziemiec jest obywatelem państwa określonego w przepisach wydanych na podstawie art. 3 ust. 8 pkt 2, a polski podmiot powierzający pracę cudzoziemcowi powierzał pracę cudzoziemcowi, którego dotyczy wniosek, zgodnie z zezwoleniem na pracę sezonową, co najmniej raz w okresie 5 lat poprzedzających dzień złożenia wniosku."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_54/ust_3",
+      "cytat": "art. 54 ust. 3",
+      "przed": "Jeżeli wniosek o wydanie zezwolenia na pracę sezonową dotyczy cudzoziemca, który przebywa na terytorium Rzeczypospolitej Polskiej na innej podstawie niż określona w ust. 2, z którą może wiązać się uprawnienie do wykonywania pracy, zezwolenie może być wydane na okres legalnego pobytu, nie dłużej jednak niż na okres 9 miesięcy w ciągu roku kalendarzowego, liczony łącznie z okresami określonymi w poprzednio wydanych zezwoleniach na pracę sezonową dla tego cudzoziemca.",
+      "po": "Jeżeli wniosek o wydanie zezwolenia na pracę sezonową dotyczy cudzoziemca, który przebywa na terytorium Rzeczypospolitej Polskiej na innej podstawie niż określona w ust. 2, z którą może wiązać się uprawnienie do wykonywania pracy, zezwolenie może być wydane na okres legalnego pobytu, niedłużej jednak niż na okres 9 miesięcy w ciągu roku kalendarzowego, liczony łącznie z okresami określonymi w poprzednio wydanych zezwoleniach na pracę sezonową dla tego cudzoziemca.",
+      "slowa": [
+        [
+          "=",
+          "Jeżeli wniosek o wydanie zezwolenia na pracę sezonową dotyczy cudzoziemca, który przebywa na terytorium Rzeczypospolitej Polskiej na innej podstawie niż określona w ust. 2, z którą może wiązać się uprawnienie do wykonywania pracy, zezwolenie może być wydane na okres legalnego pobytu, "
+        ],
+        [
+          "-",
+          "nie dłużej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " jednak niż na okres 9 miesięcy w ciągu roku kalendarzowego, liczony łącznie z okresami określonymi w poprzednio wydanych zezwoleniach na pracę sezonową dla tego cudzoziemca."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_56/ust_1",
+      "cytat": "art. 56 ust. 1",
+      "przed": "Polski podmiot powierzający pracę cudzoziemcowi na podstawie zezwolenia na pracę sezonową może powierzyć mu pracę innego rodzaju niż praca wykonywana w ramach działalności określonych w przepisach wydanych na podstawie art. 45 ust. 2, na okresy nie dłuższe niż łącznie 30 dni w ciągu ważności zezwolenia, jeżeli zostały spełnione łącznie następujące warunki:",
+      "po": "Polski podmiot powierzający pracę cudzoziemcowi na podstawie zezwolenia na pracę sezonową może powierzyć mu pracę innego rodzaju niż praca wykonywana w ramach działalności określonych w przepisach wydanych na podstawie art. 45 ust. 2, na okresy niedłuższe niż łącznie 30 dni w ciągu ważności zezwolenia, jeżeli zostały spełnione łącznie następujące warunki:",
+      "slowa": [
+        [
+          "=",
+          "Polski podmiot powierzający pracę cudzoziemcowi na podstawie zezwolenia na pracę sezonową może powierzyć mu pracę innego rodzaju niż praca wykonywana w ramach działalności określonych w przepisach wydanych na podstawie art. 45 ust. 2, na okresy "
+        ],
+        [
+          "-",
+          "nie dłuższe"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż łącznie 30 dni w ciągu ważności zezwolenia, jeżeli zostały spełnione łącznie następujące warunki:"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_56/ust_1/pkt_2",
+      "cytat": "art. 56 ust. 1 pkt 2",
+      "przed": "cudzoziemiec otrzymuje wynagrodzenie nie niższe niż określone w posiadanym zezwoleniu na pracę sezonową;",
+      "po": "cudzoziemiec otrzymuje wynagrodzenie nieniższe niż określone w posiadanym zezwoleniu na pracę sezonową;",
+      "slowa": [
+        [
+          "=",
+          "cudzoziemiec otrzymuje wynagrodzenie "
+        ],
+        [
+          "-",
+          "nie niższe"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż określone w posiadanym zezwoleniu na pracę sezonową;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_56/ust_2/pkt_4",
+      "cytat": "art. 56 ust. 2 pkt 4",
+      "przed": "zwiększono wymiar czasu pracy lub liczbę godzin pracy w tygodniu lub miesiącu, określone w zezwoleniu na pracę sezonową, nie więcej niż do pełnego wymiaru czasu pracy, a w przypadku umowy cywilnoprawnej – do 299 godzin miesięcznie, przy jednoczesnym proporcjonalnym zwiększeniu wynagrodzenia.",
+      "po": "zwiększono wymiar czasu pracy lub liczbę godzin pracy w tygodniu lub miesiącu, określone w zezwoleniu na pracę sezonową, niewięcej niż do pełnego wymiaru czasu pracy, a w przypadku umowy cywilnoprawnej – do 299 godzin miesięcznie, przy jednoczesnym proporcjonalnym zwiększeniu wynagrodzenia.",
+      "slowa": [
+        [
+          "=",
+          "zwiększono wymiar czasu pracy lub liczbę godzin pracy w tygodniu lub miesiącu, określone w zezwoleniu na pracę sezonową, "
+        ],
+        [
+          "-",
+          "nie więcej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż do pełnego wymiaru czasu pracy, a w przypadku umowy cywilnoprawnej – do 299 godzin miesięcznie, przy jednoczesnym proporcjonalnym zwiększeniu wynagrodzenia."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_58/ust_6",
+      "cytat": "art. 58 ust. 6",
+      "przed": "Jeżeli wniosek o przedłużenie zezwolenia na pracę sezonową złożył polski podmiot powierzający pracę cudzoziemcowi, który nie powierzał pracy danemu cudzoziemcowi na podstawie zezwolenia na pracę sezonową w okresie bezpośrednio poprzedzającym dzień złożenia wniosku, pracę tego cudzoziemca na warunkach określonych we wniosku lub korzystniejszych uważa się za legalną do dnia doręczenia decyzji starosty, nie dłużej jednak niż przez okres 30 dni liczonych od dnia złożenia wniosku, który nie zawiera braków formalnych.",
+      "po": "Jeżeli wniosek o przedłużenie zezwolenia na pracę sezonową złożył polski podmiot powierzający pracę cudzoziemcowi, który nie powierzał pracy danemu cudzoziemcowi na podstawie zezwolenia na pracę sezonową w okresie bezpośrednio poprzedzającym dzień złożenia wniosku, pracę tego cudzoziemca na warunkach określonych we wniosku lub korzystniejszych uważa się za legalną do dnia doręczenia decyzji starosty, niedłużej jednak niż przez okres 30 dni liczonych od dnia złożenia wniosku, który nie zawiera braków formalnych.",
+      "slowa": [
+        [
+          "=",
+          "Jeżeli wniosek o przedłużenie zezwolenia na pracę sezonową złożył polski podmiot powierzający pracę cudzoziemcowi, który nie powierzał pracy danemu cudzoziemcowi na podstawie zezwolenia na pracę sezonową w okresie bezpośrednio poprzedzającym dzień złożenia wniosku, pracę tego cudzoziemca na warunkach określonych we wniosku lub korzystniejszych uważa się za legalną do dnia doręczenia decyzji starosty, "
+        ],
+        [
+          "-",
+          "nie dłużej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " jednak niż przez okres 30 dni liczonych od dnia złożenia wniosku, który nie zawiera braków formalnych."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_61/ust_1/pkt_6",
+      "cytat": "art. 61 ust. 1 pkt 6",
+      "przed": "dzień rozpoczęcia pracy wskazany w złożonym oświadczeniu o powierzeniu pracy cudzoziemcowi nastąpi nie później niż 6 miesięcy od dnia złożenia tego oświadczenia.",
+      "po": "dzień rozpoczęcia pracy wskazany w złożonym oświadczeniu o powierzeniu pracy cudzoziemcowi nastąpi niepóźniej niż 6 miesięcy od dnia złożenia tego oświadczenia.",
+      "slowa": [
+        [
+          "=",
+          "dzień rozpoczęcia pracy wskazany w złożonym oświadczeniu o powierzeniu pracy cudzoziemcowi nastąpi "
+        ],
+        [
+          "-",
+          "nie później"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 6 miesięcy od dnia złożenia tego oświadczenia."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_62/ust_5",
+      "cytat": "art. 62 ust. 5",
+      "przed": "Oświadczenie, o którym mowa w ust. 3 pkt 1, podmiot powierzający pracę cudzoziemcowi podpisuje nie wcześniej niż 30 dni przed dniem złożenia oświadczenia o powierzeniu pracy cudzoziemcowi.",
+      "po": "Oświadczenie, o którym mowa w ust. 3 pkt 1, podmiot powierzający pracę cudzoziemcowi podpisuje niewcześniej niż 30 dni przed dniem złożenia oświadczenia o powierzeniu pracy cudzoziemcowi.",
+      "slowa": [
+        [
+          "=",
+          "Oświadczenie, o którym mowa w ust. 3 pkt 1, podmiot powierzający pracę cudzoziemcowi podpisuje "
+        ],
+        [
+          "-",
+          "nie wcześniej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 30 dni przed dniem złożenia oświadczenia o powierzeniu pracy cudzoziemcowi."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_63/ust_4",
+      "cytat": "art. 63 ust. 4",
+      "przed": "Minister właściwy do spraw pracy określi, w drodze rozporządzenia, wysokość opłaty, o której mowa w ust. 1, nie większą niż 10 % minimalnego wynagrodzenia za pracę, o którym mowa w przepisach o minimalnym wynagrodzeniu za pracę, biorąc pod uwagę okres wykonywania pracy przez cudzoziemca oraz szacowany przeciętny koszt postępowania w sprawie oświadczenia o powierzeniu pracy cudzoziemcowi.",
+      "po": "Minister właściwy do spraw pracy określi, w drodze rozporządzenia, wysokość opłaty, o której mowa w ust. 1, niewiększą niż 10 % minimalnego wynagrodzenia za pracę, o którym mowa w przepisach o minimalnym wynagrodzeniu za pracę, biorąc pod uwagę okres wykonywania pracy przez cudzoziemca oraz szacowany przeciętny koszt postępowania w sprawie oświadczenia o powierzeniu pracy cudzoziemcowi.",
+      "slowa": [
+        [
+          "=",
+          "Minister właściwy do spraw pracy określi, w drodze rozporządzenia, wysokość opłaty, o której mowa w ust. 1, "
+        ],
+        [
+          "-",
+          "nie większą"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 10 % minimalnego wynagrodzenia za pracę, o którym mowa w przepisach o minimalnym wynagrodzeniu za pracę, biorąc pod uwagę okres wykonywania pracy przez cudzoziemca oraz szacowany przeciętny koszt postępowania w sprawie oświadczenia o powierzeniu pracy cudzoziemcowi."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_64/ust_2",
+      "cytat": "art. 64 ust. 2",
+      "przed": "Starosta, wpisując oświadczenie o powierzeniu pracy cudzoziemcowi do ewidencji oświadczeń, może określić późniejszy dzień rozpoczęcia pracy niż określony w oświadczeniu o powierzeniu pracy cudzoziemcowi, nie wcześniejszy niż dzień następujący po dniu wpisania tego oświadczenia do ewidencji oświadczeń.",
+      "po": "Starosta, wpisując oświadczenie o powierzeniu pracy cudzoziemcowi do ewidencji oświadczeń, może określić późniejszy dzień rozpoczęcia pracy niż określony w oświadczeniu o powierzeniu pracy cudzoziemcowi, niewcześniejszy niż dzień następujący po dniu wpisania tego oświadczenia do ewidencji oświadczeń.",
+      "slowa": [
+        [
+          "=",
+          "Starosta, wpisując oświadczenie o powierzeniu pracy cudzoziemcowi do ewidencji oświadczeń, może określić późniejszy dzień rozpoczęcia pracy niż określony w oświadczeniu o powierzeniu pracy cudzoziemcowi, "
+        ],
+        [
+          "-",
+          "nie wcześniejszy"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż dzień następujący po dniu wpisania tego oświadczenia do ewidencji oświadczeń."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_66",
+      "cytat": "art. 66",
+      "przed": "W sprawach niewymagających postępowania wyjaśniającego wpis albo odmowa dokonania wpisu oświadczenia o powierzeniu pracy cudzoziemcowi do ewidencji oświadczeń następuje nie później niż w terminie 7 dni roboczych od dnia otrzymania tego oświadczenia, a w sprawach wymagających postępowania wyjaśniającego – nie później niż w terminie 30 dni od dnia otrzymania tego oświadczenia.",
+      "po": "W sprawach niewymagających postępowania wyjaśniającego wpis albo odmowa dokonania wpisu oświadczenia o powierzeniu pracy cudzoziemcowi do ewidencji oświadczeń następuje niepóźniej niż w terminie 7 dni roboczych od dnia otrzymania tego oświadczenia, a w sprawach wymagających postępowania wyjaśniającego – niepóźniej niż w terminie 30 dni od dnia otrzymania tego oświadczenia.",
+      "slowa": [
+        [
+          "=",
+          "W sprawach niewymagających postępowania wyjaśniającego wpis albo odmowa dokonania wpisu oświadczenia o powierzeniu pracy cudzoziemcowi do ewidencji oświadczeń następuje "
+        ],
+        [
+          "-",
+          "nie później"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż w terminie 7 dni roboczych od dnia otrzymania tego oświadczenia, a w sprawach wymagających postępowania wyjaśniającego – "
+        ],
+        [
+          "-",
+          "nie później"
+        ],
+        [
+          "+",
+          "–"
+        ],
+        [
+          "=",
+          " niż w terminie 30 dni od dnia otrzymania tego oświadczenia."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_68/ust_1/pkt_3",
+      "cytat": "art. 68 ust. 1 pkt 3",
+      "przed": "dostosowuje wysokość wynagrodzenia cudzoziemca do kwoty nie niższej niż aktualna wysokość minimalnego wynagrodzenia za pracę lub kwota określona według minimalnej stawki godzinowej, o których mowa w przepisach o minimalnym wynagrodzeniu za pracę;",
+      "po": "dostosowuje wysokość wynagrodzenia cudzoziemca do kwoty nieniższej niż aktualna wysokość minimalnego wynagrodzenia za pracę lub kwota określona według minimalnej stawki godzinowej, o których mowa w przepisach o minimalnym wynagrodzeniu za pracę;",
+      "slowa": [
+        [
+          "=",
+          "dostosowuje wysokość wynagrodzenia cudzoziemca do kwoty "
+        ],
+        [
+          "-",
+          "nie niższej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż aktualna wysokość minimalnego wynagrodzenia za pracę lub kwota określona według minimalnej stawki godzinowej, o których mowa w przepisach o minimalnym wynagrodzeniu za pracę;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_69/pkt_3",
+      "cytat": "art. 69 pkt 3",
+      "przed": "zwiększono wymiar czasu pracy lub liczbę godzin pracy w tygodniu lub miesiącu określone w oświadczeniu o powierzeniu pracy cudzoziemcowi nie więcej niż do pełnego wymiaru czasu pracy;",
+      "po": "zwiększono wymiar czasu pracy lub liczbę godzin pracy w tygodniu lub miesiącu określone w oświadczeniu o powierzeniu pracy cudzoziemcowi niewięcej niż do pełnego wymiaru czasu pracy;",
+      "slowa": [
+        [
+          "=",
+          "zwiększono wymiar czasu pracy lub liczbę godzin pracy w tygodniu lub miesiącu określone w oświadczeniu o powierzeniu pracy cudzoziemcowi "
+        ],
+        [
+          "-",
+          "nie więcej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż do pełnego wymiaru czasu pracy;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2025/621#art_69/pkt_5",
+      "cytat": "art. 69 pkt 5",
+      "przed": null,
+      "po": "polski podmiot powierzający pracę cudzoziemcowi i cudzoziemiec zawarli umowę o pracę zamiast umowy cywilnoprawnej albo w decyzji, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy, stwierdzono istnienie stosunku pracy.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_69/pkt_5@wejdzie_w_zycie",
+      "cytat": "art. 69 pkt 5",
+      "przed": "<polski podmiot powierzający pracę cudzoziemcowi i cudzoziemiec zawarli umowę o pracę zamiast umowy cywilnoprawnej albo w decyzji, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy, stwierdzono istnienie stosunku pracy.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_71/ust_1",
+      "cytat": "art. 71 ust. 1",
+      "przed": "Jeżeli polski podmiot powierzający pracę cudzoziemcowi, który zatrudniał cudzoziemca na podstawie umowy o pracę przez okres nie krótszy niż 3 miesiące w związku z oświadczeniem o powierzeniu pracy cudzoziemcowi wpisanym do ewidencji oświadczeń, złożył przed dniem zakończenia pracy określonym w oświadczeniu wniosek o wydanie zezwolenia na pracę dla tego cudzoziemca na tym samym stanowisku na podstawie umowy o pracę, a wniosek nie zawiera braków formalnych lub braki formalne zostały uzupełnione w terminie, pracę cudzoziemca na warunkach nie gorszych niż określone w oświadczeniu wpisanym do ewidencji oświadczeń uważa się za legalną od dnia zakończenia pracy określonego w oświadczeniu do dnia wydania zezwolenia na pracę lub doręczenia decyzji odmownej w tej sprawie.",
+      "po": "Jeżeli polski podmiot powierzający pracę cudzoziemcowi, który zatrudniał cudzoziemca na podstawie umowy o pracę przez okres niekrótszy niż 3 miesiące w związku z oświadczeniem o powierzeniu pracy cudzoziemcowi wpisanym do ewidencji oświadczeń, złożył przed dniem zakończenia pracy określonym w oświadczeniu wniosek o wydanie zezwolenia na pracę dla tego cudzoziemca na tym samym stanowisku na podstawie umowy o pracę, a wniosek nie zawiera braków formalnych lub braki formalne zostały uzupełnione w terminie, pracę cudzoziemca na warunkach nie gorszych niż określone w oświadczeniu wpisanym do ewidencji oświadczeń uważa się za legalną od dnia zakończenia pracy określonego w oświadczeniu do dnia wydania zezwolenia na pracę lub doręczenia decyzji odmownej w tej sprawie.",
+      "slowa": [
+        [
+          "=",
+          "Jeżeli polski podmiot powierzający pracę cudzoziemcowi, który zatrudniał cudzoziemca na podstawie umowy o pracę przez okres "
+        ],
+        [
+          "-",
+          "nie krótszy"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 3 miesiące w związku z oświadczeniem o powierzeniu pracy cudzoziemcowi wpisanym do ewidencji oświadczeń, złożył przed dniem zakończenia pracy określonym w oświadczeniu wniosek o wydanie zezwolenia na pracę dla tego cudzoziemca na tym samym stanowisku na podstawie umowy o pracę, a wniosek nie zawiera braków formalnych lub braki formalne zostały uzupełnione w terminie, pracę cudzoziemca na warunkach nie gorszych niż określone w oświadczeniu wpisanym do ewidencji oświadczeń uważa się za legalną od dnia zakończenia pracy określonego w oświadczeniu do dnia wydania zezwolenia na pracę lub doręczenia decyzji odmownej w tej sprawie."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_72/ust_2/pkt_1",
+      "cytat": "art. 72 ust. 2 pkt 1",
+      "przed": "zgodnie z metodami wymienionymi w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717) albo",
+      "po": "zgodnie z metodami wymienionymi w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2026 r. poz. 1241) albo",
+      "slowa": [
+        [
+          "=",
+          "zgodnie z metodami wymienionymi w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "1557 i 1717)"
+        ],
+        [
+          "+",
+          "1557"
+        ],
+        [
+          "=",
+          " albo"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_72/ust_2/pkt_2",
+      "cytat": "art. 72 ust. 2 pkt 2",
+      "przed": "z wykorzystaniem certyfikatu podstawowego, o którym mowa w art. 2 pkt 2 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717).",
+      "po": "z wykorzystaniem certyfikatu podstawowego, o którym mowa w art. 2 pkt 2 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2026 r. poz. 1232).",
+      "slowa": [
+        [
+          "=",
+          "z wykorzystaniem certyfikatu podstawowego, o którym mowa w art. 2 pkt 2 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "1275 i 1717)."
+        ],
+        [
+          "+",
+          "1275"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_75/ust_5/pkt_3",
+      "cytat": "art. 75 ust. 5 pkt 3",
+      "przed": "liczbie podatników wykazanych przez płatnika w deklaracjach dotyczących pobranych zaliczek na podatek dochodowy od osób fizycznych, uzyskujących od tego płatnika dochody, o których mowa w art. 32 ust. 1 i art. 42e ust. 1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz. 163, 340, 368 i 620).",
+      "po": "liczbie podatników wykazanych przez płatnika w deklaracjach dotyczących pobranych zaliczek na podatek dochodowy od osób fizycznych, uzyskujących od tego płatnika dochody, o których mowa w art. 32 ust. 1 i art. 42e ust. 1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2026 r. poz. 592, z późn. zm.).",
+      "slowa": [
+        [
+          "=",
+          "liczbie podatników wykazanych przez płatnika w deklaracjach dotyczących pobranych zaliczek na podatek dochodowy od osób fizycznych, uzyskujących od tego płatnika dochody, o których mowa w art. 32 ust. 1 i art. 42e ust. 1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z "
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "163,"
+        ],
+        [
+          "+",
+          "163,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "340,"
+        ],
+        [
+          "+",
+          "340,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "368"
+        ],
+        [
+          "+",
+          "368"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "i 620)."
+        ],
+        [
+          "+",
+          "i"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_75/ust_6/pkt_2",
+      "cytat": "art. 75 ust. 6 pkt 2",
+      "przed": "dopełniania obowiązku zgłoszenia umowy o dzieło, o której mowa w art. 36 ust. 17 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2025 r. poz. 350 i 620);",
+      "po": "dopełniania obowiązku zgłoszenia umowy o dzieło, o której mowa w art. 36 ust. 17 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych;",
+      "slowa": [
+        [
+          "=",
+          "dopełniania obowiązku zgłoszenia umowy o dzieło, o której mowa w art. 36 ust. 17 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń "
+        ],
+        [
+          "-",
+          "społecznych (Dz. U. z 2025 r. poz. 350 i 620);"
+        ],
+        [
+          "+",
+          "społecznych"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_75/ust_10",
+      "cytat": "art. 75 ust. 10",
+      "przed": "Organ prowadzący postępowanie w sprawie zezwolenia na pracę lub oświadczenia o powierzeniu pracy cudzoziemcowi pozyskuje z Centralnej Ewidencji i Informacji o Działalności Gospodarczej nieodpłatnie dane, w drodze teletransmisji danych, w celu ustalenia okoliczności istotnych dla tego postępowania na zasadach i w trybie określonych w art. 48 ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2022 r. poz. 541 oraz z 2024 r. poz. 1841).",
+      "po": "Organ prowadzący postępowanie w sprawie zezwolenia na pracę lub oświadczenia o powierzeniu pracy cudzoziemcowi pozyskuje z Centralnej Ewidencji i Informacji o Działalności Gospodarczej nieodpłatnie dane, w drodze teletransmisji danych, w celu ustalenia okoliczności istotnych dla tego postępowania na zasadach i w trybie określonych w art. 48 ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2026 r. poz. 30, 507 i 734).",
+      "slowa": [
+        [
+          "=",
+          "Organ prowadzący postępowanie w sprawie zezwolenia na pracę lub oświadczenia o powierzeniu pracy cudzoziemcowi pozyskuje z Centralnej Ewidencji i Informacji o Działalności Gospodarczej nieodpłatnie dane, w drodze teletransmisji danych, w celu ustalenia okoliczności istotnych dla tego postępowania na zasadach i w trybie określonych w art. 48 ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z "
+        ],
+        [
+          "-",
+          "2022"
+        ],
+        [
+          "+",
+          "2022"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "541"
+        ],
+        [
+          "+",
+          "541"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "oraz"
+        ],
+        [
+          "+",
+          "oraz"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "z"
+        ],
+        [
+          "+",
+          "z"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "2024 r. poz. 1841)."
+        ],
+        [
+          "+",
+          "2024"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_76/ust_1/pkt_12",
+      "cytat": "art. 76 ust. 1 pkt 12",
+      "przed": "Służbie Kontrwywiadu Wojskowego w celu realizacji zadań, o których mowa w art. 5 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego (Dz. U. z 2024 r. poz. 1405 oraz z 2025 r. poz. 179);",
+      "po": "Służbie Kontrwywiadu Wojskowego w celu realizacji zadań, o których mowa w art. 5 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego (Dz. U. z 2026 r. poz. 157 i 1281);",
+      "slowa": [
+        [
+          "=",
+          "Służbie Kontrwywiadu Wojskowego w celu realizacji zadań, o których mowa w art. 5 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "1405"
+        ],
+        [
+          "+",
+          "1405"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "oraz"
+        ],
+        [
+          "+",
+          "oraz"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "z 2025 r. poz. 179);"
+        ],
+        [
+          "+",
+          "z"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_76/ust_1/pkt_14",
+      "cytat": "art. 76 ust. 1 pkt 14",
+      "przed": "Centralnemu Biuru Antykorupcyjnemu w celu realizacji zadań, o których mowa w art. 2 ustawy z dnia 9 czerwca 2006 r. o Centralnym Biurze Antykorupcyjnym (Dz. U. z 2024 r. poz. 184, 1222 i 1871 oraz z 2025 r. poz. 179);",
+      "po": "Centralnemu Biuru Antykorupcyjnemu w celu realizacji zadań, o których mowa w art. 2 ustawy z dnia 9 czerwca 2006 r. o Centralnym Biurze Antykorupcyjnym (Dz. U. z 2025 r. poz. 712 i 718 oraz z 2026 r. poz. 1123 i 1281);",
+      "slowa": [
+        [
+          "=",
+          "Centralnemu Biuru Antykorupcyjnemu w celu realizacji zadań, o których mowa w art. 2 ustawy z dnia 9 czerwca 2006 r. o Centralnym Biurze Antykorupcyjnym (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024 r. poz. 184, 1222 i 1871 oraz z "
+        ],
+        [
+          "=",
+          "2025 r. poz. "
+        ],
+        [
+          "-",
+          "179);"
+        ],
+        [
+          "+",
+          "184, 1222 i 1871 oraz z 2025 r. poz. 179);"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_76/ust_3",
+      "cytat": "art. 76 ust. 3",
+      "przed": "Dane uzyskane na podstawie ust. 1 mogą być przetwarzane nie dłużej niż jest to niezbędne do prowadzenia po-stępowania.",
+      "po": "Dane uzyskane na podstawie ust. 1 mogą być przetwarzane niedłużej niż jest to niezbędne do prowadzenia postępowania.",
+      "slowa": [
+        [
+          "=",
+          "Dane uzyskane na podstawie ust. 1 mogą być przetwarzane "
+        ],
+        [
+          "-",
+          "nie dłużej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż jest to niezbędne do prowadzenia "
+        ],
+        [
+          "-",
+          "po-stępowania."
+        ],
+        [
+          "+",
+          "prowadzenia"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_78/ust_5/pkt_1",
+      "cytat": "art. 78 ust. 5 pkt 1",
+      "przed": "podmiotów ekonomii społecznej, o których mowa w art. 2 pkt 5 ustawy z dnia 5 sierpnia 2022 r. o ekonomii społecznej (Dz. U. z 2024 r. poz. 113 i 1635 oraz z 2025 r. poz. 620);",
+      "po": "podmiotów ekonomii społecznej, o których mowa w art. 2 pkt 5 ustawy z dnia 5 sierpnia 2022 r. o ekonomii społecznej (Dz. U. z 2025 r. poz. 806 oraz z 2026 r. poz. 986);",
+      "slowa": [
+        [
+          "=",
+          "podmiotów ekonomii społecznej, o których mowa w art. 2 pkt 5 ustawy z dnia 5 sierpnia 2022 r. o ekonomii społecznej (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024 r. poz. 113 i 1635 oraz z "
+        ],
+        [
+          "=",
+          "2025 r. poz. "
+        ],
+        [
+          "-",
+          "620);"
+        ],
+        [
+          "+",
+          "113 i 1635 oraz z 2025 r."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_81/ust_1",
+      "cytat": "art. 81 ust. 1",
+      "przed": "Do środków z Funduszu Pracy przekazanych na realizację programu aktywizacyjnego dla cudzoziemców stosuje się odpowiednio przepisy art. 57, art. 168 i art. 169 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, 1572, 1717, 1756 i 1907 oraz z 2025 r. poz. 39).",
+      "po": "Do środków z Funduszu Pracy przekazanych na realizację programu aktywizacyjnego dla cudzoziemców stosuje się odpowiednio przepisy art. 57, art. 168 i art. 169 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2026 r. poz. 1447).",
+      "slowa": [
+        [
+          "=",
+          "Do środków z Funduszu Pracy przekazanych na realizację programu aktywizacyjnego dla cudzoziemców stosuje się odpowiednio przepisy art. 57, art. 168 i art. 169 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "1530, 1572, 1717, 1756 i 1907 oraz z 2025 r. poz. 39)."
+        ],
+        [
+          "+",
+          "1530,"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_82/ust_1/pkt_1",
+      "cytat": "art. 82 ust. 1 pkt 1",
+      "przed": "dyplom, o którym mowa w art. 7 ust. 2a pkt 7 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2024 r. poz. 1287 i 1897 oraz z 2025 r. poz. 619), z wyłączeniem obowiązku posiadania uwierzytelnień, o których mowa w tym przepisie – na wniosek okręgowej izby lekarskiej, o której mowa w art. 3 ust. 1 ustawy z dnia 2 grudnia 2009 r. o izbach lekarskich (Dz. U. z 2021 r. poz. 1342 oraz z 2023 r. poz. 1234), zwanej dalej „okręgową\nizbą lekarską”;",
+      "po": "dyplom, o którym mowa w art. 7 ust. 2a pkt 7 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2026 r. poz. 37, 203 i 791), z wyłączeniem obowiązku posiadania uwierzytelnień, o których mowa w tym przepisie – na wniosek okręgowej izby lekarskiej, o której mowa w art. 3 ust. 1 ustawy z dnia 2 grudnia 2009 r. o izbach lekarskich (Dz. U. z 2021 r. poz. 1342 oraz z 2023 r. poz. 1234), zwanej dalej „okręgową izbą lekarską”;",
+      "slowa": [
+        [
+          "=",
+          "dyplom, o którym mowa w art. 7 ust. 2a pkt 7 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "1287"
+        ],
+        [
+          "+",
+          "1287 i"
+        ],
+        [
+          "=",
+          " i "
+        ],
+        [
+          "-",
+          "1897 oraz z 2025 r. poz. 619),"
+        ],
+        [
+          "+",
+          "oraz"
+        ],
+        [
+          "=",
+          " z wyłączeniem obowiązku posiadania uwierzytelnień, o których mowa w tym przepisie – na wniosek okręgowej izby lekarskiej, o której mowa w art. 3 ust. 1 ustawy z dnia 2 grudnia 2009 r. o izbach lekarskich (Dz. U. z 2021 r. poz. 1342 oraz z 2023 r. poz. 1234), zwanej dalej „okręgową"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "izbą lekarską”;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_82/ust_1/pkt_2",
+      "cytat": "art. 82 ust. 1 pkt 2",
+      "przed": "dyplom, o którym mowa w art. 35a ust. 1 pkt 7 ustawy z dnia 15 lipca 2011 r. o zawodach pielęgniarki i położnej (Dz. U. z 2024 r. poz. 814, 854 i 1897 oraz z 2025 r. poz. 129 i 619), z wyłączeniem obowiązku posiadania uwierzytelnień, o których mowa w tym przepisie – na wniosek okręgowej izby pielęgniarek i położnych, o której mowa w art. 2 ust. 4 pkt 2 ustawy z dnia 1 lipca 2011 r. o samorządzie pielęgniarek i położnych (Dz. U. z 2021 r. poz. 628 oraz z 2025 r. poz. 619), zwanej dalej „okręgową izbą pielęgniarek i położnych”.",
+      "po": "dyplom, o którym mowa w art. 35a ust. 1 pkt 7 ustawy z dnia 15 lipca 2011 r. o zawodach pielęgniarki i położnej (Dz. U. z 2026 r. poz. 15, 26, 203, 986 i 1123), z wyłączeniem obowiązku posiadania uwierzytelnień, o których mowa w tym przepisie – na wniosek okręgowej izby pielęgniarek i położnych, o której mowa w art. 2 ust. 4 pkt 2 ustawy z dnia 1 lipca 2011 r. o samorządzie pielęgniarek i położnych (Dz. U. z 2025 r. poz. 1760), zwanej dalej „okręgową\nizbą pielęgniarek i położnych”.",
+      "slowa": [
+        [
+          "=",
+          "dyplom, o którym mowa w art. 35a ust. 1 pkt 7 ustawy z dnia 15 lipca 2011 r. o zawodach pielęgniarki i położnej (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "814,"
+        ],
+        [
+          "+",
+          "814,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "854"
+        ],
+        [
+          "+",
+          "854 i 1897"
+        ],
+        [
+          "=",
+          " i "
+        ],
+        [
+          "-",
+          "1897 oraz z 2025 r. poz. 129 i 619),"
+        ],
+        [
+          "+",
+          "z"
+        ],
+        [
+          "=",
+          " z wyłączeniem obowiązku posiadania uwierzytelnień, o których mowa w tym przepisie – na wniosek okręgowej izby pielęgniarek i położnych, o której mowa w art. 2 ust. 4 pkt 2 ustawy z dnia 1 lipca 2011 r. o samorządzie pielęgniarek i położnych (Dz. U. z "
+        ],
+        [
+          "-",
+          "2021 r. poz. 628 oraz z "
+        ],
+        [
+          "=",
+          "2025 r. poz. "
+        ],
+        [
+          "-",
+          "619),"
+        ],
+        [
+          "+",
+          "(Dz."
+        ],
+        [
+          "=",
+          " zwanej dalej „okręgową"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "izbą pielęgniarek i położnych”."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_82/ust_3",
+      "cytat": "art. 82 ust. 3",
+      "przed": "Okręgowa izba lekarska albo okręgowa izba pielęgniarek i położnych składa do ministra właściwego do spraw pracy, nie częściej niż raz w miesiącu, wniosek o dofinansowanie kosztów szkoleń, o których mowa w ust. 1, zawierający:",
+      "po": "Okręgowa izba lekarska albo okręgowa izba pielęgniarek i położnych składa do ministra właściwego do spraw pracy, nieczęściej niż raz w miesiącu, wniosek o dofinansowanie kosztów szkoleń, o których mowa w ust. 1, zawierający:",
+      "slowa": [
+        [
+          "=",
+          "Okręgowa izba lekarska albo okręgowa izba pielęgniarek i położnych składa do ministra właściwego do spraw pracy, "
+        ],
+        [
+          "-",
+          "nie częściej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż raz w miesiącu, wniosek o dofinansowanie kosztów szkoleń, o których mowa w ust. 1, zawierający:"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_84/ust_2",
+      "cytat": "art. 84 ust. 2",
+      "przed": "Cudzoziemiec, który nielegalnie wykonuje pracę, podlega karze grzywny nie niższej niż 1000 zł.",
+      "po": "Cudzoziemiec, który nielegalnie wykonuje pracę, podlega karze grzywny nieniższej niż 1000 zł.",
+      "slowa": [
+        [
+          "=",
+          "Cudzoziemiec, który nielegalnie wykonuje pracę, podlega karze grzywny "
+        ],
+        [
+          "-",
+          "nie niższej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 1000 zł."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_84/ust_7",
+      "cytat": "art. 84 ust. 7",
+      "przed": "Kto nie dopełnia obowiązku, o którym mowa w art. 18 ust. 2 lub art. 19, podlega karze grzywny nie niższej niż 500 zł.",
+      "po": "Kto nie dopełnia obowiązku, o którym mowa w art. 18 ust. 2 lub art. 19, podlega karze grzywny nieniższej niż 500 zł.",
+      "slowa": [
+        [
+          "=",
+          "Kto nie dopełnia obowiązku, o którym mowa w art. 18 ust. 2 lub art. 19, podlega karze grzywny "
+        ],
+        [
+          "-",
+          "nie niższej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 500 zł."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_84/ust_11",
+      "cytat": "art. 84 ust. 11",
+      "przed": "Kto powierza pracę cudzoziemcowi skierowanemu do wykonywania pracy przez podmiot niebędący agencją zatrudnienia, podlega karze grzywny nie niższej niż 6000 zł.",
+      "po": "Kto powierza pracę cudzoziemcowi skierowanemu do wykonywania pracy przez podmiot niebędący agencją zatrudnienia, podlega karze grzywny nieniższej niż 6000 zł.",
+      "slowa": [
+        [
+          "=",
+          "Kto powierza pracę cudzoziemcowi skierowanemu do wykonywania pracy przez podmiot niebędący agencją zatrudnienia, podlega karze grzywny "
+        ],
+        [
+          "-",
+          "nie niższej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 6000 zł."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_84/ust_12",
+      "cytat": "art. 84 ust. 12",
+      "przed": "Kto, powierzając pracę cudzoziemcowi, kieruje go do wykonywania pracy na rzecz i pod kierownictwem innego podmiotu na innej podstawie niż umowa przewidująca wykonywanie pracy tymczasowej, podlega karze grzywny nie niższej niż 3000 zł.",
+      "po": "Kto, powierzając pracę cudzoziemcowi, kieruje go do wykonywania pracy na rzecz i pod kierownictwem innego podmiotu na innej podstawie niż umowa przewidująca wykonywanie pracy tymczasowej, podlega karze grzywny nieniższej niż 3000 zł.",
+      "slowa": [
+        [
+          "=",
+          "Kto, powierzając pracę cudzoziemcowi, kieruje go do wykonywania pracy na rzecz i pod kierownictwem innego podmiotu na innej podstawie niż umowa przewidująca wykonywanie pracy tymczasowej, podlega karze grzywny "
+        ],
+        [
+          "-",
+          "nie niższej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 3000 zł."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_84/ust_13",
+      "cytat": "art. 84 ust. 13",
+      "przed": "Karę grzywny, o której mowa w ust. 1, wymierza się w kwocie nie niższej niż 3000 zł za jednego cudzoziemca.",
+      "po": "Karę grzywny, o której mowa w ust. 1, wymierza się w kwocie nieniższej niż 3000 zł za jednego cudzoziemca.",
+      "slowa": [
+        [
+          "=",
+          "Karę grzywny, o której mowa w ust. 1, wymierza się w kwocie "
+        ],
+        [
+          "-",
+          "nie niższej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 3000 zł za jednego cudzoziemca."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_84/ust_14",
+      "cytat": "art. 84 ust. 14",
+      "przed": "Karę grzywny, o której mowa w ust. 3–5 i 11, wymierza się w kwocie nie niższej niż 6000 zł za jednego cudzoziemca.",
+      "po": "Karę grzywny, o której mowa w ust. 3–5 i 11, wymierza się w kwocie nieniższej niż 6000 zł za jednego cudzoziemca.",
+      "slowa": [
+        [
+          "=",
+          "Karę grzywny, o której mowa w ust. 3–5 i 11, wymierza się w kwocie "
+        ],
+        [
+          "-",
+          "nie niższej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 6000 zł za jednego cudzoziemca."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_86/ust_3",
+      "cytat": "art. 86 ust. 3",
+      "przed": "Orzekanie w sprawach o czyny, o których mowa w art. 84, następuje w trybie przepisów ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2024 r. poz. 977 i 1544 oraz z 2025 r. poz. 620).",
+      "po": "Orzekanie w sprawach o czyny, o których mowa w art. 84, następuje w trybie przepisów ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2026 r. poz. 1336).",
+      "slowa": [
+        [
+          "=",
+          "Orzekanie w sprawach o czyny, o których mowa w art. 84, następuje w trybie przepisów ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "977 i 1544 oraz z 2025 r. poz. 620)."
+        ],
+        [
+          "+",
+          "977"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2025/621#art_87–101",
+      "cytat": "art. 87–101",
+      "przed": null,
+      "po": "(pominięte)",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_87",
+      "cytat": "art. 87",
+      "przed": "W ustawie z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2024 r. poz. 915, z późn. zm.) wprowadza się następujące zmiany:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_87/pkt_1",
+      "cytat": "art. 87 pkt 1",
+      "przed": "w art. 1 w ust. 2 w pkt 4 w lit. i wyrazy „w ustawie z dnia 20 kwietnia 2004 r.\no promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2024 r. poz. 475)”\nzastępuje się wyrazami „w ustawie z dnia 20 marca 2025 r. o warunkach\ndopuszczalności powierzania pracy cudzoziemcom na terytorium\nRzeczypospolitej Polskiej (Dz. U. poz. 621)”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_87/pkt_2",
+      "cytat": "art. 87 pkt 2",
+      "przed": "w art. 10d w ust. 23a wyrazy „art. 4 ust. 7 ustawy z dnia 20 kwietnia 2004 r.\no promocji zatrudnienia i instytucjach rynku pracy” zastępuje się wyrazami „art.\n14a pkt 1 ustawy z dnia 15 czerwca 2012 r. o skutkach powierzania\nwykonywania pracy cudzoziemcom przebywającym wbrew przepisom na\nterytorium Rzeczypospolitej Polskiej”.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_88",
+      "cytat": "art. 88",
+      "przed": "W ustawie z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników (Dz. U. z 2025 r. poz. 197 i 620) w art. 1 ust. 1 otrzymuje brzmienie: „1. Ubezpieczenie społeczne rolników, zwane dalej „ubezpieczeniem”,\nobejmuje, na zasadach określonych w ustawie, rolników i pracujących z nimi\ndomowników oraz pomocników rolnika, którzy:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_88/pkt_1",
+      "cytat": "art. 88 pkt 1",
+      "przed": "są obywatelami polskimi;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_88/pkt_2",
+      "cytat": "art. 88 pkt 2",
+      "przed": "są obywatelami państw członkowskich Unii Europejskiej lub państw\nczłonkowskich Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) –\nstron umowy o Europejskim Obszarze Gospodarczym lub Konfederacji\nSzwajcarskiej;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_88/pkt_3",
+      "cytat": "art. 88 pkt 3",
+      "przed": "w rozumieniu art. 2 pkt 4 lit. a ustawy z dnia 14 lipca 2006 r. o wjeździe na\nterytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego\nterytorium obywateli państw członkowskich Unii Europejskiej i członków\nich rodzin (Dz. U. z 2024 r. poz. 633 i 1688 oraz z 2025 r. poz. 619) są\nczłonkami rodzin osób, o których mowa w pkt 2, dołączającymi do tych\nosób lub z nimi przebywającymi;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_88/pkt_4",
+      "cytat": "art. 88 pkt 4",
+      "przed": "w rozumieniu art. 2 pkt 4 lit. b ustawy z dnia 14 lipca 2006 r. o wjeździe na\nterytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego\nterytorium obywateli państw członkowskich Unii Europejskiej i członków\nich rodzin są członkami rodziny obywatela polskiego przebywającymi\nz nim na terytorium Rzeczypospolitej Polskiej;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_88/pkt_5",
+      "cytat": "art. 88 pkt 5",
+      "przed": "są osobami, o których mowa w art. 19 ust. 2 i 3 lub art. 19a ustawy z dnia\n14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej,\npobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich\nUnii Europejskiej i członków ich rodzin;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_88/pkt_6",
+      "cytat": "art. 88 pkt 6",
+      "przed": "są obywatelami Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii\nPółnocnej, o których mowa w art. 10 ust. 1 lit. b oraz d Umowy\no wystąpieniu Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii\nPółnocnej z Unii Europejskiej i Europejskiej Wspólnoty Energii Atomowej\n(Dz. Urz. UE L 29 z 31.01.2020, str. 7, z późn. zm.), lub członkami ich\nrodzin, o których mowa w art. 10 ust. 1 lit. e oraz f tej umowy;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_88/pkt_7",
+      "cytat": "art. 88 pkt 7",
+      "przed": "są cudzoziemcami, o których mowa w art. 3 ust. 1 lub 3 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej (Dz. U.\npoz. 621).”.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_89",
+      "cytat": "art. 89",
+      "przed": "W ustawie z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. z 2024 r. poz. 706 i 1907) w art. 121 w § 9a wyrazy „przepisów ustawy z dnia\n20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy (Dz. U.\nz 2023 r. poz. 735, 1429, 1723 i 1737)” zastępuje się wyrazami „ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na\nterytorium Rzeczypospolitej Polskiej (Dz. U. poz. 621).”.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_90",
+      "cytat": "art. 90",
+      "przed": "W ustawie z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111 i 497) w art. 299 w § 3 w pkt 17 kropkę zastępuje się średnikiem i dodaje się pkt 18–20 w brzmieniu: „18) wojewodom w zakresie prowadzonych postępowań w sprawach zezwoleń\nna pracę;\n19) starostom w zakresie prowadzonych postępowań o wydanie zezwolenia na\npracę sezonową lub wpis oświadczenia o powierzeniu pracy\ncudzoziemcowi do ewidencji oświadczeń o powierzeniu pracy\ncudzoziemcowi, o której mowa w art. 73 ust. 2 ustawy z dnia 20 marca\n2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na\nterytorium Rzeczypospolitej Polskiej (Dz. U. poz. 621);\n20) ministrowi właściwemu do spraw pracy w zakresie prowadzonych\npostępowań w sprawach zezwoleń na pracę i oświadczeń o powierzeniu\npracy cudzoziemcowi.”.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_91",
+      "cytat": "art. 91",
+      "przed": "W ustawie z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2024 r. poz. 977 i 1544 oraz z 2025 r. poz. 620) w art. 96:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_91/pkt_1",
+      "cytat": "art. 91 pkt 1",
+      "przed": "w § 1a w pkt 2 na końcu skreśla się przecinek i uchyla się pkt 3;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_91/pkt_2",
+      "cytat": "art. 91 pkt 2",
+      "przed": "po § 1ae dodaje się § 1af w brzmieniu: „§ 1af. W postępowaniu mandatowym, w sprawach o czyny określone w:\n1) art. 84 ustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności\npowierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej\n(Dz. U. poz. 621), w których oskarżycielem publicznym jest właściwy\norgan Państwowej Inspekcji Pracy lub Straży Granicznej,\n2) art. 465 ust. 1a ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U.\nz 2024 r. poz. 769, 1222 i 1688 oraz z 2025 r. poz. 619), w których\noskarżycielem publicznym jest właściwy organ Straży Granicznej\n– można nałożyć grzywnę w wysokości do 10 000 zł.”.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_92",
+      "cytat": "art. 92",
+      "przed": "W ustawie z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 223, 389 i 619) w art. 35 ust. 1 i 2 otrzymują brzmienie: „1. Jeżeli sprawa dotycząca udzielenia ochrony międzynarodowej nie\nzostała załatwiona w terminie, o którym mowa w art. 34 ust. 1, i opóźnienie nie\nnastąpiło z winy wnioskodawcy, Szef Urzędu, na wniosek osoby, której dotyczy\nwniosek o udzielenie ochrony międzynarodowej, wydaje zaświadczenie, które\nwraz z tymczasowym zaświadczeniem tożsamości cudzoziemca uprawnia tę\nosobę do wykonywania pracy na terytorium Rzeczypospolitej Polskiej na zasa-\ndach i w trybie określonych w ustawie z dnia 20 marca 2025 r. o warunkach\ndopuszczalności powierzania pracy cudzoziemcom na terytorium\nRzeczypospolitej Polskiej (Dz. U. poz. 621).\n2. W zaświadczeniu, o którym mowa w ust. 1, potwierdza się, że sprawa\ndotycząca udzielenia ochrony międzynarodowej nie została zakończona\nw terminie 6 miesięcy i opóźnienie nie nastąpiło z winy wnioskodawcy, oraz\nwskazuje się imię (imiona) i nazwisko cudzoziemca uprawnionego do\nwykonywania pracy na terytorium Rzeczypospolitej Polskiej na zasadach\ni w trybie określonych w ustawie z dnia 20 marca 2025 r. o warunkach\ndopuszczalności powierzania pracy cudzoziemcom na terytorium\nRzeczypospolitej Polskiej.”.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_93",
+      "cytat": "art. 93",
+      "przed": "W ustawie z dnia 7 września 2007 r. o Karcie Polaka (Dz. U. z 2023 r. poz. 192) w art. 6 w ust. 1 pkt 1 otrzymuje brzmienie: „1) wykonywania pracy na zasadach określonych w ustawie z dnia 20 marca\n2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na\nterytorium Rzeczypospolitej Polskiej (Dz. U. poz. 621);”.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_94",
+      "cytat": "art. 94",
+      "przed": "W ustawie z dnia 30 kwietnia 2010 r. o Polskiej Akademii Nauk (Dz. U. z 2020 r. poz. 1796) art. 93 otrzymuje brzmienie: „Art. 93. W jednostkach naukowych na stanowiskach, o których mowa\nw art. 88, osoba nieposiadająca obywatelstwa polskiego może być zatrudniona\nbez zezwolenia na pracę lub oświadczenia o powierzeniu pracy cudzoziemcowi,\no którym mowa w art. 3 ust. 3 ustawy z dnia 20 marca 2025 r. o warunkach\ndopuszczalności powierzania pracy cudzoziemcom na terytorium\nRzeczypospolitej Polskiej (Dz. U. poz. 621).”.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_95",
+      "cytat": "art. 95",
+      "przed": "W ustawie z dnia 15 czerwca 2012 r. o skutkach powierzania wykonywania pracy cudzoziemcom przebywającym wbrew przepisom na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2021 r. poz. 1745) wprowadza się następujące zmiany:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_95/pkt_1",
+      "cytat": "art. 95 pkt 1",
+      "przed": "w art. 1 w ust. 1 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu: „3) zadania właściwych ministrów w zakresie monitorowania zjawiska\npowierzania wykonywania pracy cudzoziemcom przebywającym wbrew\nprzepisom na terytorium Rzeczypospolitej Polskiej.”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_95/pkt_2",
+      "cytat": "art. 95 pkt 2",
+      "przed": "uchyla się art. 2 i art. 3;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_95/pkt_3",
+      "cytat": "art. 95 pkt 3",
+      "przed": "w art. 13 pkt 1 otrzymuje brzmienie: „1) wypełnił obowiązki, o których mowa w art. 4 ust. 2 i 4 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej (Dz. U. poz. 621),\nchyba że wiedział, że przedstawiony dokument uprawniający do pobytu na\nterytorium Rzeczypospolitej Polskiej został sfałszowany;”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_95/pkt_4",
+      "cytat": "art. 95 pkt 4",
+      "przed": "po art. 14 dodaje się art. 14a w brzmieniu: „Art. 14a. Minister właściwy do spraw pracy w uzgodnieniu z ministrem\nwłaściwym do spraw wewnętrznych:\n1) określa – na podstawie oceny ryzyka powierzania wykonywania pracy\ncudzoziemcom przebywającym bez ważnego dokumentu uprawniającego\ndo pobytu na terytorium Rzeczypospolitej Polskiej – sektory działalności\nna poziomie sekcji, zgodnie z Polską Klasyfikacją Działalności (PKD),\no szczególnym natężeniu powierzania wykonywania pracy cudzoziemcom\nprzebywającym bez ważnego dokumentu uprawniającego do pobytu na\nterytorium Rzeczypospolitej Polskiej;\n2) przygotowuje – na podstawie informacji przekazanych przez Straż\nGraniczną i Państwową Inspekcję Pracy – i przekazuje Komisji\nEuropejskiej:\na) co roku, do dnia 30 czerwca – informacje o liczbie przeprowadzonych\nw poprzednim roku kontroli w zakresie powierzania wykonywania\npracy cudzoziemcom przebywającym bez ważnego dokumentu\nuprawniającego do pobytu na terytorium Rzeczypospolitej Polskiej\noraz procentowym udziale podmiotów powierzających wykonywanie\npracy tym cudzoziemcom w każdym sektorze, o którym mowa\nw pkt 1,\nb) co trzy lata – sprawozdania z realizacji ustawy.”.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96",
+      "cytat": "art. 96",
+      "przed": "W ustawie z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2024 r. poz. 769, 1222 i 1688 oraz z 2025 r. poz. 619) wprowadza się następujące zmiany:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_1",
+      "cytat": "art. 96 pkt 1",
+      "przed": "w art. 3 pkt 23 otrzymuje brzmienie: „23) wykonywanie pracy – wykonywanie pracy przez cudzoziemca w związku\nz powierzeniem mu pracy w rozumieniu art. 2 pkt 9 ustawy z dnia 20 marca\n2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na\nterytorium Rzeczypospolitej Polskiej (Dz. U. poz. 621);”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_2",
+      "cytat": "art. 96 pkt 2",
+      "przed": "użyte w art. 7 w ust. 2, w art. 13 w pkt 18, w art. 77 w ust. 1 w pkt 1 w lit. g i w ust. 11, w art. 106 w ust. 1a w pkt 1, w pkt 2 w lit. g i w pkt 3 oraz w ust. 1b, w art. 114 w ust. 1 w pkt 4 oraz w ust. 4b, w art. 114a w ust. 1, w art. 117 w pkt 1 we wprowadzeniu do wyliczenia, w art. 118 w ust. 1 w pkt 1 i w ust. 2, w art. 121 w ust. 1, w art. 122 w pkt 2, w art. 123 w ust. 1 we wprowadzeniu do wyliczenia i w ust. 2, w art. 127a w ust. 1, w art. 142a w ust. 1, w art. 187 w pkt 5 oraz w art. 337 w ust. 3 i 4, w różnej liczbie i różnym przypadku, wyrazy „podmiot powierzający wykonywanie pracy” lub „podmiot powierzający\nwykonywanie pracy cudzoziemcowi” zastępuje się użytymi w odpowiedniej\nliczbie i odpowiednim przypadku wyrazami „podmiot powierzający pracę\ncudzoziemcowi”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2025/621#art_113",
+      "cytat": "art. 113",
+      "przed": "Dotychczasowe przepisy wykonawcze wydane na podstawie: – nie dłużej jednak niż przez 6 miesięcy od dnia wejścia w życie niniejszej ustawy.",
+      "po": "Dotychczasowe przepisy wykonawcze wydane na podstawie: – niedłużej jednak niż przez 6 miesięcy od dnia wejścia w życie niniejszej ustawy.",
+      "slowa": [
+        [
+          "=",
+          "Dotychczasowe przepisy wykonawcze wydane na podstawie: – "
+        ],
+        [
+          "-",
+          "nie dłużej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " jednak niż przez 6 miesięcy od dnia wejścia w życie niniejszej ustawy."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_3",
+      "cytat": "art. 96 pkt 3",
+      "przed": "w art. 60 w ust. 1 pkt 5 i 5a otrzymują brzmienie: „5) wykonywania pracy na podstawie wpisanego do ewidencji oświadczeń\no powierzeniu pracy cudzoziemcowi, o której mowa w art. 73 ust. 2 ustawy\nz dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej, oświadczenia\no powierzeniu pracy cudzoziemcowi;\n5a) wykonywania pracy na podstawie zezwolenia na pracę sezonową;”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_4",
+      "cytat": "art. 96 pkt 4",
+      "przed": "art. 64 otrzymuje brzmienie: „Art. 64. 1. Wiza w celu, o którym mowa w art. 60 ust. 1 pkt 6, może być\nwydana cudzoziemcowi, który przedstawi zezwolenie na pracę, o którym mowa\nw art. 32, art. 37 lub art. 42 ustawy z dnia 20 marca 2025 r. o warunkach\ndopuszczalności powierzania pracy cudzoziemcom na terytorium\nRzeczypospolitej Polskiej, chyba że zezwolenie to nie jest wymagane.\n2. Wiza w celu, o którym mowa w art. 60 ust. 1 pkt 5, może być wydana\ncudzoziemcowi, który przedstawi oświadczenie o powierzeniu pracy\ncudzoziemcowi wpisane do ewidencji oświadczeń o powierzeniu pracy\ncudzoziemcowi, o której mowa w art. 73 ust. 2 ustawy z dnia 20 marca 2025 r.\no warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium\nRzeczypospolitej Polskiej.\n3. Wiza w celu, o którym mowa w art. 60 ust. 1 pkt 5a, może być wydana\ncudzoziemcowi, którego dotyczy wniosek o wydanie zezwolenia na pracę\nsezonową wpisany do ewidencji oświadczeń o powierzeniu pracy\ncudzoziemcowi, o której mowa w art. 73 ust. 2 ustawy z dnia 20 marca 2025 r.\no warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium\nRzeczypospolitej Polskiej, jeżeli cudzoziemiec przedstawi zaświadczenie,\no którym mowa w art. 50 ust. 1 pkt 2 tej ustawy. Zaświadczenie wydane na\nokresy, o których mowa w art. 53 ustawy z dnia 20 marca 2025 r. o warunkach\ndopuszczalności powierzania pracy cudzoziemcom na terytorium\nRzeczypospolitej Polskiej, jest ważne do końca ostatniego okresu pracy\nwskazanego w tym zaświadczeniu.\n4. Wizę w celu, o którym mowa w art. 60 ust. 1 pkt 6, wydaje się na okres\npobytu, który odpowiada okresowi wskazanemu w zezwoleniu na pracę,\no którym mowa w art. 32, art. 37 lub art. 42 ustawy z dnia 20 marca 2025 r.\no warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium\nRzeczypospolitej Polskiej, lub dokumencie dotyczącym zatrudnienia\ncudzoziemca, innym niż zaświadczenie, o którym mowa w art. 50 ust. 1 pkt 2 tej\nustawy, lub oświadczenie o powierzeniu pracy cudzoziemcowi wpisane do\newidencji oświadczeń o powierzeniu pracy cudzoziemcowi, o której mowa\nw art. 73 ust. 2 tej ustawy. Okres ten nie może być dłuższy niż przewidziany dla\ndanego typu wizy.\n5. Wizę w celu, o którym mowa w art. 60 ust. 1 pkt 5, wydaje się na okres\npobytu, który odpowiada okresowi wskazanemu w oświadczeniu o powierzeniu\npracy cudzoziemcowi wpisanym do ewidencji oświadczeń o powierzeniu pracy\ncudzoziemcowi, o której mowa w art. 73 ust. 2 ustawy z dnia 20 marca 2025 r.\no warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium\nRzeczypospolitej Polskiej. Okres ten nie może być dłuższy niż przewidziany dla\ndanego typu wizy.\n6. Wizę w celu, o którym mowa w art. 60 ust. 1 pkt 5a, wydaje się na okres\npobytu, który odpowiada okresowi wskazanemu w zaświadczeniu, o którym\nmowa w art. 50 ust. 1 pkt 2 ustawy z dnia 20 marca 2025 r. o warunkach\ndopuszczalności powierzania pracy cudzoziemcom na terytorium\nRzeczypospolitej Polskiej. Okres ten nie może być dłuższy niż przewidziany dla\ndanego typu wizy.\n7. W przypadku wizy wydawanej w celu, o którym mowa\nw art. 60 ust. 1 pkt 5a, okres pobytu, na który się ją wydaje, nie może być dłuższy\nniż 9 miesięcy w roku kalendarzowym, z uwzględnieniem ograniczeń\nwynikających dla wiz Schengen.”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_5",
+      "cytat": "art. 96 pkt 5",
+      "przed": "w art. 65:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_5/lit_a",
+      "cytat": "art. 96 pkt 5 lit. a",
+      "przed": "w ust. 1d w pkt 2 w lit. a tiret pierwsze i drugie otrzymują brzmienie: „– ukaraną za wykroczenie, o którym mowa w art. 84 ust. 1 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej, która w ciągu\n2 lat od ukarania została ponownie ukarana za podobne wykroczenie,\nlub",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_5/lit_a/tiret_1",
+      "cytat": "art. 96 pkt 5 lit. a tiret 1",
+      "przed": "ukaraną za wykroczenia, o których mowa w art. 84 ust. 3–5 ustawy\nz dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania\npracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej, lub”,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_5/lit_b",
+      "cytat": "art. 96 pkt 5 lit. b",
+      "przed": "w ust. 1e w pkt 2 w lit. a tiret pierwsze i drugie otrzymują brzmienie: „– ukaraną za wykroczenie, o którym mowa w art. 84 ust. 1 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej, która w ciągu\n2 lat od ukarania została ponownie ukarana za podobne wykroczenie,\nlub",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_5/lit_b/tiret_1",
+      "cytat": "art. 96 pkt 5 lit. b tiret 1",
+      "przed": "ukaraną za wykroczenia, o których mowa w art. 84 ust. 3–5 ustawy\nz dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania\npracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej, lub”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_6",
+      "cytat": "art. 96 pkt 6",
+      "przed": "w art. 77:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_6/lit_a",
+      "cytat": "art. 96 pkt 6 lit. a",
+      "przed": "w ust. 1 w pkt 1 lit. sa otrzymuje brzmienie: „sa) informacje o posiadanym zezwoleniu na pracę, zaświadczeniu o wpisie\nwniosku do ewidencji wniosków w sprawie pracy sezonowej, o której\nmowa w art. 73 ust. 2 ustawy z dnia 20 marca 2025 r. o warunkach\ndopuszczalności powierzania pracy cudzoziemcom na terytorium\nRzeczypospolitej Polskiej, oświadczeniu o powierzeniu pracy\ncudzoziemcowi lub zwolnieniu z wymogu posiadania zezwolenia na\npracę,”,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_6/lit_b",
+      "cytat": "art. 96 pkt 6 lit. b",
+      "przed": "po ust. 9 dodaje się ust. 9a w brzmieniu: „9a. Konsul rozpatruje wnioski o wydanie wizy z uwzględnieniem\npierwszeństwa cudzoziemców mających wykonywać pracę:\n1) u przedsiębiorców określonych w wykazie, o którym mowa\nw art. 28 ust. 1 ustawy z dnia 20 marca 2025 r. o warunkach\ndopuszczalności powierzania pracy cudzoziemcom na terytorium\nRzeczypospolitej Polskiej, lub\n2) w grupie zawodów określonej w wykazie, o którym mowa\nw art. 29 ust. 1 ustawy z dnia 20 marca 2025 r. o warunkach\ndopuszczalności powierzania pracy cudzoziemcom na terytorium\nRzeczypospolitej Polskiej.”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_7",
+      "cytat": "art. 96 pkt 7",
+      "przed": "w art. 90:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_7/lit_a",
+      "cytat": "art. 96 pkt 7 lit. a",
+      "przed": "w ust. 1c w pkt 6 w lit. a tiret pierwsze i drugie otrzymują brzmienie: „– ukaraną za wykroczenie, o którym mowa w art. 84 ust. 1 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej, która w ciągu\n2 lat od ukarania została ponownie ukarana za podobne wykroczenie,\nlub",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_7/lit_a/tiret_1",
+      "cytat": "art. 96 pkt 7 lit. a tiret 1",
+      "przed": "ukaraną za wykroczenia, o których mowa w art. 84 ust. 3–5 ustawy\nz dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania\npracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej, lub”,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_7/lit_b",
+      "cytat": "art. 96 pkt 7 lit. b",
+      "przed": "w ust. 1d w pkt 6 w lit. a tiret pierwsze i drugie otrzymują brzmienie: „– ukaraną za wykroczenie, o którym mowa w art. 84 ust. 1 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej, która w ciągu\n2 lat od ukarania została ponownie ukarana za podobne wykroczenie,\nlub",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_7/lit_b/tiret_1",
+      "cytat": "art. 96 pkt 7 lit. b tiret 1",
+      "przed": "ukaraną za wykroczenia, o których mowa w art. 84 ust. 3–5 ustawy\nz dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania\npracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej, lub”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_8",
+      "cytat": "art. 96 pkt 8",
+      "przed": "w art. 106 w ust. 1a:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_8/lit_a",
+      "cytat": "art. 96 pkt 8 lit. a",
+      "przed": "wprowadzenie do wyliczenia otrzymuje brzmienie: „Cudzoziemiec ubiegający się o udzielenie zezwolenia na pobyt czasowy\ni pracę, zezwolenia na pobyt czasowy w celu wykonywania pracy\nw zawodzie wymagającym wysokich kwalifikacji albo zezwolenia na pobyt\nczasowy w celu prowadzenia działalności gospodarczej, jeżeli celem jego\npobytu jest wykonywanie pracy przez pełnienie funkcji w zarządzie spółki\nz ograniczoną odpowiedzialnością lub spółki akcyjnej, którą utworzył lub\nktórej udziały lub akcje objął lub nabył, lub prowadzenie spraw spółki\nkomandytowej lub komandytowo-akcyjnej przez komplementariusza, lub\ndziałanie w charakterze prokurenta, składając wniosek o udzielenie\nzezwolenia na pobyt czasowy dołącza do niego wypełniony przez podmiot\npowierzający pracę cudzoziemcowi załącznik zawierający:”,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_8/lit_b",
+      "cytat": "art. 96 pkt 8 lit. b",
+      "przed": "w pkt 2 po lit. a dodaje się lit. aa w brzmieniu: „aa) zawód, zgodny z klasyfikacją zawodów i specjalności na potrzeby\nrynku pracy,”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_9",
+      "cytat": "art. 96 pkt 9",
+      "przed": "w art. 114:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_9/lit_a",
+      "cytat": "art. 96 pkt 9 lit. a",
+      "przed": "w ust. 1 pkt 3 otrzymuje brzmienie: „3) cudzoziemiec będzie wykonywał pracę w zawodzie, który nie znajduje\nsię na liście zawodów, o której mowa w art. 31 ust. 3 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej;”,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_9/lit_b",
+      "cytat": "art. 96 pkt 9 lit. b",
+      "przed": "uchyla się ust. 3 i 3a,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_9/lit_c",
+      "cytat": "art. 96 pkt 9 lit. c",
+      "przed": "ust. 4 otrzymuje brzmienie: „4. Przepisu ust. 1 pkt 3 i 4 nie stosuje się, gdy cudzoziemiec spełnia\nwarunki zwolnienia z wymogu posiadania zezwolenia na pracę określone\nodrębnymi przepisami.”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_10",
+      "cytat": "art. 96 pkt 10",
+      "przed": "w art. 116 pkt 4 otrzymuje brzmienie: „4) przebywa na terytorium Rzeczypospolitej Polskiej w celu wykonywania\npracy w zakresie działalności określonych w przepisach wydanych na\npodstawie art. 45 ust. 2 ustawy z dnia 20 marca 2025 r. o warunkach\ndopuszczalności powierzania pracy cudzoziemcom na terytorium\nRzeczypospolitej Polskiej, lub”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_11",
+      "cytat": "art. 96 pkt 11",
+      "przed": "w art. 117:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_11/lit_a",
+      "cytat": "art. 96 pkt 11 lit. a",
+      "przed": "w pkt 1:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_11/lit_a/tiret_1",
+      "cytat": "art. 96 pkt 11 lit. a tiret 1",
+      "przed": "lit. a–c otrzymują brzmienie: „a) został prawomocnie ukarany za wykroczenie, o którym mowa\nw art. 84 ust. 1 ustawy z dnia 20 marca 2025 r. o warunkach\ndopuszczalności powierzania pracy cudzoziemcom na terytorium\nRzeczypospolitej Polskiej, i w ciągu 2 lat od ukarania został\nponownie ukarany za podobne wykroczenie lub\nb) został prawomocnie ukarany za wykroczenia, o których mowa\nw art. 84 ust. 3–5 ustawy z dnia 20 marca 2025 r. o warunkach\ndopuszczalności powierzania pracy cudzoziemcom na terytorium\nRzeczypospolitej Polskiej, lub\nc) jest osobą fizyczną skazaną prawomocnym wyrokiem za\nprzestępstwo, o którym mowa w art. 218–221, art. 270, art. 271,\nart. 272, art. 273 lub art. 275 Kodeksu karnego, lub”,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_11/lit_a/tiret_2",
+      "cytat": "art. 96 pkt 11 lit. a tiret 2",
+      "przed": "uchyla się lit. d,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_11/lit_a/tiret_3",
+      "cytat": "art. 96 pkt 11 lit. a tiret 3",
+      "przed": "w lit. f średnik zastępuje się wyrazami „ , lub” i dodaje się lit. g–j w brzmieniu: „g) jest osobą fizyczną prawomocnie skazaną za przestępstwo,\no którym mowa w art. 189a Kodeksu karnego, lub skazaną\nw innym państwie za przestępstwo, o którym mowa w Protokole\no zapobieganiu, zwalczaniu oraz karaniu za handel ludźmi,\nw szczególności kobietami i dziećmi, uzupełniającym Konwencję\nNarodów Zjednoczonych przeciwko międzynarodowej\nprzestępczości zorganizowanej, przyjętym przez Zgromadzenie\nOgólne Narodów Zjednoczonych dnia 15 listopada 2000 r. (Dz. U.\nz 2005 r. poz. 160), lub\nh) nie dopełnia obowiązku opłacania składek na ubezpieczenia\nspołeczne, ubezpieczenie zdrowotne, Fundusz Pracy, Fundusz\nGwarantowanych Świadczeń Pracowniczych, Fundusz Emerytur\nPomostowych oraz Fundusz Solidarnościowy albo nie dopełnia\nobowiązku opłacania składek na ubezpieczenie społeczne\nrolników, z wyjątkiem przypadków, gdy uzyskał przewidziane\nprawem odroczenie terminu płatności lub rozłożenie na raty\nzaległych płatności lub gdy wysokość nieopłaconej składki nie\nprzekracza kwoty kosztów upomnienia w postępowaniu\negzekucyjnym, lub\ni) nie dopełnia obowiązku zgłoszenia do ubezpieczenia społecznego\npracowników lub innych osób objętych obowiązkowym\nubezpieczeniem społecznym, lub\nj) zalega z uiszczeniem podatku dochodowego od osób fizycznych\nlub podatku dochodowego od osób prawnych, z wyjątkiem\nprzypadków, gdy uzyskał przewidziane prawem zwolnienie,\nodroczenie, rozłożenie na raty zaległych płatności lub wstrzymanie\nw całości wykonania decyzji właściwego organu;”,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_11/lit_b",
+      "cytat": "art. 96 pkt 11 lit. b",
+      "przed": "w pkt 2 w lit. b wyrazy „ , lub” zastępuje się średnikiem i uchyla lit. c;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_12",
+      "cytat": "art. 96 pkt 12",
+      "przed": "art. 117a otrzymuje brzmienie: „Art. 117a. Udzielenia zezwolenia na pobyt czasowy i pracę odmawia się,\njeżeli:\n1) podmiot powierzający pracę cudzoziemcowi lub pracodawca użytkownik\nnie prowadzi działalności uzasadniającej zatrudnienie danego cudzoziemca\nw danym okresie, w tym ma zawieszoną działalność gospodarczą, został\nwykreślony z właściwego rejestru lub jego działalność jest w okresie\nlikwidacji lub\n2) podmiot powierzający pracę cudzoziemcowi nie posiada środków\nfinansowych ani źródeł dochodu niezbędnych do pokrycia zobowiązań\nwynikających z zatrudnienia cudzoziemca, lub\n3) podmiot powierzający pracę cudzoziemcowi został ustanowiony lub działa\ngłównie w celu ułatwiania cudzoziemcom wjazdu na terytorium\nRzeczypospolitej Polskiej, lub\n4) z okoliczności sprawy wynika, że cudzoziemiec byłby zatrudniony przez\npodmiot, który nie jest agencją pracy tymczasowej działającą na terytorium\nRzeczypospolitej Polskiej zgodnie z obowiązującymi przepisami, a praca\nbyłaby wykonywana na rzecz osoby trzeciej.”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_13",
+      "cytat": "art. 96 pkt 13",
+      "przed": "w art. 117b wyrazy „art. 88ca ustawy z dnia 20 kwietnia 2004 r. o promocji\nzatrudnienia i instytucjach rynku pracy” zastępuje się wyrazami „art. 27 ustawy\nz dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy cudzo-\nziemcom na terytorium Rzeczypospolitej Polskiej”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_14",
+      "cytat": "art. 96 pkt 14",
+      "przed": "w art. 118:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_14/lit_a",
+      "cytat": "art. 96 pkt 14 lit. a",
+      "przed": "w ust. 1 pkt 2 i 3 otrzymują brzmienie: „2) stanowisko lub rodzaj pracy;\n3) najniższe wynagrodzenie, które będzie otrzymywać cudzoziemiec na\ndanym stanowisku;”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_14/lit_b",
+      "cytat": "art. 96 pkt 14 lit. b",
+      "przed": "ust. 3 i 4 otrzymują brzmienie: „3. Przepisu ust. 1 nie stosuje się, gdy cudzoziemiec spełnia warunki\nzwolnienia z wymogu posiadania zezwolenia na pracę określone odrębnymi\nprzepisami.\n4. W przypadku, o którym mowa w ust. 3, w decyzji o udzieleniu\nzezwolenia na pobyt czasowy i pracę, poza okresem ważności zezwolenia,\nzamieszcza się informację, że cudzoziemiec jest uprawniony do\nwykonywania pracy na warunkach określonych w przepisie będącym\npodstawą zwolnienia z wymogu posiadania zezwolenia na pracę.”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_15",
+      "cytat": "art. 96 pkt 15",
+      "przed": "art. 119 otrzymuje brzmienie: „Art. 119. 1. Zmiana lub udzielenie nowego zezwolenia na pobyt czasowy\ni pracę nie są wymagane, jeżeli:\n1) nastąpiła zmiana siedziby lub miejsca zamieszkania, nazwy lub formy\nprawnej:\na) podmiotu powierzającego pracę cudzoziemcowi,\nb) pracodawcy użytkownika;\n2) nastąpiło przejście zakładu pracy lub jego części na innego pracodawcę;\n3) zwiększono wymiar czasu pracy określony w zezwoleniu na pobyt czasowy\ni pracę przy jednoczesnym proporcjonalnym zwiększeniu wynagrodzenia;\n4) nastąpiła zmiana nazwy stanowiska pracy bez zmiany zakresu obowiązków\ncudzoziemca;\n5) zastąpiono umowę cywilnoprawną umową o pracę.\n2. Podmiot powierzający pracę cudzoziemcowi zawiadamia pisemnie\nwojewodę, który udzielił zezwolenia na pobyt czasowy i pracę, w terminie 15 dni\nroboczych, o okolicznościach, o których mowa w ust. 1.\n3. Jeżeli zezwolenia na pobyt czasowy i pracę udzielił Szef Urzędu\nw drugiej instancji, zawiadomienie, o którym mowa w ust. 2, kieruje się do\nwojewody, który orzekał w sprawie udzielenia zezwolenia na pobyt czasowy\ni pracę w pierwszej instancji.”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_16",
+      "cytat": "art. 96 pkt 16",
+      "przed": "w art. 120:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_16/lit_a",
+      "cytat": "art. 96 pkt 16 lit. a",
+      "przed": "w ust. 1 pkt 1 otrzymuje brzmienie: „1) u innego podmiotu powierzającego pracę lub w warunkach zwolnienia\nz wymogu posiadania zezwolenia na pracę, lub”,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_16/lit_b",
+      "cytat": "art. 96 pkt 16 lit. b",
+      "przed": "w ust. 4 pkt 2 otrzymuje brzmienie: „2) podmiot powierzający pracę cudzoziemcowi nie spełnia warunków,\no których mowa w art. 114 ust. 1 pkt 3 lub 4, lub”,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_16/lit_c",
+      "cytat": "art. 96 pkt 16 lit. c",
+      "przed": "ust. 5 otrzymuje brzmienie: „5. Wojewoda może odmówić zmiany zezwolenia na pobyt czasowy\ni pracę w przypadkach, o których mowa w ust. 1 pkt 1, jeżeli:\n1) podmiot powierzający pracę cudzoziemcowi lub pracodawca\nużytkownik nie prowadzi działalności uzasadniającej zatrudnienie\ndanego cudzoziemca w danym okresie, w tym zawiesił działalność,\nzostał wykreślony z właściwego rejestru lub jego działalność jest\nw okresie likwidacji lub\n2) podmiot powierzający pracę cudzoziemcowi nie posiada środków\nfinansowych ani źródeł dochodu niezbędnych do pokrycia zobowiązań\nwynikających z zatrudnienia cudzoziemca.”,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_16/lit_d",
+      "cytat": "art. 96 pkt 16 lit. d",
+      "przed": "w ust. 6 pkt 2 otrzymuje brzmienie: „2) podmiot powierzający pracę cudzoziemcowi nie spełnia warunków,\no których mowa w art. 114 ust. 1 pkt 3, 4 lub 5.”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_17",
+      "cytat": "art. 96 pkt 17",
+      "przed": "w art. 120a w ust. 2 w pkt 1 wyrazy „podmiot powierzający mu wykonywanie\npracy” zastępuje się wyrazami „podmiot powierzający pracę cudzoziemcowi”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_18",
+      "cytat": "art. 96 pkt 18",
+      "przed": "w art. 121 dodaje się ust. 4 w brzmieniu: „4. Podmiot powierzający pracę cudzoziemcowi wymieniony\nw zezwoleniu na pobyt czasowy i pracę zawiadamia pisemnie wojewodę, który\nudzielił tego zezwolenia, a w przypadku gdy zezwolenia na pobyt czasowy\ni pracę udzielił Szef Urzędu w drugiej instancji – wojewodę, który orzekał\nw sprawie udzielenia zezwolenia na pobyt czasowy i pracę w pierwszej instancji,\no utracie pracy u niego przez cudzoziemca, któremu udzielono tego zezwolenia,\nw terminie 15 dni od tego zdarzenia.”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_19",
+      "cytat": "art. 96 pkt 19",
+      "przed": "uchyla się art. 125;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_20",
+      "cytat": "art. 96 pkt 20",
+      "przed": "w art. 127 pkt 2 otrzymuje brzmienie: „2) cudzoziemiec będzie wykonywał pracę w zawodzie, który nie znajduje się\nna liście zawodów, o której mowa w art. 31 ust. 3 ustawy z dnia 20 marca\n2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na\nterytorium Rzeczypospolitej Polskiej;”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_21",
+      "cytat": "art. 96 pkt 21",
+      "przed": "art. 129 otrzymuje brzmienie: „Art. 129. Przepisu art. 127 pkt 2 nie stosuje się, gdy:\n1) cudzoziemiec, bezpośrednio przed złożeniem wniosku, posiadał\nzezwolenie na pracę lub zezwolenie na pobyt czasowy i pracę, lub\nzezwolenie, o którym mowa w art. 127, u tego samego podmiotu\npowierzającego mu pracę na tym samym stanowisku lub\n2) cudzoziemiec był już legalnie zatrudniony na terytorium Rzeczypospolitej\nPolskiej przez okres 2 lat na podstawie zezwolenia, o którym mowa\nw art. 127, lub\n3) cudzoziemiec spełnia warunki zwolnienia z obowiązku posiadania\nzezwolenia na pracę określone odrębnymi przepisami.”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_22",
+      "cytat": "art. 96 pkt 22",
+      "przed": "uchyla się art. 136;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_23",
+      "cytat": "art. 96 pkt 23",
+      "przed": "w art. 139f w ust. 1 w pkt 4 w lit. a tiret pierwsze i drugie otrzymują brzmienie: „– ukaraną za wykroczenie, o którym mowa w art. 84 ust. 1 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej, która w ciągu 2 lat\nod ukarania została ponownie ukarana za podobne wykroczenie, lub",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_23/tiret_1",
+      "cytat": "art. 96 pkt 23 tiret 1",
+      "przed": "ukaraną za wykroczenia, o których mowa w art. 84 ust. 3–5 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej, lub”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_24",
+      "cytat": "art. 96 pkt 24",
+      "przed": "w art. 139s w ust. 1 w pkt 3 w lit. a tiret pierwsze i drugie otrzymują brzmienie: „– ukaraną za wykroczenie, o którym mowa w art. 84 ust. 1 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej, która w ciągu 2 lat\nod ukarania została ponownie ukarana za podobne wykroczenie, lub",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_24/tiret_1",
+      "cytat": "art. 96 pkt 24 tiret 1",
+      "przed": "ukaraną za wykroczenia, o których mowa w art. 84 ust. 3–5 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej, lub”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_25",
+      "cytat": "art. 96 pkt 25",
+      "przed": "w art. 140 w ust. 1 pkt 1 otrzymuje brzmienie: „1) posiada zezwolenie na pracę w rozumieniu ustawy z dnia 20 marca 2025 r.\no warunkach dopuszczalności powierzania pracy cudzoziemcom na\nterytorium Rzeczypospolitej Polskiej albo pisemne oświadczenie\npracodawcy o zamiarze zatrudnienia go, jeżeli zezwolenie na pracę nie jest\nwymagane;”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_26",
+      "cytat": "art. 96 pkt 26",
+      "przed": "w art. 142 w ust. 1 w pkt 3 w lit. a wyrazy „art. 87 ust. 1 pkt 1–9 ustawy z dnia\n20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy”\nzastępuje się wyrazami „art. 1 ust. 4 pkt 6 oraz art. 3 ust. 1 pkt 1–12 ustawy\nz dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_27",
+      "cytat": "art. 96 pkt 27",
+      "przed": "w art. 143a:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_27/lit_a",
+      "cytat": "art. 96 pkt 27 lit. a",
+      "przed": "w ust. 1 pkt 1 otrzymuje brzmienie: „1) podmiot powierzający pracę cudzoziemcowi;”,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_27/lit_b",
+      "cytat": "art. 96 pkt 27 lit. b",
+      "przed": "ust. 2 otrzymuje brzmienie: „2. Jeżeli cudzoziemiec spełnia warunki zwolnienia z wymogu\nposiadania zezwolenia na pracę określone odrębnymi przepisami, w decyzji\no udzieleniu zezwolenia na pobyt czasowy w celu prowadzenia działalności\ngospodarczej, poza okresem ważności zezwolenia, zamieszcza się\ninformację, że cudzoziemiec jest uprawniony do wykonywania pracy na\nwarunkach określonych w przepisie będącym podstawą zwolnienia\nz wymogu posiadania zezwolenia na pracę.”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_28",
+      "cytat": "art. 96 pkt 28",
+      "przed": "w art. 144 w ust. 15 w pkt 5 lit. a i b otrzymują brzmienie: „a) ukaraną za wykroczenie, o którym mowa w art. 84 ust. 1 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej, która w ciągu 2 lat\nod ukarania została ponownie ukarana za podobne wykroczenie, lub",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_28/lit_b",
+      "cytat": "art. 96 pkt 28 lit. b",
+      "przed": "ukaraną za wykroczenia, o których mowa w art. 84 ust. 3–5 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej, lub”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_29",
+      "cytat": "art. 96 pkt 29",
+      "przed": "w art. 144a w ust. 1 w pkt 3 w lit. e tiret pierwsze i drugie otrzymują brzmienie: „– ukaraną za wykroczenie, o którym mowa w art. 84 ust. 1 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej, która w ciągu 2 lat\nod ukarania została ponownie ukarana za podobne wykroczenie, lub",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_29/tiret_1",
+      "cytat": "art. 96 pkt 29 tiret 1",
+      "przed": "ukaraną za wykroczenia, o których mowa w art. 84 ust. 3–5 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej, lub”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_30",
+      "cytat": "art. 96 pkt 30",
+      "przed": "w art. 157d w ust. 1 w pkt 2 w lit. a tiret pierwsze i drugie otrzymują brzmienie: „– ukaraną za wykroczenie, o którym mowa w art. 84 ust. 1 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej, która w ciągu 2 lat\nod ukarania została ponownie ukarana za podobne wykroczenie, lub",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_30/tiret_1",
+      "cytat": "art. 96 pkt 30 tiret 1",
+      "przed": "ukaraną za wykroczenia, o których mowa w art. 84 ust. 3–5 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej, lub”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_31",
+      "cytat": "art. 96 pkt 31",
+      "przed": "w art. 157j w ust. 1 w pkt 2 w lit. a tiret pierwsze i drugie otrzymują brzmienie: „– ukaraną za wykroczenie, o którym mowa w art. 84 ust. 1 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej, która w ciągu 2 lat\nod ukarania została ponownie ukarana za podobne wykroczenie, lub",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_31/tiret_1",
+      "cytat": "art. 96 pkt 31 tiret 1",
+      "przed": "ukaraną za wykroczenia, o których mowa w art. 84 ust. 3–5 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej, lub”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_32",
+      "cytat": "art. 96 pkt 32",
+      "przed": "w art. 185a w ust. 1:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_32/lit_a",
+      "cytat": "art. 96 pkt 32 lit. a",
+      "przed": "wprowadzenie do wyliczenia otrzymuje brzmienie: „Zezwolenia na pobyt czasowy ze względu na pracę sezonową udziela się\ncudzoziemcowi w przypadku, gdy celem jego pobytu na terytorium\nRzeczypospolitej Polskiej jest wykonywanie pracy w zakresie działalności\nokreślonych w przepisach wydanych na podstawie art. 45 ust. 2 ustawy\nz dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej u podmiotu\npowierzającego pracę cudzoziemcowi, który dotychczas zatrudniał tego\ncudzoziemca, lub u innego podmiotu powierzającego pracę cudzo-\nziemcowi, jeżeli cudzoziemiec spełnia łącznie następujące warunki:”,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_32/lit_b",
+      "cytat": "art. 96 pkt 32 lit. b",
+      "przed": "w pkt 1 wyrazy „art. 88p ust. 1 pkt 1 ustawy z dnia 20 kwietnia 2004 r.\no promocji zatrudnienia i instytucjach rynku pracy” zastępuje się wyrazami\n„art. 73 ust. 2 ustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności\npowierzania pracy cudzoziemcom na terytorium Rzeczypospolitej\nPolskiej”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_33",
+      "cytat": "art. 96 pkt 33",
+      "przed": "w art. 244 w ust. 1 pkt 11 otrzymuje brzmienie: „11) adnotację „dostęp do rynku pracy” – w przypadku zezwolenia udzielonego\ncudzoziemcowi, który jest uprawniony do wykonywania pracy na\nterytorium Rzeczypospolitej Polskiej lub jest zwolniony z wymogu\nposiadania zezwolenia na pracę;”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_34",
+      "cytat": "art. 96 pkt 34",
+      "przed": "w art. 302:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_34/lit_a",
+      "cytat": "art. 96 pkt 34 lit. a",
+      "przed": "w ust. 1 w pkt 4 wyrazy „oświadczenia o powierzeniu wykonywania pracy\ncudzoziemcowi” zastępuje się wyrazami „oświadczenia o powierzeniu\npracy cudzoziemcowi”,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_34/lit_b",
+      "cytat": "art. 96 pkt 34 lit. b",
+      "przed": "w ust. 4 wyrazy „art. 120 ust. 3 ustawy z dnia 20 kwietnia 2004 r.\no promocji zatrudnienia i instytucjach rynku pracy” zastępuje się wyrazami\n„art. 84 ust. 3 ustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności\npowierzania pracy cudzoziemcom na terytorium Rzeczypospolitej\nPolskiej”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_35",
+      "cytat": "art. 96 pkt 35",
+      "przed": "w art. 307 ust. 1 otrzymuje brzmienie: „1. W dniu, w którym decyzja o zobowiązaniu cudzoziemca do powrotu\nstanie się ostateczna, z mocy prawa następuje unieważnienie wizy krajowej,\nwygaśnięcie zezwolenia na pobyt czasowy, wygaśnięcie zezwolenia na pracę lub\nunieważnienie wpisu oświadczenia o powierzeniu pracy cudzoziemcowi do\newidencji oświadczeń o powierzeniu pracy cudzoziemcowi, o której mowa\nw art. 73 ust. 2 ustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności\npowierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej.”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_96/pkt_36",
+      "cytat": "art. 96 pkt 36",
+      "przed": "art. 381 otrzymuje brzmienie: „Art. 381. Wykonanie decyzji o zobowiązaniu cudzoziemca do powrotu\nwydanej przez organ wydającego państwa członkowskiego powoduje\nunieważnienie z mocy prawa wizy krajowej, zezwolenia na przekraczanie\ngranicy w ramach małego ruchu granicznego lub wpisu oświadczenia\no powierzeniu pracy cudzoziemcowi do ewidencji oświadczeń o powierzeniu\npracy cudzoziemcowi, o której mowa w art. 73 ust. 2 ustawy z dnia 20 marca\n2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na\nterytorium Rzeczypospolitej Polskiej, lub wygaśnięcie z mocy prawa zezwolenia\nna pracę.”.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_97",
+      "cytat": "art. 97",
+      "przed": "W ustawie z dnia 10 czerwca 2016 r. o delegowaniu pracowników w ramach świadczenia usług (Dz. U. z 2024 r. poz. 73) art. 26 otrzymuje brzmienie: „Art. 26. Przepisy ustawy stosuje się odpowiednio w przypadku\nwykonywania pracy na terytorium Rzeczypospolitej Polskiej przez pracownika\nskierowanego do tej pracy przez pracodawcę mającego siedzibę w państwie nie-\nbędącym państwem członkowskim, z zastrzeżeniem przepisów art. 41 pkt 2 i 3\nustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej (Dz. U. poz. 621).”.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_98",
+      "cytat": "art. 98",
+      "przed": "W ustawie z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, 1222 i 1871 oraz z 2025 r. poz. 222) wprowadza się następujące zmiany:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_98/pkt_1",
+      "cytat": "art. 98 pkt 1",
+      "przed": "w art. 48 w ust. 11 w pkt 14 kropkę zastępuje się średnikiem i dodaje się pkt 15 i 16 w brzmieniu: „15) kontrola jest przeprowadzana na podstawie przepisów art. 1 ust. 2 pkt 13a\nustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2024 r.\npoz. 915, z późn. zm.);\n16) kontrola jest przeprowadzana na podstawie przepisów art. 10 ust. 1 pkt 4\nustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy (Dz. U.\nz 2024 r. poz. 1712 oraz z 2025 r. poz. 321, 368 i 620).”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_98/pkt_2",
+      "cytat": "art. 98 pkt 2",
+      "przed": "w art. 54 w ust. 1 w pkt 14 kropkę zastępuje się średnikiem i dodaje się pkt 15 i 16 w brzmieniu: „15) kontrola jest przeprowadzana na podstawie przepisów art. 1 ust. 2 pkt 13a\nustawy z dnia 12 października 1990 r. o Straży Granicznej;\n16) kontrola jest przeprowadzana na podstawie przepisów art. 10 ust. 1 pkt 4\nustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy.”.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_99",
+      "cytat": "art. 99",
+      "przed": "W ustawie z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 89 i 619) w art. 4 po ust. 3 dodaje się ust. 3a w brzmieniu: „3a. Prawo do podejmowania i wykonywania działalności gospodarczej\nw formie spółki z ograniczoną odpowiedzialnością, prostej spółki akcyjnej\ni spółki akcyjnej, o którym mowa w ust. 3, nie obejmuje prawa do:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_99/pkt_1",
+      "cytat": "art. 99 pkt 1",
+      "przed": "spełniania powtarzających się świadczeń niepieniężnych, o których mowa\nw art. 176 lub art. 356 ustawy z dnia 15 września 2000 r. – Kodeks spółek\nhandlowych (Dz. U. z 2024 r. poz. 18 i 96), lub",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_99/pkt_2",
+      "cytat": "art. 99 pkt 2",
+      "przed": "świadczenia pracy lub usług w zamian za akcje prostej spółki akcyjnej.”.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_100",
+      "cytat": "art. 100",
+      "przed": "W ustawie z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, 1871 i 1897 oraz z 2025 r. poz. 619 i 620) w art. 325 ust. 1 otrzymuje brzmienie: „1. Powierzenie cudzoziemcowi pracy polegającej na realizacji zadań\nzwiązanych z kształceniem i prowadzeniem działalności naukowej w podmiocie,\no którym mowa w art. 7 ust. 1 pkt 1–7, nie wymaga uzyskania zezwolenia na\npracę lub oświadczenia o powierzeniu pracy cudzoziemcowi.”.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_101",
+      "cytat": "art. 101",
+      "przed": "W ustawie z dnia 12 marca 2022 r. o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa (Dz. U. z 2025 r. poz. 337 i 620) wprowadza się następujące zmiany:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_101/pkt_1",
+      "cytat": "art. 101 pkt 1",
+      "przed": "w art. 2 w ust. 8 wyrazy „art. 87 ust. 1 pkt 6 ustawy z dnia 20 kwietnia 2004 r.\no promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2023 r. poz. 735,\n1429, 1723 i 1737)” zastępuje się wyrazami „art. 3 ust. 1 pkt 12 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej (Dz. U. poz. 621)”;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_101/pkt_2",
+      "cytat": "art. 101 pkt 2",
+      "przed": "w art. 22:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_101/pkt_2/lit_a",
+      "cytat": "art. 101 pkt 2 lit. a",
+      "przed": "w ust. 1 pkt 2 otrzymuje brzmienie: „2) podmiot powierzający pracę cudzoziemcowi powiadomi, w terminie\n7 dni od dnia podjęcia pracy przez obywatela Ukrainy, powiatowy\nurząd pracy właściwy ze względu na siedzibę lub miejsce\nzamieszkania podmiotu o powierzeniu pracy temu obywatelowi;”,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_101/pkt_2/lit_b",
+      "cytat": "art. 101 pkt 2 lit. b",
+      "przed": "ust. 2 i 3 otrzymują brzmienie: „2. Podmiot powierzający pracę cudzoziemcowi składa ponownie\npowiadomienie, o którym mowa w ust. 1 pkt 2, w terminie 7 dni od\nwystąpienia następujących okoliczności:\n1) zmienił się rodzaj umowy pomiędzy podmiotem powierzającym pracę\ncudzoziemcowi a obywatelem Ukrainy lub\n2) zmieniło się stanowisko lub rodzaj wykonywanej pracy, lub\n3) zmniejszono wymiar czasu pracy lub liczbę godzin pracy w tygodniu\nlub miesiącu określoną w powiadomieniu, lub\n4) obniżono miesięczną lub godzinową stawkę wynagrodzenia określoną\nw powiadomieniu.\n3. Obowiązek powiadomienia, o którym mowa w ust. 1 pkt 2, nie\ndotyczy przypadków, o których mowa w art. 3 ust. 1–3 i 5 ustawy z dnia\n20 marca 2025 r. o warunkach dopuszczalności powierzania pracy\ncudzoziemcom na terytorium Rzeczypospolitej Polskiej.”,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_101/pkt_2/lit_c",
+      "cytat": "art. 101 pkt 2 lit. c",
+      "przed": "ust. 5 otrzymuje brzmienie: „5. Jeżeli obywatel Ukrainy rozpoczął pracę zgodnie z przepisami\nart. 87 ustawy z dnia 20 kwietnia 2004 r. o promocji zatrudnienia\ni instytucjach rynku pracy (Dz. U. z 2025 r. poz. 214) lub art. 3 ust. 1–3\nustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania\npracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej przed\nwydaniem mu zezwolenia na pobyt czasowy i pracę, o którym mowa\nw art. 114 ust. 1 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach,\ni zamierza kontynuować pracę na rzecz tego samego podmiotu\npowierzającego pracę cudzoziemcowi na warunkach określonych w ust. 1,\npowiadomienie, o którym mowa w ust. 1 pkt 2, składa się w terminie 7 dni\nod dnia przekazania informacji zgodnie z ust. 6.”,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_101/pkt_2/lit_d",
+      "cytat": "art. 101 pkt 2 lit. d",
+      "przed": "w ust. 6 wyrazy „podmiot powierzający wykonywanie pracy” zastępuje się wyrazami „podmiot powierzający pracę cudzoziemcowi”,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_101/pkt_2/lit_e",
+      "cytat": "art. 101 pkt 2 lit. e",
+      "przed": "ust. 8 i 9 otrzymują brzmienie: „8. Powiadomienie, o którym mowa w ust. 1 pkt 2, następuje za\npośrednictwem systemu teleinformatycznego, o którym mowa\nw art. 26 ust. 1 pkt 7 lit. b ustawy z dnia 20 marca 2025 r. o rynku pracy\ni służbach zatrudnienia (Dz. U. poz. 620).\n9. W powiadomieniu, o którym mowa w ust. 1 pkt 2, podmiot\npowierzający pracę cudzoziemcowi przekazuje:\n1) informacje dotyczące podmiotu powierzającego pracę\ncudzoziemcowi:\na) nazwę albo imię (imiona) i nazwisko,\nb) adres siedziby albo miejsca zamieszkania,\nc) numer telefonu lub adres poczty elektronicznej o charakterze\nsłużbowym,\nd) numer identyfikacji podatkowej (NIP) i numer identyfikacyjny\nREGON – w przypadku podmiotu prowadzącego działalność\ngospodarczą albo numer PESEL – w przypadku osoby fizycznej,\ne) numer wpisu do rejestru podmiotów prowadzących agencje\nzatrudnienia – w przypadku podmiotu powierzającego pracę\ncudzoziemcowi prowadzącego agencję zatrudnienia świadczącą\nusługi pracy tymczasowej,\nf) symbol PKD oraz opis wykonywanej działalności związanej\nz pracą obywateli Ukrainy;\n2) dane osobowe obywatela Ukrainy:\na) imię (imiona) i nazwisko,\nb) obywatelstwo,\nc) rodzaj, numer i serię dokumentu podróży lub innego dokumentu\nstwierdzającego lub pozwalającego ustalić tożsamość oraz\npaństwo, w którym wydano ten dokument,\nd) numer PESEL albo w przypadku osób nieposiadających tego\nnumeru – datę urodzenia i płeć;\n3) rodzaj umowy między podmiotem powierzającym pracę\ncudzoziemcowi a obywatelem Ukrainy;\n4) stanowisko lub rodzaj wykonywanej pracy;\n5) miejsce wykonywanej pracy;\n6) miesięczną lub godzinową stawkę wynagrodzenia;\n7) wymiar czasu pracy lub liczbę godzin pracy w tygodniu lub\nw miesiącu;\n8) liczbę wszystkich osób wykonujących pracę na podstawie umowy\no pracę i na podstawie umów cywilnoprawnych według stanu na dzień\n23 lutego 2022 r. oraz na dzień złożenia powiadomienia.”,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_101/pkt_2/lit_f",
+      "cytat": "art. 101 pkt 2 lit. f",
+      "przed": "ust. 14 otrzymuje brzmienie: „14. W przypadku gdy podmiot powierzający pracę cudzoziemcowi\nnie dopełnił warunków powiadomienia o powierzeniu pracy obywatelowi\nUkrainy, o których mowa w ust. 1 pkt 2–5 i ust. 2, przepisu art. 84 ust. 2\nustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania\npracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej nie stosuje\nsię.”,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2025/621#art_101/pkt_2/lit_g",
+      "cytat": "art. 101 pkt 2 lit. g",
+      "przed": "ust. 17 otrzymuje brzmienie: „17. Minister właściwy do spraw pracy może określić, w drodze\nrozporządzenia, stosunek liczby obywateli Ukrainy, o których mowa\nw ust. 1, którym podmiot powierzający pracę może powierzyć pracę, do\nliczby wszystkich osób, którym ten podmiot powierza pracę, kierując się\nwzględami bezpieczeństwa państwa i porządku publicznego, ochroną\nlokalnych rynków pracy oraz zasadą komplementarności zatrudnienia\ncudzoziemców w stosunku do obywateli polskich.”.",
+      "po": null,
+      "slowa": null
+    }
+  ]
+}

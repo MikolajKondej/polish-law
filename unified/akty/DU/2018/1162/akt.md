@@ -3,7 +3,7 @@ id: "DU/2018/1162"
 adres: "Dz.U. 2018 poz. 1162"
 tytul: "Ustawa z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 469."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 469, z 2026 r. poz. 1542."
 ---
 
 # Ustawa z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji
@@ -21,7 +21,11 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 469."
   - b) nabycie aktywów należących do zakładu, który został zamknięty lub zostałby zamknięty, gdyby zakup nie nastąpił, przy czym aktywa nabywane są przez przedsiębiorcę niezwiązanego ze sprzedawcą i wyklucza się samo nabycie akcji lub udziałów przedsiębiorstwa;
 - 2) obszar – tereny określone w przepisach wydanych na podstawie art. 5 ust. 3, na których zarządzający obszarem wykonuje zadania określone ustawą;
 - 3) przedsiębiorca – przedsiębiorcę w rozumieniu art. 4 ust. 1 i 2 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, 1222 i 1871 oraz z 2025 r. poz. 222);
-- 4) zarządzający obszarem – zarządzającego specjalną strefą ekonomiczną ustanowioną na podstawie przepisów ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604);
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): nowe brzmienie pkt 4 w art. 2*
+
+- 4) ~~[zarządzający obszarem – zarządzającego specjalną strefą ekonomiczną ustanowioną na podstawie przepisów ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604);]~~
+- 4) **<zarządzający obszarem – spółkę akcyjną lub spółkę z ograniczoną odpowiedzialnością, w której Skarb Państwa, samorząd województwa albo inna spółka z większościowym udziałem Skarbu Państwa lub samorządu województwa posiada większość głosów, które mogą być oddane na walnym zgromadzeniu lub zgromadzeniu wspólników, realizującą zadania określone w ustawie, na terenie obszaru przypisanego tej spółce na podstawie przepisów wydanych na podstawie art. 5 ust. 3;>**
 - 5) kryteria jakościowe – warunki zgodności ze średniookresową strategią rozwoju kraju, o której mowa w ustawie z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198), szczegółowo określone w przepisach wydanych na podstawie art. 14 ust. 3 pkt 3;
 - 6) kryteria ilościowe – minimalne koszty inwestycji uzależnione od poziomu bezrobocia w powiecie, w którym ma być realizowana nowa inwestycja, szczegółowo określone w przepisach wydanych na podstawie art. 14 ust. 3 pkt 2; w przypadku gdy inwestycja jest położona w więcej niż jednym powiecie, poziom bezrobocia ustala się na podstawie tego powiatu, w którym znajdzie się większa część terenu, na którym zostanie zlokalizowana nowa inwestycja;
 - 7) koszty kwalifikowane nowej inwestycji – poniesione w okresie ważności decyzji o wsparciu:
@@ -54,6 +58,28 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 469."
 - 3. Zarządzający obszarem właściwy w chwili wydania decyzji o wsparciu pozostaje właściwy aż do upływu okresu, na który wydana została taka decyzja.
 - 4. W przypadku gdy przedsiębiorca realizuje więcej niż jedną nową inwestycję, właściwość zarządzającego obszarem dla każdej nowej inwestycji jest określana odrębnie.
 
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodany art. 6a i art. 6b*
+
+**Art. 6a.**
+
+- 1. **<Pełnienia funkcji członka zarządu zarządzającego obszarem nie można łączyć z zatrudnieniem lub wykonywaniem innej pracy zarobkowej u przedsiębiorcy korzystającego ze wsparcia nowej inwestycji na podstawie decyzji o wsparciu bez względu na podstawę prawną zatrudnienia.**
+- 2. **Zatrudnienia lub wykonywania innej pracy zarobkowej, o których mowa w ust. 1, nie można podjąć w okresie dwóch lat od dnia zaprzestania pełnienia funkcji członka zarządu zarządzającego obszarem.**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodany art. 6a i art. 6b*
+
+**Art. 6b.**
+
+- 1. **Do składu rady nadzorczej zarządzającego obszarem, w stosunku do której Skarb Państwa posiada większość głosów, które mogą być oddane na walnym zgromadzeniu lub zgromadzeniu wspólników, powołuje się nie więcej niż 6 osób, w tym:**
+  - 1) **po jednym przedstawicielu: ministra właściwego do spraw gospodarki, ministra właściwego do spraw finansów publicznych, ministra właściwego do spraw aktywów państwowych oraz Prezesa Urzędu Ochrony Konkurencji i Konsumentów – jako przedstawicieli Skarbu Państwa;**
+  - 2) **niewięcej niż dwóch przedstawicieli jednostek samorządu terytorialnego, których udział w kapitale zakładowym zarządzającego obszarem jest największy.**
+- 2. **Do składu rady nadzorczej zarządzającego obszarem, w stosunku do której samorząd województwa posiada większość głosów, które mogą być oddane na walnym zgromadzeniu lub zgromadzeniu wspólników, powołuje się niewięcej niż 5 osób, w tym:**
+  - 1) **dwóch przedstawicieli samorządu województwa;**
+  - 2) **przedstawiciela ministra właściwego do spraw gospodarki;**
+  - 3) **niewięcej niż dwóch przedstawicieli jednostek samorządu terytorialnego, z wyłączeniem samorządu województwa, których udział w kapitale zakładowym zarządzającego obszarem jest największy.**
+- 3. **Do składu rady nadzorczej spółki będącej zarządzającym obszarem, w stosunku do której inny zarządzający posiada większość głosów, które mogą być oddane na walnym zgromadzeniu lub zgromadzeniu wspólników, powołuje się niewięcej niż 5 osób, w tym co najmniej dwóch przedstawicieli ministra właściwego do spraw gospodarki.**
+- 4. **Do składu rady nadzorczej, o której mowa w ust. 1, 2 lub 3, nie może być powołana osoba, która jest członkiem rady nadzorczej, zarządu lub pracownikiem przedsiębiorcy korzystającego ze zwolnienia od podatku dochodowego na podstawie decyzji o wsparciu lub pozostaje z takim przedsiębiorcą w powiązaniach w rozumieniu art. 11a ust. 1 pkt 5 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2026 r. poz. 554, z późn. zm.).**
+- 5. **Zatrudnienia lub wykonywania innej pracy zarobkowej, nie można podjąć u przedsiębiorcy korzystającego ze wsparcia nowej inwestycji na podstawie decyzji o wsparciu bez względu na podstawę prawną zatrudnienia, w okresie dwóch lat od dnia zaprzestania pełnienia funkcji członka rady nadzorczej zarządzającego obszarem.>**
+
 **Art. 7.**
 
 - 1. Zarządzający obszarem wspiera rozwój nowych inwestycji na danym obszarze, biorąc pod uwagę potrzeby rozwojowe regionu i cele gospodarcze określone w dokumentach strategicznych, o których mowa w ustawie z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju.
@@ -69,8 +95,31 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 469."
     - a) ze szkołami ponadpodstawowymi, w szczególności ze szkołami prowadzącymi kształcenie zawodowe, placówkami kształcenia ustawicznego, centrami kształcenia zawodowego i branżowymi centrami umiejętności, o których mowa w art. 2 pkt 2 lit. b i pkt 4 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2024 r. poz. 737, 854, 1562, 1635 i 1933),
     - b) z uczelniami, o których mowa w art. 2 ust. 1 pkt 1 ustawy z dnia 27 lipca 2005 r. – Prawo o szkolnictwie wyższym (Dz. U. z 2017 r. poz. 2183, z późn. zm.);
   - 9) tworzenie narzędzi na rzecz rozwoju innowacyjnej gospodarki;
-  - 10) rekomendowanie przedsiębiorcom optymalnej lokalizacji nowych inwestycji.
-- 3. Zarządzający obszarem, realizując zadania określone w planie rozwoju inwestycji, o którym mowa w art. 9, może zlecać osobom trzecim wykonanie zadań, o których mowa w ust. 2 pkt 3, 4, 6, 8 i 9.
+  - 10) rekomendowanie przedsiębiorcom optymalnej lokalizacji nowych inwestycji;
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodany pkt 11 i 12 w ust. 2 oraz zmiana w ust. 3 w art. 7*
+
+  - 11) **<pomoc przedsiębiorcom w celu uzyskania dostępu do energii niezbędnej do prowadzenia działalności gospodarczej, w szczególności energii wytwarzanej w instalacjach odnawialnego źródła energii;**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodany pkt 11 i 12 w ust. 2 oraz zmiana w ust. 3 w art. 7*
+
+  - 12) **współpraca z Szefem Krajowej Administracji Skarbowej w zakresie niezbędnym do wydania opinii, o której mowa w art. 15a ust. 1.>**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodany pkt 11 i 12 w ust. 2 oraz zmiana w ust. 3 w art. 7*
+
+- 3. Zarządzający obszarem, realizując zadania określone w planie rozwoju inwestycji, o którym mowa w art. 9, może zlecać osobom trzecim wykonanie zadań, o których mowa ~~[w ust. 2 pkt 3, 4, 6, 8 i 9]~~ **< w ust. 2 pkt 3, 4, 6, 8, 9 i 11>**.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodane ust. 4–6 w art. 7*
+
+- 4. **<Zarządzający obszarem będący podmiotem, o którym mowa w art. 4 pkt 3 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793, 1347 i 1542), udzielając zamówienia, o którym mowa w art. 11 ust. 5 pkt 9 tej ustawy, zamieszcza ogłoszenie o udzielanym zamówieniu w Biuletynie Informacji Publicznej na swojej stronie podmiotowej.**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodane ust. 4–6 w art. 7*
+
+- 5. **Zamówienie, o którym mowa w ust. 4, jest udzielane w sposób zapewniający zachowanie przejrzystości i równego traktowania podmiotów zainteresowanych wykonaniem zamówienia oraz z uwzględnieniem okoliczności mogących mieć wpływ na jego udzielenie.**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodane ust. 4–6 w art. 7*
+
+- 6. **Zarządzający obszarem zamieszcza niezwłocznie w Biuletynie Informacji Publicznej na swojej stronie podmiotowej informację o udzieleniu zamówienia, o którym mowa w ust. 4, podając nazwę albo imię i nazwisko podmiotu, z którym zawarł umowę o wykonanie zamówienia, albo informację o nieudzieleniu tego zamówienia.>**
 
 **Art. 8.**
 
@@ -102,6 +151,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 469."
 - 3. Szczegółowy katalog usług, o których mowa w ust. 2, określony jest w planie rozwoju inwestycji.
 - 4. Przedsiębiorca, który uzyskał decyzję o wsparciu, obowiązany jest do zawarcia umowy, o której mowa w ust. 1.
 
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodany ust. 5 w art. 10*
+
+- 5. **<W przypadku gdy przedsiębiorca nie uiszcza wynagrodzenia za świadczenie usług, o którym mowa w ust. 1, nieprzerwanie przez okres 12 miesięcy, zarządzający obszarem występuje do przedsiębiorcy z żądaniem niezwłocznego uiszczenia powstałych zaległości w terminie niekrótszym niż 7 dni, a po jego bezskutecznym upływie może wypowiedzieć tę umowę ze skutkiem natychmiastowym. Wypowiedzenie umowy w trybie, o którym mowa w zdaniu pierwszym, nie wyłącza dochodzenia zapłaty wynagrodzenia w postępowaniu sądowym.>**
+
 **Art. 11.**
 
 - 1. Zarządzający obszarem powołuje radę rozwoju obszaru gospodarczego, zwaną dalej „radą”.
@@ -131,11 +184,33 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 469."
 
 - 1. Wsparcie udzielane jest przedsiębiorcy realizującemu nową inwestycję, w drodze decyzji, zwanej dalej „decyzją o wsparciu”.
 - 2. Decyzję o wsparciu wydaje minister właściwy do spraw gospodarki na wniosek przedsiębiorcy ubiegającego się o wsparcie zawierający plan realizacji nowej inwestycji.
-- 3. Decyzję o wsparciu wydaje się na czas oznaczony, nie krótszy niż 10 lat i nie dłuższy niż 15.
+
+*Zmiana od 1.01.2029 r. (Dz. U. 2026 poz. 1542): dodane ust. 2a– 2c w art. 13*
+
+- 2a. **<Wniosek, o którym mowa w ust. 2, wraz z załącznikami, wyjaśnienia, odwołania, zażalenia oraz dokumenty i pisma ich dotyczące wnosi się wyłącznie za pośrednictwem indywidualnego konta w systemie teleinformatycznym w Ewidencji Wsparcia Nowej Inwestycji, o której mowa w art. 29 ust. 1, zwanego dalej „indywidualnym kontem”.**
+
+*Zmiana od 1.01.2029 r. (Dz. U. 2026 poz. 1542): dodane ust. 2a– 2c w art. 13*
+
+- 2b. **Decyzje, zawiadomienia, wezwania, informacje i inne pisma dotyczące postępowania w sprawie dotyczącej decyzji o wsparciu są doręczane w postaci elektronicznej na indywidualne konto. Minister właściwy do spraw gospodarki może dodatkowo przesłać informację o umieszczeniu na indywidualnym koncie decyzji, postanowienia, zawiadomienia, wezwania, informacji lub innego pisma na wskazany przez przedsiębiorcę na indywidualnym koncie adres elektroniczny lub numer telefonu.**
+
+*Zmiana od 1.01.2029 r. (Dz. U. 2026 poz. 1542): dodane ust. 2a– 2c w art. 13*
+
+- 2c. **Wniosek, o którym mowa w ust. 2, wraz z załącznikami, wyjaśnienia, odwołania, zażalenia oraz dokumenty i pisma ich dotyczące złożone w inny sposób niż określony w ust. 2a pozostawia się bez rozpoznania.>**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): nowe brzmienie ust. 3 w art. 13*
+
+- 3. ~~[Decyzję o wsparciu wydaje się na czas oznaczony, nie krótszy niż 10 lat i nie dłuższy niż 15.]~~
+- 3. **<Decyzję o wsparciu wydaje się na czas oznaczony, niekrótszy niż 15 i nie dłuższy niż 20 lat.>**
 - 4. Okres, na który jest wydawana decyzja o wsparciu, uzależnia się od intensywności pomocy publicznej ustalonej dla danego obszaru.
-- 5. Jeżeli w dniu wydania decyzji o wsparciu powierzchnia terenu, na którym ma być zlokalizowana nowa inwestycja, jest położona co najmniej w 51 % w granicach specjalnej strefy ekonomicznej w rozumieniu art. 2 ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych, decyzję o wsparciu nowej inwestycji wydaje się na okres 15 lat.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): przepis uchylający ust. 5 i 7 w art. 13*
+
+- 5. ~~[Jeżeli w dniu wydania decyzji o wsparciu powierzchnia terenu, na którym ma być zlokalizowana nowa inwestycja, jest położona co najmniej w 51 % w granicach specjalnej strefy ekonomicznej w rozumieniu art. 2 ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych, decyzję o wsparciu nowej inwestycji wydaje się na okres 15 lat.]~~
 - 6. W przypadku gdy przedsiębiorca posiada co najmniej dwie decyzje o wsparciu, rozliczenie pomocy publicznej następuje zgodnie z kolejnością wydania decyzji o wsparciu.
-- 7. W przypadku gdy przedsiębiorca korzysta z pomocy publicznej na podstawie decyzji o wsparciu oraz na podstawie zezwolenia, o którym mowa w art. 16 ust. 1 ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych, dla rozliczenia łącznej pomocy publicznej przyznanej temu przedsiębiorcy przepis ust. 6 stosuje się odpowiednio.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): przepis uchylający ust. 5 i 7 w art. 13*
+
+- 7. ~~[W przypadku gdy przedsiębiorca korzysta z pomocy publicznej na podstawie decyzji o wsparciu oraz na podstawie zezwolenia, o którym mowa w art. 16 ust. 1 ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych, dla rozliczenia łącznej pomocy publicznej przyznanej temu przedsiębiorcy przepis ust. 6 stosuje się odpowiednio.]~~
 - 8. Rozliczenie pomocy publicznej przyznanej przedsiębiorcy na podstawie decyzji o wsparciu ma zastosowanie wyłącznie do decyzji, w ramach której rozpoczęto inwestycję, w oparciu o którą jest prowadzona działalność gospodarcza.
 - 9. Przez rozpoczęcie inwestycji rozumie się:
   – w zależności od tego, które z tych zdarzeń wystąpiło pierwsze, przy czym nie uznaje się za rozpoczęcie inwestycji zakupu gruntów ani prac przygotowawczych, takich jak uzyskanie zezwoleń i przeprowadzenie studiów wykonalności.
@@ -164,28 +239,90 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 469."
   - 8) rodzaje kosztów kwalifikujących się do objęcia pomocą publiczną z tytułu nowej inwestycji,
   - 9) sposób dyskontowania kosztów inwestycji i wielkości pomocy publicznej na dzień wydania decyzji o wsparciu,
   - 10) sposób ustalania wielkości dopuszczalnej pomocy publicznej w przypadku prowadzenia działalności na podstawie więcej niż jednej decyzji o wsparciu,
-  - 11) sposób wydzielenia organizacyjnego działalności objętej decyzją o wsparciu oraz prowadzenia rozliczeń w przypadku prowadzenia przez przedsiębiorcę działalności gospodarczej nieobjętej decyzją o wsparciu,
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): przepis uchylający pkt 11 w ust. 3 w art. 14*
+
+  - 11) ~~[sposób wydzielenia organizacyjnego działalności objętej decyzją o wsparciu oraz prowadzenia rozliczeń w przypadku prowadzenia przez przedsiębiorcę działalności gospodarczej nieobjętej decyzją o wsparciu,]~~
   - 12) wzór wniosku o wydanie decyzji o wsparciu zawierający w szczególności określenie kategorii przedsiębiorcy, przedmiot działalności gospodarczej prowadzonej w ramach nowej inwestycji zawierający kody PKWiU związane wyłącznie z realizacją nowej inwestycji oraz elementy planu realizacji nowej inwestycji
 
 **Art. 15.**
 
-- 1. Decyzja o wsparciu określa okres jej obowiązywania, przedmiot działalności gospodarczej oraz warunki, które przedsiębiorca jest obowiązany spełnić, dotyczące:
-  - 1) tworzenia przez przedsiębiorcę określonej liczby nowych miejsc pracy w związku z realizacją nowej inwestycji, przez określony czas;
+- 1. Decyzja o wsparciu określa okres jej obowiązywania, przedmiot działalności gospodarczej <związanej z nową inwestycją, maksymalną dopuszczalną wielkość pomocy publicznej, wielkość przedsiębiorcy określoną zgodnie z załącznikiem I do rozporządzenia Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznającego niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i art. 108 Traktatu> oraz warunki, które przedsiębiorca jest obowiązany spełnić, dotyczące:
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): zmiana we wprowadzeniu do wyliczenia i w pkt 1 w ust. 1 w art. 15*
+
+  - 1) tworzenia przez przedsiębiorcę ~~[określonej liczby]~~ nowych miejsc pracy w związku z realizacją nowej inwestycji, przez określony czas;
   - 2) poniesienia przez przedsiębiorcę w określonym terminie kosztów kwalifikowanych nowej inwestycji;
   - 3) terminu zakończenia realizacji nowej inwestycji, po upływie którego koszty nowej inwestycji poniesione przez przedsiębiorcę nie mogą być uznane jako koszty kwalifikowane, z wyłączeniem dwuletnich kosztów pracy, kosztów związanych z najmem lub dzierżawą gruntów, budynków i budowli oraz leasingu finansowego, które mogą być kwalifikowane po terminie zakończenia inwestycji;
-  - 4) maksymalnej wysokości kosztów kwalifikowanych, jakie mogą być uwzględnione przy określeniu maksymalnej wysokości pomocy publicznej;
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): nowe brzmienie pkt 4 w ust. 1 w art. 15*
+
+  - 4) ~~[maksymalnej wysokości kosztów kwalifikowanych, jakie mogą być uwzględnione przy określeniu maksymalnej wysokości pomocy publicznej;]~~
+  - 4) **<maksymalnej wysokości kosztów kwalifikowanych, jakie mogą być uwzględniane przy określeniu maksymalnej dopuszczalnej wielkości pomocy publicznej;>**
   - 5) kryteriów ilościowych i kryteriów jakościowych, do których spełnienia zobowiązał się przedsiębiorca;
   - 6) terenu, na którym nowa inwestycja zostanie zrealizowana z uwzględnieniem danych ewidencyjnych nieruchomości.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodany ust. 1a w art. 15*
+
+- 1a. **<Warunek tworzenia nowych miejsc pracy nie ma zastosowania do inwestycji, w której przedsiębiorca zadeklaruje poniesienie kosztów kwalifikowanych wyłącznie z tytułu kosztów inwestycji realizowanej w obszarze robotyzacji i automatyzacji procesów polegającej na zakupie robota przemysłowego, przez którego rozumie się automatycznie sterowaną, programowalną, wielozadaniową i stacjonarną lub mobilną maszynę, o co najmniej 3 stopniach swobody, posiadającą właściwości manipulacyjne bądź lokomocyjne dla zastosowań przemysłowych, która spełnia łącznie następujące kryteria:**
+  - 1) **wymienia dane w formie cyfrowej z urządzeniami sterującymi i diagnostycznymi lub monitorującymi w celu zdalnego: sterowania, programowania, monitorowania lub diagnozowania;**
+  - 2) **jest połączona z systemami teleinformatycznymi, usprawniającymi procesy produkcyjne przedsiębiorcy, w szczególności z systemami zarządzania produkcją, planowania lub projektowania produktów;**
+  - 3) **jest monitorowana za pomocą czujników, kamer lub innych podobnych urządzeń;**
+  - 4) **jest zintegrowana z innymi maszynami w cyklu produkcyjnym przedsiębiorcy.>**
 - 2. W przypadku podlegania obowiązkowi notyfikacji Komisji Europejskiej, decyzja o wsparciu wskazuje, że przedsiębiorca nie jest uprawniony do korzystania z pomocy do czasu podjęcia przez Komisję Europejską decyzji zezwalającej na taką pomoc.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodane art. 15a– 15d*
+
+**Art. 15a.**
+
+- 1. **<W przypadku gdy maksymalna dopuszczalna wielkość pomocy publicznej, o której mowa w art. 15 ust. 1, wynosi co najmniej 40 000 000 zł, minister właściwy do spraw gospodarki przed wydaniem decyzji o wsparciu zwraca się do Szefa Krajowej Administracji Skarbowej o wydanie opinii w sprawie danych zawartych w projekcie decyzji o wsparciu.**
+- 2. **Opinia, o której mowa w ust. 1, obejmuje ocenę kompletności, jednoznaczności, spójności i prawidłowości danych zawartych w projekcie decyzji o wsparciu, dotyczących:**
+  **– w zakresie, w jakim mają one wpływ na ustalenie zakresu zwolnienia z podatku dochodowego, o którym mowa w art. 3.**
+  - 1) **przedmiotu działalności gospodarczej związanej z nową inwestycją oraz**
+  - 2) **terenu, na którym nowa inwestycja zostanie zrealizowana**
+- 3. **W przypadku gdy maksymalna dopuszczalna wielkość pomocy publicznej, o której mowa w art. 15 ust. 1, wynosi mniej niż 40 000 000 zł, przedsiębiorca może wraz z wnioskiem, o którym mowa w art. 13 ust. 2, złożyć wniosek o wydanie opinii, o której mowa w ust. 1.**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodane art. 15a– 15d*
+
+**Art. 15b.**
+
+- 1. **W przypadkach, o których mowa w art. 15a ust. 1 i 3, minister właściwy do spraw gospodarki przekazuje Szefowi Krajowej Administracji Skarbowej projekt decyzji o wsparciu wraz z dokumentami niezbędnymi do wydania opinii, o której mowa w art. 15a ust. 1.**
+- 2. **W przypadku stwierdzenia braków, niejednoznaczności, niespójności lub wątpliwości dotyczących danych zawartych w dokumentach niezbędnych do wydania opinii, o której mowa w art. 15a ust. 1, Szef Krajowej Administracji Skarbowej może zwrócić się do ministra właściwego do spraw gospodarki lub przedsiębiorcy o ich uzupełnienie lub wyjaśnienie. Szef Krajowej Administracji Skarbowej może także zorganizować spotkanie uzgodnieniowe z ministrem właściwym do spraw gospodarki lub przedsiębiorcą w celu omówienia okoliczności istotnych dla oceny tych danych. Ze spotkania uzgodnieniowego sporządza się protokół.**
+- 3. **Szef Krajowej Administracji Skarbowej wydaje opinię, o której mowa w art. 15a ust. 1, w terminie miesiąca od dnia otrzymania projektu decyzji o wsparciu wraz z dokumentami niezbędnymi do wydania tej opinii. W uzasadnionych przypadkach termin ten może zostać przedłużony, niedłużej jednak niż o miesiąc, o czym zawiadamia się ministra właściwego do spraw gospodarki oraz przedsiębiorcę, wskazując przyczyny przedłużenia tego terminu oraz nowy termin wydania opinii, o której mowa w art. 15a ust. 1.**
+- 4. **Szef Krajowej Administracji Skarbowej przekazuje opinię, o której mowa w art. 15a ust. 1, ministrowi właściwemu do spraw gospodarki.**
+- 5. **W przypadku niewydania opinii, o której mowa w art. 15a ust. 1, w terminie, o którym mowa w ust. 3, uznaje się, że w dniu następującym po dniu, w którym upłynął termin wydania tej opinii, została wydana opinia potwierdzająca kompletność, jednoznaczność, spójność i prawidłowość danych zawartych w projekcie decyzji o wsparciu, o których mowa w art. 15a ust. 2, o czym minister właściwy do spraw gospodarki czyni wzmiankę w decyzji o wsparciu.**
+- 6. **Opinia, o której mowa w art. 15a ust. 1, jest wydawana w drodze postanowienia, na które nie służy zażalenie.**
+- 7. **Do opinii, o której mowa w art. 15a ust. 1, nie stosuje się art. 106 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).**
+- 8. **Do terminu, o którym mowa w ust. 3, nie wlicza się terminów i okresów, o których mowa w art. 35 § 5 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodane art. 15a– 15d*
+
+**Art. 15c.**
+
+- 1. **Opinia, o której mowa w art. 15a ust. 1, stanowi dowód w postępowaniu o wydanie decyzji o wsparciu.**
+- 2. **Minister właściwy do spraw gospodarki uwzględnia opinię, o której mowa w art. 15a ust. 1, przy ocenie zgromadzonego materiału dowodowego. Opinia ta jest doręczana przedsiębiorcy wraz z decyzją o wsparciu.**
+- 3. **W zakresie, w jakim opinia, o której mowa w art. 15a ust. 1, potwierdza kompletność, jednoznaczność, spójność i prawidłowość danych zawartych w projekcie decyzji o wsparciu, organy podatkowe są związane tą opinią przy ustalaniu zakresu zwolnienia z podatku dochodowego wynikającego z decyzji o wsparciu, chyba że ujawnią się nowe okoliczności, nieznane Szefowi Krajowej Administracji Skarbowej na etapie opiniowania, wskazujące na niezgodność tych danych ze stanem rzeczywistym.**
+- 4. **Potwierdzenie, o którym mowa w ust. 3, nie wyłącza uprawnień organów podatkowych do weryfikacji prawidłowości rozliczeń podatkowych przedsiębiorcy.**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodane art. 15a– 15d*
+
+**Art. 15d.** **Przepisy art. 15a–15c stosuje się odpowiednio w przypadku decyzji o zmianie decyzji o wsparciu, jeżeli ta zmiana ma wpływ na dane, o których mowa w art. 15a ust. 2.>**
 
 **Art. 16.**
 
-- 1. Minister właściwy do spraw gospodarki przekazuje naczelnikowi urzędu skarbowego właściwemu dla siedziby lub miejsca zamieszkania przedsiębiorcy w sprawach podatku dochodowego kopię wydanej decyzji o wsparciu, kopię decyzji o zmianie decyzji o wsparciu, kopię decyzji o uchyleniu decyzji o wsparciu oraz kopię decyzji stwierdzającej wygaśnięcie decyzji o wsparciu, w terminie 14 dni, licząc od dnia, w którym decyzje te stały się prawomocne.
-- 2. W przypadku gdy decyzje, o których mowa w ust. 1, dotyczą spółki cywilnej, jawnej, partnerskiej, komandytowej albo komandytowo-akcyjnej, kopię decyzji przekazuje się naczelnikowi urzędu skarbowego właściwemu w sprawach podatku dochodowego według siedziby i miejsca zamieszkania wspólników tych spółek.
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): zmiana w ust. 1 i 2 w art. 16*
+
+- 1. Minister właściwy do spraw gospodarki przekazuje naczelnikowi urzędu skarbowego właściwemu dla siedziby lub miejsca zamieszkania przedsiębiorcy w sprawach podatku dochodowego **<oraz Szefowi Krajowej Administracji Skarbowej>** kopię wydanej decyzji o wsparciu, kopię decyzji o zmianie decyzji o wsparciu, kopię decyzji o uchyleniu decyzji o wsparciu oraz kopię decyzji stwierdzającej wygaśnięcie decyzji o wsparciu, w terminie 14 dni, licząc od dnia, w którym decyzje te stały się prawomocne.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): zmiana w ust. 1 i 2 w art. 16*
+
+- 2. W przypadku gdy decyzje, o których mowa w ust. 1, dotyczą ~~[spółki cywilnej, jawnej, partnerskiej, komandytowej albo komandytowo-akcyjnej]~~ **<spółki cywilnej, jawnej albo partnerskiej>**, kopię decyzji przekazuje się naczelnikowi urzędu skarbowego właściwemu w sprawach podatku dochodowego według siedziby i miejsca zamieszkania wspólników tych spółek.
 
 **Art. 17.**
 
-- 1. Prawo do korzystania ze zwolnienia, od podatku dochodowego, na zasadach określonych odpowiednio w przepisach o podatku dochodowym od osób prawnych albo w przepisach o podatku dochodowym od osób fizycznych, wygasa z upływem okresu, na jaki została wydana decyzja o wsparciu, w przypadku uchylenia albo stwierdzenia nieważności decyzji o wsparciu.
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): zmiana w ust. 1 w art. 17*
+
+- 1. Prawo do korzystania ze zwolnienia, od podatku dochodowego, na zasadach określonych odpowiednio w przepisach o podatku dochodowym od osób prawnych albo w przepisach o podatku dochodowym od osób fizycznych, wygasa z upływem okresu, na jaki została wydana decyzja o wsparciu, w przypadku uchylenia **<, stwierdzenia wygaśnięcia>** albo stwierdzenia nieważności decyzji o wsparciu.
 - 2. Minister właściwy do spraw gospodarki uchyla decyzję o wsparciu, jeżeli przedsiębiorca:
   - 1) zaprzestał prowadzenia działalności gospodarczej określonej w decyzji o wsparciu na terenie wskazanym w decyzji o wsparciu lub
   - 2) rażąco uchybił warunkom określonym w decyzji o wsparciu, lub
@@ -193,10 +330,33 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 469."
 - 2a. Minister właściwy do spraw gospodarki uchyla albo zmienia decyzję o wsparciu, jeżeli jest to konieczne ze względu na decyzję Komisji Europejskiej, o której mowa w art. 15 ust. 2.
 - 3. Minister właściwy do spraw gospodarki uchyla decyzję o wsparciu również na wniosek złożony przez przedsiębiorcę.
 - 4. Minister właściwy do spraw gospodarki, na wniosek przedsiębiorcy, może zmienić decyzję o wsparciu, przy czym zmiana nie może:
-  - 1) dotyczyć obniżenia poziomu zatrudnienia, określonego w decyzji o wsparciu w dniu jej wydania, o więcej niż 20 %;
-  - 2) skutkować zwiększeniem maksymalnej wysokości kosztów kwalifikowanych, określonych w zmienianej decyzji o wsparciu.
-- 5. Minister właściwy do spraw gospodarki stwierdza wygaśnięcie decyzji o wsparciu na wniosek przedsiębiorcy, który nie skorzystał z pomocy publicznej w ramach tej decyzji, albo przedsiębiorcy, który skorzystał z pomocy publicznej i spełnił wszystkie warunki określone w tej decyzji o wsparciu oraz warunki udzielania pomocy publicznej, o których mowa w przepisach wydanych na podstawie art. 14 ust. 3.
-- 6. Do wniosku, o którym mowa w ust. 5, przedsiębiorca dołącza oświadczenie o niekorzystaniu z pomocy publicznej, na podstawie decyzji o wsparciu, której dotyczy wniosek, albo oświadczenie o zrealizowaniu warunków udzielania pomocy publicznej, o których mowa w ust. 5.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): nowe brzmienie pkt 1 i dodany pkt 3 w art. 17*
+
+  - 1) ~~[dotyczyć obniżenia poziomu zatrudnienia, określonego w decyzji o wsparciu w dniu jej wydania, o więcej niż 20 %;]~~
+  - 1) **<dotyczyć obniżenia poziomu zatrudnienia, rozumianego jako liczba nowych miejsc pracy tworzonych w zakładzie, w którym realizowana jest nowa inwestycja, w okresie wskazanym w decyzji o wsparciu w dniu jej wydania, o więcej niż 20 %;>**
+  - 2) skutkować zwiększeniem maksymalnej wysokości kosztów kwalifikowanych, określonych w zmienianej decyzji o wsparciu;
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): nowe brzmienie pkt 1 i dodany pkt 3 w art. 17*
+
+  - 3) **<dotyczyć następujących elementów inwestycji określonych w decyzji o wsparciu:**
+    - a) **średniorocznego poziomu zatrudnienia, jaki przedsiębiorca osiągnął w okresie dwunastu miesięcy poprzedzających złożenie wniosku, o którym mowa w art. 13 ust. 2, z wyjątkiem przypadku błędu w tym zakresie w postępowaniu o wydanie decyzji o wsparciu,**
+    - b) **przedmiotu działalności gospodarczej prowadzonej w ramach nowej inwestycji z wyjątkiem przypadku, gdy przedsiębiorca wykaże bezpośredni związek planowanej działalności z nową inwestycją albo błąd w określeniu tego przedmiotu popełniony w postępowaniu o wydanie decyzji o wsparciu,**
+    - c) **terenu realizacji nowej inwestycji z wyjątkiem przypadku, gdy przedsiębiorca wykaże przeszkodę uniemożliwiającą realizację nowej inwestycji na wskazanym w decyzji o wsparciu terenie albo błąd w oznaczeniu tego terenu popełniony w postępowaniu o wydanie decyzji o wsparciu.>**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodany ust. 4a w art. 17*
+
+- 4a. **<Wniosek o zmianę decyzji o wsparciu w zakresie poniesienia kosztów kwalifikowanych, zatrudnienia i utrzymania pracowników oraz zakończenia inwestycji składa się przed dniem określonym w decyzji o wsparciu jako termin realizacji warunku, którego dotyczy wniosek, pod rygorem pozostawienia wniosku bez rozpoznania.>**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): nowe brzmienie ust. 5 i 6 w art. 17*
+
+- 5. ~~[Minister właściwy do spraw gospodarki stwierdza wygaśnięcie decyzji o wsparciu na wniosek przedsiębiorcy, który nie skorzystał z pomocy publicznej w ramach tej decyzji, albo przedsiębiorcy, który skorzystał z pomocy publicznej i spełnił wszystkie warunki określone w tej decyzji o wsparciu oraz warunki udzielania pomocy publicznej, o których mowa w przepisach wydanych na podstawie art. 14 ust. 3.]~~
+- 5. **<Minister właściwy do spraw gospodarki stwierdza wygaśnięcie decyzji o wsparciu na wniosek przedsiębiorcy, który nie uzyskał dochodów podlegających zwolnieniu, o którym mowa w art. 3, w ramach decyzji o wsparciu, której dotyczy ten wniosek, albo przedsiębiorcy, który skorzystał z pomocy publicznej i spełnił wszystkie warunki określone w tej decyzji o wsparciu oraz warunki udzielania pomocy publicznej, o których mowa w przepisach wydanych na podstawie art. 14 ust. 3.>**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): nowe brzmienie ust. 5 i 6 w art. 17*
+
+- 6. ~~[Do wniosku, o którym mowa w ust. 5, przedsiębiorca dołącza oświadczenie o niekorzystaniu z pomocy publicznej, na podstawie decyzji o wsparciu, której dotyczy wniosek, albo oświadczenie o zrealizowaniu warunków udzielania pomocy publicznej, o których mowa w ust. 5.]~~
+- 6. **<Do wniosku, o którym mowa w ust. 5, przedsiębiorca dołącza oświadczenie o nieuzyskaniu dochodu podlegającego zwolnieniu, o którym mowa w art. 3, w ramach decyzji o wsparciu, której dotyczy wniosek, albo oświadczenie o zrealizowaniu warunków udzielania pomocy publicznej, o których mowa w ust. 5.>**
 - 7. Oświadczenia, o których mowa w ust. 6, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Świadomy
 odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej
 z art. 233 § 6 Kodeksu karnego oświadczam, że dane zawarte we wniosku są zgodne
@@ -206,7 +366,11 @@ z prawdą”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karne
 
 - 1. W przypadku uchylenia decyzji o wsparciu przedsiębiorca jest obowiązany do zwrotu pomocy publicznej. Do dnia zwrotu tej pomocy przedsiębiorcy nie może zostać wydana nowa decyzja o wsparciu.
 - 2. W przypadku uchylenia albo stwierdzenia wygaśnięcia decyzji o wsparciu minister właściwy do spraw gospodarki przekazuje naczelnikowi urzędu skarbowego właściwemu dla siedziby lub miejsca zamieszkania przedsiębiorcy w sprawach podatku dochodowego kopię wydanej decyzji w terminie 14 dni, licząc od dnia, w którym decyzja ta stała się prawomocna.
-- 3. W przypadku uchylenia decyzji o wsparciu naczelnik urzędu skarbowego określa, w drodze decyzji, kwotę pomocy publicznej podlegającą zwrotowi pomniejszoną odpowiednio o kwotę podatku należnego, o którym mowa w art. 21 ust. 5c ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz. 163 i 340) albo art. 17 ust. 6 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2025 r. poz. 278 i 340).
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): nowe brzmienie ust. 3 w art. 18*
+
+- 3. ~~[W przypadku uchylenia decyzji o wsparciu naczelnik urzędu skarbowego określa, w drodze decyzji, kwotę pomocy publicznej podlegającą zwrotowi pomniejszoną odpowiednio o kwotę podatku należnego, o którym mowa w art. 21 ust. 5c ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz. 163 i 340) albo art. 17 ust. 6 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2025 r. poz. 278 i 340).]~~
+- 3. **<W przypadku uchylenia decyzji o wsparciu naczelnik urzędu skarbowego określa, w drodze decyzji, kwotę pomocy publicznej podlegającą zwrotowi pomniejszoną odpowiednio o kwotę podatku należnego, o którym mowa w art. 21 ust. 5c ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2026 r. poz. 592, z późn. zm.) albo art. 17 ust. 6 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych. Naczelnik urzędu skarbowego przesyła kopię tej decyzji do ministra właściwego do spraw gospodarki albo do zarządzającego obszarem – w przypadku powierzenia, o którym mowa w art. 23.>**
 - 4. W kwocie pomocy publicznej podlegającej zwrotowi, o której mowa w ust. 3, uwzględnia się odsetki liczone jak dla zaległości podatkowych. W odniesieniu do pomocy publicznej wynikającej ze zwolnienia, o którym mowa w art. 21 ust. 5c pkt 1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych i art. 17 ust. 6 pkt 1 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych, odsetki liczone są za okres od dnia udzielenia pomocy do dnia wydania decyzji o uchyleniu, a w zakresie pozostałej pomocy publicznej podlegającej zwrotowi do dnia jej zwrotu. W odniesieniu do pomocy publicznej wynikającej ze zwolnienia, o którym mowa w art. 21 ust. 5c pkt 2 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych i art. 17 ust. 6 pkt 2 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych, odsetek nie nalicza się.
 - 5. Roszczenia związane ze zwrotem pomocy publicznej, udzielanej zgodnie z ustawą, przedawniają się z upływem 10 lat, licząc od końca roku kalendarzowego, w którym przedsiębiorca skorzystał z tej pomocy.
 
@@ -227,7 +391,10 @@ z prawdą”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karne
   – mając na względzie sprawność postępowania oraz specyfikę obszaru.
   - 1) wydawanie, w jego imieniu, decyzji o wsparciu na obszarach przypisanych temu zarządzającemu obszarem,
   - 2) wykonywanie, w jego imieniu, kontroli realizacji warunków zawartych w decyzji o wsparciu
-- 2. W przypadku powierzenia zarządzającemu obszarem wydawania decyzji o wsparciu przepis art. 16 stosuje się odpowiednio.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): zmiana w ust. 2 w art. 23*
+
+- 2. W przypadku powierzenia zarządzającemu obszarem wydawania decyzji o wsparciu [przepis] **<przepisy art. 15a–15d i>** art. 16 stosuje się odpowiednio.
 - 3. W przypadku powierzenia zarządzającemu obszarem wykonania kontroli, o której mowa w ust. 1 pkt 2, przepis art. 22 stosuje się odpowiednio.
 - 4. Zarządzający obszarem niezwłocznie zawiadamia ministra właściwego do spraw gospodarki o okolicznościach uzasadniających uchylenie decyzji o wsparciu, o których mowa w art. 17 ust. 2.
 
@@ -275,7 +442,10 @@ z prawdą”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karne
   - 8) opis ustalonego stanu faktycznego oraz jego ocenę;
   - 9) zalecenia lub wnioski dotyczące usunięcia nieprawidłowości;
   - 10) podpisy kontrolującego oraz parafy na każdej ze stron protokołu.
-- 3. Sporządzenie protokołu oraz jego przekazanie zarządzającemu obszarem następuje w terminie 30 dni, licząc od dnia zakończenia kontroli.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): zmiana w ust. 3 w art. 28*
+
+- 3. Sporządzenie protokołu oraz jego przekazanie zarządzającemu obszarem następuje w terminie ~~[30 dni]~~ **<60 dni>**, licząc od dnia zakończenia kontroli.
 - 4. Termin, o którym mowa w ust. 3, przedłuża się o czas niezbędny do uzyskania dodatkowych wyjaśnień od zarządzającego obszarem.
 - 5. Osoba upoważniona do reprezentowania zarządzającego obszarem może, przed podpisaniem protokołu, zgłosić kontrolującemu wyjaśnienia lub zastrzeżenia do ustaleń w nim zawartych.
 - 6. Wyjaśnienia lub zastrzeżenia, o których mowa w ust. 5, zgłasza się na piśmie, w terminie 7 dni, licząc od dnia doręczenia protokołu.
@@ -287,7 +457,10 @@ z prawdą”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karne
 **Art. 29.**
 
 - 1. Minister właściwy do spraw gospodarki prowadzi Ewidencję Wsparcia Nowej Inwestycji, zwaną dalej „ewidencją”.
-- 2. Ewidencja jest rejestrem centralnym prowadzonym w systemie teleinformatycznym służącym do pozyskiwania danych wykorzystywanych do: obsługi procesu inwestycyjnego, przeprowadzania analiz w zakresie efektów funkcjonowania wsparcia udzielanego na podstawie ustawy oraz w celu dostosowania założeń polityki inwestycyjnej i gospodarczej do aktualnych uwarunkowań, a także monitorowania pomocy publicznej.
+
+*Zmiana od 1.01.2029 r. (Dz. U. 2026 poz. 1542): zmiana w ust. 2 w art. 29*
+
+- 2. Ewidencja jest rejestrem centralnym prowadzonym w systemie teleinformatycznym służącym do pozyskiwania danych wykorzystywanych do: obsługi procesu inwestycyjnego, przeprowadzania analiz w zakresie efektów funkcjonowania wsparcia udzielanego na podstawie ustawy oraz w celu dostosowania założeń polityki inwestycyjnej i gospodarczej do aktualnych uwarunkowań, a także monitorowania pomocy publicznej **<oraz prowadzenia postępowania w sprawie decyzji o wsparciu>**.
 
 **Art. 30.** Minister właściwy do spraw gospodarki zarządza danymi gromadzonymi w ewidencji. Operatorem systemu teleinformatycznego może być spółka wymieniona w rozporządzeniu wydanym na podstawie art. 31 ust. 2 ustawy, o której mowa w art. 5 ust. 4, jeżeli przekazanie tego zadania innemu podmiotowi będzie uzasadnione z uwagi na efektywność realizacji tego zadania.
 
@@ -328,7 +501,11 @@ z prawdą”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karne
 - 3. Dane, o których mowa w art. 31 ust. 1 pkt 1 lit. l i m, są umieszczane w Biuletynie Informacji Publicznej na stronie podmiotowej zarządzającego obszarem.
 - 4. Bezpośredni dostęp do ewidencji posiadają organy Krajowej Administracji Skarbowej.
 
-**Art. 33.** Minister właściwy do spraw gospodarki, w pełnym zakresie danych objętych ewidencją, oraz zarządzający obszarem, w zakresie danych dotyczących terenu działania zarządzającego obszarem, pozyskują i przetwarzają dane dla potrzeb ewidencji bez zawiadamiania podmiotów, których te dane dotyczą, jeżeli dane te służą do realizacji zadań określonych ustawą.
+*Zmiana od 1.01.2029 r. (Dz. U. 2026 poz. 1542): nowe brzmienie art. 33*
+
+**Art. 33.** ~~[Minister właściwy do spraw gospodarki, w pełnym zakresie danych objętych ewidencją, oraz zarządzający obszarem, w zakresie danych dotyczących terenu działania zarządzającego obszarem, pozyskują i przetwarzają dane dla potrzeb ewidencji bez zawiadamiania podmiotów, których te dane dotyczą, jeżeli dane te służą do realizacji zadań określonych ustawą.]~~
+
+**Art. 33.** **<Minister właściwy do spraw gospodarki, w pełnym zakresie danych zgromadzonych na indywidualnym koncie, objętych ewidencją, oraz zarządzający obszarem, w zakresie danych dotyczących terenu działania zarządzającego obszarem, pozyskują i przetwarzają dane dla potrzeb ewidencji bez zawiadamiania podmiotów, których te dane dotyczą, jeżeli dane te służą do realizacji zadań określonych ustawą.>**
 
 **Art. 34.** Zarządzający obszarami przekazują dane do ewidencji bez zbędnej zwłoki, za pomocą systemu teleinformatycznego.
 

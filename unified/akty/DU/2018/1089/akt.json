@@ -8,13 +8,13 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2018-05-10",
   "data_wejscia_w_zycie": "2018-06-21",
-  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1433, 1514.",
+  "data_ostatniej_zmiany": "2026-12-15T09:46:06",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1433, 1514, 1542.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20181089Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/1089/text/U/D20181089Lj.pdf",
-    "sha256": "a4a4df688b7ea51c903681e5f746394140e77034976a5298fa43df3f6f2fcad2",
+    "sha256": "94735861037d4638d0e5b6ad65134f810a5cfca316fbfd8b218cbd5b4727c93c",
     "strony": 134,
     "jednostek": 1607
   },
@@ -42,6 +42,7 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1433, 1514."
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1433, 1514, 1542.",
+    "Przepis uchylający lit. f w pkt 5 w ust. 5 w art. 99 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1542)."
   ]
 }

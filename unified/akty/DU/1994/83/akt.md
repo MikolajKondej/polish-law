@@ -3,7 +3,7 @@ id: "DU/1994/83"
 adres: "Dz.U. 1994 nr 24 poz. 83"
 tytul: "Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych."
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 24, z 2026 r. poz. 1296."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 24, z 2026 r. poz. 1296, 1477."
 ---
 
 # Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych.
@@ -276,11 +276,7 @@ i prawami pokrewnymi”;
 
 - 1. Udzielenie przez dostawcę usług udostępniania treści online publicznego dostępu do utworu zamieszczonego przez usługobiorcę stanowi publiczne udostępnienie utworu przez tego dostawcę.
 - 2. Zgoda uprawnionego na publiczne udostępnienie utworu przez dostawcę usług udostępniania treści online obejmuje również zgodę na publiczne udostępnienie tego utworu przez usługobiorcę za pośrednictwem tego dostawcy, jeżeli nie jest dokonywane przez usługobiorcę w celach zarobkowych lub nie przynosi mu znaczących przychodów.
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): nowe brzmienie ust. 3 w art. 22[1]*
-
-- 3. ~~[Do publicznego udostępniania, o którym mowa w ust. 1, nie stosuje się przepisu art. 14 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną.]~~
-- 3. **<Do publicznego udostępniania, o którym mowa w ust. 1, nie stosuje się przepisu art. 6 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.).>**
+- 3. Do publicznego udostępniania, o którym mowa w ust. 1, nie stosuje się przepisu art. 6 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.).
 
 **Art. 22².**
 
@@ -499,7 +495,7 @@ użyczanie”, jest wypłacane przez wyznaczoną przez ministra właściwego do 
 - 4. Organizacja zbiorowego zarządzania prawami autorskimi biorąca udział w konkursie, o którym mowa w ust. 2, może złożyć do ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego, w terminie 7 dni od dnia ogłoszenia wyniku tego konkursu, odwołanie od jego wyniku ze względu na naruszenie przepisów prawa.
 - 5. Odwołanie, o którym mowa w ust. 4, minister właściwy do spraw kultury i ochrony dziedzictwa narodowego rozpatruje w terminie 14 dni od dnia jego wpływu. W przypadku uwzględnienia odwołania minister właściwy do spraw kultury i ochrony dziedzictwa narodowego unieważnia konkurs, o którym mowa w ust. 2.
 - 6. Dofinansowanie na wypłatę wynagrodzenia za użyczanie należnego podmiotom, o których mowa w art. 28 ust. 5, przeznacza się na wypłatę wynagrodzenia za użyczanie oraz na pokrycie uzasadnionych i udokumentowanych kosztów określenia wysokości wynagrodzenia za użyczanie i jego wypłaty.
-- 7. Dofinansowanie na wypłatę wynagrodzenia za użyczanie w danym roku kalendarzowym odpowiada 5 % wartości zakupów materiałów bibliotecznych dokonanych przez biblioteki publiczne w poprzednim roku kalendarzowym, przy czym 75 % tej kwoty, po potrąceniu kosztów określenia wysokości i wypłaty wynagrodzenia za użyczanie, jest wypłacane podmiotom, o których mowa w art. 28 ust. 5 pkt 1–3, a 25 % podmiotom, o których mowa w art. 28 ust. 5 pkt 4.
+- 7. Dofinansowanie na wypłatę wynagrodzenia za użyczanie w danym roku kalendarzowym odpowiada 10 % wartości zakupów materiałów bibliotecznych dokonanych przez biblioteki publiczne w poprzednim roku kalendarzowym, przy czym 75 % tej kwoty, po potrąceniu kosztów określenia wysokości i wypłaty wynagrodzenia za użyczanie, jest wypłacane podmiotom, o których mowa w art. 28 ust. 5 pkt 1–3, a 25 % podmiotom, o których mowa w art. 28 ust. 5 pkt 4.
 - 8. Dofinansowanie na wypłatę wynagrodzenia za użyczanie jest przekazywane na podstawie umowy zawieranej co roku między ministrem właściwym do spraw kultury i ochrony dziedzictwa narodowego a organizacją zbiorowego zarządzania, o której mowa w ust. 1.
 - 9. Umowa, o której mowa w ust. 8, określa w szczególności:
   - 1) wysokość dofinansowania przeznaczonego na wypłatę wynagrodzenia za użyczanie wraz ze wskazaniem kosztów określenia jego wysokości i wypłaty w danym roku;
@@ -750,7 +746,8 @@ użyczanie”, jest wypłacane przez wyznaczoną przez ministra właściwego do 
 **Art. 50.** Odrębne pola eksploatacji stanowią w szczególności:
 
 - 1) w zakresie utrwalania i zwielokrotniania utworu – wytwarzanie określoną techniką egzemplarzy utworu, w tym techniką drukarską, reprograficzną, zapisu magnetycznego oraz techniką cyfrową;
-- 2) w zakresie obrotu oryginałem albo egzemplarzami, na których utwór utrwalono – wprowadzanie do obrotu, użyczenie lub najem oryginału albo egzemplarzy;
+- 2) w zakresie obrotu oryginałem albo egzemplarzami, na których utwór utrwalono
+  - – wprowadzanie do obrotu, użyczenie lub najem oryginału albo egzemplarzy;
 - 3) w zakresie rozpowszechniania utworu w sposób inny niż określony w pkt 2 – publiczne wykonanie, wystawienie, wyświetlenie, odtworzenie oraz nadawanie i reemitowanie, a także publiczne udostępnianie utworu w taki sposób, aby każdy mógł mieć do niego dostęp w miejscu i w czasie przez siebie wybranym.
 
 **Art. 51.**
@@ -1312,6 +1309,22 @@ użyczanie”, jest wypłacane przez wyznaczoną przez ministra właściwego do 
 - 4. Umowy zawarte przed dniem wejścia w życie niniejszej ustawy nie obejmują praw pokrewnych, chyba że strony postanowiły inaczej.
 
 **Art. 127¹.** Prezes Rady Ministrów, na wniosek ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego, w drodze zarządzenia, utworzy zespół do spraw przeciwdziałania naruszeniom prawa autorskiego i praw pokrewnych oraz określi jego skład, zadania i tryb działania.
+
+**Art. 127².**
+
+- 1. W latach 2026–2035 maksymalny limit wydatków z tytułu wypłacanego przez ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego ze środków Funduszu Promocji Kultury dofinansowania na wypłatę wynagrodzenia za użyczanie, obliczanego zgodnie z art. 35¹ ust. 7, wynosi 124 336 000 zł, z tego:
+  - 1) w 2026 r. – 11 096 000 zł;
+  - 2) w 2027 r. – 11 384 000 zł;
+  - 3) w 2028 r. – 11 669 000 zł;
+  - 4) w 2029 r. – 11 949 000 zł;
+  - 5) w 2030 r. – 12 248 000 zł;
+  - 6) w 2031 r. – 12 554 000 zł;
+  - 7) w 2032 r. – 12 868 000 zł;
+  - 8) w 2033 r. – 13 190 000 zł;
+  - 9) w 2034 r. – 13 520 000 zł;
+  - 10) w 2035 r. – 13 858 000 zł.
+- 2. Minister właściwy do spraw kultury i ochrony dziedzictwa narodowego monitoruje wykorzystanie rocznych limitów wydatków, o których mowa w ust. 1, oraz wdraża mechanizm korygujący, o którym mowa w ust. 3.
+- 3. W przypadku gdy wielkość wydatków z tytułu dofinansowania na wypłatę wynagrodzenia za użyczanie, obliczona w danym roku zgodnie z art. 35 ¹ ust. 7, wyniesie więcej niż limit na dany rok określony w ust. 1, wielkość wydatków z tytułu dofinansowania na wypłatę wynagrodzenia za użyczanie obniża się do poziomu określonego przez limit.
 
 **Art. 128.** Traci moc ustawa z dnia 10 lipca 1952 r. o prawie autorskim (Dz. U. poz. 234, z 1975 r. poz. 184 oraz z 1989 r. poz. 192).
 

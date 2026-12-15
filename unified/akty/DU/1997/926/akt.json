@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "1997-08-29",
   "data_wejscia_w_zycie": "1998-01-01",
-  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 622, 825, 846, 875, 1098, 1154, 1206.",
+  "data_ostatniej_zmiany": "2026-12-15T11:50:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 622, 825, 846, 875, 1098, 1154, 1206, 1542.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D19970926Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/926/text/U/D19970926Lj.pdf",
-    "sha256": "c48dd546faa6ceabdc623af85176f476d1ba19babe6372b3ab2babacabf88119",
-    "strony": 368,
-    "jednostek": 4664
+    "sha256": "665da7cf7a55628c207c7ffef661e668769a3ec83ae3d3adb2c20ca14fbc6aee",
+    "strony": 357,
+    "jednostek": 4666
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -86,7 +86,7 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 622, 825, 846, 875, 1098, 1154, 1206.",
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 622, 825, 846, 875, 1098, 1154, 1206, 1542.",
     "Nowe brzmienia ust. 2 i 3 w art. 13b wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1098).",
     "Dodane § 3-15 w art. 67a wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 875).",
     "Nowe brzmienie lit. c w pkt 1 w art. 119zg wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
@@ -95,6 +95,7 @@
     "Dodany pkt 9 w § 1 w art. 297e wejdzie w życie z dn. 2.04.2027 r. (Dz. U. z 2025 r. poz. 1669).",
     "Nowe brzmienie wprowadz. do wylicz. w art. 298 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1098).",
     "Nowe brzm. § 1 w art. 299 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1098).",
+    "Dodany pkt 22 w § 3 w art. 299 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1542).",
     "Nowe brzmienie art. 299c wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1098).",
     "Nowe brzmienie § 2 w art. 306 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1098)."
   ]

@@ -1602,10 +1602,7 @@ z o.o.”.
 
 **Art. 238.**
 
-*Zmiana od 3.12.2026 r. (Dz. U. 2026 poz. 1440): nowe brzmienie § 1 w art. 238*
-
-- § 1. ~~[Zgromadzenie wspólników zwołuje się za pomocą listów poleconych lub przesyłek nadanych pocztą kurierską, wysłanych co najmniej dwa tygodnie przed terminem zgromadzenia wspólników. Zamiast listu poleconego lub przesyłki nadanej pocztą kurierską, zawiadomienie może być wysłane wspólnikowi na adres do doręczeń elektronicznych albo pocztą elektroniczną, jeżeli uprzednio wyraził na to pisemną zgodę, podając adres, na który zawiadomienie powinno być wysłane.]~~
-- § 1. **<Zgromadzenie wspólników zwołuje się za pomocą listów poleconych lub przesyłek nadanych pocztą kurierską, wysłanych co najmniej dwa tygodnie przed terminem zgromadzenia wspólników. Zamiast listu poleconego lub przesyłki nadanej pocztą kurierską, zawiadomienie może być wysłane wspólnikowi na adres do doręczeń elektronicznych albo pocztą elektroniczną, jeżeli uprzednio wyraził na to zgodę w formie dokumentowej, podając adres, na który zawiadomienie powinno być wysłane. Umowa spółki może przewidywać surowsze warunki udzielenia zgody.>**
+- § 1. Zgromadzenie wspólników zwołuje się za pomocą listów poleconych lub przesyłek nadanych pocztą kurierską, wysłanych co najmniej dwa tygodnie przed terminem zgromadzenia wspólników. Zamiast listu poleconego lub przesyłki nadanej pocztą kurierską, zawiadomienie może być wysłane wspólnikowi na adres do doręczeń elektronicznych albo pocztą elektroniczną, jeżeli uprzednio wyraził na to zgodę w formie dokumentowej, podając adres, na który zawiadomienie powinno być wysłane. Umowa spółki może przewidywać surowsze warunki udzielenia zgody.
 - § 2. W zaproszeniu należy oznaczyć dzień, godzinę i miejsce zgromadzenia wspólników oraz szczegółowy porządek obrad. W przypadku zamierzonej zmiany umowy spółki należy wskazać istotne elementy treści proponowanych zmian.
 - § 3. W przypadku, gdy udział w zgromadzeniu wspólników następuje przy wykorzystaniu środków komunikacji elektronicznej, w zawiadomieniu należy dodatkowo zamieścić informacje o sposobie uczestniczenia w tym zgromadzeniu, wypowiadania się w jego trakcie, wykonywania na nim prawa głosu oraz wniesienia sprzeciwu od podjętej wówczas uchwały bądź uchwał.
 
@@ -1633,10 +1630,7 @@ z o.o.”.
 **Art. 243.**
 
 - § 1. Jeżeli ustawa lub umowa spółki nie zawierają ograniczeń, wspólnicy mogą uczestniczyć w zgromadzeniu wspólników oraz wykonywać prawo głosu przez pełnomocników.
-
-*Zmiana od 3.12.2026 r. (Dz. U. 2026 poz. 1440): nowe brzmienie zdania pierwszego w § 2 w art. 243*
-
-- § 2. ~~[Pełnomocnictwo powinno być udzielone na piśmie pod rygorem nieważności.]~~ **<Pełnomocnictwo powinno być udzielone w formie dokumentowej, chyba że umowa spółki przewiduje surowsze wymogi jego udzielenia.>** Kopię pełnomocnictwa dołącza się do księgi protokołów.
+- § 2. Pełnomocnictwo powinno być udzielone w formie dokumentowej, chyba że umowa spółki przewiduje surowsze wymogi jego udzielenia. Kopię pełnomocnictwa dołącza się do księgi protokołów.
 - § 3. Członek zarządu i pracownik spółki nie mogą być pełnomocnikami na zgromadzeniu wspólników.
 - § 4. Przepisy o wykonywaniu prawa głosu przez pełnomocnika stosuje się do wykonywania prawa głosu przez innego przedstawiciela.
 
@@ -1927,7 +1921,7 @@ likwidacji”.
 
 **Art. 299¹.** Do likwidatorów spółki z ograniczoną odpowiedzialnością, z wyjątkiem likwidatorów ustanowionych przez sąd, przepis art. 299 stosuje się odpowiednio.
 
-**Art. 300.** Przepisy art. 291–299 nie naruszają praw wspólników oraz osób trzecich do dochodzenia naprawienia szkody na zasadach ogólnych. DZIAŁ IA Prosta spółka akcyjna
+**Art. 300.** Przepisy art. 291–299 nie naruszają praw wspólników oraz osób trzecich do dochodzenia naprawienia szkody na zasadach ogólnych. Prosta spółka akcyjna
 
 #### Rozdział 1 **Powstanie spółki**
 
@@ -2132,7 +2126,11 @@ likwidacji”.
 
 *Zmiana od 18.02.2027 r. (Dz. U. 2026 poz. 176): dodane § 1[1]–1[3] w art. 300[32]*
 
-- § 1¹. **<Zarząd zgłasza zawarcie umowy, o której mowa w § 1, do sądu rejestrowego. 2 § 1. Zgłoszenie zawiera, w przypadku zawarcia umowy z:**
+- § 1¹. **<Zarząd zgłasza zawarcie umowy, o której mowa w § 1, do sądu rejestrowego.**
+
+*Zmiana od 18.02.2027 r. (Dz. U. 2026 poz. 176): dodane § 1[1]–1[3] w art. 300[32]*
+
+- § 1². **Zgłoszenie zawiera, w przypadku zawarcia umowy z:**
   - 1) **podmiotem, który na podstawie ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi jest uprawniony do prowadzenia rachunków papierów wartościowych – jego firmę (nazwę), numer we właściwym rejestrze i nazwę tego rejestru oraz numer identyfikacji podatkowej (NIP);**
   - 2) **notariuszem prowadzącym kancelarię notarialną na terytorium Rzeczypospolitej Polskiej – imię i nazwisko notariusza oraz siedzibę i adres jego kancelarii, a jeżeli umowę zawarła osoba wyznaczona do zastępstwa notariusza albo upoważniona do dokonywania czynności notarialnych ‒ ponadto imię i nazwisko tej osoby.**
 
@@ -2141,7 +2139,7 @@ likwidacji”.
 - § 1³. **Do zgłoszenia należy dołączyć oświadczenie zarządu potwierdzające zawarcie takiej umowy.>**
 - § 2. Rozwiązanie przez spółkę umowy, o której mowa w § 1, jest dopuszczalne jedynie pod warunkiem zawarcia nowej umowy o prowadzenie rejestru akcjonariuszy. Rozwiązanie umowy przez podmiot prowadzący rejestr akcjonariuszy jest dopuszczalne jedynie z ważnych powodów, z zachowaniem terminu wypowiedzenia nie krótszego niż trzy miesiące.
 
-*Zmiana od 18.02.2027 r.: dodany § 3 w art. 300[32]*
+*Zmiana od 18.02.2027 r. (Dz. U. 2026 poz. 176): dodany § 3 w art. 300[32]*
 
 - § 3. **<Podmiot prowadzący rejestr akcjonariuszy zawiadamia sąd rejestrowy za pośrednictwem systemu teleinformatycznego o wygaśnięciu albo rozwiązaniu umowy, o której mowa w § 1, ze wskazaniem daty jej wygaśnięcia albo rozwiązania, w terminie siedmiu dni od tej daty.>**
 
@@ -2225,7 +2223,7 @@ likwidacji”.
 
 *Zmiana od 18.02.2027 r. (Dz. U. 2026 poz. 176): nowe brzmienie § 2 w art. 300[37]*
 
-- § 2. ~~[Przepisu § 1 nie stosuje się w przypadku objęcia akcji, z wyjątkiem art. 300¹¹⁸, a także powołania do spadku, zapisu windykacyjnego, wniesienia akcji jako wkładu niepieniężnego do spółki, połączenia, podziału lub przekształcenia spółki lub zajścia innego zdarzenia prawnego powodującego z mocy prawa przejście akcji lub ustanowionego na niej ograniczonego prawa rzeczowego na inną osobę. Przepis 38 art. 300 § 1 stosuje się.]~~
+- § 2. ~~[Przepisu § 1 nie stosuje się w przypadku objęcia akcji, z wyjątkiem art. 300¹¹⁸, a także powołania do spadku, zapisu windykacyjnego, wniesienia akcji jako wkładu niepieniężnego do spółki, połączenia, podziału lub przekształcenia spółki lub zajścia innego zdarzenia prawnego powodującego z mocy prawa przejście akcji lub ustanowionego na niej ograniczonego prawa rzeczowego na inną osobę. Przepis art. 300³⁸ § 1 stosuje się.]~~
 - § 2. **<Przepisu § 1 nie stosuje się w przypadku objęcia akcji, z wyjątkiem art. 300¹¹⁸, a także powołania do spadku, zapisu windykacyjnego, wniesienia akcji jako wkładu niepieniężnego do spółki, połączenia, podziału lub przekształcenia spółki lub zajścia innego zdarzenia prawnego powodującego z mocy prawa przejście akcji lub ustanowionego na niej ograniczonego prawa rzeczowego na inną osobę albo ustanowienia na akcji ograniczonego prawa rzeczowego w wyniku wpisu w rejestrze, o którym mowa w art. 43 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm.), albo w rejestrze, o którym mowa w ustawie z dnia 6 grudnia 1996 r. o zastawie rejestrowym i rejestrze zastawów (Dz. U. z 2018 r. poz. 2017 oraz z 2025 r. poz. 1792). Przepis art. 300³⁸ § 1 stosuje się.>**
 
 **Art. 300³⁸.**
@@ -2629,11 +2627,7 @@ likwidacji”.
 **Art. 300⁹⁵.**
 
 - § 1. Akcjonariusz może uczestniczyć w walnym zgromadzeniu oraz wykonywać prawo głosu osobiście lub przez pełnomocnika.
-
-*Zmiana od 3.12.2026 r. (Dz. U. 2026 poz. 1440): nowe brzmienie § 2 w art. 300[95]*
-
-- § 2. ~~[Pełnomocnictwo do uczestnictwa w walnym zgromadzeniu i wykonywania prawa głosu wymaga formy dokumentowej pod rygorem nieważności. Kopię pełnomocnictwa dołącza się do księgi protokołów. Spółka podejmuje odpowiednie, proporcjonalne do celu działania służące identyfikacji akcjonariusza i pełnomocnika w celu weryfikacji ważności pełnomocnictwa.]~~
-- § 2. **<Pełnomocnictwo wymaga formy dokumentowej, chyba że umowa spółki przewiduje surowsze wymogi jego udzielenia. Kopię pełnomocnictwa dołącza się do księgi protokołów.>**
+- § 2. Pełnomocnictwo wymaga formy dokumentowej, chyba że umowa spółki przewiduje surowsze wymogi jego udzielenia. Kopię pełnomocnictwa dołącza się do księgi protokołów.
 - § 3. Członek zarządu ani pracownik spółki nie mogą być pełnomocnikami na walnym zgromadzeniu.
 - § 4. Przepisy o wykonywaniu prawa głosu przez pełnomocnika stosuje się do wykonywania prawa głosu przez innego przedstawiciela.
 
@@ -2755,7 +2749,7 @@ likwidacji”.
 - § 2. Uchwała o warunkowej emisji akcji może zostać podjęta w celu przyznania praw do objęcia akcji:
   - 1) obligatariuszom obligacji zamiennych lub obligacji z prawem pierwszeństwa albo
   - 2) osobom, które uzyskały te prawa na podstawie umowy zawartej ze spółką, albo
-  - 3) posiadaczom warrantów subskrypcyjnych, o których mowa w art. 300
+  - 3) posiadaczom warrantów subskrypcyjnych, o których mowa w art. 300¹¹⁹.
 - § 3. Zawarcie umowy, o której mowa w § 2 pkt 2, wymaga zgody walnego zgromadzenia wyrażonej większością trzech czwartych głosów.
 - § 4. Liczba warunkowo emitowanych akcji nie może przekraczać dwukrotności całkowitej liczby wyemitowanych akcji z chwili podejmowania uchwały, o której mowa w § 1.
 - § 5. Emisja akcji w celu realizacji praw do objęcia akcji, o których mowa w § 2, może nastąpić wyłącznie w trybie warunkowej emisji akcji, z uwzględnieniem przepisów o obligacjach.
@@ -3696,7 +3690,7 @@ likwidacji”.
 - § 3¹. Sprawozdanie rady nadzorczej zawiera co najmniej:
   - 1) wyniki ocen, o których mowa w § 3 pkt 1 i 2;
   - 2) ocenę sytuacji spółki, z uwzględnieniem adekwatności i skuteczności stosowanych w spółce systemów kontroli wewnętrznej, zarządzania ryzykiem, zapewniania zgodności działalności z normami lub mającymi zastosowanie praktykami oraz audytu wewnętrznego;
-  - 3) ocenę realizacji przez zarząd obowiązków, o których mowa w art. 380 ¹;
+  - 3) ocenę realizacji przez zarząd obowiązków, o których mowa w art. 380¹;
   - 4) ocenę sposobu sporządzania lub przekazywania radzie nadzorczej przez zarząd informacji, dokumentów, sprawozdań lub wyjaśnień zażądanych w trybie określonym w § 4;
   - 5) informację o łącznym wynagrodzeniu należnym od spółki z tytułu wszystkich badań zleconych przez radę nadzorczą w trakcie roku obrotowego w trybie określonym w art. 382¹.
 - § 4. W celu wykonania swoich obowiązków rada nadzorcza może badać wszystkie dokumenty spółki, dokonywać rewizji stanu majątku spółki oraz żądać od zarządu, prokurentów i osób zatrudnionych w spółce na podstawie umowy o pracę lub wykonujących na rzecz spółki w sposób regularny określone czynności na podstawie umowy o dzieło, umowy zlecenia albo innej umowy o podobnym charakterze sporządzenia lub przekazania wszelkich informacji, dokumentów, sprawozdań lub wyjaśnień dotyczących spółki, w szczególności jej działalności lub majątku. Przedmiotem żądania mogą być również posiadane przez organ lub osobę obowiązaną informacje, sprawozdania lub wyjaśnienia dotyczące spółek zależnych oraz spółek powiązanych.
@@ -3989,7 +3983,9 @@ likwidacji”.
 
 *Zmiana od 18.02.2027 r. (Dz. U. 2026 poz. 176): przepis uchylający § 2 w art. 406[1]*
 
-- § 2. ~~[Dzień rejestracji uczestnictwa w walnym zgromadzeniu jest jednolity dla uprawnionych z akcji na okaziciela i akcji imiennych.]~~ 2 Art. 406. Zastawnicy i użytkownicy, którym przysługuje prawo głosu, mają prawo uczestniczenia w walnym zgromadzeniu spółki publicznej, jeżeli ustanowienie na ich rzecz ograniczonego prawa rzeczowego jest zarejestrowane na rachunku papierów wartościowych w dniu rejestracji uczestnictwa w walnym zgromadzeniu.
+- § 2. ~~[Dzień rejestracji uczestnictwa w walnym zgromadzeniu jest jednolity dla uprawnionych z akcji na okaziciela i akcji imiennych.]~~
+
+**Art. 406².** Zastawnicy i użytkownicy, którym przysługuje prawo głosu, mają prawo uczestniczenia w walnym zgromadzeniu spółki publicznej, jeżeli ustanowienie na ich rzecz ograniczonego prawa rzeczowego jest zarejestrowane na rachunku papierów wartościowych w dniu rejestracji uczestnictwa w walnym zgromadzeniu.
 
 **Art. 406³.**
 
@@ -4978,7 +4974,7 @@ likwidacji”.
   - 1) w odniesieniu do każdej z łączących się spółek – formę prawną, firmę i siedzibę statutową oraz formę prawną, firmę i siedzibę statutową proponowane dla spółki powstałej w wyniku połączenia transgranicznego,
   - 2) oznaczenie rejestru, do którego zostały złożone dokumenty łączących się spółek, oraz numer w rejestrze każdej z łączących się spółek,
   - 3) warunki wykonywania praw wierzycieli, pracowników i wspólników każdej z łączących się spółek,
-  - 4) adres strony internetowej, na której bezpłatnie udostępniane są dokumenty, o których mowa w § 1, oraz opinia biegłego, o której mowa w art. 516 ⁶ § 2¹
+  - 4) adres strony internetowej, na której bezpłatnie udostępniane są dokumenty, o których mowa w § 1, oraz opinia biegłego, o której mowa w art. 516⁶ § 2¹
 - § 5. Sąd rejestrowy wpisuje do rejestru wzmiankę o złożeniu dokumentów, o których mowa w § 1, albo wzmiankę o złożeniu informacji, o których mowa w § 4.
 - § 6. W przypadku gdy w odniesieniu do spółki przejmującej połączenie transgraniczne może być dokonane bez powzięcia uchwały, o której mowa w art. 506, dokumenty albo informacje, o których mowa w § 1 i 4, składa się do sądu rejestrowego co najmniej na pięć tygodni przed datą zgromadzenia wspólników albo walnego zgromadzenia pozostałych łączących się spółek albo spółki, na którym ma być powzięta uchwała o połączeniu transgranicznym, w celu wpisania do rejestru wzmianki o złożeniu tych dokumentów albo informacji oraz ujawnienia w aktach rejestrowych co najmniej na miesiąc przed tą datą.
 
@@ -5472,7 +5468,7 @@ likwidacji”.
   - 1) formę prawną, firmę i siedzibę statutową spółki dzielonej oraz formę prawną, firmę i siedzibę statutową proponowane dla spółki albo spółek nowo zawiązanych,
   - 2) oznaczenie rejestru, do którego zostały złożone dokumenty spółki dzielonej, oraz numer spółki w rejestrze,
   - 3) warunki wykonywania praw wierzycieli, pracowników i wspólników,
-  - 4) adres strony internetowej, na której bezpłatnie udostępniane są dokumenty, o których mowa w § 1, oraz opinia biegłego, o której mowa w art. 550
+  - 4) adres strony internetowej, na której bezpłatnie udostępniane są dokumenty, o których mowa w § 1, oraz opinia biegłego, o której mowa w art. 550⁸
 - § 4. Sąd rejestrowy wpisuje wzmiankę o złożeniu dokumentów, o których mowa w § 1, albo wzmiankę o złożeniu informacji, o których mowa w § 3.
 
 **Art. 550¹⁰.**
@@ -5854,7 +5850,7 @@ likwidacji”.
   - 1) formę prawną, firmę i siedzibę spółki przekształcanej oraz formę prawną, firmę i siedzibę proponowane dla spółki przekształconej,
   - 2) oznaczenie rejestru, do którego zostały złożone dokumenty spółki, oraz numer spółki w rejestrze,
   - 3) warunki wykonywania praw wierzycieli, pracowników i wspólników,
-  - 4) adres strony internetowej, na której bezpłatnie udostępniane są dokumenty, o których mowa w § 1, oraz opinia biegłego, o której mowa w art. 580
+  - 4) adres strony internetowej, na której bezpłatnie udostępniane są dokumenty, o których mowa w § 1, oraz opinia biegłego, o której mowa w art. 580⁶
 - § 4. Sąd rejestrowy wpisuje do rejestru wzmiankę o złożeniu dokumentów, o których mowa w § 1, albo wzmiankę o złożeniu informacji, o których mowa w § 3.
 
 **Art. 580⁸.**
@@ -5922,7 +5918,7 @@ likwidacji”.
   - 8) oświadczenie podpisane przez wszystkich członków zarządu, że uchwała o przekształceniu transgranicznym nie została zaskarżona w wyznaczonym terminie albo powództwo o jej zaskarżenie zostało prawomocnie oddalone bądź odrzucone, albo minął termin do wniesienia środka odwoławczego, o ile nie zachodzi przypadek wskazany w pkt 9;
   - 9) odpis oświadczenia o zrzeczeniu się na piśmie przez wszystkich uprawnionych prawa zaskarżenia uchwały o przekształceniu transgranicznym lub odpis postanowienia sądu, o którym mowa w art. 580¹⁶;
   - 10) oświadczenie podpisane przez wszystkich członków zarządu o sposobie realizacji uprawnień wierzycieli i wspólników wynikających z przepisów prawa oraz uchwały o przekształceniu transgranicznym;
-  - 11) oświadczenie zarządu dotyczące celu przekształcenia transgranicznego, jeżeli nie jest wymagane sporządzenie sprawozdania, o którym mowa w art. 580 ⁵;
+  - 11) oświadczenie zarządu dotyczące celu przekształcenia transgranicznego, jeżeli nie jest wymagane sporządzenie sprawozdania, o którym mowa w art. 580⁵;
   - 12) oświadczenie zarządu dotyczące miejsca rzeczywistego zarządzania lub działalności gospodarczej spółki po dniu przekształcenia;
   - 13) oświadczenie zarządu o tym, czy rozpoczęło się postępowanie dotyczące uczestnictwa pracowników, jeżeli wymagają tego odrębne przepisy;
   - 14) zaświadczenie Zakładu Ubezpieczeń Społecznych o liczbie ubezpieczonych i o niezaleganiu w opłacaniu składek, na ostatni dzień miesiąca poprzedzającego miesiąc złożenia wniosku o wydanie zaświadczenia.

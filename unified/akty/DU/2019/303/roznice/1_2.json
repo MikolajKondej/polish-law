@@ -1,0 +1,41 @@
+{
+  "schemat": 1,
+  "id": "DU/2019/303",
+  "tytul": "Ustawa z dnia 31 stycznia 2019 r. o rodzicielskim świadczeniu uzupełniającym",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-06T00:01:43+00:00",
+    "do": "2026-12-06T00:01:48+00:00",
+    "sha256": "8882544cc6c5e3e7a21da0b2beb9e1975b831420f4e43424d99ee3ef125ad550"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-15T23:43:26+00:00",
+    "do": "2026-12-15T23:43:31+00:00",
+    "sha256": "e60ca5a36a59cac0df8fe879ee54d9c016256cc0d369795ae4db2677e5d60828"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 1,
+    "usunieto": 1,
+    "zmieniono": 0
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2019/303#art_2/pkt_2/lit_c/tiret_20@traci_moc",
+      "cytat": "art. 2 pkt 2 lit. c tiret 20",
+      "przed": null,
+      "po": "[dochody uzyskane z działalności gospodarczej prowadzonej na podstawie zezwolenia na terenie specjalnej strefy ekonomicznej, określonej w przepisach o specjalnych strefach ekonomicznych,]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2019/303#art_2/pkt_2/lit_c/tiret_20",
+      "cytat": "art. 2 pkt 2 lit. c tiret 20",
+      "przed": "dochody uzyskane z działalności gospodarczej prowadzonej na podstawie zezwolenia na terenie specjalnej strefy ekonomicznej, określonej w przepisach o specjalnych strefach ekonomicznych,",
+      "po": null,
+      "slowa": null
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-11T19:51:25+00:00",
+  "wygenerowano": "2026-12-15T23:48:17+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -470,14 +470,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1997,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 399, 875, 912.",
-      "jednostek": 1841,
-      "sha256": "35dd86651833d4a8cecd040ef635b889c6e886a29f89c087ede6c5cc57a96fac",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 399, 875, 912, 1542.",
+      "jednostek": 1842,
+      "sha256": "4b871b1f86909d6c7da5f2d8d4c9d6ca16ae34247aaa59fbe4d2feee83a72436",
       "katalog": "akty/DU/1997/741",
       "md": "akty/DU/1997/741/akt.md",
       "json": "akty/DU/1997/741/akt.json",
       "jednostki": "akty/DU/1997/741/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1997/753",
@@ -589,14 +589,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1997,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 622, 825, 846, 875, 1098, 1154, 1206.",
-      "jednostek": 4664,
-      "sha256": "c48dd546faa6ceabdc623af85176f476d1ba19babe6372b3ab2babacabf88119",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 622, 825, 846, 875, 1098, 1154, 1206, 1542.",
+      "jednostek": 4666,
+      "sha256": "665da7cf7a55628c207c7ffef661e668769a3ec83ae3d3adb2c20ca14fbc6aee",
       "katalog": "akty/DU/1997/926",
       "md": "akty/DU/1997/926/akt.md",
       "json": "akty/DU/1997/926/akt.json",
       "jednostki": "akty/DU/1997/926/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1997/934",

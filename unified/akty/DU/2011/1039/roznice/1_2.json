@@ -1,0 +1,2450 @@
+{
+  "schemat": 1,
+  "id": "DU/2011/1039",
+  "tytul": "Ustawa z dnia 15 lipca 2011 r. o zawodach pielęgniarki i położnej",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T22:39:56+00:00",
+    "do": "2026-12-09T12:37:42+00:00",
+    "sha256": "2b26a950ac8d70fe9907412c82dccc66b1faaae4a2bc1891e67998eec74e3b12"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-15T23:38:41+00:00",
+    "do": "2026-12-15T23:38:46+00:00",
+    "sha256": "6cdb4939eb150b11da5b10914fa52564dc990059c17920e0a09a12ea22b80b8c"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 2,
+    "usunieto": 1,
+    "zmieniono": 61
+  },
+  "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_1/ust_2",
+      "cytat": "art. 1 ust. 2",
+      "przed": "Zasady odpowiedzialności zawodowej pielęgniarek i położnych określa ustawa z dnia 1 lipca 2011 r. o samorządzie pielęgniarek i położnych (Dz. U. z 2021 r. poz. 628 oraz z 2025 r. poz. 619).",
+      "po": "Zasady odpowiedzialności zawodowej pielęgniarek i położnych określa ustawa z dnia 1 lipca 2011 r. o samorządzie pielęgniarek i położnych (Dz. U. z 2025 r. poz. 1760).",
+      "slowa": [
+        [
+          "=",
+          "Zasady odpowiedzialności zawodowej pielęgniarek i położnych określa ustawa z dnia 1 lipca 2011 r. o samorządzie pielęgniarek i położnych (Dz. U. z "
+        ],
+        [
+          "-",
+          "2021 r. poz. 628 oraz z "
+        ],
+        [
+          "=",
+          "2025 r. poz. "
+        ],
+        [
+          "-",
+          "619)."
+        ],
+        [
+          "+",
+          "628"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_3/pkt_3/lit_a",
+      "cytat": "art. 3 pkt 3 lit. a",
+      "przed": "członków ich rodzin w rozumieniu przepisów ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2025 r. poz. 1164),",
+      "po": "członków ich rodzin w rozumieniu przepisów ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2026 r. poz. 1065),",
+      "slowa": [
+        [
+          "=",
+          "członków ich rodzin w rozumieniu przepisów ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z "
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "1164),"
+        ],
+        [
+          "+",
+          "1164),"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_3/pkt_3/lit_b",
+      "cytat": "art. 3 pkt 3 lit. b",
+      "przed": "obywateli państw trzecich posiadających zezwolenie na pobyt rezydenta długoterminowego Unii Europejskiej w rozumieniu przepisów ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. 1079),",
+      "po": "obywateli państw trzecich posiadających zezwolenie na pobyt rezydenta długoterminowego Unii Europejskiej w rozumieniu przepisów ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. 1079 i 1794 oraz z 2026 r. poz. 203),",
+      "slowa": [
+        [
+          "=",
+          "obywateli państw trzecich posiadających zezwolenie na pobyt rezydenta długoterminowego Unii Europejskiej w rozumieniu przepisów ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. "
+        ],
+        [
+          "-",
+          "1079),"
+        ],
+        [
+          "+",
+          "1079),"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_3/pkt_4",
+      "cytat": "art. 3 pkt 4",
+      "przed": "podmiocie leczniczym – należy przez to rozumieć podmiot leczniczy, o którym mowa w art. 4 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2025 r. poz. 450, 620, 637 i 1211).",
+      "po": "podmiocie leczniczym – należy przez to rozumieć podmiot leczniczy, o którym mowa w art. 4 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2026 r. poz. 156 i 972).",
+      "slowa": [
+        [
+          "=",
+          "podmiocie leczniczym – należy przez to rozumieć podmiot leczniczy, o którym mowa w art. 4 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z "
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "450, 620, 637"
+        ],
+        [
+          "+",
+          "450,"
+        ],
+        [
+          "=",
+          " i "
+        ],
+        [
+          "-",
+          "1211)."
+        ],
+        [
+          "+",
+          "637"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_4/ust_1/pkt_6a",
+      "cytat": "art. 4 ust. 1 pkt 6a",
+      "przed": "orzekaniu o niezdolności do samodzielnej egzystencji, o której mowa w art. 13 ust. 5 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 15);",
+      "po": "orzekaniu o niezdolności do samodzielnej egzystencji, o której mowa w art. 13 ust. 5 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425);",
+      "slowa": [
+        [
+          "=",
+          "orzekaniu o niezdolności do samodzielnej egzystencji, o której mowa w art. 13 ust. 5 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. "
+        ],
+        [
+          "-",
+          "15);"
+        ],
+        [
+          "+",
+          "15);"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_4/ust_1/pkt_8",
+      "cytat": "art. 4 ust. 1 pkt 8",
+      "przed": "stwierdzaniu zgonu, do którego doszło podczas akcji medycznej, o której mowa w art. 40 ust. 1 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym (Dz. U. z 2025 r. poz. 91 i 637).",
+      "po": "stwierdzaniu zgonu, do którego doszło podczas akcji medycznej, o której mowa w art. 40 ust. 1 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym (Dz. U. z 2026 r. poz. 141).",
+      "slowa": [
+        [
+          "=",
+          "stwierdzaniu zgonu, do którego doszło podczas akcji medycznej, o której mowa w art. 40 ust. 1 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym (Dz. U. z "
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "91 i 637)."
+        ],
+        [
+          "+",
+          "91"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_4/ust_2/pkt_5",
+      "cytat": "art. 4 ust. 2 pkt 5",
+      "przed": "zatrudnienie w podmiotach zobowiązanych do finansowania świadczeń opieki zdrowotnej ze środków publicznych w rozumieniu przepisów ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461 i 1537) lub urzędach te podmioty obsługujących, w ramach którego wykonuje się czynności związane z przygotowywaniem, organizowaniem lub nadzorem nad udzielaniem świadczeń opieki zdrowotnej;",
+      "po": "zatrudnienie w podmiotach zobowiązanych do finansowania świadczeń opieki zdrowotnej ze środków publicznych w rozumieniu przepisów ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461, z późn. zm.) lub urzędach te podmioty obsługujących, w ramach którego wykonuje się czynności związane z przygotowywaniem, organizowaniem lub nadzorem nad udzielaniem świadczeń opieki zdrowotnej;",
+      "slowa": [
+        [
+          "=",
+          "zatrudnienie w podmiotach zobowiązanych do finansowania świadczeń opieki zdrowotnej ze środków publicznych w rozumieniu przepisów ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. "
+        ],
+        [
+          "-",
+          "1461"
+        ],
+        [
+          "+",
+          "1461"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "i"
+        ],
+        [
+          "+",
+          "i"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "1537)"
+        ],
+        [
+          "+",
+          "1537) lub"
+        ],
+        [
+          "=",
+          " lub urzędach te podmioty obsługujących, w ramach którego wykonuje się czynności związane z przygotowywaniem, organizowaniem lub nadzorem nad udzielaniem świadczeń opieki zdrowotnej;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_4/ust_2/pkt_10@traci_moc",
+      "cytat": "art. 4 ust. 2 pkt 10",
+      "przed": "[zatrudnienie na stanowisku pielęgniarki w żłobku lub klubie dziecięcym, o których mowa w ustawie z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798);]",
+      "po": "[zatrudnienie na stanowisku pielęgniarki w żłobku lub klubie dziecięcym, o których mowa w ustawie z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123);]",
+      "slowa": [
+        [
+          "=",
+          "[zatrudnienie na stanowisku pielęgniarki w żłobku lub klubie dziecięcym, o których mowa w ustawie z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. "
+        ],
+        [
+          "-",
+          "798);]"
+        ],
+        [
+          "+",
+          "798);]"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_11/ust_2",
+      "cytat": "art. 11 ust. 2",
+      "przed": "Pielęgniarka i położna podczas i w związku z wykonywaniem czynności polegających na udzielaniu świadczeń zdrowotnych, o których mowa w art. 4 ust. 1 pkt 1–5 i art. 5 ust. 1 pkt 1–9, korzystają z ochrony przewidzianej dla funkcjonariuszy publicznych na zasadach określonych w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383).",
+      "po": "Pielęgniarka i położna podczas i w związku z wykonywaniem czynności polegających na udzielaniu świadczeń zdrowotnych, o których mowa w art. 4 ust. 1 pkt 1–5 i art. 5 ust. 1 pkt 1–9, korzystają z ochrony przewidzianej dla funkcjonariuszy publicznych na zasadach określonych w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2026 r. poz. 1342 i 1466).",
+      "slowa": [
+        [
+          "=",
+          "Pielęgniarka i położna podczas i w związku z wykonywaniem czynności polegających na udzielaniu świadczeń zdrowotnych, o których mowa w art. 4 ust. 1 pkt 1–5 i art. 5 ust. 1 pkt 1–9, korzystają z ochrony przewidzianej dla funkcjonariuszy publicznych na zasadach określonych w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z "
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "383)."
+        ],
+        [
+          "+",
+          "383)."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_12a/ust_1",
+      "cytat": "art. 12a ust. 1",
+      "przed": "Pielęgniarka systemu w rozumieniu art. 3 pkt 6 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym wykonująca medyczne czynności ratunkowe może udzielić świadczeń zdrowotnych bez zgody pacjenta, jeżeli pacjent wymaga niezwłocznej pomocy, a ze względu na stan zdrowia lub wiek nie może wyrazić zgody ani nie ma możliwości porozumienia się z jego przedstawicielem ustawowym lub opiekunem faktycznym w rozumieniu art. 3 ust. 1 pkt 1 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2024 r. poz. 581).",
+      "po": "Pielęgniarka systemu w rozumieniu art. 3 pkt 6 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym wykonująca medyczne czynności ratunkowe może udzielić świadczeń zdrowotnych bez zgody pacjenta, jeżeli pacjent wymaga niezwłocznej pomocy, a ze względu na stan zdrowia lub wiek nie może wyrazić zgody ani nie ma możliwości porozumienia się z jego przedstawicielem ustawowym lub opiekunem faktycznym w rozumieniu art. 3 ust. 1 pkt 1 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2024 r. poz. 581 oraz z 2026 r. poz. 26 i 791).",
+      "slowa": [
+        [
+          "=",
+          "Pielęgniarka systemu w rozumieniu art. 3 pkt 6 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym wykonująca medyczne czynności ratunkowe może udzielić świadczeń zdrowotnych bez zgody pacjenta, jeżeli pacjent wymaga niezwłocznej pomocy, a ze względu na stan zdrowia lub wiek nie może wyrazić zgody ani nie ma możliwości porozumienia się z jego przedstawicielem ustawowym lub opiekunem faktycznym w rozumieniu art. 3 ust. 1 pkt 1 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2024 r. poz. "
+        ],
+        [
+          "-",
+          "581)."
+        ],
+        [
+          "+",
+          "581)."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_15a/ust_1a",
+      "cytat": "art. 15a ust. 1a",
+      "przed": "W przypadku leków określonych w wykazach, o których mowa w art. 37 ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz. U. z 2025 r. poz. 907 i 1192), zwanej dalej „ustawą o refundacji”, objętych refundacją w ramach kategorii dostępności refundacyjnej określonej w art. 6 ust. 1 pkt 1 lit. a tej ustawy, dla których istnieją refundowane odpowiedniki, pielęgniarka i położna, o których mowa w ust. 1 i 2, wystawiając receptę, może przyjąć jako zakres zarejestrowanych wskazań wskazania określone dla wszystkich odpowiedników refundowanych w ramach tej kategorii dostępności refundacyjnej.",
+      "po": "W przypadku leków określonych w wykazach, o których mowa w art. 37 ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz. U. z 2026 r. poz. 253 i dostępności refundacyjnej określonej w art. 6 ust. 1 pkt 1 lit. a tej ustawy, dla których istnieją refundowane odpowiedniki, pielęgniarka i położna, o których mowa w ust. 1 i 2, wystawiając receptę, może przyjąć jako zakres zarejestrowanych wskazań wskazania określone dla wszystkich odpowiedników refundowanych w ramach tej kategorii dostępności refundacyjnej.",
+      "slowa": [
+        [
+          "=",
+          "W przypadku leków określonych w wykazach, o których mowa w art. 37 ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz. U. z "
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "907"
+        ],
+        [
+          "+",
+          "907"
+        ],
+        [
+          "=",
+          " i"
+        ],
+        [
+          "-",
+          " 1192), zwanej dalej „ustawą o refundacji”, objętych refundacją w ramach kategorii"
+        ],
+        [
+          "=",
+          " dostępności refundacyjnej określonej w art. 6 ust. 1 pkt 1 lit. a tej ustawy, dla których istnieją refundowane odpowiedniki, pielęgniarka i położna, o których mowa w ust. 1 i 2, wystawiając receptę, może przyjąć jako zakres zarejestrowanych wskazań wskazania określone dla wszystkich odpowiedników refundowanych w ramach tej kategorii dostępności refundacyjnej."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2011/1039#art_15a/ust_1a/pkt_791",
+      "cytat": "art. 15a ust. 1a pkt 791",
+      "przed": null,
+      "po": ", zwanej dalej „ustawą o refundacji”, objętych refundacją w ramach kategorii",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_15a/ust_3a",
+      "cytat": "art. 15a ust. 3a",
+      "przed": "Pielęgniarka i położna, o których mowa w ust. 1 i 2, wystawiają recepty na leki, środki spożywcze specjalnego przeznaczenia żywieniowego oraz wyroby medyczne na zasadach określonych w art. 95b, art. 96a i art. 96b ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2025 r. poz. 750, 905, 924, 1416 i 1537).",
+      "po": "Pielęgniarka i położna, o których mowa w ust. 1 i 2, wystawiają recepty na leki, środki spożywcze specjalnego przeznaczenia żywieniowego oraz wyroby medyczne na zasadach określonych w art. 95b, art. 96a i art. 96b ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2026 r. poz. 612, 791, 1004 i",
+      "slowa": [
+        [
+          "=",
+          "Pielęgniarka i położna, o których mowa w ust. 1 i 2, wystawiają recepty na leki, środki spożywcze specjalnego przeznaczenia żywieniowego oraz wyroby medyczne na zasadach określonych w art. 95b, art. 96a i art. 96b ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z "
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "750,"
+        ],
+        [
+          "+",
+          "750,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "905,"
+        ],
+        [
+          "+",
+          "905,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "924, 1416"
+        ],
+        [
+          "+",
+          "924,"
+        ],
+        [
+          "=",
+          " i"
+        ],
+        [
+          "-",
+          " 1537)."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2011/1039#art_15a/ust_3a/pkt_1079",
+      "cytat": "art. 15a ust. 3a pkt 1079",
+      "przed": null,
+      "po": ".",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_15a/ust_4a",
+      "cytat": "art. 15a ust. 4a",
+      "przed": "Określenie odpłatności na recepcie w postaci elektronicznej może nastąpić przy wykorzystaniu narzędzia informatycznego, o którym mowa w art. 9b ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia (Dz. U. z 2025 r. poz. 302, 779 i 1537).",
+      "po": "Określenie odpłatności na recepcie w postaci elektronicznej może nastąpić przy wykorzystaniu narzędzia informatycznego, o którym mowa w art. 9b ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia (Dz. U. z 2026 r. poz. 1304).",
+      "slowa": [
+        [
+          "=",
+          "Określenie odpłatności na recepcie w postaci elektronicznej może nastąpić przy wykorzystaniu narzędzia informatycznego, o którym mowa w art. 9b ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia (Dz. U. z "
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "302, 779 i 1537)."
+        ],
+        [
+          "+",
+          "302,"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_25/pkt_1",
+      "cytat": "art. 25 pkt 1",
+      "przed": "szpitale lub instytuty badawcze, o których mowa w art. 3 ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2024 r. poz. 534 oraz z 2025 r. poz. 1017 i 1080);",
+      "po": "szpitale lub instytuty badawcze, o których mowa w art. 3 ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2026 r. poz. 741);",
+      "slowa": [
+        [
+          "=",
+          "szpitale lub instytuty badawcze, o których mowa w art. 3 ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "534 oraz z 2025 r. poz. 1017 i 1080);"
+        ],
+        [
+          "+",
+          "534"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_26/ust_1",
+      "cytat": "art. 26 ust. 1",
+      "przed": "Pielęgniarka lub położna, które nie wykonują zawodu łącznie przez okres dłuższy niż 5 lat w okresie ostatnich 6 lat, a zamierzają podjąć jego wykonywanie, mają obowiązek zawiadomić o tym właściwą okręgową radę pielęgniarek i położnych i odbyć trwające nie dłużej niż 6 miesięcy przeszkolenie pod nadzorem innej osoby uprawnionej do wykonywania odpowiednio zawodu pielęgniarki lub położnej, legitymującej się co najmniej 5-letnim doświadczeniem zawodowym, zwanej dalej „opiekunem”. Opiekuna wskazuje kierownik podmiotu, w którym odbywa się przeszkolenie.",
+      "po": "Pielęgniarka lub położna, które nie wykonują zawodu łącznie przez okres dłuższy niż 5 lat w okresie ostatnich 6 lat, a zamierzają podjąć jego wykonywanie, mają obowiązek zawiadomić o tym właściwą okręgową radę pielęgniarek i położnych i odbyć trwające niedłużej niż 6 miesięcy przeszkolenie pod nadzorem innej osoby uprawnionej do wykonywania odpowiednio zawodu pielęgniarki lub położnej, legitymującej się co najmniej 5-letnim doświadczeniem zawodowym, zwanej dalej „opiekunem”. Opiekuna wskazuje kierownik podmiotu, w którym odbywa się przeszkolenie.",
+      "slowa": [
+        [
+          "=",
+          "Pielęgniarka lub położna, które nie wykonują zawodu łącznie przez okres dłuższy niż 5 lat w okresie ostatnich 6 lat, a zamierzają podjąć jego wykonywanie, mają obowiązek zawiadomić o tym właściwą okręgową radę pielęgniarek i położnych i odbyć trwające "
+        ],
+        [
+          "-",
+          "nie dłużej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 6 miesięcy przeszkolenie pod nadzorem innej osoby uprawnionej do wykonywania odpowiednio zawodu pielęgniarki lub położnej, legitymującej się co najmniej 5-letnim doświadczeniem zawodowym, zwanej dalej „opiekunem”. Opiekuna wskazuje kierownik podmiotu, w którym odbywa się przeszkolenie."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_28a",
+      "cytat": "art. 28a",
+      "przed": "Prawo wykonywania zawodu pielęgniarki przysługuje obywatelowi państwa członkowskiego Unii Europejskiej, który posiada dyplom, świadectwo lub inny dokument potwierdzający posiadanie formalnych kwalifikacji do wykonywania zawodu pielęgniarki odpowiedzialnej za opiekę ogólną uzyskane przed dniem 1 stycznia 2021 r. w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej i tytuł zawodowy „Registered Nurse – Adult”, „Registered\nGeneral Nurse” lub „State Registered Nurse” oraz spełnia warunki, o których mowa w art. 28 pkt 2–4.",
+      "po": "Prawo wykonywania zawodu pielęgniarki przysługuje obywatelowi państwa członkowskiego Unii Europejskiej, który posiada dyplom, świadectwo lub inny dokument potwierdzający posiadanie formalnych kwalifikacji do wykonywania zawodu pielęgniarki odpowiedzialnej za opiekę ogólną uzyskane przed dniem 1 stycznia 2021 r. w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej i tytuł zawodowy „Registered Nurse – Adult”, „Registered General Nurse” lub „State\nRegistered Nurse” oraz spełnia warunki, o których mowa w art. 28 pkt 2–4.",
+      "slowa": [
+        [
+          "=",
+          "Prawo wykonywania zawodu pielęgniarki przysługuje obywatelowi państwa członkowskiego Unii Europejskiej, który posiada dyplom, świadectwo lub inny dokument potwierdzający posiadanie formalnych kwalifikacji do wykonywania zawodu pielęgniarki odpowiedzialnej za opiekę ogólną uzyskane przed dniem 1 stycznia 2021 r. w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej i tytuł zawodowy „Registered Nurse – Adult”, „Registered"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          "\n"
+        ],
+        [
+          "=",
+          "General Nurse” lub „State"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Registered Nurse” oraz spełnia warunki, o których mowa w art. 28 pkt 2–4."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_29/ust_4",
+      "cytat": "art. 29 ust. 4",
+      "przed": "W przypadku gdy odpowiednie władze lub organizacje państwa członkowskiego Unii Europejskiej nie wydają zaświadczeń, o których mowa w ust. 1 pkt 6, za wystarczające uznaje się złożenie oświadczenia następującej treści: „Świadoma(y) odpowiedzialności karnej za złożenie fałszywego\noświadczenia oświadczam, że nie byłam(em) karana(y) za umyślne przestępstwo\nlub umyślne przestępstwo skarbowe oraz że nie toczy się przeciwko mnie\npostępowanie karne w sprawie o umyślnie popełnione przestępstwo lub\nprzestępstwo skarbowe, oraz że nie zachodzą okoliczności, które zgodnie\nz zasadami etyki zawodowej mogłyby mieć wpływ na wykonywanie zawodu\npielęgniarki na terytorium Rzeczypospolitej Polskiej”. Oświadczenie powinno również zawierać imię i nazwisko pielęgniarki, oznaczenie miejsca i datę złożenia oświadczenia oraz podpis pielęgniarki.",
+      "po": "W przypadku gdy odpowiednie władze lub organizacje państwa członkowskiego Unii Europejskiej nie wydają zaświadczeń, o których mowa w ust. 1 pkt 6, za wystarczające uznaje się złożenie oświadczenia następującej treści: „Świadoma(y) odpowiedzialności karnej za złożenie fałszywego oświadczenia\noświadczam, że nie byłam(em) karana(y) za umyślne przestępstwo lub umyślne\nprzestępstwo skarbowe oraz że nie toczy się przeciwko mnie postępowanie karne\nw sprawie o umyślnie popełnione przestępstwo lub przestępstwo skarbowe, oraz że\nnie zachodzą okoliczności, które zgodnie z zasadami etyki zawodowej mogłyby mieć\nwpływ na wykonywanie zawodu pielęgniarki na terytorium Rzeczypospolitej\nPolskiej”. Oświadczenie powinno również zawierać imię i nazwisko pielęgniarki, oznaczenie miejsca i datę złożenia oświadczenia oraz podpis pielęgniarki.",
+      "slowa": [
+        [
+          "=",
+          "W przypadku gdy odpowiednie władze lub organizacje państwa członkowskiego Unii Europejskiej nie wydają zaświadczeń, o których mowa w ust. 1 pkt 6, za wystarczające uznaje się złożenie oświadczenia następującej treści: „Świadoma(y) odpowiedzialności karnej za złożenie fałszywego"
+        ],
+        [
+          "+",
+          "\noświadczenia"
+        ],
+        [
+          "=",
+          "\n"
+        ],
+        [
+          "-",
+          "oświadczenia "
+        ],
+        [
+          "=",
+          "oświadczam, że nie byłam(em) karana(y) za umyślne przestępstwo"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          "\n"
+        ],
+        [
+          "=",
+          "lub umyślne"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "przestępstwo skarbowe oraz że nie toczy się przeciwko mnie"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          "\n"
+        ],
+        [
+          "=",
+          "postępowanie karne"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "w sprawie o umyślnie popełnione przestępstwo lub"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          "\n"
+        ],
+        [
+          "=",
+          "przestępstwo skarbowe, oraz że"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "nie zachodzą okoliczności, które zgodnie"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          "\n"
+        ],
+        [
+          "=",
+          "z zasadami etyki zawodowej mogłyby mieć"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "wpływ na wykonywanie zawodu"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          "\n"
+        ],
+        [
+          "=",
+          "pielęgniarki na terytorium Rzeczypospolitej"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Polskiej”. Oświadczenie powinno również zawierać imię i nazwisko pielęgniarki, oznaczenie miejsca i datę złożenia oświadczenia oraz podpis pielęgniarki."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_31a",
+      "cytat": "art. 31a",
+      "przed": "Prawo wykonywania zawodu położnej przysługuje obywatelowi państwa członkowskiego Unii Europejskiej, który posiada dyplom, świadectwo lub inny dokument potwierdzający posiadanie formalnych kwalifikacji do wykonywania zawodu położnej uzyskane przed dniem 1 stycznia 2021 r. w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej i tytuł zawodowy „Registered Midwife” lub „Midwife” oraz spełnia warunki, o których mowa w art. 31 pkt 2–4.",
+      "po": "Prawo wykonywania zawodu położnej przysługuje obywatelowi państwa członkowskiego Unii Europejskiej, który posiada dyplom, świadectwo lub inny dokument potwierdzający posiadanie formalnych kwalifikacji do wykonywania zawodu położnej uzyskane przed dniem 1 stycznia 2021 r. w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej i tytuł zawodowy „Registered\nMidwife” lub „Midwife” oraz spełnia warunki, o których mowa w art. 31 pkt 2–4.",
+      "slowa": [
+        [
+          "=",
+          "Prawo wykonywania zawodu położnej przysługuje obywatelowi państwa członkowskiego Unii Europejskiej, który posiada dyplom, świadectwo lub inny dokument potwierdzający posiadanie formalnych kwalifikacji do wykonywania zawodu położnej uzyskane przed dniem 1 stycznia 2021 r. w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej i tytuł zawodowy „Registered"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Midwife” lub „Midwife” oraz spełnia warunki, o których mowa w art. 31 pkt 2–4."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_32/ust_4",
+      "cytat": "art. 32 ust. 4",
+      "przed": "W przypadku gdy odpowiednie władze lub organizacje państwa członkowskiego Unii Europejskiej nie wydają zaświadczeń, o których mowa w ust. 1 pkt 6, za wystarczające uznaje się złożenie oświadczenia następującej treści: „Świadoma(y) odpowiedzialności karnej za złożenie fałszywego\noświadczenia oświadczam, że nie byłam(em) karana(y) za umyślne przestępstwo\nlub umyślne przestępstwo skarbowe oraz że nie toczy się przeciwko mnie\npostępowanie karne w sprawie o umyślnie popełnione przestępstwo lub\nprzestępstwo skarbowe, oraz że nie zachodzą okoliczności, które zgodnie\nz zasadami etyki zawodowej mogłyby mieć wpływ na wykonywanie zawodu\npołożnej na terytorium Rzeczypospolitej Polskiej”. Oświadczenie powinno również zawierać imię i nazwisko położnej, oznaczenie miejsca i datę złożenia oświadczenia oraz podpis położnej.",
+      "po": "W przypadku gdy odpowiednie władze lub organizacje państwa członkowskiego Unii Europejskiej nie wydają zaświadczeń, o których mowa w ust. 1 pkt 6, za wystarczające uznaje się złożenie oświadczenia następującej treści: „Świadoma(y) odpowiedzialności karnej za złożenie fałszywego oświadczenia\noświadczam, że nie byłam(em) karana(y) za umyślne przestępstwo lub umyślne\nprzestępstwo skarbowe oraz że nie toczy się przeciwko mnie postępowanie karne\nw sprawie o umyślnie popełnione przestępstwo lub przestępstwo skarbowe, oraz że\nnie zachodzą okoliczności, które zgodnie z zasadami etyki zawodowej mogłyby mieć\nwpływ na wykonywanie zawodu położnej na terytorium Rzeczypospolitej Polskiej”. Oświadczenie powinno również zawierać imię i nazwisko położnej, oznaczenie miejsca i datę złożenia oświadczenia oraz podpis położnej.",
+      "slowa": [
+        [
+          "=",
+          "W przypadku gdy odpowiednie władze lub organizacje państwa członkowskiego Unii Europejskiej nie wydają zaświadczeń, o których mowa w ust. 1 pkt 6, za wystarczające uznaje się złożenie oświadczenia następującej treści: „Świadoma(y) odpowiedzialności karnej za złożenie fałszywego"
+        ],
+        [
+          "+",
+          "\noświadczenia"
+        ],
+        [
+          "=",
+          "\n"
+        ],
+        [
+          "-",
+          "oświadczenia "
+        ],
+        [
+          "=",
+          "oświadczam, że nie byłam(em) karana(y) za umyślne przestępstwo"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          "\n"
+        ],
+        [
+          "=",
+          "lub umyślne"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "przestępstwo skarbowe oraz że nie toczy się przeciwko mnie"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          "\n"
+        ],
+        [
+          "=",
+          "postępowanie karne"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "w sprawie o umyślnie popełnione przestępstwo lub"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          "\n"
+        ],
+        [
+          "=",
+          "przestępstwo skarbowe, oraz że"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "nie zachodzą okoliczności, które zgodnie"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          "\n"
+        ],
+        [
+          "=",
+          "z zasadami etyki zawodowej mogłyby mieć"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "wpływ na wykonywanie zawodu"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          "\n"
+        ],
+        [
+          "=",
+          "położnej na terytorium Rzeczypospolitej Polskiej”. Oświadczenie powinno również zawierać imię i nazwisko położnej, oznaczenie miejsca i datę złożenia oświadczenia oraz podpis położnej."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_33/ust_3",
+      "cytat": "art. 33 ust. 3",
+      "przed": "Za równoważne z dyplomem, świadectwem lub innym dokumentem potwierdzającym posiadanie formalnych kwalifikacji, uprawniającym do wykonywania w Rzeczypospolitej Polskiej zawodu położnej, o których mowa w wykazie określonym na podstawie art. 34 ust. 2, uważa się dokumenty potwierdzające kwalifikacje położnej (asistent medical obstetrică-ginecologi/pielęgniarka w zakresie położnictwa i ginekologii) wydane przed dniem 1 stycznia 2007 r. przez odpowiednie władze w Rumunii, jeżeli do tych dokumentów zostało dołączone zaświadczenie potwierdzające, że osoba posługująca się tymi dokumentami, rzeczywiście i zgodnie z prawem wykonywała zawód położnej przez okres co najmniej 5 kolejnych lat z 7 lat bezpośrednio poprzedzających wydanie zaświadczenia.",
+      "po": "Za równoważne z dyplomem, świadectwem lub innym dokumentem potwierdzającym posiadanie formalnych kwalifikacji, uprawniającym do wykonywania w Rzeczypospolitej Polskiej zawodu położnej, o których mowa w wykazie określonym na podstawie art. 34 ust. 2, uważa się dokumenty potwierdzające kwalifikacje położnej (asistent medical obstetrică-ginecologi/ pielęgniarka w zakresie położnictwa i ginekologii) wydane przed dniem 1 stycznia 2007 r. przez odpowiednie władze w Rumunii, jeżeli do tych dokumentów zostało dołączone zaświadczenie potwierdzające, że osoba posługująca się tymi dokumentami, rzeczywiście i zgodnie z prawem wykonywała zawód położnej przez okres co najmniej 5 kolejnych lat z 7 lat bezpośrednio poprzedzających wydanie zaświadczenia.",
+      "slowa": [
+        [
+          "=",
+          "Za równoważne z dyplomem, świadectwem lub innym dokumentem potwierdzającym posiadanie formalnych kwalifikacji, uprawniającym do wykonywania w Rzeczypospolitej Polskiej zawodu położnej, o których mowa w wykazie określonym na podstawie art. 34 ust. 2, uważa się dokumenty potwierdzające kwalifikacje położnej (asistent medical "
+        ],
+        [
+          "-",
+          "obstetrică-ginecologi/pielęgniarka"
+        ],
+        [
+          "+",
+          "obstetrică-ginecologi/pielęgniarka w"
+        ],
+        [
+          "=",
+          " w zakresie położnictwa i ginekologii) wydane przed dniem 1 stycznia 2007 r. przez odpowiednie władze w Rumunii, jeżeli do tych dokumentów zostało dołączone zaświadczenie potwierdzające, że osoba posługująca się tymi dokumentami, rzeczywiście i zgodnie z prawem wykonywała zawód położnej przez okres co najmniej 5 kolejnych lat z 7 lat bezpośrednio poprzedzających wydanie zaświadczenia."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_35/ust_1/pkt_2",
+      "cytat": "art. 35 ust. 1 pkt 2",
+      "przed": "posiada urzędowe poświadczenie znajomości języka polskiego w mowie i piśmie w zakresie niezbędnym do wykonywania zawodu pielęgniarki lub położnej, wydane na podstawie ustawy z dnia 7 października 1999 r. o języku polskim (Dz. U. z 2024 r. poz. 1556 oraz z 2025 r. poz. 622 i 1564);",
+      "po": "posiada urzędowe poświadczenie znajomości języka polskiego w mowie i piśmie w zakresie niezbędnym do wykonywania zawodu pielęgniarki lub położnej, wydane na podstawie ustawy z dnia 7 października 1999 r. o języku polskim (Dz. U. z 2026 r. poz. 81 i 676);",
+      "slowa": [
+        [
+          "=",
+          "posiada urzędowe poświadczenie znajomości języka polskiego w mowie i piśmie w zakresie niezbędnym do wykonywania zawodu pielęgniarki lub położnej, wydane na podstawie ustawy z dnia 7 października 1999 r. o języku polskim (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "1556 oraz z 2025 r. poz. 622"
+        ],
+        [
+          "+",
+          "1556"
+        ],
+        [
+          "=",
+          " i "
+        ],
+        [
+          "-",
+          "1564);"
+        ],
+        [
+          "+",
+          "z"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_35a/ust_6",
+      "cytat": "art. 35a ust. 6",
+      "przed": "Na podstawie decyzji, o której mowa w ust. 3, okręgowa rada pielęgniarek i położnych przyznaje adresatowi tej decyzji prawo wykonywania zawodu pielęgniarki lub prawo wykonywania zawodu położnej, na określony zakres czynności zawodowych, okres i miejsce jego wykonywania wskazane w decyzji, o której mowa w ust. 3. Okręgowa rada pielęgniarek i położnych przyznaje prawo wykonywania zawodu oraz wydaje dokument „Prawo wykonywania zawodu\npielęgniarki” albo „Prawo wykonywania zawodu położnej”, w terminie 30 dni od dnia otrzymania decyzji, o której mowa w ust. 3, i wpisuje pielęgniarkę albo położną do rejestru, o którym mowa w art. 48 ust. 1. W przypadku odmowy wydania prawa wykonywania zawodu okręgowa rada pielęgniarek i położnych niezwłocznie informuje o tym ministra właściwego do spraw zdrowia, wskazując przyczyny takiego rozstrzygnięcia.",
+      "po": "Na podstawie decyzji, o której mowa w ust. 3, okręgowa rada pielęgniarek i położnych przyznaje adresatowi tej decyzji prawo wykonywania zawodu pielęgniarki lub prawo wykonywania zawodu położnej, na określony zakres czynności zawodowych, okres i miejsce jego wykonywania wskazane w decyzji, o której mowa w ust. 3. Okręgowa rada pielęgniarek i położnych przyznaje prawo wykonywania zawodu oraz wydaje dokument „Prawo wykonywania zawodu pielęgniarki” albo „Prawo wykonywania zawodu położnej”, w terminie 30 dni od dnia otrzymania decyzji, o której mowa w ust. 3, i wpisuje pielęgniarkę albo położną do rejestru, o którym mowa w art. 48 ust. 1. W przypadku odmowy wydania prawa wykonywania zawodu okręgowa rada pielęgniarek i położnych niezwłocznie informuje o tym ministra właściwego do spraw zdrowia, wskazując przyczyny takiego rozstrzygnięcia.",
+      "slowa": [
+        [
+          "=",
+          "Na podstawie decyzji, o której mowa w ust. 3, okręgowa rada pielęgniarek i położnych przyznaje adresatowi tej decyzji prawo wykonywania zawodu pielęgniarki lub prawo wykonywania zawodu położnej, na określony zakres czynności zawodowych, okres i miejsce jego wykonywania wskazane w decyzji, o której mowa w ust. 3. Okręgowa rada pielęgniarek i położnych przyznaje prawo wykonywania zawodu oraz wydaje dokument „Prawo wykonywania zawodu"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          "\n"
+        ],
+        [
+          "=",
+          "pielęgniarki” albo „Prawo wykonywania zawodu położnej”, w terminie 30 dni od dnia otrzymania decyzji, o której mowa w ust. 3, i wpisuje pielęgniarkę albo położną do rejestru, o którym mowa w art. 48 ust. 1. W przypadku odmowy wydania prawa wykonywania zawodu okręgowa rada pielęgniarek i położnych niezwłocznie informuje o tym ministra właściwego do spraw zdrowia, wskazując przyczyny takiego rozstrzygnięcia."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_35a/ust_7",
+      "cytat": "art. 35a ust. 7",
+      "przed": "Podmiot, o którym mowa w ust. 1 pkt 2, zatrudnia pielęgniarkę lub położną na podstawie umowy o pracę na czas określony nie dłuższy niż okres do dnia upływu ważności prawa wykonywania zawodu, o którym mowa w ust. 6. Przepisu art. 25¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661) nie stosuje się.",
+      "po": "Podmiot, o którym mowa w ust. 1 pkt 2, zatrudnia pielęgniarkę lub położną na podstawie umowy o pracę na czas określony niedłuższy niż okres do dnia upływu ważności prawa wykonywania zawodu, o którym mowa w ust. 6. Przepisu art. 25¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245) nie stosuje się.",
+      "slowa": [
+        [
+          "=",
+          "Podmiot, o którym mowa w ust. 1 pkt 2, zatrudnia pielęgniarkę lub położną na podstawie umowy o pracę na czas określony "
+        ],
+        [
+          "-",
+          "nie dłuższy"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż okres do dnia upływu ważności prawa wykonywania zawodu, o którym mowa w ust. 6. Przepisu art. 25¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z "
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "z"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "277, 807, 1423 i 1661)"
+        ],
+        [
+          "+",
+          "poz."
+        ],
+        [
+          "=",
+          " nie stosuje się."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_35a/ust_10/pkt_3",
+      "cytat": "art. 35a ust. 10 pkt 3",
+      "przed": "pielęgniarka albo położna została skierowana do pracy przy zwalczaniu epidemii na podstawie art. 47 ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2025 r. poz. 1675).",
+      "po": "pielęgniarka albo położna została skierowana do pracy przy zwalczaniu epidemii na podstawie art. 47 ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2025 r. poz. 1675 oraz z 2026 r. poz. 26 i 791).",
+      "slowa": [
+        [
+          "=",
+          "pielęgniarka albo położna została skierowana do pracy przy zwalczaniu epidemii na podstawie art. 47 ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2025 r. poz. "
+        ],
+        [
+          "-",
+          "1675)."
+        ],
+        [
+          "+",
+          "1675)."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_35a/ust_12",
+      "cytat": "art. 35a ust. 12",
+      "przed": "Prawo wykonywania zawodu, o którym mowa w ust. 6, jest wydawane na okres nie dłuższy niż 5 lat. Nie można przedłużyć ani wydać nowego prawa wykonywania zawodu na warunkach określonych w ust. 1 po upływie 5 lat od dnia jego wydania.",
+      "po": "Prawo wykonywania zawodu, o którym mowa w ust. 6, jest wydawane na okres niedłuższy niż 5 lat. Nie można przedłużyć ani wydać nowego prawa wykonywania zawodu na warunkach określonych w ust. 1 po upływie 5 lat od dnia jego wydania.",
+      "slowa": [
+        [
+          "=",
+          "Prawo wykonywania zawodu, o którym mowa w ust. 6, jest wydawane na okres "
+        ],
+        [
+          "-",
+          "nie dłuższy"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 5 lat. Nie można przedłużyć ani wydać nowego prawa wykonywania zawodu na warunkach określonych w ust. 1 po upływie 5 lat od dnia jego wydania."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_35a/ust_18",
+      "cytat": "art. 35a ust. 18",
+      "przed": "Na podstawie decyzji, o której mowa w ust. 17, okręgowa rada pielęgniarek i położnych przyznaje adresatowi tej decyzji warunkowe prawo wykonywania zawodu pielęgniarki lub warunkowe prawo wykonywania zawodu położnej. Okręgowa rada pielęgniarek i położnych przyznaje warunkowe prawo wykonywania zawodu oraz wydaje dokument „Prawo wykonywania zawodu\npielęgniarki” albo „Prawo wykonywania zawodu położnej”, w terminie 30 dni od dnia otrzymania decyzji, o której mowa w ust. 17, i wpisuje pielęgniarkę albo położną, której przyznała warunkowe prawo wykonywania zawodu, do rejestru, o którym mowa w art. 48 ust. 1. W dokumencie „Prawo wykonywania zawodu\npielęgniarki” albo „Prawo wykonywania zawodu położnej” zamieszcza się adnotację, że dane prawo wykonywania zawodu jest prawem warunkowym oraz wskazuje się, czy dana pielęgniarka albo położna może wykonywać zawód samodzielnie, czy pod nadzorem innej pielęgniarki albo położnej. W przypadku odmowy przyznania warunkowego prawa wykonywania zawodu okręgowa rada pielęgniarek i położnych niezwłocznie informuje o tym ministra właściwego do spraw zdrowia, wskazując przyczyny takiego rozstrzygnięcia.",
+      "po": "Na podstawie decyzji, o której mowa w ust. 17, okręgowa rada pielęgniarek i położnych przyznaje adresatowi tej decyzji warunkowe prawo wykonywania zawodu pielęgniarki lub warunkowe prawo wykonywania zawodu położnej. Okręgowa rada pielęgniarek i położnych przyznaje warunkowe prawo wykonywania zawodu oraz wydaje dokument „Prawo wykonywania zawodu pielęgniarki” albo „Prawo\nwykonywania zawodu położnej”, w terminie 30 dni od dnia otrzymania decyzji, o której mowa w ust. 17, i wpisuje pielęgniarkę albo położną, której przyznała warunkowe prawo wykonywania zawodu, do rejestru, o którym mowa w art. 48 ust. 1. W dokumencie „Prawo wykonywania zawodu pielęgniarki” albo „Prawo\nwykonywania zawodu położnej” zamieszcza się adnotację, że dane prawo wykonywania zawodu jest prawem warunkowym oraz wskazuje się, czy dana pielęgniarka albo położna może wykonywać zawód samodzielnie, czy pod nadzorem innej pielęgniarki albo położnej. W przypadku odmowy przyznania warunkowego prawa wykonywania zawodu okręgowa rada pielęgniarek i położnych niezwłocznie informuje o tym ministra właściwego do spraw zdrowia, wskazując przyczyny takiego rozstrzygnięcia.",
+      "slowa": [
+        [
+          "=",
+          "Na podstawie decyzji, o której mowa w ust. 17, okręgowa rada pielęgniarek i położnych przyznaje adresatowi tej decyzji warunkowe prawo wykonywania zawodu pielęgniarki lub warunkowe prawo wykonywania zawodu położnej. Okręgowa rada pielęgniarek i położnych przyznaje warunkowe prawo wykonywania zawodu oraz wydaje dokument „Prawo wykonywania zawodu"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          "\n"
+        ],
+        [
+          "=",
+          "pielęgniarki” albo „Prawo"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "wykonywania zawodu położnej”, w terminie 30 dni od dnia otrzymania decyzji, o której mowa w ust. 17, i wpisuje pielęgniarkę albo położną, której przyznała warunkowe prawo wykonywania zawodu, do rejestru, o którym mowa w art. 48 ust. 1. W dokumencie „Prawo wykonywania zawodu"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          "\n"
+        ],
+        [
+          "=",
+          "pielęgniarki” albo „Prawo"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "wykonywania zawodu położnej” zamieszcza się adnotację, że dane prawo wykonywania zawodu jest prawem warunkowym oraz wskazuje się, czy dana pielęgniarka albo położna może wykonywać zawód samodzielnie, czy pod nadzorem innej pielęgniarki albo położnej. W przypadku odmowy przyznania warunkowego prawa wykonywania zawodu okręgowa rada pielęgniarek i położnych niezwłocznie informuje o tym ministra właściwego do spraw zdrowia, wskazując przyczyny takiego rozstrzygnięcia."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_35a/ust_31",
+      "cytat": "art. 35a ust. 31",
+      "przed": "Właściwa okręgowa rada pielęgniarek i położnych na wniosek pielęgniarki lub położnej może przedłużyć prawo wykonywania zawodu, o którym mowa w ust. 6 i 18, na okres kształcenia się w szkole pielęgniarskiej, o której mowa w art. 52 ust. 2 pkt 1, lub szkole położnych, o której mowa w art. 53 ust. 2 pkt 1, jednak na nie dłużej niż 3 lata, po przedłożeniu przez wnioskodawcę zaświadczenia o aktualnym zatrudnieniu w zawodzie pielęgniarki lub położnej na terytorium Rzeczypospolitej Polskiej oraz zaświadczenia o realizacji kształcenia w szkole pielęgniarskiej, o której mowa w art. 52 ust. 2 pkt 1, lub szkole położnych, o której mowa w art. 53 ust. 2 pkt 1.",
+      "po": "Właściwa okręgowa rada pielęgniarek i położnych na wniosek pielęgniarki lub położnej może przedłużyć prawo wykonywania zawodu, o którym mowa w ust. 6 i 18, na okres kształcenia się w szkole pielęgniarskiej, o której mowa w art. 52 ust. 2 pkt 1, lub szkole położnych, o której mowa w art. 53 ust. 2 pkt 1, jednak na niedłużej niż 3 lata, po przedłożeniu przez wnioskodawcę zaświadczenia o aktualnym zatrudnieniu w zawodzie pielęgniarki lub położnej na terytorium Rzeczypospolitej Polskiej oraz zaświadczenia o realizacji kształcenia w szkole pielęgniarskiej, o której mowa w art. 52 ust. 2 pkt 1, lub szkole położnych, o której mowa w art. 53 ust. 2 pkt 1.",
+      "slowa": [
+        [
+          "=",
+          "Właściwa okręgowa rada pielęgniarek i położnych na wniosek pielęgniarki lub położnej może przedłużyć prawo wykonywania zawodu, o którym mowa w ust. 6 i 18, na okres kształcenia się w szkole pielęgniarskiej, o której mowa w art. 52 ust. 2 pkt 1, lub szkole położnych, o której mowa w art. 53 ust. 2 pkt 1, jednak na "
+        ],
+        [
+          "-",
+          "nie dłużej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 3 lata, po przedłożeniu przez wnioskodawcę zaświadczenia o aktualnym zatrudnieniu w zawodzie pielęgniarki lub położnej na terytorium Rzeczypospolitej Polskiej oraz zaświadczenia o realizacji kształcenia w szkole pielęgniarskiej, o której mowa w art. 52 ust. 2 pkt 1, lub szkole położnych, o której mowa w art. 53 ust. 2 pkt 1."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_37/ust_2",
+      "cytat": "art. 37 ust. 2",
+      "przed": "Okręgowa rada pielęgniarek i położnych po przyjęciu wniosku niezwłocznie, jednak nie później niż w terminie 1 miesiąca od dnia jego złożenia, potwierdza otrzymanie wniosku oraz informuje wnioskodawcę o ewentualnych brakach, wzywając go do ich uzupełnienia.",
+      "po": "Okręgowa rada pielęgniarek i położnych po przyjęciu wniosku niezwłocznie, jednak niepóźniej niż w terminie 1 miesiąca od dnia jego złożenia, potwierdza otrzymanie wniosku oraz informuje wnioskodawcę o ewentualnych brakach, wzywając go do ich uzupełnienia.",
+      "slowa": [
+        [
+          "=",
+          "Okręgowa rada pielęgniarek i położnych po przyjęciu wniosku niezwłocznie, jednak "
+        ],
+        [
+          "-",
+          "nie później"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż w terminie 1 miesiąca od dnia jego złożenia, potwierdza otrzymanie wniosku oraz informuje wnioskodawcę o ewentualnych brakach, wzywając go do ich uzupełnienia."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_37/ust_4",
+      "cytat": "art. 37 ust. 4",
+      "przed": "Postępowanie w sprawie stwierdzenia prawa wykonywania zawodu powinno się zakończyć niezwłocznie, jednak nie później niż w terminie 3 miesięcy od dnia złożenia wszystkich wymaganych dokumentów określonych ustawą.",
+      "po": "Postępowanie w sprawie stwierdzenia prawa wykonywania zawodu powinno się zakończyć niezwłocznie, jednak niepóźniej niż w terminie 3 miesięcy od dnia złożenia wszystkich wymaganych dokumentów określonych ustawą.",
+      "slowa": [
+        [
+          "=",
+          "Postępowanie w sprawie stwierdzenia prawa wykonywania zawodu powinno się zakończyć niezwłocznie, jednak "
+        ],
+        [
+          "-",
+          "nie później"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż w terminie 3 miesięcy od dnia złożenia wszystkich wymaganych dokumentów określonych ustawą."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_38/ust_4",
+      "cytat": "art. 38 ust. 4",
+      "przed": "Postępowanie w sprawie stwierdzenia prawa wykonywania zawodu na podstawie ust. 1–3 powinno się zakończyć niezwłocznie, nie później niż w terminie 4 miesięcy od dnia złożenia wszystkich wymaganych dokumentów określonych ustawą.",
+      "po": "Postępowanie w sprawie stwierdzenia prawa wykonywania zawodu na podstawie ust. 1–3 powinno się zakończyć niezwłocznie, niepóźniej niż w terminie 4 miesięcy od dnia złożenia wszystkich wymaganych dokumentów określonych ustawą.",
+      "slowa": [
+        [
+          "=",
+          "Postępowanie w sprawie stwierdzenia prawa wykonywania zawodu na podstawie ust. 1–3 powinno się zakończyć niezwłocznie, "
+        ],
+        [
+          "-",
+          "nie później"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż w terminie 4 miesięcy od dnia złożenia wszystkich wymaganych dokumentów określonych ustawą."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_39/ust_2/pkt_2",
+      "cytat": "art. 39 ust. 2 pkt 2",
+      "przed": "jest obowiązana do weryfikacji, na wniosek odpowiednich władz lub organizacji państwa członkowskiego Unii Europejskiej, informacji, które mogą mieć wpływ na podjęcie lub wykonywanie zawodu pielęgniarki lub położnej na terytorium tego państwa, niezwłocznie, nie później jednak niż w terminie 3 miesięcy od dnia przedstawienia tych informacji oraz poinformowania o wynikach weryfikacji odpowiednich władz lub organizacji tego państwa.",
+      "po": "jest obowiązana do weryfikacji, na wniosek odpowiednich władz lub organizacji państwa członkowskiego Unii Europejskiej, informacji, które mogą mieć wpływ na podjęcie lub wykonywanie zawodu pielęgniarki lub położnej na terytorium tego państwa, niezwłocznie, niepóźniej jednak niż w terminie 3 miesięcy od dnia przedstawienia tych informacji oraz poinformowania o wynikach weryfikacji odpowiednich władz lub organizacji tego państwa.",
+      "slowa": [
+        [
+          "=",
+          "jest obowiązana do weryfikacji, na wniosek odpowiednich władz lub organizacji państwa członkowskiego Unii Europejskiej, informacji, które mogą mieć wpływ na podjęcie lub wykonywanie zawodu pielęgniarki lub położnej na terytorium tego państwa, niezwłocznie, "
+        ],
+        [
+          "-",
+          "nie później"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " jednak niż w terminie 3 miesięcy od dnia przedstawienia tych informacji oraz poinformowania o wynikach weryfikacji odpowiednich władz lub organizacji tego państwa."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_39/ust_6",
+      "cytat": "art. 39 ust. 6",
+      "przed": "Współpraca, o której mowa w ust. 1, odbywa się za pośrednictwem Systemu Wymiany Informacji na Rynku Wewnętrznym IMI, zwanego dalej „systemem IMI”, o którym mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 1024/2012 z dnia 25 października 2012 r. w sprawie współpracy administracyjnej za pośrednictwem systemu wymiany informacji na rynku wewnętrznym i uchylającym decyzję Komisji 2008/49/WE („rozporządzeniu\nw sprawie IMI”) (Dz. Urz. UE L 316 z 14.11.2012, str. 1, z późn. zm.).",
+      "po": "Współpraca, o której mowa w ust. 1, odbywa się za pośrednictwem Systemu Wymiany Informacji na Rynku Wewnętrznym IMI, zwanego dalej „systemem IMI”, o którym mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 1024/2012 z dnia 25 października 2012 r. w sprawie współpracy administracyjnej za pośrednictwem systemu wymiany informacji na rynku wewnętrznym i uchylającym decyzję Komisji 2008/49/WE („rozporządzeniu w sprawie IMI”) (Dz. Urz. UE L 316 z 14.11.2012, str. 1, z późn. zm.).",
+      "slowa": [
+        [
+          "=",
+          "Współpraca, o której mowa w ust. 1, odbywa się za pośrednictwem Systemu Wymiany Informacji na Rynku Wewnętrznym IMI, zwanego dalej „systemem IMI”, o którym mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 1024/2012 z dnia 25 października 2012 r. w sprawie współpracy administracyjnej za pośrednictwem systemu wymiany informacji na rynku wewnętrznym i uchylającym decyzję Komisji 2008/49/WE („rozporządzeniu"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          "\n"
+        ],
+        [
+          "=",
+          "w sprawie IMI”) (Dz. Urz. UE L 316 z 14.11.2012, str. 1, z późn. zm.)."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_40/ust_3",
+      "cytat": "art. 40 ust. 3",
+      "przed": "W sprawach określonych w ust. 1, w których skargę do sądu administracyjnego wniósł inny uprawniony podmiot, minister właściwy do spraw zdrowia może wziąć udział w postępowaniu sądowym na prawach przysługujących prokuratorowi. Przepis art. 8 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2024 r. poz. 935 i 1685 oraz z 2025 r. poz. 769 i 1427) stosuje się odpowiednio.",
+      "po": "W sprawach określonych w ust. 1, w których skargę do sądu administracyjnego wniósł inny uprawniony podmiot, minister właściwy do spraw zdrowia może wziąć udział w postępowaniu sądowym na prawach przysługujących prokuratorowi. Przepis art. 8 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2026 r. poz. 143 i 846) stosuje się odpowiednio.",
+      "slowa": [
+        [
+          "=",
+          "W sprawach określonych w ust. 1, w których skargę do sądu administracyjnego wniósł inny uprawniony podmiot, minister właściwy do spraw zdrowia może wziąć udział w postępowaniu sądowym na prawach przysługujących prokuratorowi. Przepis art. 8 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "935"
+        ],
+        [
+          "+",
+          "935"
+        ],
+        [
+          "=",
+          " i "
+        ],
+        [
+          "-",
+          "1685 oraz z 2025 r. poz. 769 i 1427)"
+        ],
+        [
+          "+",
+          "1685"
+        ],
+        [
+          "=",
+          " stosuje się odpowiednio."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_41/ust_1",
+      "cytat": "art. 41 ust. 1",
+      "przed": "Na podstawie uchwał o stwierdzeniu lub przyznaniu prawa wykonywania zawodu okręgowa rada pielęgniarek i położnych dokonuje wpisu do okręgowego rejestru pielęgniarek i położnych i wydaje dokument „Prawo\nwykonywania zawodu pielęgniarki”, „Prawo wykonywania zawodu położnej”,\n„Ograniczone prawo wykonywania zawodu pielęgniarki” albo „Ograniczone\nprawo wykonywania zawodu położnej”. Dokument jest wydawany w postaci spersonalizowanej dwustronnej karty identyfikacyjnej, a w przypadku osób posiadających obywatelstwo polskie może być udostępniany w postaci dokumentu mobilnego, o którym mowa w art. 2 pkt 7 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717 oraz z 2025 r. poz. 1019).",
+      "po": "Na podstawie uchwał o stwierdzeniu lub przyznaniu prawa wykonywania zawodu okręgowa rada pielęgniarek i położnych dokonuje wpisu do okręgowego rejestru pielęgniarek i położnych i wydaje dokument „Prawo\nwykonywania zawodu pielęgniarki”, „Prawo wykonywania zawodu położnej”,\n„Ograniczone prawo wykonywania zawodu pielęgniarki” albo „Ograniczone prawo\nwykonywania zawodu położnej”. Dokument jest wydawany w postaci spersonalizowanej dwustronnej karty identyfikacyjnej, a w przypadku osób posiadających obywatelstwo polskie może być udostępniany w postaci dokumentu mobilnego, o którym mowa w art. 2 pkt 7 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2026 r. poz. 1232).",
+      "slowa": [
+        [
+          "=",
+          "Na podstawie uchwał o stwierdzeniu lub przyznaniu prawa wykonywania zawodu okręgowa rada pielęgniarek i położnych dokonuje wpisu do okręgowego rejestru pielęgniarek i położnych i wydaje dokument „Prawo\nwykonywania zawodu pielęgniarki”, „Prawo wykonywania zawodu położnej”,\n„Ograniczone prawo wykonywania zawodu pielęgniarki” albo „Ograniczone"
+        ],
+        [
+          "+",
+          "\nprawo"
+        ],
+        [
+          "=",
+          "\n"
+        ],
+        [
+          "-",
+          "prawo "
+        ],
+        [
+          "=",
+          "wykonywania zawodu położnej”. Dokument jest wydawany w postaci spersonalizowanej dwustronnej karty identyfikacyjnej, a w przypadku osób posiadających obywatelstwo polskie może być udostępniany w postaci dokumentu mobilnego, o którym mowa w art. 2 pkt 7 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "1275 i 1717 oraz z 2025 r. poz. 1019)."
+        ],
+        [
+          "+",
+          "1275"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2011/1039#art_41/ust_1b/pkt_1863",
+      "cytat": "art. 41 ust. 1b pkt 1863",
+      "przed": ".",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_41/ust_1b",
+      "cytat": "art. 41 ust. 1b",
+      "przed": "Minister właściwy do spraw zdrowia może upoważnić Naczelną Radę Pielęgniarek i Położnych do wykonania w jego imieniu zadań określonych w art. 14, art. 18, art. 34 ust. 2 i 3, art. 35, art. 36 ust. 1 i art. 37–39 ustawy z dnia 22 listopada 2018 r. o dokumentach publicznych (Dz. U. z 2024 r. poz. 1669 i",
+      "po": "Minister właściwy do spraw zdrowia może upoważnić Naczelną Radę Pielęgniarek i Położnych do wykonania w jego imieniu zadań określonych w art. 14, art. 18, art. 34 ust. 2 i 3, art. 35, art. 36 ust. 1 i art. 37–39 ustawy z dnia 22 listopada 2018 r. o dokumentach publicznych (Dz. U. z 2026 r. poz. 1208).",
+      "slowa": [
+        [
+          "=",
+          "Minister właściwy do spraw zdrowia może upoważnić Naczelną Radę Pielęgniarek i Położnych do wykonania w jego imieniu zadań określonych w art. 14, art. 18, art. 34 ust. 2 i 3, art. 35, art. 36 ust. 1 i art. 37–39 ustawy z dnia 22 listopada 2018 r. o dokumentach publicznych (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "1669 i"
+        ],
+        [
+          "+",
+          "1669"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_41/ust_1c/pkt_4",
+      "cytat": "art. 41 ust. 1c pkt 4",
+      "przed": "wizerunek twarzy pielęgniarki albo położnej, zgodny z zasadami określonymi w ustawie z dnia 6 sierpnia 2010 r. o dowodach osobistych (Dz. U. z 2022 r. poz. 671, z 2023 r. poz. 1234 i 1941 oraz z 2025 r. poz. 1006 i 1077);",
+      "po": "wizerunek twarzy pielęgniarki albo położnej, zgodny z zasadami określonymi w ustawie z dnia 6 sierpnia 2010 r. o dowodach osobistych (Dz. U. z 2025 r. poz. 1753 oraz z 2026 r. poz. 1206);",
+      "slowa": [
+        [
+          "=",
+          "wizerunek twarzy pielęgniarki albo położnej, zgodny z zasadami określonymi w ustawie z dnia 6 sierpnia 2010 r. o dowodach osobistych (Dz. U. z "
+        ],
+        [
+          "-",
+          "2022 r. poz. 671, z 2023 r. poz. 1234 i 1941 oraz z "
+        ],
+        [
+          "=",
+          "2025 r. poz. "
+        ],
+        [
+          "-",
+          "1006"
+        ],
+        [
+          "+",
+          "671,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "i"
+        ],
+        [
+          "+",
+          "z"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "1077);"
+        ],
+        [
+          "+",
+          "2023 r. poz. 1234 i"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_41/ust_1c/pkt_10",
+      "cytat": "art. 41 ust. 1c pkt 10",
+      "przed": "adnotację o treści odpowiednio: „Prawo wykonywania zawodu jest\ndokumentem uprawniającym do wykonywania zawodu pielęgniarki na\nterytorium Rzeczypospolitej Polskiej” albo „Prawo wykonywania zawodu jest\ndokumentem uprawniającym do wykonywania zawodu położnej na\nterytorium Rzeczypospolitej Polskiej”, albo „Ograniczone prawo\nwykonywania zawodu jest dokumentem uprawniającym do wykonywania\nzawodu pielęgniarki na terytorium Rzeczypospolitej Polskiej”, albo\n„Ograniczone prawo wykonywania zawodu jest dokumentem uprawniającym\ndo wykonywania zawodu położnej na terytorium Rzeczypospolitej Polskiej”;",
+      "po": "adnotację o treści odpowiednio: „Prawo wykonywania zawodu jest dokumentem\nuprawniającym do wykonywania zawodu pielęgniarki na terytorium\nRzeczypospolitej Polskiej” albo „Prawo wykonywania zawodu jest dokumentem\nuprawniającym do wykonywania zawodu położnej na terytorium\nRzeczypospolitej Polskiej”, albo „Ograniczone prawo wykonywania zawodu jest\ndokumentem uprawniającym do wykonywania zawodu pielęgniarki na\nterytorium Rzeczypospolitej Polskiej”, albo „Ograniczone prawo wykonywania\nzawodu jest dokumentem uprawniającym do wykonywania zawodu położnej na\nterytorium Rzeczypospolitej Polskiej”;",
+      "slowa": [
+        [
+          "=",
+          "adnotację o treści odpowiednio: „Prawo"
+        ],
+        [
+          "+",
+          " wykonywania zawodu jest\ndokumentem uprawniającym do wykonywania zawodu pielęgniarki na\nterytorium Rzeczypospolitej Polskiej” albo „Prawo wykonywania zawodu jest\ndokumentem uprawniającym do wykonywania zawodu położnej na\nterytorium Rzeczypospolitej Polskiej”, albo „Ograniczone prawo"
+        ],
+        [
+          "=",
+          " wykonywania zawodu jest\ndokumentem uprawniającym do wykonywania zawodu pielęgniarki na\nterytorium Rzeczypospolitej "
+        ],
+        [
+          "-",
+          "Polskiej”"
+        ],
+        [
+          "+",
+          "Polskiej”,"
+        ],
+        [
+          "=",
+          " albo "
+        ],
+        [
+          "-",
+          "„Prawo"
+        ],
+        [
+          "+",
+          "„Ograniczone prawo"
+        ],
+        [
+          "=",
+          " wykonywania"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "zawodu jest"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "dokumentem uprawniającym do wykonywania zawodu położnej na\nterytorium Rzeczypospolitej "
+        ],
+        [
+          "-",
+          "Polskiej”, albo „Ograniczone prawo\nwykonywania zawodu jest dokumentem uprawniającym do wykonywania\nzawodu pielęgniarki na terytorium Rzeczypospolitej Polskiej”, albo\n„Ograniczone prawo wykonywania zawodu jest dokumentem uprawniającym\ndo wykonywania zawodu położnej na terytorium Rzeczypospolitej "
+        ],
+        [
+          "=",
+          "Polskiej”;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_44/ust_2",
+      "cytat": "art. 44 ust. 2",
+      "przed": "Naczelna Rada Pielęgniarek i Położnych udostępnia informacje, o których mowa w ust. 1 pkt 1, 10–13, 18 i 19, 21–24 i 26, w ramach informacji publicznej, w rozumieniu ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902).",
+      "po": "Naczelna Rada Pielęgniarek i Położnych udostępnia informacje, o których mowa w ust. 1 pkt 1, 10–13, 18 i 19, 21–24 i 26, w ramach informacji publicznej, w rozumieniu ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902 oraz z 2025 r. poz. 1844).",
+      "slowa": [
+        [
+          "=",
+          "Naczelna Rada Pielęgniarek i Położnych udostępnia informacje, o których mowa w ust. 1 pkt 1, 10–13, 18 i 19, 21–24 i 26, w ramach informacji publicznej, w rozumieniu ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. "
+        ],
+        [
+          "-",
+          "902)."
+        ],
+        [
+          "+",
+          "902)."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_45a",
+      "cytat": "art. 45a",
+      "przed": "Naczelna Rada Pielęgniarek i Położnych udziela organowi innego niż Rzeczpospolita Polska państwa członkowskiego Unii Europejskiej, na jego wniosek, informacji na temat prawa wykonywania zawodu pielęgniarki lub położnej osoby wskazanej we wniosku, do celów świadczenia transgranicznej opieki zdrowotnej. Informacji udziela się za pośrednictwem Systemu Wymiany Informacji na Rynku Wewnętrznym IMI, o którym mowa w przepisach wydanych na podstawie art. 41 ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 89, 619 i 621).",
+      "po": "Naczelna Rada Pielęgniarek i Położnych udziela organowi innego niż Rzeczpospolita Polska państwa członkowskiego Unii Europejskiej, na jego wniosek, informacji na temat prawa wykonywania zawodu pielęgniarki lub położnej osoby wskazanej we wniosku, do celów świadczenia transgranicznej opieki zdrowotnej. Informacji udziela się za pośrednictwem Systemu Wymiany Informacji na Rynku Wewnętrznym IMI, o którym mowa w przepisach wydanych na podstawie art. 41 ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2026 r. poz. 1313).",
+      "slowa": [
+        [
+          "=",
+          "Naczelna Rada Pielęgniarek i Położnych udziela organowi innego niż Rzeczpospolita Polska państwa członkowskiego Unii Europejskiej, na jego wniosek, informacji na temat prawa wykonywania zawodu pielęgniarki lub położnej osoby wskazanej we wniosku, do celów świadczenia transgranicznej opieki zdrowotnej. Informacji udziela się za pośrednictwem Systemu Wymiany Informacji na Rynku Wewnętrznym IMI, o którym mowa w przepisach wydanych na podstawie art. 41 ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z "
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "89, 619 i 621)."
+        ],
+        [
+          "+",
+          "89,"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_46",
+      "cytat": "art. 46",
+      "przed": "Pielęgniarka i położna wpisane do rejestru, o którym mowa w art. 43 ust. 1, są obowiązane do niezwłocznego zawiadomienia właściwej okręgowej rady pielęgniarek i położnych o wszelkich zmianach danych, o których mowa w art. 44 ust. 1, jednak nie później niż w terminie 14 dni od dnia ich powstania.",
+      "po": "Pielęgniarka i położna wpisane do rejestru, o którym mowa w art. 43 ust. 1, są obowiązane do niezwłocznego zawiadomienia właściwej okręgowej rady pielęgniarek i położnych o wszelkich zmianach danych, o których mowa w art. 44 ust. 1, jednak niepóźniej niż w terminie 14 dni od dnia ich powstania.",
+      "slowa": [
+        [
+          "=",
+          "Pielęgniarka i położna wpisane do rejestru, o którym mowa w art. 43 ust. 1, są obowiązane do niezwłocznego zawiadomienia właściwej okręgowej rady pielęgniarek i położnych o wszelkich zmianach danych, o których mowa w art. 44 ust. 1, jednak "
+        ],
+        [
+          "-",
+          "nie później"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż w terminie 14 dni od dnia ich powstania."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_48/ust_7",
+      "cytat": "art. 48 ust. 7",
+      "przed": "Okręgowa rada pielęgniarek i położnych jest obowiązana do przekazywania Naczelnej Radzie Pielęgniarek i Położnych danych, w formie elektronicznej, z prowadzonego przez siebie rejestru pielęgniarek i rejestru położnych, nie później niż w terminie 7 dni od daty dokonania wpisu do odpowiedniego rejestru.",
+      "po": "Okręgowa rada pielęgniarek i położnych jest obowiązana do przekazywania Naczelnej Radzie Pielęgniarek i Położnych danych, w formie elektronicznej, z prowadzonego przez siebie rejestru pielęgniarek i rejestru położnych, niepóźniej niż w terminie 7 dni od daty dokonania wpisu do odpowiedniego rejestru.",
+      "slowa": [
+        [
+          "=",
+          "Okręgowa rada pielęgniarek i położnych jest obowiązana do przekazywania Naczelnej Radzie Pielęgniarek i Położnych danych, w formie elektronicznej, z prowadzonego przez siebie rejestru pielęgniarek i rejestru położnych, "
+        ],
+        [
+          "-",
+          "nie później"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż w terminie 7 dni od daty dokonania wpisu do odpowiedniego rejestru."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_51/ust_1/pkt_4",
+      "cytat": "art. 51 ust. 1 pkt 4",
+      "przed": "europejską legitymację zawodową na zasadach określonych w przepisach ustawy z dnia 22 grudnia 2015 r. o zasadach uznawania kwalifikacji zawodowych nabytych w państwach członkowskich Unii Europejskiej (Dz. U. z 2023 r. poz. 334 oraz z 2025 r. poz. 619).",
+      "po": "europejską legitymację zawodową na zasadach określonych w przepisach ustawy z dnia 22 grudnia 2015 r. o zasadach uznawania kwalifikacji zawodowych nabytych w państwach członkowskich Unii Europejskiej (Dz. U. z 2026 r. poz. 166).",
+      "slowa": [
+        [
+          "=",
+          "europejską legitymację zawodową na zasadach określonych w przepisach ustawy z dnia 22 grudnia 2015 r. o zasadach uznawania kwalifikacji zawodowych nabytych w państwach członkowskich Unii Europejskiej (Dz. U. z "
+        ],
+        [
+          "-",
+          "2023"
+        ],
+        [
+          "+",
+          "2023"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "334 oraz z 2025 r. poz. 619)."
+        ],
+        [
+          "+",
+          "334"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_54/ust_3",
+      "cytat": "art. 54 ust. 3",
+      "przed": "Kształcenie kliniczne odbywa się w podmiotach leczniczych, pod kierunkiem wykładowców pielęgniarstwa lub położnictwa oraz przy pomocy innych specjalistów, w szczególności pielęgniarek i położnych. Kształcenie kliniczne jest praktyką zawodową w rozumieniu przepisów ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm.).",
+      "po": "Kształcenie kliniczne odbywa się w podmiotach leczniczych, pod kierunkiem wykładowców pielęgniarstwa lub położnictwa oraz przy pomocy innych specjalistów, w szczególności pielęgniarek i położnych. Kształcenie kliniczne jest praktyką zawodową w rozumieniu przepisów ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2026 r. poz. 1362).",
+      "slowa": [
+        [
+          "=",
+          "Kształcenie kliniczne odbywa się w podmiotach leczniczych, pod kierunkiem wykładowców pielęgniarstwa lub położnictwa oraz przy pomocy innych specjalistów, w szczególności pielęgniarek i położnych. Kształcenie kliniczne jest praktyką zawodową w rozumieniu przepisów ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "1571, z późn. zm.)."
+        ],
+        [
+          "+",
+          "1571,"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_57/ust_3a",
+      "cytat": "art. 57 ust. 3a",
+      "przed": "Członek Krajowej Rady może pełnić tę funkcję nie dłużej niż przez dwie następujące po sobie kadencje.",
+      "po": "Członek Krajowej Rady może pełnić tę funkcję niedłużej niż przez dwie następujące po sobie kadencje.",
+      "slowa": [
+        [
+          "=",
+          "Członek Krajowej Rady może pełnić tę funkcję "
+        ],
+        [
+          "-",
+          "nie dłużej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż przez dwie następujące po sobie kadencje."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_64/ust_2",
+      "cytat": "art. 64 ust. 2",
+      "przed": "Pielęgniarka lub położna, które otrzymały od pracodawcy świadczenia, o których mowa w art. 62 ust. 2, i w trakcie kształcenia podyplomowego lub po jego ukończeniu w terminie określonym w umowie, nie dłuższym niż 3 lata: – są obowiązane do zwrotu kosztów poniesionych przez pracodawcę na kształcenie podyplomowe w wysokości proporcjonalnej do czasu pracy po ukończeniu nauki lub czasu pracy w czasie nauki, chyba że pracodawca odstąpi od żądania zwrotu kosztów w części lub w całości.",
+      "po": "Pielęgniarka lub położna, które otrzymały od pracodawcy świadczenia, o których mowa w art. 62 ust. 2, i w trakcie kształcenia podyplomowego lub po jego ukończeniu w terminie określonym w umowie, niedłuższym niż 3 lata: – są obowiązane do zwrotu kosztów poniesionych przez pracodawcę na kształcenie podyplomowe w wysokości proporcjonalnej do czasu pracy po ukończeniu nauki lub czasu pracy w czasie nauki, chyba że pracodawca odstąpi od żądania zwrotu kosztów w części lub w całości.",
+      "slowa": [
+        [
+          "=",
+          "Pielęgniarka lub położna, które otrzymały od pracodawcy świadczenia, o których mowa w art. 62 ust. 2, i w trakcie kształcenia podyplomowego lub po jego ukończeniu w terminie określonym w umowie, "
+        ],
+        [
+          "-",
+          "nie dłuższym"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż 3 lata: – są obowiązane do zwrotu kosztów poniesionych przez pracodawcę na kształcenie podyplomowe w wysokości proporcjonalnej do czasu pracy po ukończeniu nauki lub czasu pracy w czasie nauki, chyba że pracodawca odstąpi od żądania zwrotu kosztów w części lub w całości."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_67/ust_8@traci_moc",
+      "cytat": "art. 67 ust. 8",
+      "przed": "[Opłata, o której mowa w ust. 7, jest wnoszona na rachunek bankowy wskazany przez Centrum podany za pomocą SMK w trakcie składania wniosku, o którym mowa w ust. 11. Opłata powinna być uiszczona niezwłocznie po złożeniu wniosku, nie później niż w terminie 5 dni od upływu terminu składania wniosków wskazanego przez Centrum.]",
+      "po": "[Opłata, o której mowa w ust. 7, jest wnoszona na rachunek bankowy wskazany przez Centrum podany za pomocą SMK w trakcie składania wniosku, o którym mowa w ust. 11. Opłata powinna być uiszczona niezwłocznie po złożeniu wniosku, niepóźniej niż w terminie 5 dni od upływu terminu składania wniosków wskazanego przez Centrum.]",
+      "slowa": [
+        [
+          "=",
+          "[Opłata, o której mowa w ust. 7, jest wnoszona na rachunek bankowy wskazany przez Centrum podany za pomocą SMK w trakcie składania wniosku, o którym mowa w ust. 11. Opłata powinna być uiszczona niezwłocznie po złożeniu wniosku, "
+        ],
+        [
+          "-",
+          "nie później"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż w terminie 5 dni od upływu terminu składania wniosków wskazanego przez Centrum.]"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_67/ust_8~nowe@wejdzie_w_zycie",
+      "cytat": "art. 67 ust. 8",
+      "przed": "<Opłata, o której mowa w ust. 7, jest wnoszona na rachunek bankowy wskazany w SMK w trakcie składania wniosku, o którym mowa w ust. 11. Opłatę uiszcza się niezwłocznie po złożeniu wniosku, nie później niż w terminie 5 dni od upływu terminu składania wniosków wskazanego przez CEM.>",
+      "po": "<Opłata, o której mowa w ust. 7, jest wnoszona na rachunek bankowy wskazany w SMK w trakcie składania wniosku, o którym mowa w ust. 11. Opłatę uiszcza się niezwłocznie po złożeniu wniosku, niepóźniej niż w terminie 5 dni od upływu terminu składania wniosków wskazanego przez CEM.>",
+      "slowa": [
+        [
+          "=",
+          "<Opłata, o której mowa w ust. 7, jest wnoszona na rachunek bankowy wskazany w SMK w trakcie składania wniosku, o którym mowa w ust. 11. Opłatę uiszcza się niezwłocznie po złożeniu wniosku, "
+        ],
+        [
+          "-",
+          "nie później"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż w terminie 5 dni od upływu terminu składania wniosków wskazanego przez CEM.>"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_75/ust_2",
+      "cytat": "art. 75 ust. 2",
+      "przed": "Kształcenie podyplomowe prowadzone przez przedsiębiorcę jest działalnością regulowaną w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480).",
+      "po": "Kształcenie podyplomowe prowadzone przez przedsiębiorcę jest działalnością regulowaną w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2026 r. poz. 1484).",
+      "slowa": [
+        [
+          "=",
+          "Kształcenie podyplomowe prowadzone przez przedsiębiorcę jest działalnością regulowaną w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z "
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "1480)."
+        ],
+        [
+          "+",
+          "1480)."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_75/ust_3/pkt_5",
+      "cytat": "art. 75 ust. 3 pkt 5",
+      "przed": "w przypadku prowadzenia kształcenia, o którym mowa w art. 66 ust. 1 pkt 2– 4 – uzyskanie wpisu do właściwego rejestru podmiotów prowadzących kształcenie podyplomowe, zwanego dalej „rejestrem”, będącego rejestrem działalności regulowanej;",
+      "po": "w przypadku prowadzenia kształcenia, o którym mowa w art. 66 ust. 1 pkt 2–4 – uzyskanie wpisu do właściwego rejestru podmiotów prowadzących kształcenie podyplomowe, zwanego dalej „rejestrem”, będącego rejestrem działalności regulowanej;",
+      "slowa": [
+        [
+          "=",
+          "w przypadku prowadzenia kształcenia, o którym mowa w art. 66 ust. 1 pkt "
+        ],
+        [
+          "-",
+          "2– 4"
+        ],
+        [
+          "+",
+          "2–"
+        ],
+        [
+          "=",
+          " – uzyskanie wpisu do właściwego rejestru podmiotów prowadzących kształcenie podyplomowe, zwanego dalej „rejestrem”, będącego rejestrem działalności regulowanej;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_75b/ust_1/pkt_1",
+      "cytat": "art. 75b ust. 1 pkt 1",
+      "przed": "dokonuje wpisu organizatora kształcenia, o którym mowa w art. 75 ust. 1 pkt 1–5, na prowadzoną przez siebie listę jednostek szkolących na okres 5 lat, w przypadku gdy opinia zespołu ekspertów jest pozytywna, ze wskazaniem maksymalnej liczby miejsc szkoleniowych, albo",
+      "po": "dokonuje wpisu organizatora kształcenia, o którym mowa w art. 75 ust. 1 pkt 1– 5, na prowadzoną przez siebie listę jednostek szkolących na okres 5 lat, w przypadku gdy opinia zespołu ekspertów jest pozytywna, ze wskazaniem maksymalnej liczby miejsc szkoleniowych, albo",
+      "slowa": [
+        [
+          "=",
+          "dokonuje wpisu organizatora kształcenia, o którym mowa w art. 75 ust. 1 pkt "
+        ],
+        [
+          "-",
+          "1–5,"
+        ],
+        [
+          "+",
+          "1–5, na"
+        ],
+        [
+          "=",
+          " na prowadzoną przez siebie listę jednostek szkolących na okres 5 lat, w przypadku gdy opinia zespołu ekspertów jest pozytywna, ze wskazaniem maksymalnej liczby miejsc szkoleniowych, albo"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_76/ust_2/pkt_2",
+      "cytat": "art. 76 ust. 2 pkt 2",
+      "przed": "znane mi są i spełniam warunki wykonywania działalności w zakresie\nkształcenia podyplomowego, określone w ustawie z dnia 15 lipca\n2011 r. o zawodach pielęgniarki i położnej (Dz. U. z 2026 r. poz. 15).”.",
+      "po": "znane mi są i spełniam warunki wykonywania działalności w zakresie\nkształcenia podyplomowego, określone w ustawie z dnia 15 lipca 2011 r.\no zawodach pielęgniarki i położnej (Dz. U. z 2026 r. poz. 1628).”.",
+      "slowa": [
+        [
+          "=",
+          "znane mi są i spełniam warunki wykonywania działalności w zakresie\nkształcenia podyplomowego, określone w ustawie z dnia 15 lipca"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          "\n"
+        ],
+        [
+          "=",
+          "2011 r."
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "o zawodach pielęgniarki i położnej (Dz. U. z 2026 r. poz. "
+        ],
+        [
+          "-",
+          "15).”."
+        ],
+        [
+          "+",
+          "15).”."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_76/ust_5",
+      "cytat": "art. 76 ust. 5",
+      "przed": "Wysokość opłaty, o której mowa w ust. 4, wynosi 6 % przeciętnego miesięcznego wynagrodzenia w sektorze przedsiębiorstw bez wypłaty nagród z zysku za ubiegły rok, ogłaszanego, w drodze obwieszczenia, przez Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, obowiązującego w dniu złożenia wniosku o wpis, zaokrąglonego w górę do pełnego złotego.",
+      "po": "Wysokość opłaty, o której mowa w ust. 4, wynosi 6 % przeciętnego miesięcznego wynagrodzenia w sektorze przedsiębiorstw bez wypłaty nagród z zysku za ubiegły rok, ogłaszanego, w drodze obwieszczenia, przez Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor\nPolski”, obowiązującego w dniu złożenia wniosku o wpis, zaokrąglonego w górę do pełnego złotego.",
+      "slowa": [
+        [
+          "=",
+          "Wysokość opłaty, o której mowa w ust. 4, wynosi 6 % przeciętnego miesięcznego wynagrodzenia w sektorze przedsiębiorstw bez wypłaty nagród z zysku za ubiegły rok, ogłaszanego, w drodze obwieszczenia, przez Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Polski”, obowiązującego w dniu złożenia wniosku o wpis, zaokrąglonego w górę do pełnego złotego."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_76/ust_7/pkt_3",
+      "cytat": "art. 76 ust. 7 pkt 3",
+      "przed": "wnioskodawca nie spełnia warunków, o których mowa w art. 75 ust. 1 i 3 pkt 1–4.",
+      "po": "wnioskodawca nie spełnia warunków, o których mowa w art. 75 ust. 1 i 3 pkt 1– 4.",
+      "slowa": [
+        [
+          "=",
+          "wnioskodawca nie spełnia warunków, o których mowa w art. 75 ust. 1 i 3 pkt "
+        ],
+        [
+          "-",
+          "1–4."
+        ],
+        [
+          "+",
+          "1–4."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_76/ust_10",
+      "cytat": "art. 76 ust. 10",
+      "przed": "Organizator kształcenia, o którym mowa w art. 75 ust. 1 pkt 1–5, którego wykreślono z rejestru na podstawie ust. 8 pkt 1, 4 lub 5, może uzyskać ponowny wpis do tego rejestru nie wcześniej niż po upływie 3 lat od dnia podjęcia uchwały o wykreśleniu.",
+      "po": "Organizator kształcenia, o którym mowa w art. 75 ust. 1 pkt 1–5, którego wykreślono z rejestru na podstawie ust. 8 pkt 1, 4 lub 5, może uzyskać ponowny wpis do tego rejestru niewcześniej niż po upływie 3 lat od dnia podjęcia uchwały o wykreśleniu.",
+      "slowa": [
+        [
+          "=",
+          "Organizator kształcenia, o którym mowa w art. 75 ust. 1 pkt 1–5, którego wykreślono z rejestru na podstawie ust. 8 pkt 1, 4 lub 5, może uzyskać ponowny wpis do tego rejestru "
+        ],
+        [
+          "-",
+          "nie wcześniej"
+        ],
+        [
+          "+",
+          "nie"
+        ],
+        [
+          "=",
+          " niż po upływie 3 lat od dnia podjęcia uchwały o wykreśleniu."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_76/ust_13/pkt_1",
+      "cytat": "art. 76 ust. 13 pkt 1",
+      "przed": "dane zawarte we wniosku w sprawie zmiany danych wpisanych do rejestru\npodmiotów prowadzących kształcenie podyplomowe są kompletne i zgodne\nz prawdą;",
+      "po": "dane zawarte we wniosku w sprawie zmiany danych wpisanych do rejestru\npodmiotów prowadzących kształcenie podyplomowe są kompletne\ni zgodne z prawdą;",
+      "slowa": [
+        [
+          "=",
+          "dane zawarte we wniosku w sprawie zmiany danych wpisanych do rejestru\npodmiotów prowadzących kształcenie podyplomowe są kompletne"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "i zgodne"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          "\n"
+        ],
+        [
+          "=",
+          "z prawdą;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_76/ust_13/pkt_2",
+      "cytat": "art. 76 ust. 13 pkt 2",
+      "przed": "znane mi są i spełniam warunki wykonywania działalności w zakresie\nkształcenia podyplomowego, określone w ustawie z dnia 15 lipca 2011 r.\no zawodach pielęgniarki i położnej (Dz. U. z 2026 r. poz. 15).”.",
+      "po": "znane mi są i spełniam warunki wykonywania działalności w zakresie\nkształcenia podyplomowego, określone w ustawie z dnia 15 lipca 2011 r.\no zawodach pielęgniarki i położnej (Dz. U. z 2026 r. poz. 1628).”.",
+      "slowa": [
+        [
+          "=",
+          "znane mi są i spełniam warunki wykonywania działalności w zakresie\nkształcenia podyplomowego, określone w ustawie z dnia 15 lipca 2011 r.\no zawodach pielęgniarki i położnej (Dz. U. z 2026 r. poz. "
+        ],
+        [
+          "-",
+          "15).”."
+        ],
+        [
+          "+",
+          "15).”."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_76/ust_15",
+      "cytat": "art. 76 ust. 15",
+      "przed": "Do wniosku o wykreślenie wpisu z rejestru podmiot, o którym mowa w art. 75 ust. 1 pkt 1–5, dołącza oświadczenie następującej treści: „Oświadczam, że dane zawarte we wniosku o wykreślenie wpisu z rejestru\npodmiotów prowadzących kształcenie podyplomowe są kompletne i zgodne\nz prawdą.”.",
+      "po": "Do wniosku o wykreślenie wpisu z rejestru podmiot, o którym mowa w art. 75 ust. 1 pkt 1–5, dołącza oświadczenie następującej treści: „Oświadczam, że dane zawarte we wniosku o wykreślenie wpisu z rejestru\npodmiotów prowadzących kształcenie podyplomowe są kompletne\ni zgodne z prawdą.”.",
+      "slowa": [
+        [
+          "=",
+          "Do wniosku o wykreślenie wpisu z rejestru podmiot, o którym mowa w art. 75 ust. 1 pkt 1–5, dołącza oświadczenie następującej treści: „Oświadczam, że dane zawarte we wniosku o wykreślenie wpisu z rejestru\npodmiotów prowadzących kształcenie podyplomowe są kompletne"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "i zgodne"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          "\n"
+        ],
+        [
+          "=",
+          "z prawdą.”."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_84",
+      "cytat": "art. 84",
+      "przed": "Kto bez wymaganego prawa wykonywania zawodu udziela świadczeń zdrowotnych określonych w art. 4 ust. 1 pkt 1–6 lub art. 5 ust. 1 pkt 1– 9, 11 i 12, podlega karze grzywny.",
+      "po": "Kto bez wymaganego prawa wykonywania zawodu udziela świadczeń zdrowotnych określonych w art. 4 ust. 1 pkt 1–6 lub art. 5 ust. 1 pkt 1–9, 11 i 12, podlega karze grzywny.",
+      "slowa": [
+        [
+          "=",
+          "Kto bez wymaganego prawa wykonywania zawodu udziela świadczeń zdrowotnych określonych w art. 4 ust. 1 pkt 1–6 lub art. 5 ust. 1 pkt "
+        ],
+        [
+          "-",
+          "1– 9,"
+        ],
+        [
+          "+",
+          "1–"
+        ],
+        [
+          "=",
+          " 11 i 12, podlega karze grzywny."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#art_87",
+      "cytat": "art. 87",
+      "przed": "Postępowanie w sprawach o czyn określony w art. 84 toczy się według przepisów ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2025 r. poz. 860, 1178 i 1661).",
+      "po": "Postępowanie w sprawach o czyn określony w art. 84 toczy się według przepisów ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2026 r. poz. 1336).",
+      "slowa": [
+        [
+          "=",
+          "Postępowanie w sprawach o czyn określony w art. 84 toczy się według przepisów ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z "
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          " r. poz. "
+        ],
+        [
+          "-",
+          "860, 1178 i 1661)."
+        ],
+        [
+          "+",
+          "860,"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#zal_1",
+      "cytat": "zał. 1",
+      "przed": "WYKAZ TYTUŁÓW PIELĘGNIAREK\n1) „Gesundheits- und Krankenpflegerin /Gesundheits- und Krankenpfleger” w Republice Federalnej Niemiec;\t\t\t\n2) „Hospitalier(ère)/Verpleegassistent(e)” hospitalier(ère)/Ziekenhuisverpleger (verpleegster)” w Królestwie Belgii; 3) „Mедицинска сестра” w Republice Bułgarii; 4) „Sygeplejerske” w Królestwie Danii; 5) „Infirmier(ère)” w Republice Francuskiej; 6) „Registered General Nurse” w Republice Irlandii; 7) „Infermiere professionale” w Republice Włoskiej; 8) „Infirmier” w Wielkim Księstwie Luksemburga; 9) „Verpleegkundige” w Królestwie Niderlandów; 10) „State Registered Nurse” lub „Registered General Nurse” w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej;\t\tlub\t„Infirmier(ère)\n11) „Διπλωµατούχος w Republice Greckiej; 12) „Enfermero/a diplomado/a” w Królestwie Hiszpanii; 13) „Enfermeiro” w Republice Portugalii;\tή πτυχιούχος\tνοσοκόµος, νοσηλευτής ή\tνοσηλεύτρια”\n14) „Diplomierte Gesundheits- und Krankenpfleger” w Republice Austrii; 15) „Sairaanhoitaja/Sjukskötare” w Republice Finlandii; 16) „Sjuksköterska” w Królestwie Szwecji; 17) „Všeobecná sestra/Všeobecný ošetřovatel” w Republice Czeskiej; 18) „Õde” w Republice Estońskiej; 19) „Εγγεγραµµένος Νοσηλευτής” w Republice Cypryjskiej; 20) „Māsa” w Republice Łotewskiej; 21) „Bendrosios praktikos slaugytojas” w Republice Litewskiej; 22) „Ápoló” w Republice Węgierskiej; 23) „Infermier Registrat tal–Ewwel Livell” w Republice Malty; 24) „Asistent medical generalist” w Rumunii; 25) „Diplomirana medicinska sestra / Diplomirani zdravstvenik” w Republice Słowenii; 26) „Sestra” w Republice Słowackiej;\tGesundheits-\tund Krankenschwester –\tDiplomierter\n26a) „Medicinska sestra\topće njege/medicinski\ttehničar opće\tnjege” lub\n„Prvostupnik sestrinstva” w Republice Chorwacji; 27) „Hjúkrunarfræðingur” w Republice Islandii; 28) „Krankenschwester Krankenpfleger” w Księstwie Liechtensteinu; 29) „Sykepleier” w Królestwie Norwegii;\t(baccalaureus)\tsestrinstva/prvostupnica\t(baccalaurea)\n30) „Infirmiere”,\t„Infirmier”,\t„Krankenschwester”, „Krankenpfleger”,\t\n„Infermiera” lub „Infermiere” w Konfederacji Szwajcarskiej.",
+      "po": "WYKAZ TYTUŁÓW PIELĘGNIAREK\n1) „Gesundheits- w Republice Federalnej Niemiec;\tund Krankenpflegerin /Gesundheits- und\tKrankenpfleger”\t\n2) „Hospitalier(ère)/Verpleegassistent(e)” hospitalier(ère)/Ziekenhuisverpleger (verpleegster)” w Królestwie Belgii; 3) „Mедицинска сестра” w Republice Bułgarii; 4) „Sygeplejerske” w Królestwie Danii; 5) „Infirmier(ère)” w Republice Francuskiej; 6) „Registered General Nurse” w Republice Irlandii; 7) „Infermiere professionale” w Republice Włoskiej; 8) „Infirmier” w Wielkim Księstwie Luksemburga; 9) „Verpleegkundige” w Królestwie Niderlandów; 10) „State Registered Nurse” lub „Registered General Nurse” w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej;\tlub\t\t„Infirmier(ère)\n11) „Διπλωµατούχος w Republice Greckiej; 12) „Enfermero/a diplomado/a” w Królestwie Hiszpanii; 13) „Enfermeiro” w Republice Portugalii;\tή πτυχιούχος νοσοκόµος, νοσηλευτής\tή\tνοσηλεύτρια”\n14) „Diplomierte Gesundheits- und Krankenpfleger” w Republice Austrii; 15) „Sairaanhoitaja/Sjukskötare” w Republice Finlandii; 16) „Sjuksköterska” w Królestwie Szwecji; 17) „Všeobecná sestra/Všeobecný ošetřovatel” w Republice Czeskiej; 18) „Õde” w Republice Estońskiej; 19) „Εγγεγραµµένος Νοσηλευτής” w Republice Cypryjskiej; 20) „Māsa” w Republice Łotewskiej; 21) „Bendrosios praktikos slaugytojas” w Republice Litewskiej; 22) „Ápoló” w Republice Węgierskiej; 23) „Infermier Registrat tal–Ewwel Livell” w Republice Malty; 24) „Asistent medical generalist” w Rumunii;\tGesundheits- und Krankenschwester\t–\tDiplomierter\n25) „Diplomirana Słowenii; 26) „Sestra” w Republice Słowackiej; 26a) „Medicinskasestraopće njege/medicinski tehničaropćenjege”lub „Prvostupnik (baccalaureus) sestrinstva/prvostupnica (baccalaurea) sestrinstva” w Republice Chorwacji; 27) „Hjúkrunarfræðingur” w Republice Islandii; 28) „Krankenschwester Krankenpfleger” w Księstwie Liechtensteinu; 29) „Sykepleier” w Królestwie Norwegii; 30) „Infirmiere”, „Infirmier”, „Krankenschwester”, „Krankenpfleger”, „Infermiera”\tmedicinska sestra / Diplomirani zdravstvenik”\t\tw Republice\nlub „Infermiere” w Konfederacji Szwajcarskiej.",
+      "slowa": [
+        [
+          "=",
+          "WYKAZ TYTUŁÓW PIELĘGNIAREK\n1) „Gesundheits- "
+        ],
+        [
+          "+",
+          "und Krankenpflegerin /Gesundheits- und "
+        ],
+        [
+          "=",
+          "und Krankenpflegerin /Gesundheits- und"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Krankenpfleger”"
+        ],
+        [
+          "-",
+          " w Republice Federalnej Niemiec;\t\t\t\n"
+        ],
+        [
+          "+",
+          "\t\t\t\n"
+        ],
+        [
+          "=",
+          "2) „Hospitalier(ère)/Verpleegassistent(e)” hospitalier(ère)/Ziekenhuisverpleger (verpleegster)” w Królestwie Belgii; 3) „Mедицинска сестра” w Republice Bułgarii; 4) „Sygeplejerske” w Królestwie Danii; 5) „Infirmier(ère)” w Republice Francuskiej; 6) „Registered General Nurse” w Republice Irlandii; 7) „Infermiere professionale” w Republice Włoskiej; 8) „Infirmier” w Wielkim Księstwie Luksemburga; 9) „Verpleegkundige” w Królestwie Niderlandów; 10) „State Registered Nurse” lub „Registered General Nurse” w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej;"
+        ],
+        [
+          "+",
+          "\t\tlub"
+        ],
+        [
+          "=",
+          "\t\t"
+        ],
+        [
+          "-",
+          "lub\t"
+        ],
+        [
+          "=",
+          "„Infirmier(ère)\n11) „Διπλωµατούχος w Republice Greckiej; 12) „Enfermero/a diplomado/a” w Królestwie Hiszpanii; 13) „Enfermeiro” w Republice Portugalii;\tή πτυχιούχος"
+        ],
+        [
+          "-",
+          "\t"
+        ],
+        [
+          "+",
+          "\t"
+        ],
+        [
+          "=",
+          "νοσοκόµος, νοσηλευτής"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "ή\tνοσηλεύτρια”\n14) „Diplomierte Gesundheits- und Krankenpfleger” w Republice Austrii; 15) „Sairaanhoitaja/Sjukskötare” w Republice Finlandii; 16) „Sjuksköterska” w Królestwie Szwecji; 17) „Všeobecná sestra/Všeobecný ošetřovatel” w Republice Czeskiej; 18) „Õde” w Republice Estońskiej; 19) „Εγγεγραµµένος Νοσηλευτής” w Republice Cypryjskiej; 20) „Māsa” w Republice Łotewskiej; 21) „Bendrosios praktikos slaugytojas” w Republice Litewskiej; 22) „Ápoló” w Republice Węgierskiej; 23) „Infermier Registrat tal–Ewwel Livell” w Republice Malty; 24) „Asistent medical generalist” w Rumunii;"
+        ],
+        [
+          "+",
+          " 25)"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "+",
+          "„Diplomirana medicinska sestra / "
+        ],
+        [
+          "=",
+          "25) „Diplomirana"
+        ],
+        [
+          "-",
+          " medicinska sestra / Diplomirani zdravstvenik” w Republice"
+        ],
+        [
+          "=",
+          " Słowenii; 26) „Sestra” w Republice Słowackiej;"
+        ],
+        [
+          "-",
+          "\tGesundheits-\tund"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Krankenschwester –\tDiplomierter\n"
+        ],
+        [
+          "=",
+          "26a) "
+        ],
+        [
+          "-",
+          "„Medicinska sestra\topće"
+        ],
+        [
+          "+",
+          "Słowackiej;"
+        ],
+        [
+          "=",
+          " njege/medicinski"
+        ],
+        [
+          "-",
+          "\ttehničar"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "opće\tnjege”"
+        ],
+        [
+          "+",
+          "und"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "lub\n"
+        ],
+        [
+          "=",
+          "„Prvostupnik"
+        ],
+        [
+          "+",
+          " –\tDiplomierter\n26a)"
+        ],
+        [
+          "=",
+          " sestrinstva” w Republice Chorwacji; 27) „Hjúkrunarfræðingur” w Republice Islandii; 28) „Krankenschwester Krankenpfleger” w Księstwie Liechtensteinu; 29) „Sykepleier” w Królestwie Norwegii;"
+        ],
+        [
+          "-",
+          "\t(baccalaureus)\tsestrinstva/prvostupnica\t(baccalaurea)\n"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "30) „Infirmiere”,"
+        ],
+        [
+          "-",
+          "\t"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "„Infirmier”,"
+        ],
+        [
+          "-",
+          "\t"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "„Krankenschwester”, „Krankenpfleger”,"
+        ],
+        [
+          "-",
+          "\t\n"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "„Infermiera”"
+        ],
+        [
+          "+",
+          " w"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "+",
+          "Królestwie Norwegii;\t(baccalaureus)\tsestrinstva/prvostupnica\t(baccalaurea)\n30) "
+        ],
+        [
+          "=",
+          "lub „Infermiere” w Konfederacji Szwajcarskiej."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2011/1039#zal_2",
+      "cytat": "zał. 2",
+      "przed": "WYKAZ TYTUŁÓW POŁOŻNYCH\n1) „Hebamme” lub „Entbindungspfleger” w Republice Federalnej Niemiec;\n2) „Vroedvrouw/Accoucheuse” w Królestwie Belgii;\n3) „Aкушерка” w Republice Bułgarii;\n4) „Jordemoder” w Królestwie Danii;\n5) „Sage-femme” w Republice Francuskiej;\n6) „Midwife” w Republice Irlandii;\n7) „Ostetrica” w Republice Włoskiej;\n8) „Sage-femme” w Wielkim Księstwie Luksemburga;\n9) „Verloskundige” w Królestwie Niderlandów;\n10) „Midwife” w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii\nPółnocnej;\n11) „Μαία – Μαιευτής” w Republice Greckiej;\n12) „Matrona” lub „Asistente obstétrico” w Królestwie Hiszpanii;\n13) „Enfermeiro especialista em enfermagem de saúde materna e obstétrica”\nw Republice Portugalii;\n14) „Hebamme” w Republice Austrii;\n15) „Kätilö/Barnmorska” w Republice Finlandii;\n16) „Barnmorska” w Królestwie Szwecji;\n17) „Porodní asistentka/Porodní asistent” w Republice Czeskiej;\n18) „Ämmaemand” w Republice Estońskiej;\n19) „Εγγεγραμμένη Μαία” w Republice Cypryjskiej;\n20) „Vecmāte” w Republice Łotewskiej;\n21) „Akušeris” w Republice Litewskiej;\n22) „Szülésznő” w Republice Węgierskiej;\n23) „Qabla” w Republice Malty;\n24) „Moaşă” w Rumunii;\n25) „Diplomirana babica/Diplomirani babičar” w Republice Słowenii;\n26) „Pôrodná asistentka” w Republice Słowackiej;\n26a) „Prvostupnik (baccalaureus) primaljstva/prvostupnica (baccalaurea)\nprimaljstva” w Republice Chorwacji;\n27) „Ljósmóðir” w Republice Islandii;\n28) „Hebamme” w Księstwie Liechtensteinu;\n29) „Jordmor” w Królestwie Norwegii;\n30) „Sage-femme”, „Hebamme” lub „Levatrice” w Konfederacji Szwajcarskiej.",
+      "po": "WYKAZ TYTUŁÓW POŁOŻNYCH\n1) „Hebamme” lub „Entbindungspfleger” w Republice Federalnej Niemiec;\n2) „Vroedvrouw/Accoucheuse” w Królestwie Belgii;\n3) „Aкушерка” w Republice Bułgarii;\n4) „Jordemoder” w Królestwie Danii;\n5) „Sage-femme” w Republice Francuskiej;\n6) „Midwife” w Republice Irlandii;\n7) „Ostetrica” w Republice Włoskiej;\n8) „Sage-femme” w Wielkim Księstwie Luksemburga;\n9) „Verloskundige” w Królestwie Niderlandów;\n10) „Midwife” w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej;\n11) „Μαία – Μαιευτής” w Republice Greckiej;\n12) „Matrona” lub „Asistente obstétrico” w Królestwie Hiszpanii;\n13) „Enfermeiro especialista em enfermagem de saúde materna e obstétrica”\nw Republice Portugalii;\n14) „Hebamme” w Republice Austrii;\n15) „Kätilö/Barnmorska” w Republice Finlandii;\n16) „Barnmorska” w Królestwie Szwecji;\n17) „Porodní asistentka/Porodní asistent” w Republice Czeskiej;\n18) „Ämmaemand” w Republice Estońskiej;\n19) „Εγγεγραμμένη Μαία” w Republice Cypryjskiej;\n20) „Vecmāte” w Republice Łotewskiej;\n21) „Akušeris” w Republice Litewskiej;\n22) „Szülésznő” w Republice Węgierskiej;\n23) „Qabla” w Republice Malty;\n24) „Moaşă” w Rumunii;\n25) „Diplomirana babica/Diplomirani babičar” w Republice Słowenii;\n26) „Pôrodná asistentka” w Republice Słowackiej;\n26a) „Prvostupnik (baccalaureus) primaljstva/prvostupnica (baccalaurea)\nprimaljstva” w Republice Chorwacji;\n27) „Ljósmóðir” w Republice Islandii;\n28) „Hebamme” w Księstwie Liechtensteinu;\n29) „Jordmor” w Królestwie Norwegii;\n30) „Sage-femme”, „Hebamme” lub „Levatrice” w Konfederacji Szwajcarskiej.",
+      "slowa": [
+        [
+          "=",
+          "WYKAZ TYTUŁÓW POŁOŻNYCH\n1) „Hebamme” lub „Entbindungspfleger” w Republice Federalnej Niemiec;\n2) „Vroedvrouw/Accoucheuse” w Królestwie Belgii;\n3) „Aкушерка” w Republice Bułgarii;\n4) „Jordemoder” w Królestwie Danii;\n5) „Sage-femme” w Republice Francuskiej;\n6) „Midwife” w Republice Irlandii;\n7) „Ostetrica” w Republice Włoskiej;\n8) „Sage-femme” w Wielkim Księstwie Luksemburga;\n9) „Verloskundige” w Królestwie Niderlandów;\n10) „Midwife” w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          "\n"
+        ],
+        [
+          "=",
+          "Północnej;\n11) „Μαία – Μαιευτής” w Republice Greckiej;\n12) „Matrona” lub „Asistente obstétrico” w Królestwie Hiszpanii;\n13) „Enfermeiro especialista em enfermagem de saúde materna e obstétrica”\nw Republice Portugalii;\n14) „Hebamme” w Republice Austrii;\n15) „Kätilö/Barnmorska” w Republice Finlandii;\n16) „Barnmorska” w Królestwie Szwecji;\n17) „Porodní asistentka/Porodní asistent” w Republice Czeskiej;\n18) „Ämmaemand” w Republice Estońskiej;\n19) „Εγγεγραμμένη Μαία” w Republice Cypryjskiej;\n20) „Vecmāte” w Republice Łotewskiej;\n21) „Akušeris” w Republice Litewskiej;\n22) „Szülésznő” w Republice Węgierskiej;\n23) „Qabla” w Republice Malty;\n24) „Moaşă” w Rumunii;\n25) „Diplomirana babica/Diplomirani babičar” w Republice Słowenii;\n26) „Pôrodná asistentka” w Republice Słowackiej;\n26a) „Prvostupnik (baccalaureus) primaljstva/prvostupnica (baccalaurea)\nprimaljstva” w Republice Chorwacji;\n27) „Ljósmóðir” w Republice Islandii;\n28) „Hebamme” w Księstwie Liechtensteinu;\n29) „Jordmor” w Królestwie Norwegii;\n30) „Sage-femme”, „Hebamme” lub „Levatrice” w Konfederacji Szwajcarskiej."
+        ]
+      ]
+    }
+  ]
+}

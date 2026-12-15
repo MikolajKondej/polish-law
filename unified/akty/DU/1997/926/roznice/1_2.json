@@ -1,0 +1,79 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/926",
+  "tytul": "Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa.",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T19:35:16+00:00",
+    "do": "2026-12-09T10:44:33+00:00",
+    "sha256": "c48dd546faa6ceabdc623af85176f476d1ba19babe6372b3ab2babacabf88119"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-15T23:26:49+00:00",
+    "do": "2026-12-15T23:26:56+00:00",
+    "sha256": "665da7cf7a55628c207c7ffef661e668769a3ec83ae3d3adb2c20ca14fbc6aee"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 2,
+    "usunieto": 0,
+    "zmieniono": 2
+  },
+  "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/926#art_298/pkt_6",
+      "cytat": "art. 298 pkt 6",
+      "przed": "biegłym powołanym w toku postępowania podatkowego lub kontroli podatkowej – w zakresie określonym przez organ podatkowy;",
+      "po": "biegłym powołanym w toku postępowania podatkowego lub kontroli podatkowej",
+      "slowa": [
+        [
+          "=",
+          "biegłym powołanym w toku postępowania podatkowego lub kontroli podatkowej"
+        ],
+        [
+          "-",
+          " – w zakresie określonym przez organ podatkowy;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/926#art_298/pkt_6/tiret_1",
+      "cytat": "art. 298 pkt 6 tiret 1",
+      "przed": null,
+      "po": "w zakresie określonym przez organ podatkowy;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/926#art_299/par_3/pkt_21",
+      "cytat": "art. 299 § 3 pkt 21",
+      "przed": "Krajowemu ośrodkowi bilansowania i zarządzania emisjami, o którym mowa w art. 3 ust. 1 ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji, Mazowieckiemu Wojewódzkiemu Inspektorowi Ochrony Środowiska oraz Głównemu Inspektorowi Ochrony Środowiska w zakresie niezbędnym do realizacji ich zadań ustawowych, o których mowa w rozdziale 9b tej ustawy.",
+      "po": "Krajowemu ośrodkowi bilansowania i zarządzania emisjami, o którym mowa w art. 3 ust. 1 ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji, Mazowieckiemu Wojewódzkiemu Inspektorowi Ochrony Środowiska oraz Głównemu Inspektorowi Ochrony Środowiska w zakresie niezbędnym do realizacji ich zadań ustawowych, o których mowa w rozdziale 9b tej ustawy;",
+      "slowa": [
+        [
+          "=",
+          "Krajowemu ośrodkowi bilansowania i zarządzania emisjami, o którym mowa w art. 3 ust. 1 ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji, Mazowieckiemu Wojewódzkiemu Inspektorowi Ochrony Środowiska oraz Głównemu Inspektorowi Ochrony Środowiska w zakresie niezbędnym do realizacji ich zadań ustawowych, o których mowa w rozdziale 9b tej "
+        ],
+        [
+          "-",
+          "ustawy."
+        ],
+        [
+          "+",
+          "ustawy."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/926#art_299/par_3/pkt_22@wejdzie_w_zycie",
+      "cytat": "art. 299 § 3 pkt 22",
+      "przed": null,
+      "po": "<ministrowi właściwemu do spraw gospodarki w celu realizacji zadań ustawowych związanych z udzielaniem przedsiębiorcom wsparcia na realizację nowych inwestycji, o których mowa w ustawie z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji.>",
+      "slowa": null
+    }
+  ]
+}

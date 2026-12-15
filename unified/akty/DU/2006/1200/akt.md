@@ -639,6 +639,8 @@ przepisach wydanych na podstawie art. 25c i art. 25d tej ustawy.”;
 
 **Art. 30a.** Do kontroli działalności gospodarczej przedsiębiorcy stosuje się przepisy rozdziału 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców.
 
+*Zmiana od 1.01.2030 r. (Dz. U. 2025 poz. 303): przepisy uchylające oznaczenie i tytuł rozdziału 2a*
+
 ## Rozdział 2a **[Zasady monitorowania oraz stosowania niektórych środków ograniczania emisji gazów cieplarnianych w cyklu życia paliw stosowanych w transporcie i energii elektrycznej stosowanej w pojazdach samochodowych]**
 
 **Art. 30b.** (uchylony)
@@ -667,8 +669,6 @@ przepisach wydanych na podstawie art. 25c i art. 25d tej ustawy.”;
 **Art. 30i.** (uchylony)
 
 **Art. 30j.** (uchylony)
-
-*Zmiana od 1.01.2030 r. (Dz. U. 2025 poz. 303): przepis uchylający art. 30k*
 
 **Art. 30k.** ~~[Prezes Urzędu Regulacji Energetyki może żądać od podmiotu realizującego Narodowy Cel Redukcyjny przedstawienia dokumentów lub informacji dotyczących realizacji Narodowego Celu Redukcyjnego, z zachowaniem przepisów o ochronie informacji niejawnych i innych informacji prawnie chronionych.]~~
 

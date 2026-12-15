@@ -1,0 +1,1619 @@
+{
+  "schemat": 1,
+  "id": "DU/2021/1177",
+  "tytul": "Ustawa z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-06T00:19:54+00:00",
+    "do": "2026-12-06T00:20:01+00:00",
+    "sha256": "f907c41b9a959a8262b1fc32327c0620d8938e0438e23c1b7bf27ac4a201b9fc"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-15T23:45:19+00:00",
+    "do": "2026-12-15T23:45:24+00:00",
+    "sha256": "300d3355aa0c6c35d0a4791d46949eb35f1b8bf7347f5521946744330bf5c795"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 87,
+    "usunieto": 87,
+    "zmieniono": 2
+  },
+  "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2021/1177#art_19b/ust_1",
+      "cytat": "art. 19b ust. 1",
+      "przed": "Podmiot obowiązany do przekazywania informacji, o których mowa w art. 19a ust. 1 i 2, przekazuje dane zawarte w tych informacjach raz na dobę ministrowi właściwemu do spraw informatyzacji <, w formie dokumentu elektronicznego zgodnie ze strukturą danych określoną przez tego ministra. >",
+      "po": "Podmiot obowiązany do przekazywania informacji, o których mowa w art. 19a ust. 1 i 2, przekazuje dane zawarte w tych informacjach raz na dobę ministrowi właściwemu do spraw informatyzacji, w formie dokumentu elektronicznego zgodnie ze strukturą danych określoną przez tego ministra.",
+      "slowa": [
+        [
+          "=",
+          "Podmiot obowiązany do przekazywania informacji, o których mowa w art. 19a ust. 1 i 2, przekazuje dane zawarte w tych informacjach raz na dobę ministrowi właściwemu do spraw "
+        ],
+        [
+          "-",
+          "informatyzacji <,"
+        ],
+        [
+          "+",
+          "informatyzacji"
+        ],
+        [
+          "=",
+          " w formie dokumentu elektronicznego zgodnie ze strukturą danych określoną przez tego ministra."
+        ],
+        [
+          "-",
+          " >"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_19b/ust_2a",
+      "cytat": "art. 19b ust. 2a",
+      "przed": null,
+      "po": "Minister właściwy do spraw informatyzacji określi, w drodze rozporządzenia, strukturę danych, o której mowa w ust. 1, uwzględniając potrzebę zapewnienia jednolitości udostępniania danych w portalu danych, o którym mowa w ust. 3, i interoperacyjności wymiany danych.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_19b/ust_2a@wejdzie_w_zycie",
+      "cytat": "art. 19b ust. 2a",
+      "przed": "<Minister właściwy do spraw informatyzacji określi, w drodze rozporządzenia, strukturę danych, o której mowa w ust. 1, uwzględniając potrzebę zapewnienia jednolitości udostępniania danych w portalu danych, o którym mowa w ust. 3, i interoperacyjności wymiany danych.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_19b/ust_2b",
+      "cytat": "art. 19b ust. 2b",
+      "przed": null,
+      "po": "Minister właściwy do spraw informatyzacji udostępni w portalu danych, o którym mowa w ust. 3, wzorcowe dokumenty elektroniczne służące do realizacji obowiązków, o których mowa w ust. 1 i 2.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_19b/ust_2b@wejdzie_w_zycie",
+      "cytat": "art. 19b ust. 2b",
+      "przed": "Minister właściwy do spraw informatyzacji udostępni w portalu danych, o którym mowa w ust. 3, wzorcowe dokumenty elektroniczne służące do realizacji obowiązków, o których mowa w ust. 1 i 2.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#rozdz_8a@wejdzie_w_zycie",
+      "cytat": "rozdz. 8a",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#rozdz_8a",
+      "cytat": "rozdz. 8a",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56a@wejdzie_w_zycie",
+      "cytat": "art. 56a",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56a",
+      "cytat": "art. 56a",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56a/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 56a ust. 1",
+      "przed": null,
+      "po": "Ubezpieczeniowy Fundusz Gwarancyjny prowadzi, w systemie teleinformatycznym, który spełnia minimalne wymagania dla systemów teleinformatycznych oraz zapewnia interoperacyjność systemu na zasadach określonych w Krajowych Ramach Interoperacyjności, Portal DOM.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56a/ust_1",
+      "cytat": "art. 56a ust. 1",
+      "przed": "Ubezpieczeniowy Fundusz Gwarancyjny prowadzi, w systemie teleinformatycznym, który spełnia minimalne wymagania dla systemów teleinformatycznych oraz zapewnia interoperacyjność systemu na zasadach określonych w Krajowych Ramach Interoperacyjności, Portal DOM.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56a/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 56a ust. 2",
+      "przed": null,
+      "po": "Prowadzenie Portalu DOM obejmuje gromadzenie i przetwarzanie danych i informacji dotyczących obrotu lokalami mieszkalnymi i domami jednorodzinnymi położonymi na terytorium Rzeczypospolitej Polskiej oraz:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56a/ust_2",
+      "cytat": "art. 56a ust. 2",
+      "przed": "Prowadzenie Portalu DOM obejmuje gromadzenie i przetwarzanie danych i informacji dotyczących obrotu lokalami mieszkalnymi i domami jednorodzinnymi położonymi na terytorium Rzeczypospolitej Polskiej oraz:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56a/ust_2/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 56a ust. 2 pkt 1",
+      "przed": null,
+      "po": "utworzenie, utrzymywanie i rozwijanie w oparciu o nie punktu dostępu do informacji statystycznych dotyczących cen transakcyjnych odnoszących się do lokali mieszkalnych i domów jednorodzinnych;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56a/ust_2/pkt_1",
+      "cytat": "art. 56a ust. 2 pkt 1",
+      "przed": "utworzenie, utrzymywanie i rozwijanie w oparciu o nie punktu dostępu do informacji statystycznych dotyczących cen transakcyjnych odnoszących się do lokali mieszkalnych i domów jednorodzinnych;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56a/ust_2/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 56a ust. 2 pkt 2",
+      "przed": null,
+      "po": "generowanie lub opracowywanie w oparciu o nie informacji statystycznych służących prowadzeniu polityki sprzyjającej zaspokojeniu potrzeb mieszkaniowych obywateli, w tym informacji statystycznych dotyczących uczestników tego obrotu.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56a/ust_2/pkt_2",
+      "cytat": "art. 56a ust. 2 pkt 2",
+      "przed": "generowanie lub opracowywanie w oparciu o nie informacji statystycznych służących prowadzeniu polityki sprzyjającej zaspokojeniu potrzeb mieszkaniowych obywateli, w tym informacji statystycznych dotyczących uczestników tego obrotu.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b@wejdzie_w_zycie",
+      "cytat": "art. 56b",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b",
+      "cytat": "art. 56b",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 1",
+      "przed": null,
+      "po": "W ramach prowadzenia Portalu DOM są gromadzone i przetwarzane dane i informacje:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_1",
+      "cytat": "art. 56b ust. 1",
+      "przed": "W ramach prowadzenia Portalu DOM są gromadzone i przetwarzane dane i informacje:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_1/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 1 pkt 1",
+      "przed": null,
+      "po": "w zakresie umów, o których mowa w art. 2 ust. 1, przekazywane z Ewidencji;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_1/pkt_1",
+      "cytat": "art. 56b ust. 1 pkt 1",
+      "przed": "w zakresie umów, o których mowa w art. 2 ust. 1, przekazywane z Ewidencji;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_1/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 1 pkt 2",
+      "przed": null,
+      "po": "o umowach, o których mowa w art. 3 pkt 1;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_1/pkt_2",
+      "cytat": "art. 56b ust. 1 pkt 2",
+      "przed": "o umowach, o których mowa w art. 3 pkt 1;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_1/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 1 pkt 3",
+      "przed": null,
+      "po": "o umowach, o których mowa w art. 4 pkt 1;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_1/pkt_3",
+      "cytat": "art. 56b ust. 1 pkt 3",
+      "przed": "o umowach, o których mowa w art. 4 pkt 1;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_1/pkt_4@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 1 pkt 4",
+      "przed": null,
+      "po": "o umowach odpłatnych, których przedmiotem jest: – z wyłączeniem umowy o dożywocie i umowy zamiany, gromadzone na podstawie art. 84a § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622) i udostępniane przez Szefa Krajowej Administracji Skarbowej.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_1/pkt_4",
+      "cytat": "art. 56b ust. 1 pkt 4",
+      "przed": "o umowach odpłatnych, których przedmiotem jest: – z wyłączeniem umowy o dożywocie i umowy zamiany, gromadzone na podstawie art. 84a § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622) i udostępniane przez Szefa Krajowej Administracji Skarbowej.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_1/pkt_4/lit_a@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 1 pkt 4 lit. a",
+      "przed": null,
+      "po": "przeniesienie na nabywcę własności lokalu mieszkalnego oraz praw niezbędnych do korzystania z tego lokalu,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_1/pkt_4/lit_a",
+      "cytat": "art. 56b ust. 1 pkt 4 lit. a",
+      "przed": "przeniesienie na nabywcę własności lokalu mieszkalnego oraz praw niezbędnych do korzystania z tego lokalu,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_1/pkt_4/lit_b@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 1 pkt 4 lit. b",
+      "przed": null,
+      "po": "przeniesienie na nabywcę własności nieruchomości zabudowanej domem jednorodzinnym lub użytkowania wieczystego nieruchomości gruntowej i własności domu jednorodzinnego na niej posadowionego stanowiącego odrębną nieruchomość lub przeniesienie ułamkowej części własności tej nieruchomości wraz z prawem do wyłącznego korzystania z części nieruchomości służącej zaspokajaniu potrzeb mieszkaniowych,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_1/pkt_4/lit_b",
+      "cytat": "art. 56b ust. 1 pkt 4 lit. b",
+      "przed": "przeniesienie na nabywcę własności nieruchomości zabudowanej domem jednorodzinnym lub użytkowania wieczystego nieruchomości gruntowej i własności domu jednorodzinnego na niej posadowionego stanowiącego odrębną nieruchomość lub przeniesienie ułamkowej części własności tej nieruchomości wraz z prawem do wyłącznego korzystania z części nieruchomości służącej zaspokajaniu potrzeb mieszkaniowych,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_1/pkt_4/lit_c@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 1 pkt 4 lit. c",
+      "przed": null,
+      "po": "przeniesienie na nabywcę spółdzielczego własnościowego prawa do lokalu mieszkalnego albo do domu jednorodzinnego",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_1/pkt_4/lit_c",
+      "cytat": "art. 56b ust. 1 pkt 4 lit. c",
+      "przed": "przeniesienie na nabywcę spółdzielczego własnościowego prawa do lokalu mieszkalnego albo do domu jednorodzinnego",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 2",
+      "przed": null,
+      "po": "W przypadku, o którym mowa w:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_2",
+      "cytat": "art. 56b ust. 2",
+      "przed": "W przypadku, o którym mowa w:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_2/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 2 pkt 1",
+      "przed": null,
+      "po": "ust. 1 pkt 2 – przez nabywcę rozumie się każdy podmiot, który zawiera z deweloperem umowę, o której mowa w art. 3 pkt 1, po podaniu przez tego dewelopera do publicznej wiadomości informacji na temat rozpoczęcia procesu oferowania lokali mieszkalnych lub domów jednorodzinnych na sprzedaż;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_2/pkt_1",
+      "cytat": "art. 56b ust. 2 pkt 1",
+      "przed": "ust. 1 pkt 2 – przez nabywcę rozumie się każdy podmiot, który zawiera z deweloperem umowę, o której mowa w art. 3 pkt 1, po podaniu przez tego dewelopera do publicznej wiadomości informacji na temat rozpoczęcia procesu oferowania lokali mieszkalnych lub domów jednorodzinnych na sprzedaż;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_2/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 2 pkt 2",
+      "przed": null,
+      "po": "ust. 1 pkt 3 – przez nabywcę rozumie się każdy podmiot, który zawiera z przedsiębiorcą innym niż deweloper umowę, o której mowa w art. 4 pkt 1;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_2/pkt_2",
+      "cytat": "art. 56b ust. 2 pkt 2",
+      "przed": "ust. 1 pkt 3 – przez nabywcę rozumie się każdy podmiot, który zawiera z przedsiębiorcą innym niż deweloper umowę, o której mowa w art. 4 pkt 1;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_2/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 2 pkt 3",
+      "przed": null,
+      "po": "ust. 1 pkt 4 – przez nabywcę rozumie się każdy podmiot, na który jest przenoszone prawo, o którym mowa w ust. 1 pkt 4.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_2/pkt_3",
+      "cytat": "art. 56b ust. 2 pkt 3",
+      "przed": "ust. 1 pkt 4 – przez nabywcę rozumie się każdy podmiot, na który jest przenoszone prawo, o którym mowa w ust. 1 pkt 4.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_3@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 3",
+      "przed": null,
+      "po": "W ramach prowadzenia Portalu DOM są gromadzone i przetwarzane:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_3",
+      "cytat": "art. 56b ust. 3",
+      "przed": "W ramach prowadzenia Portalu DOM są gromadzone i przetwarzane:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 3 pkt 1",
+      "przed": null,
+      "po": "w przypadku umów, o których mowa w art. 2 ust. 1 – dane i informacje, o których mowa w art. 50 ust. 2 pkt 2 lit. b, pkt 4 lit. h, pkt 5 lit. a w zakresie daty zawarcia umowy, lit. e oraz i–o;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_1",
+      "cytat": "art. 56b ust. 3 pkt 1",
+      "przed": "w przypadku umów, o których mowa w art. 2 ust. 1 – dane i informacje, o których mowa w art. 50 ust. 2 pkt 2 lit. b, pkt 4 lit. h, pkt 5 lit. a w zakresie daty zawarcia umowy, lit. e oraz i–o;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 3 pkt 2",
+      "przed": null,
+      "po": "w przypadku umów, o których mowa w art. 3 pkt 1 i art. 4 pkt 1 – dane i informacje obejmujące:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2",
+      "cytat": "art. 56b ust. 3 pkt 2",
+      "przed": "w przypadku umów, o których mowa w art. 3 pkt 1 i art. 4 pkt 1 – dane i informacje obejmujące:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_a@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. a",
+      "przed": null,
+      "po": "datę zawarcia umowy,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_a",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. a",
+      "przed": "datę zawarcia umowy,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_b@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. b",
+      "przed": null,
+      "po": "dane o akcie notarialnym:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_b",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. b",
+      "przed": "dane o akcie notarialnym:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_b/tiret_1@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. b tiret 1",
+      "przed": null,
+      "po": "numer, pod którym akt został wpisany do repertorium A,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_b/tiret_1",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. b tiret 1",
+      "przed": "numer, pod którym akt został wpisany do repertorium A,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_b/tiret_2@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. b tiret 2",
+      "przed": null,
+      "po": "imię i nazwisko notariusza, który sporządził akt, a w przypadku gdy akt sporządziła osoba wyznaczona do zastępstwa notariusza lub upoważniona do dokonywania czynności notarialnych – również imię i nazwisko tej osoby,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_b/tiret_2",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. b tiret 2",
+      "przed": "imię i nazwisko notariusza, który sporządził akt, a w przypadku gdy akt sporządziła osoba wyznaczona do zastępstwa notariusza lub upoważniona do dokonywania czynności notarialnych – również imię i nazwisko tej osoby,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_c@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. c",
+      "przed": null,
+      "po": "numer księgi wieczystej nieruchomości objętej umową i adres tej nieruchomości,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_c",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. c",
+      "przed": "numer księgi wieczystej nieruchomości objętej umową i adres tej nieruchomości,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_d@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. d",
+      "przed": null,
+      "po": "rodzaj obiektu będącego przedmiotem umowy przez wskazanie lokalu mieszkalnego albo domu jednorodzinnego,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_d",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. d",
+      "przed": "rodzaj obiektu będącego przedmiotem umowy przez wskazanie lokalu mieszkalnego albo domu jednorodzinnego,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_e@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. e",
+      "przed": null,
+      "po": "cenę lokalu mieszkalnego albo domu jednorodzinnego objętego umową,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_e",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. e",
+      "przed": "cenę lokalu mieszkalnego albo domu jednorodzinnego objętego umową,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_f@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. f",
+      "przed": null,
+      "po": "powierzchnię użytkową lokalu mieszkalnego albo domu jednorodzinnego objętego umową oraz powierzchnię nieruchomości zabudowanej domem jednorodzinnym objętym umową,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_f",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. f",
+      "przed": "powierzchnię użytkową lokalu mieszkalnego albo domu jednorodzinnego objętego umową oraz powierzchnię nieruchomości zabudowanej domem jednorodzinnym objętym umową,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_g@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. g",
+      "przed": null,
+      "po": "liczbę pokoi w lokalu mieszkalnym albo domu jednorodzinnym objętym umową,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_g",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. g",
+      "przed": "liczbę pokoi w lokalu mieszkalnym albo domu jednorodzinnym objętym umową,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_h@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. h",
+      "przed": null,
+      "po": "kondygnację nadziemną budynku, na której znajduje się lokal mieszkalny objęty umową,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_h",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. h",
+      "przed": "kondygnację nadziemną budynku, na której znajduje się lokal mieszkalny objęty umową,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_i@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. i",
+      "przed": null,
+      "po": "liczbę kondygnacji nadziemnych i liczbę kondygnacji podziemnych budynku, w którym znajduje się lokal mieszkalny objęty umową,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_i",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. i",
+      "przed": "liczbę kondygnacji nadziemnych i liczbę kondygnacji podziemnych budynku, w którym znajduje się lokal mieszkalny objęty umową,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_j@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. j",
+      "przed": null,
+      "po": "termin zakończenia robót budowlanych dotyczących budynku, w którym znajduje się lokal mieszkalny objęty umową, albo domu jednorodzinnego objętego umową,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_j",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. j",
+      "przed": "termin zakończenia robót budowlanych dotyczących budynku, w którym znajduje się lokal mieszkalny objęty umową, albo domu jednorodzinnego objętego umową,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_k@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. k",
+      "przed": null,
+      "po": "dane identyfikujące nabywcę:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_k",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. k",
+      "przed": "dane identyfikujące nabywcę:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_k/tiret_1@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. k tiret 1",
+      "przed": null,
+      "po": "w przypadku osoby fizycznej, która zawiera umowę w celu niezwiązanym bezpośrednio z jej działalnością gospodarczą lub zawodową – numer PESEL nabywcy, a jeżeli taki numer nie został nadany – datę urodzenia, serię, numer i nazwę dokumentu potwierdzającego tożsamość oraz nazwę państwa, które wydało ten dokument,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_k/tiret_1",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. k tiret 1",
+      "przed": "w przypadku osoby fizycznej, która zawiera umowę w celu niezwiązanym bezpośrednio z jej działalnością gospodarczą lub zawodową – numer PESEL nabywcy, a jeżeli taki numer nie został nadany – datę urodzenia, serię, numer i nazwę dokumentu potwierdzającego tożsamość oraz nazwę państwa, które wydało ten dokument,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_k/tiret_2@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. k tiret 2",
+      "przed": null,
+      "po": "w przypadkach innych niż przypadek wskazany w tiret pierwszym – numer identyfikacji podatkowej (NIP) nabywcy, a jeżeli taki numer nie został nadany – nazwę państwa rejestracji i właściwego rejestru oraz numer i datę rejestracji;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_2/lit_k/tiret_2",
+      "cytat": "art. 56b ust. 3 pkt 2 lit. k tiret 2",
+      "przed": "w przypadkach innych niż przypadek wskazany w tiret pierwszym – numer identyfikacji podatkowej (NIP) nabywcy, a jeżeli taki numer nie został nadany – nazwę państwa rejestracji i właściwego rejestru oraz numer i datę rejestracji;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 3 pkt 3",
+      "przed": null,
+      "po": "w przypadku umów, o których mowa w ust. 1 pkt 4 – dane i informacje w zakresie określonym w pkt 2 lit. a–h oraz k, przy czym w przypadku tych umów, jeżeli nabywcy nie został nadany numer PESEL, zamiast tego numeru są gromadzone i przetwarzane dane i informacje o dacie urodzenia i państwie urodzenia nabywcy oraz o serii i numerze dokumentu potwierdzającego tożsamość osoby będącej nabywcą.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_3/pkt_3",
+      "cytat": "art. 56b ust. 3 pkt 3",
+      "przed": "w przypadku umów, o których mowa w ust. 1 pkt 4 – dane i informacje w zakresie określonym w pkt 2 lit. a–h oraz k, przy czym w przypadku tych umów, jeżeli nabywcy nie został nadany numer PESEL, zamiast tego numeru są gromadzone i przetwarzane dane i informacje o dacie urodzenia i państwie urodzenia nabywcy oraz o serii i numerze dokumentu potwierdzającego tożsamość osoby będącej nabywcą.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56b/ust_4@wejdzie_w_zycie",
+      "cytat": "art. 56b ust. 4",
+      "przed": null,
+      "po": "W przypadku umowy, o której mowa w ust. 1 pkt 4, jeżeli nabywcy została udzielona bonifikata, o której mowa w art. 68 ust. 1 albo 3 albo art. 198k ust. 1 albo 2 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399), przez cenę lokalu mieszkalnego albo domu jednorodzinnego objętego umową rozumie się cenę niepomniejszoną o wysokość bonifikaty.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56b/ust_4",
+      "cytat": "art. 56b ust. 4",
+      "przed": "W przypadku umowy, o której mowa w ust. 1 pkt 4, jeżeli nabywcy została udzielona bonifikata, o której mowa w art. 68 ust. 1 albo 3 albo art. 198k ust. 1 albo 2 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399), przez cenę lokalu mieszkalnego albo domu jednorodzinnego objętego umową rozumie się cenę niepomniejszoną o wysokość bonifikaty.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56c@wejdzie_w_zycie",
+      "cytat": "art. 56c",
+      "przed": null,
+      "po": "Dane i informacje:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56c",
+      "cytat": "art. 56c",
+      "przed": "Dane i informacje:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56c/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 56c pkt 1",
+      "przed": null,
+      "po": "w zakresie umów, o których mowa w art. 2 ust. 1, są przekazywane do Portalu DOM przez Ubezpieczeniowy Fundusz Gwarancyjny niezwłocznie, niepóźniej niż w terminie 7 dni od dnia przekazania tych danych lub informacji do Ewidencji;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56c/pkt_1",
+      "cytat": "art. 56c pkt 1",
+      "przed": "w zakresie umów, o których mowa w art. 2 ust. 1, są przekazywane do Portalu DOM przez Ubezpieczeniowy Fundusz Gwarancyjny niezwłocznie, niepóźniej niż w terminie 7 dni od dnia przekazania tych danych lub informacji do Ewidencji;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56c/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 56c pkt 2",
+      "przed": null,
+      "po": "o umowach, o których mowa w art. 3 pkt 1 i art. 4 pkt 1, są przekazywane do Portalu DOM za pośrednictwem prowadzonego przez Ubezpieczeniowy Fundusz Gwarancyjny systemu teleinformatycznego przez dewelopera albo przedsiębiorcę innego niż deweloper niezwłocznie, niepóźniej niż w terminie 7 dni od dnia zawarcia umowy, której te dane lub informacje dotyczą;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56c/pkt_2",
+      "cytat": "art. 56c pkt 2",
+      "przed": "o umowach, o których mowa w art. 3 pkt 1 i art. 4 pkt 1, są przekazywane do Portalu DOM za pośrednictwem prowadzonego przez Ubezpieczeniowy Fundusz Gwarancyjny systemu teleinformatycznego przez dewelopera albo przedsiębiorcę innego niż deweloper niezwłocznie, niepóźniej niż w terminie 7 dni od dnia zawarcia umowy, której te dane lub informacje dotyczą;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56c/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 56c pkt 3",
+      "przed": null,
+      "po": "o umowach, o których mowa w art. 56b ust. 1 pkt 4, są udostępniane do prowadzonego przez Ubezpieczeniowy Fundusz Gwarancyjny systemu teleinformatycznego przez Szefa Krajowej Administracji Skarbowej.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56c/pkt_3",
+      "cytat": "art. 56c pkt 3",
+      "przed": "o umowach, o których mowa w art. 56b ust. 1 pkt 4, są udostępniane do prowadzonego przez Ubezpieczeniowy Fundusz Gwarancyjny systemu teleinformatycznego przez Szefa Krajowej Administracji Skarbowej.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56d@wejdzie_w_zycie",
+      "cytat": "art. 56d",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56d",
+      "cytat": "art. 56d",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56d/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 56d ust. 1",
+      "przed": null,
+      "po": "Ubezpieczeniowy Fundusz Gwarancyjny gromadzi i przetwarza dane i informacje w ramach prowadzenia Portalu DOM w celu:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56d/ust_1",
+      "cytat": "art. 56d ust. 1",
+      "przed": "Ubezpieczeniowy Fundusz Gwarancyjny gromadzi i przetwarza dane i informacje w ramach prowadzenia Portalu DOM w celu:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56d/ust_1/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 56d ust. 1 pkt 1",
+      "przed": null,
+      "po": "upubliczniania informacji statystycznych dotyczących cen transakcyjnych odnoszących się do lokali mieszkalnych i domów jednorodzinnych, o którym mowa w art. 56f ust. 1;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56d/ust_1/pkt_1",
+      "cytat": "art. 56d ust. 1 pkt 1",
+      "przed": "upubliczniania informacji statystycznych dotyczących cen transakcyjnych odnoszących się do lokali mieszkalnych i domów jednorodzinnych, o którym mowa w art. 56f ust. 1;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56d/ust_1/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 56d ust. 1 pkt 2",
+      "przed": null,
+      "po": "udostępniania informacji statystycznych służących prowadzeniu polityki sprzyjającej zaspokojeniu potrzeb mieszkaniowych obywateli, o którym mowa w art. 56e ust. 1;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56d/ust_1/pkt_2",
+      "cytat": "art. 56d ust. 1 pkt 2",
+      "przed": "udostępniania informacji statystycznych służących prowadzeniu polityki sprzyjającej zaspokojeniu potrzeb mieszkaniowych obywateli, o którym mowa w art. 56e ust. 1;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56d/ust_1/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 56d ust. 1 pkt 3",
+      "przed": null,
+      "po": "zapewnienia poprawności informacji statystycznych przeznaczonych do upublicznienia lub udostępnienia;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56d/ust_1/pkt_3",
+      "cytat": "art. 56d ust. 1 pkt 3",
+      "przed": "zapewnienia poprawności informacji statystycznych przeznaczonych do upublicznienia lub udostępnienia;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56d/ust_1/pkt_4@wejdzie_w_zycie",
+      "cytat": "art. 56d ust. 1 pkt 4",
+      "przed": null,
+      "po": "opracowywania na ich podstawie analiz statystycznych oraz upubliczniania tych analiz.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56d/ust_1/pkt_4",
+      "cytat": "art. 56d ust. 1 pkt 4",
+      "przed": "opracowywania na ich podstawie analiz statystycznych oraz upubliczniania tych analiz.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56d/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 56d ust. 2",
+      "przed": null,
+      "po": "W celu ustalenia numeru działki i identyfikatora działki na potrzeby upubliczniania informacji statystycznych dotyczących cen transakcyjnych odnoszących się do lokali mieszkalnych i domów jednorodzinnych Ubezpieczeniowy Fundusz Gwarancyjny jest uprawniony do wyszukiwania ksiąg wieczystych w centralnej bazie danych ksiąg wieczystych na zasadach określonych w art. 36⁴ ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56d/ust_2",
+      "cytat": "art. 56d ust. 2",
+      "przed": "W celu ustalenia numeru działki i identyfikatora działki na potrzeby upubliczniania informacji statystycznych dotyczących cen transakcyjnych odnoszących się do lokali mieszkalnych i domów jednorodzinnych Ubezpieczeniowy Fundusz Gwarancyjny jest uprawniony do wyszukiwania ksiąg wieczystych w centralnej bazie danych ksiąg wieczystych na zasadach określonych w art. 36⁴ ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56d/ust_3@wejdzie_w_zycie",
+      "cytat": "art. 56d ust. 3",
+      "przed": null,
+      "po": "Ubezpieczeniowy Fundusz Gwarancyjny oraz osoby w nim zatrudnione, którym w związku z prowadzeniem Portalu DOM udzielono danych i informacji objętych ochroną danych osobowych lub tajemnicą skarbową lub je ujawniono, mogą wykorzystać te dane i informacje wyłącznie w celu realizacji zadań określonych w niniejszym rozdziale.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56d/ust_3",
+      "cytat": "art. 56d ust. 3",
+      "przed": "Ubezpieczeniowy Fundusz Gwarancyjny oraz osoby w nim zatrudnione, którym w związku z prowadzeniem Portalu DOM udzielono danych i informacji objętych ochroną danych osobowych lub tajemnicą skarbową lub je ujawniono, mogą wykorzystać te dane i informacje wyłącznie w celu realizacji zadań określonych w niniejszym rozdziale.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56d/ust_4@wejdzie_w_zycie",
+      "cytat": "art. 56d ust. 4",
+      "przed": null,
+      "po": "Ubezpieczeniowy Fundusz Gwarancyjny usuwa dane i informacje gromadzone i przetwarzane w ramach prowadzenia Portalu DOM najpóźniej:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56d/ust_4",
+      "cytat": "art. 56d ust. 4",
+      "przed": "Ubezpieczeniowy Fundusz Gwarancyjny usuwa dane i informacje gromadzone i przetwarzane w ramach prowadzenia Portalu DOM najpóźniej:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56d/ust_4/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 56d ust. 4 pkt 1",
+      "przed": null,
+      "po": "po upływie 3 lat od dnia przekazania lub udostępnienia danych i informacji do Portalu DOM – w przypadku:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56d/ust_4/pkt_1",
+      "cytat": "art. 56d ust. 4 pkt 1",
+      "przed": "po upływie 3 lat od dnia przekazania lub udostępnienia danych i informacji do Portalu DOM – w przypadku:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56d/ust_4/pkt_1/lit_a@wejdzie_w_zycie",
+      "cytat": "art. 56d ust. 4 pkt 1 lit. a",
+      "przed": null,
+      "po": "numeru PESEL nabywcy, z wyjątkiem informacji o roku urodzenia i płci nabywcy ustalonych na podstawie tego numeru,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56d/ust_4/pkt_1/lit_a",
+      "cytat": "art. 56d ust. 4 pkt 1 lit. a",
+      "przed": "numeru PESEL nabywcy, z wyjątkiem informacji o roku urodzenia i płci nabywcy ustalonych na podstawie tego numeru,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56d/ust_4/pkt_1/lit_b@wejdzie_w_zycie",
+      "cytat": "art. 56d ust. 4 pkt 1 lit. b",
+      "przed": null,
+      "po": "dnia i miesiąca urodzenia oraz serii, numeru i nazwy dokumentu potwierdzającego tożsamość nabywcy;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56d/ust_4/pkt_1/lit_b",
+      "cytat": "art. 56d ust. 4 pkt 1 lit. b",
+      "przed": "dnia i miesiąca urodzenia oraz serii, numeru i nazwy dokumentu potwierdzającego tożsamość nabywcy;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56d/ust_4/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 56d ust. 4 pkt 2",
+      "przed": null,
+      "po": "po upływie 6 lat od dnia przekazania lub udostępnienia danych i informacji do Portalu DOM – w przypadku:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56d/ust_4/pkt_2",
+      "cytat": "art. 56d ust. 4 pkt 2",
+      "przed": "po upływie 6 lat od dnia przekazania lub udostępnienia danych i informacji do Portalu DOM – w przypadku:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56d/ust_4/pkt_2/lit_a@wejdzie_w_zycie",
+      "cytat": "art. 56d ust. 4 pkt 2 lit. a",
+      "przed": null,
+      "po": "numeru identyfikacji podatkowej (NIP) nabywcy,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56d/ust_4/pkt_2/lit_a",
+      "cytat": "art. 56d ust. 4 pkt 2 lit. a",
+      "przed": "numeru identyfikacji podatkowej (NIP) nabywcy,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56d/ust_4/pkt_2/lit_b@wejdzie_w_zycie",
+      "cytat": "art. 56d ust. 4 pkt 2 lit. b",
+      "przed": null,
+      "po": "właściwego rejestru oraz numeru i daty rejestracji nabywcy,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56d/ust_4/pkt_2/lit_b",
+      "cytat": "art. 56d ust. 4 pkt 2 lit. b",
+      "przed": "właściwego rejestru oraz numeru i daty rejestracji nabywcy,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56d/ust_4/pkt_2/lit_c@wejdzie_w_zycie",
+      "cytat": "art. 56d ust. 4 pkt 2 lit. c",
+      "przed": null,
+      "po": "numeru księgi wieczystej nieruchomości objętej umową,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56d/ust_4/pkt_2/lit_c",
+      "cytat": "art. 56d ust. 4 pkt 2 lit. c",
+      "przed": "numeru księgi wieczystej nieruchomości objętej umową,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56d/ust_4/pkt_2/lit_d@wejdzie_w_zycie",
+      "cytat": "art. 56d ust. 4 pkt 2 lit. d",
+      "przed": null,
+      "po": "danych i informacji, o których mowa w art. 50 ust. 2 pkt 5 lit. o oraz art. 56b ust. 3 pkt 2 lit. b;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56d/ust_4/pkt_2/lit_d",
+      "cytat": "art. 56d ust. 4 pkt 2 lit. d",
+      "przed": "danych i informacji, o których mowa w art. 50 ust. 2 pkt 5 lit. o oraz art. 56b ust. 3 pkt 2 lit. b;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56d/ust_4/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 56d ust. 4 pkt 3",
+      "przed": null,
+      "po": "z dniem zakończenia działania Portalu DOM – w przypadku pozostałych danych i informacji.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56d/ust_4/pkt_3",
+      "cytat": "art. 56d ust. 4 pkt 3",
+      "przed": "z dniem zakończenia działania Portalu DOM – w przypadku pozostałych danych i informacji.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56e@wejdzie_w_zycie",
+      "cytat": "art. 56e",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56e",
+      "cytat": "art. 56e",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56e/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 56e ust. 1",
+      "przed": null,
+      "po": "Ubezpieczeniowy Fundusz Gwarancyjny generuje lub opracowuje informacje statystyczne, o których mowa w art. 56a ust. 2 pkt 2, i udostępnia je: – w celu realizacji ustawowych zadań tych podmiotów, przyczyniających się do prowadzenia polityki sprzyjającej zaspokojeniu potrzeb mieszkaniowych obywateli.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56e/ust_1",
+      "cytat": "art. 56e ust. 1",
+      "przed": "Ubezpieczeniowy Fundusz Gwarancyjny generuje lub opracowuje informacje statystyczne, o których mowa w art. 56a ust. 2 pkt 2, i udostępnia je: – w celu realizacji ustawowych zadań tych podmiotów, przyczyniających się do prowadzenia polityki sprzyjającej zaspokojeniu potrzeb mieszkaniowych obywateli.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56e/ust_1/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 56e ust. 1 pkt 1",
+      "przed": null,
+      "po": "Prezesowi Rady Ministrów,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56e/ust_1/pkt_1",
+      "cytat": "art. 56e ust. 1 pkt 1",
+      "przed": "Prezesowi Rady Ministrów,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56e/ust_1/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 56e ust. 1 pkt 2",
+      "przed": null,
+      "po": "ministrowi właściwemu do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56e/ust_1/pkt_2",
+      "cytat": "art. 56e ust. 1 pkt 2",
+      "przed": "ministrowi właściwemu do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56e/ust_1/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 56e ust. 1 pkt 3",
+      "przed": null,
+      "po": "ministrowi właściwemu do spraw wewnętrznych,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56e/ust_1/pkt_3",
+      "cytat": "art. 56e ust. 1 pkt 3",
+      "przed": "ministrowi właściwemu do spraw wewnętrznych,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56e/ust_1/pkt_4@wejdzie_w_zycie",
+      "cytat": "art. 56e ust. 1 pkt 4",
+      "przed": null,
+      "po": "ministrowi właściwemu do spraw finansów publicznych,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56e/ust_1/pkt_4",
+      "cytat": "art. 56e ust. 1 pkt 4",
+      "przed": "ministrowi właściwemu do spraw finansów publicznych,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56e/ust_1/pkt_5@wejdzie_w_zycie",
+      "cytat": "art. 56e ust. 1 pkt 5",
+      "przed": null,
+      "po": "Szefowi Krajowej Administracji Skarbowej, dyrektorowi izby administracji skarbowej, naczelnikowi urzędu skarbowego lub naczelnikowi urzędu celno-skarbowego,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56e/ust_1/pkt_5",
+      "cytat": "art. 56e ust. 1 pkt 5",
+      "przed": "Szefowi Krajowej Administracji Skarbowej, dyrektorowi izby administracji skarbowej, naczelnikowi urzędu skarbowego lub naczelnikowi urzędu celno-skarbowego,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56e/ust_1/pkt_6@wejdzie_w_zycie",
+      "cytat": "art. 56e ust. 1 pkt 6",
+      "przed": null,
+      "po": "Prezesowi Urzędu Ochrony Konkurencji i Konsumentów,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56e/ust_1/pkt_6",
+      "cytat": "art. 56e ust. 1 pkt 6",
+      "przed": "Prezesowi Urzędu Ochrony Konkurencji i Konsumentów,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56e/ust_1/pkt_7@wejdzie_w_zycie",
+      "cytat": "art. 56e ust. 1 pkt 7",
+      "przed": null,
+      "po": "Prezesowi Narodowego Banku Polskiego,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56e/ust_1/pkt_7",
+      "cytat": "art. 56e ust. 1 pkt 7",
+      "przed": "Prezesowi Narodowego Banku Polskiego,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56e/ust_1/pkt_8@wejdzie_w_zycie",
+      "cytat": "art. 56e ust. 1 pkt 8",
+      "przed": null,
+      "po": "Prezesowi Głównego Urzędu Statystycznego",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56e/ust_1/pkt_8",
+      "cytat": "art. 56e ust. 1 pkt 8",
+      "przed": "Prezesowi Głównego Urzędu Statystycznego",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56e/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 56e ust. 2",
+      "przed": null,
+      "po": "Informacje statystyczne, o których mowa w art. 56a ust. 2 pkt 2, są generowane lub opracowywane i udostępniane w postaci, która uniemożliwia identyfikację nabywcy i nieruchomości.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56e/ust_2",
+      "cytat": "art. 56e ust. 2",
+      "przed": "Informacje statystyczne, o których mowa w art. 56a ust. 2 pkt 2, są generowane lub opracowywane i udostępniane w postaci, która uniemożliwia identyfikację nabywcy i nieruchomości.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56e/ust_3@wejdzie_w_zycie",
+      "cytat": "art. 56e ust. 3",
+      "przed": null,
+      "po": "Informacje statystyczne, o których mowa w art. 56a ust. 2 pkt 2, są generowane lub opracowywane i udostępniane podmiotowi, o którym mowa w ust. 1, na jego wniosek złożony w postaci elektronicznej opatrzony kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56e/ust_3",
+      "cytat": "art. 56e ust. 3",
+      "przed": "Informacje statystyczne, o których mowa w art. 56a ust. 2 pkt 2, są generowane lub opracowywane i udostępniane podmiotowi, o którym mowa w ust. 1, na jego wniosek złożony w postaci elektronicznej opatrzony kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56e/ust_4@wejdzie_w_zycie",
+      "cytat": "art. 56e ust. 4",
+      "przed": null,
+      "po": "Informacje statystyczne, o których mowa w art. 56a ust. 2 pkt 2, są udostępniane podmiotowi, o którym mowa w ust. 1 pkt 1–7, w postaci elektronicznej za pomocą środków komunikacji elektronicznej na zasadach określonych w ustawie z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160).",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56e/ust_4",
+      "cytat": "art. 56e ust. 4",
+      "przed": "Informacje statystyczne, o których mowa w art. 56a ust. 2 pkt 2, są udostępniane podmiotowi, o którym mowa w ust. 1 pkt 1–7, w postaci elektronicznej za pomocą środków komunikacji elektronicznej na zasadach określonych w ustawie z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160).",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56e/ust_5@wejdzie_w_zycie",
+      "cytat": "art. 56e ust. 5",
+      "przed": null,
+      "po": "Udostępnianie informacji statystycznych, o których mowa w art. 56a ust. 2 pkt 2, podmiotowi, o którym mowa w ust. 1 pkt 8, odbywa się na zasadach określonych w art. 13 ust. 1 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799, z 2025 r. poz. 1792 oraz z 2026 r. poz. 507 i 548).",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56e/ust_5",
+      "cytat": "art. 56e ust. 5",
+      "przed": "Udostępnianie informacji statystycznych, o których mowa w art. 56a ust. 2 pkt 2, podmiotowi, o którym mowa w ust. 1 pkt 8, odbywa się na zasadach określonych w art. 13 ust. 1 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799, z 2025 r. poz. 1792 oraz z 2026 r. poz. 507 i 548).",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56f@wejdzie_w_zycie",
+      "cytat": "art. 56f",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56f",
+      "cytat": "art. 56f",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56f/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 56f ust. 1",
+      "przed": null,
+      "po": "Ubezpieczeniowy Fundusz Gwarancyjny upublicznia w Portalu DOM, w tym na mapie, następujące informacje statystyczne: – z możliwością dokonania przez użytkownika Portalu DOM dyspozycji ich zawężenia do wybranej lokalizacji, charakterystyki nieruchomości lub transakcji oraz okresu niedłuższego niż dwa lata poprzedzające dokonanie dyspozycji takiego zawężenia.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56f/ust_1",
+      "cytat": "art. 56f ust. 1",
+      "przed": "Ubezpieczeniowy Fundusz Gwarancyjny upublicznia w Portalu DOM, w tym na mapie, następujące informacje statystyczne: – z możliwością dokonania przez użytkownika Portalu DOM dyspozycji ich zawężenia do wybranej lokalizacji, charakterystyki nieruchomości lub transakcji oraz okresu niedłuższego niż dwa lata poprzedzające dokonanie dyspozycji takiego zawężenia.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56f/ust_1/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 56f ust. 1 pkt 1",
+      "przed": null,
+      "po": "o średnich cenach transakcyjnych lokali mieszkalnych albo domów jednorodzinnych lub średnich cenach transakcyjnych m² powierzchni użytkowej lokali mieszkalnych albo domów jednorodzinnych, lub medianach tych cen transakcyjnych oraz",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56f/ust_1/pkt_1",
+      "cytat": "art. 56f ust. 1 pkt 1",
+      "przed": "o średnich cenach transakcyjnych lokali mieszkalnych albo domów jednorodzinnych lub średnich cenach transakcyjnych m² powierzchni użytkowej lokali mieszkalnych albo domów jednorodzinnych, lub medianach tych cen transakcyjnych oraz",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56f/ust_1/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 56f ust. 1 pkt 2",
+      "przed": null,
+      "po": "o liczbie transakcji, z których pochodzą ceny transakcyjne uwzględnione przy generowaniu informacji, o których mowa w pkt 1",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56f/ust_1/pkt_2",
+      "cytat": "art. 56f ust. 1 pkt 2",
+      "przed": "o liczbie transakcji, z których pochodzą ceny transakcyjne uwzględnione przy generowaniu informacji, o których mowa w pkt 1",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56f/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 56f ust. 2",
+      "przed": null,
+      "po": "Położenie nieruchomości w celu upublicznienia na mapie informacji statystycznych, o których mowa w ust. 1, jest ustalane przez Ubezpieczeniowy Fundusz Gwarancyjny w szczególności na podstawie numeru działki i identyfikatora działki.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56f/ust_2",
+      "cytat": "art. 56f ust. 2",
+      "przed": "Położenie nieruchomości w celu upublicznienia na mapie informacji statystycznych, o których mowa w ust. 1, jest ustalane przez Ubezpieczeniowy Fundusz Gwarancyjny w szczególności na podstawie numeru działki i identyfikatora działki.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56f/ust_3@wejdzie_w_zycie",
+      "cytat": "art. 56f ust. 3",
+      "przed": null,
+      "po": "Przy generowaniu informacji statystycznych, o których mowa w ust. 1, nie uwzględnia się danych i informacji o umowach przenoszących na nabywcę własność nieruchomości, jeżeli te umowy zostały zawarte w celu realizacji roszczeń wynikających z umów, o których mowa w art. 2 ust. 1.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56f/ust_3",
+      "cytat": "art. 56f ust. 3",
+      "przed": "Przy generowaniu informacji statystycznych, o których mowa w ust. 1, nie uwzględnia się danych i informacji o umowach przenoszących na nabywcę własność nieruchomości, jeżeli te umowy zostały zawarte w celu realizacji roszczeń wynikających z umów, o których mowa w art. 2 ust. 1.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56f/ust_4@wejdzie_w_zycie",
+      "cytat": "art. 56f ust. 4",
+      "przed": null,
+      "po": "Informacje statystyczne, o których mowa w ust. 1, są upubliczniane, jeżeli dla łącznie wybranych przez użytkownika Portalu DOM lokalizacji, okresu i charakterystyki nieruchomości lub transakcji są spełnione łącznie następujące warunki:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56f/ust_4",
+      "cytat": "art. 56f ust. 4",
+      "przed": "Informacje statystyczne, o których mowa w ust. 1, są upubliczniane, jeżeli dla łącznie wybranych przez użytkownika Portalu DOM lokalizacji, okresu i charakterystyki nieruchomości lub transakcji są spełnione łącznie następujące warunki:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56f/ust_4/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 56f ust. 4 pkt 1",
+      "przed": null,
+      "po": "liczba lokali mieszkalnych albo domów jednorodzinnych jest nieniższa niż sześć;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56f/ust_4/pkt_1",
+      "cytat": "art. 56f ust. 4 pkt 1",
+      "przed": "liczba lokali mieszkalnych albo domów jednorodzinnych jest nieniższa niż sześć;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56f/ust_4/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 56f ust. 4 pkt 2",
+      "przed": null,
+      "po": "liczba różnych nabywców jest nieniższa niż sześć.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56f/ust_4/pkt_2",
+      "cytat": "art. 56f ust. 4 pkt 2",
+      "przed": "liczba różnych nabywców jest nieniższa niż sześć.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2021/1177#art_56f/ust_5@wejdzie_w_zycie",
+      "cytat": "art. 56f ust. 5",
+      "przed": null,
+      "po": "Upublicznianie informacji statystycznych zgodnie z ust. 1 następuje w sposób, który uniemożliwia identyfikację nabywców i nieruchomości.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2021/1177#art_56f/ust_5",
+      "cytat": "art. 56f ust. 5",
+      "przed": "Upublicznianie informacji statystycznych zgodnie z ust. 1 następuje w sposób, który uniemożliwia identyfikację nabywców i nieruchomości.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2021/1177#zal_13",
+      "cytat": "zał.",
+      "przed": "(Dz. U. z 2026 r. poz. 880)\nWZÓR\nStan na dzień sporządzenia prospektu informacyjnego\nData\nsporządzenia\nprospektu\nPROSPEKT INFORMACYJNY\nCZĘŚĆ OGÓLNA\nI. DANE IDENTYFIKACYJNE I KONTAKTOWE DOTYCZĄCE DEWELOPERA\n⁣1,3⁣DANE DEWELOPERA\nDeweloper\t⁣1,2⁣Dane identyfikacyjne (firma, forma prawna, numer Krajowego Rejestru Sądowego lub numer wpisu do Centralnej Ewidencji i Działalności Gospodarczej)\nAdres\tAdres miejsca wykonywania działalności gospodarczej, adres siedziby i adres jednorodzinnych\tpunktów, w których jest przedstawiana oferta lokali mieszkalnych albo domów\nNumer NIP i REGON\tNIP, o ile został nadany\tREGON, o ile taki posiada\nNumer telefonu\t⁣1,2⁣\nAdres poczty elektronicznej\t⁣1,2⁣\nNumer faksu\t⁣1,2⁣\nAdres strony internetowej dewelopera\t⁣1,2⁣\nII. DOŚWIADCZENIE DEWELOPERA\n⁣1,1⁣HISTORIA I UDOKUMENTOWANE DOŚWIADCZENIE DEWELOPERA\ntrzy ukończone przedsięwzięcia deweloperskie, w tym ostatnie)\tPRZYKŁAD UKOŃCZONEGO PRZEDSIĘWZIĘCIA DEWELOPERSKIEGO (należy wskazać, o ile istnieją,\nAdres\t\nData rozpoczęcia\t\nData wydania decyzji o pozwoleniu na użytkowanie\t\n⁣1,2⁣PRZYKŁAD INNEGO UKOŃCZONEGO PRZEDSIĘWZIĘCIA DEWELOPERSKIEGO\n⁣1,2⁣Adres\n⁣1,2⁣Data rozpoczęcia\n⁣1,2⁣Data wydania decyzji o pozwoleniu na użytkowanie\n⁣1,2⁣PRZYKŁAD OSTATNIEGO UKOŃCZONEGO PRZEDSIĘWZIĘCIA DEWELOPERSKIEGO\n⁣1,2⁣Adres\n⁣1,2⁣Data rozpoczęcia\n⁣1,2⁣Data wydania decyzji o pozwoleniu na użytkowanie\nCzy przeciwko deweloperowi prowadzono lub prowadzi się postępowania egzekucyjne na kwotę powyżej 100 000 zł\t\nIII. INFORMACJE DOTYCZĄCE NIERUCHOMOŚCI I PRZEDSIĘWZIĘCIA DEWELOPERSKIEGO\n⁣1,2⁣INFORMACJE DOTYCZĄCE GRUNTU I ZAGOSPODAROWANIA PRZESTRZENNEGO TERENU\nAdres, numer działki ewidencyjnej i numer obrębu ewidencyjnego\t\nNumer księgi wieczystej\t\nIstniejące obciążenia hipoteczne nieruchomości lub wnioski o wpis w dziale czwartym księgi wieczystej\t\nJeżeli działka nie posiada adresu, należy opisowo określić jej położenie.\nW przypadku braku księgi wieczystej informacja o powierzchni działki i stanie prawnym nieruchomości\t⁣1,2⁣\nInformacje dotyczące obiektów istniejących położonych w sąsiedztwie inwestycji i wpływających na warunki życia\t⁣1,2⁣Uwarunkowania lokalizacji inwestycji wynikające z istniejącego stanu użytkowania terenów sąsiednich (np. z funkcji terenu, stref ochronnych, uciążliwości)\n⁣4,1⁣Akty planowania przestrzennego i inne akty prawne na terenie objętym przedsięwzięciem deweloperskim lub zadaniem inwestycyjnym\tPlan ogólny gminy\t⁣4,1⁣Numer i data aktu prawnego, nazwa organu oraz miejsce publikacji\n⁣1,1⁣Miejscowy plan zagospodarowania przestrzennego\n⁣1,1⁣Miejscowy plan odbudowy\n⁣1,1⁣Inne\n⁣8,1⁣Ustalenia obowiązującego miejscowego planu zagospodarowania przestrzennego dla terenu objętego przedsięwzięciem deweloperskim lub zadaniem inwestycyjnym\tPrzeznaczenie terenu\t\nMaksymalna intensywność zabudowy\t\nMaksymalna i minimalna nadziemna intensywność zabudowy\t\nMaksymalna powierzchnia zabudowy\t\nMaksymalna wysokość zabudowy\t\nMinimalny udział procentowy powierzchni biologicznie czynnej\t\nMinimalna liczba miejsc do parkowania\t\nWarunki ochrony środowiska i zdrowia ludzi, przyrody i krajobrazu\t\n⁣5,1⁣\tWymagania dotyczące zabudowy i zagospodarowania terenu położonego na obszarach szczególnego zagrożenia powodzią\t\nWarunki ochrony dziedzictwa kulturowego i zabytków oraz dóbr kultury współczesnej\t\nWymagania dotyczące ochrony innych terenów lub obiektów podlegających ochronie na podstawie przepisów odrębnych\t\nWarunki i szczegółowe zasady obsługi w zakresie komunikacji\t\nWarunki i szczegółowe zasady obsługi w zakresie infrastruktury technicznej\t\n⁣7,1⁣Ustalenia obowiązującego miejscowego planu zagospodarowania przestrzennego dla działek lub ich fragmentów, znajdujących się w odległości do 100 m od granicy terenu objętego przedsięwzięciem deweloperskim lub zadaniem inwestycyjnym\tPrzeznaczenie terenu\t\nMaksymalna intensywność zabudowy\t\nMaksymalna i minimalna nadziemna intensywność zabudowy\t\nMaksymalna powierzchnia zabudowy\t\nMaksymalna wysokość zabudowy\t\nMinimalny udział procentowy powierzchni biologicznie czynnej\t\nMinimalna liczba miejsc do parkowania\t\n⁣6,1⁣Ustalenia decyzji o warunkach zabudowy albo decyzji o ustaleniu lokalizacji inwestycji celu publicznego dla terenu objętego przedsięwzięciem deweloperskim lub zadaniem inwestycyjnym w przypadku braku miejscowego planu zagospodarowania przestrzennego\tFunkcja zabudowy i zagospodarowania terenu\tSposób użytkowania obiektów budowlanych oraz zagospodarowania terenu\n⁣1,2⁣Cechy zabudowy i zagospodarowania terenu:\n⁣1,2⁣gabaryty\n⁣1,2⁣forma architektoniczna\n⁣1,2⁣usytuowanie linii zabudowy\n⁣1,2⁣intensywność wykorzystania terenu\n⁣9,1⁣\twarunki ochrony środowiska i zdrowia ludzi, przyrody i krajobrazu\t\nwymagania dotyczące zabudowy i zagospodarowania terenu położonego na obszarach szczególnego zagrożenia powodzią\t\nwarunki ochrony dziedzictwa kulturowego i zabytków oraz dóbr kultury współczesnej\t\nwymagania dotyczące ochrony innych terenów lub obiektów podlegających ochronie na podstawie przepisów odrębnych\t\nwarunki i szczegółowe zasady obsługi w zakresie komunikacji\t\nwarunki i szczegółowe zasady obsługi w zakresie infrastruktury technicznej\t\nminimalny udział procentowy powierzchni biologicznie czynnej\t\nnadziemna intensywność zabudowy\t\nwysokość zabudowy\t\n⁣8,1⁣Informacje dotyczące przewidzianych inwestycji w promieniu 1 km od terenu objętego przedsięwzięciem deweloperskim lub zadaniem inwestycyjnym, zawarte w:\tmiejscowych planach zagospodarowania przestrzennego\t\ndecyzjach o warunkach zabudowy i zagospodarowania terenu\t\ndecyzjach o środowiskowych uwarunkowaniach\t\nuchwałach o obszarach ograniczonego użytkowania\t\nmiejscowych planach odbudowy\t\nmapach zagrożenia powodziowego i mapach ryzyka powodziowego\t\n⁣1,2⁣Ustalenia decyzji w zakresie rozmieszczenia inwestycji celu publicznego, mogące mieć znaczenie dla terenu objętego przedsięwzięciem deweloperskim lub zadaniem inwestycyjnym:\n⁣1,2⁣decyzja o zezwoleniu na realizację inwestycji drogowej\n⁣10,1⁣\tdecyzja o ustaleniu lokalizacji linii kolejowej\t\ndecyzja o zezwoleniu na realizację inwestycji w zakresie lotniska użytku publicznego\t\ndecyzja o pozwoleniu na realizację inwestycji w zakresie budowli przeciwpowodziowych\t\ndecyzja o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej\t\ndecyzja o ustaleniu lokalizacji strategicznej inwestycji w zakresie sieci przesyłowej\t\ndecyzja o ustaleniu lokalizacji regionalnej sieci szerokopasmowej\t\ndecyzja o ustaleniu lokalizacji inwestycji w zakresie Centralnego Portu Komunikacyjnego\t\ndecyzja o zezwoleniu na realizację inwestycji w zakresie infrastruktury dostępowej\t\ndecyzja o ustaleniu lokalizacji strategicznej inwestycji w sektorze naftowym\t\ndecyzja o ustaleniu lokalizacji strategicznej inwestycji w sektorze naftowym\t\n⁣1,3⁣INFORMACJE DOTYCZĄCE BUDYNKU\nCzy jest pozwolenie na budowę\ttak*\tnie*\nCzy pozwolenie na budowę jest ostateczne\ttak*\tnie*\nCzy pozwolenie na budowę jest zaskarżone\ttak*\tnie*\n⁣1,3⁣Numer pozwolenia na budowę oraz nazwa organu, który je wydał\n⁣1,3⁣Data uprawomocnienia się decyzji o pozwoleniu na użytkowanie budynku\nNumer zgłoszenia budowy, o której mowa w art. 29 ust. 1 pkt 1 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605 i 646), oraz oznaczenie organu, do którego dokonano zgłoszenia, wraz z informacją o braku wniesienia sprzeciwu przez ten organ\t⁣1,2⁣\nData zakończenia budowy domu jednorodzinnego\t⁣1,2⁣\nPlanowany termin rozpoczęcia i zakończenia robót budowlanych\t⁣1,2⁣\n⁣2,1⁣Opis przedsięwzięcia deweloperskiego lub zadania inwestycyjnego\tLiczba budynków\t\nRozmieszczenie budynków na nieruchomości (należy podać minimalny odstęp między budynkami)\t\nSposób pomiaru powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego\t⁣1,2⁣\n⁣2,1⁣Zamierzony sposób i procentowy udział źródeł finansowania przedsięwzięcia deweloperskiego lub zadania inwestycyjnego\t⁣1,2⁣Rodzaj posiadanych środków finansowych – kredyt, środki własne, inne\n⁣1,2⁣W następujących instytucjach finansowych (wypełnia się w przypadku kredytu)\n⁣2,1⁣Środki ochrony nabywców\tOtwarty mieszkaniowy rachunek powierniczy*\tZamknięty mieszkaniowy rachunek powierniczy*\n⁣1,2⁣Wysokość stawki procentowej, według której jest obliczana kwota składki na Deweloperski Fundusz Gwarancyjny\nW szczególności imię i nazwisko albo firma właściciela lub użytkownika wieczystego oraz istniejące obciążenia na\nnieruchomości.\nW szczególności obiekty generujące uciążliwości zapachowe, hałasowe, świetlne.\nAkty prawne (rozporządzenia, zarządzenia, uchwały) w sprawach:\n1) dotyczących Inwestycji, Inwestycji Towarzyszących oraz obszaru otoczenia CPK,\n2) lokalizacji inwestycji mieszkaniowej lub inwestycji towarzyszącej,\n3) ustanowienia form ochrony przyrody lub ich otulin (parku narodowego, rezerwatu przyrody, parku krajobrazowego,\nobszaru chronionego krajobrazu, obszaru Natura 2000, pomnika przyrody, stanowiska dokumentacyjnego, użytku\nekologicznego, zespołu przyrodniczo-krajobrazowego, ochrony gatunkowej roślin, zwierząt i grzybów),\n4) ustanowienia strefy ochronnej terenu ochrony bezpośredniej i terenu ochrony pośredniej ujęcia wody,\n5) wyznaczenia obszarów cichych w aglomeracji lub obszarów cichych poza aglomeracją,\n6) utworzenia obszaru ograniczonego użytkowania,\n7) uznania zabytku za pomnik historii,\n8) określenia granic obszaru Pomnika Zagłady i jego strefy ochronnej, utworzenia parku kulturowego,\n9) ustalenia zasad i warunków sytuowania obiektów małej architektury, tablic reklamowych i urządzeń reklamowych\noraz ogrodzeń, ich gabarytów, standardów jakościowych oraz rodzajów materiałów budowlanych.\nW przypadku braku miejscowego planu zagospodarowania przestrzennego umieszcza się informację „Brak planu”.\nWskazane inwestycje dotyczą w szczególności budowy lub rozbudowy dróg, budowy linii szynowych oraz\nprzewidzianych korytarzy powietrznych, inwestycji komunalnych, takich jak: oczyszczalnie ścieków, spalarnie śmieci,\nwysypiska, cmentarze.\nZgodnie z art. 48 ust. 6 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu\njednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (Dz. U. z 2026 r. poz. 880) wysokość składki jest\nwyliczana według stawki procentowej obowiązującej w dniu rozpoczęcia sprzedaży lokali mieszkalnych lub domów\njednorodzinnych w ramach danego przedsięwzięcia deweloperskiego lub zadania inwestycyjnego. Natomiast stawkę\nprocentową określa akt wykonawczy wydany na podstawie art. 48 ust. 8 ustawy z dnia 20 maja 2021 r. o ochronie praw\nnabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym.\n* Niepotrzebne skreślić.\nGłówne zasady funkcjonowania wybranego rodzaju zabezpieczenia środków nabywcy\t\nNazwa instytucji zapewniającej bezpieczeństwo środków nabywcy\t\nHarmonogram przedsięwzięcia deweloperskiego lub zadania inwestycyjnego\t\nDopuszczenie waloryzacji ceny oraz określenie zasad waloryzacji\t\nFUNDUSZU GWARANCYJNYM\tWARUNKI ODSTĄPIENIA OD UMOWY DEWELOPERSKIEJ LUB UMOWY, O KTÓREJ MOWA W ART. 2 UST. 1 PKT 2, 3 LUB 5 USTAWY Z DNIA 20 MAJA 2021 r. O OCHRONIE PRAW NABYWCY LOKALU MIESZKALNEGO LUB DOMU JEDNORODZINNEGO ORAZ DEWELOPERSKIM\n⁣1,2⁣Warunki, na jakich można odstąpić od umowy deweloperskiej lub jednej z umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym\nINNE INFORMACJE\t\nI. Informacja:\t\n1) z domem jednorodzinnym obciążenie istnieje;\to zgodzie banku, kasy lub innego wierzyciela hipotecznego na bezobciążeniowe ustanowienie odrębnej własności lokalu mieszkalnego i przeniesienie jego własności na nabywcę po wpłacie pełnej ceny przez nabywcę lub zobowiązaniu do jej udzielenia, jeżeli takie obciążenie istnieje, albo zgodzie banku, kasy lub innego wierzyciela hipotecznego na bezobciążeniowe przeniesienie na nabywcę własności nieruchomości wraz lub użytkowania wieczystego nieruchomości gruntowej i własności domu jednorodzinnego stanowiącego odrębną nieruchomość, lub przeniesienie ułamkowej części własności nieruchomości wraz z prawem do wyłącznego korzystania z części nieruchomości służącej zaspokajaniu potrzeb mieszkaniowych po wpłacie pełnej ceny przez nabywcę lub zobowiązaniu do jej udzielenia, jeżeli takie\n2)\tw przypadku umów, o których mowa w art. 2 ust. 2 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym – o zgodzie banku, kasy lub innego wierzyciela hipotecznego na bezobciążeniowe przeniesienie własności lokalu użytkowego na nabywcę po wpłacie pełnej ceny przez nabywcę lub zobowiązaniu do udzielenia takiej zgody, jeżeli takie obciążenie istnieje, albo zgodzie banku, kasy lub innego wierzyciela hipotecznego na bezobciążeniowe przeniesienie na nabywcę ułamkowej części własności lokalu użytkowego po wpłacie pełnej ceny przez nabywcę lub zobowiązaniu do udzielenia takiej zgody, jeżeli takie obciążenie istnieje.\nII. Informacja o możliwości zapoznania się w lokalu przedsiębiorstwa przez osobę zainteresowaną zawarciem umowy\nodpowiednio do zakresu umowy z:\n1) aktualnym stanem księgi wieczystej prowadzonej dla nieruchomości;\n2) aktualnym odpisem, wyciągiem, zaświadczeniem lub wydrukiem komputerowym z Centralnej Informacji\nKrajowego Rejestru Sądowego, jeżeli podmiot podlega wpisowi do Krajowego Rejestru Sądowego, albo\naktualnym zaświadczeniem o wpisie do Centralnej Ewidencji i Informacji o Działalności Gospodarczej;\n3) pozwoleniem na budowę albo zgłoszeniem budowy, o którym mowa w art. 29 ust. 1 pkt 1 ustawy z dnia 7 lipca\n1994 r. – Prawo budowlane, do którego organ administracji architektoniczno-budowlanej nie wniósł sprzeciwu;\n4) sprawozdaniem finansowym dewelopera za ostatnie dwa lata, a w przypadku:\na) prowadzenia działalności przez okres krótszy niż dwa lata – sprawozdaniem finansowym za okres\nostatniego roku,\nb) realizacji inwestycji przez spółkę celową – sprawozdaniem spółki dominującej oraz spółki celowej;\n5) projektem budowlanym;\n6) decyzją o pozwoleniu na użytkowanie budynku lub zawiadomieniem o zakończeniu budowy, do którego\norgan nadzoru budowlanego nie wniósł sprzeciwu;\n7) zaświadczeniem o samodzielności lokalu;\n8) aktem ustanowienia odrębnej własności lokalu;\n9) dokumentem potwierdzającym:\na) zgodę banku, kasy lub innego wierzyciela hipotecznego na bezobciążeniowe ustanowienie odrębnej\nwłasności lokalu mieszkalnego i przeniesienie jego własności na nabywcę po wpłacie pełnej ceny przez\nnabywcę lub zobowiązanie do jej udzielenia, jeżeli takie obciążenie istnieje, albo zgodę banku, kasy lub\ninnego wierzyciela hipotecznego na bezobciążeniowe przeniesienie na nabywcę własności nierucho-\nmości wraz z domem jednorodzinnym lub użytkowania wieczystego nieruchomości gruntowej\ni własności domu jednorodzinnego stanowiącego odrębną nieruchomość, lub przeniesienie ułamkowej\nczęści własności nieruchomości wraz z prawem do wyłącznego korzystania z części nieruchomości\nsłużącej zaspokajaniu potrzeb mieszkaniowych po wpłacie pełnej ceny przez nabywcę lub zobowiązanie\ndo jej udzielenia, jeżeli takie obciążenie istnieje,\nb) w przypadku umów, o których mowa w art. 2 ust. 2 ustawy z dnia 20 maja 2021 r. o ochronie praw\nnabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwaran-\ncyjnym – zgodę banku, kasy lub innego wierzyciela hipotecznego na bezobciążeniowe przeniesienie\nwłasności lokalu użytkowego na nabywcę po wpłacie pełnej ceny przez nabywcę lub zobowiązanie do\nudzielenia takiej zgody, jeżeli takie obciążenie istnieje, albo zgodę banku, kasy lub innego wierzyciela\nhipotecznego na bezobciążeniowe przeniesienie na nabywcę ułamkowej części własności lokalu\nużytkowego po wpłacie pełnej ceny przez nabywcę lub zobowiązanie do udzielenia takiej zgody, jeżeli\ntakie obciążenie istnieje.\nIII. Informacja:\nŚrodki pieniężne zgromadzone w ... [nazwa banku lub kasy prowadzących mieszkaniowy rachunek powierniczy],\nprowadzącym/prowadzącej otwarty mieszkaniowy rachunek powierniczy albo zamknięty mieszkaniowy rachunek\npowierniczy, są objęte ochroną obowiązkowego systemu gwarantowania depozytów na zasadach określonych\nw ustawie z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz\nprzymusowej restrukturyzacji (Dz. U. z 2026 r. poz. 620 i 644).\nInformacje podstawowe o obowiązkowym systemie gwarantowania depozytów:\n–\tochrona środków dotyczy sytuacji spełnienia warunku gwarancji wobec........................... [nazwa banku lub kasy prowadzących mieszkaniowy rachunek powierniczy],\n–\tw przypadku rachunku powierniczego deponentem (uprawnionym do środków gwarantowanych) jest każdy z powierzających, wgranicach wynikających z jego udziału wkwocie zgromadzonej na tym rachunku, a wgranicach pozostałej kwoty na rachunku prawo do środków gwarantowanych ma powiernik,\n–\tlimit gwarancyjny przypadający na jednego deponenta to równowartość w złotych 100 000 euro; w przypadkach określonychw art. 24 ust. 3i 4ustawyz dnia10 czerwca2016 r.o BankowymFunduszuGwarancyjnym,systemie gwarantowania depozytów oraz przymusowej restrukturyzacji, środki deponenta, w terminie 3 miesięcy od dnia ich wpływu na rachunek, objęte są gwarancjami ponad równowartość w złotych 100 000 euro,\n–\tpodstawą wyliczenia kwoty środków gwarantowanych należnej deponentowi jest suma wszystkich podlegających\nochronie należności tego deponenta od banku lub kasy, w tym należności z tytułu środków zgromadzonych na jego\nrachunkach osobistych i z tytułu jego udziału w środkach zgromadzonych na rachunku powierniczym,\n⁣1,1⁣– wypłata środków gwarantowanych – co do zasady – następuje w terminie 7 dni roboczych od dnia spełnienia warunku gwarancji wobec banku lub kasy,\n⁣1,1⁣– wypłata środków gwarantowanych jest dokonywana w złotych,\n⁣1,1⁣– ........................... [nazwa banku lub kasy prowadzących mieszkaniowy rachunek powierniczy] korzysta także z następujących znaków towarowych: ...........................\n⁣1,1⁣Dalsze informacje na temat systemu gwarantowania depozytów można uzyskać na stronie internetowej Bankowego Funduszu Gwarancyjnego: https://www.bfg.pl/.\n⁣1,1⁣Informacja zamieszczana w przypadku zawarcia umowy mieszkaniowego rachunku powierniczego z oddziałem instytucji kredytowej w rozumieniu art. 4 ust. 1 pkt 18 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, 176, 331, 340 i 644).\n⁣1,1⁣Oddział instytucji kredytowej w rozumieniu art. 4 ust. 1 pkt 18 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe jest objęty systemem gwarantowania państwa macierzystego, co oznacza, że nie mają do niego zastosowania przepisy ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji.\nIII.\nCZĘŚĆ INDYWIDUALNA\nCena lokalu mieszkalnego albo domu jednorodzinnego\t⁣1,2⁣\nPowierzchnia użytkowa lokalu mieszkalnego albo domu jednorodzinnego\t⁣1,2⁣\nCena m[2] powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego\t⁣1,2⁣\nTermin, do którego nastąpi przeniesienie prawa własności nieruchomości wynikającego z umowy deweloperskiej lub jednej z umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym\t⁣1,2⁣\n⁣3,1⁣Określenie położenia oraz istotnych cech domu jednorodzinnego albo budynku, w którym ma znajdować się lokal mieszkalny będący przedmiotem umowy rezerwacyjnej albo umowy deweloperskiej lub jednej z umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu\tLiczba kondygnacji\t\nTechnologia wykonania\t\nStandard prac wykończeniowych w części wspólnej budynku i terenie wokół niego, stanowiącym część wspólną nieruchomości\t\n⁣3,1⁣jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym\tLiczba lokali w budynku\t\nLiczba miejsc garażowych i postojowych\t\nDostępne media w budynku Dostęp do drogi publicznej\t\nOkreślenie usytuowania lokalu mieszkalnego w budynku, jeżeli przedsięwzięcie deweloperskie lub zadanie inwestycyjne dotyczy lokali mieszkalnych\t⁣1,2⁣\nOkreślenie powierzchni użytkowej i układu pomieszczeń oraz zakresu i standardu prac wykończeniowych, do których wykonania zobowiązuje się deweloper\t⁣1,2⁣\nData wydania zaświadczenia o samodzielności lokalu mieszkalnego\t⁣1,2⁣\nData ustanowienia odrębnej własności lokalu mieszkalnego\t⁣1,2⁣\nInformacje o lokalu użytkowym nabywanym równocześnie z lokalem mieszkalnym albo domem jednorodzinnym\t⁣1,2⁣\nCena lokalu użytkowego albo ułamkowej części własności lokalu użytkowego\t⁣1,2⁣\nTermin, do którego nastąpi przeniesienie prawa własności lokalu użytkowego albo ułamkowej części własności lokalu użytkowego\t⁣1,2⁣\nPodpis dewelopera albo osoby upoważnionej do reprezentacji dewelopera\n..............................................",
+      "po": "(Dz. U. z 2026 r. poz. 880)\nWZÓR\nStan na dzień sporządzenia prospektu informacyjnego\nData\nsporządzenia\nprospektu\nPROSPEKT INFORMACYJNY\nCZĘŚĆ OGÓLNA\nI. DANE IDENTYFIKACYJNE I KONTAKTOWE DOTYCZĄCE DEWELOPERA\n⁣1,3⁣DANE DEWELOPERA\nDeweloper\t⁣1,2⁣Dane identyfikacyjne (firma, forma prawna, numer Krajowego Rejestru Sądowego lub numer wpisu do Centralnej Ewidencji i Działalności Gospodarczej)\nAdres\tAdres miejsca wykonywania działalności gospodarczej, adres siedziby i adres jednorodzinnych\tpunktów, w których jest przedstawiana oferta lokali mieszkalnych albo domów\nNumer NIP i REGON\tNIP, o ile został nadany\tREGON, o ile taki posiada\nNumer telefonu\t⁣1,2⁣\nAdres poczty elektronicznej\t⁣1,2⁣\nNumer faksu\t⁣1,2⁣\nAdres strony internetowej dewelopera\t⁣1,2⁣\nII. DOŚWIADCZENIE DEWELOPERA\n⁣1,1⁣HISTORIA I UDOKUMENTOWANE DOŚWIADCZENIE DEWELOPERA\ntrzy ukończone przedsięwzięcia deweloperskie, w tym ostatnie)\tPRZYKŁAD UKOŃCZONEGO PRZEDSIĘWZIĘCIA DEWELOPERSKIEGO (należy wskazać, o ile istnieją,\nAdres\t\nData rozpoczęcia\t\nData wydania decyzji o pozwoleniu na użytkowanie\t\n⁣1,2⁣PRZYKŁAD INNEGO UKOŃCZONEGO PRZEDSIĘWZIĘCIA DEWELOPERSKIEGO\nAdres\t\nData rozpoczęcia\t\nData wydania decyzji o pozwoleniu na użytkowanie\t\n⁣1,2⁣PRZYKŁAD OSTATNIEGO UKOŃCZONEGO PRZEDSIĘWZIĘCIA DEWELOPERSKIEGO\n⁣1,2⁣Adres\n⁣1,2⁣Data rozpoczęcia\n⁣1,2⁣Data wydania decyzji o pozwoleniu na użytkowanie\nCzy przeciwko deweloperowi prowadzono lub prowadzi się postępowania egzekucyjne na kwotę powyżej 100 000 zł\t\nIII. INFORMACJE DOTYCZĄCE NIERUCHOMOŚCI I PRZEDSIĘWZIĘCIA DEWELOPERSKIEGO\n⁣1,2⁣INFORMACJE DOTYCZĄCE GRUNTU I ZAGOSPODAROWANIA PRZESTRZENNEGO TERENU\nAdres, numer działki ewidencyjnej i numer obrębu ewidencyjnego\t\nNumer księgi wieczystej\t\nIstniejące obciążenia hipoteczne nieruchomości lub wnioski o wpis w dziale czwartym księgi wieczystej\t\nJeżeli działka nie posiada adresu, należy opisowo określić jej położenie.\nW przypadku braku księgi wieczystej informacja o powierzchni działki i stanie prawnym nieruchomości\t⁣1,2⁣\nInformacje dotyczące obiektów istniejących położonych w sąsiedztwie inwestycji i wpływających na warunki życia\t⁣1,2⁣Uwarunkowania lokalizacji inwestycji wynikające z istniejącego stanu użytkowania terenów sąsiednich (np. z funkcji terenu, stref ochronnych, uciążliwości)\n⁣4,1⁣Akty planowania przestrzennego i inne akty prawne na terenie objętym przedsięwzięciem deweloperskim lub zadaniem inwestycyjnym\tPlan ogólny gminy\t⁣4,1⁣Numer i data aktu prawnego, nazwa organu oraz miejsce publikacji\n⁣1,1⁣Miejscowy plan zagospodarowania przestrzennego\n⁣1,1⁣Miejscowy plan odbudowy\n⁣1,1⁣Inne\n⁣8,1⁣Ustalenia obowiązującego miejscowego planu zagospodarowania przestrzennego dla terenu objętego przedsięwzięciem deweloperskim lub zadaniem inwestycyjnym\tPrzeznaczenie terenu\t\nMaksymalna intensywność zabudowy\t\nMaksymalna i minimalna nadziemna intensywność zabudowy\t\nMaksymalna powierzchnia zabudowy\t\nMaksymalna wysokość zabudowy\t\nMinimalny udział procentowy powierzchni biologicznie czynnej\t\nMinimalna liczba miejsc do parkowania\t\nWarunki ochrony środowiska i zdrowia ludzi, przyrody i krajobrazu\t\n⁣5,1⁣\tWymagania dotyczące zabudowy i zagospodarowania terenu położonego na obszarach szczególnego zagrożenia powodzią\t\nWarunki ochrony dziedzictwa kulturowego i zabytków oraz dóbr kultury współczesnej\t\nWymagania dotyczące ochrony innych terenów lub obiektów podlegających ochronie na podstawie przepisów odrębnych\t\nWarunki i szczegółowe zasady obsługi w zakresie komunikacji\t\nWarunki i szczegółowe zasady obsługi w zakresie infrastruktury technicznej\t\n⁣7,1⁣Ustalenia obowiązującego miejscowego planu zagospodarowania przestrzennego dla działek lub ich fragmentów, znajdujących się w odległości do 100 m od granicy terenu objętego przedsięwzięciem deweloperskim lub zadaniem inwestycyjnym\tPrzeznaczenie terenu\t\nMaksymalna intensywność zabudowy\t\nMaksymalna i minimalna nadziemna intensywność zabudowy\t\nMaksymalna powierzchnia zabudowy\t\nMaksymalna wysokość zabudowy\t\nMinimalny udział procentowy powierzchni biologicznie czynnej\t\nMinimalna liczba miejsc do parkowania\t\n⁣6,1⁣Ustalenia decyzji o warunkach zabudowy albo decyzji o ustaleniu lokalizacji inwestycji celu publicznego dla terenu objętego przedsięwzięciem deweloperskim lub zadaniem inwestycyjnym w przypadku braku miejscowego planu zagospodarowania przestrzennego\tFunkcja zabudowy i zagospodarowania terenu\tSposób użytkowania obiektów budowlanych oraz zagospodarowania terenu\n⁣1,2⁣Cechy zabudowy i zagospodarowania terenu:\n⁣1,2⁣gabaryty\n⁣1,2⁣forma architektoniczna\n⁣1,2⁣usytuowanie linii zabudowy\n⁣1,2⁣intensywność wykorzystania terenu\n⁣9,1⁣\twarunki ochrony środowiska i zdrowia ludzi, przyrody i krajobrazu\t\nwymagania dotyczące zabudowy i zagospodarowania terenu położonego na obszarach szczególnego zagrożenia powodzią\t\nwarunki ochrony dziedzictwa kulturowego i zabytków oraz dóbr kultury współczesnej\t\nwymagania dotyczące ochrony innych terenów lub obiektów podlegających ochronie na podstawie przepisów odrębnych\t\nwarunki i szczegółowe zasady obsługi w zakresie komunikacji\t\nwarunki i szczegółowe zasady obsługi w zakresie infrastruktury technicznej\t\nminimalny udział procentowy powierzchni biologicznie czynnej\t\nnadziemna intensywność zabudowy\t\nwysokość zabudowy\t\n⁣8,1⁣Informacje dotyczące przewidzianych inwestycji w promieniu 1 km od terenu objętego przedsięwzięciem deweloperskim lub zadaniem inwestycyjnym, zawarte w:\tmiejscowych planach zagospodarowania przestrzennego\t\ndecyzjach o warunkach zabudowy i zagospodarowania terenu\t\ndecyzjach o środowiskowych uwarunkowaniach\t\nuchwałach o obszarach ograniczonego użytkowania\t\nmiejscowych planach odbudowy\t\nmapach zagrożenia powodziowego i mapach ryzyka powodziowego\t\n⁣1,2⁣Ustalenia decyzji w zakresie rozmieszczenia inwestycji celu publicznego, mogące mieć znaczenie dla terenu objętego przedsięwzięciem deweloperskim lub zadaniem inwestycyjnym:\n⁣1,2⁣decyzja o zezwoleniu na realizację inwestycji drogowej\n⁣10,1⁣\tdecyzja o ustaleniu lokalizacji linii kolejowej\t\ndecyzja o zezwoleniu na realizację inwestycji w zakresie lotniska użytku publicznego\t\ndecyzja o pozwoleniu na realizację inwestycji w zakresie budowli przeciwpowodziowych\t\ndecyzja o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej\t\ndecyzja o ustaleniu lokalizacji strategicznej inwestycji w zakresie sieci przesyłowej\t\ndecyzja o ustaleniu lokalizacji regionalnej sieci szerokopasmowej\t\ndecyzja o ustaleniu lokalizacji inwestycji w zakresie Centralnego Portu Komunikacyjnego\t\ndecyzja o zezwoleniu na realizację inwestycji w zakresie infrastruktury dostępowej\t\ndecyzja o ustaleniu lokalizacji strategicznej inwestycji w sektorze naftowym\t\ndecyzja o ustaleniu lokalizacji strategicznej inwestycji w sektorze naftowym\t\n⁣1,3⁣INFORMACJE DOTYCZĄCE BUDYNKU\nCzy jest pozwolenie na budowę\ttak*\tnie*\nCzy pozwolenie na budowę jest ostateczne\ttak*\tnie*\nCzy pozwolenie na budowę jest zaskarżone\ttak*\tnie*\n⁣1,3⁣Numer pozwolenia na budowę oraz nazwa organu, który je wydał\n⁣1,3⁣Data uprawomocnienia się decyzji o pozwoleniu na użytkowanie budynku\nNumer zgłoszenia budowy, o której mowa w art. 29 ust. 1 pkt 1 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605 i 646), oraz oznaczenie organu, do którego dokonano zgłoszenia, wraz z informacją o braku wniesienia sprzeciwu przez ten organ\t⁣1,2⁣\nData zakończenia budowy domu jednorodzinnego\t⁣1,2⁣\nPlanowany termin rozpoczęcia i zakończenia robót budowlanych\t⁣1,2⁣\n⁣2,1⁣Opis przedsięwzięcia deweloperskiego lub zadania inwestycyjnego\tLiczba budynków\t\nRozmieszczenie budynków na nieruchomości (należy podać minimalny odstęp między budynkami)\t\nSposób pomiaru powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego\t⁣1,2⁣\n⁣2,1⁣Zamierzony sposób i procentowy udział źródeł finansowania przedsięwzięcia deweloperskiego lub zadania inwestycyjnego\t⁣1,2⁣Rodzaj posiadanych środków finansowych – kredyt, środki własne, inne\n⁣1,2⁣W następujących instytucjach finansowych (wypełnia się w przypadku kredytu)\n⁣2,1⁣Środki ochrony nabywców\tOtwarty mieszkaniowy rachunek powierniczy*\tZamknięty mieszkaniowy rachunek powierniczy*\n⁣1,2⁣Wysokość stawki procentowej, według której jest obliczana kwota składki na Deweloperski Fundusz Gwarancyjny\nW szczególności imię i nazwisko albo firma właściciela lub użytkownika wieczystego oraz istniejące obciążenia na\nnieruchomości.\nW szczególności obiekty generujące uciążliwości zapachowe, hałasowe, świetlne.\nAkty prawne (rozporządzenia, zarządzenia, uchwały) w sprawach:\n1) dotyczących Inwestycji, Inwestycji Towarzyszących oraz obszaru otoczenia CPK,\n2) lokalizacji inwestycji mieszkaniowej lub inwestycji towarzyszącej,\n3) ustanowienia form ochrony przyrody lub ich otulin (parku narodowego, rezerwatu przyrody, parku krajobrazowego,\nobszaru chronionego krajobrazu, obszaru Natura 2000, pomnika przyrody, stanowiska dokumentacyjnego, użytku\nekologicznego, zespołu przyrodniczo-krajobrazowego, ochrony gatunkowej roślin, zwierząt i grzybów),\n4) ustanowienia strefy ochronnej terenu ochrony bezpośredniej i terenu ochrony pośredniej ujęcia wody,\n5) wyznaczenia obszarów cichych w aglomeracji lub obszarów cichych poza aglomeracją,\n6) utworzenia obszaru ograniczonego użytkowania,\n7) uznania zabytku za pomnik historii,\n8) określenia granic obszaru Pomnika Zagłady i jego strefy ochronnej, utworzenia parku kulturowego,\n9) ustalenia zasad i warunków sytuowania obiektów małej architektury, tablic reklamowych i urządzeń reklamowych\noraz ogrodzeń, ich gabarytów, standardów jakościowych oraz rodzajów materiałów budowlanych.\nW przypadku braku miejscowego planu zagospodarowania przestrzennego umieszcza się informację „Brak planu”.\nWskazane inwestycje dotyczą w szczególności budowy lub rozbudowy dróg, budowy linii szynowych oraz\nprzewidzianych korytarzy powietrznych, inwestycji komunalnych, takich jak: oczyszczalnie ścieków, spalarnie śmieci,\nwysypiska, cmentarze.\nZgodnie z art. 48 ust. 6 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu\njednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (Dz. U. z 2026 r. poz. 880) wysokość składki jest\nwyliczana według stawki procentowej obowiązującej w dniu rozpoczęcia sprzedaży lokali mieszkalnych lub domów\njednorodzinnych w ramach danego przedsięwzięcia deweloperskiego lub zadania inwestycyjnego. Natomiast stawkę\nprocentową określa akt wykonawczy wydany na podstawie art. 48 ust. 8 ustawy z dnia 20 maja 2021 r. o ochronie praw\nnabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym.\n* Niepotrzebne skreślić.\nGłówne zasady funkcjonowania wybranego rodzaju zabezpieczenia środków nabywcy\t\nNazwa instytucji zapewniającej bezpieczeństwo środków nabywcy\t\nHarmonogram przedsięwzięcia deweloperskiego lub zadania inwestycyjnego\t\nDopuszczenie waloryzacji ceny oraz określenie zasad waloryzacji\t\nFUNDUSZU GWARANCYJNYM\tWARUNKI ODSTĄPIENIA OD UMOWY DEWELOPERSKIEJ LUB UMOWY, O KTÓREJ MOWA W ART. 2 UST. 1 PKT 2, 3 LUB 5 USTAWY Z DNIA 20 MAJA 2021 r. O OCHRONIE PRAW NABYWCY LOKALU MIESZKALNEGO LUB DOMU JEDNORODZINNEGO ORAZ DEWELOPERSKIM\n⁣1,2⁣Warunki, na jakich można odstąpić od umowy deweloperskiej lub jednej z umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym\nINNE INFORMACJE\t\nI. Informacja:\t\n1) z domem jednorodzinnym obciążenie istnieje;\to zgodzie banku, kasy lub innego wierzyciela hipotecznego na bezobciążeniowe ustanowienie odrębnej własności lokalu mieszkalnego i przeniesienie jego własności na nabywcę po wpłacie pełnej ceny przez nabywcę lub zobowiązaniu do jej udzielenia, jeżeli takie obciążenie istnieje, albo zgodzie banku, kasy lub innego wierzyciela hipotecznego na bezobciążeniowe przeniesienie na nabywcę własności nieruchomości wraz lub użytkowania wieczystego nieruchomości gruntowej i własności domu jednorodzinnego stanowiącego odrębną nieruchomość, lub przeniesienie ułamkowej części własności nieruchomości wraz z prawem do wyłącznego korzystania z części nieruchomości służącej zaspokajaniu potrzeb mieszkaniowych po wpłacie pełnej ceny przez nabywcę lub zobowiązaniu do jej udzielenia, jeżeli takie\n2)\tw przypadku umów, o których mowa w art. 2 ust. 2 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym – o zgodzie banku, kasy lub innego wierzyciela hipotecznego na bezobciążeniowe przeniesienie własności lokalu użytkowego na nabywcę po wpłacie pełnej ceny przez nabywcę lub zobowiązaniu do udzielenia takiej zgody, jeżeli takie obciążenie istnieje, albo zgodzie banku, kasy lub innego wierzyciela hipotecznego na bezobciążeniowe przeniesienie na nabywcę ułamkowej części własności lokalu użytkowego po wpłacie pełnej ceny przez nabywcę lub zobowiązaniu do udzielenia takiej zgody, jeżeli takie obciążenie istnieje.\nII. Informacja o możliwości zapoznania się w lokalu przedsiębiorstwa przez osobę zainteresowaną zawarciem umowy\nodpowiednio do zakresu umowy z:\n1) aktualnym stanem księgi wieczystej prowadzonej dla nieruchomości;\n2) aktualnym odpisem, wyciągiem, zaświadczeniem lub wydrukiem komputerowym z Centralnej Informacji\nKrajowego Rejestru Sądowego, jeżeli podmiot podlega wpisowi do Krajowego Rejestru Sądowego, albo\naktualnym zaświadczeniem o wpisie do Centralnej Ewidencji i Informacji o Działalności Gospodarczej;\n3) pozwoleniem na budowę albo zgłoszeniem budowy, o którym mowa w art. 29 ust. 1 pkt 1 ustawy z dnia 7 lipca\n1994 r. – Prawo budowlane, do którego organ administracji architektoniczno-budowlanej nie wniósł sprzeciwu;\n4) sprawozdaniem finansowym dewelopera za ostatnie dwa lata, a w przypadku:\na) prowadzenia działalności przez okres krótszy niż dwa lata – sprawozdaniem finansowym za okres\nostatniego roku,\nb) realizacji inwestycji przez spółkę celową – sprawozdaniem spółki dominującej oraz spółki celowej;\n5) projektem budowlanym;\n6) decyzją o pozwoleniu na użytkowanie budynku lub zawiadomieniem o zakończeniu budowy, do którego\norgan nadzoru budowlanego nie wniósł sprzeciwu;\n7) zaświadczeniem o samodzielności lokalu;\n8) aktem ustanowienia odrębnej własności lokalu;\n9) dokumentem potwierdzającym:\na) zgodę banku, kasy lub innego wierzyciela hipotecznego na bezobciążeniowe ustanowienie odrębnej\nwłasności lokalu mieszkalnego i przeniesienie jego własności na nabywcę po wpłacie pełnej ceny przez\nnabywcę lub zobowiązanie do jej udzielenia, jeżeli takie obciążenie istnieje, albo zgodę banku, kasy lub\ninnego wierzyciela hipotecznego na bezobciążeniowe przeniesienie na nabywcę własności nierucho-\nmości wraz z domem jednorodzinnym lub użytkowania wieczystego nieruchomości gruntowej\ni własności domu jednorodzinnego stanowiącego odrębną nieruchomość, lub przeniesienie ułamkowej\nczęści własności nieruchomości wraz z prawem do wyłącznego korzystania z części nieruchomości\nsłużącej zaspokajaniu potrzeb mieszkaniowych po wpłacie pełnej ceny przez nabywcę lub zobowiązanie\ndo jej udzielenia, jeżeli takie obciążenie istnieje,\nb) w przypadku umów, o których mowa w art. 2 ust. 2 ustawy z dnia 20 maja 2021 r. o ochronie praw\nnabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwaran-\ncyjnym – zgodę banku, kasy lub innego wierzyciela hipotecznego na bezobciążeniowe przeniesienie\nwłasności lokalu użytkowego na nabywcę po wpłacie pełnej ceny przez nabywcę lub zobowiązanie do\nudzielenia takiej zgody, jeżeli takie obciążenie istnieje, albo zgodę banku, kasy lub innego wierzyciela\nhipotecznego na bezobciążeniowe przeniesienie na nabywcę ułamkowej części własności lokalu\nużytkowego po wpłacie pełnej ceny przez nabywcę lub zobowiązanie do udzielenia takiej zgody, jeżeli\ntakie obciążenie istnieje.\nIII. Informacja:\nŚrodki pieniężne zgromadzone w ... [nazwa banku lub kasy prowadzących mieszkaniowy rachunek powierniczy],\nprowadzącym/prowadzącej otwarty mieszkaniowy rachunek powierniczy albo zamknięty mieszkaniowy rachunek\npowierniczy, są objęte ochroną obowiązkowego systemu gwarantowania depozytów na zasadach określonych\nw ustawie z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz\nprzymusowej restrukturyzacji (Dz. U. z 2026 r. poz. 620 i 644).\nInformacje podstawowe o obowiązkowym systemie gwarantowania depozytów:\n–\tochrona środków dotyczy sytuacji spełnienia warunku gwarancji wobec........................... [nazwa banku lub kasy prowadzących mieszkaniowy rachunek powierniczy],\n–\tw przypadku rachunku powierniczego deponentem (uprawnionym do środków gwarantowanych) jest każdy z powierzających, wgranicach wynikających z jego udziału wkwocie zgromadzonej na tym rachunku, a wgranicach pozostałej kwoty na rachunku prawo do środków gwarantowanych ma powiernik,\n–\tlimit gwarancyjny przypadający na jednego deponenta to równowartość w złotych 100 000 euro; w przypadkach określonychw art. 24 ust. 3i 4ustawyz dnia10 czerwca2016 r.o BankowymFunduszuGwarancyjnym,systemie gwarantowania depozytów oraz przymusowej restrukturyzacji, środki deponenta, w terminie 3 miesięcy od dnia ich wpływu na rachunek, objęte są gwarancjami ponad równowartość w złotych 100 000 euro,\n–\tpodstawą wyliczenia kwoty środków gwarantowanych należnej deponentowi jest suma wszystkich podlegających ochronienależnościtegodeponentaod bankulubkasy,w tym należnościz tytułu środkówzgromadzonychnajego rachunkach osobistych i z tytułu jego udziału w środkach zgromadzonych na rachunku powierniczym,\n–\twypłata środków gwarantowanych – co do zasady – następuje w terminie 7 dni roboczych od dnia spełnienia\nwarunku gwarancji wobec banku lub kasy,\n⁣1,1⁣– wypłata środków gwarantowanych jest dokonywana w złotych,\n⁣1,1⁣– ........................... [nazwa banku lub kasy prowadzących mieszkaniowy rachunek powierniczy] korzysta także z następujących znaków towarowych: ...........................\n⁣1,1⁣Dalsze informacje na temat systemu gwarantowania depozytów można uzyskać na stronie internetowej Bankowego Funduszu Gwarancyjnego: https://www.bfg.pl/.\n⁣1,1⁣Informacja zamieszczana w przypadku zawarcia umowy mieszkaniowego rachunku powierniczego z oddziałem instytucji kredytowej w rozumieniu art. 4 ust. 1 pkt 18 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, 176, 331, 340 i 644).\n⁣1,1⁣Oddział instytucji kredytowej w rozumieniu art. 4 ust. 1 pkt 18 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe jest objęty systemem gwarantowania państwa macierzystego, co oznacza, że nie mają do niego zastosowania przepisy ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji.\nIII.\nCZĘŚĆ INDYWIDUALNA\nCena lokalu mieszkalnego albo domu jednorodzinnego\t⁣1,2⁣\nPowierzchnia użytkowa lokalu mieszkalnego albo domu jednorodzinnego\t⁣1,2⁣\nCena m[2] powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego\t⁣1,2⁣\nTermin, do którego nastąpi przeniesienie prawa własności nieruchomości wynikającego z umowy deweloperskiej lub jednej z umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym\t⁣1,2⁣\n⁣4,1⁣Określenie położenia oraz istotnych cech domu jednorodzinnego albo budynku, w którym ma znajdować się lokal mieszkalny będący przedmiotem umowy rezerwacyjnej albo umowy deweloperskiej lub jednej z umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz\tLiczba kondygnacji\t\nTechnologia wykonania\t\nStandard prac wykończeniowych w części wspólnej budynku i terenie wokół niego, stanowiącym część wspólną nieruchomości\t\nLiczba lokali w budynku\t\n⁣2,1⁣Deweloperskim Funduszu Gwarancyjnym\tLiczba miejsc garażowych i postojowych\t\nDostępne media w budynku Dostęp do drogi publicznej\t\nOkreślenie usytuowania lokalu mieszkalnego w budynku, jeżeli przedsięwzięcie deweloperskie lub zadanie inwestycyjne dotyczy lokali mieszkalnych\t⁣1,2⁣\nOkreślenie powierzchni użytkowej i układu pomieszczeń oraz zakresu i standardu prac wykończeniowych, do których wykonania zobowiązuje się deweloper\t⁣1,2⁣\nData wydania zaświadczenia o samodzielności lokalu mieszkalnego\t⁣1,2⁣\nData ustanowienia odrębnej własności lokalu mieszkalnego\t⁣1,2⁣\nInformacje o lokalu użytkowym nabywanym równocześnie z lokalem mieszkalnym albo domem jednorodzinnym\t⁣1,2⁣\nCena lokalu użytkowego albo ułamkowej części własności lokalu użytkowego\t⁣1,2⁣\nTermin, do którego nastąpi przeniesienie prawa własności lokalu użytkowego albo ułamkowej części własności lokalu użytkowego\t⁣1,2⁣\nPodpis dewelopera albo osoby upoważnionej do reprezentacji dewelopera\n..............................................",
+      "slowa": [
+        [
+          "=",
+          "(Dz. U. z 2026 r. poz. 880)\nWZÓR\nStan na dzień sporządzenia prospektu informacyjnego\nData\nsporządzenia\nprospektu\nPROSPEKT INFORMACYJNY\nCZĘŚĆ OGÓLNA\nI. DANE IDENTYFIKACYJNE I KONTAKTOWE DOTYCZĄCE DEWELOPERA\n⁣1,3⁣DANE DEWELOPERA\nDeweloper\t⁣1,2⁣Dane identyfikacyjne (firma, forma prawna, numer Krajowego Rejestru Sądowego lub numer wpisu do Centralnej Ewidencji i Działalności Gospodarczej)\nAdres\tAdres miejsca wykonywania działalności gospodarczej, adres siedziby i adres jednorodzinnych\tpunktów, w których jest przedstawiana oferta lokali mieszkalnych albo domów\nNumer NIP i REGON\tNIP, o ile został nadany\tREGON, o ile taki posiada\nNumer telefonu\t⁣1,2⁣\nAdres poczty elektronicznej\t⁣1,2⁣\nNumer faksu\t⁣1,2⁣\nAdres strony internetowej dewelopera\t⁣1,2⁣\nII. DOŚWIADCZENIE DEWELOPERA\n⁣1,1⁣HISTORIA I UDOKUMENTOWANE DOŚWIADCZENIE DEWELOPERA\ntrzy ukończone przedsięwzięcia deweloperskie, w tym ostatnie)\tPRZYKŁAD UKOŃCZONEGO PRZEDSIĘWZIĘCIA DEWELOPERSKIEGO (należy wskazać, o ile istnieją,\nAdres\t\nData rozpoczęcia\t\nData wydania decyzji o pozwoleniu na użytkowanie\t\n⁣1,2⁣PRZYKŁAD INNEGO UKOŃCZONEGO PRZEDSIĘWZIĘCIA DEWELOPERSKIEGO\n"
+        ],
+        [
+          "-",
+          "⁣1,2⁣Adres\n⁣1,2⁣Data"
+        ],
+        [
+          "+",
+          "⁣1,2⁣Adres\n⁣1,2⁣Data"
+        ],
+        [
+          "=",
+          " rozpoczęcia"
+        ],
+        [
+          "-",
+          "\n⁣1,2⁣Data"
+        ],
+        [
+          "+",
+          "\n⁣1,2⁣Data"
+        ],
+        [
+          "=",
+          " wydania decyzji o pozwoleniu na użytkowanie"
+        ],
+        [
+          "-",
+          "\n"
+        ],
+        [
+          "+",
+          "\n"
+        ],
+        [
+          "=",
+          "⁣1,2⁣PRZYKŁAD OSTATNIEGO UKOŃCZONEGO PRZEDSIĘWZIĘCIA DEWELOPERSKIEGO\n⁣1,2⁣Adres\n⁣1,2⁣Data rozpoczęcia\n⁣1,2⁣Data wydania decyzji o pozwoleniu na użytkowanie\nCzy przeciwko deweloperowi prowadzono lub prowadzi się postępowania egzekucyjne na kwotę powyżej 100 000 zł\t\nIII. INFORMACJE DOTYCZĄCE NIERUCHOMOŚCI I PRZEDSIĘWZIĘCIA DEWELOPERSKIEGO\n⁣1,2⁣INFORMACJE DOTYCZĄCE GRUNTU I ZAGOSPODAROWANIA PRZESTRZENNEGO TERENU\nAdres, numer działki ewidencyjnej i numer obrębu ewidencyjnego\t\nNumer księgi wieczystej\t\nIstniejące obciążenia hipoteczne nieruchomości lub wnioski o wpis w dziale czwartym księgi wieczystej\t\nJeżeli działka nie posiada adresu, należy opisowo określić jej położenie.\nW przypadku braku księgi wieczystej informacja o powierzchni działki i stanie prawnym nieruchomości\t⁣1,2⁣\nInformacje dotyczące obiektów istniejących położonych w sąsiedztwie inwestycji i wpływających na warunki życia\t⁣1,2⁣Uwarunkowania lokalizacji inwestycji wynikające z istniejącego stanu użytkowania terenów sąsiednich (np. z funkcji terenu, stref ochronnych, uciążliwości)\n⁣4,1⁣Akty planowania przestrzennego i inne akty prawne na terenie objętym przedsięwzięciem deweloperskim lub zadaniem inwestycyjnym\tPlan ogólny gminy\t⁣4,1⁣Numer i data aktu prawnego, nazwa organu oraz miejsce publikacji\n⁣1,1⁣Miejscowy plan zagospodarowania przestrzennego\n⁣1,1⁣Miejscowy plan odbudowy\n⁣1,1⁣Inne\n⁣8,1⁣Ustalenia obowiązującego miejscowego planu zagospodarowania przestrzennego dla terenu objętego przedsięwzięciem deweloperskim lub zadaniem inwestycyjnym\tPrzeznaczenie terenu\t\nMaksymalna intensywność zabudowy\t\nMaksymalna i minimalna nadziemna intensywność zabudowy\t\nMaksymalna powierzchnia zabudowy\t\nMaksymalna wysokość zabudowy\t\nMinimalny udział procentowy powierzchni biologicznie czynnej\t\nMinimalna liczba miejsc do parkowania\t\nWarunki ochrony środowiska i zdrowia ludzi, przyrody i krajobrazu\t\n⁣5,1⁣\tWymagania dotyczące zabudowy i zagospodarowania terenu położonego na obszarach szczególnego zagrożenia powodzią\t\nWarunki ochrony dziedzictwa kulturowego i zabytków oraz dóbr kultury współczesnej\t\nWymagania dotyczące ochrony innych terenów lub obiektów podlegających ochronie na podstawie przepisów odrębnych\t\nWarunki i szczegółowe zasady obsługi w zakresie komunikacji\t\nWarunki i szczegółowe zasady obsługi w zakresie infrastruktury technicznej\t\n⁣7,1⁣Ustalenia obowiązującego miejscowego planu zagospodarowania przestrzennego dla działek lub ich fragmentów, znajdujących się w odległości do 100 m od granicy terenu objętego przedsięwzięciem deweloperskim lub zadaniem inwestycyjnym\tPrzeznaczenie terenu\t\nMaksymalna intensywność zabudowy\t\nMaksymalna i minimalna nadziemna intensywność zabudowy\t\nMaksymalna powierzchnia zabudowy\t\nMaksymalna wysokość zabudowy\t\nMinimalny udział procentowy powierzchni biologicznie czynnej\t\nMinimalna liczba miejsc do parkowania\t\n⁣6,1⁣Ustalenia decyzji o warunkach zabudowy albo decyzji o ustaleniu lokalizacji inwestycji celu publicznego dla terenu objętego przedsięwzięciem deweloperskim lub zadaniem inwestycyjnym w przypadku braku miejscowego planu zagospodarowania przestrzennego\tFunkcja zabudowy i zagospodarowania terenu\tSposób użytkowania obiektów budowlanych oraz zagospodarowania terenu\n⁣1,2⁣Cechy zabudowy i zagospodarowania terenu:\n⁣1,2⁣gabaryty\n⁣1,2⁣forma architektoniczna\n⁣1,2⁣usytuowanie linii zabudowy\n⁣1,2⁣intensywność wykorzystania terenu\n⁣9,1⁣\twarunki ochrony środowiska i zdrowia ludzi, przyrody i krajobrazu\t\nwymagania dotyczące zabudowy i zagospodarowania terenu położonego na obszarach szczególnego zagrożenia powodzią\t\nwarunki ochrony dziedzictwa kulturowego i zabytków oraz dóbr kultury współczesnej\t\nwymagania dotyczące ochrony innych terenów lub obiektów podlegających ochronie na podstawie przepisów odrębnych\t\nwarunki i szczegółowe zasady obsługi w zakresie komunikacji\t\nwarunki i szczegółowe zasady obsługi w zakresie infrastruktury technicznej\t\nminimalny udział procentowy powierzchni biologicznie czynnej\t\nnadziemna intensywność zabudowy\t\nwysokość zabudowy\t\n⁣8,1⁣Informacje dotyczące przewidzianych inwestycji w promieniu 1 km od terenu objętego przedsięwzięciem deweloperskim lub zadaniem inwestycyjnym, zawarte w:\tmiejscowych planach zagospodarowania przestrzennego\t\ndecyzjach o warunkach zabudowy i zagospodarowania terenu\t\ndecyzjach o środowiskowych uwarunkowaniach\t\nuchwałach o obszarach ograniczonego użytkowania\t\nmiejscowych planach odbudowy\t\nmapach zagrożenia powodziowego i mapach ryzyka powodziowego\t\n⁣1,2⁣Ustalenia decyzji w zakresie rozmieszczenia inwestycji celu publicznego, mogące mieć znaczenie dla terenu objętego przedsięwzięciem deweloperskim lub zadaniem inwestycyjnym:\n⁣1,2⁣decyzja o zezwoleniu na realizację inwestycji drogowej\n⁣10,1⁣\tdecyzja o ustaleniu lokalizacji linii kolejowej\t\ndecyzja o zezwoleniu na realizację inwestycji w zakresie lotniska użytku publicznego\t\ndecyzja o pozwoleniu na realizację inwestycji w zakresie budowli przeciwpowodziowych\t\ndecyzja o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej\t\ndecyzja o ustaleniu lokalizacji strategicznej inwestycji w zakresie sieci przesyłowej\t\ndecyzja o ustaleniu lokalizacji regionalnej sieci szerokopasmowej\t\ndecyzja o ustaleniu lokalizacji inwestycji w zakresie Centralnego Portu Komunikacyjnego\t\ndecyzja o zezwoleniu na realizację inwestycji w zakresie infrastruktury dostępowej\t\ndecyzja o ustaleniu lokalizacji strategicznej inwestycji w sektorze naftowym\t\ndecyzja o ustaleniu lokalizacji strategicznej inwestycji w sektorze naftowym\t\n⁣1,3⁣INFORMACJE DOTYCZĄCE BUDYNKU\nCzy jest pozwolenie na budowę\ttak*\tnie*\nCzy pozwolenie na budowę jest ostateczne\ttak*\tnie*\nCzy pozwolenie na budowę jest zaskarżone\ttak*\tnie*\n⁣1,3⁣Numer pozwolenia na budowę oraz nazwa organu, który je wydał\n⁣1,3⁣Data uprawomocnienia się decyzji o pozwoleniu na użytkowanie budynku\nNumer zgłoszenia budowy, o której mowa w art. 29 ust. 1 pkt 1 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605 i 646), oraz oznaczenie organu, do którego dokonano zgłoszenia, wraz z informacją o braku wniesienia sprzeciwu przez ten organ\t⁣1,2⁣\nData zakończenia budowy domu jednorodzinnego\t⁣1,2⁣\nPlanowany termin rozpoczęcia i zakończenia robót budowlanych\t⁣1,2⁣\n⁣2,1⁣Opis przedsięwzięcia deweloperskiego lub zadania inwestycyjnego\tLiczba budynków\t\nRozmieszczenie budynków na nieruchomości (należy podać minimalny odstęp między budynkami)\t\nSposób pomiaru powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego\t⁣1,2⁣\n⁣2,1⁣Zamierzony sposób i procentowy udział źródeł finansowania przedsięwzięcia deweloperskiego lub zadania inwestycyjnego\t⁣1,2⁣Rodzaj posiadanych środków finansowych – kredyt, środki własne, inne\n⁣1,2⁣W następujących instytucjach finansowych (wypełnia się w przypadku kredytu)\n⁣2,1⁣Środki ochrony nabywców\tOtwarty mieszkaniowy rachunek powierniczy*\tZamknięty mieszkaniowy rachunek powierniczy*\n⁣1,2⁣Wysokość stawki procentowej, według której jest obliczana kwota składki na Deweloperski Fundusz Gwarancyjny\nW szczególności imię i nazwisko albo firma właściciela lub użytkownika wieczystego oraz istniejące obciążenia na\nnieruchomości.\nW szczególności obiekty generujące uciążliwości zapachowe, hałasowe, świetlne.\nAkty prawne (rozporządzenia, zarządzenia, uchwały) w sprawach:\n1) dotyczących Inwestycji, Inwestycji Towarzyszących oraz obszaru otoczenia CPK,\n2) lokalizacji inwestycji mieszkaniowej lub inwestycji towarzyszącej,\n3) ustanowienia form ochrony przyrody lub ich otulin (parku narodowego, rezerwatu przyrody, parku krajobrazowego,\nobszaru chronionego krajobrazu, obszaru Natura 2000, pomnika przyrody, stanowiska dokumentacyjnego, użytku\nekologicznego, zespołu przyrodniczo-krajobrazowego, ochrony gatunkowej roślin, zwierząt i grzybów),\n4) ustanowienia strefy ochronnej terenu ochrony bezpośredniej i terenu ochrony pośredniej ujęcia wody,\n5) wyznaczenia obszarów cichych w aglomeracji lub obszarów cichych poza aglomeracją,\n6) utworzenia obszaru ograniczonego użytkowania,\n7) uznania zabytku za pomnik historii,\n8) określenia granic obszaru Pomnika Zagłady i jego strefy ochronnej, utworzenia parku kulturowego,\n9) ustalenia zasad i warunków sytuowania obiektów małej architektury, tablic reklamowych i urządzeń reklamowych\noraz ogrodzeń, ich gabarytów, standardów jakościowych oraz rodzajów materiałów budowlanych.\nW przypadku braku miejscowego planu zagospodarowania przestrzennego umieszcza się informację „Brak planu”.\nWskazane inwestycje dotyczą w szczególności budowy lub rozbudowy dróg, budowy linii szynowych oraz\nprzewidzianych korytarzy powietrznych, inwestycji komunalnych, takich jak: oczyszczalnie ścieków, spalarnie śmieci,\nwysypiska, cmentarze.\nZgodnie z art. 48 ust. 6 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu\njednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (Dz. U. z 2026 r. poz. 880) wysokość składki jest\nwyliczana według stawki procentowej obowiązującej w dniu rozpoczęcia sprzedaży lokali mieszkalnych lub domów\njednorodzinnych w ramach danego przedsięwzięcia deweloperskiego lub zadania inwestycyjnego. Natomiast stawkę\nprocentową określa akt wykonawczy wydany na podstawie art. 48 ust. 8 ustawy z dnia 20 maja 2021 r. o ochronie praw\nnabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym.\n* Niepotrzebne skreślić.\nGłówne zasady funkcjonowania wybranego rodzaju zabezpieczenia środków nabywcy\t\nNazwa instytucji zapewniającej bezpieczeństwo środków nabywcy\t\nHarmonogram przedsięwzięcia deweloperskiego lub zadania inwestycyjnego\t\nDopuszczenie waloryzacji ceny oraz określenie zasad waloryzacji\t\nFUNDUSZU GWARANCYJNYM\tWARUNKI ODSTĄPIENIA OD UMOWY DEWELOPERSKIEJ LUB UMOWY, O KTÓREJ MOWA W ART. 2 UST. 1 PKT 2, 3 LUB 5 USTAWY Z DNIA 20 MAJA 2021 r. O OCHRONIE PRAW NABYWCY LOKALU MIESZKALNEGO LUB DOMU JEDNORODZINNEGO ORAZ DEWELOPERSKIM\n⁣1,2⁣Warunki, na jakich można odstąpić od umowy deweloperskiej lub jednej z umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym\nINNE INFORMACJE\t\nI. Informacja:\t\n1) z domem jednorodzinnym obciążenie istnieje;\to zgodzie banku, kasy lub innego wierzyciela hipotecznego na bezobciążeniowe ustanowienie odrębnej własności lokalu mieszkalnego i przeniesienie jego własności na nabywcę po wpłacie pełnej ceny przez nabywcę lub zobowiązaniu do jej udzielenia, jeżeli takie obciążenie istnieje, albo zgodzie banku, kasy lub innego wierzyciela hipotecznego na bezobciążeniowe przeniesienie na nabywcę własności nieruchomości wraz lub użytkowania wieczystego nieruchomości gruntowej i własności domu jednorodzinnego stanowiącego odrębną nieruchomość, lub przeniesienie ułamkowej części własności nieruchomości wraz z prawem do wyłącznego korzystania z części nieruchomości służącej zaspokajaniu potrzeb mieszkaniowych po wpłacie pełnej ceny przez nabywcę lub zobowiązaniu do jej udzielenia, jeżeli takie\n2)\tw przypadku umów, o których mowa w art. 2 ust. 2 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym – o zgodzie banku, kasy lub innego wierzyciela hipotecznego na bezobciążeniowe przeniesienie własności lokalu użytkowego na nabywcę po wpłacie pełnej ceny przez nabywcę lub zobowiązaniu do udzielenia takiej zgody, jeżeli takie obciążenie istnieje, albo zgodzie banku, kasy lub innego wierzyciela hipotecznego na bezobciążeniowe przeniesienie na nabywcę ułamkowej części własności lokalu użytkowego po wpłacie pełnej ceny przez nabywcę lub zobowiązaniu do udzielenia takiej zgody, jeżeli takie obciążenie istnieje.\nII. Informacja o możliwości zapoznania się w lokalu przedsiębiorstwa przez osobę zainteresowaną zawarciem umowy\nodpowiednio do zakresu umowy z:\n1) aktualnym stanem księgi wieczystej prowadzonej dla nieruchomości;\n2) aktualnym odpisem, wyciągiem, zaświadczeniem lub wydrukiem komputerowym z Centralnej Informacji\nKrajowego Rejestru Sądowego, jeżeli podmiot podlega wpisowi do Krajowego Rejestru Sądowego, albo\naktualnym zaświadczeniem o wpisie do Centralnej Ewidencji i Informacji o Działalności Gospodarczej;\n3) pozwoleniem na budowę albo zgłoszeniem budowy, o którym mowa w art. 29 ust. 1 pkt 1 ustawy z dnia 7 lipca\n1994 r. – Prawo budowlane, do którego organ administracji architektoniczno-budowlanej nie wniósł sprzeciwu;\n4) sprawozdaniem finansowym dewelopera za ostatnie dwa lata, a w przypadku:\na) prowadzenia działalności przez okres krótszy niż dwa lata – sprawozdaniem finansowym za okres\nostatniego roku,\nb) realizacji inwestycji przez spółkę celową – sprawozdaniem spółki dominującej oraz spółki celowej;\n5) projektem budowlanym;\n6) decyzją o pozwoleniu na użytkowanie budynku lub zawiadomieniem o zakończeniu budowy, do którego\norgan nadzoru budowlanego nie wniósł sprzeciwu;\n7) zaświadczeniem o samodzielności lokalu;\n8) aktem ustanowienia odrębnej własności lokalu;\n9) dokumentem potwierdzającym:\na) zgodę banku, kasy lub innego wierzyciela hipotecznego na bezobciążeniowe ustanowienie odrębnej\nwłasności lokalu mieszkalnego i przeniesienie jego własności na nabywcę po wpłacie pełnej ceny przez\nnabywcę lub zobowiązanie do jej udzielenia, jeżeli takie obciążenie istnieje, albo zgodę banku, kasy lub\ninnego wierzyciela hipotecznego na bezobciążeniowe przeniesienie na nabywcę własności nierucho-\nmości wraz z domem jednorodzinnym lub użytkowania wieczystego nieruchomości gruntowej\ni własności domu jednorodzinnego stanowiącego odrębną nieruchomość, lub przeniesienie ułamkowej\nczęści własności nieruchomości wraz z prawem do wyłącznego korzystania z części nieruchomości\nsłużącej zaspokajaniu potrzeb mieszkaniowych po wpłacie pełnej ceny przez nabywcę lub zobowiązanie\ndo jej udzielenia, jeżeli takie obciążenie istnieje,\nb) w przypadku umów, o których mowa w art. 2 ust. 2 ustawy z dnia 20 maja 2021 r. o ochronie praw\nnabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwaran-\ncyjnym – zgodę banku, kasy lub innego wierzyciela hipotecznego na bezobciążeniowe przeniesienie\nwłasności lokalu użytkowego na nabywcę po wpłacie pełnej ceny przez nabywcę lub zobowiązanie do\nudzielenia takiej zgody, jeżeli takie obciążenie istnieje, albo zgodę banku, kasy lub innego wierzyciela\nhipotecznego na bezobciążeniowe przeniesienie na nabywcę ułamkowej części własności lokalu\nużytkowego po wpłacie pełnej ceny przez nabywcę lub zobowiązanie do udzielenia takiej zgody, jeżeli\ntakie obciążenie istnieje.\nIII. Informacja:\nŚrodki pieniężne zgromadzone w ... [nazwa banku lub kasy prowadzących mieszkaniowy rachunek powierniczy],\nprowadzącym/prowadzącej otwarty mieszkaniowy rachunek powierniczy albo zamknięty mieszkaniowy rachunek\npowierniczy, są objęte ochroną obowiązkowego systemu gwarantowania depozytów na zasadach określonych\nw ustawie z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz\nprzymusowej restrukturyzacji (Dz. U. z 2026 r. poz. 620 i 644).\nInformacje podstawowe o obowiązkowym systemie gwarantowania depozytów:\n–\tochrona środków dotyczy sytuacji spełnienia warunku gwarancji wobec........................... [nazwa banku lub kasy prowadzących mieszkaniowy rachunek powierniczy],\n–\tw przypadku rachunku powierniczego deponentem (uprawnionym do środków gwarantowanych) jest każdy z powierzających, wgranicach wynikających z jego udziału wkwocie zgromadzonej na tym rachunku, a wgranicach pozostałej kwoty na rachunku prawo do środków gwarantowanych ma powiernik,\n–\tlimit gwarancyjny przypadający na jednego deponenta to równowartość w złotych 100 000 euro; w przypadkach określonychw art. 24 ust. 3i 4ustawyz dnia10 czerwca2016 r.o BankowymFunduszuGwarancyjnym,systemie gwarantowania depozytów oraz przymusowej restrukturyzacji, środki deponenta, w terminie 3 miesięcy od dnia ich wpływu na rachunek, objęte są gwarancjami ponad równowartość w złotych 100 000 euro,\n–\tpodstawą wyliczenia kwoty środków gwarantowanych należnej deponentowi jest suma wszystkich podlegających"
+        ],
+        [
+          "-",
+          "\nochronie"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "należności"
+        ],
+        [
+          "+",
+          "ochronie"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "tego deponenta od banku lub kasy, w"
+        ],
+        [
+          "+",
+          "należności"
+        ],
+        [
+          "=",
+          " tym "
+        ],
+        [
+          "-",
+          "należności z"
+        ],
+        [
+          "+",
+          "deponenta"
+        ],
+        [
+          "=",
+          " tytułu "
+        ],
+        [
+          "-",
+          "środków"
+        ],
+        [
+          "+",
+          "banku"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "zgromadzonych na jego\n"
+        ],
+        [
+          "=",
+          "rachunkach osobistych i z tytułu jego udziału w środkach zgromadzonych na rachunku powierniczym,\n"
+        ],
+        [
+          "-",
+          "⁣1,1⁣– "
+        ],
+        [
+          "+",
+          "i "
+        ],
+        [
+          "=",
+          "wypłata środków gwarantowanych – co do zasady – następuje w terminie 7 dni roboczych od dnia spełnienia"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "warunku gwarancji wobec banku lub kasy,\n⁣1,1⁣– wypłata środków gwarantowanych jest dokonywana w złotych,\n⁣1,1⁣– ........................... [nazwa banku lub kasy prowadzących mieszkaniowy rachunek powierniczy] korzysta także z następujących znaków towarowych: ...........................\n⁣1,1⁣Dalsze informacje na temat systemu gwarantowania depozytów można uzyskać na stronie internetowej Bankowego Funduszu Gwarancyjnego: https://www.bfg.pl/.\n⁣1,1⁣Informacja zamieszczana w przypadku zawarcia umowy mieszkaniowego rachunku powierniczego z oddziałem instytucji kredytowej w rozumieniu art. 4 ust. 1 pkt 18 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, 176, 331, 340 i 644).\n⁣1,1⁣Oddział instytucji kredytowej w rozumieniu art. 4 ust. 1 pkt 18 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe jest objęty systemem gwarantowania państwa macierzystego, co oznacza, że nie mają do niego zastosowania przepisy ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji.\nIII.\nCZĘŚĆ INDYWIDUALNA\nCena lokalu mieszkalnego albo domu jednorodzinnego\t⁣1,2⁣\nPowierzchnia użytkowa lokalu mieszkalnego albo domu jednorodzinnego\t⁣1,2⁣\nCena m[2] powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego\t⁣1,2⁣\nTermin, do którego nastąpi przeniesienie prawa własności nieruchomości wynikającego z umowy deweloperskiej lub jednej z umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym\t⁣1,2⁣\n"
+        ],
+        [
+          "-",
+          "⁣3,1⁣Określenie"
+        ],
+        [
+          "+",
+          "nabywcy"
+        ],
+        [
+          "=",
+          " położenia oraz istotnych cech domu jednorodzinnego albo budynku, w którym ma znajdować się lokal mieszkalny będący przedmiotem umowy rezerwacyjnej albo umowy deweloperskiej lub jednej z umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu"
+        ],
+        [
+          "+",
+          " maja 2021"
+        ],
+        [
+          "=",
+          "\tLiczba kondygnacji\t\nTechnologia wykonania\t\nStandard prac wykończeniowych w części wspólnej budynku i terenie wokół niego, stanowiącym część wspólną nieruchomości\t\n"
+        ],
+        [
+          "-",
+          "⁣3,1⁣jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym\t"
+        ],
+        [
+          "=",
+          "Liczba lokali w budynku\t\n"
+        ],
+        [
+          "+",
+          "niego, stanowiącym część "
+        ],
+        [
+          "=",
+          "Liczba miejsc garażowych i postojowych\t\nDostępne media w budynku Dostęp do drogi publicznej\t\nOkreślenie usytuowania lokalu mieszkalnego w budynku, jeżeli przedsięwzięcie deweloperskie lub zadanie inwestycyjne dotyczy lokali mieszkalnych\t⁣1,2⁣\nOkreślenie powierzchni użytkowej i układu pomieszczeń oraz zakresu i standardu prac wykończeniowych, do których wykonania zobowiązuje się deweloper\t⁣1,2⁣\nData wydania zaświadczenia o samodzielności lokalu mieszkalnego\t⁣1,2⁣\nData ustanowienia odrębnej własności lokalu mieszkalnego\t⁣1,2⁣\nInformacje o lokalu użytkowym nabywanym równocześnie z lokalem mieszkalnym albo domem jednorodzinnym\t⁣1,2⁣\nCena lokalu użytkowego albo ułamkowej części własności lokalu użytkowego\t⁣1,2⁣\nTermin, do którego nastąpi przeniesienie prawa własności lokalu użytkowego albo ułamkowej części własności lokalu użytkowego\t⁣1,2⁣\nPodpis dewelopera albo osoby upoważnionej do reprezentacji dewelopera\n.............................................."
+        ]
+      ]
+    }
+  ]
+}

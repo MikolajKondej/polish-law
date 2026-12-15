@@ -203,18 +203,10 @@ rachunkiem powierniczym”, dla danego przedsięwzięcia deweloperskiego.
 
 **Art. 19b.**
 
-*Zmiana od 11.11.2026 r. (Dz. U. 2026 poz. 1077): zmiana (dodanie wyrazów) w ust. 1 oraz dodane ust. 2a i 2b w art. 19b*
-
-- 1. Podmiot obowiązany do przekazywania informacji, o których mowa w art. 19a ust. 1 i 2, przekazuje dane zawarte w tych informacjach raz na dobę ministrowi właściwemu do spraw informatyzacji **<, w formie dokumentu elektronicznego zgodnie ze strukturą danych określoną przez tego ministra. >**
+- 1. Podmiot obowiązany do przekazywania informacji, o których mowa w art. 19a ust. 1 i 2, przekazuje dane zawarte w tych informacjach raz na dobę ministrowi właściwemu do spraw informatyzacji, w formie dokumentu elektronicznego zgodnie ze strukturą danych określoną przez tego ministra.
 - 2. Do przekazywania danych na podstawie ust. 1 stosuje się odpowiednio przepisy ustawy z dnia 11 sierpnia 2021 r. o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego (Dz. U. z 2023 r. poz. 1524).
-
-*Zmiana od 11.11.2026 r. (Dz. U. 2026 poz. 1077): zmiana (dodanie wyrazów) w ust. 1 oraz dodane ust. 2a i 2b w art. 19b*
-
-- 2a. **<Minister właściwy do spraw informatyzacji określi, w drodze rozporządzenia, strukturę danych, o której mowa w ust. 1, uwzględniając potrzebę zapewnienia jednolitości udostępniania danych w portalu danych, o którym mowa w ust. 3, i interoperacyjności wymiany danych.**
-
-*Zmiana od 11.11.2026 r. (Dz. U. 2026 poz. 1077): zmiana (dodanie wyrazów) w ust. 1 oraz dodane ust. 2a i 2b w art. 19b*
-
-- 2b. **Minister właściwy do spraw informatyzacji udostępni w portalu danych, o którym mowa w ust. 3, wzorcowe dokumenty elektroniczne służące do realizacji obowiązków, o których mowa w ust. 1 i 2.>**
+- 2a. Minister właściwy do spraw informatyzacji określi, w drodze rozporządzenia, strukturę danych, o której mowa w ust. 1, uwzględniając potrzebę zapewnienia jednolitości udostępniania danych w portalu danych, o którym mowa w ust. 3, i interoperacyjności wymiany danych.
+- 2b. Minister właściwy do spraw informatyzacji udostępni w portalu danych, o którym mowa w ust. 3, wzorcowe dokumenty elektroniczne służące do realizacji obowiązków, o których mowa w ust. 1 i 2.
 - 3. Minister właściwy do spraw informatyzacji publikuje dane, o których mowa w ust. 1 i 2, na portalu danych w rozumieniu art. 2 pkt 13 ustawy z dnia 11 sierpnia 2021 r. o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego. Dane te są danymi o wysokiej wartości w rozumieniu art. 2 pkt 4 tej ustawy.
 - 4. Naruszenie obowiązku określonego w ust. 1 i 2 stanowi praktykę naruszającą zbiorowe interesy konsumentów w rozumieniu art. 24 ust. 2 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów.
 
@@ -720,106 +712,108 @@ oświadczenia.”. Klauzula ta zastępuje pouczenie Ubezpieczeniowego Funduszu G
 - 1. Ubezpieczeniowy Fundusz Gwarancyjny, w terminie 30 dni od ostatniego dnia każdego kwartału, przekazuje kwartalną informację o stanie środków Funduszu i ich wykorzystaniu ministrowi właściwemu do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa, ministrowi właściwemu do spraw instytucji finansowych oraz Prezesowi Urzędu Ochrony Konkurencji i Konsumentów.
 - 2. Zakres i formę informacji, o której mowa w ust. 1, umożliwiającej monitorowanie płynności finansowej Funduszu oraz działań Funduszu określonych w ustawie określa umowa zawarta między ministrem właściwym do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa a Ubezpieczeniowym Funduszem Gwarancyjnym.
 
+*Zmiana od 2.04.2027 r. (Dz. U. 2025 poz. 1669): dodany rozdział 8a (art. 56a–56f)*
+
 ## Rozdział 8a **<Portal DOM**
 
 **Art. 56a.**
 
-- 1. Ubezpieczeniowy Fundusz Gwarancyjny prowadzi, w systemie teleinformatycznym, który spełnia minimalne wymagania dla systemów teleinformatycznych oraz zapewnia interoperacyjność systemu na zasadach określonych w Krajowych Ramach Interoperacyjności, Portal DOM.
-- 2. Prowadzenie Portalu DOM obejmuje gromadzenie i przetwarzanie danych i informacji dotyczących obrotu lokalami mieszkalnymi i domami jednorodzinnymi położonymi na terytorium Rzeczypospolitej Polskiej oraz:
-  - 1) utworzenie, utrzymywanie i rozwijanie w oparciu o nie punktu dostępu do informacji statystycznych dotyczących cen transakcyjnych odnoszących się do lokali mieszkalnych i domów jednorodzinnych;
-  - 2) generowanie lub opracowywanie w oparciu o nie informacji statystycznych służących prowadzeniu polityki sprzyjającej zaspokojeniu potrzeb mieszkaniowych obywateli, w tym informacji statystycznych dotyczących uczestników tego obrotu.
+- 1. **Ubezpieczeniowy Fundusz Gwarancyjny prowadzi, w systemie teleinformatycznym, który spełnia minimalne wymagania dla systemów teleinformatycznych oraz zapewnia interoperacyjność systemu na zasadach określonych w Krajowych Ramach Interoperacyjności, Portal DOM.**
+- 2. **Prowadzenie Portalu DOM obejmuje gromadzenie i przetwarzanie danych i informacji dotyczących obrotu lokalami mieszkalnymi i domami jednorodzinnymi położonymi na terytorium Rzeczypospolitej Polskiej oraz:**
+  - 1) **utworzenie, utrzymywanie i rozwijanie w oparciu o nie punktu dostępu do informacji statystycznych dotyczących cen transakcyjnych odnoszących się do lokali mieszkalnych i domów jednorodzinnych;**
+  - 2) **generowanie lub opracowywanie w oparciu o nie informacji statystycznych służących prowadzeniu polityki sprzyjającej zaspokojeniu potrzeb mieszkaniowych obywateli, w tym informacji statystycznych dotyczących uczestników tego obrotu.**
 
 **Art. 56b.**
 
-- 1. W ramach prowadzenia Portalu DOM są gromadzone i przetwarzane dane i informacje:
-  - 1) w zakresie umów, o których mowa w art. 2 ust. 1, przekazywane z Ewidencji;
-  - 2) o umowach, o których mowa w art. 3 pkt 1;
-  - 3) o umowach, o których mowa w art. 4 pkt 1;
-  - 4) o umowach odpłatnych, których przedmiotem jest:
-    – z wyłączeniem umowy o dożywocie i umowy zamiany, gromadzone na podstawie art. 84a § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622) i udostępniane przez Szefa Krajowej Administracji Skarbowej.
-    - a) przeniesienie na nabywcę własności lokalu mieszkalnego oraz praw niezbędnych do korzystania z tego lokalu,
-    - b) przeniesienie na nabywcę własności nieruchomości zabudowanej domem jednorodzinnym lub użytkowania wieczystego nieruchomości gruntowej i własności domu jednorodzinnego na niej posadowionego stanowiącego odrębną nieruchomość lub przeniesienie ułamkowej części własności tej nieruchomości wraz z prawem do wyłącznego korzystania z części nieruchomości służącej zaspokajaniu potrzeb mieszkaniowych,
-    - c) przeniesienie na nabywcę spółdzielczego własnościowego prawa do lokalu mieszkalnego albo do domu jednorodzinnego
-- 2. W przypadku, o którym mowa w:
-  - 1) ust. 1 pkt 2 – przez nabywcę rozumie się każdy podmiot, który zawiera z deweloperem umowę, o której mowa w art. 3 pkt 1, po podaniu przez tego dewelopera do publicznej wiadomości informacji na temat rozpoczęcia procesu oferowania lokali mieszkalnych lub domów jednorodzinnych na sprzedaż;
-  - 2) ust. 1 pkt 3 – przez nabywcę rozumie się każdy podmiot, który zawiera z przedsiębiorcą innym niż deweloper umowę, o której mowa w art. 4 pkt 1;
-  - 3) ust. 1 pkt 4 – przez nabywcę rozumie się każdy podmiot, na który jest przenoszone prawo, o którym mowa w ust. 1 pkt 4.
-- 3. W ramach prowadzenia Portalu DOM są gromadzone i przetwarzane:
-  - 1) w przypadku umów, o których mowa w art. 2 ust. 1 – dane i informacje, o których mowa w art. 50 ust. 2 pkt 2 lit. b, pkt 4 lit. h, pkt 5 lit. a w zakresie daty zawarcia umowy, lit. e oraz i–o;
-  - 2) w przypadku umów, o których mowa w art. 3 pkt 1 i art. 4 pkt 1 – dane i informacje obejmujące:
-    - a) datę zawarcia umowy,
-    - b) dane o akcie notarialnym:
-      - – numer, pod którym akt został wpisany do repertorium A,
-      - – imię i nazwisko notariusza, który sporządził akt, a w przypadku gdy akt sporządziła osoba wyznaczona do zastępstwa notariusza lub upoważniona do dokonywania czynności notarialnych – również imię i nazwisko tej osoby,
-    - c) numer księgi wieczystej nieruchomości objętej umową i adres tej nieruchomości,
-    - d) rodzaj obiektu będącego przedmiotem umowy przez wskazanie lokalu mieszkalnego albo domu jednorodzinnego,
-    - e) cenę lokalu mieszkalnego albo domu jednorodzinnego objętego umową,
-    - f) powierzchnię użytkową lokalu mieszkalnego albo domu jednorodzinnego objętego umową oraz powierzchnię nieruchomości zabudowanej domem jednorodzinnym objętym umową,
-    - g) liczbę pokoi w lokalu mieszkalnym albo domu jednorodzinnym objętym umową,
-    - h) kondygnację nadziemną budynku, na której znajduje się lokal mieszkalny objęty umową,
-    - i) liczbę kondygnacji nadziemnych i liczbę kondygnacji podziemnych budynku, w którym znajduje się lokal mieszkalny objęty umową,
-    - j) termin zakończenia robót budowlanych dotyczących budynku, w którym znajduje się lokal mieszkalny objęty umową, albo domu jednorodzinnego objętego umową,
-    - k) dane identyfikujące nabywcę:
-      - – w przypadku osoby fizycznej, która zawiera umowę w celu niezwiązanym bezpośrednio z jej działalnością gospodarczą lub zawodową – numer PESEL nabywcy, a jeżeli taki numer nie został nadany – datę urodzenia, serię, numer i nazwę dokumentu potwierdzającego tożsamość oraz nazwę państwa, które wydało ten dokument,
-      - – w przypadkach innych niż przypadek wskazany w tiret pierwszym – numer identyfikacji podatkowej (NIP) nabywcy, a jeżeli taki numer nie został nadany – nazwę państwa rejestracji i właściwego rejestru oraz numer i datę rejestracji;
-  - 3) w przypadku umów, o których mowa w ust. 1 pkt 4 – dane i informacje w zakresie określonym w pkt 2 lit. a–h oraz k, przy czym w przypadku tych umów, jeżeli nabywcy nie został nadany numer PESEL, zamiast tego numeru są gromadzone i przetwarzane dane i informacje o dacie urodzenia i państwie urodzenia nabywcy oraz o serii i numerze dokumentu potwierdzającego tożsamość osoby będącej nabywcą.
-- 4. W przypadku umowy, o której mowa w ust. 1 pkt 4, jeżeli nabywcy została udzielona bonifikata, o której mowa w art. 68 ust. 1 albo 3 albo art. 198k ust. 1 albo 2 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399), przez cenę lokalu mieszkalnego albo domu jednorodzinnego objętego umową rozumie się cenę niepomniejszoną o wysokość bonifikaty.
+- 1. **W ramach prowadzenia Portalu DOM są gromadzone i przetwarzane dane i informacje:**
+  - 1) **w zakresie umów, o których mowa w art. 2 ust. 1, przekazywane z Ewidencji;**
+  - 2) **o umowach, o których mowa w art. 3 pkt 1;**
+  - 3) **o umowach, o których mowa w art. 4 pkt 1;**
+  - 4) **o umowach odpłatnych, których przedmiotem jest:**
+    **– z wyłączeniem umowy o dożywocie i umowy zamiany, gromadzone na podstawie art. 84a § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622) i udostępniane przez Szefa Krajowej Administracji Skarbowej.**
+    - a) **przeniesienie na nabywcę własności lokalu mieszkalnego oraz praw niezbędnych do korzystania z tego lokalu,**
+    - b) **przeniesienie na nabywcę własności nieruchomości zabudowanej domem jednorodzinnym lub użytkowania wieczystego nieruchomości gruntowej i własności domu jednorodzinnego na niej posadowionego stanowiącego odrębną nieruchomość lub przeniesienie ułamkowej części własności tej nieruchomości wraz z prawem do wyłącznego korzystania z części nieruchomości służącej zaspokajaniu potrzeb mieszkaniowych,**
+    - c) **przeniesienie na nabywcę spółdzielczego własnościowego prawa do lokalu mieszkalnego albo do domu jednorodzinnego**
+- 2. **W przypadku, o którym mowa w:**
+  - 1) **ust. 1 pkt 2 – przez nabywcę rozumie się każdy podmiot, który zawiera z deweloperem umowę, o której mowa w art. 3 pkt 1, po podaniu przez tego dewelopera do publicznej wiadomości informacji na temat rozpoczęcia procesu oferowania lokali mieszkalnych lub domów jednorodzinnych na sprzedaż;**
+  - 2) **ust. 1 pkt 3 – przez nabywcę rozumie się każdy podmiot, który zawiera z przedsiębiorcą innym niż deweloper umowę, o której mowa w art. 4 pkt 1;**
+  - 3) **ust. 1 pkt 4 – przez nabywcę rozumie się każdy podmiot, na który jest przenoszone prawo, o którym mowa w ust. 1 pkt 4.**
+- 3. **W ramach prowadzenia Portalu DOM są gromadzone i przetwarzane:**
+  - 1) **w przypadku umów, o których mowa w art. 2 ust. 1 – dane i informacje, o których mowa w art. 50 ust. 2 pkt 2 lit. b, pkt 4 lit. h, pkt 5 lit. a w zakresie daty zawarcia umowy, lit. e oraz i–o;**
+  - 2) **w przypadku umów, o których mowa w art. 3 pkt 1 i art. 4 pkt 1 – dane i informacje obejmujące:**
+    - a) **datę zawarcia umowy,**
+    - b) **dane o akcie notarialnym:**
+      - – **numer, pod którym akt został wpisany do repertorium A,**
+      - – **imię i nazwisko notariusza, który sporządził akt, a w przypadku gdy akt sporządziła osoba wyznaczona do zastępstwa notariusza lub upoważniona do dokonywania czynności notarialnych – również imię i nazwisko tej osoby,**
+    - c) **numer księgi wieczystej nieruchomości objętej umową i adres tej nieruchomości,**
+    - d) **rodzaj obiektu będącego przedmiotem umowy przez wskazanie lokalu mieszkalnego albo domu jednorodzinnego,**
+    - e) **cenę lokalu mieszkalnego albo domu jednorodzinnego objętego umową,**
+    - f) **powierzchnię użytkową lokalu mieszkalnego albo domu jednorodzinnego objętego umową oraz powierzchnię nieruchomości zabudowanej domem jednorodzinnym objętym umową,**
+    - g) **liczbę pokoi w lokalu mieszkalnym albo domu jednorodzinnym objętym umową,**
+    - h) **kondygnację nadziemną budynku, na której znajduje się lokal mieszkalny objęty umową,**
+    - i) **liczbę kondygnacji nadziemnych i liczbę kondygnacji podziemnych budynku, w którym znajduje się lokal mieszkalny objęty umową,**
+    - j) **termin zakończenia robót budowlanych dotyczących budynku, w którym znajduje się lokal mieszkalny objęty umową, albo domu jednorodzinnego objętego umową,**
+    - k) **dane identyfikujące nabywcę:**
+      - – **w przypadku osoby fizycznej, która zawiera umowę w celu niezwiązanym bezpośrednio z jej działalnością gospodarczą lub zawodową – numer PESEL nabywcy, a jeżeli taki numer nie został nadany – datę urodzenia, serię, numer i nazwę dokumentu potwierdzającego tożsamość oraz nazwę państwa, które wydało ten dokument,**
+      - – **w przypadkach innych niż przypadek wskazany w tiret pierwszym – numer identyfikacji podatkowej (NIP) nabywcy, a jeżeli taki numer nie został nadany – nazwę państwa rejestracji i właściwego rejestru oraz numer i datę rejestracji;**
+  - 3) **w przypadku umów, o których mowa w ust. 1 pkt 4 – dane i informacje w zakresie określonym w pkt 2 lit. a–h oraz k, przy czym w przypadku tych umów, jeżeli nabywcy nie został nadany numer PESEL, zamiast tego numeru są gromadzone i przetwarzane dane i informacje o dacie urodzenia i państwie urodzenia nabywcy oraz o serii i numerze dokumentu potwierdzającego tożsamość osoby będącej nabywcą.**
+- 4. **W przypadku umowy, o której mowa w ust. 1 pkt 4, jeżeli nabywcy została udzielona bonifikata, o której mowa w art. 68 ust. 1 albo 3 albo art. 198k ust. 1 albo 2 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399), przez cenę lokalu mieszkalnego albo domu jednorodzinnego objętego umową rozumie się cenę niepomniejszoną o wysokość bonifikaty.**
 
-**Art. 56c.** Dane i informacje:
+**Art. 56c.** **Dane i informacje:**
 
-- 1) w zakresie umów, o których mowa w art. 2 ust. 1, są przekazywane do Portalu DOM przez Ubezpieczeniowy Fundusz Gwarancyjny niezwłocznie, niepóźniej niż w terminie 7 dni od dnia przekazania tych danych lub informacji do Ewidencji;
-- 2) o umowach, o których mowa w art. 3 pkt 1 i art. 4 pkt 1, są przekazywane do Portalu DOM za pośrednictwem prowadzonego przez Ubezpieczeniowy Fundusz Gwarancyjny systemu teleinformatycznego przez dewelopera albo przedsiębiorcę innego niż deweloper niezwłocznie, niepóźniej niż w terminie 7 dni od dnia zawarcia umowy, której te dane lub informacje dotyczą;
-- 3) o umowach, o których mowa w art. 56b ust. 1 pkt 4, są udostępniane do prowadzonego przez Ubezpieczeniowy Fundusz Gwarancyjny systemu teleinformatycznego przez Szefa Krajowej Administracji Skarbowej.
+- 1) **w zakresie umów, o których mowa w art. 2 ust. 1, są przekazywane do Portalu DOM przez Ubezpieczeniowy Fundusz Gwarancyjny niezwłocznie, niepóźniej niż w terminie 7 dni od dnia przekazania tych danych lub informacji do Ewidencji;**
+- 2) **o umowach, o których mowa w art. 3 pkt 1 i art. 4 pkt 1, są przekazywane do Portalu DOM za pośrednictwem prowadzonego przez Ubezpieczeniowy Fundusz Gwarancyjny systemu teleinformatycznego przez dewelopera albo przedsiębiorcę innego niż deweloper niezwłocznie, niepóźniej niż w terminie 7 dni od dnia zawarcia umowy, której te dane lub informacje dotyczą;**
+- 3) **o umowach, o których mowa w art. 56b ust. 1 pkt 4, są udostępniane do prowadzonego przez Ubezpieczeniowy Fundusz Gwarancyjny systemu teleinformatycznego przez Szefa Krajowej Administracji Skarbowej.**
 
 **Art. 56d.**
 
-- 1. Ubezpieczeniowy Fundusz Gwarancyjny gromadzi i przetwarza dane i informacje w ramach prowadzenia Portalu DOM w celu:
-  - 1) upubliczniania informacji statystycznych dotyczących cen transakcyjnych odnoszących się do lokali mieszkalnych i domów jednorodzinnych, o którym mowa w art. 56f ust. 1;
-  - 2) udostępniania informacji statystycznych służących prowadzeniu polityki sprzyjającej zaspokojeniu potrzeb mieszkaniowych obywateli, o którym mowa w art. 56e ust. 1;
-  - 3) zapewnienia poprawności informacji statystycznych przeznaczonych do upublicznienia lub udostępnienia;
-  - 4) opracowywania na ich podstawie analiz statystycznych oraz upubliczniania tych analiz.
-- 2. W celu ustalenia numeru działki i identyfikatora działki na potrzeby upubliczniania informacji statystycznych dotyczących cen transakcyjnych odnoszących się do lokali mieszkalnych i domów jednorodzinnych Ubezpieczeniowy Fundusz Gwarancyjny jest uprawniony do wyszukiwania ksiąg wieczystych w centralnej bazie danych ksiąg wieczystych na zasadach określonych w art. 36⁴ ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece.
-- 3. Ubezpieczeniowy Fundusz Gwarancyjny oraz osoby w nim zatrudnione, którym w związku z prowadzeniem Portalu DOM udzielono danych i informacji objętych ochroną danych osobowych lub tajemnicą skarbową lub je ujawniono, mogą wykorzystać te dane i informacje wyłącznie w celu realizacji zadań określonych w niniejszym rozdziale.
-- 4. Ubezpieczeniowy Fundusz Gwarancyjny usuwa dane i informacje gromadzone i przetwarzane w ramach prowadzenia Portalu DOM najpóźniej:
-  - 1) po upływie 3 lat od dnia przekazania lub udostępnienia danych i informacji do Portalu DOM – w przypadku:
-    - a) numeru PESEL nabywcy, z wyjątkiem informacji o roku urodzenia i płci nabywcy ustalonych na podstawie tego numeru,
-    - b) dnia i miesiąca urodzenia oraz serii, numeru i nazwy dokumentu potwierdzającego tożsamość nabywcy;
-  - 2) po upływie 6 lat od dnia przekazania lub udostępnienia danych i informacji do Portalu DOM – w przypadku:
-    - a) numeru identyfikacji podatkowej (NIP) nabywcy,
-    - b) właściwego rejestru oraz numeru i daty rejestracji nabywcy,
-    - c) numeru księgi wieczystej nieruchomości objętej umową,
-    - d) danych i informacji, o których mowa w art. 50 ust. 2 pkt 5 lit. o oraz art. 56b ust. 3 pkt 2 lit. b;
-  - 3) z dniem zakończenia działania Portalu DOM – w przypadku pozostałych danych i informacji.
+- 1. **Ubezpieczeniowy Fundusz Gwarancyjny gromadzi i przetwarza dane i informacje w ramach prowadzenia Portalu DOM w celu:**
+  - 1) **upubliczniania informacji statystycznych dotyczących cen transakcyjnych odnoszących się do lokali mieszkalnych i domów jednorodzinnych, o którym mowa w art. 56f ust. 1;**
+  - 2) **udostępniania informacji statystycznych służących prowadzeniu polityki sprzyjającej zaspokojeniu potrzeb mieszkaniowych obywateli, o którym mowa w art. 56e ust. 1;**
+  - 3) **zapewnienia poprawności informacji statystycznych przeznaczonych do upublicznienia lub udostępnienia;**
+  - 4) **opracowywania na ich podstawie analiz statystycznych oraz upubliczniania tych analiz.**
+- 2. **W celu ustalenia numeru działki i identyfikatora działki na potrzeby upubliczniania informacji statystycznych dotyczących cen transakcyjnych odnoszących się do lokali mieszkalnych i domów jednorodzinnych Ubezpieczeniowy Fundusz Gwarancyjny jest uprawniony do wyszukiwania ksiąg wieczystych w centralnej bazie danych ksiąg wieczystych na zasadach określonych w art. 36⁴ ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece.**
+- 3. **Ubezpieczeniowy Fundusz Gwarancyjny oraz osoby w nim zatrudnione, którym w związku z prowadzeniem Portalu DOM udzielono danych i informacji objętych ochroną danych osobowych lub tajemnicą skarbową lub je ujawniono, mogą wykorzystać te dane i informacje wyłącznie w celu realizacji zadań określonych w niniejszym rozdziale.**
+- 4. **Ubezpieczeniowy Fundusz Gwarancyjny usuwa dane i informacje gromadzone i przetwarzane w ramach prowadzenia Portalu DOM najpóźniej:**
+  - 1) **po upływie 3 lat od dnia przekazania lub udostępnienia danych i informacji do Portalu DOM – w przypadku:**
+    - a) **numeru PESEL nabywcy, z wyjątkiem informacji o roku urodzenia i płci nabywcy ustalonych na podstawie tego numeru,**
+    - b) **dnia i miesiąca urodzenia oraz serii, numeru i nazwy dokumentu potwierdzającego tożsamość nabywcy;**
+  - 2) **po upływie 6 lat od dnia przekazania lub udostępnienia danych i informacji do Portalu DOM – w przypadku:**
+    - a) **numeru identyfikacji podatkowej (NIP) nabywcy,**
+    - b) **właściwego rejestru oraz numeru i daty rejestracji nabywcy,**
+    - c) **numeru księgi wieczystej nieruchomości objętej umową,**
+    - d) **danych i informacji, o których mowa w art. 50 ust. 2 pkt 5 lit. o oraz art. 56b ust. 3 pkt 2 lit. b;**
+  - 3) **z dniem zakończenia działania Portalu DOM – w przypadku pozostałych danych i informacji.**
 
 **Art. 56e.**
 
-- 1. Ubezpieczeniowy Fundusz Gwarancyjny generuje lub opracowuje informacje statystyczne, o których mowa w art. 56a ust. 2 pkt 2, i udostępnia je:
-  – w celu realizacji ustawowych zadań tych podmiotów, przyczyniających się do prowadzenia polityki sprzyjającej zaspokojeniu potrzeb mieszkaniowych obywateli.
-  - 1) Prezesowi Rady Ministrów,
-  - 2) ministrowi właściwemu do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa,
-  - 3) ministrowi właściwemu do spraw wewnętrznych,
-  - 4) ministrowi właściwemu do spraw finansów publicznych,
-  - 5) Szefowi Krajowej Administracji Skarbowej, dyrektorowi izby administracji skarbowej, naczelnikowi urzędu skarbowego lub naczelnikowi urzędu celno-skarbowego,
-  - 6) Prezesowi Urzędu Ochrony Konkurencji i Konsumentów,
-  - 7) Prezesowi Narodowego Banku Polskiego,
-  - 8) Prezesowi Głównego Urzędu Statystycznego
-- 2. Informacje statystyczne, o których mowa w art. 56a ust. 2 pkt 2, są generowane lub opracowywane i udostępniane w postaci, która uniemożliwia identyfikację nabywcy i nieruchomości.
-- 3. Informacje statystyczne, o których mowa w art. 56a ust. 2 pkt 2, są generowane lub opracowywane i udostępniane podmiotowi, o którym mowa w ust. 1, na jego wniosek złożony w postaci elektronicznej opatrzony kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.
-- 4. Informacje statystyczne, o których mowa w art. 56a ust. 2 pkt 2, są udostępniane podmiotowi, o którym mowa w ust. 1 pkt 1–7, w postaci elektronicznej za pomocą środków komunikacji elektronicznej na zasadach określonych w ustawie z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160).
-- 5. Udostępnianie informacji statystycznych, o których mowa w art. 56a ust. 2 pkt 2, podmiotowi, o którym mowa w ust. 1 pkt 8, odbywa się na zasadach określonych w art. 13 ust. 1 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799, z 2025 r. poz. 1792 oraz z 2026 r. poz. 507 i 548).
+- 1. **Ubezpieczeniowy Fundusz Gwarancyjny generuje lub opracowuje informacje statystyczne, o których mowa w art. 56a ust. 2 pkt 2, i udostępnia je:**
+  **– w celu realizacji ustawowych zadań tych podmiotów, przyczyniających się do prowadzenia polityki sprzyjającej zaspokojeniu potrzeb mieszkaniowych obywateli.**
+  - 1) **Prezesowi Rady Ministrów,**
+  - 2) **ministrowi właściwemu do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa,**
+  - 3) **ministrowi właściwemu do spraw wewnętrznych,**
+  - 4) **ministrowi właściwemu do spraw finansów publicznych,**
+  - 5) **Szefowi Krajowej Administracji Skarbowej, dyrektorowi izby administracji skarbowej, naczelnikowi urzędu skarbowego lub naczelnikowi urzędu celno-skarbowego,**
+  - 6) **Prezesowi Urzędu Ochrony Konkurencji i Konsumentów,**
+  - 7) **Prezesowi Narodowego Banku Polskiego,**
+  - 8) **Prezesowi Głównego Urzędu Statystycznego**
+- 2. **Informacje statystyczne, o których mowa w art. 56a ust. 2 pkt 2, są generowane lub opracowywane i udostępniane w postaci, która uniemożliwia identyfikację nabywcy i nieruchomości.**
+- 3. **Informacje statystyczne, o których mowa w art. 56a ust. 2 pkt 2, są generowane lub opracowywane i udostępniane podmiotowi, o którym mowa w ust. 1, na jego wniosek złożony w postaci elektronicznej opatrzony kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.**
+- 4. **Informacje statystyczne, o których mowa w art. 56a ust. 2 pkt 2, są udostępniane podmiotowi, o którym mowa w ust. 1 pkt 1–7, w postaci elektronicznej za pomocą środków komunikacji elektronicznej na zasadach określonych w ustawie z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160).**
+- 5. **Udostępnianie informacji statystycznych, o których mowa w art. 56a ust. 2 pkt 2, podmiotowi, o którym mowa w ust. 1 pkt 8, odbywa się na zasadach określonych w art. 13 ust. 1 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799, z 2025 r. poz. 1792 oraz z 2026 r. poz. 507 i 548).**
 
 **Art. 56f.**
 
-- 1. Ubezpieczeniowy Fundusz Gwarancyjny upublicznia w Portalu DOM, w tym na mapie, następujące informacje statystyczne:
-  – z możliwością dokonania przez użytkownika Portalu DOM dyspozycji ich zawężenia do wybranej lokalizacji, charakterystyki nieruchomości lub transakcji oraz okresu niedłuższego niż dwa lata poprzedzające dokonanie dyspozycji takiego zawężenia.
-  - 1) o średnich cenach transakcyjnych lokali mieszkalnych albo domów jednorodzinnych lub średnich cenach transakcyjnych m² powierzchni użytkowej lokali mieszkalnych albo domów jednorodzinnych, lub medianach tych cen transakcyjnych oraz
-  - 2) o liczbie transakcji, z których pochodzą ceny transakcyjne uwzględnione przy generowaniu informacji, o których mowa w pkt 1
-- 2. Położenie nieruchomości w celu upublicznienia na mapie informacji statystycznych, o których mowa w ust. 1, jest ustalane przez Ubezpieczeniowy Fundusz Gwarancyjny w szczególności na podstawie numeru działki i identyfikatora działki.
-- 3. Przy generowaniu informacji statystycznych, o których mowa w ust. 1, nie uwzględnia się danych i informacji o umowach przenoszących na nabywcę własność nieruchomości, jeżeli te umowy zostały zawarte w celu realizacji roszczeń wynikających z umów, o których mowa w art. 2 ust. 1.
-- 4. Informacje statystyczne, o których mowa w ust. 1, są upubliczniane, jeżeli dla łącznie wybranych przez użytkownika Portalu DOM lokalizacji, okresu i charakterystyki nieruchomości lub transakcji są spełnione łącznie następujące warunki:
-  - 1) liczba lokali mieszkalnych albo domów jednorodzinnych jest nieniższa niż sześć;
-  - 2) liczba różnych nabywców jest nieniższa niż sześć.
-- 5. Upublicznianie informacji statystycznych zgodnie z ust. 1 następuje w sposób, który uniemożliwia identyfikację nabywców i nieruchomości.>
+- 1. **Ubezpieczeniowy Fundusz Gwarancyjny upublicznia w Portalu DOM, w tym na mapie, następujące informacje statystyczne:**
+  **– z możliwością dokonania przez użytkownika Portalu DOM dyspozycji ich zawężenia do wybranej lokalizacji, charakterystyki nieruchomości lub transakcji oraz okresu niedłuższego niż dwa lata poprzedzające dokonanie dyspozycji takiego zawężenia.**
+  - 1) **o średnich cenach transakcyjnych lokali mieszkalnych albo domów jednorodzinnych lub średnich cenach transakcyjnych m² powierzchni użytkowej lokali mieszkalnych albo domów jednorodzinnych, lub medianach tych cen transakcyjnych oraz**
+  - 2) **o liczbie transakcji, z których pochodzą ceny transakcyjne uwzględnione przy generowaniu informacji, o których mowa w pkt 1**
+- 2. **Położenie nieruchomości w celu upublicznienia na mapie informacji statystycznych, o których mowa w ust. 1, jest ustalane przez Ubezpieczeniowy Fundusz Gwarancyjny w szczególności na podstawie numeru działki i identyfikatora działki.**
+- 3. **Przy generowaniu informacji statystycznych, o których mowa w ust. 1, nie uwzględnia się danych i informacji o umowach przenoszących na nabywcę własność nieruchomości, jeżeli te umowy zostały zawarte w celu realizacji roszczeń wynikających z umów, o których mowa w art. 2 ust. 1.**
+- 4. **Informacje statystyczne, o których mowa w ust. 1, są upubliczniane, jeżeli dla łącznie wybranych przez użytkownika Portalu DOM lokalizacji, okresu i charakterystyki nieruchomości lub transakcji są spełnione łącznie następujące warunki:**
+  - 1) **liczba lokali mieszkalnych albo domów jednorodzinnych jest nieniższa niż sześć;**
+  - 2) **liczba różnych nabywców jest nieniższa niż sześć.**
+- 5. **Upublicznianie informacji statystycznych zgodnie z ust. 1 następuje w sposób, który uniemożliwia identyfikację nabywców i nieruchomości.>**
 
 ## Rozdział 9 **Przepisy karne**
 
@@ -923,9 +917,9 @@ Adres
 Data rozpoczęcia	
 Data wydania decyzji o pozwoleniu na użytkowanie	
 ⁣1,2⁣PRZYKŁAD INNEGO UKOŃCZONEGO PRZEDSIĘWZIĘCIA DEWELOPERSKIEGO
-⁣1,2⁣Adres
-⁣1,2⁣Data rozpoczęcia
-⁣1,2⁣Data wydania decyzji o pozwoleniu na użytkowanie
+Adres	
+Data rozpoczęcia	
+Data wydania decyzji o pozwoleniu na użytkowanie	
 ⁣1,2⁣PRZYKŁAD OSTATNIEGO UKOŃCZONEGO PRZEDSIĘWZIĘCIA DEWELOPERSKIEGO
 ⁣1,2⁣Adres
 ⁣1,2⁣Data rozpoczęcia
@@ -1094,10 +1088,9 @@ Informacje podstawowe o obowiązkowym systemie gwarantowania depozytów:
 –	ochrona środków dotyczy sytuacji spełnienia warunku gwarancji wobec........................... [nazwa banku lub kasy prowadzących mieszkaniowy rachunek powierniczy],
 –	w przypadku rachunku powierniczego deponentem (uprawnionym do środków gwarantowanych) jest każdy z powierzających, wgranicach wynikających z jego udziału wkwocie zgromadzonej na tym rachunku, a wgranicach pozostałej kwoty na rachunku prawo do środków gwarantowanych ma powiernik,
 –	limit gwarancyjny przypadający na jednego deponenta to równowartość w złotych 100 000 euro; w przypadkach określonychw art. 24 ust. 3i 4ustawyz dnia10 czerwca2016 r.o BankowymFunduszuGwarancyjnym,systemie gwarantowania depozytów oraz przymusowej restrukturyzacji, środki deponenta, w terminie 3 miesięcy od dnia ich wpływu na rachunek, objęte są gwarancjami ponad równowartość w złotych 100 000 euro,
-–	podstawą wyliczenia kwoty środków gwarantowanych należnej deponentowi jest suma wszystkich podlegających
-ochronie należności tego deponenta od banku lub kasy, w tym należności z tytułu środków zgromadzonych na jego
-rachunkach osobistych i z tytułu jego udziału w środkach zgromadzonych na rachunku powierniczym,
-⁣1,1⁣– wypłata środków gwarantowanych – co do zasady – następuje w terminie 7 dni roboczych od dnia spełnienia warunku gwarancji wobec banku lub kasy,
+–	podstawą wyliczenia kwoty środków gwarantowanych należnej deponentowi jest suma wszystkich podlegających ochronienależnościtegodeponentaod bankulubkasy,w tym należnościz tytułu środkówzgromadzonychnajego rachunkach osobistych i z tytułu jego udziału w środkach zgromadzonych na rachunku powierniczym,
+–	wypłata środków gwarantowanych – co do zasady – następuje w terminie 7 dni roboczych od dnia spełnienia
+warunku gwarancji wobec banku lub kasy,
 ⁣1,1⁣– wypłata środków gwarantowanych jest dokonywana w złotych,
 ⁣1,1⁣– ........................... [nazwa banku lub kasy prowadzących mieszkaniowy rachunek powierniczy] korzysta także z następujących znaków towarowych: ...........................
 ⁣1,1⁣Dalsze informacje na temat systemu gwarantowania depozytów można uzyskać na stronie internetowej Bankowego Funduszu Gwarancyjnego: https://www.bfg.pl/.
@@ -1109,11 +1102,11 @@ Cena lokalu mieszkalnego albo domu jednorodzinnego	⁣1,2⁣
 Powierzchnia użytkowa lokalu mieszkalnego albo domu jednorodzinnego	⁣1,2⁣
 Cena m[2] powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego	⁣1,2⁣
 Termin, do którego nastąpi przeniesienie prawa własności nieruchomości wynikającego z umowy deweloperskiej lub jednej z umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym	⁣1,2⁣
-⁣3,1⁣Określenie położenia oraz istotnych cech domu jednorodzinnego albo budynku, w którym ma znajdować się lokal mieszkalny będący przedmiotem umowy rezerwacyjnej albo umowy deweloperskiej lub jednej z umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu	Liczba kondygnacji	
+⁣4,1⁣Określenie położenia oraz istotnych cech domu jednorodzinnego albo budynku, w którym ma znajdować się lokal mieszkalny będący przedmiotem umowy rezerwacyjnej albo umowy deweloperskiej lub jednej z umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz	Liczba kondygnacji	
 Technologia wykonania	
 Standard prac wykończeniowych w części wspólnej budynku i terenie wokół niego, stanowiącym część wspólną nieruchomości	
-⁣3,1⁣jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym	Liczba lokali w budynku	
-Liczba miejsc garażowych i postojowych	
+Liczba lokali w budynku	
+⁣2,1⁣Deweloperskim Funduszu Gwarancyjnym	Liczba miejsc garażowych i postojowych	
 Dostępne media w budynku Dostęp do drogi publicznej	
 Określenie usytuowania lokalu mieszkalnego w budynku, jeżeli przedsięwzięcie deweloperskie lub zadanie inwestycyjne dotyczy lokali mieszkalnych	⁣1,2⁣
 Określenie powierzchni użytkowej i układu pomieszczeń oraz zakresu i standardu prac wykończeniowych, do których wykonania zobowiązuje się deweloper	⁣1,2⁣

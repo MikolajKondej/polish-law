@@ -1,0 +1,41 @@
+{
+  "schemat": 1,
+  "id": "DU/2016/585",
+  "tytul": "Ustawa z dnia 14 kwietnia 2016 r. o wstrzymaniu sprzedaży nieruchomości Zasobu Własności Rolnej Skarbu Państwa oraz o zmianie niektórych ustaw",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T23:21:53+00:00",
+    "do": "2026-12-05T23:21:57+00:00",
+    "sha256": "ac75e802d4d8ab536913883a61fe8490fa676fcfcf1d72bab723d1e10da01956"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-15T23:40:02+00:00",
+    "do": "2026-12-15T23:40:06+00:00",
+    "sha256": "86f52bdc959bb2dad42f90c982896252d534bbb560542934a7b849252e4a4b4d"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 1,
+    "usunieto": 1,
+    "zmieniono": 0
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2016/585#art_2/ust_1/pkt_2@traci_moc",
+      "cytat": "art. 2 ust. 1 pkt 2",
+      "przed": null,
+      "po": "[nieruchomości położonych w granicach specjalnych stref ekonomicznych, lub]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2016/585#art_2/ust_1/pkt_2",
+      "cytat": "art. 2 ust. 1 pkt 2",
+      "przed": "nieruchomości położonych w granicach specjalnych stref ekonomicznych, lub",
+      "po": null,
+      "slowa": null
+    }
+  ]
+}

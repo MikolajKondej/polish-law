@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-11T19:51:25+00:00",
+  "wygenerowano": "2026-12-15T23:48:17+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -45,14 +45,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2025,
-      "stan_na": "Opracowano na podstawie: Dz. U. z 2025 r. poz. 621, 1794, z 2026 r. poz. 203, 473, 734.",
-      "jednostek": 1083,
-      "sha256": "62cb831058c5d3e3efe99669b1115b53007b34af8ad6f79fbaad5b7410d12002",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1603.",
+      "jednostek": 965,
+      "sha256": "16656c0e1b93b442d4c010d3b808cd0cb4db726f1a63609356658dd08e000407",
       "katalog": "akty/DU/2025/621",
       "md": "akty/DU/2025/621/akt.md",
       "json": "akty/DU/2025/621/akt.json",
       "jednostki": "akty/DU/2025/621/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2024/1572",
@@ -965,12 +965,12 @@
       "rok": 2021,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 880, 1077.",
       "jednostek": 693,
-      "sha256": "f907c41b9a959a8262b1fc32327c0620d8938e0438e23c1b7bf27ac4a201b9fc",
+      "sha256": "300d3355aa0c6c35d0a4791d46949eb35f1b8bf7347f5521946744330bf5c795",
       "katalog": "akty/DU/2021/1177",
       "md": "akty/DU/2021/1177/akt.md",
       "json": "akty/DU/2021/1177/akt.json",
       "jednostki": "akty/DU/2021/1177/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2021/1551",
@@ -1762,14 +1762,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2019,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 793.",
-      "jednostek": 3954,
-      "sha256": "b0dfe809a2164c5b4172ec335239141d16598054dfb96a9b4a5f37025af6b937",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 793, 1347, 1542.",
+      "jednostek": 3955,
+      "sha256": "9ed48a2869f1ed1140bea4652fb5948d5c6f6c82583209360e96fa45c33c0aea",
       "katalog": "akty/DU/2019/2019",
       "md": "akty/DU/2019/2019/akt.md",
       "json": "akty/DU/2019/2019/akt.json",
       "jednostki": "akty/DU/2019/2019/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2019/2197",
@@ -1813,14 +1813,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2019,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1577",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1577, z 2026 r. poz. 1542",
       "jednostek": 157,
-      "sha256": "8882544cc6c5e3e7a21da0b2beb9e1975b831420f4e43424d99ee3ef125ad550",
+      "sha256": "e60ca5a36a59cac0df8fe879ee54d9c016256cc0d369795ae4db2677e5d60828",
       "katalog": "akty/DU/2019/303",
       "md": "akty/DU/2019/303/akt.md",
       "json": "akty/DU/2019/303/akt.json",
       "jednostki": "akty/DU/2019/303/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2019/33",
@@ -2034,14 +2034,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2018,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1433, 1514.",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1433, 1514, 1542.",
       "jednostek": 1607,
-      "sha256": "a4a4df688b7ea51c903681e5f746394140e77034976a5298fa43df3f6f2fcad2",
+      "sha256": "94735861037d4638d0e5b6ad65134f810a5cfca316fbfd8b218cbd5b4727c93c",
       "katalog": "akty/DU/2018/1089",
       "md": "akty/DU/2018/1089/akt.md",
       "json": "akty/DU/2018/1089/akt.json",
       "jednostki": "akty/DU/2018/1089/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2018/1130",
@@ -2085,14 +2085,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2018,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 469.",
-      "jednostek": 267,
-      "sha256": "4638a66f44bab15f7e896ad3db6f1b1123c84fd42e14a5653575cbbc860cd547",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 469, z 2026 r. poz. 1542.",
+      "jednostek": 329,
+      "sha256": "48d577bc38980d77156e5dd9fdb0cdb029ecbaf63df45e0b73a696f33bad3a54",
       "katalog": "akty/DU/2018/1162",
       "md": "akty/DU/2018/1162/akt.md",
       "json": "akty/DU/2018/1162/akt.json",
       "jednostki": "akty/DU/2018/1162/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2018/1293",
@@ -2476,14 +2476,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2018,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1484.",
-      "jednostek": 576,
-      "sha256": "3e2d460e7ac501f450fa55e6fd91f1541d59c86fd072a9aa6199a0ba29fe48d7",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1484, 1542.",
+      "jednostek": 577,
+      "sha256": "dc1a9bdcbe3b06a9033fcad0370e521d09488ff6c05ec6fbe550ecf1155a4bd1",
       "katalog": "akty/DU/2018/646",
       "md": "akty/DU/2018/646/akt.md",
       "json": "akty/DU/2018/646/akt.json",
       "jednostki": "akty/DU/2018/646/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2018/647",
@@ -2731,14 +2731,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2017,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1299.",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1299, 1542.",
       "jednostek": 971,
-      "sha256": "6a0fec7da5deaf5ca54f83e88428bb94d605c335ce0e3336edffd8875acaa0b1",
+      "sha256": "801a95d971ae6ddff6a530d5dc0e6c85c9555ab5fb92499b33fbe9ddb3d2c4cf",
       "katalog": "akty/DU/2017/1529",
       "md": "akty/DU/2017/1529/akt.md",
       "json": "akty/DU/2017/1529/akt.json",
       "jednostki": "akty/DU/2017/1529/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2017/1530",
@@ -3326,14 +3326,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2016,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1492, 1509.",
-      "jednostek": 3341,
-      "sha256": "13b2a66cd8bbe15bf9768bda7e2c27bf9f8fcafe55dcb95d9119da2cd723d354",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1492, 1509, 1542.",
+      "jednostek": 3343,
+      "sha256": "b75c5a066738a4b601ca4e0567fc1636a954684b716ed3039636f0ce2a407a19",
       "katalog": "akty/DU/2016/1947",
       "md": "akty/DU/2016/1947/akt.md",
       "json": "akty/DU/2016/1947/akt.json",
       "jednostki": "akty/DU/2016/1947/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2016/195",
@@ -3428,14 +3428,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2016,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 373.",
-      "jednostek": 654,
-      "sha256": "01f696cf9a1d6a4300fc33ed2e995886915adffa24602bc812d1e8825e05baf9",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 373, 1542.",
+      "jednostek": 656,
+      "sha256": "c18ca267ab44c25a645cb41cb7fdd9ec51b3e9890d9ea158043115251111eebb",
       "katalog": "akty/DU/2016/2259",
       "md": "akty/DU/2016/2259/akt.md",
       "json": "akty/DU/2016/2259/akt.json",
       "jednostki": "akty/DU/2016/2259/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2016/2261",
@@ -3496,14 +3496,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2016,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 559, z 2026 r. poz. 317.",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 559, z 2026 r. poz. 317, 1542.",
       "jednostek": 26,
-      "sha256": "ac75e802d4d8ab536913883a61fe8490fa676fcfcf1d72bab723d1e10da01956",
+      "sha256": "86f52bdc959bb2dad42f90c982896252d534bbb560542934a7b849252e4a4b4d",
       "katalog": "akty/DU/2016/585",
       "md": "akty/DU/2016/585/akt.md",
       "json": "akty/DU/2016/585/akt.json",
       "jednostki": "akty/DU/2016/585/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2016/64",
@@ -3870,14 +3870,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2015,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 817.",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 817, z 2026 r. poz. 1542.",
       "jednostek": 801,
-      "sha256": "834d4594758d60f17161bade001ad418881522b5b3fe654a5070a95a3dc9f483",
+      "sha256": "d0faeb3f6c5e3ec51d5e5f9399674e12f28884447ecc631e37633aa7ea344ab9",
       "katalog": "akty/DU/2015/1322",
       "md": "akty/DU/2015/1322/akt.md",
       "json": "akty/DU/2015/1322/akt.json",
       "jednostki": "akty/DU/2015/1322/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2015/1348",
@@ -4992,14 +4992,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2011,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 15, 26, 203, 986, 1123.",
-      "jednostek": 1186,
-      "sha256": "2b26a950ac8d70fe9907412c82dccc66b1faaae4a2bc1891e67998eec74e3b12",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1628.",
+      "jednostek": 1187,
+      "sha256": "6cdb4939eb150b11da5b10914fa52564dc990059c17920e0a09a12ea22b80b8c",
       "katalog": "akty/DU/2011/1039",
       "md": "akty/DU/2011/1039/akt.md",
       "json": "akty/DU/2011/1039/akt.json",
       "jednostki": "akty/DU/2011/1039/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2011/1060",
@@ -6796,12 +6796,12 @@
       "rok": 2007,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1714, z 2026 r. poz. 1296.",
       "jednostek": 1504,
-      "sha256": "59e7116a2b8952f6b523d21c35cfa6a79554c624d8eada69be06f273044484e2",
+      "sha256": "e75e96c36dc62b0bbfd91cc141a61843fea1ef0569823aa5a7ba2d6de213c94a",
       "katalog": "akty/DU/2007/331",
       "md": "akty/DU/2007/331/akt.md",
       "json": "akty/DU/2007/331/akt.json",
       "jednostki": "akty/DU/2007/331/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2007/343",
@@ -7253,14 +7253,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2006,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1366.",
-      "jednostek": 1412,
-      "sha256": "e62c032b3d363a6ae9bb497aff44c099dbe9e925683872b05d943113cb86e558",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1366, 1542.",
+      "jednostek": 1413,
+      "sha256": "35a3b1f64384ad060a4f15091644a8cf6ad21de3cd1b11614a8ce0f04880d49e",
       "katalog": "akty/DU/2006/1658",
       "md": "akty/DU/2006/1658/akt.md",
       "json": "akty/DU/2006/1658/akt.json",
       "jednostki": "akty/DU/2006/1658/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2006/1700",
@@ -8579,14 +8579,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2003,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1240.",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1240, 1542.",
       "jednostek": 857,
-      "sha256": "5efe263acfe12181bf3b5940750d05771d43e3e1dc288a64f8f4382df560b106",
+      "sha256": "13c2b8295ba2cf37eda68cb3f56d9dfc764aaab1c07aa64b98584cee10225334",
       "katalog": "akty/DU/2003/2255",
       "md": "akty/DU/2003/2255/akt.md",
       "json": "akty/DU/2003/2255/akt.json",
       "jednostki": "akty/DU/2003/2255/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2003/2273",
@@ -8954,13 +8954,13 @@
       "w_mocy": "IN_FORCE",
       "rok": 2002,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1513, z 2026 r. poz. 1296.",
-      "jednostek": 626,
-      "sha256": "05426b805161ea7026fc9049b6cc52767a39ec6a7235a1236c590ce0a8b5ebb9",
+      "jednostek": 609,
+      "sha256": "101fb762b3401cf242b5976309aedb4b27dbe86a9d380fedfe3f21e53e2ad3c0",
       "katalog": "akty/DU/2002/1204",
       "md": "akty/DU/2002/1204/akt.md",
       "json": "akty/DU/2002/1204/akt.json",
       "jednostki": "akty/DU/2002/1204/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2002/1269",
@@ -10043,12 +10043,12 @@
       "rok": 2000,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 18, 96, z 2026 r. poz. 176, 187, 644, 1440.",
       "jednostek": 4340,
-      "sha256": "d8cc6a72ef1028ee7a76cc17ac265e42b9454ff007cdf166affb97daaf510e28",
+      "sha256": "6a52977d8597cf75392858fa16fd4a1756f616adadd97d756c784396a5909fd1",
       "katalog": "akty/DU/2000/1037",
       "md": "akty/DU/2000/1037/akt.md",
       "json": "akty/DU/2000/1037/akt.json",
       "jednostki": "akty/DU/2000/1037/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2000/1098",
@@ -11231,14 +11231,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1997,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 399, 875, 912.",
-      "jednostek": 1841,
-      "sha256": "35dd86651833d4a8cecd040ef635b889c6e886a29f89c087ede6c5cc57a96fac",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 399, 875, 912, 1542.",
+      "jednostek": 1842,
+      "sha256": "4b871b1f86909d6c7da5f2d8d4c9d6ca16ae34247aaa59fbe4d2feee83a72436",
       "katalog": "akty/DU/1997/741",
       "md": "akty/DU/1997/741/akt.md",
       "json": "akty/DU/1997/741/akt.json",
       "jednostki": "akty/DU/1997/741/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1997/753",
@@ -11350,14 +11350,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1997,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 622, 825, 846, 875, 1098, 1154, 1206.",
-      "jednostek": 4664,
-      "sha256": "c48dd546faa6ceabdc623af85176f476d1ba19babe6372b3ab2babacabf88119",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 622, 825, 846, 875, 1098, 1154, 1206, 1542.",
+      "jednostek": 4666,
+      "sha256": "665da7cf7a55628c207c7ffef661e668769a3ec83ae3d3adb2c20ca14fbc6aee",
       "katalog": "akty/DU/1997/926",
       "md": "akty/DU/1997/926/akt.md",
       "json": "akty/DU/1997/926/akt.json",
       "jednostki": "akty/DU/1997/926/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1997/934",
@@ -11639,14 +11639,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1996,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 809.",
-      "jednostek": 309,
-      "sha256": "f0e170405ff6d5e823a7a8b242448b7d73c778419fe96cc415a4a8bf48a2ba57",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 809, 1542, 1604.",
+      "jednostek": 315,
+      "sha256": "c420bc9b374511c8b9380f2ee849977af22a9ddf3e5cb42f809deabd728c4550",
       "katalog": "akty/DU/1996/561",
       "md": "akty/DU/1996/561/akt.md",
       "json": "akty/DU/1996/561/akt.json",
       "jednostki": "akty/DU/1996/561/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1996/622",
@@ -12268,14 +12268,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1994,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 24, z 2026 r. poz. 1296.",
-      "jednostek": 918,
-      "sha256": "ec39b5ec512a6bb746c43f3067e1a60c650f68c3699c47d5e0b004d8156e05d0",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 24, z 2026 r. poz. 1296, 1477.",
+      "jednostek": 932,
+      "sha256": "d10c54ffe3017143c1249b0d2f501702a23a299641200203b70d2b8ff4d5abc1",
       "katalog": "akty/DU/1994/83",
       "md": "akty/DU/1994/83/akt.md",
       "json": "akty/DU/1994/83/akt.json",
       "jednostki": "akty/DU/1994/83/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1993/154",
@@ -12338,12 +12338,12 @@
       "rok": 1993,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1722, z 2024 r. poz. 96, 1222, z 2026 r. poz. 1003, 1296.",
       "jednostek": 1145,
-      "sha256": "722d7a70f4e8aae9366b64532e78237c0c98a206f92f81aa0cc97c624ddd394c",
+      "sha256": "4b420f3066e6053e3c8042271a03710b83026f9ab9dc3c1962aca7145bc95aca",
       "katalog": "akty/DU/1993/34",
       "md": "akty/DU/1993/34/akt.md",
       "json": "akty/DU/1993/34/akt.json",
       "jednostki": "akty/DU/1993/34/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1993/78",
@@ -12642,14 +12642,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1991,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 707, z 2026 r. poz. 1354.",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 707, z 2026 r. poz. 1354, 1542.",
       "jednostek": 498,
-      "sha256": "def94b29c8a9dbf2b05e095c81c1a6f5633c796857e904695f7f61cb3135056e",
+      "sha256": "5457c671ba7b58ec4d0f93ca195db863eda0f6e9965c0bec383f78e2a52a47c5",
       "katalog": "akty/DU/1991/31",
       "md": "akty/DU/1991/31/akt.md",
       "json": "akty/DU/1991/31/akt.json",
       "jednostki": "akty/DU/1991/31/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1991/335",
@@ -12813,13 +12813,13 @@
       "w_mocy": "IN_FORCE",
       "rok": 1991,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 614, 1099.",
-      "jednostek": 1029,
-      "sha256": "b896a710756b28bd1a8d006d91d96de95622cc095b352f2e6bb1b3bb39f202e2",
+      "jednostek": 1022,
+      "sha256": "78d2dd903a1baf0126decc433d1cb64fdd8e8312f4d50099e5690e328e11dec7",
       "katalog": "akty/DU/1991/91",
       "md": "akty/DU/1991/91/akt.md",
       "json": "akty/DU/1991/91/akt.json",
       "jednostki": "akty/DU/1991/91/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1990/179",
@@ -13256,12 +13256,12 @@
       "rok": 1982,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1066.",
       "jednostek": 408,
-      "sha256": "f3beff55660fa8d571c44472e0f024953f666500bd65114e7d782203acc83cfe",
+      "sha256": "ce54ecba3127a6acabf977f2e8948615d41b21fff02c14d5e04d4467d054fe3f",
       "katalog": "akty/DU/1982/147",
       "md": "akty/DU/1982/147/akt.md",
       "json": "akty/DU/1982/147/akt.json",
       "jednostki": "akty/DU/1982/147/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1982/19",

@@ -8,13 +8,13 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2003-11-28",
   "data_wejscia_w_zycie": "2004-05-01",
-  "data_ostatniej_zmiany": "2026-11-23T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1240.",
+  "data_ostatniej_zmiany": "2026-12-15T11:51:01",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1240, 1542.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20032255Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/2255/text/U/D20032255Lj.pdf",
-    "sha256": "5efe263acfe12181bf3b5940750d05771d43e3e1dc288a64f8f4382df560b106",
+    "sha256": "13c2b8295ba2cf37eda68cb3f56d9dfc764aaab1c07aa64b98584cee10225334",
     "strony": 80,
     "jednostek": 857
   },
@@ -70,6 +70,7 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1240."
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1240, 1542.",
+    "Przepis uchylający tiret dziewiętnaste w lit. c w pkt 1 w art. 3 wejdzie w życie z dn. 31.12.2027 r. (Dz. U. z 2026 r. poz. 1542)."
   ]
 }

@@ -3,7 +3,7 @@ id: "DU/2016/1947"
 adres: "Dz.U. 2016 poz. 1947"
 tytul: "Ustawa z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1492, 1509."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1492, 1509, 1542."
 ---
 
 # Ustawa z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej
@@ -75,6 +75,10 @@ gospodarczych”;
   - 20) współpraca z właściwymi organami innych państw oraz organizacjami międzynarodowymi i instytucjami międzynarodowymi;
   - 20a) współdziałanie, o którym mowa w dziale IIB Ordynacji podatkowej;
   - 20b) wykonywanie zadań związanych z rejestrem przejściowym CBAM i rejestrem CBAM oraz statusem upoważnionego zgłaszającego CBAM, o których mowa w przepisach rozdziału 9a ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji (Dz. U. z 2026 r. poz. 526 i 1157);
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodany pkt 20c w ust. 1 w art. 2*
+
+  - 20c) **<wydawanie opinii, o której mowa w art. 15a ust. 1 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469 oraz z 2026 r. poz. 1542);>**
   - 21) wykonywanie innych zadań określonych w odrębnych przepisach.
 - 2. Kontrolę celno-skarbową w zakresie, o którym mowa w art. 54 ust. 1 pkt 2, wykonywaną w oddziałach celnych urzędów celno-skarbowych, art. 54 ust. 2 pkt 1 i 6–8, art. 62 ust. 5 pkt 1 lit. a–c, e–g, art. 64 ust. 2 oraz art. 94y ust. 1, czynności, o których mowa w art. 113–117, art. 118 ust. 1–17, art. 119 ust. 1–10, art. 120 ust. 1– 6, art. 122–126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6–12, art. 128 ust. 1, art. 131 ust. 1, 2 i 5 i art. 133 ust. 1 pkt 1–5, oraz:
   – wykonują wyłącznie funkcjonariusze.
@@ -309,6 +313,10 @@ terytorialna” (Interreg) wspieranego w ramach Europejskiego Funduszu Rozwoju R
   - 20b) pobór opłaty elektronicznej na zasadach określonych w ustawie z dnia 21 marca 1985 r. o drogach publicznych;
   - 20c) (uchylony)
   - 20d) podejmowanie działań mających na celu wprowadzenie systemów elektronicznego poboru opłat i szerokiego zastosowania tych systemów;
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodany pkt 20e w ust. 1 w art. 14*
+
+  - 20e) **<wydawanie opinii, o której mowa w art. 15a ust. 1 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji;>**
   - 21) wykonywanie innych zadań określonych w odrębnych przepisach.
 - 2. Szef Krajowej Administracji Skarbowej jest organem wyższego stopnia w stosunku do dyrektorów izb administracji skarbowej.
 - 3. Szef Krajowej Administracji Skarbowej, w celu zapewnienia sprawnego i efektywnego wykonywania zadań, w szczególności nadzoru nad działalnością dyrektora Krajowej Informacji Skarbowej, dyrektorów izb administracji skarbowej, naczelników urzędów skarbowych, naczelników urzędów celno-skarbowych, dyrektora Szkoły oraz dyrektorów komórek organizacyjnych urzędu obsługującego ministra oraz kształtowania polityki kadrowej i szkoleniowej w KAS, może wydawać zarządzenia.

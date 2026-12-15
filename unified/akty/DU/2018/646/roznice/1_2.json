@@ -1,0 +1,33 @@
+{
+  "schemat": 1,
+  "id": "DU/2018/646",
+  "tytul": "Ustawa z dnia 6 marca 2018 r. - Prawo przedsiębiorców",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T23:47:24+00:00",
+    "do": "2026-12-05T23:47:29+00:00",
+    "sha256": "3e2d460e7ac501f450fa55e6fd91f1541d59c86fd072a9aa6199a0ba29fe48d7"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-15T23:42:16+00:00",
+    "do": "2026-12-15T23:42:20+00:00",
+    "sha256": "dc1a9bdcbe3b06a9033fcad0370e521d09488ff6c05ec6fbe550ecf1155a4bd1"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 1,
+    "usunieto": 0,
+    "zmieniono": 0
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/646#art_47/ust_1c@wejdzie_w_zycie",
+      "cytat": "art. 47 ust. 1c",
+      "przed": null,
+      "po": "<Okresowej analizy prawdopodobieństwa naruszenia prawa w ramach wykonywania działalności gospodarczej nie dokonuje się w stosunku do kontroli realizacji warunków zawartych w decyzji o wsparciu, o której mowa w art. 22 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469 oraz z 2026 r. poz. 1542).>",
+      "slowa": null
+    }
+  ]
+}

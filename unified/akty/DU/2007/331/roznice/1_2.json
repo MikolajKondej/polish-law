@@ -1,0 +1,89 @@
+{
+  "schemat": 1,
+  "id": "DU/2007/331",
+  "tytul": "Ustawa z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T22:05:10+00:00",
+    "do": "2026-12-05T22:05:14+00:00",
+    "sha256": "59e7116a2b8952f6b523d21c35cfa6a79554c624d8eada69be06f273044484e2"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-15T23:37:08+00:00",
+    "do": "2026-12-15T23:37:12+00:00",
+    "sha256": "e75e96c36dc62b0bbfd91cc141a61843fea1ef0569823aa5a7ba2d6de213c94a"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 4,
+    "usunieto": 4,
+    "zmieniono": 0
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2007/331#art_29/ust_2b",
+      "cytat": "art. 29 ust. 2b",
+      "przed": null,
+      "po": "Prezes Urzędu jest właściwym organem, o którym mowa w art. 49 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem 2022/2065”, w zakresie:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2007/331#art_29/ust_2b@wejdzie_w_zycie",
+      "cytat": "art. 29 ust. 2b",
+      "przed": "<Prezes Urzędu jest właściwym organem, o którym mowa w art. 49 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem 2022/2065”, w zakresie:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2007/331#art_29/ust_2b/pkt_1",
+      "cytat": "art. 29 ust. 2b pkt 1",
+      "przed": null,
+      "po": "naruszeń przez dostawców platform internetowych obowiązków, o których mowa w rozdziale III w sekcji 4 rozporządzenia 2022/2065;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2007/331#art_29/ust_2b/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 29 ust. 2b pkt 1",
+      "przed": "naruszeń przez dostawców platform internetowych obowiązków, o których mowa w rozdziale III w sekcji 4 rozporządzenia 2022/2065;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2007/331#art_29/ust_2b/pkt_2",
+      "cytat": "art. 29 ust. 2b pkt 2",
+      "przed": null,
+      "po": "innych naruszeń przepisów rozporządzenia 2022/2065 skutkujących naruszeniem interesów konsumentów.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2007/331#art_29/ust_2b/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 29 ust. 2b pkt 2",
+      "przed": "innych naruszeń przepisów rozporządzenia 2022/2065 skutkujących naruszeniem interesów konsumentów.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2007/331#art_31/pkt_7ba",
+      "cytat": "art. 31 pkt 7ba",
+      "przed": null,
+      "po": "wykonywanie zadań właściwego organu określonych w rozporządzeniu 2022/2065, w zakresie określonym w art. 29 ust. 2b;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2007/331#art_31/pkt_7ba@wejdzie_w_zycie",
+      "cytat": "art. 31 pkt 7ba",
+      "przed": "<wykonywanie zadań właściwego organu określonych w rozporządzeniu 2022/2065, w zakresie określonym w art. 29 ust. 2b;>",
+      "po": null,
+      "slowa": null
+    }
+  ]
+}

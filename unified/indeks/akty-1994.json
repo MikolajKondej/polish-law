@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-11T19:51:25+00:00",
+  "wygenerowano": "2026-12-15T23:48:17+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -300,14 +300,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1994,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 24, z 2026 r. poz. 1296.",
-      "jednostek": 918,
-      "sha256": "ec39b5ec512a6bb746c43f3067e1a60c650f68c3699c47d5e0b004d8156e05d0",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 24, z 2026 r. poz. 1296, 1477.",
+      "jednostek": 932,
+      "sha256": "d10c54ffe3017143c1249b0d2f501702a23a299641200203b70d2b8ff4d5abc1",
       "katalog": "akty/DU/1994/83",
       "md": "akty/DU/1994/83/akt.md",
       "json": "akty/DU/1994/83/akt.json",
       "jednostki": "akty/DU/1994/83/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     }
   ]
 }

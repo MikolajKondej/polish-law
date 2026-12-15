@@ -3,7 +3,7 @@ id: "DU/2011/1039"
 adres: "Dz.U. 2011 nr 174 poz. 1039"
 tytul: "Ustawa z dnia 15 lipca 2011 r. o zawodach pielęgniarki i położnej"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 15, 26, 203, 986, 1123."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1628."
 ---
 
 # Ustawa z dnia 15 lipca 2011 r. o zawodach pielęgniarki i położnej
@@ -19,7 +19,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 15, 26, 203, 986, 
   - 2) uzyskiwania prawa wykonywania zawodów pielęgniarki i położnej;
   - 3) kształcenia zawodowego pielęgniarki i położnej;
   - 4) kształcenia podyplomowego pielęgniarki i położnej.
-- 2. Zasady odpowiedzialności zawodowej pielęgniarek i położnych określa ustawa z dnia 1 lipca 2011 r. o samorządzie pielęgniarek i położnych (Dz. U. z 2021 r. poz. 628 oraz z 2025 r. poz. 619).
+- 2. Zasady odpowiedzialności zawodowej pielęgniarek i położnych określa ustawa z dnia 1 lipca 2011 r. o samorządzie pielęgniarek i położnych (Dz. U. z 2025 r. poz. 1760).
 
 **Art. 2.** Zawody pielęgniarki i położnej są samodzielnymi zawodami medycznymi.
 
@@ -28,8 +28,8 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 15, 26, 203, 986, 
 - 1) prawie wykonywania zawodu – należy przez to rozumieć odpowiednio prawo wykonywania zawodu pielęgniarki lub prawo wykonywania zawodu położnej;
 - 2) państwie członkowskim Unii Europejskiej – należy przez to rozumieć również państwo członkowskie Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronę umowy o Europejskim Obszarze Gospodarczym oraz Konfederację Szwajcarską;
 - 3) obywatelach państw członkowskich Unii Europejskiej – należy przez to rozumieć obywateli państw członkowskich Unii Europejskiej, państw członkowskich Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stron umowy o Europejskim Obszarze Gospodarczym, Konfederacji Szwajcarskiej, a także:
-  - a) członków ich rodzin w rozumieniu przepisów ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2025 r. poz. 1164),
-  - b) obywateli państw trzecich posiadających zezwolenie na pobyt rezydenta długoterminowego Unii Europejskiej w rozumieniu przepisów ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. 1079),
+  - a) członków ich rodzin w rozumieniu przepisów ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2026 r. poz. 1065),
+  - b) obywateli państw trzecich posiadających zezwolenie na pobyt rezydenta długoterminowego Unii Europejskiej w rozumieniu przepisów ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. 1079 i 1794 oraz z 2026 r. poz. 203),
   - c) cudzoziemców posiadających zezwolenie na pobyt czasowy udzielone w związku z okolicznością, o której mowa w art. 159 ust. 1 pkt 1 lit. c lub d ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach,
   - d) cudzoziemców, którym nadano status uchodźcy lub udzielono ochrony uzupełniającej,
   - e) obywateli państw trzecich, którzy ubiegają się o przyjęcie na terytorium Rzeczypospolitej Polskiej w celu podjęcia pracy w zawodzie wymagającym wysokich kwalifikacji lub w celu mobilności długoterminowej posiadacza Niebieskiej Karty UE, w rozumieniu przepisów ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach,
@@ -38,7 +38,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 15, 26, 203, 986, 
   - h) obywateli państw trzecich posiadających wizę krajową w celu odbycia studiów pierwszego stopnia, studiów drugiego stopnia lub jednolitych studiów magisterskich albo kształcenia się w szkole doktorskiej, z adnotacją „student”, wizę krajową w celu prowadzenia badań naukowych lub prac rozwojowych, wizę krajową w celu odbycia stażu lub wizę krajową w celu udziału w programie wolontariatu europejskiego,
   - i) obywateli państw trzecich przebywających na terytorium Rzeczypospolitej Polskiej w związku z korzystaniem z mobilności krótkoterminowej naukowca na warunkach określonych w art. 156b ust. 1 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach,
   - j) obywateli państw trzecich przebywających na terytorium Rzeczypospolitej Polskiej w związku z korzystaniem z mobilności studenta na warunkach określonych w art. 149b ust. 1 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach;
-- 4) podmiocie leczniczym – należy przez to rozumieć podmiot leczniczy, o którym mowa w art. 4 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2025 r. poz. 450, 620, 637 i 1211).
+- 4) podmiocie leczniczym – należy przez to rozumieć podmiot leczniczy, o którym mowa w art. 4 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2026 r. poz. 156 i 972).
 
 ## Rozdział 2 **Zasady wykonywania zawodów**
 
@@ -51,15 +51,15 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 15, 26, 203, 986, 
   - 4) samodzielnym udzielaniu w określonym zakresie świadczeń zapobiegawczych, diagnostycznych, leczniczych i rehabilitacyjnych oraz medycznych czynności ratunkowych;
   - 5) realizacji zleceń lekarskich w procesie diagnostyki, leczenia i rehabilitacji;
   - 6) orzekaniu o rodzaju i zakresie świadczeń opiekuńczo-pielęgnacyjnych;
-  - 6a) orzekaniu o niezdolności do samodzielnej egzystencji, o której mowa w art. 13 ust. 5 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 15);
+  - 6a) orzekaniu o niezdolności do samodzielnej egzystencji, o której mowa w art. 13 ust. 5 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425);
   - 7) edukacji zdrowotnej i promocji zdrowia;
-  - 8) stwierdzaniu zgonu, do którego doszło podczas akcji medycznej, o której mowa w art. 40 ust. 1 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym (Dz. U. z 2025 r. poz. 91 i 637).
+  - 8) stwierdzaniu zgonu, do którego doszło podczas akcji medycznej, o której mowa w art. 40 ust. 1 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym (Dz. U. z 2026 r. poz. 141).
 - 2. Za wykonywanie zawodu pielęgniarki uważa się również:
   - 1) nauczanie zawodu pielęgniarki lub położnej, wykonywanie pracy na rzecz doskonalenia zawodowego pielęgniarek i położnych lub nauczanie innych zawodów medycznych, których programy kształcenia wymagają współudziału pielęgniarki lub położnej;
   - 2) prowadzenie prac naukowo-badawczych w zakresie pielęgniarstwa;
   - 3) kierowanie i zarządzanie zespołami pielęgniarek lub położnych;
   - 4) zatrudnienie w podmiocie leczniczym na stanowiskach administracyjnych, na których wykonuje się czynności związane z przygotowywaniem, organizowaniem lub nadzorem nad udzielaniem świadczeń opieki zdrowotnej;
-  - 5) zatrudnienie w podmiotach zobowiązanych do finansowania świadczeń opieki zdrowotnej ze środków publicznych w rozumieniu przepisów ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461 i 1537) lub urzędach te podmioty obsługujących, w ramach którego wykonuje się czynności związane z przygotowywaniem, organizowaniem lub nadzorem nad udzielaniem świadczeń opieki zdrowotnej;
+  - 5) zatrudnienie w podmiotach zobowiązanych do finansowania świadczeń opieki zdrowotnej ze środków publicznych w rozumieniu przepisów ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461, z późn. zm.) lub urzędach te podmioty obsługujących, w ramach którego wykonuje się czynności związane z przygotowywaniem, organizowaniem lub nadzorem nad udzielaniem świadczeń opieki zdrowotnej;
   - 6) zatrudnienie w organach administracji publicznej, których zakres działania obejmuje nadzór nad ochroną zdrowia;
   - 7) pełnienie służby na stanowiskach służbowych w Ministerstwie Obrony Narodowej oraz w jednostkach organizacyjnych podległych Ministrowi Obrony Narodowej, na których wykonuje się czynności związane z ochroną zdrowia i opieką zdrowotną;
   - 8) pełnienie służby na stanowiskach służbowych w Centralnym Zarządzie Służby Więziennej i innych stanowiskach Służby Więziennej, na których wykonuje się czynności związane z przygotowywaniem, organizowaniem i nadzorem nad udzielaniem świadczeń opieki zdrowotnej przez podmiot leczniczy dla osób pozbawionych wolności;
@@ -67,7 +67,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 15, 26, 203, 986, 
 
 *Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1123): nowe brzmienie pkt 10 w ust. 2 w art. 4*
 
-  - 10) ~~[zatrudnienie na stanowisku pielęgniarki w żłobku lub klubie dziecięcym, o których mowa w ustawie z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798);]~~
+  - 10) ~~[zatrudnienie na stanowisku pielęgniarki w żłobku lub klubie dziecięcym, o których mowa w ustawie z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123);]~~
   - 10) **<zapewnienie pielęgnacji i opieki dzieciom w żłobku zgodnie z art. 15 ust. 3 pkt 2 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123) lub zatrudnienie na stanowisku pielęgniarki w żłobku lub klubie dziecięcym, o których mowa w tej ustawie;>**
   - 11) sprawowanie funkcji z wyboru w organach samorządu pielęgniarek i położnych lub wykonywanie pracy na rzecz samorządu;
   - 12) powołanie do pełnienia z wyboru funkcji związkowej poza zakładem pracy pielęgniarki, jeżeli z wyboru wynika obowiązek wykonywania tej funkcji w charakterze pracownika, albo pełnienie funkcji w zarządzie zakładowej organizacji związkowej, jeżeli z pełnieniem tej funkcji jest związane zwolnienie z obowiązku świadczenia pracy;
@@ -167,7 +167,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 15, 26, 203, 986, 
 **Art. 11.**
 
 - 1. Pielęgniarka i położna wykonują zawód, z należytą starannością, zgodnie z zasadami etyki zawodowej, poszanowaniem praw pacjenta, dbałością o jego bezpieczeństwo, wykorzystując wskazania aktualnej wiedzy medycznej oraz pośrednictwo systemów teleinformatycznych lub systemów łączności.
-- 2. Pielęgniarka i położna podczas i w związku z wykonywaniem czynności polegających na udzielaniu świadczeń zdrowotnych, o których mowa w art. 4 ust. 1 pkt 1–5 i art. 5 ust. 1 pkt 1–9, korzystają z ochrony przewidzianej dla funkcjonariuszy publicznych na zasadach określonych w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383).
+- 2. Pielęgniarka i położna podczas i w związku z wykonywaniem czynności polegających na udzielaniu świadczeń zdrowotnych, o których mowa w art. 4 ust. 1 pkt 1–5 i art. 5 ust. 1 pkt 1–9, korzystają z ochrony przewidzianej dla funkcjonariuszy publicznych na zasadach określonych w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2026 r. poz. 1342 i 1466).
 
 **Art. 12.**
 
@@ -178,7 +178,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 15, 26, 203, 986, 
 
 **Art. 12a.**
 
-- 1. Pielęgniarka systemu w rozumieniu art. 3 pkt 6 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym wykonująca medyczne czynności ratunkowe może udzielić świadczeń zdrowotnych bez zgody pacjenta, jeżeli pacjent wymaga niezwłocznej pomocy, a ze względu na stan zdrowia lub wiek nie może wyrazić zgody ani nie ma możliwości porozumienia się z jego przedstawicielem ustawowym lub opiekunem faktycznym w rozumieniu art. 3 ust. 1 pkt 1 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2024 r. poz. 581).
+- 1. Pielęgniarka systemu w rozumieniu art. 3 pkt 6 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym wykonująca medyczne czynności ratunkowe może udzielić świadczeń zdrowotnych bez zgody pacjenta, jeżeli pacjent wymaga niezwłocznej pomocy, a ze względu na stan zdrowia lub wiek nie może wyrazić zgody ani nie ma możliwości porozumienia się z jego przedstawicielem ustawowym lub opiekunem faktycznym w rozumieniu art. 3 ust. 1 pkt 1 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2024 r. poz. 581 oraz z 2026 r. poz. 26 i 791).
 - 2. Okoliczności, o których mowa w ust. 1, pielęgniarka systemu odnotowuje w dokumentacji medycznej pacjenta.
 
 **Art. 13.** Pielęgniarka i położna mają prawo wglądu do dokumentacji medycznej pacjenta oraz do uzyskania od lekarza pełnej informacji o stanie zdrowia pacjenta, rozpoznaniu, proponowanych metodach diagnostycznych, leczniczych, rehabilitacyjnych, zapobiegawczych i dających się przewidzieć następstwach podejmowanych działań, w zakresie niezbędnym do udzielanych przez siebie świadczeń zdrowotnych.
@@ -201,16 +201,19 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 15, 26, 203, 986, 
   – jeżeli ukończyły kurs specjalistyczny w tym zakresie.
   - 1) ordynować leki zawierające określone substancje czynne, z wyłączeniem leków zawierających substancje bardzo silnie działające, środki odurzające i substancje psychotropowe, oraz środki spożywcze specjalnego przeznaczenia żywieniowego, w tym wystawiać na nie recepty,
   - 2) ordynować określone wyroby medyczne, w tym wystawiać na nie zlecenia albo recepty
-- 1a. W przypadku leków określonych w wykazach, o których mowa w art. 37 ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz. U. z 2025 r. poz. 907 i 1192), zwanej dalej „ustawą o refundacji”, objętych refundacją w ramach kategorii dostępności refundacyjnej określonej w art. 6 ust. 1 pkt 1 lit. a tej ustawy, dla których istnieją refundowane odpowiedniki, pielęgniarka i położna, o których mowa w ust. 1 i 2, wystawiając receptę, może przyjąć jako zakres zarejestrowanych wskazań wskazania określone dla wszystkich odpowiedników refundowanych w ramach tej kategorii dostępności refundacyjnej.
+- 1a. W przypadku leków określonych w wykazach, o których mowa w art. 37 ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz. U. z 2026 r. poz. 253 i
+  dostępności refundacyjnej określonej w art. 6 ust. 1 pkt 1 lit. a tej ustawy, dla których istnieją refundowane odpowiedniki, pielęgniarka i położna, o których mowa w ust. 1 i 2, wystawiając receptę, może przyjąć jako zakres zarejestrowanych wskazań wskazania określone dla wszystkich odpowiedników refundowanych w ramach tej kategorii dostępności refundacyjnej.
+  - 791) , zwanej dalej „ustawą o refundacji”, objętych refundacją w ramach kategorii
 - 2. W ramach realizacji zleceń lekarskich w procesie diagnostyki, leczenia i rehabilitacji pielęgniarka i położna posiadające dyplom ukończenia studiów co najmniej pierwszego stopnia na kierunku pielęgniarstwo lub położnictwo oraz pielęgniarka i położna posiadające tytuł specjalisty w dziedzinie pielęgniarstwa mają prawo wystawiać:
   - 1) recepty na leki, z wyłączeniem leków zawierających substancje bardzo silnie działające, środki odurzające i substancje psychotropowe, środki spożywcze specjalnego przeznaczenia żywieniowego oraz wyroby medyczne, niezbędne do kontynuacji leczenia, jeżeli ukończyły kurs specjalistyczny w tym zakresie;
   - 2) zlecenia na wyroby medyczne.
 - 3. Uprawnienia, o których mowa w ust. 1 i 2, obejmują również wystawianie recept osobom, o których mowa w art. 43–46 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, na zasadach określonych w tej ustawie oraz w ustawie o refundacji, z wyjątkiem uprawnienia do wystawiania recept przez:
   - 1) położną – świadczeniobiorcom, o których mowa w art. 43a ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych;
   - 2) pielęgniarkę – świadczeniobiorcom, o których mowa w art. 43b ust. 1 ustawy, o której mowa w pkt 1.
-- 3a. Pielęgniarka i położna, o których mowa w ust. 1 i 2, wystawiają recepty na leki, środki spożywcze specjalnego przeznaczenia żywieniowego oraz wyroby medyczne na zasadach określonych w art. 95b, art. 96a i art. 96b ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2025 r. poz. 750, 905, 924, 1416 i 1537).
+- 3a. Pielęgniarka i położna, o których mowa w ust. 1 i 2, wystawiają recepty na leki, środki spożywcze specjalnego przeznaczenia żywieniowego oraz wyroby medyczne na zasadach określonych w art. 95b, art. 96a i art. 96b ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2026 r. poz. 612, 791, 1004 i
+  - 1079) .
 - 4. W przypadku wystawiania recept na leki, środki spożywcze specjalnego przeznaczenia żywieniowego, wyroby medyczne określone w wykazach, o których mowa w art. 37 ustawy o refundacji, pielęgniarka i położna są obowiązane do odnotowania na recepcie, w sposób określony w przepisach wydanych na podstawie ust. 8, odpłatności, jeżeli lek, środek spożywczy specjalnego przeznaczenia żywieniowego, wyrób medyczny występuje w tych wykazach w co najmniej dwóch odpłatnościach, o których mowa w art. 6 ust. 2 ustawy o refundacji.
-- 4a. Określenie odpłatności na recepcie w postaci elektronicznej może nastąpić przy wykorzystaniu narzędzia informatycznego, o którym mowa w art. 9b ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia (Dz. U. z 2025 r. poz. 302, 779 i 1537).
+- 4a. Określenie odpłatności na recepcie w postaci elektronicznej może nastąpić przy wykorzystaniu narzędzia informatycznego, o którym mowa w art. 9b ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia (Dz. U. z 2026 r. poz. 1304).
 - 4b. Pielęgniarka lub położna oraz świadczeniodawca nie ponoszą odpowiedzialności za skutki błędnego działania narzędzia informatycznego, o którym mowa w art. 9b ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, polegającego na nieprawidłowym określeniu odpłatności w związku z rozbieżnością danych zawartych w narzędziu a przepisami prawa, w szczególności z wykazami, o których mowa w art. 37 ust. 1 ustawy o refundacji.
 - 5. Pielęgniarka i położna wystawiając receptę są obowiązane do szczegółowego uzasadnienia w dokumentacji medycznej przyczyn dokonania adnotacji, o której mowa w art. 44 ust. 2 zdanie drugie ustawy o refundacji.
 - 6. Pielęgniarka i położna posiadające tytuł specjalisty w dziedzinie pielęgniarstwa lub dyplom ukończenia studiów co najmniej pierwszego stopnia na kierunku pielęgniarstwo lub położnictwo mają prawo wystawiać skierowania na wykonanie określonych badań diagnostycznych, w tym medycznej diagnostyki laboratoryjnej, z wyjątkiem badań wymagających metod diagnostycznych i leczniczych stwarzających podwyższone ryzyko dla pacjenta.
@@ -321,13 +324,13 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 15, 26, 203, 986, 
 
 **Art. 25.** Pielęgniarka lub położna o odpowiednio wysokich kwalifikacjach, nieposiadające prawa wykonywania zawodu na terytorium Rzeczypospolitej Polskiej, ale posiadające to prawo w innym państwie, mogą brać udział w naradzie pielęgniarskiej lub położnych oraz udzielać świadczeń zdrowotnych wymienionych w art. 4 ust. 1 lub w art. 5 ust. 1, których potrzeba wynika z narady, jeżeli zostały zaproszone przez:
 
-- 1) szpitale lub instytuty badawcze, o których mowa w art. 3 ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2024 r. poz. 534 oraz z 2025 r. poz. 1017 i 1080);
+- 1) szpitale lub instytuty badawcze, o których mowa w art. 3 ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2026 r. poz. 741);
 - 2) Naczelną Radę Pielęgniarek i Położnych lub właściwą okręgową radę pielęgniarek i położnych;
 - 3) pielęgniarkę lub położną posiadającą prawo wykonywania zawodu na terytorium Rzeczypospolitej Polskiej, każdorazowo po uzyskaniu zgody właściwej okręgowej rady pielęgniarek i położnych.
 
 **Art. 26.**
 
-- 1. Pielęgniarka lub położna, które nie wykonują zawodu łącznie przez okres dłuższy niż 5 lat w okresie ostatnich 6 lat, a zamierzają podjąć jego wykonywanie, mają obowiązek zawiadomić o tym właściwą okręgową radę pielęgniarek i położnych i odbyć trwające nie dłużej niż 6 miesięcy przeszkolenie pod nadzorem innej osoby uprawnionej do wykonywania odpowiednio zawodu pielęgniarki lub położnej, legitymującej się co najmniej 5-letnim doświadczeniem zawodowym, zwanej dalej „opiekunem”. Opiekuna wskazuje kierownik podmiotu, w którym odbywa się przeszkolenie.
+- 1. Pielęgniarka lub położna, które nie wykonują zawodu łącznie przez okres dłuższy niż 5 lat w okresie ostatnich 6 lat, a zamierzają podjąć jego wykonywanie, mają obowiązek zawiadomić o tym właściwą okręgową radę pielęgniarek i położnych i odbyć trwające niedłużej niż 6 miesięcy przeszkolenie pod nadzorem innej osoby uprawnionej do wykonywania odpowiednio zawodu pielęgniarki lub położnej, legitymującej się co najmniej 5-letnim doświadczeniem zawodowym, zwanej dalej „opiekunem”. Opiekuna wskazuje kierownik podmiotu, w którym odbywa się przeszkolenie.
 - 2. Okręgowa rada pielęgniarek i położnych określi miejsce, czas trwania i program przeszkolenia dla pielęgniarki i położnej, o których mowa w ust. 1.
 - 2a. Okres przeszkolenia określonego zgodnie z ust. 2 wlicza się do okresu wykonywania zawodu pielęgniarki lub położnej.
 - 2b. Okres niewykonywania zawodu pielęgniarki lub położnej rozpoczyna się z dniem rozwiązania lub wygaśnięcia umowy lub stosunku, o których mowa w art. 19 ust. 1 pkt 1–3, albo porozumienia – w przypadku wykonywania zawodu w ramach wolontariatu, oraz z dniem zakończenia lub zawieszenia wykonywania praktyki zawodowej.
@@ -361,8 +364,8 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 15, 26, 203, 986, 
 - 3) której stan zdrowia pozwala na wykonywanie zawodu pielęgniarki;
 - 4) która wykazuje nienaganną postawę etyczną.
 
-**Art. 28a.** Prawo wykonywania zawodu pielęgniarki przysługuje obywatelowi państwa członkowskiego Unii Europejskiej, który posiada dyplom, świadectwo lub inny dokument potwierdzający posiadanie formalnych kwalifikacji do wykonywania zawodu pielęgniarki odpowiedzialnej za opiekę ogólną uzyskane przed dniem 1 stycznia 2021 r. w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej i tytuł zawodowy „Registered Nurse – Adult”, „Registered
-General Nurse” lub „State Registered Nurse” oraz spełnia warunki, o których mowa w art. 28 pkt 2–4.
+**Art. 28a.** Prawo wykonywania zawodu pielęgniarki przysługuje obywatelowi państwa członkowskiego Unii Europejskiej, który posiada dyplom, świadectwo lub inny dokument potwierdzający posiadanie formalnych kwalifikacji do wykonywania zawodu pielęgniarki odpowiedzialnej za opiekę ogólną uzyskane przed dniem 1 stycznia 2021 r. w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej i tytuł zawodowy „Registered Nurse – Adult”, „Registered General Nurse” lub „State
+Registered Nurse” oraz spełnia warunki, o których mowa w art. 28 pkt 2–4.
 
 **Art. 29.**
 
@@ -377,13 +380,13 @@ General Nurse” lub „State Registered Nurse” oraz spełnia warunki, o któr
   - 8) wykazuje nienaganną postawę etyczną.
 - 2. Zaświadczenia, o których mowa w ust. 1 pkt 5 i 6, mogą być przedkładane w okresie 3 miesięcy od dnia ich wystawienia.
 - 3. Za wystarczające, w zakresie spełnienia wymagań dotyczących zaświadczenia o stanie zdrowia, uznaje się dokumenty odnoszące się do stanu zdrowia wymagane do wykonywania zawodu pielęgniarki w państwie członkowskim Unii Europejskiej, którego obywatelem jest pielęgniarka lub z którego przybywa. W przypadku gdy dokumenty tego rodzaju w państwie członkowskim Unii Europejskiej, którego obywatelem jest pielęgniarka lub z którego przybywa, nie są wymagane, za wystarczające uważa się dokumenty wydane w tym państwie odnoszące się do stanu zdrowia.
-- 4. W przypadku gdy odpowiednie władze lub organizacje państwa członkowskiego Unii Europejskiej nie wydają zaświadczeń, o których mowa w ust. 1 pkt 6, za wystarczające uznaje się złożenie oświadczenia następującej treści: „Świadoma(y) odpowiedzialności karnej za złożenie fałszywego
-oświadczenia oświadczam, że nie byłam(em) karana(y) za umyślne przestępstwo
-lub umyślne przestępstwo skarbowe oraz że nie toczy się przeciwko mnie
-postępowanie karne w sprawie o umyślnie popełnione przestępstwo lub
-przestępstwo skarbowe, oraz że nie zachodzą okoliczności, które zgodnie
-z zasadami etyki zawodowej mogłyby mieć wpływ na wykonywanie zawodu
-pielęgniarki na terytorium Rzeczypospolitej Polskiej”. Oświadczenie powinno również zawierać imię i nazwisko pielęgniarki, oznaczenie miejsca i datę złożenia oświadczenia oraz podpis pielęgniarki.
+- 4. W przypadku gdy odpowiednie władze lub organizacje państwa członkowskiego Unii Europejskiej nie wydają zaświadczeń, o których mowa w ust. 1 pkt 6, za wystarczające uznaje się złożenie oświadczenia następującej treści: „Świadoma(y) odpowiedzialności karnej za złożenie fałszywego oświadczenia
+oświadczam, że nie byłam(em) karana(y) za umyślne przestępstwo lub umyślne
+przestępstwo skarbowe oraz że nie toczy się przeciwko mnie postępowanie karne
+w sprawie o umyślnie popełnione przestępstwo lub przestępstwo skarbowe, oraz że
+nie zachodzą okoliczności, które zgodnie z zasadami etyki zawodowej mogłyby mieć
+wpływ na wykonywanie zawodu pielęgniarki na terytorium Rzeczypospolitej
+Polskiej”. Oświadczenie powinno również zawierać imię i nazwisko pielęgniarki, oznaczenie miejsca i datę złożenia oświadczenia oraz podpis pielęgniarki.
 
 **Art. 30.**
 
@@ -425,7 +428,8 @@ pielęgniarki na terytorium Rzeczypospolitej Polskiej”. Oświadczenie powinno 
 - 3) której stan zdrowia pozwala na wykonywanie zawodu położnej;
 - 4) która wykazuje nienaganną postawę etyczną.
 
-**Art. 31a.** Prawo wykonywania zawodu położnej przysługuje obywatelowi państwa członkowskiego Unii Europejskiej, który posiada dyplom, świadectwo lub inny dokument potwierdzający posiadanie formalnych kwalifikacji do wykonywania zawodu położnej uzyskane przed dniem 1 stycznia 2021 r. w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej i tytuł zawodowy „Registered Midwife” lub „Midwife” oraz spełnia warunki, o których mowa w art. 31 pkt 2–4.
+**Art. 31a.** Prawo wykonywania zawodu położnej przysługuje obywatelowi państwa członkowskiego Unii Europejskiej, który posiada dyplom, świadectwo lub inny dokument potwierdzający posiadanie formalnych kwalifikacji do wykonywania zawodu położnej uzyskane przed dniem 1 stycznia 2021 r. w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej i tytuł zawodowy „Registered
+Midwife” lub „Midwife” oraz spełnia warunki, o których mowa w art. 31 pkt 2–4.
 
 **Art. 32.**
 
@@ -445,13 +449,12 @@ pielęgniarki na terytorium Rzeczypospolitej Polskiej”. Oświadczenie powinno 
 - 1a. Zaświadczenie, o którym mowa w ust. 1 pkt 2 lit. c, jest wydawane przez odpowiednie władze lub organizacje państwa członkowskiego Unii Europejskiej. Zaświadczenie potwierdza, że jego posiadacz po uzyskaniu dokumentu potwierdzającego posiadanie kwalifikacji położnej z powodzeniem wykonywał w danym okresie pełen zakres czynności położnej w szpitalu lub w upoważnionym podmiocie wykonującym działalność leczniczą.
 - 2. Zaświadczenia, o których mowa w ust. 1 pkt 5 i 6, mogą być przedstawiane w okresie 3 miesięcy od dnia ich wystawienia.
 - 3. Za wystarczające, w zakresie spełnienia wymagań dotyczących zaświadczenia o stanie zdrowia, uznaje się dokumenty odnoszące się do stanu zdrowia wymagane do wykonywania zawodu położnej w państwie członkowskim Unii Europejskiej, którego obywatelem jest położna lub z którego przybywa. W przypadku gdy dokumenty tego rodzaju w państwie członkowskim Unii Europejskiej, którego obywatelem jest położna lub z którego przybywa, nie są wymagane, za wystarczające uważa się dokumenty wydane w tym państwie odnoszące się do stanu zdrowia.
-- 4. W przypadku gdy odpowiednie władze lub organizacje państwa członkowskiego Unii Europejskiej nie wydają zaświadczeń, o których mowa w ust. 1 pkt 6, za wystarczające uznaje się złożenie oświadczenia następującej treści: „Świadoma(y) odpowiedzialności karnej za złożenie fałszywego
-oświadczenia oświadczam, że nie byłam(em) karana(y) za umyślne przestępstwo
-lub umyślne przestępstwo skarbowe oraz że nie toczy się przeciwko mnie
-postępowanie karne w sprawie o umyślnie popełnione przestępstwo lub
-przestępstwo skarbowe, oraz że nie zachodzą okoliczności, które zgodnie
-z zasadami etyki zawodowej mogłyby mieć wpływ na wykonywanie zawodu
-położnej na terytorium Rzeczypospolitej Polskiej”. Oświadczenie powinno również zawierać imię i nazwisko położnej, oznaczenie miejsca i datę złożenia oświadczenia oraz podpis położnej.
+- 4. W przypadku gdy odpowiednie władze lub organizacje państwa członkowskiego Unii Europejskiej nie wydają zaświadczeń, o których mowa w ust. 1 pkt 6, za wystarczające uznaje się złożenie oświadczenia następującej treści: „Świadoma(y) odpowiedzialności karnej za złożenie fałszywego oświadczenia
+oświadczam, że nie byłam(em) karana(y) za umyślne przestępstwo lub umyślne
+przestępstwo skarbowe oraz że nie toczy się przeciwko mnie postępowanie karne
+w sprawie o umyślnie popełnione przestępstwo lub przestępstwo skarbowe, oraz że
+nie zachodzą okoliczności, które zgodnie z zasadami etyki zawodowej mogłyby mieć
+wpływ na wykonywanie zawodu położnej na terytorium Rzeczypospolitej Polskiej”. Oświadczenie powinno również zawierać imię i nazwisko położnej, oznaczenie miejsca i datę złożenia oświadczenia oraz podpis położnej.
 
 **Art. 33.**
 
@@ -474,7 +477,7 @@ położnej na terytorium Rzeczypospolitej Polskiej”. Oświadczenie powinno ró
   - 13) 1 stycznia 1993 r. w byłej Czechosłowacji
 - 1a. W przypadku położnej będącej obywatelem państwa członkowskiego Unii Europejskiej, posiadającej dyplom, świadectwo lub inny dokument potwierdzający posiadanie formalnych kwalifikacji do wykonywania zawodu położnej wydany przed datą określoną w załączniku V pkt 5.5.2 do dyrektywy, który odpowiada minimalnym wymogom kształcenia zgodnego z przepisami prawa Unii Europejskiej, ale jest uznawany tylko pod warunkiem uzupełnienia go roczną praktyką zawodową potwierdzoną zaświadczeniem wydanym zgodnie z art. 32 ust. 1a, kwalifikacje są uznawane po przedstawieniu zaświadczenia wydanego przez odpowiednie władze lub organizacje państwa członkowskiego Unii Europejskiej potwierdzające, że osoba ta faktycznie i zgodnie z prawem wykonywała zawód położnej przez co najmniej 2 kolejne lata w okresie 5 lat poprzedzających wydanie zaświadczenia.
 - 2. W przypadku położnej będącej obywatelem państwa członkowskiego Unii Europejskiej, posiadającej dyplom, świadectwo lub inny dokument potwierdzający posiadanie formalnych kwalifikacji do wykonywania zawodu położnej, której kształcenie zostało rozpoczęte przed dniem 3 października 1990 r. na terytorium byłej Niemieckiej Republiki Demokratycznej i odpowiada minimalnym wymogom kształcenia zgodnego z przepisami prawa Unii Europejskiej, ale jest uznawane tylko pod warunkiem uzupełnienia go roczną praktyką zawodową potwierdzoną zaświadczeniem wydanym zgodnie z art. 32 ust. 1a, kwalifikacje są uznawane po przedstawieniu zaświadczenia wydanego przez odpowiednie władze lub organizacje Republiki Federalnej Niemiec potwierdzające, że osoba ta faktycznie i zgodnie z prawem wykonywała zawód położnej przez co najmniej 2 kolejne lata w okresie 5 lat poprzedzających wydanie zaświadczenia.
-- 3. Za równoważne z dyplomem, świadectwem lub innym dokumentem potwierdzającym posiadanie formalnych kwalifikacji, uprawniającym do wykonywania w Rzeczypospolitej Polskiej zawodu położnej, o których mowa w wykazie określonym na podstawie art. 34 ust. 2, uważa się dokumenty potwierdzające kwalifikacje położnej (asistent medical obstetrică-ginecologi/pielęgniarka w zakresie położnictwa i ginekologii) wydane przed dniem 1 stycznia 2007 r. przez odpowiednie władze w Rumunii, jeżeli do tych dokumentów zostało dołączone zaświadczenie potwierdzające, że osoba posługująca się tymi dokumentami, rzeczywiście i zgodnie z prawem wykonywała zawód położnej przez okres co najmniej 5 kolejnych lat z 7 lat bezpośrednio poprzedzających wydanie zaświadczenia.
+- 3. Za równoważne z dyplomem, świadectwem lub innym dokumentem potwierdzającym posiadanie formalnych kwalifikacji, uprawniającym do wykonywania w Rzeczypospolitej Polskiej zawodu położnej, o których mowa w wykazie określonym na podstawie art. 34 ust. 2, uważa się dokumenty potwierdzające kwalifikacje położnej (asistent medical obstetrică-ginecologi/ pielęgniarka w zakresie położnictwa i ginekologii) wydane przed dniem 1 stycznia 2007 r. przez odpowiednie władze w Rumunii, jeżeli do tych dokumentów zostało dołączone zaświadczenie potwierdzające, że osoba posługująca się tymi dokumentami, rzeczywiście i zgodnie z prawem wykonywała zawód położnej przez okres co najmniej 5 kolejnych lat z 7 lat bezpośrednio poprzedzających wydanie zaświadczenia.
 - 4. Jeżeli położna będąca obywatelem państwa członkowskiego Unii Europejskiej posiada dyplom, świadectwo lub inny dokument potwierdzający posiadanie formalnych kwalifikacji do wykonywania zawodu położnej, inny niż dokumenty, zamieszczone w wykazie określonym na podstawie art. 34 ust. 2, uznaje się go za równoważny z tymi dokumentami, pod warunkiem że przedstawi zaświadczenie wydane przez odpowiednie władze lub organizacje państwa członkowskiego Unii Europejskiej, stwierdzające, że ten dyplom, świadectwo lub inny dokument został uzyskany po ukończeniu kształcenia zgodnego z przepisami prawa Unii Europejskiej i jest traktowany przez te władze lub organizacje za równoważny z dokumentami zamieszczonymi w wykazie określonym na podstawie art. 34 ust. 2.
 - 5. Przepisów ust. 1 nie stosuje się do następujących kwalifikacji uzyskanych w Republice Chorwacji przed dniem 1 lipca 2013 r.:
   - 1) starsza pielęgniarka wyspecjalizowana w zakresie położnictwa i ginekologii (viša medicinska sestra ginekološko-opstetričkog smjera);
@@ -493,7 +496,7 @@ położnej na terytorium Rzeczypospolitej Polskiej”. Oświadczenie powinno ró
 
 - 1. Cudzoziemcowi może być przyznane prawo wykonywania zawodu na stałe albo na czas określony, jeżeli:
   - 1) posiada zezwolenie na pobyt stały;
-  - 2) posiada urzędowe poświadczenie znajomości języka polskiego w mowie i piśmie w zakresie niezbędnym do wykonywania zawodu pielęgniarki lub położnej, wydane na podstawie ustawy z dnia 7 października 1999 r. o języku polskim (Dz. U. z 2024 r. poz. 1556 oraz z 2025 r. poz. 622 i 1564);
+  - 2) posiada urzędowe poświadczenie znajomości języka polskiego w mowie i piśmie w zakresie niezbędnym do wykonywania zawodu pielęgniarki lub położnej, wydane na podstawie ustawy z dnia 7 października 1999 r. o języku polskim (Dz. U. z 2026 r. poz. 81 i 676);
   - 3) przedstawi zaświadczenie o wykonywaniu zawodu pielęgniarki lub położnej na podstawie przepisów obowiązujących w państwie, w którym dotychczas wykonywał zawód;
   - 4) przedstawi zaświadczenie odpowiedniego organu państwa, którego jest obywatelem, że nie został pozbawiony prawa wykonywania zawodu lub prawo to nie zostało zawieszone i nie toczy się przeciwko niemu postępowanie w sprawie pozbawienia lub zawieszenia prawa wykonywania zawodu;
   - 5) posiada świadectwo ukończenia szkoły pielęgniarskiej lub szkoły położnych bądź uzyskane w innym państwie świadectwo uznane w Rzeczypospolitej Polskiej za równorzędne ze świadectwem ukończenia takiej szkoły, zgodnie z odrębnymi przepisami, pod warunkiem że spełnia minimalne wymogi kształcenia określone w przepisach prawa Unii Europejskiej;
@@ -530,15 +533,14 @@ położnej na terytorium Rzeczypospolitej Polskiej”. Oświadczenie powinno ró
   - 1) konsultanta krajowego właściwego w danej dziedzinie pielęgniarstwa lub konsultanta krajowego w dziedzinie pielęgniarstwa albo
   - 2) konsultanta wojewódzkiego właściwego w danej dziedzinie pielęgniarstwa lub konsultanta wojewódzkiego w dziedzinie pielęgniarstwa, na obszarze województwa, gdzie osoba, o której mowa w ust. 1, zamierza wykonywać zawód
 - 5. Konsultant wydaje opinię, o której mowa w ust. 4, w terminie 7 dni od dnia otrzymania wystąpienia ministra właściwego do spraw zdrowia.
-- 6. Na podstawie decyzji, o której mowa w ust. 3, okręgowa rada pielęgniarek i położnych przyznaje adresatowi tej decyzji prawo wykonywania zawodu pielęgniarki lub prawo wykonywania zawodu położnej, na określony zakres czynności zawodowych, okres i miejsce jego wykonywania wskazane w decyzji, o której mowa w ust. 3. Okręgowa rada pielęgniarek i położnych przyznaje prawo wykonywania zawodu oraz wydaje dokument „Prawo wykonywania zawodu
-pielęgniarki” albo „Prawo wykonywania zawodu położnej”, w terminie 30 dni od dnia otrzymania decyzji, o której mowa w ust. 3, i wpisuje pielęgniarkę albo położną do rejestru, o którym mowa w art. 48 ust. 1. W przypadku odmowy wydania prawa wykonywania zawodu okręgowa rada pielęgniarek i położnych niezwłocznie informuje o tym ministra właściwego do spraw zdrowia, wskazując przyczyny takiego rozstrzygnięcia.
-- 7. Podmiot, o którym mowa w ust. 1 pkt 2, zatrudnia pielęgniarkę lub położną na podstawie umowy o pracę na czas określony nie dłuższy niż okres do dnia upływu ważności prawa wykonywania zawodu, o którym mowa w ust. 6. Przepisu art. 25¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661) nie stosuje się.
+- 6. Na podstawie decyzji, o której mowa w ust. 3, okręgowa rada pielęgniarek i położnych przyznaje adresatowi tej decyzji prawo wykonywania zawodu pielęgniarki lub prawo wykonywania zawodu położnej, na określony zakres czynności zawodowych, okres i miejsce jego wykonywania wskazane w decyzji, o której mowa w ust. 3. Okręgowa rada pielęgniarek i położnych przyznaje prawo wykonywania zawodu oraz wydaje dokument „Prawo wykonywania zawodu pielęgniarki” albo „Prawo wykonywania zawodu położnej”, w terminie 30 dni od dnia otrzymania decyzji, o której mowa w ust. 3, i wpisuje pielęgniarkę albo położną do rejestru, o którym mowa w art. 48 ust. 1. W przypadku odmowy wydania prawa wykonywania zawodu okręgowa rada pielęgniarek i położnych niezwłocznie informuje o tym ministra właściwego do spraw zdrowia, wskazując przyczyny takiego rozstrzygnięcia.
+- 7. Podmiot, o którym mowa w ust. 1 pkt 2, zatrudnia pielęgniarkę lub położną na podstawie umowy o pracę na czas określony niedłuższy niż okres do dnia upływu ważności prawa wykonywania zawodu, o którym mowa w ust. 6. Przepisu art. 25¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245) nie stosuje się.
 - 8. Pielęgniarka lub położna, posiadająca prawo wykonywania zawodu, o którym mowa w ust. 6, wykonuje zawód przez okres roku pod nadzorem innej pielęgniarki lub położnej wyznaczonej przez kierownika podmiotu, o którym mowa w ust. 1 pkt 2.
 - 9. Okręgowa rada pielęgniarek i położnych po otrzymaniu od podmiotu, o którym mowa w ust. 1 pkt 2, powiadomienia o rozwiązaniu umowy o pracę skreśla pielęgniarkę albo położną z rejestru, o którym mowa w art. 48 ust. 1, jeżeli w terminie miesiąca od dnia rozwiązania tej umowy pielęgniarka albo położna nie poinformuje okręgowej izby pielęgniarek i położnych o zaistnieniu jednego z przypadków, o których mowa w ust. 10.
 - 10. Pielęgniarka albo położna, posiadająca prawo wykonywania zawodu, o którym mowa w ust. 6, nie może na terytorium Rzeczypospolitej Polskiej wykonywać zawodu poza podmiotem wykonującym działalność leczniczą, o którym mowa w ust. 1 pkt 2, z wyjątkiem przypadku, gdy:
   - 1) na wniosek pielęgniarki albo położnej zgody na wykonywanie zawodu w innym podmiocie udzielił minister właściwy do spraw zdrowia, w drodze decyzji administracyjnej, której nadaje się rygor natychmiastowej wykonalności, na podstawie zaświadczenia, o którym mowa w ust. 1 pkt 2, wydanego przez kolejny podmiot wykonujący działalność leczniczą, w którym występuje szczególnie duże zapotrzebowanie na świadczenia zdrowotne udzielane przez pielęgniarki lub położne;
   - 2) minister właściwy do spraw zdrowia skierował pielęgniarkę albo położną w drodze decyzji administracyjnej do pracy w podmiocie wykonującym działalność leczniczą, w którym występuje szczególnie duże zapotrzebowanie na świadczenia udzielane przez pielęgniarki lub położne;
-  - 3) pielęgniarka albo położna została skierowana do pracy przy zwalczaniu epidemii na podstawie art. 47 ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2025 r. poz. 1675).
+  - 3) pielęgniarka albo położna została skierowana do pracy przy zwalczaniu epidemii na podstawie art. 47 ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2025 r. poz. 1675 oraz z 2026 r. poz. 26 i 791).
   - 4) (uchylony)
 - 11. Prawo wykonywania zawodu, o którym mowa w ust. 6, wygasa w przypadku:
   - 1) uzyskania przez pielęgniarkę albo położną prawa wykonywania zawodu na terytorium Rzeczypospolitej Polskiej na innej podstawie;
@@ -548,7 +550,7 @@ pielęgniarki” albo „Prawo wykonywania zawodu położnej”, w terminie 30 d
   - 5) ubezwłasnowolnienia całkowitego albo częściowego pielęgniarki albo położnej;
   - 6) złożenia przez pielęgniarkę albo położną oświadczenia o zrzeczeniu się tego prawa;
   - 7) śmierci pielęgniarki albo położnej.
-- 12. Prawo wykonywania zawodu, o którym mowa w ust. 6, jest wydawane na okres nie dłuższy niż 5 lat. Nie można przedłużyć ani wydać nowego prawa wykonywania zawodu na warunkach określonych w ust. 1 po upływie 5 lat od dnia jego wydania.
+- 12. Prawo wykonywania zawodu, o którym mowa w ust. 6, jest wydawane na okres niedłuższy niż 5 lat. Nie można przedłużyć ani wydać nowego prawa wykonywania zawodu na warunkach określonych w ust. 1 po upływie 5 lat od dnia jego wydania.
 - 13. Dokument „Prawo wykonywania zawodu pielęgniarki” albo „Prawo
 wykonywania zawodu położnej”, zawiera dokonane przez właściwą okręgową radę pielęgniarek i położnych adnotacje określające zakres czynności zawodowych, okres i miejsce zatrudnienia, na jakie zostało przyznane dane prawo wykonywania zawodu.
 - 14. W okresie ogłoszenia stanu zagrożenia epidemicznego lub stanu epidemii osobie, która uzyskała kwalifikacje pielęgniarki lub położnej poza terytorium państw członkowskich Unii Europejskiej, można udzielić zgody na wykonywanie zawodu pielęgniarki albo położnej oraz przyznać warunkowe prawo wykonywania zawodu pielęgniarki lub położnej, jeżeli spełnia warunki, o których mowa w ust. 1 pkt 3–5 i 7.
@@ -557,9 +559,9 @@ wykonywania zawodu położnej”, zawiera dokonane przez właściwą okręgową 
 - 17. Zgody określonej w ust. 14 i 16 udziela na wniosek osoby, o której mowa w ust. 14 i 16, minister właściwy do spraw zdrowia, w drodze decyzji administracyjnej, której nadaje się rygor natychmiastowej wykonalności. Przepisy ust. 4 i 5 stosuje się odpowiednio. W decyzji wskazuje się, czy dana osoba może wykonywać zawód samodzielnie, czy pod nadzorem innej pielęgniarki albo położnej.
 - 17a. Zgody, o której mowa w ust. 14 i 16, nie udziela się w przypadku braku wyodrębnienia podmiotów leczniczych przeznaczonych do udzielania świadczeń zdrowotnych pacjentom chorym na COVID-19, z wyjątkiem sytuacji, o której mowa w ust. 17b.
 - 17b. W przypadku wniosków o wydanie zgody, o której mowa w ust. 14 i 16, złożonych i nierozpatrzonych przed dniem zniesienia wyodrębniania podmiotów leczniczych przeznaczonych do udzielania świadczeń zdrowotnych pacjentom chorym na COVID-19, minister właściwy do spraw zdrowia może wydać zgodę, o której mowa w ust. 14 i 16, łącznie ze zgodą na wykonywanie zawodu poza podmiotem leczniczym przeznaczonym do udzielania świadczeń zdrowotnych pacjentom chorym na COVID-19. Przepisy ust. 21 stosuje się odpowiednio.
-- 18. Na podstawie decyzji, o której mowa w ust. 17, okręgowa rada pielęgniarek i położnych przyznaje adresatowi tej decyzji warunkowe prawo wykonywania zawodu pielęgniarki lub warunkowe prawo wykonywania zawodu położnej. Okręgowa rada pielęgniarek i położnych przyznaje warunkowe prawo wykonywania zawodu oraz wydaje dokument „Prawo wykonywania zawodu
-pielęgniarki” albo „Prawo wykonywania zawodu położnej”, w terminie 30 dni od dnia otrzymania decyzji, o której mowa w ust. 17, i wpisuje pielęgniarkę albo położną, której przyznała warunkowe prawo wykonywania zawodu, do rejestru, o którym mowa w art. 48 ust. 1. W dokumencie „Prawo wykonywania zawodu
-pielęgniarki” albo „Prawo wykonywania zawodu położnej” zamieszcza się adnotację, że dane prawo wykonywania zawodu jest prawem warunkowym oraz wskazuje się, czy dana pielęgniarka albo położna może wykonywać zawód samodzielnie, czy pod nadzorem innej pielęgniarki albo położnej. W przypadku odmowy przyznania warunkowego prawa wykonywania zawodu okręgowa rada pielęgniarek i położnych niezwłocznie informuje o tym ministra właściwego do spraw zdrowia, wskazując przyczyny takiego rozstrzygnięcia.
+- 18. Na podstawie decyzji, o której mowa w ust. 17, okręgowa rada pielęgniarek i położnych przyznaje adresatowi tej decyzji warunkowe prawo wykonywania zawodu pielęgniarki lub warunkowe prawo wykonywania zawodu położnej. Okręgowa rada pielęgniarek i położnych przyznaje warunkowe prawo wykonywania zawodu oraz wydaje dokument „Prawo wykonywania zawodu pielęgniarki” albo „Prawo
+wykonywania zawodu położnej”, w terminie 30 dni od dnia otrzymania decyzji, o której mowa w ust. 17, i wpisuje pielęgniarkę albo położną, której przyznała warunkowe prawo wykonywania zawodu, do rejestru, o którym mowa w art. 48 ust. 1. W dokumencie „Prawo wykonywania zawodu pielęgniarki” albo „Prawo
+wykonywania zawodu położnej” zamieszcza się adnotację, że dane prawo wykonywania zawodu jest prawem warunkowym oraz wskazuje się, czy dana pielęgniarka albo położna może wykonywać zawód samodzielnie, czy pod nadzorem innej pielęgniarki albo położnej. W przypadku odmowy przyznania warunkowego prawa wykonywania zawodu okręgowa rada pielęgniarek i położnych niezwłocznie informuje o tym ministra właściwego do spraw zdrowia, wskazując przyczyny takiego rozstrzygnięcia.
 - 19. Pielęgniarka albo położna, posiadająca warunkowe prawo wykonywania zawodu, o którym mowa w ust. 18, uprawniające do samodzielnego wykonywania zawodu, przez pierwsze 3 miesiące zatrudnienia w zawodzie na terytorium Rzeczypospolitej Polskiej, wykonuje zawód pod nadzorem innej pielęgniarki albo położnej.
 - 20. Pielęgniarka albo położna, posiadająca prawo wykonywania zawodu, o którym mowa w ust. 18, nie może na terytorium Rzeczypospolitej Polskiej wykonywać zawodu poza podmiotem leczniczym przeznaczonym do udzielania świadczeń zdrowotnych pacjentom chorym na COVID-19. Pielęgniarka albo położna zgłasza ministrowi właściwemu do spraw zdrowia, w jakim podmiocie i na jaki okres została zatrudniona, w terminie 7 dni od dnia rozpoczęcia udzielania świadczeń zdrowotnych w danym podmiocie. Brak dokonania zgłoszenia może stanowić podstawę do cofnięcia zgody, o której mowa w ust. 14 i 16. Cofnięcie zgody następuje w drodze decyzji administracyjnej.
 - 21. Minister właściwy do spraw zdrowia może udzielić, w drodze decyzji administracyjnej, zgody na wykonywanie zawodu przez pielęgniarkę albo położną, posiadającą prawo wykonywania zawodu, o którym mowa w ust. 18, poza podmiotem leczniczym przeznaczonym do udzielania świadczeń zdrowotnych pacjentom chorym na COVID-19. Zgody tej udziela się na wniosek pielęgniarki albo położnej. W decyzji wskazuje się podmiot, w którym dana pielęgniarka albo położna będzie wykonywać zawód. Decyzji nadaje się rygor natychmiastowej wykonalności.
@@ -584,7 +586,7 @@ pielęgniarki” albo „Prawo wykonywania zawodu położnej” zamieszcza się 
 - 28. Okręgowa rada pielęgniarek i położnych przyznaje prawo wykonywania zawodu oraz wydaje dokument „Prawo wykonywania zawodu pielęgniarki” albo „Prawo wykonywania zawodu położnej”, o którym mowa w ust. 6 i 18, po przedłożeniu przez wnioskodawcę dokumentu poświadczającego znajomość języka polskiego minimum na poziomie B1 wymienionego w wykazie dokumentów poświadczających znajomość języka polskiego minimum na poziomie B1, ogłoszonym przez ministra właściwego do spraw zdrowia w Biuletynie Informacji Publicznej.
 - 29. Przepisu ust. 26 nie stosuje się w przypadku, kiedy wnioskodawca nie przedłożył odpowiedniej okręgowej radzie pielęgniarek i położnych dokumentu poświadczającego znajomość języka polskiego, o którym mowa w ust. 28.
 - 30. Przepisu ust. 12 nie stosuje się do pielęgniarki albo położnej, która posiada zgodę ministra właściwego do spraw zdrowia, o której mowa w ust. 1 lub 14, i prawo wykonywania zawodu, o którym mowa w ust. 6 lub 18, oraz w okresie jego obowiązywania wykonuje zawód na terytorium Rzeczypospolitej Polskiej i jednocześnie kształci się w szkole pielęgniarskiej, o której mowa w art. 52 ust. 2 pkt 1, lub szkole położnych, o której mowa w art. 53 ust. 2 pkt 1.
-- 31. Właściwa okręgowa rada pielęgniarek i położnych na wniosek pielęgniarki lub położnej może przedłużyć prawo wykonywania zawodu, o którym mowa w ust. 6 i 18, na okres kształcenia się w szkole pielęgniarskiej, o której mowa w art. 52 ust. 2 pkt 1, lub szkole położnych, o której mowa w art. 53 ust. 2 pkt 1, jednak na nie dłużej niż 3 lata, po przedłożeniu przez wnioskodawcę zaświadczenia o aktualnym zatrudnieniu w zawodzie pielęgniarki lub położnej na terytorium Rzeczypospolitej Polskiej oraz zaświadczenia o realizacji kształcenia w szkole pielęgniarskiej, o której mowa w art. 52 ust. 2 pkt 1, lub szkole położnych, o której mowa w art. 53 ust. 2 pkt 1.
+- 31. Właściwa okręgowa rada pielęgniarek i położnych na wniosek pielęgniarki lub położnej może przedłużyć prawo wykonywania zawodu, o którym mowa w ust. 6 i 18, na okres kształcenia się w szkole pielęgniarskiej, o której mowa w art. 52 ust. 2 pkt 1, lub szkole położnych, o której mowa w art. 53 ust. 2 pkt 1, jednak na niedłużej niż 3 lata, po przedłożeniu przez wnioskodawcę zaświadczenia o aktualnym zatrudnieniu w zawodzie pielęgniarki lub położnej na terytorium Rzeczypospolitej Polskiej oraz zaświadczenia o realizacji kształcenia w szkole pielęgniarskiej, o której mowa w art. 52 ust. 2 pkt 1, lub szkole położnych, o której mowa w art. 53 ust. 2 pkt 1.
 
 **Art. 36.** Cudzoziemcowi przyznaje się ograniczone prawo wykonywania zawodu na czas odbycia stażu adaptacyjnego lub kształcenia podyplomowego, jeżeli spełnia warunki określone w art. 35 ust. 1 pkt 2 i 5–7.
 
@@ -593,9 +595,9 @@ pielęgniarki” albo „Prawo wykonywania zawodu położnej” zamieszcza się 
 **Art. 37.**
 
 - 1. Prawo wykonywania zawodu albo ograniczone prawo wykonywania zawodu stwierdza, na wniosek osoby zainteresowanej, okręgowa rada pielęgniarek i położnych, właściwa ze względu na miejsce przyszłego wykonywania zawodu.
-- 2. Okręgowa rada pielęgniarek i położnych po przyjęciu wniosku niezwłocznie, jednak nie później niż w terminie 1 miesiąca od dnia jego złożenia, potwierdza otrzymanie wniosku oraz informuje wnioskodawcę o ewentualnych brakach, wzywając go do ich uzupełnienia.
+- 2. Okręgowa rada pielęgniarek i położnych po przyjęciu wniosku niezwłocznie, jednak niepóźniej niż w terminie 1 miesiąca od dnia jego złożenia, potwierdza otrzymanie wniosku oraz informuje wnioskodawcę o ewentualnych brakach, wzywając go do ich uzupełnienia.
 - 3. Okręgowa rada pielęgniarek i położnych stwierdza, w drodze uchwały, prawo wykonywania zawodu albo odmawia stwierdzenia tego prawa.
-- 4. Postępowanie w sprawie stwierdzenia prawa wykonywania zawodu powinno się zakończyć niezwłocznie, jednak nie później niż w terminie 3 miesięcy od dnia złożenia wszystkich wymaganych dokumentów określonych ustawą.
+- 4. Postępowanie w sprawie stwierdzenia prawa wykonywania zawodu powinno się zakończyć niezwłocznie, jednak niepóźniej niż w terminie 3 miesięcy od dnia złożenia wszystkich wymaganych dokumentów określonych ustawą.
 - 5. W przypadku uzasadnionych wątpliwości dotyczących autentyczności dyplomów, świadectw lub innych dokumentów wydanych przez odpowiednie władze lub organizacje państwa członkowskiego Unii Europejskiej okręgowa rada pielęgniarek i położnych zwraca się do odpowiednich władz lub organizacji tego państwa o potwierdzenie autentyczności dyplomów, świadectw lub innych dokumentów wydanych przez to państwo oraz o poświadczenie, że pielęgniarka lub położna zamierzająca wykonywać zawód na terytorium Rzeczypospolitej Polskiej uzyskała wykształcenie zgodne z przepisami obowiązującymi w określonym państwie członkowskim Unii Europejskiej.
 
 **Art. 38.**
@@ -603,19 +605,18 @@ pielęgniarki” albo „Prawo wykonywania zawodu położnej” zamieszcza się 
 - 1. Okręgowa rada pielęgniarek i położnych stwierdza prawo wykonywania zawodu obywatelowi państwa członkowskiego Unii Europejskiej, który dyplom, świadectwo lub inny dokument potwierdzający posiadanie formalnych kwalifikacji pielęgniarki lub położnej uzyskał w państwie innym niż państwo członkowskie Unii Europejskiej, jeżeli zostały spełnione wymagania zawarte w przepisach prawa Unii Europejskiej dla kształcenia pielęgniarek odpowiedzialnych za opiekę ogólną lub dla kształcenia położnych, a Rzeczpospolita Polska jest pierwszym krajem Unii Europejskiej, w którym pielęgniarka lub położna składa wniosek o stwierdzenie prawa wykonywania zawodu.
 - 2. Okręgowa rada pielęgniarek i położnych stwierdza prawo wykonywania zawodu obywatelowi państwa członkowskiego Unii Europejskiej, o którym mowa w ust. 1, jeżeli państwo członkowskie Unii Europejskiej potwierdziło kwalifikacje zawodowe pielęgniarki lub położnej wydane przez państwo trzecie oraz pielęgniarka lub położna legitymuje się 3-letnim doświadczeniem zawodowym zdobytym na terytorium państwa członkowskiego, które uznało kwalifikacje zawodowe. Do postępowania w sprawach określonych w zdaniu pierwszym stosuje się przepisy o zasadach uznawania kwalifikacji zawodowych nabytych w państwach członkowskich Unii Europejskiej.
 - 3. Okręgowa rada pielęgniarek i położnych, rozpatrując wniosek o stwierdzenie prawa wykonywania zawodu obywatelowi państwa członkowskiego Unii Europejskiej, który nie spełnia wymagań określonych w niniejszej ustawie, stosuje przepisy o zasadach uznawania kwalifikacji zawodowych nabytych w państwach członkowskich Unii Europejskiej.
-- 4. Postępowanie w sprawie stwierdzenia prawa wykonywania zawodu na podstawie ust. 1–3 powinno się zakończyć niezwłocznie, nie później niż w terminie 4 miesięcy od dnia złożenia wszystkich wymaganych dokumentów określonych ustawą.
+- 4. Postępowanie w sprawie stwierdzenia prawa wykonywania zawodu na podstawie ust. 1–3 powinno się zakończyć niezwłocznie, niepóźniej niż w terminie 4 miesięcy od dnia złożenia wszystkich wymaganych dokumentów określonych ustawą.
 
 **Art. 39.**
 
 - 1. Okręgowe rady pielęgniarek i położnych oraz Naczelna Rada Pielęgniarek i Położnych są obowiązane do współpracy z odpowiednimi władzami lub organizacjami państwa członkowskiego Unii Europejskiej, z którego pochodzi lub przybywa osoba ubiegająca się o stwierdzenie prawa wykonywania zawodu.
 - 2. W ramach współpracy, o której mowa w ust. 1, właściwa okręgowa rada pielęgniarek i położnych albo Naczelna Rada Pielęgniarek i Położnych:
   - 1) posiadająca informacje dotyczące ważnego zdarzenia, które wystąpiło przed podjęciem na terytorium Rzeczypospolitej Polskiej działalności przez pielęgniarkę lub położną będącą obywatelem państwa członkowskiego Unii Europejskiej, a które może mieć wpływ na wykonywanie zawodu pielęgniarki lub położnej na terytorium Rzeczypospolitej Polskiej – występuje do odpowiednich władz lub organizacji państwa członkowskiego Unii Europejskiej, którego pielęgniarka lub położna jest obywatelem lub z którego przybywa, z wnioskiem o weryfikację tych informacji oraz o zawiadomienie o działaniach, które zostały podjęte w związku z tym zdarzeniem;
-  - 2) jest obowiązana do weryfikacji, na wniosek odpowiednich władz lub organizacji państwa członkowskiego Unii Europejskiej, informacji, które mogą mieć wpływ na podjęcie lub wykonywanie zawodu pielęgniarki lub położnej na terytorium tego państwa, niezwłocznie, nie później jednak niż w terminie 3 miesięcy od dnia przedstawienia tych informacji oraz poinformowania o wynikach weryfikacji odpowiednich władz lub organizacji tego państwa.
+  - 2) jest obowiązana do weryfikacji, na wniosek odpowiednich władz lub organizacji państwa członkowskiego Unii Europejskiej, informacji, które mogą mieć wpływ na podjęcie lub wykonywanie zawodu pielęgniarki lub położnej na terytorium tego państwa, niezwłocznie, niepóźniej jednak niż w terminie 3 miesięcy od dnia przedstawienia tych informacji oraz poinformowania o wynikach weryfikacji odpowiednich władz lub organizacji tego państwa.
 - 3. Właściwa okręgowa rada pielęgniarek i położnych albo Naczelna Rada Pielęgniarek i Położnych, dokonując weryfikacji na podstawie wniosku, o którym mowa w ust. 2 pkt 2, informuje odpowiednie władze lub organizację państwa członkowskiego Unii Europejskiej o toczącym się lub prawomocnie zakończonym postępowaniu w zakresie odpowiedzialności zawodowej pielęgniarek i położnych, nałożonych karach, środkach karnych albo zabezpieczających lub innych okolicznościach mogących mieć znaczenie dla wykonywania zawodu przez pielęgniarkę lub położną.
 - 4. Dokumenty przekazane w ramach weryfikacji mogą być przedkładane w okresie 3 miesięcy od dnia ich wystawienia.
 - 5. (uchylony)
-- 6. Współpraca, o której mowa w ust. 1, odbywa się za pośrednictwem Systemu Wymiany Informacji na Rynku Wewnętrznym IMI, zwanego dalej „systemem IMI”, o którym mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 1024/2012 z dnia 25 października 2012 r. w sprawie współpracy administracyjnej za pośrednictwem systemu wymiany informacji na rynku wewnętrznym i uchylającym decyzję Komisji 2008/49/WE („rozporządzeniu
-w sprawie IMI”) (Dz. Urz. UE L 316 z 14.11.2012, str. 1, z późn. zm.).
+- 6. Współpraca, o której mowa w ust. 1, odbywa się za pośrednictwem Systemu Wymiany Informacji na Rynku Wewnętrznym IMI, zwanego dalej „systemem IMI”, o którym mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 1024/2012 z dnia 25 października 2012 r. w sprawie współpracy administracyjnej za pośrednictwem systemu wymiany informacji na rynku wewnętrznym i uchylającym decyzję Komisji 2008/49/WE („rozporządzeniu w sprawie IMI”) (Dz. Urz. UE L 316 z 14.11.2012, str. 1, z późn. zm.).
 - 7. Okręgowe rady pielęgniarek i położnych oraz Naczelna Rada Pielęgniarek i Położnych informują, w trybie ostrzeżenia w systemie IMI, odpowiednie władze lub organizacje pozostałych państw członkowskich Unii Europejskiej o pielęgniarce lub położnej, wobec których:
   – w terminie 3 dni od dnia uprawomocnienia się uchwały, orzeczenia lub postanowienia o zastosowaniu środka zapobiegawczego.
   - 1) okręgowa rada pielęgniarek i położnych albo Naczelna Rada Pielęgniarek i Położnych podjęła uchwałę o:
@@ -647,17 +648,16 @@ w sprawie IMI”) (Dz. Urz. UE L 316 z 14.11.2012, str. 1, z późn. zm.).
 
 - 1. Do uchwał w sprawach stwierdzenia i przyznania prawa wykonywania zawodu stosuje się odpowiednio przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego dotyczące decyzji administracyjnych.
 - 2. Od ostatecznych uchwał podjętych w przedmiocie stwierdzenia i przyznania prawa wykonywania zawodu skargę do sądu administracyjnego może wnieść także minister właściwy do spraw zdrowia.
-- 3. W sprawach określonych w ust. 1, w których skargę do sądu administracyjnego wniósł inny uprawniony podmiot, minister właściwy do spraw zdrowia może wziąć udział w postępowaniu sądowym na prawach przysługujących prokuratorowi. Przepis art. 8 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2024 r. poz. 935 i 1685 oraz z 2025 r. poz. 769 i 1427) stosuje się odpowiednio.
+- 3. W sprawach określonych w ust. 1, w których skargę do sądu administracyjnego wniósł inny uprawniony podmiot, minister właściwy do spraw zdrowia może wziąć udział w postępowaniu sądowym na prawach przysługujących prokuratorowi. Przepis art. 8 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2026 r. poz. 143 i 846) stosuje się odpowiednio.
 
 **Art. 41.**
 
 - 1. Na podstawie uchwał o stwierdzeniu lub przyznaniu prawa wykonywania zawodu okręgowa rada pielęgniarek i położnych dokonuje wpisu do okręgowego rejestru pielęgniarek i położnych i wydaje dokument „Prawo
 wykonywania zawodu pielęgniarki”, „Prawo wykonywania zawodu położnej”,
-„Ograniczone prawo wykonywania zawodu pielęgniarki” albo „Ograniczone
-prawo wykonywania zawodu położnej”. Dokument jest wydawany w postaci spersonalizowanej dwustronnej karty identyfikacyjnej, a w przypadku osób posiadających obywatelstwo polskie może być udostępniany w postaci dokumentu mobilnego, o którym mowa w art. 2 pkt 7 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717 oraz z 2025 r. poz. 1019).
+„Ograniczone prawo wykonywania zawodu pielęgniarki” albo „Ograniczone prawo
+wykonywania zawodu położnej”. Dokument jest wydawany w postaci spersonalizowanej dwustronnej karty identyfikacyjnej, a w przypadku osób posiadających obywatelstwo polskie może być udostępniany w postaci dokumentu mobilnego, o którym mowa w art. 2 pkt 7 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2026 r. poz. 1232).
 - 1a. W przypadku utraty dokumentów, o których mowa w ust. 1, właściwa okręgowa rada pielęgniarek i położnych wydaje na wniosek pielęgniarki albo położnej duplikat utraconego dokumentu.
-- 1b. Minister właściwy do spraw zdrowia może upoważnić Naczelną Radę Pielęgniarek i Położnych do wykonania w jego imieniu zadań określonych w art. 14, art. 18, art. 34 ust. 2 i 3, art. 35, art. 36 ust. 1 i art. 37–39 ustawy z dnia 22 listopada 2018 r. o dokumentach publicznych (Dz. U. z 2024 r. poz. 1669 i
-  - 1863) .
+- 1b. Minister właściwy do spraw zdrowia może upoważnić Naczelną Radę Pielęgniarek i Położnych do wykonania w jego imieniu zadań określonych w art. 14, art. 18, art. 34 ust. 2 i 3, art. 35, art. 36 ust. 1 i art. 37–39 ustawy z dnia 22 listopada 2018 r. o dokumentach publicznych (Dz. U. z 2026 r. poz. 1208).
 - 1c. Dokumenty „Prawo wykonywania zawodu pielęgniarki”, „Prawo
 wykonywania zawodu położnej”, „Ograniczone prawo wykonywania zawodu
 pielęgniarki” oraz „Ograniczone prawo wykonywania zawodu położnej” potwierdzające przyznanie prawa, o którym mowa w art. 28, art. 29, art. 31, art. 32 i art. 35–36, zawierają:
@@ -667,21 +667,21 @@ zawodu pielęgniarki”, albo „Ograniczone prawo wykonywania zawodu
 położnej” i nazwę dokumentu w języku angielskim;
   - 2) imię (imiona) i nazwisko pielęgniarki albo położnej;
   - 3) tytuł zawodowy;
-  - 4) wizerunek twarzy pielęgniarki albo położnej, zgodny z zasadami określonymi w ustawie z dnia 6 sierpnia 2010 r. o dowodach osobistych (Dz. U. z 2022 r. poz. 671, z 2023 r. poz. 1234 i 1941 oraz z 2025 r. poz. 1006 i 1077);
+  - 4) wizerunek twarzy pielęgniarki albo położnej, zgodny z zasadami określonymi w ustawie z dnia 6 sierpnia 2010 r. o dowodach osobistych (Dz. U. z 2025 r. poz. 1753 oraz z 2026 r. poz. 1206);
   - 5) numer prawa wykonywania zawodu albo numer ograniczonego prawa wykonywania zawodu;
   - 6) datę uzyskania prawa wykonywania zawodu albo datę uzyskania ograniczonego prawa wykonywania zawodu;
   - 7) wskazanie organu przyznającego prawo wykonywania zawodu albo wskazanie organu przyznającego ograniczone prawo wykonywania zawodu;
   - 8) wpis lub adnotacje urzędowe;
   - 9) wizerunek orła ustalony dla godła Rzeczypospolitej Polskiej;
-  - 10) adnotację o treści odpowiednio: „Prawo wykonywania zawodu jest
+  - 10) adnotację o treści odpowiednio: „Prawo wykonywania zawodu jest dokumentem
+uprawniającym do wykonywania zawodu pielęgniarki na terytorium
+Rzeczypospolitej Polskiej” albo „Prawo wykonywania zawodu jest dokumentem
+uprawniającym do wykonywania zawodu położnej na terytorium
+Rzeczypospolitej Polskiej”, albo „Ograniczone prawo wykonywania zawodu jest
 dokumentem uprawniającym do wykonywania zawodu pielęgniarki na
-terytorium Rzeczypospolitej Polskiej” albo „Prawo wykonywania zawodu jest
-dokumentem uprawniającym do wykonywania zawodu położnej na
-terytorium Rzeczypospolitej Polskiej”, albo „Ograniczone prawo
-wykonywania zawodu jest dokumentem uprawniającym do wykonywania
-zawodu pielęgniarki na terytorium Rzeczypospolitej Polskiej”, albo
-„Ograniczone prawo wykonywania zawodu jest dokumentem uprawniającym
-do wykonywania zawodu położnej na terytorium Rzeczypospolitej Polskiej”;
+terytorium Rzeczypospolitej Polskiej”, albo „Ograniczone prawo wykonywania
+zawodu jest dokumentem uprawniającym do wykonywania zawodu położnej na
+terytorium Rzeczypospolitej Polskiej”;
   - 11) numer seryjny dokumentu;
   - 12) elementy zabezpieczające przed przerobieniem, podrobieniem i sfałszowaniem uwzględniające minimalne zabezpieczenia dla dokumentów publicznych kategorii drugiej określone w przepisach wydanych na podstawie art. 7 ust. 5 ustawy z dnia 22 listopada 2018 r. o dokumentach publicznych.
 - 1d. Dokumenty, o których mowa w ust. 1, udostępnione w postaci dokumentu mobilnego, o którym mowa w art. 2 pkt 7 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel, zawierają dane, o których mowa w ust. 1c pkt 1–8 i 10.
@@ -740,7 +740,7 @@ do wykonywania zawodu położnej na terytorium Rzeczypospolitej Polskiej”;
   - 25) stosunek do służby wojskowej – w odniesieniu do obywateli Rzeczypospolitej Polskiej;
   - 26) informację o skreśleniu z rejestru pielęgniarek lub rejestru położnych prowadzonego przez właściwą okręgową radę pielęgniarek i położnych;
   - 27) datę zgonu.
-- 2. Naczelna Rada Pielęgniarek i Położnych udostępnia informacje, o których mowa w ust. 1 pkt 1, 10–13, 18 i 19, 21–24 i 26, w ramach informacji publicznej, w rozumieniu ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902).
+- 2. Naczelna Rada Pielęgniarek i Położnych udostępnia informacje, o których mowa w ust. 1 pkt 1, 10–13, 18 i 19, 21–24 i 26, w ramach informacji publicznej, w rozumieniu ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902 oraz z 2025 r. poz. 1844).
 
 **Art. 45.**
 
@@ -750,9 +750,9 @@ do wykonywania zawodu położnej na terytorium Rzeczypospolitej Polskiej”;
 - 4. Naczelna Rada Pielęgniarek i Położnych udostępnia systemowi informacji w ochronie zdrowia, o którym mowa w ustawie z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, dane objęte rejestrem, o którym mowa w art. 43 ust. 2.
 - 5. Naczelna Rada Pielęgniarek i Położnych jest obowiązana na żądanie ministra właściwego do spraw zdrowia przekazywać nieodpłatnie informacje zawarte w Centralnym Rejestrze Pielęgniarek i Położnych.
 
-**Art. 45a.** Naczelna Rada Pielęgniarek i Położnych udziela organowi innego niż Rzeczpospolita Polska państwa członkowskiego Unii Europejskiej, na jego wniosek, informacji na temat prawa wykonywania zawodu pielęgniarki lub położnej osoby wskazanej we wniosku, do celów świadczenia transgranicznej opieki zdrowotnej. Informacji udziela się za pośrednictwem Systemu Wymiany Informacji na Rynku Wewnętrznym IMI, o którym mowa w przepisach wydanych na podstawie art. 41 ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 89, 619 i 621).
+**Art. 45a.** Naczelna Rada Pielęgniarek i Położnych udziela organowi innego niż Rzeczpospolita Polska państwa członkowskiego Unii Europejskiej, na jego wniosek, informacji na temat prawa wykonywania zawodu pielęgniarki lub położnej osoby wskazanej we wniosku, do celów świadczenia transgranicznej opieki zdrowotnej. Informacji udziela się za pośrednictwem Systemu Wymiany Informacji na Rynku Wewnętrznym IMI, o którym mowa w przepisach wydanych na podstawie art. 41 ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2026 r. poz. 1313).
 
-**Art. 46.** Pielęgniarka i położna wpisane do rejestru, o którym mowa w art. 43 ust. 1, są obowiązane do niezwłocznego zawiadomienia właściwej okręgowej rady pielęgniarek i położnych o wszelkich zmianach danych, o których mowa w art. 44 ust. 1, jednak nie później niż w terminie 14 dni od dnia ich powstania.
+**Art. 46.** Pielęgniarka i położna wpisane do rejestru, o którym mowa w art. 43 ust. 1, są obowiązane do niezwłocznego zawiadomienia właściwej okręgowej rady pielęgniarek i położnych o wszelkich zmianach danych, o których mowa w art. 44 ust. 1, jednak niepóźniej niż w terminie 14 dni od dnia ich powstania.
 
 **Art. 47.** Naczelna Rada Pielęgniarek i Położnych jest obowiązana przekazywać do dnia 15 stycznia każdego roku ministrowi właściwemu do spraw zdrowia informację o liczbie i strukturze zatrudnienia pielęgniarek i położnych wykonujących zawód na terenie działania poszczególnych okręgowych rad pielęgniarek i położnych, według stanu na dzień 31 grudnia roku poprzedniego.
 
@@ -764,7 +764,7 @@ do wykonywania zawodu położnej na terytorium Rzeczypospolitej Polskiej”;
 - 4. Wpisu, o którym mowa w ust. 3, dokonuje się niezwłocznie po podjęciu uchwały przez okręgową radę pielęgniarek i położnych w sprawie stwierdzenia prawa wykonywania zawodu pielęgniarki lub położnej.
 - 5. Zmiany danych pielęgniarki i położnej wpisanych do rejestrów dokonuje się na podstawie pisemnego oświadczenia pielęgniarki lub położnej.
 - 6. Okręgowa rada pielęgniarek i położnych na wniosek osoby wpisanej do rejestru niezwłocznie wydaje wypis z rejestru, o którym mowa w ust. 1, w zakresie dotyczącym tej osoby. Wydanie wypisu jest bezpłatne.
-- 7. Okręgowa rada pielęgniarek i położnych jest obowiązana do przekazywania Naczelnej Radzie Pielęgniarek i Położnych danych, w formie elektronicznej, z prowadzonego przez siebie rejestru pielęgniarek i rejestru położnych, nie później niż w terminie 7 dni od daty dokonania wpisu do odpowiedniego rejestru.
+- 7. Okręgowa rada pielęgniarek i położnych jest obowiązana do przekazywania Naczelnej Radzie Pielęgniarek i Położnych danych, w formie elektronicznej, z prowadzonego przez siebie rejestru pielęgniarek i rejestru położnych, niepóźniej niż w terminie 7 dni od daty dokonania wpisu do odpowiedniego rejestru.
 
 **Art. 49.**
 
@@ -796,7 +796,7 @@ do wykonywania zawodu położnej na terytorium Rzeczypospolitej Polskiej”;
   - 1) zaświadczenie stwierdzające, że pielęgniarka lub położna posiada kwalifikacje zgodne z wymaganiami wynikającymi z przepisów prawa Unii Europejskiej oraz że posiadany dyplom, świadectwo lub inny dokument potwierdzający posiadanie formalnych kwalifikacji odpowiada dokumentom potwierdzającym formalne kwalifikacje pielęgniarki lub położnej wynikające z przepisów prawa Unii Europejskiej;
   - 2) zaświadczenie o przebiegu pracy zawodowej;
   - 3) inne zaświadczenia wymagane przez odpowiednie władze lub organizacje państw członkowskich Unii Europejskiej zgodnie z przepisami prawa Unii Europejskiej;
-  - 4) europejską legitymację zawodową na zasadach określonych w przepisach ustawy z dnia 22 grudnia 2015 r. o zasadach uznawania kwalifikacji zawodowych nabytych w państwach członkowskich Unii Europejskiej (Dz. U. z 2023 r. poz. 334 oraz z 2025 r. poz. 619).
+  - 4) europejską legitymację zawodową na zasadach określonych w przepisach ustawy z dnia 22 grudnia 2015 r. o zasadach uznawania kwalifikacji zawodowych nabytych w państwach członkowskich Unii Europejskiej (Dz. U. z 2026 r. poz. 166).
 - 1a. Okręgowa rada pielęgniarek i położnych, na wniosek pielęgniarki będącej członkiem tej izby, wydaje zaświadczenie stwierdzające, że pielęgniarka ubiegająca się o uznanie kwalifikacji zawodowych pielęgniarki odpowiedzialnej za opiekę ogólną na zasadach praw nabytych w innym kraju członkowskim Unii Europejskiej faktycznie i zgodnie z prawem wykonywała zawód pielęgniarki, w tym ponosiła pełną odpowiedzialność za planowanie, organizację i sprawowanie opieki pielęgniarskiej nad pacjentami, przez co najmniej 3 kolejne lata w okresie 5 lat poprzedzających wydanie tego zaświadczenia, po uprzedniej weryfikacji tej pielęgniarki w rejestrze, o którym mowa w art. 41 ust. 1.
 - 2. Naczelna Rada Pielęgniarek i Położnych określi, w drodze uchwały, wzór zaświadczeń, o których mowa w ust. 1 pkt 1 i 2, biorąc pod uwagę ich treść.
 
@@ -839,7 +839,7 @@ do wykonywania zawodu położnej na terytorium Rzeczypospolitej Polskiej”;
 
 - 1. W trakcie kształcenia teoretycznego student zdobywa wiedzę zawodową, doświadczenie i umiejętności niezbędne do planowania, organizowania i sprawowania opieki zdrowotnej oraz oceny działań z tym związanych.
 - 2. W trakcie kształcenia klinicznego student uczy się sprawowania kompleksowej opieki zdrowotnej jako członek zespołu, w bezpośrednim kontakcie z osobami zdrowymi i chorymi.
-- 3. Kształcenie kliniczne odbywa się w podmiotach leczniczych, pod kierunkiem wykładowców pielęgniarstwa lub położnictwa oraz przy pomocy innych specjalistów, w szczególności pielęgniarek i położnych. Kształcenie kliniczne jest praktyką zawodową w rozumieniu przepisów ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm.).
+- 3. Kształcenie kliniczne odbywa się w podmiotach leczniczych, pod kierunkiem wykładowców pielęgniarstwa lub położnictwa oraz przy pomocy innych specjalistów, w szczególności pielęgniarek i położnych. Kształcenie kliniczne jest praktyką zawodową w rozumieniu przepisów ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2026 r. poz. 1362).
 - 4. Studia, o których mowa w art. 52 ust. 3 pkt 1 i art. 53 ust. 3 pkt 1 i 2, są prowadzone w formie stacjonarnej lub niestacjonarnej. Treści programowe studiów realizowanych w obu formach są takie same, przy czym czas trwania studiów prowadzonych w formie niestacjonarnej nie może być krótszy niż czas trwania studiów prowadzonych w formie stacjonarnej i liczba godzin kształcenia zawodowego przewidziana na studiach niestacjonarnych nie może być mniejsza niż liczba godzin kształcenia zawodowego przewidziana na studiach prowadzonych w formie stacjonarnej.
 - 5. Minister właściwy do spraw zdrowia w porozumieniu z ministrem właściwym do spraw szkolnictwa wyższego i nauki, po zasięgnięciu opinii Naczelnej Rady Pielęgniarek i Położnych, określi, w drodze rozporządzenia, szczegółowe wymagania dotyczące:
   – mając na względzie zakres treści programowych poszczególnych kierunków studiów, a także zapewnienie właściwej jakości kształcenia.
@@ -872,7 +872,7 @@ do wykonywania zawodu położnej na terytorium Rzeczypospolitej Polskiej”;
 - 1. Przy ministrze właściwym do spraw zdrowia działa Krajowa Rada Akredytacyjna Szkół Pielęgniarek i Położnych, zwana dalej „Krajową Radą”.
 - 2. W skład Krajowej Rady wchodzi do 12 członków, których powołuje i odwołuje minister właściwy do spraw zdrowia spośród kandydatów zgłoszonych w połowie przez szkoły wymienione w art. 52 i art. 53 oraz w połowie przez samorząd pielęgniarek i położnych, stowarzyszenia i organizacje zawodowe pielęgniarek i położnych. Członkowie Krajowej Rady wybierają spośród siebie przewodniczącego Krajowej Rady.
 - 3. Kadencja Krajowej Rady trwa 4 lata. Członkom Krajowej Rady przysługuje wynagrodzenie z tytułu udziału w jej pracach.
-- 3a. Członek Krajowej Rady może pełnić tę funkcję nie dłużej niż przez dwie następujące po sobie kadencje.
+- 3a. Członek Krajowej Rady może pełnić tę funkcję niedłużej niż przez dwie następujące po sobie kadencje.
 - 4. Krajowa Rada działa na posiedzeniach, którym przewodniczy przewodniczący Krajowej Rady albo inna upoważniona przez niego osoba.
 - 5. W posiedzeniach Krajowej Rady uczestniczą, z głosem doradczym, przedstawiciel ministra właściwego do spraw zdrowia i przedstawiciel ministra właściwego do spraw szkolnictwa wyższego i nauki.
 - 6. Prace Krajowej Rady są finansowane z budżetu państwa, z części, której dysponentem jest minister właściwy do spraw zdrowia.
@@ -949,7 +949,7 @@ do wykonywania zawodu położnej na terytorium Rzeczypospolitej Polskiej”;
 **Art. 64.**
 
 - 1. Pracodawca zawiera z pielęgniarką lub położną, o których mowa w art. 62 ust. 1, umowę określającą wzajemne prawa i obowiązki stron.
-- 2. Pielęgniarka lub położna, które otrzymały od pracodawcy świadczenia, o których mowa w art. 62 ust. 2, i w trakcie kształcenia podyplomowego lub po jego ukończeniu w terminie określonym w umowie, nie dłuższym niż 3 lata:
+- 2. Pielęgniarka lub położna, które otrzymały od pracodawcy świadczenia, o których mowa w art. 62 ust. 2, i w trakcie kształcenia podyplomowego lub po jego ukończeniu w terminie określonym w umowie, niedłuższym niż 3 lata:
   – są obowiązane do zwrotu kosztów poniesionych przez pracodawcę na kształcenie podyplomowe w wysokości proporcjonalnej do czasu pracy po ukończeniu nauki lub czasu pracy w czasie nauki, chyba że pracodawca odstąpi od żądania zwrotu kosztów w części lub w całości.
   - 1) rozwiążą stosunek pracy za wypowiedzeniem,
   - 2) z którymi pracodawca rozwiąże stosunek pracy bez wypowiedzenia z winy pielęgniarki lub położnej
@@ -996,33 +996,33 @@ do wykonywania zawodu położnej na terytorium Rzeczypospolitej Polskiej”;
   - 1) pielęgniarki albo położnej, o których mowa w ust. 4b pkt 1 – właściwa miejscowo okręgowa izba pielęgniarek i położnych, a jeżeli nie jest możliwe ustalenie właściwej okręgowej izby pielęgniarek i położnych – Naczelna Izba Pielęgniarek i Położnych;
   - 2) kierownika specjalizacji – właściwy organizator kształcenia pielęgniarek i położnych.
 
-*Zmiana od 1.01.2027 r. (Dz. U. 2024 poz. 1897): nowe brzmienie ust. 5 w art. 67*
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1123): nowe brzmienia ust. 5 i 8 w art. 67*
 
 - 5. ~~[Egzamin państwowy, o którym mowa w ust. 2, przeprowadza odrębnie dla każdej dziedziny pielęgniarstwa lub dziedziny mającej zastosowanie w ochronie zdrowia państwowa komisja egzaminacyjna powołana przez ministra właściwego do spraw zdrowia na wniosek dyrektora Centrum Kształcenia Podyplomowego Pielęgniarek i Położnych, zwanego dalej „Centrum”.]~~
 - 5. **<Egzamin państwowy, o którym mowa w ust. 2, przeprowadza odrębnie dla każdej dziedziny pielęgniarstwa lub dziedziny mającej zastosowanie w ochronie zdrowia państwowa komisja egzaminacyjna powołana przez dyrektora Centrum Egzaminów Medycznych, zwanego dalej „CEM”.>**
 - 6. Członkom państwowej komisji egzaminacyjnej przysługuje wynagrodzenie za przeprowadzenie egzaminu państwowego. Wynagrodzenia członków państwowej komisji egzaminacyjnej są finansowane z budżetu państwa, z części, której dysponentem jest minister właściwy do spraw zdrowia.
 - 7. Pielęgniarka i położna przystępujące do egzaminu państwowego, o którym mowa w ust. 2, są obowiązane do wniesienia opłaty za ten egzamin. Opłata stanowi dochód budżetu państwa.
 
-*Zmiana od 1.01.2027 r. (Dz. U. 2024 poz. 1897): nowe brzmienie ust. 8 i zmiana w zdaniu pierwszym w ust. 9 w art. 67*
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1123): nowe brzmienia ust. 5 i 8 w art. 67*
 
-- 8. ~~[Opłata, o której mowa w ust. 7, jest wnoszona na rachunek bankowy wskazany przez Centrum podany za pomocą SMK w trakcie składania wniosku, o którym mowa w ust. 11. Opłata powinna być uiszczona niezwłocznie po złożeniu wniosku, nie później niż w terminie 5 dni od upływu terminu składania wniosków wskazanego przez Centrum.]~~
-- 8. **<Opłata, o której mowa w ust. 7, jest wnoszona na rachunek bankowy wskazany w SMK w trakcie składania wniosku, o którym mowa w ust. 11. Opłatę uiszcza się niezwłocznie po złożeniu wniosku, nie później niż w terminie 5 dni od upływu terminu składania wniosków wskazanego przez CEM.>**
+- 8. ~~[Opłata, o której mowa w ust. 7, jest wnoszona na rachunek bankowy wskazany przez Centrum podany za pomocą SMK w trakcie składania wniosku, o którym mowa w ust. 11. Opłata powinna być uiszczona niezwłocznie po złożeniu wniosku, niepóźniej niż w terminie 5 dni od upływu terminu składania wniosków wskazanego przez Centrum.]~~
+- 8. **<Opłata, o której mowa w ust. 7, jest wnoszona na rachunek bankowy wskazany w SMK w trakcie składania wniosku, o którym mowa w ust. 11. Opłatę uiszcza się niezwłocznie po złożeniu wniosku, niepóźniej niż w terminie 5 dni od upływu terminu składania wniosków wskazanego przez CEM.>**
 
-*Zmiana od 1.01.2027 r. (Dz. U. 2024 poz. 1897): nowe brzmienie ust. 8 i zmiana w zdaniu pierwszym w ust. 9 w art. 67*
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1123): zmiana w zd. pierwszym w ust. 9 w art. 67*
 
 - 9. ~~[W przypadku niewniesienia opłaty, o której mowa w ust. 7, albo wniesienia jej w wysokości niższej niż należna, dyrektor Centrum wzywa wnioskodawcę do uzupełnienia braków formalnych, za pomocą SMK lub za pomocą środków komunikacji elektronicznej pod adresem poczty elektronicznej wskazanym przez wnioskodawcę we wniosku.]~~ **<W przypadku niewniesienia opłaty, o której mowa w ust. 7, albo wniesienia jej w wysokości niższej niż należna, dyrektor CEM wzywa wnioskodawcę do uzupełnienia braków formalnych, za pomocą SMK lub za pomocą środków komunikacji elektronicznej pod adresem poczty elektronicznej wskazanym przez wnioskodawcę we wniosku.>** Przepisu art. 64 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego nie stosuje się.
 
-*Zmiana od 1.01.2027 r. (Dz. U. 2024 poz. 1897): zmiana w zdaniu drugim w ust. 10 w art. 67*
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1123): zmiana w zd. drugim w ust. 10 w art. 67*
 
 - 10. W przypadku nieuzupełnienia braków formalnych, o których mowa w ust. 9, w terminie 7 dni od skierowania wezwania dotknięty nim wniosek traktuje się jako niezłożony. ~~[O konsekwencji tej dyrektor Centrum informuje w wezwaniu do uzupełnienia braków formalnych.]~~ **<O konsekwencji tej dyrektor CEM informuje w wezwaniu do uzupełnienia braków formalnych.>**
 - 11. Pielęgniarka, położna składa wniosek o dopuszczenie do egzaminu państwowego za pomocą SMK.
 
-*Zmiana od 1.01.2027 r. (Dz. U. 2024 poz. 1897): zmiana w ust. 12 i 13 w art. 67*
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1123): zmiany w ust. 12 i 13 w art. 67*
 
 - 12. ~~[Centrum przekazuje wyniki egzaminu państwowego do SMK.]~~
 - 12. **<CEM przekazuje wyniki egzaminu państwowego do SMK.>**
 
-*Zmiana od 1.01.2027 r. (Dz. U. 2024 poz. 1897): zmiana w ust. 12 i 13 w art. 67*
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1123): zmiany w ust. 12 i 13 w art. 67*
 
 - 13. ~~[W celu aktualizacji Centralnego Rejestru Pielęgniarek i Położnych, dyrektor Centrum udostępnia za pomocą SMK wyniki egzaminu państwowego Naczelnej Izbie Pielęgniarek i Położnych.]~~
 - 13. **<W celu aktualizacji Centralnego Rejestru Pielęgniarek i Położnych, dyrektor CEM udostępnia za pomocą SMK wyniki egzaminu państwowego Naczelnej Izbie Pielęgniarek i Położnych.>**
@@ -1044,7 +1044,7 @@ do wykonywania zawodu położnej na terytorium Rzeczypospolitej Polskiej”;
   - 2) kontrola prawidłowości przebiegu stażu;
   - 3) dokonanie zaliczenia świadczeń zdrowotnych określonych w programie stażu.
 
-*Zmiana od 1.01.2027 r. (Dz. U. 2024 poz. 1897): nowe brzmienie art. 68*
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1123): nowe brzmienie art. 68*
 
 **Art. 68.**
 
@@ -1136,13 +1136,13 @@ do wykonywania zawodu położnej na terytorium Rzeczypospolitej Polskiej”;
   - 4) podmioty lecznicze;
   - 5) inne podmioty;
   - 6) CMKP.
-- 2. Kształcenie podyplomowe prowadzone przez przedsiębiorcę jest działalnością regulowaną w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480).
+- 2. Kształcenie podyplomowe prowadzone przez przedsiębiorcę jest działalnością regulowaną w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2026 r. poz. 1484).
 - 3. Warunkami prowadzenia kształcenia podyplomowego są:
   - 1) posiadanie programu kształcenia, o którym mowa w art. 78 ust. 1 lub 2;
   - 2) zapewnienie kadry dydaktycznej o kwalifikacjach odpowiednich dla danego rodzaju kształcenia, zgodnych ze wskazaniami określonymi w programie kształcenia;
   - 3) zapewnienie bazy dydaktycznej odpowiedniej do realizacji programu kształcenia, w tym dla szkolenia praktycznego, zgodnej ze wskazaniami określonymi w programie kształcenia;
   - 4) posiadanie wewnętrznego systemu oceny jakości kształcenia, uwzględniającego narzędzia oceny jakości kształcenia oraz metody tej oceny;
-  - 5) w przypadku prowadzenia kształcenia, o którym mowa w art. 66 ust. 1 pkt 2– 4 – uzyskanie wpisu do właściwego rejestru podmiotów prowadzących kształcenie podyplomowe, zwanego dalej „rejestrem”, będącego rejestrem działalności regulowanej;
+  - 5) w przypadku prowadzenia kształcenia, o którym mowa w art. 66 ust. 1 pkt 2–4 – uzyskanie wpisu do właściwego rejestru podmiotów prowadzących kształcenie podyplomowe, zwanego dalej „rejestrem”, będącego rejestrem działalności regulowanej;
   - 6) w przypadku prowadzenia kształcenia, o którym mowa w art. 66 ust. 1 pkt 1 – posiadanie akredytacji, o której mowa w art. 75a, na prowadzenie specjalizacji w danej dziedzinie pielęgniarstwa lub w dziedzinie mającej zastosowanie w ochronie zdrowia;
   - 7) zapewnienie udzielania świadczeń zdrowotnych zgodnie z programem kształcenia;
   - 8) dysponowanie pomieszczeniami oraz warunkami organizacyjno-technicznymi odpowiednimi do realizacji programu kształcenia, w tym do prowadzenia szkolenia praktycznego, zgodnie ze wskazaniami określonymi w programie kształcenia.
@@ -1190,7 +1190,7 @@ do wykonywania zawodu położnej na terytorium Rzeczypospolitej Polskiej”;
 **Art. 75b.**
 
 - 1. Dyrektor CMKP na podstawie opinii zespołu ekspertów, o której mowa w art. 75a ust. 10, w terminie 3 miesięcy od dnia złożenia wniosku o udzielenie akredytacji:
-  - 1) dokonuje wpisu organizatora kształcenia, o którym mowa w art. 75 ust. 1 pkt 1–5, na prowadzoną przez siebie listę jednostek szkolących na okres 5 lat, w przypadku gdy opinia zespołu ekspertów jest pozytywna, ze wskazaniem maksymalnej liczby miejsc szkoleniowych, albo
+  - 1) dokonuje wpisu organizatora kształcenia, o którym mowa w art. 75 ust. 1 pkt 1– 5, na prowadzoną przez siebie listę jednostek szkolących na okres 5 lat, w przypadku gdy opinia zespołu ekspertów jest pozytywna, ze wskazaniem maksymalnej liczby miejsc szkoleniowych, albo
   - 2) odmawia, w drodze decyzji administracyjnej, wpisu organizatorowi kształcenia, o którym mowa w art. 75 ust. 1 pkt 1–5, na prowadzoną przez siebie listę jednostek szkolących, w przypadku gdy opinia zespołu ekspertów jest negatywna; od decyzji przysługuje odwołanie do ministra właściwego do spraw zdrowia.
 - 2. Dyrektor CMKP przekazuje do organizatora kształcenia wpisanego na listę jednostek szkolących, na 6 miesięcy przed dniem upływu okresu, o którym mowa w ust. 1 pkt 1, informację o dacie wygaśnięcia akredytacji i konieczności ponownego złożenia wniosku o udzielenie akredytacji, mając na względzie konieczność zapewnienia pielęgniarkom i położnym ciągłości specjalizacji w tej jednostce. Przepisy ust. 1 i art. 75a ust. 2–11 stosuje się odpowiednio.
 - 3. Dyrektor CMKP publikuje i aktualizuje na swojej stronie internetowej listę jednostek szkolących, na której zamieszcza następujące informacje:
@@ -1222,14 +1222,15 @@ do wykonywania zawodu położnej na terytorium Rzeczypospolitej Polskiej”;
   - 1) dane zawarte we wniosku o wpis do rejestru podmiotów prowadzących
 kształcenie podyplomowe są kompletne i zgodne z prawdą;
   - 2) znane mi są i spełniam warunki wykonywania działalności w zakresie
-kształcenia podyplomowego, określone w ustawie z dnia 15 lipca
-2011 r. o zawodach pielęgniarki i położnej (Dz. U. z 2026 r. poz. 15).”.
+kształcenia podyplomowego, określone w ustawie z dnia 15 lipca 2011 r.
+o zawodach pielęgniarki i położnej (Dz. U. z 2026 r. poz. 1628).”.
 - 3. Oświadczenie powinno również zawierać:
   - 1) oznaczenie wnioskodawcy, adres jego miejsca zamieszkania lub siedziby;
   - 2) oznaczenie miejsca i datę złożenia oświadczenia;
   - 3) podpis osoby uprawnionej do reprezentowania wnioskodawcy ze wskazaniem imienia i nazwiska oraz pełnionej funkcji.
 - 4. Wpis do rejestru podlega opłacie.
-- 5. Wysokość opłaty, o której mowa w ust. 4, wynosi 6 % przeciętnego miesięcznego wynagrodzenia w sektorze przedsiębiorstw bez wypłaty nagród z zysku za ubiegły rok, ogłaszanego, w drodze obwieszczenia, przez Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, obowiązującego w dniu złożenia wniosku o wpis, zaokrąglonego w górę do pełnego złotego.
+- 5. Wysokość opłaty, o której mowa w ust. 4, wynosi 6 % przeciętnego miesięcznego wynagrodzenia w sektorze przedsiębiorstw bez wypłaty nagród z zysku za ubiegły rok, ogłaszanego, w drodze obwieszczenia, przez Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor
+Polski”, obowiązującego w dniu złożenia wniosku o wpis, zaokrąglonego w górę do pełnego złotego.
 - 6. Opłata, o której mowa w ust. 4, stanowi przychód Naczelnej Rady Pielęgniarek i Położnych.
 - 6a. Organ prowadzący rejestr wydaje z urzędu zaświadczenie o dokonaniu wpisu do rejestru, które zawiera następujące dane:
   - 1) oznaczenie organizatora kształcenia;
@@ -1248,7 +1249,7 @@ kształcenia podyplomowego, określone w ustawie z dnia 15 lipca
 - 7. Organ prowadzący rejestr odmawia wpisu wnioskodawcy do rejestru, w przypadku gdy:
   - 1) wydano prawomocne orzeczenie zakazujące wnioskodawcy wykonywania działalności objętej wpisem;
   - 2) organizatora kształcenia, o którym mowa w art. 75 ust. 1 pkt 1–5, wykreślono z rejestru na podstawie ust. 8 pkt 1, 4 lub 5 w okresie 3 lat poprzedzających złożenie wniosku;
-  - 3) wnioskodawca nie spełnia warunków, o których mowa w art. 75 ust. 1 i 3 pkt 1–4.
+  - 3) wnioskodawca nie spełnia warunków, o których mowa w art. 75 ust. 1 i 3 pkt 1– 4.
 - 8. Wpis organizatora kształcenia, o którym mowa w art. 75 ust. 1 pkt 1–5, do rejestru podlega wykreśleniu w przypadku:
   - 1) złożenia oświadczenia, o którym mowa w ust. 2, niezgodnego ze stanem faktycznym;
   - 2) wydania prawomocnego orzeczenia zakazującego organizatorowi kształcenia wykonywania działalności objętej wpisem do rejestru;
@@ -1261,20 +1262,20 @@ kształcenia podyplomowego, określone w ustawie z dnia 15 lipca
 - 9. W przypadkach, o których mowa w ust. 8 pkt 1, 4 i 5, wykreślenie z rejestru następuje po uprzednim podjęciu przez organ prowadzący rejestr uchwały o zakazie wykonywania działalności objętej wpisem do rejestru.
 - 9a. Uchwała, o której mowa w ust. 9, podlega natychmiastowemu wykonaniu.
 - 9b. Przepis ust. 8 stosuje się odpowiednio, w przypadku gdy organizator kształcenia wykonuje działalność gospodarczą objętą wpisem także na podstawie wpisów do innych rejestrów działalności regulowanej w tym samym zakresie działalności gospodarczej.
-- 10. Organizator kształcenia, o którym mowa w art. 75 ust. 1 pkt 1–5, którego wykreślono z rejestru na podstawie ust. 8 pkt 1, 4 lub 5, może uzyskać ponowny wpis do tego rejestru nie wcześniej niż po upływie 3 lat od dnia podjęcia uchwały o wykreśleniu.
+- 10. Organizator kształcenia, o którym mowa w art. 75 ust. 1 pkt 1–5, którego wykreślono z rejestru na podstawie ust. 8 pkt 1, 4 lub 5, może uzyskać ponowny wpis do tego rejestru niewcześniej niż po upływie 3 lat od dnia podjęcia uchwały o wykreśleniu.
 - 11. Przepis ust. 10 stosuje się odpowiednio do organizatora kształcenia, który wykonywał działalność gospodarczą bez wpisu do rejestru. Nie dotyczy to sytuacji określonej w ust. 6c.
 - 12. W przypadku zmiany danych zawartych w rejestrze podmiot, o którym mowa w art. 75 ust. 1 pkt 1–5, składa za pośrednictwem SMK wniosek w sprawie zmiany danych wpisanych do rejestru, zawierający dane, o których mowa w ust. 1, wskazując zakres wprowadzanej zmiany. Po dokonaniu zmiany organ prowadzący rejestr wydaje z urzędu zaświadczenie, o którym mowa w ust. 6a.
 - 13. Do wniosku w sprawie zmiany danych wpisanych do rejestru podmiot, o którym mowa w art. 75 ust. 1 pkt 1–5, dołącza oświadczenie, o którym mowa w ust. 1d, jeżeli dotyczy, oraz oświadczenie następującej treści: „Oświadczam, że:
   - 1) dane zawarte we wniosku w sprawie zmiany danych wpisanych do rejestru
-podmiotów prowadzących kształcenie podyplomowe są kompletne i zgodne
-z prawdą;
+podmiotów prowadzących kształcenie podyplomowe są kompletne
+i zgodne z prawdą;
   - 2) znane mi są i spełniam warunki wykonywania działalności w zakresie
 kształcenia podyplomowego, określone w ustawie z dnia 15 lipca 2011 r.
-o zawodach pielęgniarki i położnej (Dz. U. z 2026 r. poz. 15).”.
+o zawodach pielęgniarki i położnej (Dz. U. z 2026 r. poz. 1628).”.
 - 14. Podmiot, o którym mowa w art. 75 ust. 1 pkt 1–5, może złożyć za pośrednictwem SMK wniosek o wykreślenie wpisu z rejestru zawierający dane, o których mowa w ust. 1.
 - 15. Do wniosku o wykreślenie wpisu z rejestru podmiot, o którym mowa w art. 75 ust. 1 pkt 1–5, dołącza oświadczenie następującej treści: „Oświadczam, że dane zawarte we wniosku o wykreślenie wpisu z rejestru
-podmiotów prowadzących kształcenie podyplomowe są kompletne i zgodne
-z prawdą.”.
+podmiotów prowadzących kształcenie podyplomowe są kompletne
+i zgodne z prawdą.”.
 - 16. Do wniosków, o których mowa w ust. 12 i 14, przepisy ust. 1c i 6b stosuje się odpowiednio.
 
 **Art. 77.**
@@ -1425,13 +1426,13 @@ z prawdą.”.
 
 ## Rozdział 7 **Przepisy karne**
 
-**Art. 84.** Kto bez wymaganego prawa wykonywania zawodu udziela świadczeń zdrowotnych określonych w art. 4 ust. 1 pkt 1–6 lub art. 5 ust. 1 pkt 1– 9, 11 i 12, podlega karze grzywny.
+**Art. 84.** Kto bez wymaganego prawa wykonywania zawodu udziela świadczeń zdrowotnych określonych w art. 4 ust. 1 pkt 1–6 lub art. 5 ust. 1 pkt 1–9, 11 i 12, podlega karze grzywny.
 
 **Art. 85.** Jeżeli sprawca czynu określonego w art. 84 działa w celu osiągnięcia korzyści majątkowej lub wprowadza w błąd, co do posiadania takiego prawa, podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do roku.
 
 **Art. 86.** Kto zatrudnia do udzielania świadczeń zdrowotnych określonych w art. 4 ust. 1 pkt 1–6 lub art. 5 ust. 1 pkt 1–9, 11 i 12 osobę nieposiadającą prawa wykonywania zawodu wymaganego do udzielenia tych świadczeń, podlega grzywnie albo karze ograniczenia wolności.
 
-**Art. 87.** Postępowanie w sprawach o czyn określony w art. 84 toczy się według przepisów ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2025 r. poz. 860, 1178 i 1661).
+**Art. 87.** Postępowanie w sprawach o czyn określony w art. 84 toczy się według przepisów ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2026 r. poz. 1336).
 
 ## Rozdział 8 **Zmiany w przepisach obowiązujących, przepisy przejściowe i końcowe**
 
@@ -1504,14 +1505,12 @@ z prawdą.”.
 **Art. 104.** Ustawa wchodzi w życie z dniem 1 stycznia 2012 r., z wyjątkiem art. 95 i art. 99, które wchodzą w życie z dniem ogłoszenia.
 
 ## Załącznik nr 1 WYKAZ TYTUŁÓW PIELĘGNIAREK
-1) „Gesundheits- und Krankenpflegerin /Gesundheits- und Krankenpfleger” w Republice Federalnej Niemiec;			
-2) „Hospitalier(ère)/Verpleegassistent(e)” hospitalier(ère)/Ziekenhuisverpleger (verpleegster)” w Królestwie Belgii; 3) „Mедицинска сестра” w Republice Bułgarii; 4) „Sygeplejerske” w Królestwie Danii; 5) „Infirmier(ère)” w Republice Francuskiej; 6) „Registered General Nurse” w Republice Irlandii; 7) „Infermiere professionale” w Republice Włoskiej; 8) „Infirmier” w Wielkim Księstwie Luksemburga; 9) „Verpleegkundige” w Królestwie Niderlandów; 10) „State Registered Nurse” lub „Registered General Nurse” w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej;		lub	„Infirmier(ère)
-11) „Διπλωµατούχος w Republice Greckiej; 12) „Enfermero/a diplomado/a” w Królestwie Hiszpanii; 13) „Enfermeiro” w Republice Portugalii;	ή πτυχιούχος	νοσοκόµος, νοσηλευτής ή	νοσηλεύτρια”
-14) „Diplomierte Gesundheits- und Krankenpfleger” w Republice Austrii; 15) „Sairaanhoitaja/Sjukskötare” w Republice Finlandii; 16) „Sjuksköterska” w Królestwie Szwecji; 17) „Všeobecná sestra/Všeobecný ošetřovatel” w Republice Czeskiej; 18) „Õde” w Republice Estońskiej; 19) „Εγγεγραµµένος Νοσηλευτής” w Republice Cypryjskiej; 20) „Māsa” w Republice Łotewskiej; 21) „Bendrosios praktikos slaugytojas” w Republice Litewskiej; 22) „Ápoló” w Republice Węgierskiej; 23) „Infermier Registrat tal–Ewwel Livell” w Republice Malty; 24) „Asistent medical generalist” w Rumunii; 25) „Diplomirana medicinska sestra / Diplomirani zdravstvenik” w Republice Słowenii; 26) „Sestra” w Republice Słowackiej;	Gesundheits-	und Krankenschwester –	Diplomierter
-26a) „Medicinska sestra	opće njege/medicinski	tehničar opće	njege” lub
-„Prvostupnik sestrinstva” w Republice Chorwacji; 27) „Hjúkrunarfræðingur” w Republice Islandii; 28) „Krankenschwester Krankenpfleger” w Księstwie Liechtensteinu; 29) „Sykepleier” w Królestwie Norwegii;	(baccalaureus)	sestrinstva/prvostupnica	(baccalaurea)
-30) „Infirmiere”,	„Infirmier”,	„Krankenschwester”, „Krankenpfleger”,	
-„Infermiera” lub „Infermiere” w Konfederacji Szwajcarskiej.
+1) „Gesundheits- w Republice Federalnej Niemiec;	und Krankenpflegerin /Gesundheits- und	Krankenpfleger”	
+2) „Hospitalier(ère)/Verpleegassistent(e)” hospitalier(ère)/Ziekenhuisverpleger (verpleegster)” w Królestwie Belgii; 3) „Mедицинска сестра” w Republice Bułgarii; 4) „Sygeplejerske” w Królestwie Danii; 5) „Infirmier(ère)” w Republice Francuskiej; 6) „Registered General Nurse” w Republice Irlandii; 7) „Infermiere professionale” w Republice Włoskiej; 8) „Infirmier” w Wielkim Księstwie Luksemburga; 9) „Verpleegkundige” w Królestwie Niderlandów; 10) „State Registered Nurse” lub „Registered General Nurse” w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej;	lub		„Infirmier(ère)
+11) „Διπλωµατούχος w Republice Greckiej; 12) „Enfermero/a diplomado/a” w Królestwie Hiszpanii; 13) „Enfermeiro” w Republice Portugalii;	ή πτυχιούχος νοσοκόµος, νοσηλευτής	ή	νοσηλεύτρια”
+14) „Diplomierte Gesundheits- und Krankenpfleger” w Republice Austrii; 15) „Sairaanhoitaja/Sjukskötare” w Republice Finlandii; 16) „Sjuksköterska” w Królestwie Szwecji; 17) „Všeobecná sestra/Všeobecný ošetřovatel” w Republice Czeskiej; 18) „Õde” w Republice Estońskiej; 19) „Εγγεγραµµένος Νοσηλευτής” w Republice Cypryjskiej; 20) „Māsa” w Republice Łotewskiej; 21) „Bendrosios praktikos slaugytojas” w Republice Litewskiej; 22) „Ápoló” w Republice Węgierskiej; 23) „Infermier Registrat tal–Ewwel Livell” w Republice Malty; 24) „Asistent medical generalist” w Rumunii;	Gesundheits- und Krankenschwester	–	Diplomierter
+25) „Diplomirana Słowenii; 26) „Sestra” w Republice Słowackiej; 26a) „Medicinskasestraopće njege/medicinski tehničaropćenjege”lub „Prvostupnik (baccalaureus) sestrinstva/prvostupnica (baccalaurea) sestrinstva” w Republice Chorwacji; 27) „Hjúkrunarfræðingur” w Republice Islandii; 28) „Krankenschwester Krankenpfleger” w Księstwie Liechtensteinu; 29) „Sykepleier” w Królestwie Norwegii; 30) „Infirmiere”, „Infirmier”, „Krankenschwester”, „Krankenpfleger”, „Infermiera”	medicinska sestra / Diplomirani zdravstvenik”		w Republice
+lub „Infermiere” w Konfederacji Szwajcarskiej.
 
 ## Załącznik nr 2 WYKAZ TYTUŁÓW POŁOŻNYCH
 1) „Hebamme” lub „Entbindungspfleger” w Republice Federalnej Niemiec;
@@ -1523,8 +1522,7 @@ z prawdą.”.
 7) „Ostetrica” w Republice Włoskiej;
 8) „Sage-femme” w Wielkim Księstwie Luksemburga;
 9) „Verloskundige” w Królestwie Niderlandów;
-10) „Midwife” w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii
-Północnej;
+10) „Midwife” w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej;
 11) „Μαία – Μαιευτής” w Republice Greckiej;
 12) „Matrona” lub „Asistente obstétrico” w Królestwie Hiszpanii;
 13) „Enfermeiro especialista em enfermagem de saúde materna e obstétrica”

@@ -366,12 +366,9 @@ konsumentów”) (Dz. Urz. UE L 345 z 27.12.2017);
   - 1) organem wykonującym zadania nałożone na władze państw członkowskich Unii Europejskiej na podstawie art. 104 i art. 105 TFUE. W szczególności Prezes Urzędu jest właściwym organem ochrony konkurencji w rozumieniu art. 35 rozporządzenia nr 1/2003/WE;
   - 2) jednolitym urzędem łącznikowym w rozumieniu przepisów rozporządzenia nr 2017/2394 oraz, w zakresie swoich ustawowych kompetencji, jest organem właściwym w rozumieniu art. 5 ust. 1 rozporządzenia nr 2017/2394.
 - 2a. Prezes Urzędu jest organem odpowiedzialnym w rozumieniu art. 7 ust. 1 rozporządzenia 2018/302 w zakresie przeciwdziałania praktykom ograniczającym konkurencję oraz praktykom naruszającym zbiorowe interesy konsumentów.
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): dodany ust. 2b w art. 29*
-
-- 2b. **<Prezes Urzędu jest właściwym organem, o którym mowa w art. 49 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem 2022/2065”, w zakresie:**
-  - 1) **naruszeń przez dostawców platform internetowych obowiązków, o których mowa w rozdziale III w sekcji 4 rozporządzenia 2022/2065;**
-  - 2) **innych naruszeń przepisów rozporządzenia 2022/2065 skutkujących naruszeniem interesów konsumentów.>**
+- 2b. Prezes Urzędu jest właściwym organem, o którym mowa w art. 49 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem 2022/2065”, w zakresie:
+  - 1) naruszeń przez dostawców platform internetowych obowiązków, o których mowa w rozdziale III w sekcji 4 rozporządzenia 2022/2065;
+  - 2) innych naruszeń przepisów rozporządzenia 2022/2065 skutkujących naruszeniem interesów konsumentów.
 - 3. Prezes Urzędu jest powoływany przez Prezesa Rady Ministrów na pięcioletnią kadencję spośród osób wyłonionych w drodze otwartego i konkurencyjnego naboru. Ta sama osoba nie może być Prezesem Urzędu dłużej niż przez dwie kadencje. Po upływie kadencji Prezes Urzędu pełni swoją funkcję do czasu powołania następcy.
 - 3a. Stanowisko Prezesa Urzędu może zajmować osoba, która:
   - 1) posiada tytuł zawodowy magistra lub równorzędny;
@@ -444,10 +441,7 @@ konsumentów”) (Dz. Urz. UE L 345 z 27.12.2017);
 - 7) wykonywanie zadań i kompetencji właściwego organu oraz jednolitego urzędu łącznikowego państwa członkowskiego Unii Europejskiej, określonych w rozporządzeniu nr 2017/2394;
 - 7a) wykonywanie zadań określonych w ustawie z dnia 23 września 2016 r. o pozasądowym rozwiązywaniu sporów konsumenckich (Dz. U. poz. 1823);
 - 7b) wykonywanie zadań organu odpowiedzialnego w rozumieniu art. 7 ust. 1 rozporządzenia 2018/302 w zakresie przeciwdziałania praktykom ograniczającym konkurencję oraz praktykom naruszającym zbiorowe interesy konsumentów;
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): dodany pkt 7ba w art. 31*
-
-- 7ba) **<wykonywanie zadań właściwego organu określonych w rozporządzeniu 2022/2065, w zakresie określonym w art. 29 ust. 2b;>**
+- 7ba) wykonywanie zadań właściwego organu określonych w rozporządzeniu 2022/2065, w zakresie określonym w art. 29 ust. 2b;
 - 7c) wykonywanie zadań i kompetencji właściwego organu państwa członkowskiego odpowiedzialnego za egzekwowanie reguł i przepisów, o których mowa w art. 1 ust. 6 rozporządzenia nr 2022/1925, określonych w tym rozporządzeniu;
 - 7d) wykonywanie zadań państwa członkowskiego, o których mowa w:
   - a) art. 13 ust. 5, art. 14 ust. 5‒7, art. 36 ust. 1 i art. 38 ust. 3 rozporządzenia nr 2022/2560, w szczególności w zakresie subsydiów zagranicznych zakłócających rynek wewnętrzny w kontekście koncentracji i z wyłączeniem zadań, o których mowa w art. 469 pkt 25 ustawy z dnia 11 września 2019 r. ‒ Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320, z późn. zm.) i w art. 52 ust. 2 pkt 4 ustawy z dnia 21 października 2016 r. o umowie koncesji na roboty budowlane lub usługi (Dz. U. z 2023 r. poz. 140 oraz z 2025 r. poz. 620, 794, 1165 i 1173),

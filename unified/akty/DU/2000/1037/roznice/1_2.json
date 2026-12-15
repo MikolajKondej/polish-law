@@ -1,0 +1,372 @@
+{
+  "schemat": 1,
+  "id": "DU/2000/1037",
+  "tytul": "Ustawa z dnia 15 września 2000 r. Kodeks spółek handlowych.",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T20:58:07+00:00",
+    "do": "2026-12-09T12:15:57+00:00",
+    "sha256": "d8cc6a72ef1028ee7a76cc17ac265e42b9454ff007cdf166affb97daaf510e28"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-15T23:33:27+00:00",
+    "do": "2026-12-15T23:33:37+00:00",
+    "sha256": "6a52977d8597cf75392858fa16fd4a1756f616adadd97d756c784396a5909fd1"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 6,
+    "usunieto": 6,
+    "zmieniono": 11
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2000/1037#art_238/par_1",
+      "cytat": "art. 238 § 1",
+      "przed": null,
+      "po": "Zgromadzenie wspólników zwołuje się za pomocą listów poleconych lub przesyłek nadanych pocztą kurierską, wysłanych co najmniej dwa tygodnie przed terminem zgromadzenia wspólników. Zamiast listu poleconego lub przesyłki nadanej pocztą kurierską, zawiadomienie może być wysłane wspólnikowi na adres do doręczeń elektronicznych albo pocztą elektroniczną, jeżeli uprzednio wyraził na to zgodę w formie dokumentowej, podając adres, na który zawiadomienie powinno być wysłane. Umowa spółki może przewidywać surowsze warunki udzielenia zgody.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2000/1037#art_238/par_1@traci_moc",
+      "cytat": "art. 238 § 1",
+      "przed": "[Zgromadzenie wspólników zwołuje się za pomocą listów poleconych lub przesyłek nadanych pocztą kurierską, wysłanych co najmniej dwa tygodnie przed terminem zgromadzenia wspólników. Zamiast listu poleconego lub przesyłki nadanej pocztą kurierską, zawiadomienie może być wysłane wspólnikowi na adres do doręczeń elektronicznych albo pocztą elektroniczną, jeżeli uprzednio wyraził na to pisemną zgodę, podając adres, na który zawiadomienie powinno być wysłane.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2000/1037#art_238/par_1~nowe@wejdzie_w_zycie",
+      "cytat": "art. 238 § 1",
+      "przed": "<Zgromadzenie wspólników zwołuje się za pomocą listów poleconych lub przesyłek nadanych pocztą kurierską, wysłanych co najmniej dwa tygodnie przed terminem zgromadzenia wspólników. Zamiast listu poleconego lub przesyłki nadanej pocztą kurierską, zawiadomienie może być wysłane wspólnikowi na adres do doręczeń elektronicznych albo pocztą elektroniczną, jeżeli uprzednio wyraził na to zgodę w formie dokumentowej, podając adres, na który zawiadomienie powinno być wysłane. Umowa spółki może przewidywać surowsze warunki udzielenia zgody.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2000/1037#art_243/par_2",
+      "cytat": "art. 243 § 2",
+      "przed": "[Pełnomocnictwo powinno być udzielone na piśmie pod rygorem nieważności.] <Pełnomocnictwo powinno być udzielone w formie dokumentowej, chyba że umowa spółki przewiduje surowsze wymogi jego udzielenia.> Kopię pełnomocnictwa dołącza się do księgi protokołów.",
+      "po": "Pełnomocnictwo powinno być udzielone w formie dokumentowej, chyba że umowa spółki przewiduje surowsze wymogi jego udzielenia. Kopię pełnomocnictwa dołącza się do księgi protokołów.",
+      "slowa": [
+        [
+          "-",
+          "[Pełnomocnictwo powinno być udzielone na piśmie pod rygorem nieważności.] <Pełnomocnictwo"
+        ],
+        [
+          "+",
+          "[Pełnomocnictwo"
+        ],
+        [
+          "=",
+          " powinno być udzielone w formie dokumentowej, chyba że umowa spółki przewiduje surowsze wymogi jego "
+        ],
+        [
+          "-",
+          "udzielenia.>"
+        ],
+        [
+          "+",
+          "dokumentowej,"
+        ],
+        [
+          "=",
+          " Kopię pełnomocnictwa dołącza się do księgi protokołów."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2000/1037#art_300",
+      "cytat": "art. 300",
+      "przed": "Przepisy art. 291–299 nie naruszają praw wspólników oraz osób trzecich do dochodzenia naprawienia szkody na zasadach ogólnych. DZIAŁ IA Prosta spółka akcyjna",
+      "po": "Przepisy art. 291–299 nie naruszają praw wspólników oraz osób trzecich do dochodzenia naprawienia szkody na zasadach ogólnych. Prosta spółka akcyjna",
+      "slowa": [
+        [
+          "=",
+          "Przepisy art. 291–299 nie naruszają praw wspólników oraz osób trzecich do dochodzenia naprawienia szkody na zasadach ogólnych. "
+        ],
+        [
+          "-",
+          "DZIAŁ IA "
+        ],
+        [
+          "=",
+          "Prosta spółka akcyjna"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2000/1037#art_300-32/par_1-1@wejdzie_w_zycie",
+      "cytat": "art. 300³² § 1¹",
+      "przed": "<Zarząd zgłasza zawarcie umowy, o której mowa w § 1, do sądu rejestrowego. 2 § 1. Zgłoszenie zawiera, w przypadku zawarcia umowy z:",
+      "po": "<Zarząd zgłasza zawarcie umowy, o której mowa w § 1, do sądu rejestrowego.",
+      "slowa": [
+        [
+          "=",
+          "<Zarząd zgłasza zawarcie umowy, o której mowa w § 1, do sądu rejestrowego."
+        ],
+        [
+          "-",
+          " 2 § 1. Zgłoszenie zawiera, w przypadku zawarcia umowy z:"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2000/1037#art_300-32/par_1-2@wejdzie_w_zycie",
+      "cytat": "art. 300³² § 1²",
+      "przed": null,
+      "po": "Zgłoszenie zawiera, w przypadku zawarcia umowy z:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2000/1037#art_300-32/par_1-2/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 300³² § 1² pkt 1",
+      "przed": null,
+      "po": "podmiotem, który na podstawie ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi jest uprawniony do prowadzenia rachunków papierów wartościowych – jego firmę (nazwę), numer we właściwym rejestrze i nazwę tego rejestru oraz numer identyfikacji podatkowej (NIP);",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2000/1037#art_300-32/par_1-1/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 300³² § 1¹ pkt 1",
+      "przed": "podmiotem, który na podstawie ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi jest uprawniony do prowadzenia rachunków papierów wartościowych – jego firmę (nazwę), numer we właściwym rejestrze i nazwę tego rejestru oraz numer identyfikacji podatkowej (NIP);",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2000/1037#art_300-32/par_1-2/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 300³² § 1² pkt 2",
+      "przed": null,
+      "po": "notariuszem prowadzącym kancelarię notarialną na terytorium Rzeczypospolitej Polskiej – imię i nazwisko notariusza oraz siedzibę i adres jego kancelarii, a jeżeli umowę zawarła osoba wyznaczona do zastępstwa notariusza albo upoważniona do dokonywania czynności notarialnych ‒ ponadto imię i nazwisko tej osoby.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2000/1037#art_300-32/par_1-1/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 300³² § 1¹ pkt 2",
+      "przed": "notariuszem prowadzącym kancelarię notarialną na terytorium Rzeczypospolitej Polskiej – imię i nazwisko notariusza oraz siedzibę i adres jego kancelarii, a jeżeli umowę zawarła osoba wyznaczona do zastępstwa notariusza albo upoważniona do dokonywania czynności notarialnych ‒ ponadto imię i nazwisko tej osoby.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2000/1037#art_300-37/par_2@traci_moc",
+      "cytat": "art. 300³⁷ § 2",
+      "przed": "[Przepisu § 1 nie stosuje się w przypadku objęcia akcji, z wyjątkiem art. 300¹¹⁸, a także powołania do spadku, zapisu windykacyjnego, wniesienia akcji jako wkładu niepieniężnego do spółki, połączenia, podziału lub przekształcenia spółki lub zajścia innego zdarzenia prawnego powodującego z mocy prawa przejście akcji lub ustanowionego na niej ograniczonego prawa rzeczowego na inną osobę. Przepis 38 art. 300 § 1 stosuje się.]",
+      "po": "[Przepisu § 1 nie stosuje się w przypadku objęcia akcji, z wyjątkiem art. 300¹¹⁸, a także powołania do spadku, zapisu windykacyjnego, wniesienia akcji jako wkładu niepieniężnego do spółki, połączenia, podziału lub przekształcenia spółki lub zajścia innego zdarzenia prawnego powodującego z mocy prawa przejście akcji lub ustanowionego na niej ograniczonego prawa rzeczowego na inną osobę. Przepis art. 300³⁸ § 1 stosuje się.]",
+      "slowa": [
+        [
+          "=",
+          "[Przepisu § 1 nie stosuje się w przypadku objęcia akcji, z wyjątkiem art. 300¹¹⁸, a także powołania do spadku, zapisu windykacyjnego, wniesienia akcji jako wkładu niepieniężnego do spółki, połączenia, podziału lub przekształcenia spółki lub zajścia innego zdarzenia prawnego powodującego z mocy prawa przejście akcji lub ustanowionego na niej ograniczonego prawa rzeczowego na inną osobę. Przepis "
+        ],
+        [
+          "-",
+          "38 "
+        ],
+        [
+          "=",
+          "art. "
+        ],
+        [
+          "-",
+          "300"
+        ],
+        [
+          "+",
+          "art."
+        ],
+        [
+          "=",
+          " § 1 stosuje się.]"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2000/1037#art_300-95/par_2",
+      "cytat": "art. 300⁹⁵ § 2",
+      "przed": null,
+      "po": "Pełnomocnictwo wymaga formy dokumentowej, chyba że umowa spółki przewiduje surowsze wymogi jego udzielenia. Kopię pełnomocnictwa dołącza się do księgi protokołów.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2000/1037#art_300-95/par_2@traci_moc",
+      "cytat": "art. 300⁹⁵ § 2",
+      "przed": "[Pełnomocnictwo do uczestnictwa w walnym zgromadzeniu i wykonywania prawa głosu wymaga formy dokumentowej pod rygorem nieważności. Kopię pełnomocnictwa dołącza się do księgi protokołów. Spółka podejmuje odpowiednie, proporcjonalne do celu działania służące identyfikacji akcjonariusza i pełnomocnika w celu weryfikacji ważności pełnomocnictwa.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2000/1037#art_300-95/par_2~nowe@wejdzie_w_zycie",
+      "cytat": "art. 300⁹⁵ § 2",
+      "przed": "<Pełnomocnictwo wymaga formy dokumentowej, chyba że umowa spółki przewiduje surowsze wymogi jego udzielenia. Kopię pełnomocnictwa dołącza się do księgi protokołów.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2000/1037#art_300-114/par_2/pkt_3",
+      "cytat": "art. 300¹¹⁴ § 2 pkt 3",
+      "przed": "posiadaczom warrantów subskrypcyjnych, o których mowa w art. 300",
+      "po": "posiadaczom warrantów subskrypcyjnych, o których mowa w art. 300¹¹⁹.",
+      "slowa": [
+        [
+          "=",
+          "posiadaczom warrantów subskrypcyjnych, o których mowa w art. "
+        ],
+        [
+          "-",
+          "300"
+        ],
+        [
+          "+",
+          "300"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2000/1037#art_382/par_3-1/pkt_3",
+      "cytat": "art. 382 § 3¹ pkt 3",
+      "przed": "ocenę realizacji przez zarząd obowiązków, o których mowa w art. 380 ¹;",
+      "po": "ocenę realizacji przez zarząd obowiązków, o których mowa w art. 380¹;",
+      "slowa": [
+        [
+          "=",
+          "ocenę realizacji przez zarząd obowiązków, o których mowa w art. "
+        ],
+        [
+          "-",
+          "380 ¹;"
+        ],
+        [
+          "+",
+          "380"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2000/1037#art_406-1/par_2@traci_moc",
+      "cytat": "art. 406¹ § 2",
+      "przed": "[Dzień rejestracji uczestnictwa w walnym zgromadzeniu jest jednolity dla uprawnionych z akcji na okaziciela i akcji imiennych.] 2 Art. 406. Zastawnicy i użytkownicy, którym przysługuje prawo głosu, mają prawo uczestniczenia w walnym zgromadzeniu spółki publicznej, jeżeli ustanowienie na ich rzecz ograniczonego prawa rzeczowego jest zarejestrowane na rachunku papierów wartościowych w dniu rejestracji uczestnictwa w walnym zgromadzeniu.",
+      "po": "[Dzień rejestracji uczestnictwa w walnym zgromadzeniu jest jednolity dla uprawnionych z akcji na okaziciela i akcji imiennych.]",
+      "slowa": [
+        [
+          "=",
+          "[Dzień rejestracji uczestnictwa w walnym zgromadzeniu jest jednolity dla uprawnionych z akcji na okaziciela i akcji imiennych.]"
+        ],
+        [
+          "-",
+          " 2 Art. 406. Zastawnicy i użytkownicy, którym przysługuje prawo głosu, mają prawo uczestniczenia w walnym zgromadzeniu spółki publicznej, jeżeli ustanowienie na ich rzecz ograniczonego prawa rzeczowego jest zarejestrowane na rachunku papierów wartościowych w dniu rejestracji uczestnictwa w walnym zgromadzeniu."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2000/1037#art_406-2",
+      "cytat": "art. 406²",
+      "przed": null,
+      "po": "Zastawnicy i użytkownicy, którym przysługuje prawo głosu, mają prawo uczestniczenia w walnym zgromadzeniu spółki publicznej, jeżeli ustanowienie na ich rzecz ograniczonego prawa rzeczowego jest zarejestrowane na rachunku papierów wartościowych w dniu rejestracji uczestnictwa w walnym zgromadzeniu.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2000/1037#art_516-4/par_4/pkt_4",
+      "cytat": "art. 516⁴ § 4 pkt 4",
+      "przed": "adres strony internetowej, na której bezpłatnie udostępniane są dokumenty, o których mowa w § 1, oraz opinia biegłego, o której mowa w art. 516 ⁶ § 2¹",
+      "po": "adres strony internetowej, na której bezpłatnie udostępniane są dokumenty, o których mowa w § 1, oraz opinia biegłego, o której mowa w art. 516⁶ § 2¹",
+      "slowa": [
+        [
+          "=",
+          "adres strony internetowej, na której bezpłatnie udostępniane są dokumenty, o których mowa w § 1, oraz opinia biegłego, o której mowa w art. "
+        ],
+        [
+          "-",
+          "516 ⁶"
+        ],
+        [
+          "+",
+          "516"
+        ],
+        [
+          "=",
+          " § 2¹"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2000/1037#art_550-9/par_3/pkt_4",
+      "cytat": "art. 550⁹ § 3 pkt 4",
+      "przed": "adres strony internetowej, na której bezpłatnie udostępniane są dokumenty, o których mowa w § 1, oraz opinia biegłego, o której mowa w art. 550",
+      "po": "adres strony internetowej, na której bezpłatnie udostępniane są dokumenty, o których mowa w § 1, oraz opinia biegłego, o której mowa w art. 550⁸",
+      "slowa": [
+        [
+          "=",
+          "adres strony internetowej, na której bezpłatnie udostępniane są dokumenty, o których mowa w § 1, oraz opinia biegłego, o której mowa w art. "
+        ],
+        [
+          "-",
+          "550"
+        ],
+        [
+          "+",
+          "550"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2000/1037#art_580-7/par_3/pkt_4",
+      "cytat": "art. 580⁷ § 3 pkt 4",
+      "przed": "adres strony internetowej, na której bezpłatnie udostępniane są dokumenty, o których mowa w § 1, oraz opinia biegłego, o której mowa w art. 580",
+      "po": "adres strony internetowej, na której bezpłatnie udostępniane są dokumenty, o których mowa w § 1, oraz opinia biegłego, o której mowa w art. 580⁶",
+      "slowa": [
+        [
+          "=",
+          "adres strony internetowej, na której bezpłatnie udostępniane są dokumenty, o których mowa w § 1, oraz opinia biegłego, o której mowa w art. "
+        ],
+        [
+          "-",
+          "580"
+        ],
+        [
+          "+",
+          "580"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2000/1037#art_580-13/par_2/pkt_11",
+      "cytat": "art. 580¹³ § 2 pkt 11",
+      "przed": "oświadczenie zarządu dotyczące celu przekształcenia transgranicznego, jeżeli nie jest wymagane sporządzenie sprawozdania, o którym mowa w art. 580 ⁵;",
+      "po": "oświadczenie zarządu dotyczące celu przekształcenia transgranicznego, jeżeli nie jest wymagane sporządzenie sprawozdania, o którym mowa w art. 580⁵;",
+      "slowa": [
+        [
+          "=",
+          "oświadczenie zarządu dotyczące celu przekształcenia transgranicznego, jeżeli nie jest wymagane sporządzenie sprawozdania, o którym mowa w art. "
+        ],
+        [
+          "-",
+          "580 ⁵;"
+        ],
+        [
+          "+",
+          "580"
+        ]
+      ]
+    }
+  ]
+}

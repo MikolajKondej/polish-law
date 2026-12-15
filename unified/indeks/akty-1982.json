@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-11T19:51:25+00:00",
+  "wygenerowano": "2026-12-15T23:48:17+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -47,12 +47,12 @@
       "rok": 1982,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1066.",
       "jednostek": 408,
-      "sha256": "f3beff55660fa8d571c44472e0f024953f666500bd65114e7d782203acc83cfe",
+      "sha256": "ce54ecba3127a6acabf977f2e8948615d41b21fff02c14d5e04d4467d054fe3f",
       "katalog": "akty/DU/1982/147",
       "md": "akty/DU/1982/147/akt.md",
       "json": "akty/DU/1982/147/akt.json",
       "jednostki": "akty/DU/1982/147/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1982/19",

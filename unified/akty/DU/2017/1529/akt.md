@@ -3,7 +3,7 @@ id: "DU/2017/1529"
 adres: "Dz.U. 2017 poz. 1529"
 tytul: "Ustawa z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1299."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1299, 1542."
 ---
 
 # Ustawa z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości
@@ -177,7 +177,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1299."
     - c) w odległości od elektrowni wiatrowej, innej niż mikroinstalacja odnawialnego źródła energii, mniejszej niż dziesięciokrotność całkowitej wysokości tej elektrowni, w rozumieniu przepisów dotyczących lokalizacji i realizacji elektrowni wiatrowych,
     - d) na obszarze parku narodowego, rezerwatu przyrody, parku krajobrazowego, na obszarze chronionego krajobrazu lub na terenie obszaru Natura 2000,
     - e) na obszarze rewitalizacji lub w jego sąsiedztwie,
-    - f) na terenie specjalnej strefy ekonomicznej lub w jej sąsiedztwie,
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): przepis uchylający lit. f w pkt 5 w ust. 3 w art. 10*
+
+    - f) ~~[na terenie specjalnej strefy ekonomicznej lub w jej sąsiedztwie,]~~
     - g) w odległości mniejszej niż bezpieczna odległość od zakładu stwarzającego zagrożenie wystąpienia poważnej awarii przemysłowej.
 - 4. Wykazy nieruchomości, o których mowa w ust. 1, zawierają również informacje o tym, czy korzystanie z nieruchomości wiąże się z korzystaniem z pomocy finansowej pochodzącej ze środków finansowych Unii Europejskiej, o ile dane takie są dostępne dla właściwego organu sporządzającego wykaz.
 - 5. Wykaz nieruchomości sporządzany przez Dyrektora Generalnego Krajowego Ośrodka Wsparcia Rolnictwa zawiera, oprócz informacji, o których mowa w ust. 2–4, informacje o:

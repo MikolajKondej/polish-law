@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-11T19:51:25+00:00",
+  "wygenerowano": "2026-12-15T23:48:17+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -28,14 +28,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2018,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1433, 1514.",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1433, 1514, 1542.",
       "jednostek": 1607,
-      "sha256": "a4a4df688b7ea51c903681e5f746394140e77034976a5298fa43df3f6f2fcad2",
+      "sha256": "94735861037d4638d0e5b6ad65134f810a5cfca316fbfd8b218cbd5b4727c93c",
       "katalog": "akty/DU/2018/1089",
       "md": "akty/DU/2018/1089/akt.md",
       "json": "akty/DU/2018/1089/akt.json",
       "jednostki": "akty/DU/2018/1089/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2018/1130",
@@ -79,14 +79,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2018,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 469.",
-      "jednostek": 267,
-      "sha256": "4638a66f44bab15f7e896ad3db6f1b1123c84fd42e14a5653575cbbc860cd547",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 469, z 2026 r. poz. 1542.",
+      "jednostek": 329,
+      "sha256": "48d577bc38980d77156e5dd9fdb0cdb029ecbaf63df45e0b73a696f33bad3a54",
       "katalog": "akty/DU/2018/1162",
       "md": "akty/DU/2018/1162/akt.md",
       "json": "akty/DU/2018/1162/akt.json",
       "jednostki": "akty/DU/2018/1162/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2018/1293",
@@ -470,14 +470,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2018,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1484.",
-      "jednostek": 576,
-      "sha256": "3e2d460e7ac501f450fa55e6fd91f1541d59c86fd072a9aa6199a0ba29fe48d7",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1484, 1542.",
+      "jednostek": 577,
+      "sha256": "dc1a9bdcbe3b06a9033fcad0370e521d09488ff6c05ec6fbe550ecf1155a4bd1",
       "katalog": "akty/DU/2018/646",
       "md": "akty/DU/2018/646/akt.md",
       "json": "akty/DU/2018/646/akt.json",
       "jednostki": "akty/DU/2018/646/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2018/647",

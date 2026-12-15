@@ -8,13 +8,13 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "1982-07-06",
   "data_wejscia_w_zycie": "1983-01-01",
-  "data_ostatniej_zmiany": "2026-08-21T08:42:52",
+  "data_ostatniej_zmiany": "2026-12-15T14:29:37",
   "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1066.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D19820147Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1982/147/text/U/D19820147Lj.pdf",
-    "sha256": "f3beff55660fa8d571c44472e0f024953f666500bd65114e7d782203acc83cfe",
+    "sha256": "ce54ecba3127a6acabf977f2e8948615d41b21fff02c14d5e04d4467d054fe3f",
     "strony": 33,
     "jednostek": 408
   },
@@ -31,7 +31,7 @@
   ],
   "noty_na_marginesie": [
     "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1066.",
-    "Dodany ust. 4w art. 26 wejdzie w życie z dn. 17.06.2027 r. (Dz. U. z 2025 r. poz.",
+    "Dodany ust. 4w art. 26 wejdzie w życie z dn. 17.06.2027 r. (Dz. U. z 2025 r. poz. 1792).",
     "Nowe brzmienie pkt 25 w ust. 8 w art. 36[4] wejdzie w życie z dn. 2.04.2027 r. (Dz. U. z 2025 r. poz. 1669)."
   ]
 }

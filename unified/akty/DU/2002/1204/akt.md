@@ -15,104 +15,47 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1513, z 2026 r. po
 **Art. 1.** Ustawa określa:
 
 - 1) obowiązki usługodawcy związane ze świadczeniem usług drogą elektroniczną;
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): dodane pkt 1a– 1c i przepis uchylający pkt 2 w art. 2*
-
-- 1a) **<tryb certyfikacji organów pozasądowego rozstrzygania sporów;**
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): dodane pkt 1a– 1c i przepis uchylający pkt 2 w art. 2*
-
-- 1b) **tryb przyznawania statusu zaufanego podmiotu sygnalizującego;**
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): dodane pkt 1a– 1c i przepis uchylający pkt 2 w art. 2*
-
-- 1c) **tryb przyznawania statusu zweryfikowanego badacza;>**
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): dodane pkt 1a– 1c i przepis uchylający pkt 2 w art. 2*
-
-- 2) ~~[zasady wyłączania odpowiedzialności usługodawcy z tytułu świadczenia usług drogą elektroniczną;]~~
+- 1a) tryb certyfikacji organów pozasądowego rozstrzygania sporów;
+- 1b) tryb przyznawania statusu zaufanego podmiotu sygnalizującego;
+- 1c) tryb przyznawania statusu zweryfikowanego badacza;
+- 2) (uchylony)
 - 3) zasady ochrony danych osobowych osób fizycznych korzystających z usług świadczonych drogą elektroniczną;
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): dodane pkt 4–7 w art. 2*
-
-- 4) **<zadania właściwych organów, o których mowa w art. 49 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem 2022/2065”, w tym koordynatora do spraw usług cyfrowych, o którym mowa w art. 49 ust. 2 tego rozporządzenia;**
-
-*Zmiana: nota nieodczytana*
-
-- 5) **tryb postępowania w sprawie naruszenia obowiązków wynikających z rozporządzenia 2022/2065;**
-
-*Zmiana: nota nieodczytana*
-
-- 6) **odpowiedzialność cywilną za naruszenie obowiązków wynikających z rozporządzenia 2022/2065 i tryb postępowania przed sądem;**
-
-*Zmiana: nota nieodczytana*
-
-- 7) **administracyjne kary pieniężne za naruszenie obowiązków wynikających z rozporządzenia 2022/2065.>**
+- 4) zadania właściwych organów, o których mowa w art. 49 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem 2022/2065”, w tym koordynatora do spraw usług cyfrowych, o którym mowa w art. 49 ust. 2 tego rozporządzenia;
+- 5) tryb postępowania w sprawie naruszenia obowiązków wynikających z rozporządzenia 2022/2065;
+- 6) odpowiedzialność cywilną za naruszenie obowiązków wynikających z rozporządzenia 2022/2065 i tryb postępowania przed sądem;
+- 7) administracyjne kary pieniężne za naruszenie obowiązków wynikających z rozporządzenia 2022/2065.
 
 **Art. 2.** Określenia użyte w ustawie oznaczają:
 
 - 1) adres elektroniczny – oznaczenie systemu teleinformatycznego umożliwiające porozumiewanie się za pomocą środków komunikacji elektronicznej, w szczególności poczty elektronicznej;
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): dodane pkt 1a– 1c i przepis uchylający pkt 2 w art. 2*
-
-- 1a) **<dostawca bardzo dużej platformy internetowej lub bardzo dużej wyszukiwarki internetowej – usługodawcę świadczącego usługę platformy internetowej lub wyszukiwarki internetowej, wobec których Komisja Europejska podjęła decyzję, o której mowa w art. 33 ust. 4 rozporządzenia 2022/2065;**
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): dodane pkt 1a– 1c i przepis uchylający pkt 2 w art. 2*
-
-- 1b) **dostawca usługi pośredniej – usługodawcę świadczącego usługę pośrednią;>**
+- 1a) dostawca bardzo dużej platformy internetowej lub bardzo dużej wyszukiwarki internetowej – usługodawcę świadczącego usługę platformy internetowej lub wyszukiwarki internetowej, wobec których Komisja Europejska podjęła decyzję, o której mowa w art. 33 ust. 4 rozporządzenia 2022/2065;
+- 1b) dostawca usługi pośredniej – usługodawcę świadczącego usługę pośrednią;
 - 2) informacja handlowa – każdą informację przeznaczoną bezpośrednio lub pośrednio do promowania towarów, usług lub wizerunku przedsiębiorcy lub osoby wykonującej zawód, której prawo do wykonywania zawodu jest uzależnione od spełnienia wymagań określonych w odrębnych ustawach, z wyłączeniem informacji umożliwiającej porozumiewanie się za pomocą środków komunikacji elektronicznej z określoną osobą oraz informacji o towarach i usługach niesłużącej osiągnięciu efektu handlowego pożądanego przez podmiot, który zleca jej rozpowszechnianie, w szczególności bez wynagrodzenia lub innych korzyści od producentów, sprzedawców i świadczących usługi;
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): dodane pkt 2a– 2e w art. 2*
-
-- 2a) **<interfejs internetowy – interfejs internetowy w rozumieniu art. 3 lit. m rozporządzenia 2022/2065;**
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): dodane pkt 2a– 2e w art. 2*
-
-- 2b) **koordynator do spraw usług cyfrowych – koordynatora do spraw usług cyfrowych, o którym mowa w art. 49 ust. 2 rozporządzenia 2022/2065;**
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): dodane pkt 2a– 2e w art. 2*
-
-- 2c) **nielegalne treści – nielegalne treści w rozumieniu art. 3 lit. h rozporządzenia 2022/2065;**
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): dodane pkt 2a– 2e w art. 2*
-
-- 2d) **obrót – obrót w rozumieniu art. 3 lit. x rozporządzenia 2022/2065;**
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): dodane pkt 2a– 2e w art. 2*
-
-- 2e) **platforma internetowa – platformę internetową w rozumieniu art. 3 lit. i rozporządzenia 2022/2065;>**
+- 2a) interfejs internetowy – interfejs internetowy w rozumieniu art. 3 lit. m rozporządzenia 2022/2065;
+- 2b) koordynator do spraw usług cyfrowych – koordynatora do spraw usług cyfrowych, o którym mowa w art. 49 ust. 2 rozporządzenia 2022/2065;
+- 2c) nielegalne treści – nielegalne treści w rozumieniu art. 3 lit. h rozporządzenia 2022/2065;
+- 2d) obrót – obrót w rozumieniu art. 3 lit. x rozporządzenia 2022/2065;
+- 2e) platforma internetowa – platformę internetową w rozumieniu art. 3 lit. i rozporządzenia 2022/2065;
 - 3) system teleinformatyczny – zespół współpracujących ze sobą urządzeń informatycznych i oprogramowania, zapewniający przetwarzanie i przechowywanie, a także wysyłanie i odbieranie danych poprzez sieci telekomunikacyjne za pomocą właściwego dla danego rodzaju sieci telekomunikacyjnego urządzenia końcowego w rozumieniu ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221);
 - 4) świadczenie usługi drogą elektroniczną – wykonanie usługi świadczonej bez jednoczesnej obecności stron (na odległość), poprzez przekaz danych na indywidualne żądanie usługobiorcy, przesyłanej i otrzymywanej za pomocą urządzeń do elektronicznego przetwarzania, włącznie z kompresją cyfrową, i przechowywania danych, która jest w całości nadawana, odbierana lub transmitowana za pomocą sieci telekomunikacyjnej w rozumieniu ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej;
 - 5) środki komunikacji elektronicznej – rozwiązania techniczne, w tym urządzenia teleinformatyczne i współpracujące z nimi narzędzia programowe, umożliwiające indywidualne porozumiewanie się na odległość przy wykorzystaniu transmisji danych między systemami teleinformatycznymi, a w szczególności pocztę elektroniczną;
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): dodany pkt 5a w art. 2*
-
-- 5a) **<usługa pośrednia – usługę pośrednią w rozumieniu art. 3 lit. g rozporządzenia 2022/2065;>**
+- 5a) usługa pośrednia – usługę pośrednią w rozumieniu art. 3 lit. g rozporządzenia 2022/2065;
 - 6) usługodawca – osobę fizyczną, osobę prawną albo jednostkę organizacyjną nieposiadającą osobowości prawnej, która prowadząc, chociażby ubocznie, działalność zarobkową lub zawodową świadczy usługi drogą elektroniczną;
 - 7) usługobiorca – osobę fizyczną, osobę prawną albo jednostkę organizacyjną nieposiadającą osobowości prawnej, która korzysta z usługi świadczonej drogą elektroniczną;
 - 8) siedziba – siedziba przedsiębiorcy lub siedziba oddziału przedsiębiorcy zagranicznego wykonującego działalność gospodarczą na terytorium Rzeczypospolitej Polskiej;
+- 9) właściwy organ – właściwy organ, o którym mowa w art. 49 ust. 1 rozporządzenia 2022/2065;
+- 10) wyszukiwarka internetowa – wyszukiwarkę internetową w rozumieniu art. 3 lit. j rozporządzenia 2022/2065.
 
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): dodane pkt 9 i 10w art. 2*
+**Art. 3.**
 
-- 9) **<właściwy organ – właściwy organ, o którym mowa w art. 49 ust. 1 rozporządzenia 2022/2065;**
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): dodane pkt 9 i 10w art. 2*
-
-- 10) **wyszukiwarka internetowa – wyszukiwarkę internetową w rozumieniu art. 3 lit. j rozporządzenia 2022/2065.>**
-
-**Art. 3.** <1.> Przepisów ustawy nie stosuje się do:
-
-  przedsiębiorcę telekomunikacyjnego usług telekomunikacyjnych.>
-- 1) rozpowszechniania lub rozprowadzania programów radiowych lub programów telewizyjnych i związanych z nimi przekazów tekstowych w rozumieniu ustawy z dnia 29 grudnia 1992 r. o radiofonii i telewizji (Dz. U. z 2022 r. poz. 1722 oraz z 2024 r. poz. 96 i 1222), z wyłączeniem programów rozpowszechnianych wyłącznie w systemie teleinformatycznym;
-- 2) używania poczty elektronicznej lub innego równorzędnego środka komunikacji elektronicznej między osobami fizycznymi, w celach osobistych niezwiązanych z prowadzoną przez te osoby, chociażby ubocznie, działalnością zarobkową lub wykonywanym przez nie zawodem;
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): oznaczenie ust. 1, nowe brzmienie pkt 3 i dodany ust. 2 w art. 3*
-
-- 3) ~~[świadczenia przez przedsiębiorcę telekomunikacyjnego usług telekomunikacyjnych, z wyłączeniem art. 12–15;]~~
-- 3) **<świadczenia przez przedsiębiorcę telekomunikacyjnego usług komunikacji elektronicznej, chyba że ustawa stanowi inaczej;>**
-- 4) (uchylony)
-- 5) (uchylony)
-- 6) świadczenia usług drogą elektroniczną, jeżeli odbywa się ono w ramach struktury organizacyjnej usługodawcy, przy czym usługa świadczona drogą elektroniczną służy wyłącznie do kierowania pracą lub procesami gospodarczymi tego podmiotu. <2. Przepisy rozdziałów 4a–4f stosuje się do świadczenia przez
+- 1. Przepisów ustawy nie stosuje się do:
+  - 1) rozpowszechniania lub rozprowadzania programów radiowych lub programów telewizyjnych i związanych z nimi przekazów tekstowych w rozumieniu ustawy z dnia 29 grudnia 1992 r. o radiofonii i telewizji (Dz. U. z 2022 r. poz. 1722 oraz z 2024 r. poz. 96 i 1222), z wyłączeniem programów rozpowszechnianych wyłącznie w systemie teleinformatycznym;
+  - 2) używania poczty elektronicznej lub innego równorzędnego środka komunikacji elektronicznej między osobami fizycznymi, w celach osobistych niezwiązanych z prowadzoną przez te osoby, chociażby ubocznie, działalnością zarobkową lub wykonywanym przez nie zawodem;
+  - 3) świadczenia przez przedsiębiorcę telekomunikacyjnego usług komunikacji elektronicznej, chyba że ustawa stanowi inaczej;
+  - 4) (uchylony)
+  - 5) (uchylony)
+  - 6) świadczenia usług drogą elektroniczną, jeżeli odbywa się ono w ramach struktury organizacyjnej usługodawcy, przy czym usługa świadczona drogą elektroniczną służy wyłącznie do kierowania pracą lub procesami gospodarczymi tego podmiotu.
+- 2. Przepisy rozdziałów 4a–4f stosuje się do świadczenia przez przedsiębiorcę telekomunikacyjnego usług telekomunikacyjnych.
 
 **Art. 3a.**
 
@@ -216,39 +159,15 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1513, z 2026 r. po
 
 **Art. 11.** W sprawach nieuregulowanych w ustawie do świadczenia usług drogą elektroniczną, w szczególności do składania oświadczeń woli w postaci elektronicznej, stosuje się przepisy Kodeksu cywilnego oraz innych ustaw.
 
-## Rozdział 3 **[Wyłączenie odpowiedzialności usługodawcy z tytułu świadczenia usług drogą elektroniczną**
+## Rozdział 3 **(uchylony)**
 
-**Art. 12.**
-
-- 1. Usługodawca, który świadczy usługi drogą elektroniczną obejmujące transmisję w sieci telekomunikacyjnej danych przekazywanych przez odbiorcę usługi lub zapewnienie dostępu do sieci telekomunikacyjnej w rozumieniu ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej, nie ponosi odpowiedzialności za treść tych danych, jeżeli:
-  - 1) nie jest inicjatorem przekazu danych;
-  - 2) nie wybiera odbiorcy przekazu danych;
-  - 3) nie wybiera oraz nie modyfikuje informacji zawartych w przekazie.
-- 2. Wyłączenie odpowiedzialności, o którym mowa w ust. 1, obejmuje także automatyczne i krótkotrwałe pośrednie przechowywanie transmitowanych danych, jeżeli działanie to ma wyłącznie na celu przeprowadzenie transmisji, a dane nie są przechowywane dłużej, niż jest to w zwykłych warunkach konieczne dla zrealizowania transmisji.
-
-**Art. 13.**
-
-- 1. Nie ponosi odpowiedzialności za przechowywane dane ten, kto transmitując dane oraz zapewniając automatyczne i krótkotrwałe pośrednie przechowywanie tych danych w celu przyspieszenia ponownego dostępu do nich na żądanie innego podmiotu:
-  - 1) nie modyfikuje danych;
-  - 2) posługuje się uznanymi i stosowanymi zwykle w tego rodzaju działalności technikami informatycznymi określającymi parametry techniczne dostępu do danych i ich aktualizowania oraz
-  - 3) nie zakłóca posługiwania się technikami informatycznymi uznanymi i stosowanymi zwykle w tego rodzaju działalności w zakresie zbierania informacji o korzystaniu ze zgromadzonych danych.
-- 2. Nie ponosi odpowiedzialności za przechowywane dane ten, kto przy zachowaniu warunków, o których mowa w ust. 1, niezwłocznie usunie dane albo uniemożliwi dostęp do przechowywanych danych, gdy uzyska wiadomość, że dane zostały usunięte z początkowego źródła transmisji lub dostęp do nich został uniemożliwiony, albo gdy sąd lub inny właściwy organ nakazał usunięcie danych lub uniemożliwienie do nich dostępu.
-
-**Art. 14.**
-
-- 1. Nie ponosi odpowiedzialności za przechowywane dane ten, kto udostępniając zasoby systemu teleinformatycznego w celu przechowywania danych przez usługobiorcę nie wie o bezprawnym charakterze danych lub związanej z nimi działalności, a w razie otrzymania urzędowego zawiadomienia lub uzyskania wiarygodnej wiadomości o bezprawnym charakterze danych lub związanej z nimi działalności niezwłocznie uniemożliwi dostęp do tych danych.
-- 2. Usługodawca, który otrzymał urzędowe zawiadomienie o bezprawnym charakterze przechowywanych danych dostarczonych przez usługobiorcę i uniemożliwił dostęp do tych danych, nie ponosi odpowiedzialności względem tego usługobiorcy za szkodę powstałą w wyniku uniemożliwienia dostępu do tych danych.
-- 3. Usługodawca, który uzyskał wiarygodną wiadomość o bezprawnym charakterze przechowywanych danych dostarczonych przez usługobiorcę i uniemożliwił dostęp do tych danych, nie odpowiada względem tego usługobiorcy za szkodę powstałą w wyniku uniemożliwienia dostępu do tych danych, jeżeli niezwłocznie zawiadomił usługobiorcę o zamiarze uniemożliwienia do nich dostępu.
-- 4. Przepisów ust. 1–3 nie stosuje się, jeżeli usługodawca przejął kontrolę nad usługobiorcą w rozumieniu przepisów o ochronie konkurencji i konsumentów.
-
-**Art. 15.** Podmiot, który świadczy usługi określone w art. 12–14, nie jest obowiązany do sprawdzania przekazywanych, przechowywanych lub udostępnianych przez niego danych, o których mowa w art. 12–14.]
-
-## Rozdział 3a **<Właściwe organy, koordynator do spraw usług cyfrowych i Krajowa Rada do spraw Usług Cyfrowych**
+## Rozdział 3a **Właściwe organy, koordynator do spraw usług cyfrowych i Krajowa Rada do spraw Usług Cyfrowych**
 
 **Art. 15a.**
 
 - 1. Właściwymi organami są:
-  - 1) Prezes Urzędu Ochrony Konkurencji i Konsumentów, zwany dalej „Prezesem UOKiK”, w zakresie:
+  - 1) Prezes Urzędu Ochrony Konkurencji i Konsumentów, zwany dalej „Prezesem
+UOKiK”, w zakresie:
     - a) naruszeń przez dostawców platform internetowych obowiązków, o których mowa w rozdziale III w sekcji 4 rozporządzenia 2022/2065,
     - b) innych naruszeń przepisów rozporządzenia 2022/2065 skutkujących naruszeniem interesów konsumentów w rozumieniu art. 22¹ ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795);
   - 2) Przewodniczący Krajowej Rady Radiofonii i Telewizji, zwany dalej „Przewodniczącym KRRiT”, w zakresie spraw dotyczących platform udostępniania wideo, o których mowa w art. 4 pkt 22a ustawy z dnia 29 grudnia 1992 r. o radiofonii i telewizji, z wyłączeniem spraw, o których mowa w rozdziale III w sekcji 4 rozporządzenia 2022/2065;
@@ -301,7 +220,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1513, z 2026 r. po
 - 12. Obsługę administracyjną Rady zapewnia urząd obsługujący Prezesa UKE.
 - 13. Wydatki związane z działalnością Rady są pokrywane ze środków budżetu państwa z części, której dysponentem jest Prezes UKE.
 - 14. Członkom Rady przysługuje zwrot kosztów przejazdów na posiedzenia Rady na zasadach określonych w przepisach w sprawie należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce sfery budżetowej z tytułu podróży służbowej na obszarze kraju. Koszty, o których mowa w zdaniu pierwszym, zwraca urząd obsługujący Prezesa UKE.
-- 15. Tryb pracy Rady określa regulamin ustalony przez koordynatora do spraw usług cyfrowych.>
+- 15. Tryb pracy Rady określa regulamin ustalony przez koordynatora do spraw usług cyfrowych.
 
 ## Rozdział 4 **Zasady ochrony danych osobowych w związku ze świadczeniem usług drogą elektroniczną**
 
@@ -338,7 +257,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1513, z 2026 r. po
 
 **Art. 20–22.** (uchylone)
 
-## Rozdział 4a **<Certyfikacja organów pozasądowego rozstrzygania sporów**
+## Rozdział 4a **Certyfikacja organów pozasądowego rozstrzygania sporów**
 
 **Art. 22a.** Certyfikacji, o której mowa w art. 21 ust. 3 rozporządzenia 2022/2065, dokonuje koordynator do spraw usług cyfrowych na okres 5 lat, na zasadach określonych w art. 21 tego rozporządzenia.
 
@@ -887,7 +806,7 @@ ochrony konkurencji i konsumentów”, wniosek o wydanie nakazu tymczasowego ogr
 - 1. Administracyjne kary pieniężne podlegają egzekucji w trybie ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268, 516, 739 i 1003) w zakresie egzekucji należności pieniężnych.
 - 2. Administracyjną karę pieniężną uiszcza się w terminie 14 dni od dnia, w którym decyzja, o której mowa w art. 22zzn ust. 5–7, stała się ostateczna.
 
-**Art. 22zzs.** W zakresie nieuregulowanym w niniejszej ustawie oraz ustawie z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego do administracyjnych kar pieniężnych stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, z późn. zm.), z tym że uprawnienia organów podatkowych określone w tych przepisach przysługują właściwemu organowi nakładającemu administracyjną karę pieniężną, o której mowa w art. 22zzn ust. 1–4, 6 i 7.>
+**Art. 22zzs.** W zakresie nieuregulowanym w niniejszej ustawie oraz ustawie z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego do administracyjnych kar pieniężnych stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, z późn. zm.), z tym że uprawnienia organów podatkowych określone w tych przepisach przysługują właściwemu organowi nakładającemu administracyjną karę pieniężną, o której mowa w art. 22zzn ust. 1–4, 6 i 7.
 
 ## Rozdział 5 **Przepisy karne**
 

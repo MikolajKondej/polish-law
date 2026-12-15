@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-11T19:51:25+00:00",
+  "wygenerowano": "2026-12-15T23:48:17+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -13,12 +13,12 @@
       "rok": 2021,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 880, 1077.",
       "jednostek": 693,
-      "sha256": "f907c41b9a959a8262b1fc32327c0620d8938e0438e23c1b7bf27ac4a201b9fc",
+      "sha256": "300d3355aa0c6c35d0a4791d46949eb35f1b8bf7347f5521946744330bf5c795",
       "katalog": "akty/DU/2021/1177",
       "md": "akty/DU/2021/1177/akt.md",
       "json": "akty/DU/2021/1177/akt.json",
       "jednostki": "akty/DU/2021/1177/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2021/1551",

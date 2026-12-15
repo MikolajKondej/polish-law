@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2019-09-11",
   "data_wejscia_w_zycie": "2021-01-01",
-  "data_ostatniej_zmiany": "2026-11-23T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 793.",
+  "data_ostatniej_zmiany": "2026-12-15T09:43:35",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 793, 1347, 1542.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20192019Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2019/2019/text/U/D20192019Lj.pdf",
-    "sha256": "b0dfe809a2164c5b4172ec335239141d16598054dfb96a9b4a5f37025af6b937",
+    "sha256": "9ed48a2869f1ed1140bea4652fb5948d5c6f6c82583209360e96fa45c33c0aea",
     "strony": 313,
-    "jednostek": 3954
+    "jednostek": 3955
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -82,6 +82,7 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 793."
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 793, 1347, 1542.",
+    "Nowe brzmienie pkt 9 w ust. 5 w art. 11 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1542)."
   ]
 }

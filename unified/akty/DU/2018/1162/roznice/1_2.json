@@ -1,0 +1,992 @@
+{
+  "schemat": 1,
+  "id": "DU/2018/1162",
+  "tytul": "Ustawa z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T23:52:41+00:00",
+    "do": "2026-12-05T23:52:46+00:00",
+    "sha256": "4638a66f44bab15f7e896ad3db6f1b1123c84fd42e14a5653575cbbc860cd547"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-15T23:43:10+00:00",
+    "do": "2026-12-15T23:43:16+00:00",
+    "sha256": "48d577bc38980d77156e5dd9fdb0cdb029ecbaf63df45e0b73a696f33bad3a54"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 73,
+    "usunieto": 11,
+    "zmieniono": 11
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_2/pkt_4@traci_moc",
+      "cytat": "art. 2 pkt 4",
+      "przed": null,
+      "po": "[zarządzający obszarem – zarządzającego specjalną strefą ekonomiczną ustanowioną na podstawie przepisów ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604);]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2018/1162#art_2/pkt_4",
+      "cytat": "art. 2 pkt 4",
+      "przed": "zarządzający obszarem – zarządzającego specjalną strefą ekonomiczną ustanowioną na podstawie przepisów ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604);",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_2/pkt_4~nowe@wejdzie_w_zycie",
+      "cytat": "art. 2 pkt 4",
+      "przed": null,
+      "po": "<zarządzający obszarem – spółkę akcyjną lub spółkę z ograniczoną odpowiedzialnością, w której Skarb Państwa, samorząd województwa albo inna spółka z większościowym udziałem Skarbu Państwa lub samorządu województwa posiada większość głosów, które mogą być oddane na walnym zgromadzeniu lub zgromadzeniu wspólników, realizującą zadania określone w ustawie, na terenie obszaru przypisanego tej spółce na podstawie przepisów wydanych na podstawie art. 5 ust. 3;>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_6a@wejdzie_w_zycie",
+      "cytat": "art. 6a",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_6a/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 6a ust. 1",
+      "przed": null,
+      "po": "<Pełnienia funkcji członka zarządu zarządzającego obszarem nie można łączyć z zatrudnieniem lub wykonywaniem innej pracy zarobkowej u przedsiębiorcy korzystającego ze wsparcia nowej inwestycji na podstawie decyzji o wsparciu bez względu na podstawę prawną zatrudnienia.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_6a/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 6a ust. 2",
+      "przed": null,
+      "po": "Zatrudnienia lub wykonywania innej pracy zarobkowej, o których mowa w ust. 1, nie można podjąć w okresie dwóch lat od dnia zaprzestania pełnienia funkcji członka zarządu zarządzającego obszarem.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_6b@wejdzie_w_zycie",
+      "cytat": "art. 6b",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_6b/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 6b ust. 1",
+      "przed": null,
+      "po": "Do składu rady nadzorczej zarządzającego obszarem, w stosunku do której Skarb Państwa posiada większość głosów, które mogą być oddane na walnym zgromadzeniu lub zgromadzeniu wspólników, powołuje się nie więcej niż 6 osób, w tym:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_6b/ust_1/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 6b ust. 1 pkt 1",
+      "przed": null,
+      "po": "po jednym przedstawicielu: ministra właściwego do spraw gospodarki, ministra właściwego do spraw finansów publicznych, ministra właściwego do spraw aktywów państwowych oraz Prezesa Urzędu Ochrony Konkurencji i Konsumentów – jako przedstawicieli Skarbu Państwa;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_6b/ust_1/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 6b ust. 1 pkt 2",
+      "przed": null,
+      "po": "niewięcej niż dwóch przedstawicieli jednostek samorządu terytorialnego, których udział w kapitale zakładowym zarządzającego obszarem jest największy.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_6b/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 6b ust. 2",
+      "przed": null,
+      "po": "Do składu rady nadzorczej zarządzającego obszarem, w stosunku do której samorząd województwa posiada większość głosów, które mogą być oddane na walnym zgromadzeniu lub zgromadzeniu wspólników, powołuje się niewięcej niż 5 osób, w tym:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_6b/ust_2/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 6b ust. 2 pkt 1",
+      "przed": null,
+      "po": "dwóch przedstawicieli samorządu województwa;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_6b/ust_2/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 6b ust. 2 pkt 2",
+      "przed": null,
+      "po": "przedstawiciela ministra właściwego do spraw gospodarki;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_6b/ust_2/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 6b ust. 2 pkt 3",
+      "przed": null,
+      "po": "niewięcej niż dwóch przedstawicieli jednostek samorządu terytorialnego, z wyłączeniem samorządu województwa, których udział w kapitale zakładowym zarządzającego obszarem jest największy.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_6b/ust_3@wejdzie_w_zycie",
+      "cytat": "art. 6b ust. 3",
+      "przed": null,
+      "po": "Do składu rady nadzorczej spółki będącej zarządzającym obszarem, w stosunku do której inny zarządzający posiada większość głosów, które mogą być oddane na walnym zgromadzeniu lub zgromadzeniu wspólników, powołuje się niewięcej niż 5 osób, w tym co najmniej dwóch przedstawicieli ministra właściwego do spraw gospodarki.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_6b/ust_4@wejdzie_w_zycie",
+      "cytat": "art. 6b ust. 4",
+      "przed": null,
+      "po": "Do składu rady nadzorczej, o której mowa w ust. 1, 2 lub 3, nie może być powołana osoba, która jest członkiem rady nadzorczej, zarządu lub pracownikiem przedsiębiorcy korzystającego ze zwolnienia od podatku dochodowego na podstawie decyzji o wsparciu lub pozostaje z takim przedsiębiorcą w powiązaniach w rozumieniu art. 11a ust. 1 pkt 5 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2026 r. poz. 554, z późn. zm.).",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_6b/ust_5@wejdzie_w_zycie",
+      "cytat": "art. 6b ust. 5",
+      "przed": null,
+      "po": "Zatrudnienia lub wykonywania innej pracy zarobkowej, nie można podjąć u przedsiębiorcy korzystającego ze wsparcia nowej inwestycji na podstawie decyzji o wsparciu bez względu na podstawę prawną zatrudnienia, w okresie dwóch lat od dnia zaprzestania pełnienia funkcji członka rady nadzorczej zarządzającego obszarem.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2018/1162#art_7/ust_2/pkt_10",
+      "cytat": "art. 7 ust. 2 pkt 10",
+      "przed": "rekomendowanie przedsiębiorcom optymalnej lokalizacji nowych inwestycji.",
+      "po": "rekomendowanie przedsiębiorcom optymalnej lokalizacji nowych inwestycji;",
+      "slowa": [
+        [
+          "=",
+          "rekomendowanie przedsiębiorcom optymalnej lokalizacji nowych "
+        ],
+        [
+          "-",
+          "inwestycji."
+        ],
+        [
+          "+",
+          "inwestycji."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_7/ust_2/pkt_11@wejdzie_w_zycie",
+      "cytat": "art. 7 ust. 2 pkt 11",
+      "przed": null,
+      "po": "<pomoc przedsiębiorcom w celu uzyskania dostępu do energii niezbędnej do prowadzenia działalności gospodarczej, w szczególności energii wytwarzanej w instalacjach odnawialnego źródła energii;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_7/ust_2/pkt_12@wejdzie_w_zycie",
+      "cytat": "art. 7 ust. 2 pkt 12",
+      "przed": null,
+      "po": "współpraca z Szefem Krajowej Administracji Skarbowej w zakresie niezbędnym do wydania opinii, o której mowa w art. 15a ust. 1.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2018/1162#art_7/ust_3",
+      "cytat": "art. 7 ust. 3",
+      "przed": "Zarządzający obszarem, realizując zadania określone w planie rozwoju inwestycji, o którym mowa w art. 9, może zlecać osobom trzecim wykonanie zadań, o których mowa w ust. 2 pkt 3, 4, 6, 8 i 9.",
+      "po": "Zarządzający obszarem, realizując zadania określone w planie rozwoju inwestycji, o którym mowa w art. 9, może zlecać osobom trzecim wykonanie zadań, o których mowa [w ust. 2 pkt 3, 4, 6, 8 i 9] < w ust. 2 pkt 3, 4, 6, 8, 9 i 11>.",
+      "slowa": [
+        [
+          "=",
+          "Zarządzający obszarem, realizując zadania określone w planie rozwoju inwestycji, o którym mowa w art. 9, może zlecać osobom trzecim wykonanie zadań, o których mowa "
+        ],
+        [
+          "-",
+          "w"
+        ],
+        [
+          "+",
+          "w"
+        ],
+        [
+          "=",
+          " ust. 2 pkt 3, 4, 6, 8 i "
+        ],
+        [
+          "-",
+          "9."
+        ],
+        [
+          "+",
+          "9."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_7/ust_4@wejdzie_w_zycie",
+      "cytat": "art. 7 ust. 4",
+      "przed": null,
+      "po": "<Zarządzający obszarem będący podmiotem, o którym mowa w art. 4 pkt 3 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793, 1347 i 1542), udzielając zamówienia, o którym mowa w art. 11 ust. 5 pkt 9 tej ustawy, zamieszcza ogłoszenie o udzielanym zamówieniu w Biuletynie Informacji Publicznej na swojej stronie podmiotowej.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_7/ust_5@wejdzie_w_zycie",
+      "cytat": "art. 7 ust. 5",
+      "przed": null,
+      "po": "Zamówienie, o którym mowa w ust. 4, jest udzielane w sposób zapewniający zachowanie przejrzystości i równego traktowania podmiotów zainteresowanych wykonaniem zamówienia oraz z uwzględnieniem okoliczności mogących mieć wpływ na jego udzielenie.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_7/ust_6@wejdzie_w_zycie",
+      "cytat": "art. 7 ust. 6",
+      "przed": null,
+      "po": "Zarządzający obszarem zamieszcza niezwłocznie w Biuletynie Informacji Publicznej na swojej stronie podmiotowej informację o udzieleniu zamówienia, o którym mowa w ust. 4, podając nazwę albo imię i nazwisko podmiotu, z którym zawarł umowę o wykonanie zamówienia, albo informację o nieudzieleniu tego zamówienia.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_10/ust_5@wejdzie_w_zycie",
+      "cytat": "art. 10 ust. 5",
+      "przed": null,
+      "po": "<W przypadku gdy przedsiębiorca nie uiszcza wynagrodzenia za świadczenie usług, o którym mowa w ust. 1, nieprzerwanie przez okres 12 miesięcy, zarządzający obszarem występuje do przedsiębiorcy z żądaniem niezwłocznego uiszczenia powstałych zaległości w terminie niekrótszym niż 7 dni, a po jego bezskutecznym upływie może wypowiedzieć tę umowę ze skutkiem natychmiastowym. Wypowiedzenie umowy w trybie, o którym mowa w zdaniu pierwszym, nie wyłącza dochodzenia zapłaty wynagrodzenia w postępowaniu sądowym.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2018/1162#art_13/ust_3",
+      "cytat": "art. 13 ust. 3",
+      "przed": "Decyzję o wsparciu wydaje się na czas oznaczony, nie krótszy niż 10 lat i nie dłuższy niż 15.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2018/1162#art_13/ust_5",
+      "cytat": "art. 13 ust. 5",
+      "przed": "Jeżeli w dniu wydania decyzji o wsparciu powierzchnia terenu, na którym ma być zlokalizowana nowa inwestycja, jest położona co najmniej w 51 % w granicach specjalnej strefy ekonomicznej w rozumieniu art. 2 ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych, decyzję o wsparciu nowej inwestycji wydaje się na okres 15 lat.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2018/1162#art_13/ust_7",
+      "cytat": "art. 13 ust. 7",
+      "przed": "W przypadku gdy przedsiębiorca korzysta z pomocy publicznej na podstawie decyzji o wsparciu oraz na podstawie zezwolenia, o którym mowa w art. 16 ust. 1 ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych, dla rozliczenia łącznej pomocy publicznej przyznanej temu przedsiębiorcy przepis ust. 6 stosuje się odpowiednio.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_13/ust_2a@wejdzie_w_zycie",
+      "cytat": "art. 13 ust. 2a",
+      "przed": null,
+      "po": "<Wniosek, o którym mowa w ust. 2, wraz z załącznikami, wyjaśnienia, odwołania, zażalenia oraz dokumenty i pisma ich dotyczące wnosi się wyłącznie za pośrednictwem indywidualnego konta w systemie teleinformatycznym w Ewidencji Wsparcia Nowej Inwestycji, o której mowa w art. 29 ust. 1, zwanego dalej „indywidualnym kontem”.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_13/ust_2b@wejdzie_w_zycie",
+      "cytat": "art. 13 ust. 2b",
+      "przed": null,
+      "po": "Decyzje, zawiadomienia, wezwania, informacje i inne pisma dotyczące postępowania w sprawie dotyczącej decyzji o wsparciu są doręczane w postaci elektronicznej na indywidualne konto. Minister właściwy do spraw gospodarki może dodatkowo przesłać informację o umieszczeniu na indywidualnym koncie decyzji, postanowienia, zawiadomienia, wezwania, informacji lub innego pisma na wskazany przez przedsiębiorcę na indywidualnym koncie adres elektroniczny lub numer telefonu.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_13/ust_2c@wejdzie_w_zycie",
+      "cytat": "art. 13 ust. 2c",
+      "przed": null,
+      "po": "Wniosek, o którym mowa w ust. 2, wraz z załącznikami, wyjaśnienia, odwołania, zażalenia oraz dokumenty i pisma ich dotyczące złożone w inny sposób niż określony w ust. 2a pozostawia się bez rozpoznania.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_13/ust_3@traci_moc",
+      "cytat": "art. 13 ust. 3",
+      "przed": null,
+      "po": "[Decyzję o wsparciu wydaje się na czas oznaczony, nie krótszy niż 10 lat i nie dłuższy niż 15.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_13/ust_3~nowe@wejdzie_w_zycie",
+      "cytat": "art. 13 ust. 3",
+      "przed": null,
+      "po": "<Decyzję o wsparciu wydaje się na czas oznaczony, niekrótszy niż 15 i nie dłuższy niż 20 lat.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_13/ust_5@traci_moc",
+      "cytat": "art. 13 ust. 5",
+      "przed": null,
+      "po": "[Jeżeli w dniu wydania decyzji o wsparciu powierzchnia terenu, na którym ma być zlokalizowana nowa inwestycja, jest położona co najmniej w 51 % w granicach specjalnej strefy ekonomicznej w rozumieniu art. 2 ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych, decyzję o wsparciu nowej inwestycji wydaje się na okres 15 lat.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_13/ust_7@traci_moc",
+      "cytat": "art. 13 ust. 7",
+      "przed": null,
+      "po": "[W przypadku gdy przedsiębiorca korzysta z pomocy publicznej na podstawie decyzji o wsparciu oraz na podstawie zezwolenia, o którym mowa w art. 16 ust. 1 ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych, dla rozliczenia łącznej pomocy publicznej przyznanej temu przedsiębiorcy przepis ust. 6 stosuje się odpowiednio.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2018/1162#art_14/ust_3/pkt_11",
+      "cytat": "art. 14 ust. 3 pkt 11",
+      "przed": "sposób wydzielenia organizacyjnego działalności objętej decyzją o wsparciu oraz prowadzenia rozliczeń w przypadku prowadzenia przez przedsiębiorcę działalności gospodarczej nieobjętej decyzją o wsparciu,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2018/1162#art_15/ust_1/pkt_4",
+      "cytat": "art. 15 ust. 1 pkt 4",
+      "przed": "maksymalnej wysokości kosztów kwalifikowanych, jakie mogą być uwzględnione przy określeniu maksymalnej wysokości pomocy publicznej;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2018/1162#art_17/ust_4/pkt_1",
+      "cytat": "art. 17 ust. 4 pkt 1",
+      "przed": "dotyczyć obniżenia poziomu zatrudnienia, określonego w decyzji o wsparciu w dniu jej wydania, o więcej niż 20 %;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_14/ust_3/pkt_11@traci_moc",
+      "cytat": "art. 14 ust. 3 pkt 11",
+      "przed": null,
+      "po": "[sposób wydzielenia organizacyjnego działalności objętej decyzją o wsparciu oraz prowadzenia rozliczeń w przypadku prowadzenia przez przedsiębiorcę działalności gospodarczej nieobjętej decyzją o wsparciu,]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2018/1162#art_17/ust_5",
+      "cytat": "art. 17 ust. 5",
+      "przed": "Minister właściwy do spraw gospodarki stwierdza wygaśnięcie decyzji o wsparciu na wniosek przedsiębiorcy, który nie skorzystał z pomocy publicznej w ramach tej decyzji, albo przedsiębiorcy, który skorzystał z pomocy publicznej i spełnił wszystkie warunki określone w tej decyzji o wsparciu oraz warunki udzielania pomocy publicznej, o których mowa w przepisach wydanych na podstawie art. 14 ust. 3.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2018/1162#art_17/ust_6",
+      "cytat": "art. 17 ust. 6",
+      "przed": "Do wniosku, o którym mowa w ust. 5, przedsiębiorca dołącza oświadczenie o niekorzystaniu z pomocy publicznej, na podstawie decyzji o wsparciu, której dotyczy wniosek, albo oświadczenie o zrealizowaniu warunków udzielania pomocy publicznej, o których mowa w ust. 5.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2018/1162#art_15/ust_1",
+      "cytat": "art. 15 ust. 1",
+      "przed": "Decyzja o wsparciu określa okres jej obowiązywania, przedmiot działalności gospodarczej oraz warunki, które przedsiębiorca jest obowiązany spełnić, dotyczące:",
+      "po": "Decyzja o wsparciu określa okres jej obowiązywania, przedmiot działalności gospodarczej <związanej z nową inwestycją, maksymalną dopuszczalną wielkość pomocy publicznej, wielkość przedsiębiorcy określoną zgodnie z załącznikiem I do rozporządzenia Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznającego niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i art. 108 Traktatu> oraz warunki, które przedsiębiorca jest obowiązany spełnić, dotyczące:",
+      "slowa": [
+        [
+          "=",
+          "Decyzja o wsparciu określa okres jej obowiązywania, przedmiot działalności gospodarczej "
+        ],
+        [
+          "+",
+          "oraz warunki, które przedsiębiorca jest obowiązany spełnić, dotyczące:"
+        ],
+        [
+          "=",
+          "oraz warunki, które przedsiębiorca jest obowiązany spełnić, dotyczące:"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2018/1162#art_15/ust_1/pkt_1",
+      "cytat": "art. 15 ust. 1 pkt 1",
+      "przed": "tworzenia przez przedsiębiorcę określonej liczby nowych miejsc pracy w związku z realizacją nowej inwestycji, przez określony czas;",
+      "po": "tworzenia przez przedsiębiorcę [określonej liczby] nowych miejsc pracy w związku z realizacją nowej inwestycji, przez określony czas;",
+      "slowa": [
+        [
+          "=",
+          "tworzenia przez przedsiębiorcę "
+        ],
+        [
+          "-",
+          "określonej"
+        ],
+        [
+          "+",
+          "określonej"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "liczby"
+        ],
+        [
+          "+",
+          "liczby"
+        ],
+        [
+          "=",
+          " nowych miejsc pracy w związku z realizacją nowej inwestycji, przez określony czas;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2018/1162#art_18/ust_3",
+      "cytat": "art. 18 ust. 3",
+      "przed": "W przypadku uchylenia decyzji o wsparciu naczelnik urzędu skarbowego określa, w drodze decyzji, kwotę pomocy publicznej podlegającą zwrotowi pomniejszoną odpowiednio o kwotę podatku należnego, o którym mowa w art. 21 ust. 5c ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz. 163 i 340) albo art. 17 ust. 6 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2025 r. poz. 278 i 340).",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15/ust_1/pkt_4@traci_moc",
+      "cytat": "art. 15 ust. 1 pkt 4",
+      "przed": null,
+      "po": "[maksymalnej wysokości kosztów kwalifikowanych, jakie mogą być uwzględnione przy określeniu maksymalnej wysokości pomocy publicznej;]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15/ust_1/pkt_4~nowe@wejdzie_w_zycie",
+      "cytat": "art. 15 ust. 1 pkt 4",
+      "przed": null,
+      "po": "<maksymalnej wysokości kosztów kwalifikowanych, jakie mogą być uwzględniane przy określeniu maksymalnej dopuszczalnej wielkości pomocy publicznej;>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15/ust_1a@wejdzie_w_zycie",
+      "cytat": "art. 15 ust. 1a",
+      "przed": null,
+      "po": "<Warunek tworzenia nowych miejsc pracy nie ma zastosowania do inwestycji, w której przedsiębiorca zadeklaruje poniesienie kosztów kwalifikowanych wyłącznie z tytułu kosztów inwestycji realizowanej w obszarze robotyzacji i automatyzacji procesów polegającej na zakupie robota przemysłowego, przez którego rozumie się automatycznie sterowaną, programowalną, wielozadaniową i stacjonarną lub mobilną maszynę, o co najmniej 3 stopniach swobody, posiadającą właściwości manipulacyjne bądź lokomocyjne dla zastosowań przemysłowych, która spełnia łącznie następujące kryteria:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15/ust_1a/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 15 ust. 1a pkt 1",
+      "przed": null,
+      "po": "wymienia dane w formie cyfrowej z urządzeniami sterującymi i diagnostycznymi lub monitorującymi w celu zdalnego: sterowania, programowania, monitorowania lub diagnozowania;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15/ust_1a/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 15 ust. 1a pkt 2",
+      "przed": null,
+      "po": "jest połączona z systemami teleinformatycznymi, usprawniającymi procesy produkcyjne przedsiębiorcy, w szczególności z systemami zarządzania produkcją, planowania lub projektowania produktów;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15/ust_1a/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 15 ust. 1a pkt 3",
+      "przed": null,
+      "po": "jest monitorowana za pomocą czujników, kamer lub innych podobnych urządzeń;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15/ust_1a/pkt_4@wejdzie_w_zycie",
+      "cytat": "art. 15 ust. 1a pkt 4",
+      "przed": null,
+      "po": "jest zintegrowana z innymi maszynami w cyklu produkcyjnym przedsiębiorcy.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15a@wejdzie_w_zycie",
+      "cytat": "art. 15a",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15a/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 15a ust. 1",
+      "przed": null,
+      "po": "<W przypadku gdy maksymalna dopuszczalna wielkość pomocy publicznej, o której mowa w art. 15 ust. 1, wynosi co najmniej 40 000 000 zł, minister właściwy do spraw gospodarki przed wydaniem decyzji o wsparciu zwraca się do Szefa Krajowej Administracji Skarbowej o wydanie opinii w sprawie danych zawartych w projekcie decyzji o wsparciu.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15a/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 15a ust. 2",
+      "przed": null,
+      "po": "Opinia, o której mowa w ust. 1, obejmuje ocenę kompletności, jednoznaczności, spójności i prawidłowości danych zawartych w projekcie decyzji o wsparciu, dotyczących: – w zakresie, w jakim mają one wpływ na ustalenie zakresu zwolnienia z podatku dochodowego, o którym mowa w art. 3.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15a/ust_2/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 15a ust. 2 pkt 1",
+      "przed": null,
+      "po": "przedmiotu działalności gospodarczej związanej z nową inwestycją oraz",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15a/ust_2/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 15a ust. 2 pkt 2",
+      "przed": null,
+      "po": "terenu, na którym nowa inwestycja zostanie zrealizowana",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15a/ust_3@wejdzie_w_zycie",
+      "cytat": "art. 15a ust. 3",
+      "przed": null,
+      "po": "W przypadku gdy maksymalna dopuszczalna wielkość pomocy publicznej, o której mowa w art. 15 ust. 1, wynosi mniej niż 40 000 000 zł, przedsiębiorca może wraz z wnioskiem, o którym mowa w art. 13 ust. 2, złożyć wniosek o wydanie opinii, o której mowa w ust. 1.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15b@wejdzie_w_zycie",
+      "cytat": "art. 15b",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15b/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 15b ust. 1",
+      "przed": null,
+      "po": "W przypadkach, o których mowa w art. 15a ust. 1 i 3, minister właściwy do spraw gospodarki przekazuje Szefowi Krajowej Administracji Skarbowej projekt decyzji o wsparciu wraz z dokumentami niezbędnymi do wydania opinii, o której mowa w art. 15a ust. 1.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15b/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 15b ust. 2",
+      "przed": null,
+      "po": "W przypadku stwierdzenia braków, niejednoznaczności, niespójności lub wątpliwości dotyczących danych zawartych w dokumentach niezbędnych do wydania opinii, o której mowa w art. 15a ust. 1, Szef Krajowej Administracji Skarbowej może zwrócić się do ministra właściwego do spraw gospodarki lub przedsiębiorcy o ich uzupełnienie lub wyjaśnienie. Szef Krajowej Administracji Skarbowej może także zorganizować spotkanie uzgodnieniowe z ministrem właściwym do spraw gospodarki lub przedsiębiorcą w celu omówienia okoliczności istotnych dla oceny tych danych. Ze spotkania uzgodnieniowego sporządza się protokół.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15b/ust_3@wejdzie_w_zycie",
+      "cytat": "art. 15b ust. 3",
+      "przed": null,
+      "po": "Szef Krajowej Administracji Skarbowej wydaje opinię, o której mowa w art. 15a ust. 1, w terminie miesiąca od dnia otrzymania projektu decyzji o wsparciu wraz z dokumentami niezbędnymi do wydania tej opinii. W uzasadnionych przypadkach termin ten może zostać przedłużony, niedłużej jednak niż o miesiąc, o czym zawiadamia się ministra właściwego do spraw gospodarki oraz przedsiębiorcę, wskazując przyczyny przedłużenia tego terminu oraz nowy termin wydania opinii, o której mowa w art. 15a ust. 1.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15b/ust_4@wejdzie_w_zycie",
+      "cytat": "art. 15b ust. 4",
+      "przed": null,
+      "po": "Szef Krajowej Administracji Skarbowej przekazuje opinię, o której mowa w art. 15a ust. 1, ministrowi właściwemu do spraw gospodarki.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15b/ust_5@wejdzie_w_zycie",
+      "cytat": "art. 15b ust. 5",
+      "przed": null,
+      "po": "W przypadku niewydania opinii, o której mowa w art. 15a ust. 1, w terminie, o którym mowa w ust. 3, uznaje się, że w dniu następującym po dniu, w którym upłynął termin wydania tej opinii, została wydana opinia potwierdzająca kompletność, jednoznaczność, spójność i prawidłowość danych zawartych w projekcie decyzji o wsparciu, o których mowa w art. 15a ust. 2, o czym minister właściwy do spraw gospodarki czyni wzmiankę w decyzji o wsparciu.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15b/ust_6@wejdzie_w_zycie",
+      "cytat": "art. 15b ust. 6",
+      "przed": null,
+      "po": "Opinia, o której mowa w art. 15a ust. 1, jest wydawana w drodze postanowienia, na które nie służy zażalenie.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15b/ust_7@wejdzie_w_zycie",
+      "cytat": "art. 15b ust. 7",
+      "przed": null,
+      "po": "Do opinii, o której mowa w art. 15a ust. 1, nie stosuje się art. 106 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15b/ust_8@wejdzie_w_zycie",
+      "cytat": "art. 15b ust. 8",
+      "przed": null,
+      "po": "Do terminu, o którym mowa w ust. 3, nie wlicza się terminów i okresów, o których mowa w art. 35 § 5 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15c@wejdzie_w_zycie",
+      "cytat": "art. 15c",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15c/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 15c ust. 1",
+      "przed": null,
+      "po": "Opinia, o której mowa w art. 15a ust. 1, stanowi dowód w postępowaniu o wydanie decyzji o wsparciu.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15c/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 15c ust. 2",
+      "przed": null,
+      "po": "Minister właściwy do spraw gospodarki uwzględnia opinię, o której mowa w art. 15a ust. 1, przy ocenie zgromadzonego materiału dowodowego. Opinia ta jest doręczana przedsiębiorcy wraz z decyzją o wsparciu.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15c/ust_3@wejdzie_w_zycie",
+      "cytat": "art. 15c ust. 3",
+      "przed": null,
+      "po": "W zakresie, w jakim opinia, o której mowa w art. 15a ust. 1, potwierdza kompletność, jednoznaczność, spójność i prawidłowość danych zawartych w projekcie decyzji o wsparciu, organy podatkowe są związane tą opinią przy ustalaniu zakresu zwolnienia z podatku dochodowego wynikającego z decyzji o wsparciu, chyba że ujawnią się nowe okoliczności, nieznane Szefowi Krajowej Administracji Skarbowej na etapie opiniowania, wskazujące na niezgodność tych danych ze stanem rzeczywistym.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15c/ust_4@wejdzie_w_zycie",
+      "cytat": "art. 15c ust. 4",
+      "przed": null,
+      "po": "Potwierdzenie, o którym mowa w ust. 3, nie wyłącza uprawnień organów podatkowych do weryfikacji prawidłowości rozliczeń podatkowych przedsiębiorcy.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_15d@wejdzie_w_zycie",
+      "cytat": "art. 15d",
+      "przed": null,
+      "po": "Przepisy art. 15a–15c stosuje się odpowiednio w przypadku decyzji o zmianie decyzji o wsparciu, jeżeli ta zmiana ma wpływ na dane, o których mowa w art. 15a ust. 2.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2018/1162#art_16/ust_1",
+      "cytat": "art. 16 ust. 1",
+      "przed": "Minister właściwy do spraw gospodarki przekazuje naczelnikowi urzędu skarbowego właściwemu dla siedziby lub miejsca zamieszkania przedsiębiorcy w sprawach podatku dochodowego kopię wydanej decyzji o wsparciu, kopię decyzji o zmianie decyzji o wsparciu, kopię decyzji o uchyleniu decyzji o wsparciu oraz kopię decyzji stwierdzającej wygaśnięcie decyzji o wsparciu, w terminie 14 dni, licząc od dnia, w którym decyzje te stały się prawomocne.",
+      "po": "Minister właściwy do spraw gospodarki przekazuje naczelnikowi urzędu skarbowego właściwemu dla siedziby lub miejsca zamieszkania przedsiębiorcy w sprawach podatku dochodowego <oraz Szefowi Krajowej Administracji Skarbowej> kopię wydanej decyzji o wsparciu, kopię decyzji o zmianie decyzji o wsparciu, kopię decyzji o uchyleniu decyzji o wsparciu oraz kopię decyzji stwierdzającej wygaśnięcie decyzji o wsparciu, w terminie 14 dni, licząc od dnia, w którym decyzje te stały się prawomocne.",
+      "slowa": [
+        [
+          "=",
+          "Minister właściwy do spraw gospodarki przekazuje naczelnikowi urzędu skarbowego właściwemu dla siedziby lub miejsca zamieszkania przedsiębiorcy w sprawach podatku dochodowego"
+        ],
+        [
+          "+",
+          " kopię wydanej decyzji o wsparciu,"
+        ],
+        [
+          "=",
+          " kopię wydanej decyzji o wsparciu, kopię decyzji o zmianie decyzji o wsparciu, kopię decyzji o uchyleniu decyzji o wsparciu oraz kopię decyzji stwierdzającej wygaśnięcie decyzji o wsparciu, w terminie 14 dni, licząc od dnia, w którym decyzje te stały się prawomocne."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2018/1162#art_16/ust_2",
+      "cytat": "art. 16 ust. 2",
+      "przed": "W przypadku gdy decyzje, o których mowa w ust. 1, dotyczą spółki cywilnej, jawnej, partnerskiej, komandytowej albo komandytowo-akcyjnej, kopię decyzji przekazuje się naczelnikowi urzędu skarbowego właściwemu w sprawach podatku dochodowego według siedziby i miejsca zamieszkania wspólników tych spółek.",
+      "po": "W przypadku gdy decyzje, o których mowa w ust. 1, dotyczą [spółki cywilnej, jawnej, partnerskiej, komandytowej albo komandytowo-akcyjnej] <spółki cywilnej, jawnej albo partnerskiej>, kopię decyzji przekazuje się naczelnikowi urzędu skarbowego właściwemu w sprawach podatku dochodowego według siedziby i miejsca zamieszkania wspólników tych spółek.",
+      "slowa": [
+        [
+          "=",
+          "W przypadku gdy decyzje, o których mowa w ust. 1, dotyczą "
+        ],
+        [
+          "-",
+          "spółki"
+        ],
+        [
+          "+",
+          "spółki"
+        ],
+        [
+          "=",
+          " cywilnej, jawnej, partnerskiej, komandytowej albo "
+        ],
+        [
+          "-",
+          "komandytowo-akcyjnej,"
+        ],
+        [
+          "+",
+          "komandytowo-akcyjnej, kopię decyzji przekazuje się naczelnikowi"
+        ],
+        [
+          "=",
+          " kopię decyzji przekazuje się naczelnikowi urzędu skarbowego właściwemu w sprawach podatku dochodowego według siedziby i miejsca zamieszkania wspólników tych spółek."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2018/1162#art_17/ust_1",
+      "cytat": "art. 17 ust. 1",
+      "przed": "Prawo do korzystania ze zwolnienia, od podatku dochodowego, na zasadach określonych odpowiednio w przepisach o podatku dochodowym od osób prawnych albo w przepisach o podatku dochodowym od osób fizycznych, wygasa z upływem okresu, na jaki została wydana decyzja o wsparciu, w przypadku uchylenia albo stwierdzenia nieważności decyzji o wsparciu.",
+      "po": "Prawo do korzystania ze zwolnienia, od podatku dochodowego, na zasadach określonych odpowiednio w przepisach o podatku dochodowym od osób prawnych albo w przepisach o podatku dochodowym od osób fizycznych, wygasa z upływem okresu, na jaki została wydana decyzja o wsparciu, w przypadku uchylenia <, stwierdzenia wygaśnięcia> albo stwierdzenia nieważności decyzji o wsparciu.",
+      "slowa": [
+        [
+          "=",
+          "Prawo do korzystania ze zwolnienia, od podatku dochodowego, na zasadach określonych odpowiednio w przepisach o podatku dochodowym od osób prawnych albo w przepisach o podatku dochodowym od osób fizycznych, wygasa z upływem okresu, na jaki została wydana decyzja o wsparciu, w przypadku uchylenia "
+        ],
+        [
+          "+",
+          "albo stwierdzenia nieważności "
+        ],
+        [
+          "=",
+          "albo stwierdzenia nieważności decyzji o wsparciu."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_17/ust_4/pkt_1@traci_moc",
+      "cytat": "art. 17 ust. 4 pkt 1",
+      "przed": null,
+      "po": "[dotyczyć obniżenia poziomu zatrudnienia, określonego w decyzji o wsparciu w dniu jej wydania, o więcej niż 20 %;]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_17/ust_4/pkt_1~nowe@wejdzie_w_zycie",
+      "cytat": "art. 17 ust. 4 pkt 1",
+      "przed": null,
+      "po": "<dotyczyć obniżenia poziomu zatrudnienia, rozumianego jako liczba nowych miejsc pracy tworzonych w zakładzie, w którym realizowana jest nowa inwestycja, w okresie wskazanym w decyzji o wsparciu w dniu jej wydania, o więcej niż 20 %;>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2018/1162#art_17/ust_4/pkt_2",
+      "cytat": "art. 17 ust. 4 pkt 2",
+      "przed": "skutkować zwiększeniem maksymalnej wysokości kosztów kwalifikowanych, określonych w zmienianej decyzji o wsparciu.",
+      "po": "skutkować zwiększeniem maksymalnej wysokości kosztów kwalifikowanych, określonych w zmienianej decyzji o wsparciu;",
+      "slowa": [
+        [
+          "=",
+          "skutkować zwiększeniem maksymalnej wysokości kosztów kwalifikowanych, określonych w zmienianej decyzji o "
+        ],
+        [
+          "-",
+          "wsparciu."
+        ],
+        [
+          "+",
+          "wsparciu."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_17/ust_4/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 17 ust. 4 pkt 3",
+      "przed": null,
+      "po": "<dotyczyć następujących elementów inwestycji określonych w decyzji o wsparciu:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_17/ust_4/pkt_3/lit_a@wejdzie_w_zycie",
+      "cytat": "art. 17 ust. 4 pkt 3 lit. a",
+      "przed": null,
+      "po": "średniorocznego poziomu zatrudnienia, jaki przedsiębiorca osiągnął w okresie dwunastu miesięcy poprzedzających złożenie wniosku, o którym mowa w art. 13 ust. 2, z wyjątkiem przypadku błędu w tym zakresie w postępowaniu o wydanie decyzji o wsparciu,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_17/ust_4/pkt_3/lit_b@wejdzie_w_zycie",
+      "cytat": "art. 17 ust. 4 pkt 3 lit. b",
+      "przed": null,
+      "po": "przedmiotu działalności gospodarczej prowadzonej w ramach nowej inwestycji z wyjątkiem przypadku, gdy przedsiębiorca wykaże bezpośredni związek planowanej działalności z nową inwestycją albo błąd w określeniu tego przedmiotu popełniony w postępowaniu o wydanie decyzji o wsparciu,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_17/ust_4/pkt_3/lit_c@wejdzie_w_zycie",
+      "cytat": "art. 17 ust. 4 pkt 3 lit. c",
+      "przed": null,
+      "po": "terenu realizacji nowej inwestycji z wyjątkiem przypadku, gdy przedsiębiorca wykaże przeszkodę uniemożliwiającą realizację nowej inwestycji na wskazanym w decyzji o wsparciu terenie albo błąd w oznaczeniu tego terenu popełniony w postępowaniu o wydanie decyzji o wsparciu.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_17/ust_4a@wejdzie_w_zycie",
+      "cytat": "art. 17 ust. 4a",
+      "przed": null,
+      "po": "<Wniosek o zmianę decyzji o wsparciu w zakresie poniesienia kosztów kwalifikowanych, zatrudnienia i utrzymania pracowników oraz zakończenia inwestycji składa się przed dniem określonym w decyzji o wsparciu jako termin realizacji warunku, którego dotyczy wniosek, pod rygorem pozostawienia wniosku bez rozpoznania.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_17/ust_5@traci_moc",
+      "cytat": "art. 17 ust. 5",
+      "przed": null,
+      "po": "[Minister właściwy do spraw gospodarki stwierdza wygaśnięcie decyzji o wsparciu na wniosek przedsiębiorcy, który nie skorzystał z pomocy publicznej w ramach tej decyzji, albo przedsiębiorcy, który skorzystał z pomocy publicznej i spełnił wszystkie warunki określone w tej decyzji o wsparciu oraz warunki udzielania pomocy publicznej, o których mowa w przepisach wydanych na podstawie art. 14 ust. 3.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_17/ust_5~nowe@wejdzie_w_zycie",
+      "cytat": "art. 17 ust. 5",
+      "przed": null,
+      "po": "<Minister właściwy do spraw gospodarki stwierdza wygaśnięcie decyzji o wsparciu na wniosek przedsiębiorcy, który nie uzyskał dochodów podlegających zwolnieniu, o którym mowa w art. 3, w ramach decyzji o wsparciu, której dotyczy ten wniosek, albo przedsiębiorcy, który skorzystał z pomocy publicznej i spełnił wszystkie warunki określone w tej decyzji o wsparciu oraz warunki udzielania pomocy publicznej, o których mowa w przepisach wydanych na podstawie art. 14 ust. 3.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_17/ust_6@traci_moc",
+      "cytat": "art. 17 ust. 6",
+      "przed": null,
+      "po": "[Do wniosku, o którym mowa w ust. 5, przedsiębiorca dołącza oświadczenie o niekorzystaniu z pomocy publicznej, na podstawie decyzji o wsparciu, której dotyczy wniosek, albo oświadczenie o zrealizowaniu warunków udzielania pomocy publicznej, o których mowa w ust. 5.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_17/ust_6~nowe@wejdzie_w_zycie",
+      "cytat": "art. 17 ust. 6",
+      "przed": null,
+      "po": "<Do wniosku, o którym mowa w ust. 5, przedsiębiorca dołącza oświadczenie o nieuzyskaniu dochodu podlegającego zwolnieniu, o którym mowa w art. 3, w ramach decyzji o wsparciu, której dotyczy wniosek, albo oświadczenie o zrealizowaniu warunków udzielania pomocy publicznej, o których mowa w ust. 5.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_18/ust_3@traci_moc",
+      "cytat": "art. 18 ust. 3",
+      "przed": null,
+      "po": "[W przypadku uchylenia decyzji o wsparciu naczelnik urzędu skarbowego określa, w drodze decyzji, kwotę pomocy publicznej podlegającą zwrotowi pomniejszoną odpowiednio o kwotę podatku należnego, o którym mowa w art. 21 ust. 5c ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz. 163 i 340) albo art. 17 ust. 6 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2025 r. poz. 278 i 340).]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_18/ust_3~nowe@wejdzie_w_zycie",
+      "cytat": "art. 18 ust. 3",
+      "przed": null,
+      "po": "<W przypadku uchylenia decyzji o wsparciu naczelnik urzędu skarbowego określa, w drodze decyzji, kwotę pomocy publicznej podlegającą zwrotowi pomniejszoną odpowiednio o kwotę podatku należnego, o którym mowa w art. 21 ust. 5c ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2026 r. poz. 592, z późn. zm.) albo art. 17 ust. 6 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych. Naczelnik urzędu skarbowego przesyła kopię tej decyzji do ministra właściwego do spraw gospodarki albo do zarządzającego obszarem – w przypadku powierzenia, o którym mowa w art. 23.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2018/1162#art_23/ust_2",
+      "cytat": "art. 23 ust. 2",
+      "przed": "W przypadku powierzenia zarządzającemu obszarem wydawania decyzji o wsparciu przepis art. 16 stosuje się odpowiednio.",
+      "po": "W przypadku powierzenia zarządzającemu obszarem wydawania decyzji o wsparciu [przepis] <przepisy art. 15a–15d i> art. 16 stosuje się odpowiednio.",
+      "slowa": [
+        [
+          "=",
+          "W przypadku powierzenia zarządzającemu obszarem wydawania decyzji o wsparciu "
+        ],
+        [
+          "-",
+          "przepis"
+        ],
+        [
+          "+",
+          "przepis art. 16 stosuje się"
+        ],
+        [
+          "=",
+          " art. 16 stosuje się odpowiednio."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2018/1162#art_33",
+      "cytat": "art. 33",
+      "przed": "Minister właściwy do spraw gospodarki, w pełnym zakresie danych objętych ewidencją, oraz zarządzający obszarem, w zakresie danych dotyczących terenu działania zarządzającego obszarem, pozyskują i przetwarzają dane dla potrzeb ewidencji bez zawiadamiania podmiotów, których te dane dotyczą, jeżeli dane te służą do realizacji zadań określonych ustawą.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2018/1162#art_28/ust_3",
+      "cytat": "art. 28 ust. 3",
+      "przed": "Sporządzenie protokołu oraz jego przekazanie zarządzającemu obszarem następuje w terminie 30 dni, licząc od dnia zakończenia kontroli.",
+      "po": "Sporządzenie protokołu oraz jego przekazanie zarządzającemu obszarem następuje w terminie [30 dni] <60 dni>, licząc od dnia zakończenia kontroli.",
+      "slowa": [
+        [
+          "=",
+          "Sporządzenie protokołu oraz jego przekazanie zarządzającemu obszarem następuje w terminie "
+        ],
+        [
+          "-",
+          "30"
+        ],
+        [
+          "+",
+          "30"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "dni,"
+        ],
+        [
+          "+",
+          "dni, licząc od"
+        ],
+        [
+          "=",
+          " licząc od dnia zakończenia kontroli."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2018/1162#art_29/ust_2",
+      "cytat": "art. 29 ust. 2",
+      "przed": "Ewidencja jest rejestrem centralnym prowadzonym w systemie teleinformatycznym służącym do pozyskiwania danych wykorzystywanych do: obsługi procesu inwestycyjnego, przeprowadzania analiz w zakresie efektów funkcjonowania wsparcia udzielanego na podstawie ustawy oraz w celu dostosowania założeń polityki inwestycyjnej i gospodarczej do aktualnych uwarunkowań, a także monitorowania pomocy publicznej.",
+      "po": "Ewidencja jest rejestrem centralnym prowadzonym w systemie teleinformatycznym służącym do pozyskiwania danych wykorzystywanych do: obsługi procesu inwestycyjnego, przeprowadzania analiz w zakresie efektów funkcjonowania wsparcia udzielanego na podstawie ustawy oraz w celu dostosowania założeń polityki inwestycyjnej i gospodarczej do aktualnych uwarunkowań, a także monitorowania pomocy publicznej <oraz prowadzenia postępowania w sprawie decyzji o wsparciu>.",
+      "slowa": [
+        [
+          "=",
+          "Ewidencja jest rejestrem centralnym prowadzonym w systemie teleinformatycznym służącym do pozyskiwania danych wykorzystywanych do: obsługi procesu inwestycyjnego, przeprowadzania analiz w zakresie efektów funkcjonowania wsparcia udzielanego na podstawie ustawy oraz w celu dostosowania założeń polityki inwestycyjnej i gospodarczej do aktualnych uwarunkowań, a także monitorowania pomocy "
+        ],
+        [
+          "-",
+          "publicznej."
+        ],
+        [
+          "+",
+          "publicznej."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_33@traci_moc",
+      "cytat": "art. 33",
+      "przed": null,
+      "po": "[Minister właściwy do spraw gospodarki, w pełnym zakresie danych objętych ewidencją, oraz zarządzający obszarem, w zakresie danych dotyczących terenu działania zarządzającego obszarem, pozyskują i przetwarzają dane dla potrzeb ewidencji bez zawiadamiania podmiotów, których te dane dotyczą, jeżeli dane te służą do realizacji zadań określonych ustawą.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2018/1162#art_33~nowe@wejdzie_w_zycie",
+      "cytat": "art. 33",
+      "przed": null,
+      "po": "<Minister właściwy do spraw gospodarki, w pełnym zakresie danych zgromadzonych na indywidualnym koncie, objętych ewidencją, oraz zarządzający obszarem, w zakresie danych dotyczących terenu działania zarządzającego obszarem, pozyskują i przetwarzają dane dla potrzeb ewidencji bez zawiadamiania podmiotów, których te dane dotyczą, jeżeli dane te służą do realizacji zadań określonych ustawą.>",
+      "slowa": null
+    }
+  ]
+}

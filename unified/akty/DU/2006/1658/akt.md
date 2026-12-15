@@ -3,7 +3,7 @@ id: "DU/2006/1658"
 adres: "Dz.U. 2006 nr 227 poz. 1658"
 tytul: "Ustawa z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1366."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1366, 1542."
 ---
 
 # Ustawa z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju
@@ -1216,27 +1216,29 @@ terytorialna” na lata 2021–2027, zwanych dalej „programami EWT”, ministe
 - 3. Właściwy minister albo minister właściwy do spraw rozwoju regionalnego – w zakresie programów operacyjnych, w ramach których zarząd województwa pełni funkcję instytucji zarządzającej lub instytucji pośredniczącej, określi, w drodze rozporządzenia, szczegółowe przeznaczenie, warunki i tryb udzielania pomocy, o której mowa w ust. 1, mając w szczególności na uwadze konieczność zapewnienia zgodności udzielanej pomocy z warunkami jej dopuszczalności, w przypadku gdy odrębne przepisy nie określają szczegółowych warunków i trybu udzielania tej pomocy.
 - 4. Pomoc, o której mowa w ust. 1, nieobjęta przepisami, o których mowa w ust. 3, lub innymi przepisami wydanymi na podstawie odrębnych ustaw, stanowi pomoc indywidualną, a jej przeznaczenie i szczegółowe warunki udzielania określa decyzja, umowa o dofinansowanie projektu, umowa o udzielenie dotacji celowej albo akt będący podstawą jej udzielenia.
 
+*Zmiana od 1.01.2027 r. (Dz. U. 2020 poz. 1378): przepis uchylający rozdział 3a*
+
 ## Rozdział 3a **[Polityka miejska**
 
-**Art. 21a.** Polityka miejska stanowi zespół działań prawnych, finansowych i planistycznych na rzecz zrównoważonego rozwoju miast i ich obszarów funkcjonalnych, mających na celu wykorzystanie potencjału miast i ich obszarów funkcjonalnych w procesach rozwoju kraju, wzmocnienie zdolności miast i ich obszarów funkcjonalnych do pobudzania wzrostu gospodarczego i tworzenia trwałych miejsc pracy oraz poprawy jakości życia mieszkańców.
+**Art. 21a.** ~~Polityka miejska stanowi zespół działań prawnych, finansowych i planistycznych na rzecz zrównoważonego rozwoju miast i ich obszarów funkcjonalnych, mających na celu wykorzystanie potencjału miast i ich obszarów funkcjonalnych w procesach rozwoju kraju, wzmocnienie zdolności miast i ich obszarów funkcjonalnych do pobudzania wzrostu gospodarczego i tworzenia trwałych miejsc pracy oraz poprawy jakości życia mieszkańców.~~
 
 **Art. 21b.**
 
-- 1. Minister właściwy do spraw rozwoju regionalnego prowadzi politykę miejską na podstawie krajowej polityki miejskiej.
-- 2. Krajowa polityka miejska jest dokumentem określającym planowane działania administracji rządowej, o których mowa w art. 21a, oraz uwzględniającym cele i kierunki określone w średniookresowej strategii rozwoju kraju oraz krajowej strategii rozwoju regionalnego.
-- 3. Krajowa polityka miejska zawiera w szczególności:
-  - 1) diagnozę najważniejszych wyzwań rozwojowych skierowanych do miast;
-  - 2) podstawowe cele i kierunki działań administracji rządowej, o których mowa w art. 21a;
-  - 3) warunki i procedury jej realizacji.
+- 1. ~~Minister właściwy do spraw rozwoju regionalnego prowadzi politykę miejską na podstawie krajowej polityki miejskiej.~~
+- 2. ~~Krajowa polityka miejska jest dokumentem określającym planowane działania administracji rządowej, o których mowa w art. 21a, oraz uwzględniającym cele i kierunki określone w średniookresowej strategii rozwoju kraju oraz krajowej strategii rozwoju regionalnego.~~
+- 3. ~~Krajowa polityka miejska zawiera w szczególności:~~
+  - 1) ~~diagnozę najważniejszych wyzwań rozwojowych skierowanych do miast;~~
+  - 2) ~~podstawowe cele i kierunki działań administracji rządowej, o których mowa w art. 21a;~~
+  - 3) ~~warunki i procedury jej realizacji.~~
 
 **Art. 21c.**
 
-- 1. Minister właściwy do spraw rozwoju regionalnego opracowuje, we współpracy z jednostkami samorządu terytorialnego, projekt krajowej polityki miejskiej.
-- 2. Projekt, o którym mowa w ust. 1, minister właściwy do spraw rozwoju regionalnego:
-  - 1) konsultuje z partnerami społecznymi i gospodarczymi;
-  - 2) uzgadnia z członkami Rady Ministrów.
-- 3. Krajowa polityka miejska jest przyjmowana przez Radę Ministrów w drodze uchwały.
-- 4. Krajowa polityka miejska podlega aktualizacji nierzadziej niż raz na 7 lat, z uwzględnieniem okresu programowania Unii Europejskiej oraz strategii rozwoju Unii Europejskiej, a także może podlegać aktualizacji w każdym czasie, jeżeli tego wymaga sytuacja społeczno-gospodarcza kraju.]
+- 1. ~~Minister właściwy do spraw rozwoju regionalnego opracowuje, we współpracy z jednostkami samorządu terytorialnego, projekt krajowej polityki miejskiej.~~
+- 2. ~~Projekt, o którym mowa w ust. 1, minister właściwy do spraw rozwoju regionalnego:~~
+  - 1) ~~konsultuje z partnerami społecznymi i gospodarczymi;~~
+  - 2) ~~uzgadnia z członkami Rady Ministrów.~~
+- 3. ~~Krajowa polityka miejska jest przyjmowana przez Radę Ministrów w drodze uchwały.~~
+- 4. ~~Krajowa polityka miejska podlega aktualizacji nierzadziej niż raz na 7 lat, z uwzględnieniem okresu programowania Unii Europejskiej oraz strategii rozwoju Unii Europejskiej, a także może podlegać aktualizacji w każdym czasie, jeżeli tego wymaga sytuacja społeczno-gospodarcza kraju.]~~
 
 ## Rozdział 3b **Polityka publiczna**
 
@@ -1268,7 +1270,12 @@ terytorialna” na lata 2021–2027, zwanych dalej „programami EWT”, ministe
 **Art. 24a.**
 
 - 1. Minister właściwy do spraw rozwoju regionalnego wykonuje zadania państwa członkowskiego określone w rozporządzeniu Parlamentu Europejskiego i Rady (UE) 2021/1755 z dnia 6 października 2021 r. ustanawiającym pobrexitową rezerwę dostosowawczą (Dz. Urz. UE L 357 z 08.10.2021, str. 1), zwanym dalej „rozporządzeniem BAR”.
-- 2. Minister właściwy do spraw rozwoju regionalnego może powierzyć, na podstawie umowy, zadania związane z zarządzaniem wkładem finansowym lub jego częścią z pobrexitowej rezerwy dostosowawczej podmiotowi zarządzającemu Łódzką Specjalną Strefą Ekonomiczną, utworzoną na podstawie przepisów wykonawczych wydanych na podstawie art. 4 ust. 1 ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604 oraz z 2025 r. poz. 1173), albo innemu podmiotowi, będącemu jednostką sektora finansów publicznych, zwanemu dalej „podmiotem zarządzającym”.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): nowe brzmienie ust. 2 w art. 24a*
+
+- 2. ~~[Minister właściwy do spraw rozwoju regionalnego może powierzyć, na podstawie umowy, zadania związane z zarządzaniem wkładem finansowym lub jego częścią z pobrexitowej rezerwy dostosowawczej podmiotowi zarządzającemu Łódzką Specjalną Strefą Ekonomiczną, utworzoną na podstawie przepisów wykonawczych wydanych na podstawie art. 4 ust. 1 ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604 oraz z 2025 r. poz. 1173), albo innemu podmiotowi, będącemu jednostką sektora finansów publicznych, zwanemu dalej „podmiotem zarządzającym”.]~~
+- 2. **<Minister właściwy do spraw rozwoju regionalnego może powierzyć, na podstawie umowy, zadania związane z zarządzaniem wkładem finansowym lub jego częścią z pobrexitowej rezerwy dostosowawczej Łódzkiej Specjalnej Strefie Ekonomicznej S.A. z siedzibą w Łodzi albo innemu podmiotowi, będącemu jednostką sektora finansów publicznych, zwanemu dalej „podmiotem
+zarządzającym”.>**
 - 3. Umowa, o której mowa w ust. 2, określa w szczególności:
   - 1) zakres zadań związanych z zarządzaniem wkładem finansowym z pobrexitowej rezerwy dostosowawczej powierzonych podmiotowi zarządzającemu oraz harmonogram ich realizacji;
   - 2) wysokość i przeznaczenie środków pochodzących z wkładu finansowego z pobrexitowej rezerwy dostosowawczej;

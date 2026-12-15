@@ -8,13 +8,13 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2021-05-20",
   "data_wejscia_w_zycie": "2022-07-01",
-  "data_ostatniej_zmiany": "2026-11-10T00:00:00",
+  "data_ostatniej_zmiany": "2026-12-15T14:35:25",
   "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 880, 1077.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20211177Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2021/1177/text/U/D20211177Lj.pdf",
-    "sha256": "f907c41b9a959a8262b1fc32327c0620d8938e0438e23c1b7bf27ac4a201b9fc",
+    "sha256": "300d3355aa0c6c35d0a4791d46949eb35f1b8bf7347f5521946744330bf5c795",
     "strony": 74,
     "jednostek": 693
   },
@@ -43,7 +43,6 @@
   ],
   "noty_na_marginesie": [
     "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 880, 1077.",
-    "Zmiana (dodanie wyrazów) w ust. 1 oraz dodane ust. 2a i 2b w art. 19b wejdą w życie z dn. 11.11.2026 r. (Dz. U. z 2026 r. poz. 1077).",
     "Nowe brzmienie art. 52 wejdzie w życie z dn. 2.04.2027 r. (Dz. U. z 2025 r. poz. 1669).",
     "Dodany rozdział 8a (art. 56a–56f) wejdzie w życie z dn. 2.04.2027 r. (Dz. U. z 2025 r. poz. 1669). (ust. 1 i ust. 2 pkt 1 wszedł w życie)",
     "Dodane art. 60a– 60c wejdą w życie z dn. 2.04.2027 r. (Dz. U. z 2025 r. poz. 1669).",

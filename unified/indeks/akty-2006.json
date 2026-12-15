@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-11T19:51:25+00:00",
+  "wygenerowano": "2026-12-15T23:48:17+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -300,14 +300,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2006,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1366.",
-      "jednostek": 1412,
-      "sha256": "e62c032b3d363a6ae9bb497aff44c099dbe9e925683872b05d943113cb86e558",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1366, 1542.",
+      "jednostek": 1413,
+      "sha256": "35a3b1f64384ad060a4f15091644a8cf6ad21de3cd1b11614a8ce0f04880d49e",
       "katalog": "akty/DU/2006/1658",
       "md": "akty/DU/2006/1658/akt.md",
       "json": "akty/DU/2006/1658/akt.json",
       "jednostki": "akty/DU/2006/1658/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2006/1700",

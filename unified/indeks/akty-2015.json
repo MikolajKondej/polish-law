@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-11T19:51:25+00:00",
+  "wygenerowano": "2026-12-15T23:48:17+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -147,14 +147,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2015,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 817.",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 817, z 2026 r. poz. 1542.",
       "jednostek": 801,
-      "sha256": "834d4594758d60f17161bade001ad418881522b5b3fe654a5070a95a3dc9f483",
+      "sha256": "d0faeb3f6c5e3ec51d5e5f9399674e12f28884447ecc631e37633aa7ea344ab9",
       "katalog": "akty/DU/2015/1322",
       "md": "akty/DU/2015/1322/akt.md",
       "json": "akty/DU/2015/1322/akt.json",
       "jednostki": "akty/DU/2015/1322/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2015/1348",

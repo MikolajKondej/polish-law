@@ -3,7 +3,7 @@ id: "DU/2018/646"
 adres: "Dz.U. 2018 poz. 646"
 tytul: "Ustawa z dnia 6 marca 2018 r. - Prawo przedsiębiorców"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1484."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1484, 1542."
 ---
 
 # Ustawa z dnia 6 marca 2018 r. - Prawo przedsiębiorców
@@ -363,6 +363,10 @@ postępowania administracyjnego”.
 - 1. Kontrole przeprowadza się zgodnie z okresowym planem kontroli po uprzednim dokonaniu okresowej analizy prawdopodobieństwa naruszenia prawa w ramach wykonywania działalności gospodarczej (kontrola planowa). Analiza obejmuje identyfikację obszarów podmiotowych i przedmiotowych, w których ryzyko naruszenia przepisów jest największe. W oparciu o wyniki analizy określa się zasady umożliwiające przypisanie przedsiębiorców do jednej z następujących kategorii ryzyka: niskie, średnie, wysokie. Sposób przeprowadzenia analizy określa organ kontroli lub organ nadrzędny.
 - 1a. Organ kontroli zamieszcza w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ten organ informację o zasadach umożliwiających przypisanie przedsiębiorców do właściwej dla nich kategorii ryzyka, na podstawie dotychczasowej okresowej analizy, o której mowa w ust. 1, w terminie 3 miesięcy od dnia przyjęcia kolejnej okresowej analizy, zastępującej dotychczasową okresową analizę, z wyjątkiem informacji niejawnych oraz innych informacji stanowiących tajemnicę prawnie chronioną. Zakres udostępnianych informacji podlega ograniczeniu również ze względu na prywatność osoby fizycznej oraz tajemnicę przedsiębiorcy.
 - 1b. Zakład Ubezpieczeń Społecznych realizuje obowiązek, o którym mowa w ust. 1a, w terminie 6 miesięcy od dnia przyjęcia kolejnej okresowej analizy, o której mowa w ust. 1, zastępującej dotychczasową okresową analizę.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodany ust. 1c w art. 47*
+
+- 1c. **<Okresowej analizy prawdopodobieństwa naruszenia prawa w ramach wykonywania działalności gospodarczej nie dokonuje się w stosunku do kontroli realizacji warunków zawartych w decyzji o wsparciu, o której mowa w art. 22 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469 oraz z 2026 r. poz. 1542).>**
 - 2. Przepisów ust. 1 i 1a nie stosuje się do kontroli:
   - 1) w przypadku gdy organ kontroli poweźmie uzasadnione podejrzenie:
     – w wyniku wykonywania działalności gospodarczej objętej kontrolą;

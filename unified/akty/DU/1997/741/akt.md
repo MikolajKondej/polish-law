@@ -3,7 +3,7 @@ id: "DU/1997/741"
 adres: "Dz.U. 1997 nr 115 poz. 741"
 tytul: "Ustawa z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami."
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 399, 875, 912."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 399, 875, 912, 1542."
 ---
 
 # Ustawa z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami.
@@ -430,7 +430,11 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 399, 875, 912."
   - 5) sprzedaż nieruchomości następuje na rzecz jej użytkownika wieczystego;
   - 6) przedmiotem zbycia jest nieruchomość lub jej części, jeśli mogą poprawić warunki zagospodarowania nieruchomości przyległej, stanowiącej własność lub oddanej w użytkowanie wieczyste osobie, która zamierza tę nieruchomość lub jej części nabyć, jeżeli nie mogą być zagospodarowane jako odrębne nieruchomości;
   - 7) ma stanowić wkład niepieniężny (aport) do spółki albo wyposażenie nowo tworzonej państwowej lub samorządowej osoby prawnej, lub majątek tworzonej fundacji;
-  - 8) jest zbywana na rzecz zarządzającego specjalną strefą ekonomiczną, na której terenie jest położona;
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): nowe brzmienie pkt 8 w ust. 2 w art. 37*
+
+  - 8) ~~[jest zbywana na rzecz zarządzającego specjalną strefą ekonomiczną, na której terenie jest położona;]~~
+  - 8) **<jest zbywana na rzecz zarządzającego obszarem w rozumieniu art. 2 pkt 4 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469 oraz z 2026 r. poz. 1542) oraz jest położona na obszarze zarządzanym przez tego zarządzającego, a także jest przeznaczona na cele produkcyjne, usługowe lub produkcyjno-usługowe, zgodnie z obowiązującym miejscowym planem zagospodarowania przestrzennego;>**
   - 9) przedmiotem zbycia jest udział w nieruchomości, a zbycie następuje na rzecz innych współwłaścicieli nieruchomości;
   - 10) jest zbywana na rzecz kościołów i związków wyznaniowych, mających uregulowane stosunki z państwem, na cele działalności sakralnej;
   - 11) jest sprzedawana partnerowi prywatnemu lub spółce, o której mowa w art. 14 ust. 1 albo 1a ustawy z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym, jeżeli sprzedaż stanowi wniesienie wkładu własnego podmiotu publicznego, a wybór partnera prywatnego nastąpił w trybie przewidzianym w art. 4 ust. 1 lub 2 powołanej ustawy;
@@ -854,7 +858,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 399, 875, 912."
   - 2) z decyzją o pozwoleniu na użytkowanie obiektu budowlanego, lub
   - 3) ze zgłoszeniem budowy lub przebudowy, wobec którego organ administracji architektoniczno-budowlanej nie wniósł sprzeciwu, lub
 
-*Przepis uchylający pkt 4 w ust. 2b w art. 73 wejdzie w życie 1.09.2026 r. (Dz. U. z 2023 r. poz. 1688, z 2024 r. poz. 1824 oraz z 2025 r. poz. 527, z 2026 r. poz. 781).*
+*Przepis uchylający pkt 4 w ust. 2b w art. 73 wejdzie w życie 1.09.2026 r. (Dz. U. z 2023 r. poz. 1688, z 2024 r. poz. 1824 oraz*
 
   - 4) ~~[z uchwałą o ustaleniu lokalizacji inwestycji mieszkaniowej lub inwestycji towarzyszącej podjętą na podstawie ustawy z dnia 5 lipca 2018 r. o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących (Dz. U. z 2025 r. poz. 1754), lub]~~
   - 5) z decyzją o warunkach zabudowy i zagospodarowania terenu.
@@ -2112,7 +2116,7 @@ majątkowy” podlega ochronie prawnej.
 
 **Art. 198e.** Kto prowadzi działalność gospodarczą z zakresu zarządzania nieruchomościami bez spełnienia obowiązku zawarcia umowy ubezpieczenia, o którym mowa w art. 186 ust. 3, podlega karze pieniężnej w wysokości od czterokrotnego do dziesięciokrotnego przeciętnego miesięcznego wynagrodzenia w gospodarce narodowej w roku poprzedzającym rok, w którym stwierdzono naruszenie, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 20 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych. Przepisy art. 198c ust. 2–8 stosuje się odpowiednio.
 
-**Art. 198f.** Kto prowadzi działalność gospodarczą z zakresu pośrednictwa w obrocie nieruchomościami z naruszeniem warunku, o którym mowa w art. 180a, podlega karze pieniężnej w wysokości od dwukrotnego do pięciokrotnego przeciętnego miesięcznego wynagrodzenia w gospodarce narodowej w roku poprzedzającym rok, w którym stwierdzono naruszenie, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 20 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych. Przepisy art. 198c ust. 2–8 stosuje się odpowiednio. Dział VIa Przepisy epizodyczne dotyczące roszczenia o sprzedaż nieruchomości gruntowej na rzecz jej użytkownika wieczystego
+**Art. 198f.** Kto prowadzi działalność gospodarczą z zakresu pośrednictwa w obrocie nieruchomościami z naruszeniem warunku, o którym mowa w art. 180a, podlega karze pieniężnej w wysokości od dwukrotnego do pięciokrotnego przeciętnego miesięcznego wynagrodzenia w gospodarce narodowej w roku poprzedzającym rok, w którym stwierdzono naruszenie, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 20 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych. Przepisy art. 198c ust. 2–8 stosuje się odpowiednio. Przepisy epizodyczne dotyczące roszczenia o sprzedaż nieruchomości gruntowej na rzecz jej użytkownika wieczystego
 
 **Art. 198g.**
 

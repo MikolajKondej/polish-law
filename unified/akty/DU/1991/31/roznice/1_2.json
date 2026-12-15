@@ -1,0 +1,74 @@
+{
+  "schemat": 1,
+  "id": "DU/1991/31",
+  "tytul": "Ustawa z dnia 12 stycznia 1991 r. o podatkach i opłatach lokalnych.",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T20:07:15+00:00",
+    "do": "2026-12-09T11:13:10+00:00",
+    "sha256": "def94b29c8a9dbf2b05e095c81c1a6f5633c796857e904695f7f61cb3135056e"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-15T23:27:33+00:00",
+    "do": "2026-12-15T23:27:37+00:00",
+    "sha256": "5457c671ba7b58ec4d0f93ca195db863eda0f6e9965c0bec383f78e2a52a47c5"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 1,
+    "usunieto": 1,
+    "zmieniono": 1
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/31#art_1b/ust_2@traci_moc",
+      "cytat": "art. 1b ust. 2",
+      "przed": null,
+      "po": "[Zwolnienia z podatku od nieruchomości przyznane z tytułu prowadzenia działalności gospodarczej na terenie specjalnych stref ekonomicznych regulują przepisy ustawy z dnia 2 października 2003 r. o zmianie ustawy o specjalnych strefach ekonomicznych i niektórych ustaw (Dz. U. poz. 1840, z późn. zm.).]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/31#art_1b/ust_2",
+      "cytat": "art. 1b ust. 2",
+      "przed": "Zwolnienia z podatku od nieruchomości przyznane z tytułu prowadzenia działalności gospodarczej na terenie specjalnych stref ekonomicznych regulują przepisy ustawy z dnia 2 października 2003 r. o zmianie ustawy o specjalnych strefach ekonomicznych i niektórych ustaw (Dz. U. poz. 1840, z późn. zm.).",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1991/31#art_7/ust_3",
+      "cytat": "art. 7 ust. 3",
+      "przed": "Rada gminy, w drodze uchwały, może wprowadzić inne zwolnienia przedmiotowe niż określone w ust. 1 oraz w art. 10 ust. 1 ustawy z dnia 2 października 2003 r. o zmianie ustawy o specjalnych strefach ekonomicznych i niektórych ustaw.",
+      "po": "Rada gminy, w drodze uchwały, może wprowadzić inne zwolnienia przedmiotowe niż określone w ust. 1 [oraz w art. 10 ust. 1 ustawy z dnia 2 października 2003 r. o zmianie ustawy o specjalnych strefach ekonomicznych i niektórych ustaw].",
+      "slowa": [
+        [
+          "=",
+          "Rada gminy, w drodze uchwały, może wprowadzić inne zwolnienia przedmiotowe niż określone w ust. 1 "
+        ],
+        [
+          "-",
+          "oraz"
+        ],
+        [
+          "+",
+          "oraz"
+        ],
+        [
+          "=",
+          " w art. 10 ust. 1 ustawy z dnia 2 października 2003 r. o zmianie ustawy o specjalnych strefach ekonomicznych i niektórych "
+        ],
+        [
+          "-",
+          "ustaw."
+        ],
+        [
+          "+",
+          "ustaw."
+        ]
+      ]
+    }
+  ]
+}

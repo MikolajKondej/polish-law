@@ -3,7 +3,7 @@ id: "DU/2016/585"
 adres: "Dz.U. 2016 poz. 585"
 tytul: "Ustawa z dnia 14 kwietnia 2016 r. o wstrzymaniu sprzedaży nieruchomości Zasobu Własności Rolnej Skarbu Państwa oraz o zmianie niektórych ustaw"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 559, z 2026 r. poz. 317."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 559, z 2026 r. poz. 317, 1542."
 ---
 
 # Ustawa z dnia 14 kwietnia 2016 r. o wstrzymaniu sprzedaży nieruchomości Zasobu Własności Rolnej Skarbu Państwa oraz o zmianie niektórych ustaw
@@ -21,7 +21,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 559, z 2026 r. poz
     - b) (uchylona)
     - c) ostatecznej decyzji o warunkach zabudowy i zagospodarowania terenu, lub
     - d) planie ogólnym gminy
-  - 2) nieruchomości położonych w granicach specjalnych stref ekonomicznych, lub
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): przepis uchylający pkt 2 w ust. 1 w art. 2*
+
+  - 2) ~~[nieruchomości położonych w granicach specjalnych stref ekonomicznych, lub]~~
   - 3) domów, lokali mieszkalnych, budynków gospodarczych i garaży wraz z niezbędnymi gruntami oraz ogródków przydomowych, lub
   - 4) nieruchomości rolnych o powierzchni do 5 ha, lub
   - 5) udziałów we współwłasności nieruchomości, o których mowa w pkt 1–4.

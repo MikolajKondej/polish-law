@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2018-03-06",
   "data_wejscia_w_zycie": "2018-04-30",
-  "data_ostatniej_zmiany": "2026-11-24T09:42:15",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1484.",
+  "data_ostatniej_zmiany": "2026-12-15T09:47:53",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1484, 1542.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20180646Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/646/text/U/D20180646Lj.pdf",
-    "sha256": "3e2d460e7ac501f450fa55e6fd91f1541d59c86fd072a9aa6199a0ba29fe48d7",
+    "sha256": "dc1a9bdcbe3b06a9033fcad0370e521d09488ff6c05ec6fbe550ecf1155a4bd1",
     "strony": 50,
-    "jednostek": 576
+    "jednostek": 577
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -70,6 +70,7 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1484."
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1484, 1542.",
+    "Dodany ust. 1c w art. 47 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1542)."
   ]
 }

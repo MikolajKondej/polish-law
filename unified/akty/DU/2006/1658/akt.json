@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2006-12-06",
   "data_wejscia_w_zycie": "2006-12-26",
-  "data_ostatniej_zmiany": "2026-11-27T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1366.",
+  "data_ostatniej_zmiany": "2026-12-15T11:47:16",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1366, 1542.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20061658Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2006/1658/text/U/D20061658Lj.pdf",
-    "sha256": "e62c032b3d363a6ae9bb497aff44c099dbe9e925683872b05d943113cb86e558",
+    "sha256": "35a3b1f64384ad060a4f15091644a8cf6ad21de3cd1b11614a8ce0f04880d49e",
     "strony": 105,
-    "jednostek": 1412
+    "jednostek": 1413
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -78,7 +78,8 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1366.",
-    "Przepis uchylający rozdział 3a wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2020 r. poz. 1378 oraz z 2024 r. poz. 862)."
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1366, 1542.",
+    "Przepis uchylający rozdział 3a wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2020 r. poz. 1378 oraz z 2024 r. poz. 862).",
+    "Nowe brzmienie ust. 2 w art. 24a wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1542)."
   ]
 }

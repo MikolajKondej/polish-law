@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2025-03-20",
   "data_wejscia_w_zycie": "2025-06-01",
-  "data_ostatniej_zmiany": "2026-12-04T11:31:36",
-  "stan_na": "Opracowano na podstawie: Dz. U. z 2025 r. poz. 621, 1794, z 2026 r. poz. 203, 473, 734.",
+  "data_ostatniej_zmiany": "2026-12-15T14:22:08",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1603.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20250621Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2025/621/text/U/D20250621Lj.pdf",
-    "sha256": "62cb831058c5d3e3efe99669b1115b53007b34af8ad6f79fbaad5b7410d12002",
-    "strony": 100,
-    "jednostek": 1083
+    "sha256": "16656c0e1b93b442d4c010d3b808cd0cb4db726f1a63609356658dd08e000407",
+    "strony": 83,
+    "jednostek": 965
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -26,7 +26,7 @@
     },
     {
       "numer": 2,
-      "tekst": "Niniejszą ustawą zmienia się ustawy: ustawę z dnia 12 października 1990 r. o Straży Granicznej, ustawę z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników, ustawę z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy, ustawę z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, ustawę z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia, ustawę z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej, ustawę z dnia 7 września 2007 r. o Karcie Polaka, ustawę z dnia 30 kwietnia 2010 r. o Polskiej Akademii Nauk, ustawę z dnia 15 czerwca 2012 r. o skutkach powierzania wykonywania pracy cudzoziemcom przebywającym wbrew przepisom na terytorium Rzeczypospolitej Polskiej, ustawę z dnia 12 grudnia 2013 r. o cudzoziemcach, ustawę z dnia 10 czerwca 2016 r. o delegowaniu pracowników w ramach świadczenia usług, ustawę z dnia 6 marca 2018 r. – Prawo przedsiębiorców, ustawę z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej, ustawę z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce oraz ustawę z dnia 12 marca 2022 r. o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa."
+      "tekst": "Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1746 i 1794 oraz z 2026 r. poz. 451, 507, 734 i 1123."
     },
     {
       "numer": 3,
@@ -34,30 +34,22 @@
     },
     {
       "numer": 4,
-      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 854, 1562, 1635 i 1933 oraz z 2025 r. poz. 619 i 620."
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 321, 368, 620 i 769 oraz z 2026 r. poz. 160 i 473."
     },
     {
       "numer": 5,
-      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 321, 368, 620 i 769 oraz z 2026 r. poz. 160 i 621."
+      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2026 r. poz. 779, 846, 1079, 1098, 1123, 1287, 1347, 1354 i 1371."
     },
     {
       "numer": 6,
-      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1089, 1222, 1248, 1473, 1562, 1688, 1717 i 1871 oraz z 2025 r. poz. 179."
+      "tekst": "Zamieszczone w obwieszczeniu Marszałka Sejmu Rzeczypospolitej z dnia 19 listopada 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej (Dz. U. poz. 1603)."
     },
     {
       "numer": 7,
-      "tekst": "Zmiany wymienionej umowy zostały ogłoszone w Dz. Urz. UE L 187 z 12.06.2020, str. 12, Dz. Urz. UE L 225 z 14.07.2020, str. 53, Dz. Urz. UE L 443 z 30.12.2020, str. 3, Dz. Urz. UE L 43 z 24.02.2022, str. 84, Dz. Urz. UE L 131 z 05.05.2022, str. 9, Dz. Urz. UE L 102 z 17.04.2023, str. 61, Dz. Urz. UE L 184 z 21.07.2023, str. 109, Dz. Urz. UE L 2023/2471 z 07.11.2023, str. 1 oraz Dz. Urz. UE L 2024/2134 z 07.08.2024."
-    },
-    {
-      "numer": 8,
-      "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2024 r. poz. 1089, 1222, 1248, 1473, 1562, 1688, 1717 i 1871 oraz z 2025 r. poz. 179 i 621."
+      "tekst": "Ustawa została ogłoszona w dniu 12 maja 2025 r."
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: Dz. U. z 2025 r. poz. 621, 1794, z 2026 r. poz. 203, 473, 734.",
-    "Nowe brzmienie pkt 18 w ust. 1 w art. 3 wejdzie w życie z dniem określonym w komunikacie, o którym mowa w art. 17 ustawy z dn. 21.11.2025 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw (Dz. U. poz. 1794).",
-    "Nowe brzmienie pkt 2 w ust. 3 w art. 3 wejdzie w życie z dniem określonym w komunikacie, o którym mowa w art. 17 ustawy z dn. 21.11.2025 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw (Dz. U. poz. 1794).",
-    "Dodany pkt 3 w ust. 2 w art. 33 wejdzie w życie z dn. 8.07.2026 r. (Dz. U. z 2026 r. poz. 473).",
-    "Dodany pkt 5 w art. 69 wejdzie w życie z dn. 8.07.2026 r. (Dz. U. z 2026 r. poz. 473)."
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1603."
   ]
 }

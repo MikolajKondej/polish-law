@@ -1,0 +1,398 @@
+{
+  "schemat": 1,
+  "id": "DU/1991/91",
+  "tytul": "Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T20:08:03+00:00",
+    "do": "2026-12-09T11:14:00+00:00",
+    "sha256": "b896a710756b28bd1a8d006d91d96de95622cc095b352f2e6bb1b3bb39f202e2"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-15T23:28:02+00:00",
+    "do": "2026-12-15T23:28:06+00:00",
+    "sha256": "78d2dd903a1baf0126decc433d1cb64fdd8e8312f4d50099e5690e328e11dec7"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 19,
+    "usunieto": 26,
+    "zmieniono": 1
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/91#art_37a",
+      "cytat": "art. 37a",
+      "przed": null,
+      "po": "Rada izby notarialnej przekazuje niezwłocznie Krajowej Radzie Notarialnej aktualne informacje o notariuszach, zastępcach notarialnych oraz notariuszach emerytowanych, o ile zostali wyznaczeni do zastępstwa notariusza. Informacja obejmuje imię i nazwisko notariusza, zastępcy notarialnego lub notariusza emerytowanego, numer PESEL, numer identyfikacji podatkowej (NIP), o ile posiada, właściwą izbę notarialną, datę i numer decyzji o powołaniu notariusza lub o jego odwołaniu, datę umieszczenia w wykazie zastępców notarialnych lub skreślenia z tego wykazu, datę wyznaczenia notariusza emerytowanego do zastępstwa notariusza lub datę zakończenia zastępstwa, a także informacje o zawieszeniu w czynnościach zawodowych.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_37a@traci_moc",
+      "cytat": "art. 37a",
+      "przed": "[Rada izby notarialnej przekazuje niezwłocznie Krajowej Radzie Notarialnej aktualne informacje o notariuszach oraz zastępcach notarialnych. Informacja obejmuje imię i nazwisko notariusza lub zastępcy notarialnego, właściwą izbę notarialną, datę i numer decyzji o powołaniu notariusza lub o jego odwołaniu, datę umieszczenia w wykazie zastępców notarialnych lub skreślenia z tego wykazu, a także informacje o zawieszeniu w czynnościach zawodowych.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_37a~nowe@wejdzie_w_zycie",
+      "cytat": "art. 37a",
+      "przed": "<Rada izby notarialnej przekazuje niezwłocznie Krajowej Radzie Notarialnej aktualne informacje o notariuszach, zastępcach notarialnych oraz notariuszach emerytowanych, o ile zostali wyznaczeni do zastępstwa notariusza. Informacja obejmuje imię i nazwisko notariusza, zastępcy notarialnego lub notariusza emerytowanego, numer PESEL, numer identyfikacji podatkowej (NIP), o ile posiada, właściwą izbę notarialną, datę i numer decyzji o powołaniu notariusza lub o jego odwołaniu, datę umieszczenia w wykazie zastępców notarialnych lub skreślenia z tego wykazu, datę wyznaczenia notariusza emerytowanego do zastępstwa notariusza lub datę zakończenia zastępstwa, a także informacje o zawieszeniu w czynnościach zawodowych.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1991/91#art_41a",
+      "cytat": "art. 41a",
+      "przed": "§ [1. Krajowa Rada Notarialna na podstawie informacji przekazywanych przez rady izb notarialnych, prowadzi w systemie teleinformatycznym listę notariuszy oraz zastępców notarialnych, która zawiera imię i nazwisko, właściwą izbę notarialną, datę i numer decyzji o powołaniu notariusza lub o jego odwołaniu, datę umieszczenia w wykazie zastępców notarialnych lub skreślenia z tego wykazu, a także informacje o zawieszeniu w czynnościach zawodowych.]",
+      "po": "",
+      "slowa": [
+        [
+          "-",
+          "§ [1. Krajowa Rada Notarialna na podstawie informacji przekazywanych przez rady izb notarialnych, prowadzi w systemie teleinformatycznym listę notariuszy oraz zastępców notarialnych, która zawiera imię i nazwisko, właściwą izbę notarialną, datę i numer decyzji o powołaniu notariusza lub o jego odwołaniu, datę umieszczenia w wykazie zastępców notarialnych lub skreślenia z tego wykazu, a także informacje o zawieszeniu w czynnościach zawodowych.]"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/91#art_41a/par_1",
+      "cytat": "art. 41a § 1",
+      "przed": null,
+      "po": "Krajowa Rada Notarialna na podstawie informacji przekazywanych przez rady izb notarialnych prowadzi w systemie teleinformatycznym listę notariuszy, zastępców notarialnych oraz notariuszy emerytowanych, jeżeli zostali wyznaczeni do zastępstwa notariusza, która zawiera:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/91#art_41a/par_1/pkt_1",
+      "cytat": "art. 41a § 1 pkt 1",
+      "przed": null,
+      "po": "imię i nazwisko;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_41a/par_1@wejdzie_w_zycie",
+      "cytat": "art. 41a § 1",
+      "przed": "<Krajowa Rada Notarialna na podstawie informacji przekazywanych przez rady izb notarialnych prowadzi w systemie teleinformatycznym listę notariuszy, zastępców notarialnych oraz notariuszy emerytowanych, jeżeli zostali wyznaczeni do zastępstwa notariusza, która zawiera:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/91#art_41a/par_1/pkt_2",
+      "cytat": "art. 41a § 1 pkt 2",
+      "przed": null,
+      "po": "numer PESEL;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_41a/par_1/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 41a § 1 pkt 1",
+      "przed": "imię i nazwisko;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/91#art_41a/par_1/pkt_3",
+      "cytat": "art. 41a § 1 pkt 3",
+      "przed": null,
+      "po": "numer identyfikacji podatkowej (NIP), o ile posiada;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_41a/par_1/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 41a § 1 pkt 2",
+      "przed": "numer PESEL;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/91#art_41a/par_1/pkt_4",
+      "cytat": "art. 41a § 1 pkt 4",
+      "przed": null,
+      "po": "właściwą izbę notarialną;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_41a/par_1/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 41a § 1 pkt 3",
+      "przed": "numer identyfikacji podatkowej (NIP), o ile posiada;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/91#art_41a/par_1/pkt_5",
+      "cytat": "art. 41a § 1 pkt 5",
+      "przed": null,
+      "po": "datę i numer decyzji o powołaniu notariusza lub o jego odwołaniu;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_41a/par_1/pkt_4@wejdzie_w_zycie",
+      "cytat": "art. 41a § 1 pkt 4",
+      "przed": "właściwą izbę notarialną;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/91#art_41a/par_1/pkt_6",
+      "cytat": "art. 41a § 1 pkt 6",
+      "przed": null,
+      "po": "datę umieszczenia w wykazie zastępców notarialnych lub skreślenia z tego wykazu;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_41a/par_1/pkt_5@wejdzie_w_zycie",
+      "cytat": "art. 41a § 1 pkt 5",
+      "przed": "datę i numer decyzji o powołaniu notariusza lub o jego odwołaniu;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/91#art_41a/par_1/pkt_7",
+      "cytat": "art. 41a § 1 pkt 7",
+      "przed": null,
+      "po": "datę wyznaczenia notariusza emerytowanego do zastępstwa notariusza lub datę zakończenia zastępstwa;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_41a/par_1/pkt_6@wejdzie_w_zycie",
+      "cytat": "art. 41a § 1 pkt 6",
+      "przed": "datę umieszczenia w wykazie zastępców notarialnych lub skreślenia z tego wykazu;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/91#art_41a/par_1/pkt_8",
+      "cytat": "art. 41a § 1 pkt 8",
+      "przed": null,
+      "po": "informacje o zawieszeniu w czynnościach zawodowych",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_41a/par_1/pkt_7@wejdzie_w_zycie",
+      "cytat": "art. 41a § 1 pkt 7",
+      "przed": "datę wyznaczenia notariusza emerytowanego do zastępstwa notariusza lub datę zakończenia zastępstwa;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/91#art_41a/par_2",
+      "cytat": "art. 41a § 2",
+      "przed": null,
+      "po": "Krajowa Rada Notarialna zapewnia sądom prowadzącym księgi wieczyste dostęp do listy, o której mowa w § 1, za pośrednictwem systemu teleinformatycznego w celu automatycznej weryfikacji notariuszy, zastępców notarialnych oraz notariuszy emerytowanych, jeżeli zostali wyznaczeni do zastępstwa notariusza.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_41a/par_1/pkt_8@wejdzie_w_zycie",
+      "cytat": "art. 41a § 1 pkt 8",
+      "przed": "informacje o zawieszeniu w czynnościach zawodowych>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_41a/par_2@traci_moc",
+      "cytat": "art. 41a § 2",
+      "przed": "[Krajowa Rada Notarialna zapewnia sądom prowadzącym księgi wieczyste dostęp do listy, o której mowa w § 1, za pośrednictwem systemu teleinformatycznego w celu automatycznej weryfikacji notariuszy i zastępców notarialnych.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/91#art_41a/par_3a",
+      "cytat": "art. 41a § 3a",
+      "przed": null,
+      "po": "Krajowa Rada Notarialna zapewnia Szefowi Krajowej Administracji Skarbowej dostęp do listy, o której mowa w § 1, za pośrednictwem systemu teleinformatycznego w celu automatycznej weryfikacji notariuszy, zastępców notarialnych oraz notariuszy emerytowanych, jeżeli zostali wyznaczeni do zastępstwa notariusza.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_41a/par_2~nowe@wejdzie_w_zycie",
+      "cytat": "art. 41a § 2",
+      "przed": "<Krajowa Rada Notarialna zapewnia sądom prowadzącym księgi wieczyste dostęp do listy, o której mowa w § 1, za pośrednictwem systemu teleinformatycznego w celu automatycznej weryfikacji notariuszy, zastępców notarialnych oraz notariuszy emerytowanych, jeżeli zostali wyznaczeni do zastępstwa notariusza.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_41a/par_3a@traci_moc",
+      "cytat": "art. 41a § 3a",
+      "przed": "[Krajowa Rada Notarialna zapewnia Szefowi Krajowej Administracji Skarbowej dostęp do listy, o której mowa w § 1, za pośrednictwem systemu teleinformatycznego w celu automatycznej weryfikacji notariuszy i zastępców notarialnych.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_41a/par_3a~nowe@wejdzie_w_zycie",
+      "cytat": "art. 41a § 3a",
+      "przed": "<Krajowa Rada Notarialna zapewnia Szefowi Krajowej Administracji Skarbowej dostęp do listy, o której mowa w § 1, za pośrednictwem systemu teleinformatycznego w celu automatycznej weryfikacji notariuszy, zastępców notarialnych oraz notariuszy emerytowanych, jeżeli zostali wyznaczeni do zastępstwa notariusza.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/91#art_92a/par_1",
+      "cytat": "art. 92a § 1",
+      "przed": null,
+      "po": "Krajowa Rada Notarialna prowadzi Centralne Repozytorium Elektronicznych Wypisów Aktów Notarialnych, zwane dalej „Repozytorium”, w systemie teleinformatycznym, w którym przechowuje się elektroniczne wypisy i wyciągi z aktów notarialnych sporządzonych na terytorium Rzeczypospolitej Polskiej oraz inne elektroniczne dokumenty. Krajowa Rada Notarialna w zakresie i na zasadach określonych w przepisach szczególnych zapewni notariuszom, sądom oraz innym organom państwowym uprawnionym na podstawie tych przepisów dostęp do Repozytorium, oraz bezpieczeństwo Repozytorium, w szczególności ochronę danych zgromadzonych w Repozytorium przed nieuprawnionym dostępem, przetwarzaniem, zmianą lub utratą.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/91#art_92a/par_3",
+      "cytat": "art. 92a § 3",
+      "przed": null,
+      "po": "Elektroniczne wypisy z aktów notarialnych innych niż określone w § 2 oraz inne elektroniczne dokumenty umieszcza się w Repozytorium, jeżeli wynika to wprost z odrębnych przepisów oraz jeżeli pozwalają na to warunki organizacyjno-techniczne systemu teleinformatycznego. Notariusz opatruje wypis lub inny dokument kwalifikowanym podpisem elektronicznym.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_92a/par_1@traci_moc",
+      "cytat": "art. 92a § 1",
+      "przed": "[Krajowa Rada Notarialna prowadzi Centralne Repozytorium Elektronicznych Wypisów Aktów Notarialnych, zwane dalej „Repozytorium”, w systemie teleinformatycznym, w którym przechowuje się elektroniczne wypisy i wyciągi z aktów notarialnych sporządzonych na terytorium Rzeczypospolitej Polskiej. Krajowa Rada Notarialna w zakresie i na zasadach określonych w przepisach szczególnych zapewni notariuszom, sądom oraz innym organom państwowym uprawnionym na podstawie tych przepisów dostęp do Repozytorium oraz bezpieczeństwo Repozytorium, w szczególności ochronę danych zgromadzonych w Repozytorium przed nieuprawnionym dostępem, przetwarzaniem, zmianą lub utratą.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_92a/par_1~nowe@wejdzie_w_zycie",
+      "cytat": "art. 92a § 1",
+      "przed": "<Krajowa Rada Notarialna prowadzi Centralne Repozytorium Elektronicznych Wypisów Aktów Notarialnych, zwane dalej „Repozytorium”, w systemie teleinformatycznym, w którym przechowuje się elektroniczne wypisy i wyciągi z aktów notarialnych sporządzonych na terytorium Rzeczypospolitej Polskiej oraz inne elektroniczne dokumenty. Krajowa Rada Notarialna w zakresie i na zasadach określonych w przepisach szczególnych zapewni notariuszom, sądom oraz innym organom państwowym uprawnionym na podstawie tych przepisów dostęp do Repozytorium, oraz bezpieczeństwo Repozytorium, w szczególności ochronę danych zgromadzonych w Repozytorium przed nieuprawnionym dostępem, przetwarzaniem, zmianą lub utratą.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/91#art_92a/par_6",
+      "cytat": "art. 92a § 6",
+      "przed": null,
+      "po": "Z chwilą umieszczenia elektronicznego wypisu lub wyciągu z aktu notarialnego lub innego elektronicznego dokumentu w Repozytorium notariusz otrzymuje za pośrednictwem systemu teleinformatycznego zawiadomienie, które zawiera numer dokumentu w Repozytorium, a także dzień, miesiąc i rok oraz godzinę i minutę jego umieszczenia w Repozytorium. Notariusz dołącza zawiadomienie do oryginału aktu notarialnego lub innego dokumentu oraz wydaje stronie aktu, o której mowa w § 2, drugi egzemplarz zawiadomienia.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/91#art_92a/par_7",
+      "cytat": "art. 92a § 7",
+      "przed": null,
+      "po": "Minister Sprawiedliwości, w porozumieniu z ministrem właściwym do spraw informatyzacji, po zasięgnięciu opinii Krajowej Rady Notarialnej, określi, w drodze rozporządzenia: – uwzględniając minimalne wymagania dotyczące rejestrów publicznych i wymiany informacji w postaci elektronicznej oraz bezpieczeństwo danych, w tym ochronę przed nieuprawnionym ujawnieniem i dostępem.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_92a/par_3@traci_moc",
+      "cytat": "art. 92a § 3",
+      "przed": "[Wypisy aktów notarialnych innych niż określone w § 2 umieszcza się w Repozytorium, jeżeli wynika to wprost z odrębnych przepisów oraz pozwalają na to warunki organizacyjno-techniczne systemu teleinformatycznego.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/91#art_92a/par_7/pkt_1",
+      "cytat": "art. 92a § 7 pkt 1",
+      "przed": null,
+      "po": "sposób sporządzenia elektronicznego wypisu i wyciągu z aktu notarialnego oraz innego elektronicznego dokumentu,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_92a/par_3~nowe@wejdzie_w_zycie",
+      "cytat": "art. 92a § 3",
+      "przed": "<Elektroniczne wypisy z aktów notarialnych innych niż określone w § 2 oraz inne elektroniczne dokumenty umieszcza się w Repozytorium, jeżeli wynika to wprost z odrębnych przepisów oraz jeżeli pozwalają na to warunki organizacyjno-techniczne systemu teleinformatycznego. Notariusz opatruje wypis lub inny dokument kwalifikowanym podpisem elektronicznym.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/91#art_92a/par_7/pkt_2",
+      "cytat": "art. 92a § 7 pkt 2",
+      "przed": null,
+      "po": "warunki organizacyjno-techniczne ich umieszczania przez notariuszy w Repozytorium oraz przechowywania,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/91#art_92a/par_7/pkt_3",
+      "cytat": "art. 92a § 7 pkt 3",
+      "przed": null,
+      "po": "tryb informowania Ministra Sprawiedliwości i podmiotów wymienionych w § 1 o ewentualnych przerwach w dostępie do Repozytorium",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_92a/par_6@traci_moc",
+      "cytat": "art. 92a § 6",
+      "przed": "[Z chwilą umieszczenia wypisu lub wyciągu z aktu notarialnego w Repozytorium notariusz otrzymuje za pośrednictwem systemu teleinformatycznego zawiadomienie, które zawiera numer dokumentu w Repozytorium, a także dzień, miesiąc i rok oraz godzinę i minutę jego umieszczenia w Repozytorium. Notariusz dołącza zawiadomienie do oryginału aktu notarialnego oraz wydaje stronie aktu drugi egzemplarz zawiadomienia.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_92a/par_6~nowe@wejdzie_w_zycie",
+      "cytat": "art. 92a § 6",
+      "przed": "<Z chwilą umieszczenia elektronicznego wypisu lub wyciągu z aktu notarialnego lub innego elektronicznego dokumentu w Repozytorium notariusz otrzymuje za pośrednictwem systemu teleinformatycznego zawiadomienie, które zawiera numer dokumentu w Repozytorium, a także dzień, miesiąc i rok oraz godzinę i minutę jego umieszczenia w Repozytorium. Notariusz dołącza zawiadomienie do oryginału aktu notarialnego lub innego dokumentu oraz wydaje stronie aktu, o której mowa w § 2, drugi egzemplarz zawiadomienia.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_92a/par_7@traci_moc",
+      "cytat": "art. 92a § 7",
+      "przed": "[Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw informatyzacji i po zasięgnięciu opinii Krajowej Rady Notarialnej określi, w drodze rozporządzenia, sposób sporządzenia elektronicznego wypisu i wyciągu z aktu notarialnego, warunki organizacyjno-techniczne ich umieszczania przez notariuszy w Repozytorium, ich przechowywania, a także tryb informowania Ministra Sprawiedliwości i podmiotów wymienionych w § 1 o ewentualnych przerwach w dostępie do Repozytorium, uwzględniając minimalne wymagania dla rejestrów publicznych i wymiany informacji w postaci elektronicznej, bezpieczeństwo danych, w tym ochronę przed nieuprawnionym ujawnieniem i dostępem.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_92a/par_7~nowe@wejdzie_w_zycie",
+      "cytat": "art. 92a § 7",
+      "przed": "<Minister Sprawiedliwości, w porozumieniu z ministrem właściwym do spraw informatyzacji, po zasięgnięciu opinii Krajowej Rady Notarialnej, określi, w drodze rozporządzenia: – uwzględniając minimalne wymagania dotyczące rejestrów publicznych i wymiany informacji w postaci elektronicznej oraz bezpieczeństwo danych, w tym ochronę przed nieuprawnionym ujawnieniem i dostępem.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_92a/par_7~nowe/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 92a § 7 pkt 1",
+      "przed": "sposób sporządzenia elektronicznego wypisu i wyciągu z aktu notarialnego oraz innego elektronicznego dokumentu,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_92a/par_7~nowe/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 92a § 7 pkt 2",
+      "przed": "warunki organizacyjno-techniczne ich umieszczania przez notariuszy w Repozytorium oraz przechowywania,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/91#art_92a/par_7~nowe/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 92a § 7 pkt 3",
+      "przed": "tryb informowania Ministra Sprawiedliwości i podmiotów wymienionych w § 1 o ewentualnych przerwach w dostępie do Repozytorium",
+      "po": null,
+      "slowa": null
+    }
+  ]
+}

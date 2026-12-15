@@ -1,0 +1,41 @@
+{
+  "schemat": 1,
+  "id": "DU/2003/2255",
+  "tytul": "Ustawa z dnia 28 listopada 2003 r. o świadczeniach rodzinnych",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T21:36:13+00:00",
+    "do": "2026-12-05T21:36:18+00:00",
+    "sha256": "5efe263acfe12181bf3b5940750d05771d43e3e1dc288a64f8f4382df560b106"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-15T23:35:02+00:00",
+    "do": "2026-12-15T23:35:08+00:00",
+    "sha256": "13c2b8295ba2cf37eda68cb3f56d9dfc764aaab1c07aa64b98584cee10225334"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 1,
+    "usunieto": 1,
+    "zmieniono": 0
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2003/2255#art_3/pkt_1/lit_c/tiret_19@traci_moc",
+      "cytat": "art. 3 pkt 1 lit. c tiret 19",
+      "przed": null,
+      "po": "[dochody uzyskane z działalności gospodarczej prowadzonej na podstawie zezwolenia na terenie specjalnej strefy ekonomicznej określonej w przepisach o specjalnych strefach ekonomicznych,]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2003/2255#art_3/pkt_1/lit_c/tiret_19",
+      "cytat": "art. 3 pkt 1 lit. c tiret 19",
+      "przed": "dochody uzyskane z działalności gospodarczej prowadzonej na podstawie zezwolenia na terenie specjalnej strefy ekonomicznej określonej w przepisach o specjalnych strefach ekonomicznych,",
+      "po": null,
+      "slowa": null
+    }
+  ]
+}

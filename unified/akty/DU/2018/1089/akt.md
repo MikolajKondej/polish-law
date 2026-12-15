@@ -3,7 +3,7 @@ id: "DU/2018/1089"
 adres: "Dz.U. 2018 poz. 1089"
 tytul: "Ustawa z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1433, 1514."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1433, 1514, 1542."
 ---
 
 # Ustawa z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym
@@ -1243,7 +1243,10 @@ fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie o odpowiedzialno
     - c) w odległości mniejszej niż dziesięciokrotność całkowitej wysokości elektrowni wiatrowej w rozumieniu przepisów ustawy z dnia 20 maja 2016 r. o inwestycjach w zakresie elektrowni wiatrowych (Dz. U. z 2024 r. poz. 317),
     - d) na obszarze parku narodowego, rezerwatu przyrody, parku krajobrazowego, na obszarze chronionego krajobrazu lub na terenie obszaru Natura 2000,
     - e) na obszarze rewitalizacji lub w jego sąsiedztwie,
-    - f) na terenie specjalnej strefy ekonomicznej lub w jej sąsiedztwie,
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): przepis uchylający lit. f w pkt 5 w ust. 5 w art. 99*
+
+    - f) ~~[na terenie specjalnej strefy ekonomicznej lub w jej sąsiedztwie,]~~
     - g) w odległości mniejszej niż bezpieczna odległość od zakładu stwarzającego zagrożenie wystąpienia poważnej awarii przemysłowej
 - 6. Wykazy nieruchomości, o których mowa w ust. 1 i 2, zawierają również informacje o tym, czy korzystanie z nieruchomości wiąże się z korzystaniem z pomocy finansowej pochodzącej ze środków finansowych Unii Europejskiej, o ile dane takie są dostępne dla właściwego organu sporządzającego wykaz.
 - 7. Wykaz nieruchomości sporządzany przez Dyrektora Generalnego Krajowego Ośrodka Wsparcia Rolnictwa oraz nadleśniczego zawiera dodatkowo informacje o:

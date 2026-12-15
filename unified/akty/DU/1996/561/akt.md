@@ -3,7 +3,7 @@ id: "DU/1996/561"
 adres: "Dz.U. 1996 nr 118 poz. 561"
 tytul: "Ustawa z dnia 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 809."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 809, 1542, 1604."
 ---
 
 # Ustawa z dnia 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników
@@ -298,7 +298,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 809."
 - 4b. (uchylony)
 - 4c. (uchylony)
 - 4d. (uchylony)
-- 4d¹. Środki Funduszu, o którym mowa w ust. 1, mogą być przeznaczone na udzielanie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych pożyczek na rzecz:
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): nowe brzmienie wprowadzenia do wyliczenia w ust. 4d[1] w art. 56*
+
+- 4d¹. ~~[Środki Funduszu, o którym mowa w ust. 1, mogą być przeznaczone na udzielanie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych pożyczek na rzecz:]~~ **<Środki Funduszu, o którym mowa w ust. 1, mogą być, po uzyskaniu uprzedniej zgody dysponenta tego Funduszu, przeznaczone na udzielanie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych pożyczek na rzecz:>**
   - 1) spółek z udziałem Skarbu Państwa lub państwowej osoby prawnej, w których ponad połowa akcji albo udziałów należy do Skarbu Państwa lub innych państwowych osób prawnych;
   - 2) przedsiębiorców, w stosunku do których osoby, o których mowa w pkt 1, są przedsiębiorcami dominującymi, w rozumieniu art. 4 pkt 3 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów.
 - 4d². Oprocentowanie pożyczek nie może być niższe niż maksymalna stawka oprocentowania środków przyjętych w depozyt przez Ministra Finansów określona według przepisów wydanych na podstawie art. 78g ust. 1 pkt 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, 1844 i 1846 oraz z 2026 r. poz. 426, 635 i 680) powiększona o jeden punkt procentowy.
@@ -313,7 +316,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 809."
   - 1a) wypłaty odszkodowań lub zadośćuczynień, o których mowa w ust. 1 pkt 2a,
   - 2) udzielania dotacji, o których mowa w ust. 1 pkt 3,
   - 3) udzielania pożyczek, o których mowa w ust. 4d¹
-- 7. Z przychodów uzyskanych z prywatyzacji przeznacza się, na zasadach i w trybie określonym w ustawie z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680) środki na rachunek rezerw poręczeniowych i gwarancyjnych Skarbu Państwa.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1604): przepis uchylający ust. 7 w art. 56*
+
+- 7. ~~[Z przychodów uzyskanych z prywatyzacji przeznacza się, na zasadach i w trybie określonym w ustawie z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680) środki na rachunek rezerw poręczeniowych i gwarancyjnych Skarbu Państwa.]~~
 - 8. (uchylony)
 
 **Art. 56a.** (uchylony)
@@ -404,13 +410,33 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 809."
 - 1. Środki Funduszu, o którym mowa w art. 56 ust. 1, w latach 2019– 2025 mogą być przeznaczane na nabywanie lub obejmowanie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji w spółkach.
 - 1a. W roku 2025 obejmowanie akcji przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, może być dokonywane poprzez konwersję wierzytelności Funduszu, o którym mowa w art. 56 ust. 1, z tytułu udzielonych pożyczek, o których mowa w art. 56 ust. 4d¹.
 - 1b. W roku 2026 środki Funduszu, o którym mowa w art. 56 ust. 1, mogą być, po uzyskaniu uprzedniej zgody dysponenta Funduszu, przeznaczane na obejmowanie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji w spółkach, z zastrzeżeniem że środki finansowe uzyskane przez spółki z tytułu tego objęcia będą przeznaczone na wzmocnienie potencjału militarnego lub bezpieczeństwa energetycznego, żywnościowego lub zdrowotnego.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodany ust. 1c w art. 69h*
+
+- 1c. **<W latach 2027–2030 środki Funduszu, o którym mowa w art. 56 ust. 1, mogą być, po uzyskaniu uprzedniej zgody dysponenta tego Funduszu, przeznaczane na obejmowanie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji w spółkach, z zastrzeżeniem że środki finansowe uzyskane przez spółki z tytułu tego objęcia będą przeznaczone na wzmocnienie potencjału militarnego lub bezpieczeństwa energetycznego, żywnościowego lub zdrowotnego.>**
 - 2. Do nabywania lub obejmowania akcji przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, na podstawie ust. 1, stosuje się przepisy art. 9a i art. 9b ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym.
 - 2a. Do obejmowania akcji przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, na podstawie ust. 1b stosuje się przepisy art. 9b ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodany ust. 2b w art. 69h*
+
+- 2b. **<Do obejmowania akcji przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, na podstawie ust. 1c stosuje się przepisy art. 9b ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym.>**
 - 3. Na rachunku Funduszu, o którym mowa w art. 56 ust. 1, gromadzi się:
-  - 1) całość przychodów z tytułu zbycia akcji nabytych, na podstawie ust. 1 oraz 5, ze środków Funduszu, o którym mowa w art. 56 ust. 1;
-  - 2) dochody uzyskane z tytułu posiadania akcji nabytych, na podstawie ust. 1 oraz 5, ze środków Funduszu, o którym mowa w art. 56 ust. 1.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): nowe brzmienie pkt 1 i 2 w ust. 3 w art. 69h*
+
+  - 1) ~~[całość przychodów z tytułu zbycia akcji nabytych, na podstawie ust. 1 oraz 5, ze środków Funduszu, o którym mowa w art. 56 ust. 1;]~~
+  - 1) **<całość przychodów z tytułu zbycia akcji nabytych lub objętych, na podstawie ust. 1–1c oraz 5, ze środków Funduszu, o którym mowa w art. 56 ust. 1;>**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): nowe brzmienie pkt 1 i 2 w ust. 3 w art. 69h*
+
+  - 2) ~~[dochody uzyskane z tytułu posiadania akcji nabytych, na podstawie ust. 1 oraz 5, ze środków Funduszu, o którym mowa w art. 56 ust. 1.]~~
+  - 2) **<dochody uzyskane z tytułu posiadania akcji nabytych lub objętych, na podstawie ust. 1–1c oraz 5, ze środków Funduszu, o którym mowa w art. 56 ust. 1.>**
 - 4. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy sposób postępowania w zakresie nabywania lub obejmowania przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji, na podstawie ust. 1, mając na względzie potrzebę zapewnienia prawidłowej gospodarki finansowej Funduszu, o którym mowa w art. 56 ust. 1, oraz ochronę interesów Skarbu Państwa.
 - 4a. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy sposób postępowania w zakresie obejmowania przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji na podstawie ust. 1b, mając na względzie potrzebę zapewnienia prawidłowej gospodarki finansowej Funduszu, o którym mowa w art. 56 ust. 1, oraz ochronę interesów Skarbu Państwa.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodany ust. 4b w art. 69h*
+
+- 4b. **<Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy sposób postępowania w zakresie obejmowania przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji na podstawie ust. 1c, mając na względzie potrzebę zapewnienia prawidłowej gospodarki finansowej Funduszu, o którym mowa w art. 56 ust. 1, oraz ochronę interesów Skarbu Państwa.>**
 - 5. Niezależnie od przepisów zawartych w ust. 1, w 2020 r. środki Funduszu, o którym mowa w art. 56 ust. 1, mogą zostać przeznaczone na objęcie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji w spółce Agencja Rozwoju Przemysłu S.A.
 - 6. Środki uzyskane przez Agencję Rozwoju Przemysłu S.A. w sposób, o którym mowa w ust. 5, zostaną przeznaczone na udzielanie przez Agencję Rozwoju Przemysłu S.A. pomocy publicznej dla przedsiębiorców, na udzielanie przez Agencję Rozwoju Przemysłu S.A. wsparcia niebędącego pomocą publiczną lub na realizację innych działań w celu przeciwdziałania skutkom COVID-19.
 - 7. Do obejmowania akcji przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, na podstawie ust. 5, nie stosuje się przepisu art. 9b ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym.
@@ -418,6 +444,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 809."
 - 9. Agencja Rozwoju Przemysłu S.A. prowadzi odrębną ewidencję księgową dla działań, o których mowa w ust. 6, w tym jest obowiązana do prawidłowego przypisywania przychodów i kosztów na podstawie metod mających obiektywne uzasadnienie.
 - 10. Zmiany planu finansowego Funduszu, o którym mowa w art. 56 ust. 1, mogą być dokonywane w roku 2020 mimo niespełnienia wymogów określonych w art. 29 ust. 10–12 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
 - 11. W latach 2021–2024 w planie finansowym Funduszu, o którym mowa w art. 56 ust. 1, mogą być dokonywane zmiany mimo niespełnienia wymogów określonych w art. 29 ust. 12 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodany ust. 12 w art. 69h*
+
+- 12. **<Koszty związane z operacjami na skarbowych papierach wartościowych posiadanych przez Fundusz, o którym mowa w art. 56 ust. 1, w tym z prowadzeniem rachunku papierów wartościowych, są pokrywane ze środków tego Funduszu.>**
 
 **Art. 70.** (pominięty)
 

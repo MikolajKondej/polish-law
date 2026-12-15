@@ -291,11 +291,7 @@ i uczciwości.”.
 
 **Art. 37.** Rada izby notarialnej przedstawia do dnia 31 marca każdego roku Ministrowi Sprawiedliwości, Krajowej Radzie Notarialnej oraz prezesowi właściwego sądu apelacyjnego wykaz zastępców notarialnych i aplikantów notarialnych izby, według stanu na dzień 31 grudnia poprzedniego roku. Wykaz ten zawiera dane o liczbie aplikantów notarialnych objętych patronatem lub zatrudnionych, w ramach odbywania aplikacji, przez poszczególnych notariuszy wraz ze wskazaniem daty objęcia patronatem lub wskazaniem zatrudnienia, a także imiona i nazwiska aplikantów notarialnych, wskazanie formy odbywania aplikacji oraz imiona i nazwiska ich patronów a ponadto nazwiska osób skreślonych w poprzednim roku z wykazu zastępców notarialnych.
 
-*Zmiana od 2.12.2026 r. (Dz. U. 2025 poz. 1669): nowe brzmienie art. 37a*
-
-**Art. 37a.** ~~[Rada izby notarialnej przekazuje niezwłocznie Krajowej Radzie Notarialnej aktualne informacje o notariuszach oraz zastępcach notarialnych. Informacja obejmuje imię i nazwisko notariusza lub zastępcy notarialnego, właściwą izbę notarialną, datę i numer decyzji o powołaniu notariusza lub o jego odwołaniu, datę umieszczenia w wykazie zastępców notarialnych lub skreślenia z tego wykazu, a także informacje o zawieszeniu w czynnościach zawodowych.]~~
-
-**Art. 37a.** **<Rada izby notarialnej przekazuje niezwłocznie Krajowej Radzie Notarialnej aktualne informacje o notariuszach, zastępcach notarialnych oraz notariuszach emerytowanych, o ile zostali wyznaczeni do zastępstwa notariusza. Informacja obejmuje imię i nazwisko notariusza, zastępcy notarialnego lub notariusza emerytowanego, numer PESEL, numer identyfikacji podatkowej (NIP), o ile posiada, właściwą izbę notarialną, datę i numer decyzji o powołaniu notariusza lub o jego odwołaniu, datę umieszczenia w wykazie zastępców notarialnych lub skreślenia z tego wykazu, datę wyznaczenia notariusza emerytowanego do zastępstwa notariusza lub datę zakończenia zastępstwa, a także informacje o zawieszeniu w czynnościach zawodowych.>**
+**Art. 37a.** Rada izby notarialnej przekazuje niezwłocznie Krajowej Radzie Notarialnej aktualne informacje o notariuszach, zastępcach notarialnych oraz notariuszach emerytowanych, o ile zostali wyznaczeni do zastępstwa notariusza. Informacja obejmuje imię i nazwisko notariusza, zastępcy notarialnego lub notariusza emerytowanego, numer PESEL, numer identyfikacji podatkowej (NIP), o ile posiada, właściwą izbę notarialną, datę i numer decyzji o powołaniu notariusza lub o jego odwołaniu, datę umieszczenia w wykazie zastępców notarialnych lub skreślenia z tego wykazu, datę wyznaczenia notariusza emerytowanego do zastępstwa notariusza lub datę zakończenia zastępstwa, a także informacje o zawieszeniu w czynnościach zawodowych.
 
 **Art. 38.** Krajowa Rada Notarialna jest reprezentantem notariatu.
 
@@ -327,30 +323,20 @@ i uczciwości.”.
 
 **Art. 41.** Krajowa Rada Notarialna może zwołać kongres notariuszy w celu zasięgnięcia opinii w istotnych sprawach notariatu.
 
-**Art. 41a.** § [1. Krajowa Rada Notarialna na podstawie informacji przekazywanych przez rady izb notarialnych, prowadzi w systemie teleinformatycznym listę notariuszy oraz zastępców notarialnych, która zawiera imię i nazwisko, właściwą izbę notarialną, datę i numer decyzji o powołaniu notariusza lub o jego odwołaniu, datę umieszczenia w wykazie zastępców notarialnych lub skreślenia z tego wykazu, a także informacje o zawieszeniu w czynnościach zawodowych.]
+**Art. 41a.**
 
-*Zmiana od 2.12.2026 r. (Dz. U. 2025 poz. 1669): nowe brzmienie § 1 w art. 41a*
-
-- § 1. **<Krajowa Rada Notarialna na podstawie informacji przekazywanych przez rady izb notarialnych prowadzi w systemie teleinformatycznym listę notariuszy, zastępców notarialnych oraz notariuszy emerytowanych, jeżeli zostali wyznaczeni do zastępstwa notariusza, która zawiera:**
-  - 1) **imię i nazwisko;**
-  - 2) **numer PESEL;**
-  - 3) **numer identyfikacji podatkowej (NIP), o ile posiada;**
-  - 4) **właściwą izbę notarialną;**
-  - 5) **datę i numer decyzji o powołaniu notariusza lub o jego odwołaniu;**
-  - 6) **datę umieszczenia w wykazie zastępców notarialnych lub skreślenia z tego wykazu;**
-  - 7) **datę wyznaczenia notariusza emerytowanego do zastępstwa notariusza lub datę zakończenia zastępstwa;**
-  - 8) **informacje o zawieszeniu w czynnościach zawodowych>**
-
-*Zmiana od 2.12.2026 r. (Dz. U. 2025 poz. 1669): zmiana w § 2 i 3a w art. 41a*
-
-- § 2. ~~[Krajowa Rada Notarialna zapewnia sądom prowadzącym księgi wieczyste dostęp do listy, o której mowa w § 1, za pośrednictwem systemu teleinformatycznego w celu automatycznej weryfikacji notariuszy i zastępców notarialnych.]~~
-- § 2. **<Krajowa Rada Notarialna zapewnia sądom prowadzącym księgi wieczyste dostęp do listy, o której mowa w § 1, za pośrednictwem systemu teleinformatycznego w celu automatycznej weryfikacji notariuszy, zastępców notarialnych oraz notariuszy emerytowanych, jeżeli zostali wyznaczeni do zastępstwa notariusza.>**
+- § 1. Krajowa Rada Notarialna na podstawie informacji przekazywanych przez rady izb notarialnych prowadzi w systemie teleinformatycznym listę notariuszy, zastępców notarialnych oraz notariuszy emerytowanych, jeżeli zostali wyznaczeni do zastępstwa notariusza, która zawiera:
+  - 1) imię i nazwisko;
+  - 2) numer PESEL;
+  - 3) numer identyfikacji podatkowej (NIP), o ile posiada;
+  - 4) właściwą izbę notarialną;
+  - 5) datę i numer decyzji o powołaniu notariusza lub o jego odwołaniu;
+  - 6) datę umieszczenia w wykazie zastępców notarialnych lub skreślenia z tego wykazu;
+  - 7) datę wyznaczenia notariusza emerytowanego do zastępstwa notariusza lub datę zakończenia zastępstwa;
+  - 8) informacje o zawieszeniu w czynnościach zawodowych
+- § 2. Krajowa Rada Notarialna zapewnia sądom prowadzącym księgi wieczyste dostęp do listy, o której mowa w § 1, za pośrednictwem systemu teleinformatycznego w celu automatycznej weryfikacji notariuszy, zastępców notarialnych oraz notariuszy emerytowanych, jeżeli zostali wyznaczeni do zastępstwa notariusza.
 - § 3. Krajowa Rada Notarialna zapewnia Ministrowi Sprawiedliwości dostęp do listy, o której mowa w § 1, za pośrednictwem systemu teleinformatycznego.
-
-*Zmiana od 2.12.2026 r. (Dz. U. 2025 poz. 1669): zmiana w § 2 i 3a w art. 41a*
-
-- § 3a. ~~[Krajowa Rada Notarialna zapewnia Szefowi Krajowej Administracji Skarbowej dostęp do listy, o której mowa w § 1, za pośrednictwem systemu teleinformatycznego w celu automatycznej weryfikacji notariuszy i zastępców notarialnych.]~~
-- § 3a. **<Krajowa Rada Notarialna zapewnia Szefowi Krajowej Administracji Skarbowej dostęp do listy, o której mowa w § 1, za pośrednictwem systemu teleinformatycznego w celu automatycznej weryfikacji notariuszy, zastępców notarialnych oraz notariuszy emerytowanych, jeżeli zostali wyznaczeni do zastępstwa notariusza.>**
+- § 3a. Krajowa Rada Notarialna zapewnia Szefowi Krajowej Administracji Skarbowej dostęp do listy, o której mowa w § 1, za pośrednictwem systemu teleinformatycznego w celu automatycznej weryfikacji notariuszy, zastępców notarialnych oraz notariuszy emerytowanych, jeżeli zostali wyznaczeni do zastępstwa notariusza.
 - § 4. Minister Sprawiedliwości określi, w drodze rozporządzenia, minimalną funkcjonalność oraz warunki organizacyjno-techniczne funkcjonowania systemu teleinformatycznego, o którym mowa w § 1, uwzględniając zgodność z minimalnymi wymaganiami i sposobem stwierdzania zgodności oprogramowania, określonymi na podstawie ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160) oraz zapewnienie bezpieczeństwa danych, w tym ochronę przed nieuprawnionym ujawnieniem i dostępem.
 
 ### Rozdział 5 **Nadzór nad notariatem i odpowiedzialność notariuszy za szkody**
@@ -1039,32 +1025,17 @@ numerów PESEL”, czy numer PESEL osoby wskazanej w art. 85a § 1 jest zastrze�
 
 **Art. 92a.**
 
-*Zmiana od 19.11.2026 r. (Dz. U. 2026 poz. 1099): nowe brzmienia § 1 i 3 w art. 92*
-
-- § 1. ~~[Krajowa Rada Notarialna prowadzi Centralne Repozytorium Elektronicznych Wypisów Aktów Notarialnych, zwane dalej „Repozytorium”, w systemie teleinformatycznym, w którym przechowuje się elektroniczne wypisy i wyciągi z aktów notarialnych sporządzonych na terytorium Rzeczypospolitej Polskiej. Krajowa Rada Notarialna w zakresie i na zasadach określonych w przepisach szczególnych zapewni notariuszom, sądom oraz innym organom państwowym uprawnionym na podstawie tych przepisów dostęp do Repozytorium oraz bezpieczeństwo Repozytorium, w szczególności ochronę danych zgromadzonych w Repozytorium przed nieuprawnionym dostępem, przetwarzaniem, zmianą lub utratą.]~~
-- § 1. **<Krajowa Rada Notarialna prowadzi Centralne Repozytorium Elektronicznych Wypisów Aktów Notarialnych, zwane dalej „Repozytorium”, w systemie teleinformatycznym, w którym przechowuje się elektroniczne wypisy i wyciągi z aktów notarialnych sporządzonych na terytorium Rzeczypospolitej Polskiej oraz inne elektroniczne dokumenty. Krajowa Rada Notarialna w zakresie i na zasadach określonych w przepisach szczególnych zapewni notariuszom, sądom oraz innym organom państwowym uprawnionym na podstawie tych przepisów dostęp do Repozytorium, oraz bezpieczeństwo Repozytorium, w szczególności ochronę danych zgromadzonych w Repozytorium przed nieuprawnionym dostępem, przetwarzaniem, zmianą lub utratą.>**
+- § 1. Krajowa Rada Notarialna prowadzi Centralne Repozytorium Elektronicznych Wypisów Aktów Notarialnych, zwane dalej „Repozytorium”, w systemie teleinformatycznym, w którym przechowuje się elektroniczne wypisy i wyciągi z aktów notarialnych sporządzonych na terytorium Rzeczypospolitej Polskiej oraz inne elektroniczne dokumenty. Krajowa Rada Notarialna w zakresie i na zasadach określonych w przepisach szczególnych zapewni notariuszom, sądom oraz innym organom państwowym uprawnionym na podstawie tych przepisów dostęp do Repozytorium, oraz bezpieczeństwo Repozytorium, w szczególności ochronę danych zgromadzonych w Repozytorium przed nieuprawnionym dostępem, przetwarzaniem, zmianą lub utratą.
 - § 2. Niezwłocznie po sporządzeniu aktu notarialnego zawierającego w swej treści dane stanowiące podstawę wpisu do rejestru przedsiębiorców Krajowego Rejestru Sądowego albo podlegającego złożeniu do akt rejestrowych podmiotu wpisanego do rejestru przedsiębiorców Krajowego Rejestru Sądowego notariusz umieszcza jego elektroniczny wypis w Repozytorium. Notariusz opatruje wypis kwalifikowanym podpisem elektronicznym.
-
-*Zmiana od 19.11.2026 r. (Dz. U. 2026 poz. 1099): nowe brzmienia § 1 i 3 w art. 92*
-
-- § 3. ~~[Wypisy aktów notarialnych innych niż określone w § 2 umieszcza się w Repozytorium, jeżeli wynika to wprost z odrębnych przepisów oraz pozwalają na to warunki organizacyjno-techniczne systemu teleinformatycznego.]~~
-- § 3. **<Elektroniczne wypisy z aktów notarialnych innych niż określone w § 2 oraz inne elektroniczne dokumenty umieszcza się w Repozytorium, jeżeli wynika to wprost z odrębnych przepisów oraz jeżeli pozwalają na to warunki organizacyjno-techniczne systemu teleinformatycznego. Notariusz opatruje wypis lub inny dokument kwalifikowanym podpisem elektronicznym.>**
+- § 3. Elektroniczne wypisy z aktów notarialnych innych niż określone w § 2 oraz inne elektroniczne dokumenty umieszcza się w Repozytorium, jeżeli wynika to wprost z odrębnych przepisów oraz jeżeli pozwalają na to warunki organizacyjno-techniczne systemu teleinformatycznego. Notariusz opatruje wypis lub inny dokument kwalifikowanym podpisem elektronicznym.
 - § 4. Przepis § 2 stosuje się odpowiednio do protokołów, o których mowa w art. 80 § 4.
 - § 5. Na żądanie strony aktu notariusz umieszcza w Repozytorium także elektroniczny wyciąg z aktu notarialnego, o którym mowa w § 2.
-
-*Zmiana od 19.11.2026 r. (Dz. U. 2026 poz. 1099): nowe brzmienia § 6 i 7 w art. 92*
-
-- § 6. ~~[Z chwilą umieszczenia wypisu lub wyciągu z aktu notarialnego w Repozytorium notariusz otrzymuje za pośrednictwem systemu teleinformatycznego zawiadomienie, które zawiera numer dokumentu w Repozytorium, a także dzień, miesiąc i rok oraz godzinę i minutę jego umieszczenia w Repozytorium. Notariusz dołącza zawiadomienie do oryginału aktu notarialnego oraz wydaje stronie aktu drugi egzemplarz zawiadomienia.]~~
-- § 6. **<Z chwilą umieszczenia elektronicznego wypisu lub wyciągu z aktu notarialnego lub innego elektronicznego dokumentu w Repozytorium notariusz otrzymuje za pośrednictwem systemu teleinformatycznego zawiadomienie, które zawiera numer dokumentu w Repozytorium, a także dzień, miesiąc i rok oraz godzinę i minutę jego umieszczenia w Repozytorium. Notariusz dołącza zawiadomienie do oryginału aktu notarialnego lub innego dokumentu oraz wydaje stronie aktu, o której mowa w § 2, drugi egzemplarz zawiadomienia.>**
-
-*Zmiana od 19.11.2026 r. (Dz. U. 2026 poz. 1099): nowe brzmienia § 6 i 7 w art. 92*
-
-- § 7. ~~[Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw informatyzacji i po zasięgnięciu opinii Krajowej Rady Notarialnej określi, w drodze rozporządzenia, sposób sporządzenia elektronicznego wypisu i wyciągu z aktu notarialnego, warunki organizacyjno-techniczne ich umieszczania przez notariuszy w Repozytorium, ich przechowywania, a także tryb informowania Ministra Sprawiedliwości i podmiotów wymienionych w § 1 o ewentualnych przerwach w dostępie do Repozytorium, uwzględniając minimalne wymagania dla rejestrów publicznych i wymiany informacji w postaci elektronicznej, bezpieczeństwo danych, w tym ochronę przed nieuprawnionym ujawnieniem i dostępem.]~~
-- § 7. **<Minister Sprawiedliwości, w porozumieniu z ministrem właściwym do spraw informatyzacji, po zasięgnięciu opinii Krajowej Rady Notarialnej, określi, w drodze rozporządzenia:**
-  **– uwzględniając minimalne wymagania dotyczące rejestrów publicznych i wymiany informacji w postaci elektronicznej oraz bezpieczeństwo danych, w tym ochronę przed nieuprawnionym ujawnieniem i dostępem.>**
-  - 1) **sposób sporządzenia elektronicznego wypisu i wyciągu z aktu notarialnego oraz innego elektronicznego dokumentu,**
-  - 2) **warunki organizacyjno-techniczne ich umieszczania przez notariuszy w Repozytorium oraz przechowywania,**
-  - 3) **tryb informowania Ministra Sprawiedliwości i podmiotów wymienionych w § 1 o ewentualnych przerwach w dostępie do Repozytorium**
+- § 6. Z chwilą umieszczenia elektronicznego wypisu lub wyciągu z aktu notarialnego lub innego elektronicznego dokumentu w Repozytorium notariusz otrzymuje za pośrednictwem systemu teleinformatycznego zawiadomienie, które zawiera numer dokumentu w Repozytorium, a także dzień, miesiąc i rok oraz godzinę i minutę jego umieszczenia w Repozytorium. Notariusz dołącza zawiadomienie do oryginału aktu notarialnego lub innego dokumentu oraz wydaje stronie aktu, o której mowa w § 2, drugi egzemplarz zawiadomienia.
+- § 7. Minister Sprawiedliwości, w porozumieniu z ministrem właściwym do spraw informatyzacji, po zasięgnięciu opinii Krajowej Rady Notarialnej, określi, w drodze rozporządzenia:
+  – uwzględniając minimalne wymagania dotyczące rejestrów publicznych i wymiany informacji w postaci elektronicznej oraz bezpieczeństwo danych, w tym ochronę przed nieuprawnionym ujawnieniem i dostępem.
+  - 1) sposób sporządzenia elektronicznego wypisu i wyciągu z aktu notarialnego oraz innego elektronicznego dokumentu,
+  - 2) warunki organizacyjno-techniczne ich umieszczania przez notariuszy w Repozytorium oraz przechowywania,
+  - 3) tryb informowania Ministra Sprawiedliwości i podmiotów wymienionych w § 1 o ewentualnych przerwach w dostępie do Repozytorium
 
 **Art. 93.** Jeżeli akt notarialny jest sporządzony na dwóch lub więcej arkuszach, to arkusze te powinny być ponumerowane, parafowane i połączone.
 

@@ -8,13 +8,13 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2019-01-31",
   "data_wejscia_w_zycie": "2019-03-01",
-  "data_ostatniej_zmiany": "2026-11-23T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1577",
+  "data_ostatniej_zmiany": "2026-12-15T09:45:08",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1577, z 2026 r. poz. 1542",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20190303Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2019/303/text/U/D20190303Lj.pdf",
-    "sha256": "8882544cc6c5e3e7a21da0b2beb9e1975b831420f4e43424d99ee3ef125ad550",
+    "sha256": "e60ca5a36a59cac0df8fe879ee54d9c016256cc0d369795ae4db2677e5d60828",
     "strony": 16,
     "jednostek": 157
   },
@@ -38,6 +38,7 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1577"
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1577, z 2026 r. poz. 1542",
+    "Przepis uchylający tiret dwudzieste w lit. c w pkt 2 w art. 2 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1542)."
   ]
 }

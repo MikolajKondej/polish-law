@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-11T19:51:25+00:00",
+  "wygenerowano": "2026-12-15T23:48:17+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -198,14 +198,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1991,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 707, z 2026 r. poz. 1354.",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 707, z 2026 r. poz. 1354, 1542.",
       "jednostek": 498,
-      "sha256": "def94b29c8a9dbf2b05e095c81c1a6f5633c796857e904695f7f61cb3135056e",
+      "sha256": "5457c671ba7b58ec4d0f93ca195db863eda0f6e9965c0bec383f78e2a52a47c5",
       "katalog": "akty/DU/1991/31",
       "md": "akty/DU/1991/31/akt.md",
       "json": "akty/DU/1991/31/akt.json",
       "jednostki": "akty/DU/1991/31/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1991/335",
@@ -369,13 +369,13 @@
       "w_mocy": "IN_FORCE",
       "rok": 1991,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 614, 1099.",
-      "jednostek": 1029,
-      "sha256": "b896a710756b28bd1a8d006d91d96de95622cc095b352f2e6bb1b3bb39f202e2",
+      "jednostek": 1022,
+      "sha256": "78d2dd903a1baf0126decc433d1cb64fdd8e8312f4d50099e5690e328e11dec7",
       "katalog": "akty/DU/1991/91",
       "md": "akty/DU/1991/91/akt.md",
       "json": "akty/DU/1991/91/akt.json",
       "jednostki": "akty/DU/1991/91/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     }
   ]
 }

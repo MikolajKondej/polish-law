@@ -3,7 +3,7 @@ id: "DU/2016/2259"
 adres: "Dz.U. 2016 poz. 2259"
 tytul: "Ustawa z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 373."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 373, 1542."
 ---
 
 # Ustawa z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym
@@ -32,7 +32,14 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 373."
     - – spółkę zarządzającą lotniskiem użytku publicznego w rozumieniu art. 54 ust. 2 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2025 r. poz. 1431 i 1668 oraz z 2026 r. poz. 176),
     - – operatora systemu przesyłowego, operatora systemu dystrybucyjnego, operatora systemu magazynowania, operatora systemu skraplania gazu ziemnego, operatora systemu połączonego oraz operatora sieci transportowej dwutlenku węgla w rozumieniu art. 3 pkt 24–28a ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43),
     - – spółkę, o której mowa w art. 5 ust. 2 ustawy z dnia 19 listopada 2009 r. o grach hazardowych (Dz. U. z 2025 r. poz. 595 oraz z 2026 r. poz. 176),
-    - – spółkę będącą zarządzającym specjalną strefą ekonomiczną, o której mowa w ustawie z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604 oraz z 2025 r. poz. 1173),
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): nowe brzmienie tiret piątego w lit. a w pkt 8 w art. 2*
+
+    - – ~~[spółkę będącą zarządzającym specjalną strefą ekonomiczną, o której mowa w ustawie z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604 oraz z 2025 r. poz. 1173),]~~
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): nowe brzmienie tiret piątego w lit. a w pkt 8 w art. 2*
+
+    - – **<spółkę będącą zarządzającym obszarem w rozumieniu art. 2 pkt 4 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469 oraz z 2026 r. poz. 1542),>**
     - – zarządcę infrastruktury w rozumieniu art. 4 pkt 7 ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2025 r. poz. 1234 oraz z 2026 r. poz. 41),
     - – Zarządcę Rozliczeń Spółka Akcyjna, o której mowa w ustawie z dnia 29 czerwca 2007 r. o zasadach pokrywania kosztów powstałych u wytwórców w związku z przedterminowym rozwiązaniem umów długoterminowych sprzedaży mocy i energii elektrycznej (Dz. U. z 2022 r. poz. 311 oraz z 2026 r. poz. 176),
     - – Korporację Ubezpieczeń Kredytów Eksportowych Spółka Akcyjna, o której mowa w ustawie z dnia 7 lipca 1994 r. o ubezpieczeniach gwarantowanych przez Skarb Państwa (Dz. U. z 2026 r. poz. 146),
@@ -592,7 +599,11 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 373."
   - 15) wydobywanie i przerób rudy miedzi, lub
   - 16) działalność finansowa lub ubezpieczeniowa, lub
   - 17) działalność związana z obsługą rynku nieruchomości, lub
-  - 18) zarządzanie specjalną strefą ekonomiczną, o której mowa w ustawie z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych, lub
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): nowe brzmienie pkt 8 w ust. 1 w art. 31*
+
+  - 18) ~~[zarządzanie specjalną strefą ekonomiczną, o której mowa w ustawie z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych, lub]~~
+  - 18) **<zarządzanie obszarem w rozumieniu art. 2 pkt 2 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji, lub >**
   - 19) produkcja artykułów spożywczych, lub
   - 20) działalność holdingów finansowych, lub
   - 21) działalność w zakresie transportu lądowego, wodnego, w tym morskiego, lub lotniczego, lub

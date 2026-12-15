@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-11T19:51:25+00:00",
+  "wygenerowano": "2026-12-15T23:48:17+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -45,14 +45,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2025,
-      "stan_na": "Opracowano na podstawie: Dz. U. z 2025 r. poz. 621, 1794, z 2026 r. poz. 203, 473, 734.",
-      "jednostek": 1083,
-      "sha256": "62cb831058c5d3e3efe99669b1115b53007b34af8ad6f79fbaad5b7410d12002",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1603.",
+      "jednostek": 965,
+      "sha256": "16656c0e1b93b442d4c010d3b808cd0cb4db726f1a63609356658dd08e000407",
       "katalog": "akty/DU/2025/621",
       "md": "akty/DU/2025/621/akt.md",
       "json": "akty/DU/2025/621/akt.json",
       "jednostki": "akty/DU/2025/621/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     }
   ]
 }

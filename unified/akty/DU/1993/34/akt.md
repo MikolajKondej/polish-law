@@ -145,10 +145,7 @@ Radą”, jako organ państwowy właściwy w sprawach radiofonii i telewizji.
   - 8) inicjowanie postępu naukowo-technicznego i kształcenia kadr w dziedzinie radiofonii i telewizji;
   - 9) organizowanie i inicjowanie współpracy z zagranicą w dziedzinie radiofonii i telewizji, w tym współpracy z organami regulacyjnymi państw członkowskich Unii Europejskiej, właściwymi w sprawach usług medialnych lub platform udostępniania wideo, Komisją Europejską oraz tworzenie i przystępowanie do porozumień opracowywanych w ramach Europejskiej Grupy Regulatorów ds. Audiowizualnych Usług Medialnych (ERGA);
   - 10) współpraca z właściwymi organizacjami i instytucjami w zakresie ochrony praw autorskich, praw wykonawców, praw producentów oraz dostawców usług medialnych i dostawców platform udostępniania wideo;
-
-*Zmiana od 28.10.2026 r. (Dz. U. 2026 poz. 1003): dodany pkt 10a w ust. 2 w art. 6*
-
-  - 10a) **<współpraca z Komisją Rozwoju i Bezpieczeństwa Sztucznej Inteligencji;>**
+  - 10a) współpraca z Komisją Rozwoju i Bezpieczeństwa Sztucznej Inteligencji;
   - 11) (uchylony)
   - 12) inicjowanie i wspieranie samoregulacji w zakresie dostarczania usług medialnych i platform udostępniania wideo;
   - 13) upowszechnianie umiejętności świadomego korzystania z mediów (edukacji medialnej) oraz współpraca z innymi organami państwowymi, organizacjami pozarządowymi i innymi instytucjami w zakresie edukacji medialnej;
@@ -203,9 +200,7 @@ Radą”, jako organ państwowy właściwy w sprawach radiofonii i telewizji.
 - 4a. Przewodniczący Krajowej Rady może wezwać spółkę, o której mowa w art. 26 ust. 2 i 3, do przedstawienia materiałów i dokumentów oraz udzielenia wyjaśnień w zakresie niezbędnym do oceny karty powinności w zakresie określonym w art. 21b ust. 7 oraz sprawozdania, o którym mowa w art. 31b ust. 1.
 - 5. Przepisy ust. 2–4 stosuje się odpowiednio do rozprowadzania programów radiowych i telewizyjnych.
 
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): dodany art. 10a*
-
-**Art. 10a.** **<Przewodniczący Krajowej Rady jest właściwym organem, o którym mowa w art. 49 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.), w zakresie spraw dotyczących platform udostępniania wideo, z wyłączeniem spraw, o których mowa w rozdziale III w sekcji 4 tego rozporządzenia.>**
+**Art. 10a.** Przewodniczący Krajowej Rady jest właściwym organem, o którym mowa w art. 49 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.), w zakresie spraw dotyczących platform udostępniania wideo, z wyłączeniem spraw, o których mowa w rozdziale III w sekcji 4 tego rozporządzenia.
 
 **Art. 11.**
 
@@ -954,7 +949,8 @@ konwencją o telewizji ponadgranicznej”, niestosującego środków dyskryminac
   - 4) dla rozpowszechniania programu telewizyjnego w sposób cyfrowy rozsiewczy naziemny w multipleksie – 25 890 000 zł.
 - 3. Opłata za udzielenie koncesji wynosi:
   - 1) dla rozpowszechniania programu radiowego w sposób rozsiewczy satelitarny – 500 zł;
-  - 2) dla rozpowszechniania programu telewizyjnego w sposób rozsiewczy satelitarny – 10 000 zł;
+  - 2) dla rozpowszechniania programu telewizyjnego w sposób rozsiewczy satelitarny
+    - – 10 000 zł;
   - 3) dla rozpowszechniania programu radiowego w sieciach telekomunikacyjnych innych niż wykorzystywane do rozpowszechniania rozsiewczego naziemnego lub rozsiewczego satelitarnego – 500 zł;
   - 4) dla rozpowszechniania programu telewizyjnego w sieciach telekomunikacyjnych innych niż wykorzystywane do rozpowszechniania rozsiewczego naziemnego lub rozsiewczego satelitarnego – 2000 zł.
 - 4. W przypadku rozpowszechniania programu radiowego lub telewizyjnego różnymi sposobami opłatę za udzielenie koncesji ustala się jako sumę należności za poszczególne sposoby rozpowszechniania tych programów.
@@ -1298,15 +1294,8 @@ konwencją o telewizji ponadgranicznej”, niestosującego środków dyskryminac
   - 2) przywrócenie dostępu do umieszczonych na tej platformie przez jej użytkownika audycji, wideo stworzonych przez użytkownika lub innych przekazów, lub
   - 3) przywrócenie użytkownikowi platformy udostępniania wideo możliwości umieszczania audycji wideo stworzonych przez użytkownika lub innych przekazów na platformie udostępniania wideo.
 - 7. W przypadku decyzji, o której mowa w ust. 6, przepisu art. 10 ust. 3 nie stosuje się.
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): dodany ust. 7a i nowe brzmienie ust. 8 w art. 47t*
-
-- 7a. **<Decyzję, o której mowa w ust. 6, Przewodniczący Krajowej Rady przekazuje do wiadomości koordynatorowi do spraw usług cyfrowych, o którym mowa w art. 15b ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną, wraz z informacją o sposobie jej wykonania przez dostawcę platformy udostępniania wideo.>**
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): dodany ust. 7a i nowe brzmienie ust. 8 w art. 47t*
-
-- 8. ~~[W zakresie uregulowanym w niniejszym rozdziale przepisów art. 14 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną nie stosuje się.]~~
-- 8. **<W zakresie uregulowanym w niniejszym rozdziale przepisu art. 6 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) nie stosuje się.>**
+- 7a. Decyzję, o której mowa w ust. 6, Przewodniczący Krajowej Rady przekazuje do wiadomości koordynatorowi do spraw usług cyfrowych, o którym mowa w art. 15b ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną, wraz z informacją o sposobie jej wykonania przez dostawcę platformy udostępniania wideo.
+- 8. W zakresie uregulowanym w niniejszym rozdziale przepisu art. 6 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) nie stosuje się.
 
 **Art. 47u.**
 

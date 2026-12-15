@@ -8,14 +8,14 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "1992-12-29",
   "data_wejscia_w_zycie": "1993-03-01",
-  "data_ostatniej_zmiany": "2026-10-16T11:50:46",
+  "data_ostatniej_zmiany": "2026-12-15T14:30:59",
   "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1722, z 2024 r. poz. 96, 1222, z 2026 r. poz. 1003, 1296.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D19930034Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1993/34/text/U/D19930034Lj.pdf",
-    "sha256": "722d7a70f4e8aae9366b64532e78237c0c98a206f92f81aa0cc97c624ddd394c",
-    "strony": 97,
+    "sha256": "4b420f3066e6053e3c8042271a03710b83026f9ab9dc3c1962aca7145bc95aca",
+    "strony": 94,
     "jednostek": 1145
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
@@ -82,9 +82,6 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1722, z 2024 r. poz. 96, 1222, z 2026 r. poz. 1003, 1296.",
-    "Dodany pkt 10a w ust. 2 w art. 6 wejdzie w życie z dn. 28.10.2026 r. (Dz. U. z 2026 r. poz. 1003).",
-    "Dodany art. 10a wejdzie w życie z dn. 6.11.2026 r. (Dz. U. z 2026 r. poz. 1296).",
-    "Dodany ust. 7a i nowe brzmienie ust. 8 w art. 47t wejdą w życie z dn. 6.11.2026 r. (Dz. U. z 2026 r. poz. 1296)."
+    "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 1722, z 2024 r. poz. 96, 1222, z 2026 r. poz. 1003, 1296."
   ]
 }

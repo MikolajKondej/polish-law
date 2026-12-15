@@ -3,7 +3,7 @@ id: "DU/2025/621"
 adres: "Dz.U. 2025 poz. 621"
 tytul: "Ustawa z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: Dz. U. z 2025 r. poz. 621, 1794, z 2026 r. poz. 203, 473, 734."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1603."
 ---
 
 # Ustawa z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej
@@ -16,12 +16,12 @@ stan_na: "Opracowano na podstawie: Dz. U. z 2025 r. poz. 621, 1794, z 2026 r. po
 
 - 1. Ustawa określa warunki dostępu cudzoziemców do rynku pracy, organy właściwe oraz tryb postępowania w tych sprawach.
 - 2. Zasady wjazdu i pobytu cudzoziemców na terytorium Rzeczypospolitej Polskiej w związku z wykonywaniem pracy oraz skutki powierzenia pracy cudzoziemcowi przebywającemu nielegalnie na terytorium Rzeczypospolitej Polskiej, inne niż kary za wykroczenia określone w przepisach art. 84 ust. 1 i 3, określają odrębne przepisy.
-- 3. Ustawa określa również szczególne działania w zakresie aktywizacji zawodowej i integracji społecznej cudzoziemców finansowane ze środków Funduszu Pracy, o którym mowa w art. 257 ust. 1 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620).
+- 3. Ustawa określa również szczególne działania w zakresie aktywizacji zawodowej i integracji społecznej cudzoziemców finansowane ze środków Funduszu Pracy, o którym mowa w art. 257 ust. 1 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620, z późn. zm.).
 - 4. Ustawy nie stosuje się do:
   - 1) pracy cudzoziemca, który jest przedsiębiorcą wpisanym do Centralnej Ewidencji i Informacji o Działalności Gospodarczej, wykonywanej na podstawie umowy cywilnoprawnej w ramach jego działalności gospodarczej;
   - 2) pełnienia funkcji przez członków misji dyplomatycznych i urzędów konsularnych państw obcych oraz innych osób zrównanych z nimi na podstawie ustaw, umów lub powszechnie ustalonych zwyczajów międzynarodowych;
-  - 3) świadczeń wolontariuszy wykonywanych na zasadach określonych w ustawie z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2024 r. poz. 1491, 1761 i 1940);
-  - 4) wykonywania zadań w ramach stażu, o którym mowa w art. 3 pkt 16a ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2024 r. poz. 769, 1222 i 1688 oraz z 2025 r. poz. 619), przez cudzoziemca, który przebywa na terytorium Rzeczypospolitej Polskiej na podstawie wizy wydanej w celu, o którym mowa w art. 60 ust. 1 pkt 13a tej ustawy, lub posiada zezwolenie na pobyt czasowy dla stażysty, o którym mowa w art. 157a tej ustawy;
+  - 3) świadczeń wolontariuszy wykonywanych na zasadach określonych w ustawie z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338 oraz z 2026 r. poz. 1040);
+  - 4) wykonywania zadań w ramach stażu, o którym mowa w art. 3 pkt 16a ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. 1079 i 1794 oraz z 2026 r. poz. 203), przez cudzoziemca, który przebywa na terytorium Rzeczypospolitej Polskiej na podstawie wizy wydanej w celu, o którym mowa w art. 60 ust. 1 pkt 13a tej ustawy, lub posiada zezwolenie na pobyt czasowy dla stażysty, o którym mowa w art. 157a tej ustawy;
   - 5) okazjonalnego, incydentalnego wykonywania na rzecz podmiotu zagranicznego czynności niemających związku z rynkiem pracy i gospodarką Rzeczypospolitej Polskiej, przez cudzoziemca, który przebywa na terytorium Rzeczypospolitej Polskiej w innym celu niż wykonywanie tych czynności, w szczególności jeżeli czynności te nie mają na celu świadczenia usług przez podmiot zagraniczny z terytorium lub na terytorium Rzeczypospolitej Polskiej i ich wykonywanie nie jest organizowane bezpośrednio lub pośrednio przez podmiot zagraniczny;
   - 6) powierzania pracy:
     - a) obywatelom państw członkowskich Unii Europejskiej lub państw członkowskich Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – stron umowy o Europejskim Obszarze Gospodarczym,
@@ -60,7 +60,7 @@ przedsiębiorców KRS”, lub spółek kapitałowych w organizacji, jeżeli cudz
 **Art. 3.**
 
 - 1. Swobodny dostęp do rynku pracy ma cudzoziemiec, który:
-  - 1) jest członkiem rodziny, w rozumieniu art. 2 pkt 4 lit. a ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2024 r. poz. 633 i 1688 oraz z 2025 r. poz. 619), obywatela państwa członkowskiego Unii Europejskiej lub państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, przebywającym z nim na terytorium Rzeczypospolitej Polskiej;
+  - 1) jest członkiem rodziny, w rozumieniu art. 2 pkt 4 lit. a ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2026 r. poz. 1065), obywatela państwa członkowskiego Unii Europejskiej lub państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, przebywającym z nim na terytorium Rzeczypospolitej Polskiej;
   - 2) jest członkiem rodziny, w rozumieniu art. 2 pkt 4 lit. b ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin, obywatela polskiego, przebywającym z nim na terytorium Rzeczypospolitej Polskiej;
   - 3) jest osobą, o której mowa w art. 19 ust. 2 i 3 lub art. 19a ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin;
   - 4) jest obywatelem Konfederacji Szwajcarskiej mającym prawo pobytu na terytorium Rzeczypospolitej Polskiej lub członkiem jego rodziny, w rozumieniu art. 2 pkt 4 lit. a ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin, przebywającym z nim na terytorium Rzeczypospolitej Polskiej;
@@ -72,16 +72,12 @@ przedsiębiorców KRS”, lub spółek kapitałowych w organizacji, jeżeli cudz
   - 10) posiada zgodę na pobyt ze względów humanitarnych w Rzeczypospolitej Polskiej;
   - 11) posiada zgodę na pobyt tolerowany w Rzeczypospolitej Polskiej;
   - 12) korzysta z ochrony czasowej w Rzeczypospolitej Polskiej;
-  - 13) posiada ważne zaświadczenie wydane na podstawie art. 35 ust. 1 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 223, 389 i 619);
+  - 13) posiada ważne zaświadczenie wydane na podstawie art. 35 ust. 1 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2026 r. poz. 862);
   - 14) posiada w Rzeczypospolitej Polskiej zezwolenie na pobyt czasowy udzielone w związku z okolicznościami, o których mowa w art. 144, art. 151 ust. 1, art. 151b ust. 1, art. 158 ust. 2 pkt 1 albo 2, art. 161 ust. 2, art. 176 lub art. 186 ust. 1 pkt 3, 4 i 7–9 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, lub posiada wizę krajową w celu prowadzenia badań naukowych lub prac rozwojowych;
   - 15) jest małżonkiem obywatela polskiego lub osoby, o której mowa w pkt 6–12 lub 14, posiadającym zezwolenie na pobyt czasowy na terytorium Rzeczypospolitej Polskiej udzielone w związku z zawarciem związku małżeńskiego;
   - 16) jest zstępnym obywatela polskiego lub osoby, o której mowa w pkt 6–12, 14 lub 15, posiadającym zezwolenie na pobyt czasowy na terytorium Rzeczypospolitej Polskiej, w wieku do 21 lat lub pozostającym na jej utrzymaniu;
   - 17) posiada zezwolenie na pobyt czasowy na terytorium Rzeczypospolitej Polskiej udzielone na podstawie art. 159 ust. 1 lub art. 161b ust. 1 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach;
-
-*Nowe brzmienie pkt 18 w ust. 1 w art. 3 wejdzie w życie z dniem określonym w komunikacie, o którym mowa w art. 17 ustawy z dn. 21.11.2025 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw (Dz. U. poz. 1794).*
-
-  - 18) ~~[przebywa na terytorium Rzeczypospolitej Polskiej na podstawie art. 108 ust. 1 pkt 2 lub art. 206 ust. 1 pkt 2 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach lub na podstawie umieszczonego w dokumencie podróży odcisku stempla, który potwierdza złożenie wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego Unii Europejskiej, jeżeli bezpośrednio przed złożeniem wniosku spełniał warunki, o których mowa w pkt 14–17.]~~
-  - 18) **<przebywa na terytorium Rzeczypospolitej Polskiej na podstawie art. 108 ust. 1 pkt 2, art. 206 ust. 1 pkt 2 lub art. 222a ust. 1 pkt 2 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, jeżeli bezpośrednio przed złożeniem wniosku spełniał warunki, o których mowa w pkt 14–17.>**
+  - 18) przebywa na terytorium Rzeczypospolitej Polskiej na podstawie art. 108 ust. 1 pkt 2, art. 206 ust. 1 pkt 2 lub art. 222a ust. 1 pkt 2 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, jeżeli bezpośrednio przed złożeniem wniosku spełniał warunki, o których mowa w pkt 14–17.
 - 2. Cudzoziemiec może wykonywać pracę:
   - 1) w ramach zezwolenia na pobyt czasowy, o którym mowa w art. 114 ust. 1 lub 1a, art. 126, art. 127, art. 137a, art. 139a ust. 1, art. 139o ust. 1 lub art. 142 ust. 3 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, lub
   - 2) w ramach korzystania z mobilności krótkoterminowej posiadacza Niebieskiej Karty UE w celu wykonywania działalności zawodowej, o której mowa w art. 3 pkt 4a ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, lub
@@ -92,14 +88,10 @@ przedsiębiorców KRS”, lub spółek kapitałowych w organizacji, jeżeli cudz
     - a) bezpośrednio przed złożeniem wniosku o udzielenie kolejnego zezwolenia na pobyt czasowy, o którym mowa w art. 139a ust. 1 lub art. 139o ust. 1 tej ustawy, przebywał na tym terytorium na podstawie tego zezwolenia i kontynuuje wykonywanie pracy, do której był uprawniony na jego podstawie, lub
     - b) wykonuje pracę w charakterze pracownika kadry kierowniczej, specjalisty lub pracownika odbywającego staż, w ramach przeniesienia wewnątrz przedsiębiorstwa, o którym mowa w art. 3 pkt 13b tej ustawy, na rzecz jednostki przyjmującej, która złożyła wniosek o udzielenie zezwolenia na pobyt czasowy, o którym mowa w art. 139o ust. 1 tej ustawy, na warunkach określonych w tym wniosku, lub
     - c) prowadzi badania naukowe lub prace rozwojowe w jednostce naukowej mającej siedzibę na terytorium Rzeczypospolitej Polskiej, zatwierdzonej przez ministra właściwego do spraw wewnętrznych na podstawie przepisów art. 151 ust. 4–5 tej ustawy, i złożył wniosek o udzielenie zezwolenia na pobyt czasowy, o którym mowa w art. 151b ust. 1 tej ustawy, na warunkach określonych w umowie, o której mowa w art. 151b ust. 1 pkt 2 tej ustawy, lub
-    - d) wykonuje pracę w zawodzie wymagającym wysokich kwalifikacji na rzecz podmiotu powierzającego mu pracę, z którym zawarł na okres przynajmniej 6 miesięcy umowę o pracę, umowę o pracę nakładczą lub umowę cywilnoprawną, na podstawie której wykonuje pracę, świadczy usługi lub pozostaje w stosunku służbowym, i złożył wniosek o udzielenie zezwolenia na pobyt czasowy, o którym mowa w art. 137a tej ustawy.
+    - d) wykonuje pracę w zawodzie wymagającym wysokich kwalifikacji na rzecz podmiotu powierzającego mu pracę, z którym zawarł na okres przynajmniej 6 miesięcy umowę o pracę, umowę o pracę nakładczą lub umowę cywilno-prawną, na podstawie której wykonuje pracę, świadczy usługi lub pozostaje w stosunku służbowym, i złożył wniosek o udzielenie zezwolenia na pobyt czasowy, o którym mowa w art. 137a tej ustawy.
 - 3. Cudzoziemiec może wykonywać pracę zgodnie z zezwoleniem na pracę lub oświadczeniem o powierzeniu pracy cudzoziemcowi wpisanym do ewidencji oświadczeń, jeżeli posiada takie zezwolenie lub oświadczenie i jest uprawniony do pobytu na terytorium Rzeczypospolitej Polskiej:
   - 1) na podstawie wizy wydanej w celu, o którym mowa w art. 60 ust. 1 pkt 3–10, 12–13b, 17–21 lub 23–24b ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, lub
-
-*Nowe brzmienie pkt 2 w ust. 3 w art. 3 wejdzie w życie z dniem określonym w komunikacie, o którym mowa w art. 17 ustawy z dn. 21.11.2025 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw (Dz. U. poz. 1794).*
-
-  - 2) ~~[na podstawie art. 108 ust. 1 pkt 2 lub art. 206 ust. 1 pkt 2 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, lub na podstawie umieszczonego w dokumencie podróży odcisku stempla, który potwierdza złożenie wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego Unii Europejskiej, jeżeli bezpośrednio przed złożeniem wniosku był uprawniony do wykonywania pracy na terytorium Rzeczypospolitej Polskiej, lub]~~
-  - 2) **<na podstawie art. 108 ust. 1 pkt 2, art. 206 ust. 1 pkt 2 lub art. 222a ust. 1 pkt 2 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, jeżeli bezpośrednio przed złożeniem wniosku był uprawniony do wykonywania pracy na terytorium Rzeczypospolitej Polskiej, lub >**
+  - 2) na podstawie art. 108 ust. 1 pkt 2, art. 206 ust. 1 pkt 2 lub art. 222a ust. 1 pkt 2 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, jeżeli bezpośrednio przed złożeniem wniosku był uprawniony do wykonywania pracy na terytorium Rzeczypospolitej Polskiej, lub
   - 3) na podstawie zezwolenia na pobyt czasowy, z wyjątkiem zezwolenia udzielonego w związku z okolicznością, o której mowa w art. 181 ust. 1 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, lub
   - 4) na podstawie dokumentu, o którym mowa w art. 61 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, określającego status członka rodziny członka misji dyplomatycznej lub urzędu konsularnego państwa obcego albo innej osoby zrównanej z nim na podstawie ustaw, umów lub powszechnie ustalonych zwyczajów międzynarodowych, pozostającego z tą osobą we wspólnocie domowej, jeżeli między Rzecząpospolitą Polską a państwem obcym lub organizacją międzynarodową zostały zawarte umowa lub porozumienie międzynarodowe w sprawie wykonywania działalności zarobkowej przez członków rodzin członków personelu misji dyplomatycznych lub urzędów konsularnych albo osób z nimi zrównanych, lub
   - 5) na podstawie dokumentu pobytowego wydanego przez inne państwo obszaru Schengen, lub
@@ -107,8 +99,8 @@ przedsiębiorców KRS”, lub spółek kapitałowych w organizacji, jeżeli cudz
 - 4. Minister właściwy do spraw pracy, na wniosek ministra właściwego do spraw wewnętrznych lub ministra właściwego do spraw zagranicznych, może określić, w drodze rozporządzenia, wykaz państw, których obywatele posiadający zezwolenie na pracę nie są uprawnieni do wykonywania pracy w czasie pobytu na terytorium Rzeczypospolitej Polskiej w ramach ruchu bezwizowego. W rozporządzeniu uwzględnia się zagrożenia bezpieczeństwa i porządku publicznego, w tym wysokie ryzyko wjazdu obywateli tych państw na terytorium państw obszaru Schengen pod pozorem wykonywania pracy na terytorium Rzeczypospolitej Polskiej.
 - 5. Cudzoziemiec, który jest uprawniony do pobytu na terytorium Rzeczypospolitej Polskiej na podstawie, o której mowa w ust. 3, lub w ramach ruchu bezwizowego, może wykonywać pracę bez zezwolenia na pracę lub oświadczenia o powierzeniu pracy cudzoziemcowi, jeżeli:
   - 1) posiada ważną Kartę Polaka lub
-  - 2) jest absolwentem szkoły ponadpodstawowej, o której mowa w art. 18 ust. 1 pkt 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2024 r. poz. 737, z późn. zm.), oraz posiada uzyskane w Rzeczypospolitej Polskiej dokumenty potwierdzające posiadanie kwalifikacji zawodowych, lub
-  - 3) jest absolwentem studiów, o którym mowa w art. 77 ust. 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, 1871 i 1897 oraz z 2025 r. poz. 619 i 620), który ukończył studia w uczelni mającej siedzibę na terytorium Rzeczypospolitej Polskiej, lub
+  - 2) jest absolwentem szkoły ponadpodstawowej, o której mowa w art. 18 ust. 1 pkt 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2026 r. poz. 820, 904, 982, 1036 i 1123), oraz posiada uzyskane w Rzeczypospolitej Polskiej dokumenty potwierdzające posiadanie kwalifikacji zawodowych, lub
+  - 3) jest absolwentem studiów, o którym mowa w art. 77 ust. 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2026 r. poz. 1362), który ukończył studia w uczelni mającej siedzibę na terytorium Rzeczypospolitej Polskiej, lub
   - 4) posiada stopień naukowy doktora nadany przez podmiot doktoryzujący działający w systemie polskiego szkolnictwa wyższego i nauki, lub
   - 5) jest doktorantem w szkole doktorskiej prowadzonej przez podmiot mający siedzibę na terytorium Rzeczypospolitej Polskiej, lub
   - 6) umowy międzynarodowe, przepisy ustawy, przepisy wydane na podstawie ust. 7 lub przepisy innych ustaw dopuszczają wykonywanie pracy bez konieczności posiadania zezwolenia na pracę.
@@ -123,7 +115,7 @@ przedsiębiorców KRS”, lub spółek kapitałowych w organizacji, jeżeli cudz
 - 1. Podmiot powierzający pracę cudzoziemcowi pozyskuje od cudzoziemca jego dane osobowe, o których mowa w art. 9 ust. 1 pkt 3 albo art. 62 ust. 1 pkt 2, oraz kopie dokumentów zawierających te dane w celu potwierdzenia jego tożsamości i uzyskania lub potwierdzenia uprawnienia do jego zatrudnienia.
 - 2. Podmiot powierzający pracę cudzoziemcowi żąda od cudzoziemca przedstawienia przed rozpoczęciem pracy ważnego dokumentu uprawniającego do pobytu na terytorium Rzeczypospolitej Polskiej.
 - 3. Podmiot powierzający pracę cudzoziemcowi może żądać od cudzoziemca przedstawienia dokumentu uprawniającego do pobytu na terytorium Rzeczypospolitej Polskiej przez okres wykonywania pracy przez cudzoziemca.
-- 4. Podmiot powierzający pracę cudzoziemcowi przechowuje kopie dokumentów uprawniających do pobytu na tery-torium Rzeczypospolitej Polskiej przez cały okres wykonywania pracy przez cudzoziemca oraz przez okres, o którym mowa w ust. 6.
+- 4. Podmiot powierzający pracę cudzoziemcowi przechowuje kopie dokumentów uprawniających do pobytu na terytorium Rzeczypospolitej Polskiej przez cały okres wykonywania pracy przez cudzoziemca oraz przez okres, o którym mowa w ust. 6.
 - 5. Przepisów ust. 2–4 nie stosuje się do cudzoziemca, o którym mowa w art. 3 ust. 1 pkt 1–5.
 - 6. Podmiot powierzający pracę cudzoziemcowi przetwarza dane osobowe cudzoziemca przez okres wykonywania pracy przez cudzoziemca, a także przez okres 2 lat, licząc od końca roku kalendarzowego, w którym stosunek prawny będący podstawą zatrudnienia cudzoziemca uległ rozwiązaniu lub wygasł, chyba że odrębne przepisy przewidują dłuższy okres przechowywania dokumentacji dotyczącej zatrudnienia.
 - 7. Podmiot powierzający pracę cudzoziemcowi przetwarza dane osobowe cudzoziemca w sposób zapewniający ich bezpieczeństwo, w tym ochronę przed niedozwolonym lub niezgodnym z prawem przetwarzaniem oraz przypadkową utratą, zniszczeniem lub uszkodzeniem.
@@ -133,7 +125,7 @@ przedsiębiorców KRS”, lub spółek kapitałowych w organizacji, jeżeli cudz
 - 1. Powierzenie pracy cudzoziemcowi wymaga zawarcia z cudzoziemcem umowy w formie pisemnej przed dopuszczeniem go do pracy, z wyjątkiem przypadków, o których mowa w art. 6 ust. 1 pkt 2.
 - 2. Jeżeli umowa, o której mowa w ust. 1, będzie sporządzona w języku polskim, a cudzoziemiec nie posługuje się językiem polskim, podmiot powierzający pracę cudzoziemcowi przed podpisaniem umowy przedstawia cudzoziemcowi treść tej umowy na piśmie w wersji dla niego zrozumiałej i przechowuje ją przez okres, o którym mowa w art. 4 ust. 6.
 - 3. Jeżeli umowa, o której mowa w ust. 1, jest sporządzona w języku obcym, podmiot powierzający pracę cudzoziemcowi przechowuje jej tłumaczenie na język polski dokonane przez tłumacza przysięgłego wpisanego na listę tłumaczy przysięgłych prowadzoną przez Ministra Sprawiedliwości, przez okres, o którym mowa w art. 4 ust. 6.
-- 4. Podmiot powierzający pracę cudzoziemcowi na podstawie stosunku pracy, stosunku służbowego, umowy o pracę nakładczą, umowy cywilnoprawnej lub w okresie członkostwa w rolniczej spółdzielni produkcyjnej, spółdzielni kółek rolniczych lub spółdzielni usług rolniczych, informuje go w formie pisemnej, w języku zrozumiałym dla cudzoziemca, o prawie wstępowania do związków zawodowych, przysługującym mu na podstawie ustawy z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2025 r. poz. 440). Przepisy ust. 2 i 3 stosuje się odpowiednio.
+- 4. Podmiot powierzający pracę cudzoziemcowi na podstawie stosunku pracy, stosunku służbowego, umowy o pracę nakładczą, umowy cywilnoprawnej lub w okresie członkostwa w rolniczej spółdzielni produkcyjnej, spółdzielni kółek rolniczych lub spółdzielni usług rolniczych, informuje go w formie pisemnej, w języku zrozumiałym dla cudzoziemca, o prawie wstępowania do związków zawodowych, przysługującym mu na podstawie ustawy z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2026 r. poz. 549 i 1340). Przepisy ust. 2 i 3 stosuje się odpowiednio.
 
 **Art. 5a.**
 
@@ -175,7 +167,7 @@ przedsiębiorców KRS”, lub spółek kapitałowych w organizacji, jeżeli cudz
   - 4) Straży Granicznej,
   - 5) Zakładowi Ubezpieczeń Społecznych,
   - 6) Głównemu Urzędowi Statystycznemu
-- 9. Zakład Ubezpieczeń Społecznych udostępnia dane o objęciu ubezpieczeniami społecznymi cudzoziemca, którego dotyczy powiadomienie o powierzeniu pracy cudzoziemcowi, lub o zgłoszeniu umowy o dzieło, o której mowa w art. 36 ust. 17 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199), zawartej z tym cudzoziemcem, w drodze teletransmisji danych:
+- 9. Zakład Ubezpieczeń Społecznych udostępnia dane o objęciu ubezpieczeniami społecznymi cudzoziemca, którego dotyczy powiadomienie o powierzeniu pracy cudzoziemcowi, lub o zgłoszeniu umowy o dzieło, o której mowa w art. 36 ust. 17 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 1474), zawartej z tym cudzoziemcem, w drodze teletransmisji danych:
   – w celu realizacji ich zadań ustawowych.
   - 1) ministrowi właściwemu do spraw pracy,
   - 2) Państwowej Inspekcji Pracy,
@@ -193,7 +185,7 @@ przedsiębiorców KRS”, lub spółek kapitałowych w organizacji, jeżeli cudz
   - 3) jest pracownikiem podmiotu zagranicznego i będzie delegowany na terytorium Rzeczypospolitej Polskiej w celu wykonywania pracy, lub
   - 4) będzie wykonywał pracę na terytorium Rzeczypospolitej Polskiej w zakresie działalności określonych w przepisach wydanych na podstawie art. 45 ust. 2 (pracę sezonową).
 - 2. Oświadczenie o powierzeniu pracy cudzoziemcowi wpisuje się do ewidencji oświadczeń, jeżeli cudzoziemiec jest obywatelem państwa określonego w przepisach wydanych na podstawie art. 3 ust. 8 pkt 1 i będzie wykonywał pracę na terytorium Rzeczypospolitej Polskiej na podstawie umowy z polskim podmiotem powierzającym pracę cudzoziemcowi, a w przypadku kierowania tego cudzoziemca przez podmiot powierzający pracę cudzoziemcowi do innego podmiotu – na podstawie umowy z agencją pracy tymczasowej.
-- 3. W sprawach, w których organem właściwym jest starosta, może on, w formie pisemnej, upoważnić dyrektora powiatowego urzędu pracy lub na jego wniosek innych pracowników tego urzędu do załatwiania w jego imieniu spraw określonych w ustawie, w tym wydawania decyzji administracyjnych i postanowień w trybie przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572).
+- 3. W sprawach, w których organem właściwym jest starosta, może on, w formie pisemnej, upoważnić dyrektora powiatowego urzędu pracy lub na jego wniosek innych pracowników tego urzędu do załatwiania w jego imieniu spraw określonych w ustawie, w tym wydawania decyzji administracyjnych i postanowień w trybie przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
 
 **Art. 7.**
 
@@ -223,7 +215,7 @@ przedsiębiorców KRS”, lub spółek kapitałowych w organizacji, jeżeli cudz
     - g) numer identyfikacyjny REGON – w przypadku polskiego podmiotu powierzającego pracę cudzoziemcowi prowadzącego działalność gospodarczą,
     - h) numer PESEL – w przypadku osoby fizycznej,
     - i) numer wpisu do rejestru agencji zatrudnienia – w przypadku polskiego podmiotu powierzającego pracę cudzoziemcowi prowadzącego agencję zatrudnienia świadczącą usługi pracy tymczasowej,
-    - j) rodzaj działalności, w zakresie której cudzoziemiec będzie wykonywał pracę, określony według klasyfikacji ustalonej w przepisach wydanych na podstawie art. 40 ust. 2 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799);
+    - j) rodzaj działalności, w zakresie której cudzoziemiec będzie wykonywał pracę, określony według klasyfikacji ustalonej w przepisach wydanych na podstawie art. 40 ust. 2 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2026 r. poz. 851);
   - 2) w przypadkach, o których mowa w art. 6 ust. 1 pkt 3 – dane osoby przebywającej na terytorium Rzeczypospolitej Polskiej, posiadającej dokumenty potwierdzające wypełnienie wymogów określonych w art. 41 pkt 2 i 3 i upoważnionej do reprezentowania zagranicznego podmiotu powierzającego pracę cudzoziemcowi wobec wojewody i innych organów, o których mowa w art. 17 ust. 1 pkt 9, obejmujące:
     - a) imię (imiona) i nazwisko,
     - b) obywatelstwo,
@@ -252,7 +244,7 @@ przedsiębiorców KRS”, lub spółek kapitałowych w organizacji, jeżeli cudz
   - 2) dokumenty potwierdzające okoliczności określone we wniosku o wydanie zezwolenia na pracę oraz okoliczności uzasadniające wydanie zezwolenia na pracę, a także potwierdzające dokonanie opłaty, o której mowa w art. 10 ust. 1.
 - 5. Oświadczenie, o którym mowa w ust. 4 pkt 1, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem
 świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
-- 6. Oświadczenie, o którym mowa w ust. 4 pkt 1, podmiot powierzający pracę cudzoziemcowi podpisuje nie wcześniej niż 30 dni przed dniem złożenia wniosku o wydanie zezwolenia na pracę.
+- 6. Oświadczenie, o którym mowa w ust. 4 pkt 1, podmiot powierzający pracę cudzoziemcowi podpisuje niewcześniej niż 30 dni przed dniem złożenia wniosku o wydanie zezwolenia na pracę.
 
 **Art. 10.**
 
@@ -260,7 +252,7 @@ przedsiębiorców KRS”, lub spółek kapitałowych w organizacji, jeżeli cudz
 - 2. Opłata wniesiona w związku z wnioskiem o wydanie zezwolenia na pracę w przypadkach, o którym mowa w art. 6 ust. 1 pkt 1–3, stanowi dochód budżetu państwa.
 - 3. Opłata wniesiona w związku z wnioskiem o wydanie lub przedłużenie zezwolenia na pracę w przypadku, o którym mowa w art. 6 ust. 1 pkt 4, stanowi dochód budżetu państwa i dochód powiatu w częściach równych.
 - 4. Opłata, o której mowa w ust. 1, nie podlega zwrotowi, chyba że na podstawie art. 13 ust. 1 pkt 4 albo 5 odmówiono wydania zezwolenia na pracę.
-- 5. Minister właściwy do spraw pracy określi, w drodze rozporządzenia, wysokość opłaty, o której mowa w ust. 1, nie większą niż:
+- 5. Minister właściwy do spraw pracy określi, w drodze rozporządzenia, wysokość opłaty, o której mowa w ust. 1, niewiększą niż:
   – biorąc pod uwagę okres wykonywania pracy przez cudzoziemca oraz szacowany przeciętny koszt postępowania w sprawie wydania zezwolenia na pracę.
   - 1) wysokość minimalnego wynagrodzenia za pracę, o którym mowa w przepisach o minimalnym wynagrodzeniu za pracę, w przypadkach, o których mowa w art. 6 ust. 1 pkt 1–3,
   - 2) 10 % minimalnego wynagrodzenia za pracę, o którym mowa w przepisach o minimalnym wynagrodzeniu za pracę, w przypadku, o którym mowa w art. 6 ust. 1 pkt 4
@@ -280,7 +272,7 @@ przedsiębiorców KRS”, lub spółek kapitałowych w organizacji, jeżeli cudz
     - b) w toku postępowania zeznał nieprawdę lub zataił prawdę, lub podrobił lub przerobił dokument w celu użycia go jako autentycznego, lub takiego dokumentu jako autentycznego używał, lub
     - c) został prawomocnie ukarany za wykroczenie określone w art. 84 ust. 3–5, lub
     - d) w ciągu 2 lat od prawomocnego ukarania za wykroczenie, o którym mowa w art. 84 ust. 1, został ponownie prawo-mocnie ukarany za czyn określony w tym przepisie, lub
-    - e) został prawomocnie skazany za przestępstwo, o którym mowa w art. 218– 221 lub art. 225 § 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383), lub
+    - e) został prawomocnie skazany za przestępstwo, o którym mowa w art. 218– 221 lub art. 225 § 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2026 r. poz. 1342 i 1466), lub
     - f) został prawomocnie skazany za przestępstwo, o którym mowa w art. 270, art. 271, art. 272, art. 273 lub art. 275 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny, lub
     - g) został prawomocnie skazany za przestępstwo, o którym mowa w art. 189a ustawy z dnia 6 czerwca 1997 r. – Kodeks karny, lub skazany w innym państwie za przestępstwo, o którym mowa w Protokole o zapobieganiu, zwalczaniu oraz karaniu za handel ludźmi, w szczególności kobietami i dziećmi, uzupełniającym Konwencję Narodów Zjednoczonych przeciwko międzynarodowej przestępczości zorganizowanej, przyjętym przez Zgromadzenie Ogólne Narodów Zjednoczonych dnia 15 listopada 2000 r. (Dz. U. z 2005 r. poz. 160), lub
     - h) nie dopełnia obowiązków wynikających z art. 17 ust. 4 lub 5, lub
@@ -321,7 +313,7 @@ przedsiębiorców KRS”, lub spółek kapitałowych w organizacji, jeżeli cudz
 
 **Art. 14.** Wydania zezwolenia na pracę można odmówić, jeżeli z informacji posiadanych przez organ rozpatrujący wniosek o wydanie zezwolenia na pracę wynika, że podmiot powierzający pracę cudzoziemcowi nie dopełnił obowiązków związanych z powierzeniem pracy cudzoziemcowi lub innym osobom lub obowiązków związanych z prowadzeniem działalności.
 
-**Art. 15.** Zezwolenie na pracę wydaje się na czas określony nie dłuższy niż 3 lata.
+**Art. 15.** Zezwolenie na pracę wydaje się na czas określony niedłuższy niż 3 lata.
 
 **Art. 16.** Uzyskanie zezwolenia na pracę nie zwalnia z wymogów określonych odrębnymi przepisami, od których spełnienia jest uzależnione wykonywanie zawodów regulowanych lub działalności regulowanej.
 
@@ -330,8 +322,8 @@ przedsiębiorców KRS”, lub spółek kapitałowych w organizacji, jeżeli cudz
 - 1. Podmiot powierzający pracę cudzoziemcowi, któremu wydano zezwolenie na pracę:
   - 1) uwzględnia w umowie z cudzoziemcem warunki określone w zezwoleniu na pracę lub zmianę warunków, która nie wymaga zmiany lub uzyskania nowego zezwolenia na pracę;
   - 2) przekazuje organowi, który wydał zezwolenie na pracę, umowę z cudzoziemcem w języku polskim za pomocą systemu teleinformatycznego, o którym mowa w art. 26 ust. 1 pkt 7 lit. a ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia, lub kopię umowy z cudzoziemcem w języku polskim za pomocą systemu teleinformatycznego, o którym mowa w art. 26 ust. 1 pkt 7 lit. b ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia, przed powierzeniem pracy cudzoziemcowi, a w przypadku gdy cudzoziemcowi powierzono pracę na podstawie umowy o pomocy przy zbiorach – w terminie 7 dni od dnia powierzenia pracy;
-  - 3) w przypadku, o którym mowa w art. 6 ust. 1 pkt 1, dostosowuje wysokość wynagrodzenia cudzoziemca do kwoty nie niższej niż aktualna wysokość minimalnego wynagrodzenia za pracę lub kwota określona według minimalnej stawki godzinowej, o których mowa w przepisach o minimalnym wynagrodzeniu za pracę;
-  - 4) w przypadku, o którym mowa w art. 6 ust. 1 pkt 3, dostosowuje wysokość wynagrodzenia cudzoziemca do kwoty nie niższej niż 70 % aktualnej wysokości przeciętnego miesięcznego wynagrodzenia w województwie, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 30 ust. 2 ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa (Dz. U. z 2024 r. poz. 1440 i 1635);
+  - 3) w przypadku, o którym mowa w art. 6 ust. 1 pkt 1, dostosowuje wysokość wynagrodzenia cudzoziemca do kwoty nieniższej niż aktualna wysokość minimalnego wynagrodzenia za pracę lub kwota określona według minimalnej stawki godzinowej, o których mowa w przepisach o minimalnym wynagrodzeniu za pracę;
+  - 4) w przypadku, o którym mowa w art. 6 ust. 1 pkt 3, dostosowuje wysokość wynagrodzenia cudzoziemca do kwoty nieniższej niż 70 % aktualnej wysokości przeciętnego miesięcznego wynagrodzenia w województwie, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 30 ust. 2 ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa (Dz. U. z 2026 r. poz. 1242);
   - 5) podwyższa wynagrodzenie cudzoziemca proporcjonalnie do zwiększenia wymiaru czasu pracy cudzoziemca zatrudnionego w niepełnym wymiarze czasu pracy lub liczby godzin, w których cudzoziemiec wykonuje pracę na podstawie umowy cywilnoprawnej;
   - 6) informuje cudzoziemca o działaniach podejmowanych w związku z postępowaniem w sprawie zezwolenia na pracę;
   - 7) przekazuje cudzoziemcowi decyzje o wydaniu, zmianie lub uchyleniu zezwolenia na pracę, a także informację o odmowie wydania zezwolenia na pracę;
@@ -411,7 +403,7 @@ przedsiębiorców KRS”, lub spółek kapitałowych w organizacji, jeżeli cudz
 **Art. 27.** Wojewoda rozpatrując wnioski o wydanie zezwolenia na pracę cudzoziemca na rzecz polskiego podmiotu powierzającego pracę cudzoziemcowi uwzględnia w kolejności wnioski:
 
 - 1) przedsiębiorców określonych w wykazie, o którym mowa w art. 28 ust. 1;
-- 2) o wydanie kolejnego zezwolenia na pracę dla tego samego polskiego podmiotu powierzającego pracę cudzoziemcowi i dla tego samego cudzoziemca w wymiarze czasu pracy nie niższym i za wynagrodzeniem nie niższym niż określone w uprzednio wydanym zezwoleniu na pracę, ważnym w dniu złożenia kolejnego wniosku o wydanie zezwolenia na pracę;
+- 2) o wydanie kolejnego zezwolenia na pracę dla tego samego polskiego podmiotu powierzającego pracę cudzoziemcowi i dla tego samego cudzoziemca w wymiarze czasu pracy nieniższym i za wynagrodzeniem nieniższym niż określone w uprzednio wydanym zezwoleniu na pracę, ważnym w dniu złożenia kolejnego wniosku o wydanie zezwolenia na pracę;
 - 3) dotyczące cudzoziemców mających wykonywać pracę w zawodach określonych w wykazie, o którym mowa w art. 29 ust. 1;
 - 4) pozostałe.
 
@@ -422,9 +414,9 @@ przedsiębiorców”.
 - 2. Wykaz przedsiębiorców prowadzony jest w systemie teleinformatycznym.
 - 3. Wykaz przedsiębiorców obejmuje:
   – zwanych dalej „przedsiębiorcami korzystającymi ze wsparcia”.
-  - 1) przedsiębiorców korzystających ze wsparcia inwestycji o istotnym znaczeniu dla gospodarki na podstawie przepisów wydanych na podstawie art. 19 ust. 2 ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198),
+  - 1) przedsiębiorców korzystających ze wsparcia inwestycji o istotnym znaczeniu dla gospodarki na podstawie przepisów wydanych na podstawie art. 19 ust. 2 ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2026 r. poz. 1366),
   - 2) przedsiębiorców korzystających ze wsparcia nowych inwestycji w rozumieniu art. 2 pkt 1 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469),
-  - 3) przedsiębiorców korzystających ze wsparcia na projekty inwestycyjne o znaczeniu strategicznym dla przejścia na gospodarkę o zerowej emisji netto w rozumieniu art. 53 ust. 2 ustawy z dnia 7 lipca 2023 r. o przygotowaniu i realizacji inwestycji w zakresie Krajowego Centrum Przetwarzania Danych (Dz. U. poz. 1501)
+  - 3) przedsiębiorców korzystających ze wsparcia na projekty inwestycyjne o znaczeniu strategicznym dla przejścia na gospodarkę o zerowej emisji netto w rozumieniu art. 53 ust. 2 ustawy z dnia 7 lipca 2023 r. o przygotowaniu i realizacji inwestycji w zakresie Krajowego Centrum Przetwarzania Danych (Dz. U. poz. 1501 oraz z 2026 r. poz. 815)
 - 4. Wykaz przedsiębiorców zawiera:
   - 1) firmę przedsiębiorcy korzystającego ze wsparcia;
   - 2) numer identyfikacyjny REGON przedsiębiorcy korzystającego ze wsparcia;
@@ -499,19 +491,16 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
 
 - 1. Polski podmiot powierzający pracę cudzoziemcowi może powierzyć cudzoziemcowi pracę o innym charakterze lub na innym stanowisku niż określone w zezwoleniu na pracę na rzecz polskiego podmiotu powierzającego pracę cudzoziemcowi na okresy łącznie nieprzekraczające 30 dni w roku kalendarzowym, jeżeli są spełnione pozostałe warunki określone w zezwoleniu na pracę i jeżeli uprzednio powiadomi wojewodę, który wydał zezwolenie na pracę, za pomocą systemu teleinformatycznego, o którym mowa w art. 26 ust. 1 pkt 7 lit. b ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia.
 - 2. Poza przypadkami, o których mowa w art. 18 ust. 1, zmiana lub wydanie nowego zezwolenia na pracę na rzecz polskiego podmiotu powierzającego pracę cudzoziemcowi nie są wymagane, jeżeli:
-  - 1) nastąpiła zmiana warunków pracy cudzoziemca na zasadach określonych przepisami art. 9¹ lub art. 231a ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277) lub art. 4 ustawy z dnia 11 października 2013 r. o szczególnych rozwiązaniach związanych z ochroną miejsc pracy (Dz. U. z 2025 r. poz. 5 i 620);
-  - 2) zwiększono wymiar czasu pracy określony w zezwoleniu na pracę nie więcej niż do pełnego wymiaru czasu pracy, przy jednoczesnym proporcjonalnym zwiększeniu wynagrodzenia;
-
-*Zmiana od 8.07.2026 r. (Dz. U. 2026 poz. 473): dodany pkt 3 w ust. 2 w art. 33*
-
-  - 3) **<polski podmiot powierzający pracę cudzoziemcowi i cudzoziemiec zawarli umowę o pracę zamiast umowy cywilnoprawnej albo w decyzji, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy (Dz. U. z 2024 r. poz. 1712, z późn. zm.5)), stwierdzono istnienie stosunku pracy.>**
+  - 1) nastąpiła zmiana warunków pracy cudzoziemca na zasadach określonych przepisami art. 9¹ lub art. 23¹ᵃ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245) lub art. 4 ustawy z dnia 11 października 2013 r. o szczególnych rozwiązaniach związanych z ochroną miejsc pracy (Dz. U. z 2025 r. poz. 1694);
+  - 2) zwiększono wymiar czasu pracy określony w zezwoleniu na pracę niewięcej niż do pełnego wymiaru czasu pracy, przy jednoczesnym proporcjonalnym zwiększeniu wynagrodzenia;
+  - 3) polski podmiot powierzający pracę cudzoziemcowi i cudzoziemiec zawarli umowę o pracę zamiast umowy cywilnoprawnej albo w decyzji, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy (Dz. U. z 2024 r. poz. 1712, z późn. zm.), stwierdzono istnienie stosunku pracy.
 
 **Art. 34.**
 
-- 1. Zezwolenie na pracę cudzoziemca na rzecz polskiego podmiotu powierzającego pracę cudzoziemcowi wydaje się na czas określony, nie dłuższy niż 1 rok, jeżeli:
+- 1. Zezwolenie na pracę cudzoziemca na rzecz polskiego podmiotu powierzającego pracę cudzoziemcowi wydaje się na czas określony, niedłuższy niż 1 rok, jeżeli:
   - 1) wniosek o wydanie zezwolenia na pracę jest złożony przez polski podmiot powierzający pracę cudzoziemcowi prowadzący działalność gospodarczą przez okres krótszy niż 1 rok lub
   - 2) czas pracy nie będzie przekraczał 1/2 pełnego wymiaru czasu pracy lub 20 godzin tygodniowo.
-- 2. Zezwolenie na pracę cudzoziemca w charakterze pracownika tymczasowego wydaje się na czas nie dłuższy niż określony przepisami art. 20 ustawy z dnia 9 lipca 2003 r. o zatrudnianiu pracowników tymczasowych.
+- 2. Zezwolenie na pracę cudzoziemca w charakterze pracownika tymczasowego wydaje się na czas niedłuższy niż określony przepisami art. 20 ustawy z dnia 9 lipca 2003 r. o zatrudnianiu pracowników tymczasowych.
 
 ## Rozdział 3 **Zezwolenie na pracę w związku z pełnieniem określonej funkcji**
 
@@ -524,7 +513,7 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
   - 2) osoby prowadzącej sprawy spółki komandytowej lub komandytowo-akcyjnej lub reprezentującej taką spółkę;
   - 3) prokurenta.
 - 2. Zezwolenie na pracę w związku z pełnieniem określonej funkcji wydaje się, jeżeli polski podmiot powierzający pracę cudzoziemcowi:
-  - 1) w roku podatkowym poprzedzającym złożenie wniosku o wydanie zezwolenia na pracę osiągnął dochód nie niższy niż 12-krotność aktualnego w dniu złożenia wniosku, przeciętnego miesięcznego wynagrodzenia w województwie, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 30 ust. 2 ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa, oraz
+  - 1) w roku podatkowym poprzedzającym złożenie wniosku o wydanie zezwolenia na pracę osiągnął dochód nieniższy niż 12-krotność aktualnego w dniu złożenia wniosku, przeciętnego miesięcznego wynagrodzenia w województwie, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 30 ust. 2 ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa, oraz
   - 2) przez co najmniej okres 1 roku poprzedzającego złożenie wniosku o wydanie zezwolenia na pracę zatrudnia na czas nieokreślony i w pełnym wymiarze czasu pracy co najmniej 2 pracowników w rozumieniu przepisów ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, będących obywatelami polskimi lub osobami, o których mowa w art. 1 ust. 4 pkt 6 lub art. 3 ust. 1.
 - 3. Jeżeli polski podmiot powierzający pracę cudzoziemcowi nie spełnia warunków określonych w ust. 2, zezwolenie na pracę w związku z pełnieniem określonej funkcji może być wydane, jeżeli polski podmiot powierzający pracę cudzoziemcowi wykaże, że posiadane przez niego środki lub prowadzone działania, w szczególności działalność przyczyniająca się do wzrostu inwestycji, transferu technologii, wprowadzania korzystnych innowacji lub tworzenia miejsc pracy, pozwolą na spełnienie w przyszłości warunków określonych w ust. 2.
 
@@ -535,7 +524,7 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
 - 3) funkcję;
 - 4) okres ważności zezwolenia.
 
-**Art. 38.** Zezwolenie na pracę w związku z pełnieniem określonej funkcji wydaje się na czas określony, nie dłuższy niż 1 rok, jeżeli polski podmiot powierzający pracę cudzoziemcowi prowadzi działalność gospodarczą na terytorium Rzeczypospolitej Polskiej przez okres krótszy niż 1 rok lub nie spełnia warunków, o których mowa w art. 36 ust. 2.
+**Art. 38.** Zezwolenie na pracę w związku z pełnieniem określonej funkcji wydaje się na czas określony, niedłuższy niż 1 rok, jeżeli polski podmiot powierzający pracę cudzoziemcowi prowadzi działalność gospodarczą na terytorium Rzeczypospolitej Polskiej przez okres krótszy niż 1 rok lub nie spełnia warunków, o których mowa w art. 36 ust. 2.
 
 **Art. 39.** Zezwolenie na pracę w związku z pełnieniem określonej funkcji nie jest wymagane, jeżeli cudzoziemiec przebywa na terytorium Rzeczypospolitej Polskiej przez okres nieprzekraczający łącznie 6 miesięcy w ciągu kolejnych 12 miesięcy w związku z pełnieniem funkcji w zarządzie osoby prawnej wpisanej do rejestru przedsiębiorców lub spółki kapitałowej w organizacji albo w związku z reprezentacją lub prowadzeniem spraw spółki komandytowej lub komandytowo-akcyjnej, albo w związku z udzieloną mu prokurą.
 
@@ -544,13 +533,13 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
 **Art. 40.**
 
 - 1. Zezwolenie na pracę w związku z delegowaniem cudzoziemca przez podmiot zagraniczny na terytorium Rzeczypospolitej Polskiej wydaje się, jeżeli cudzoziemiec jest zatrudniony przez podmiot zagraniczny, wykonuje pracę poza terytorium Rzeczypospolitej Polskiej dla tego podmiotu i będzie delegowany do pracy na terytorium Rzeczypospolitej Polskiej:
-  - 1) w oddziale, zakładzie lub przedstawicielstwie podmiotu zagranicznego albo w podmiocie pozostającym z podmiotem zagranicznym w stosunku dominacji lub zależności, lub w stosunku powiązania w rozumieniu art. 4 § 1 pkt 4 i 5 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96);
+  - 1) w oddziale, zakładzie lub przedstawicielstwie podmiotu zagranicznego albo w podmiocie pozostającym z podmiotem zagranicznym w stosunku dominacji lub zależności, lub w stosunku powiązania w rozumieniu art. 4 § 1 pkt 4 i 5 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96 oraz z 2026 r. poz. 176, 187, 644 i 1440);
   - 2) w celu wykonania przez podmiot zagraniczny usługi eksportowej;
   - 3) w innym celu niż wskazany w pkt 1 i w innym celu niż świadczenie usług.
 - 2. Wszczęcia postępowania w sprawie wydania zezwolenia na pracę w związku z delegowaniem cudzoziemca przez podmiot zagraniczny na terytorium Rzeczypospolitej Polskiej odmawia się, a wszczęte postępowanie umarza, jeżeli cudzoziemiec będzie wykonywał pracę:
   - 1) w zakresie działalności określonych w przepisach wydanych na podstawie art. 45 ust. 2;
   - 2) w przypadkach, o których mowa w art. 2 pkt 9 lit. c–e.
-- 3. Usługa eksportowa, o której mowa w ust. 1 pkt 2, oznacza usługę o charakterze tymczasowym i okazjonalnym wykonywaną przez podmiot zagraniczny, który na terytorium Rzeczypospolitej Polskiej nie prowadzi działalności gospodarczej w rozumieniu art. 3 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, 1222 i 1871 oraz z 2025 r. poz. 222).
+- 3. Usługa eksportowa, o której mowa w ust. 1 pkt 2, oznacza usługę o charakterze tymczasowym i okazjonalnym wykonywaną przez podmiot zagraniczny, który na terytorium Rzeczypospolitej Polskiej nie prowadzi działalności gospodarczej w rozumieniu art. 3 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2026 r. poz. 1484).
 - 4. Zezwolenie na pracę w związku z delegowaniem cudzoziemca przez podmiot zagraniczny na terytorium Rzeczypospolitej Polskiej:
   - 1) w przypadku, o którym mowa w ust. 1 pkt 1, wydaje wojewoda właściwy ze względu na siedzibę podmiotu, do którego cudzoziemiec jest delegowany;
   - 2) w przypadku, o którym mowa w ust. 1 pkt 2, wydaje wojewoda właściwy ze względu na siedzibę lub miejsce stałego pobytu podmiotu, na rzecz którego jest świadczona usługa, a jeżeli podmiot ten ma siedzibę lub miejsce stałego pobytu poza terytorium Rzeczypospolitej Polskiej – ze względu na główne miejsce wykonywania pracy przez cudzoziemca na terytorium Rzeczypospolitej Polskiej;
@@ -559,7 +548,7 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
 
 **Art. 41.** Zezwolenie na pracę w związku z delegowaniem cudzoziemca przez podmiot zagraniczny na terytorium Rzeczypospolitej Polskiej wydaje się, jeżeli:
 
-- 1) wykonywanie pracy przez cudzoziemca będzie odbywało się na warunkach zgodnych z art. 4 ust. 1 i ust. 2 pkt 1–8 oraz art. 5 ustawy z dnia 10 czerwca 2016 r. o delegowaniu pracowników w ramach świadczenia usług (Dz. U. z 2024 r. poz. 73);
+- 1) wykonywanie pracy przez cudzoziemca będzie odbywało się na warunkach zgodnych z art. 4 ust. 1 i ust. 2 pkt 1–8 oraz art. 5 ustawy z dnia 10 czerwca 2016 r. o delegowaniu pracowników w ramach świadczenia usług (Dz. U. z 2025 r. poz. 1682);
 - 2) wysokość wynagrodzenia, która będzie przysługiwała cudzoziemcowi za wykonywanie pracy, nie będzie niższa niż 70 % aktualnego w dniu złożenia wniosku przeciętnego miesięcznego wynagrodzenia w województwie, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 30 ust. 2 ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa;
 - 3) podmiot zagraniczny wskazał osobę przebywającą na terytorium Rzeczypospolitej Polskiej, posiadającą dokumenty potwierdzające wypełnienie obowiązków określonych w pkt 1 i 2, działającą w imieniu tego podmiotu i upoważnioną do jego reprezentowania wobec wojewody i innych organów, o których mowa w art. 17 ust. 1 pkt 9.
 
@@ -574,7 +563,7 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
   - 6) okres ważności zezwolenia.
 - 2. W przypadkach, o których mowa w art. 40 ust. 1 pkt 1 i 2, w zezwoleniu na pracę cudzoziemca określa się podmiot, do którego cudzoziemiec jest delegowany, lub odbiorcę usługi.
 
-**Art. 43.** W przypadku gdy cudzoziemiec będzie delegowany do oddziału, zakładu lub przedstawicielstwa podmiotu zagranicznego albo do podmiotu pozostającego z podmiotem zagranicznym w stosunku dominacji lub zależności, lub w stosunku powiązania w rozumieniu art. 4 § 1 pkt 4 i 5 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych, prowadzącego działalność gospodarczą na terytorium Rzeczypospolitej Polskiej przez okres krótszy niż 1 rok, zezwolenie na pracę wydaje się na czas określony, nie dłuższy niż 1 rok.
+**Art. 43.** W przypadku gdy cudzoziemiec będzie delegowany do oddziału, zakładu lub przedstawicielstwa podmiotu zagranicznego albo do podmiotu pozostającego z podmiotem zagranicznym w stosunku dominacji lub zależności, lub w stosunku powiązania w rozumieniu art. 4 § 1 pkt 4 i 5 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych, prowadzącego działalność gospodarczą na terytorium Rzeczypospolitej Polskiej przez okres krótszy niż 1 rok, zezwolenie na pracę wydaje się na czas określony, niedłuższy niż 1 rok.
 
 **Art. 44.** Zezwolenie na pracę nie jest wymagane, jeżeli cudzoziemiec:
 
@@ -603,7 +592,7 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
 
 **Art. 48.** Wnioski o wydanie zezwolenia na pracę sezonową rozpatruje się z uwzględnieniem pierwszeństwa wniosków dotyczących pracy cudzoziemców, którzy co najmniej raz w okresie 5 lat poprzedzających złożenie wniosku wykonywali pracę na rzecz danego polskiego podmiotu powierzającego pracę cudzoziemcowi na podstawie zezwolenia na pracę sezonową, jeżeli praca będzie wykonywana na podstawie umowy o pracę.
 
-**Art. 49.** Jeżeli wniosek o wydanie zezwolenia na pracę sezonową dotyczy cudzoziemca przebywającego na terytorium Rzeczypospolitej Polskiej na podstawie innego dokumentu niż wiza wydana w celu wykonywania pracy sezonowej lub w ramach ruchu bezwizowego bez związku z wnioskiem wpisanym do ewidencji wniosków w sprawie pracy sezonowej, o której mowa w art. 73 ust. 2, zwanej dalej „ewidencją wniosków”, pracę cudzoziemca na warunkach określonych we wniosku o wydanie zezwolenia na pracę sezonową uważa się za legalną od dnia złożenia wniosku, który nie zawiera braków formalnych, do dnia doręczenia decyzji starosty w sprawie zezwolenia na pracę sezonową, nie dłużej jednak niż przez okres 30 dni.
+**Art. 49.** Jeżeli wniosek o wydanie zezwolenia na pracę sezonową dotyczy cudzoziemca przebywającego na terytorium Rzeczypospolitej Polskiej na podstawie innego dokumentu niż wiza wydana w celu wykonywania pracy sezonowej lub w ramach ruchu bezwizowego bez związku z wnioskiem wpisanym do ewidencji wniosków w sprawie pracy sezonowej, o której mowa w art. 73 ust. 2, zwanej dalej „ewidencją wniosków”, pracę cudzoziemca na warunkach określonych we wniosku o wydanie zezwolenia na pracę sezonową uważa się za legalną od dnia złożenia wniosku, który nie zawiera braków formalnych, do dnia doręczenia decyzji starosty w sprawie zezwolenia na pracę sezonową, niedłużej jednak niż przez okres 30 dni.
 
 **Art. 50.**
 
@@ -623,7 +612,7 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
   - 10) datę wpisu wniosku do ewidencji wniosków.
 - 3. W sprawach niewymagających postępowania wyjaśniającego starosta dokonuje czynności, o których mowa w ust. 1, albo wydaje decyzję o odmowie wydania zezwolenia na pracę sezonową w terminie 7 dni roboczych od dnia złożenia kompletnego wniosku.
 - 4. W zaświadczeniu o wpisie umieszcza się informację o zasadach wjazdu i pobytu cudzoziemców wykonujących pracę sezonową, ich prawach i obowiązkach związanych z dostępem do polskiego rynku pracy oraz pouczenie o prawie do odszkodowania, o którym mowa w art. 60 ust. 3.
-- 5. Jeżeli wniosek o wydanie zezwolenia na pracę sezonową nie spełnia wymagań ustalonych przepisami prawa, starosta wzywa wnioskodawcę, w terminie nie dłuższym niż 7 dni od dnia złożenia wniosku, do usunięcia braków formalnych.
+- 5. Jeżeli wniosek o wydanie zezwolenia na pracę sezonową nie spełnia wymagań ustalonych przepisami prawa, starosta wzywa wnioskodawcę, w terminie niedłuższym niż 7 dni od dnia złożenia wniosku, do usunięcia braków formalnych.
 - 6. W sprawach wymagających postępowania wyjaśniającego starosta dokonuje czynności, o których mowa w ust. 1 pkt 1 i 2, albo wydaje decyzję o odmowie wydania zezwolenia na pracę sezonową w terminie 30 dni od dnia złożenia kompletnego wniosku.
 
 **Art. 51.**
@@ -645,13 +634,13 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
   - 2) z upływem terminu zakończenia pracy określonego we wpisie do ewidencji wniosków.
 - 2. Jeżeli postępowanie w sprawie wydania zezwolenia na pracę sezonową uległo umorzeniu, wpis do ewidencji wniosków ulega unieważnieniu z mocy prawa.
 
-**Art. 53.** Na wniosek polskiego podmiotu powierzającego pracę cudzoziemcowi właściwy starosta może dokonać wpisu wniosku o wydanie zezwolenia na pracę sezonową do ewidencji wniosków, na okresy nie dłuższe niż 9 miesięcy w ciągu roku kalendarzowego, przypadające odpowiednio w ciągu nie więcej niż 3 kolejnych lat kalendarzowych, jeżeli cudzoziemiec jest obywatelem państwa określonego w przepisach wydanych na podstawie art. 3 ust. 8 pkt 2, a polski podmiot powierzający pracę cudzoziemcowi powierzał pracę cudzoziemcowi, którego dotyczy wniosek, zgodnie z zezwoleniem na pracę sezonową, co najmniej raz w okresie 5 lat poprzedzających dzień złożenia wniosku.
+**Art. 53.** Na wniosek polskiego podmiotu powierzającego pracę cudzoziemcowi właściwy starosta może dokonać wpisu wniosku o wydanie zezwolenia na pracę sezonową do ewidencji wniosków, na okresy niedłuższe niż 9 miesięcy w ciągu roku kalendarzowego, przypadające odpowiednio w ciągu niewięcej niż 3 kolejnych lat kalendarzowych, jeżeli cudzoziemiec jest obywatelem państwa określonego w przepisach wydanych na podstawie art. 3 ust. 8 pkt 2, a polski podmiot powierzający pracę cudzoziemcowi powierzał pracę cudzoziemcowi, którego dotyczy wniosek, zgodnie z zezwoleniem na pracę sezonową, co najmniej raz w okresie 5 lat poprzedzających dzień złożenia wniosku.
 
 **Art. 54.**
 
 - 1. Zezwolenie na pracę sezonową wydaje się na czas określony, który nie może być dłuższy niż 9 miesięcy w roku kalendarzowym.
 - 2. W przypadku cudzoziemca, który wjechał na terytorium Rzeczypospolitej Polskiej na podstawie wizy wydanej w celu wykonywania pracy sezonowej lub w ramach ruchu bezwizowego w związku z wnioskiem o wydanie zezwolenia na pracę sezonową wpisanym do ewidencji wniosków, okres, o którym mowa w ust. 1, jest liczony od dnia pierwszego wjazdu cudzoziemca na terytorium państw obszaru Schengen w danym roku kalendarzowym po wydaniu zaświadczenia o wpisie.
-- 3. Jeżeli wniosek o wydanie zezwolenia na pracę sezonową dotyczy cudzoziemca, który przebywa na terytorium Rzeczypospolitej Polskiej na innej podstawie niż określona w ust. 2, z którą może wiązać się uprawnienie do wykonywania pracy, zezwolenie może być wydane na okres legalnego pobytu, nie dłużej jednak niż na okres 9 miesięcy w ciągu roku kalendarzowego, liczony łącznie z okresami określonymi w poprzednio wydanych zezwoleniach na pracę sezonową dla tego cudzoziemca.
+- 3. Jeżeli wniosek o wydanie zezwolenia na pracę sezonową dotyczy cudzoziemca, który przebywa na terytorium Rzeczypospolitej Polskiej na innej podstawie niż określona w ust. 2, z którą może wiązać się uprawnienie do wykonywania pracy, zezwolenie może być wydane na okres legalnego pobytu, niedłużej jednak niż na okres 9 miesięcy w ciągu roku kalendarzowego, liczony łącznie z okresami określonymi w poprzednio wydanych zezwoleniach na pracę sezonową dla tego cudzoziemca.
 
 **Art. 55.**
 
@@ -666,15 +655,15 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
 
 **Art. 56.**
 
-- 1. Polski podmiot powierzający pracę cudzoziemcowi na podstawie zezwolenia na pracę sezonową może powierzyć mu pracę innego rodzaju niż praca wykonywana w ramach działalności określonych w przepisach wydanych na podstawie art. 45 ust. 2, na okresy nie dłuższe niż łącznie 30 dni w ciągu ważności zezwolenia, jeżeli zostały spełnione łącznie następujące warunki:
+- 1. Polski podmiot powierzający pracę cudzoziemcowi na podstawie zezwolenia na pracę sezonową może powierzyć mu pracę innego rodzaju niż praca wykonywana w ramach działalności określonych w przepisach wydanych na podstawie art. 45 ust. 2, na okresy niedłuższe niż łącznie 30 dni w ciągu ważności zezwolenia, jeżeli zostały spełnione łącznie następujące warunki:
   - 1) cudzoziemiec jest obywatelem państwa określonego w przepisach wydanych na podstawie art. 3 ust. 8 pkt 2;
-  - 2) cudzoziemiec otrzymuje wynagrodzenie nie niższe niż określone w posiadanym zezwoleniu na pracę sezonową;
+  - 2) cudzoziemiec otrzymuje wynagrodzenie nieniższe niż określone w posiadanym zezwoleniu na pracę sezonową;
   - 3) cudzoziemiec nie wykonuje pracy w charakterze pracownika tymczasowego.
 - 2. Zmiana lub wydanie nowego zezwolenia na pracę sezonową nie są wymagane, jeżeli:
   - 1) polski podmiot powierzający pracę cudzoziemcowi i cudzoziemiec zawarli umowę o pracę zamiast umowy cywilnoprawnej albo umowę o pomocy przy zbiorach zamiast innej umowy cywilnoprawnej;
   - 2) polski podmiot powierzający pracę cudzoziemcowi i cudzoziemiec zawarli umowę inną niż wskazana w zezwoleniu na pracę sezonową umowa o pomocy przy zbiorach;
   - 3) zaistniały okoliczności, o których mowa w ust. 1;
-  - 4) zwiększono wymiar czasu pracy lub liczbę godzin pracy w tygodniu lub miesiącu, określone w zezwoleniu na pracę sezonową, nie więcej niż do pełnego wymiaru czasu pracy, a w przypadku umowy cywilnoprawnej – do 299 godzin miesięcznie, przy jednoczesnym proporcjonalnym zwiększeniu wynagrodzenia.
+  - 4) zwiększono wymiar czasu pracy lub liczbę godzin pracy w tygodniu lub miesiącu, określone w zezwoleniu na pracę sezonową, niewięcej niż do pełnego wymiaru czasu pracy, a w przypadku umowy cywilnoprawnej – do 299 godzin miesięcznie, przy jednoczesnym proporcjonalnym zwiększeniu wynagrodzenia.
 
 **Art. 57.** Do zezwolenia na pracę sezonową nie stosuje się art. 19.
 
@@ -685,7 +674,7 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
 - 3. Przedłużenie zezwolenia na pracę sezonową wydaje się na okres, który łącznie z okresem pobytu cudzoziemca w celu wykonywania pracy sezonowej, liczonym od dnia pierwszego wjazdu na terytorium państw obszaru Schengen w danym roku kalendarzowym, nie jest dłuższy niż 9 miesięcy w ciągu roku kalendarzowego.
 - 4. Jeżeli polski podmiot powierzający pracę cudzoziemcowi na podstawie zezwolenia na pracę sezonową złożył wniosek o przedłużenie zezwolenia na pracę sezonową dla tego cudzoziemca, a wniosek nie zawiera braków formalnych lub braki formalne zostały uzupełnione w terminie, pracę cudzoziemca na warunkach określonych w zezwoleniu na pracę sezonową uważa się za legalną od dnia złożenia wniosku do dnia, w którym decyzja w sprawie przedłużenia zezwolenia na pracę sezonową staje się ostateczna. Do okresów legalnej pracy nie wlicza się okresów zawieszenia postępowania na wniosek strony.
 - 5. Przepis ust. 4 stosuje się odpowiednio, jeżeli po zakończeniu pracy na podstawie umowy o pomocy przy zbiorach cudzoziemiec będzie wykonywał pracę na podstawie innej umowy, a pozostałe warunki wykonywania pracy określone w zezwoleniu na pracę sezonową nie ulegną zmianie.
-- 6. Jeżeli wniosek o przedłużenie zezwolenia na pracę sezonową złożył polski podmiot powierzający pracę cudzoziemcowi, który nie powierzał pracy danemu cudzoziemcowi na podstawie zezwolenia na pracę sezonową w okresie bezpośrednio poprzedzającym dzień złożenia wniosku, pracę tego cudzoziemca na warunkach określonych we wniosku lub korzystniejszych uważa się za legalną do dnia doręczenia decyzji starosty, nie dłużej jednak niż przez okres 30 dni liczonych od dnia złożenia wniosku, który nie zawiera braków formalnych.
+- 6. Jeżeli wniosek o przedłużenie zezwolenia na pracę sezonową złożył polski podmiot powierzający pracę cudzoziemcowi, który nie powierzał pracy danemu cudzoziemcowi na podstawie zezwolenia na pracę sezonową w okresie bezpośrednio poprzedzającym dzień złożenia wniosku, pracę tego cudzoziemca na warunkach określonych we wniosku lub korzystniejszych uważa się za legalną do dnia doręczenia decyzji starosty, niedłużej jednak niż przez okres 30 dni liczonych od dnia złożenia wniosku, który nie zawiera braków formalnych.
 - 7. Do przedłużenia zezwolenia na pracę sezonową na podstawie ust. 1 stosuje się odpowiednio przepisy dotyczące wydania zezwolenia na pracę sezonową.
 - 8. Do wniosku o przedłużenie zezwolenia na pracę sezonową nie stosuje się art. 50.
 
@@ -718,7 +707,7 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
   - 3) cudzoziemiec będzie wykonywał pracę poza zakresem działalności określonych w przepisach wydanych na podstawie art. 45 ust. 2, oraz
   - 4) powierzenie pracy cudzoziemcowi nie będzie dotyczyło przypadków, o których mowa w art. 2 pkt 9 lit. c–e, oraz
   - 5) okres wykonywania pracy określony w oświadczeniu o powierzeniu pracy cudzoziemcowi nie będzie dłuższy niż 24 miesiące, oraz
-  - 6) dzień rozpoczęcia pracy wskazany w złożonym oświadczeniu o powierzeniu pracy cudzoziemcowi nastąpi nie później niż 6 miesięcy od dnia złożenia tego oświadczenia.
+  - 6) dzień rozpoczęcia pracy wskazany w złożonym oświadczeniu o powierzeniu pracy cudzoziemcowi nastąpi niepóźniej niż 6 miesięcy od dnia złożenia tego oświadczenia.
 - 2. Oświadczenie o powierzeniu pracy cudzoziemcowi niespełniające warunków określonych w ust. 1 pozostawia się bez rozpoznania.
 
 **Art. 62.**
@@ -760,7 +749,7 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
   - 2) dokumenty potwierdzające okoliczności określone w oświadczeniu o powierzeniu pracy cudzoziemcowi oraz okoliczności uzasadniające dokonanie wpisu tego oświadczenia do ewidencji oświadczeń, a także potwierdzające dokonanie opłaty, o której mowa w art. 63 ust. 1.
 - 4. Oświadczenie, o którym mowa w ust. 3 pkt 1, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem
 świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
-- 5. Oświadczenie, o którym mowa w ust. 3 pkt 1, podmiot powierzający pracę cudzoziemcowi podpisuje nie wcześniej niż 30 dni przed dniem złożenia oświadczenia o powierzeniu pracy cudzoziemcowi.
+- 5. Oświadczenie, o którym mowa w ust. 3 pkt 1, podmiot powierzający pracę cudzoziemcowi podpisuje niewcześniej niż 30 dni przed dniem złożenia oświadczenia o powierzeniu pracy cudzoziemcowi.
 - 6. Minister właściwy do spraw pracy określi, w drodze rozporządzenia, wykaz dokumentów, o których mowa w ust. 3 pkt 2, które polski podmiot powierzający pracę cudzoziemcowi dołącza do oświadczenia o powierzeniu pracy cudzoziemcowi, mając na uwadze potrzebę uzyskania informacji niezbędnych do sprawnego przeprowadzenia postępowania, w szczególności potrzebę potwierdzenia okoliczności określonych w oświadczeniu o powierzeniu pracy cudzoziemcowi i okoliczności uzasadniających wpis tego oświadczenia do ewidencji oświadczeń, jak również potrzebę potwierdzenia dokonania opłaty, o której mowa w art. 63 ust. 1.
 
 **Art. 63.**
@@ -768,12 +757,12 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
 - 1. Oświadczenie o powierzeniu pracy cudzoziemcowi składa się wraz z opłatą.
 - 2. Opłata wniesiona w związku z oświadczeniem o powierzeniu pracy cudzoziemcowi stanowi dochód budżetu państwa i dochód powiatu w częściach równych.
 - 3. Opłata wniesiona w związku z oświadczeniem o powierzeniu pracy cudzoziemcowi nie podlega zwrotowi, chyba że na podstawie art. 65 ust. 1 pkt 3, gdy zachodzą okoliczności, o których mowa w art. 13 ust. 1 pkt 4 lub 5, lub na podstawie art. 65 ust. 1 pkt 5 odmówiono wpisania oświadczenia o powierzeniu pracy cudzoziemcowi do ewidencji oświadczeń.
-- 4. Minister właściwy do spraw pracy określi, w drodze rozporządzenia, wysokość opłaty, o której mowa w ust. 1, nie większą niż 10 % minimalnego wynagrodzenia za pracę, o którym mowa w przepisach o minimalnym wynagrodzeniu za pracę, biorąc pod uwagę okres wykonywania pracy przez cudzoziemca oraz szacowany przeciętny koszt postępowania w sprawie oświadczenia o powierzeniu pracy cudzoziemcowi.
+- 4. Minister właściwy do spraw pracy określi, w drodze rozporządzenia, wysokość opłaty, o której mowa w ust. 1, niewiększą niż 10 % minimalnego wynagrodzenia za pracę, o którym mowa w przepisach o minimalnym wynagrodzeniu za pracę, biorąc pod uwagę okres wykonywania pracy przez cudzoziemca oraz szacowany przeciętny koszt postępowania w sprawie oświadczenia o powierzeniu pracy cudzoziemcowi.
 
 **Art. 64.**
 
 - 1. Starosta właściwy ze względu na siedzibę lub miejsce pobytu stałego polskiego podmiotu powierzającego pracę cudzoziemcowi lub – w przypadku określonym w art. 62 ust. 2 – ze względu na stałe miejsce wykonywania działalności gospodarczej przez polski podmiot powierzający pracę cudzoziemcowi wpisuje oświadczenie o powierzeniu pracy cudzoziemcowi do ewidencji oświadczeń.
-- 2. Starosta, wpisując oświadczenie o powierzeniu pracy cudzoziemcowi do ewidencji oświadczeń, może określić późniejszy dzień rozpoczęcia pracy niż określony w oświadczeniu o powierzeniu pracy cudzoziemcowi, nie wcześniejszy niż dzień następujący po dniu wpisania tego oświadczenia do ewidencji oświadczeń.
+- 2. Starosta, wpisując oświadczenie o powierzeniu pracy cudzoziemcowi do ewidencji oświadczeń, może określić późniejszy dzień rozpoczęcia pracy niż określony w oświadczeniu o powierzeniu pracy cudzoziemcowi, niewcześniejszy niż dzień następujący po dniu wpisania tego oświadczenia do ewidencji oświadczeń.
 
 **Art. 65.**
 
@@ -790,7 +779,7 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
 - 4. Przepis art. 14 stosuje się odpowiednio w sprawie wpisu oświadczenia o powierzeniu pracy cudzoziemcowi do ewidencji oświadczeń.
 - 5. Odmowa dokonania wpisu oświadczenia o powierzeniu pracy cudzoziemcowi do ewidencji oświadczeń następuje w drodze decyzji administracyjnej.
 
-**Art. 66.** W sprawach niewymagających postępowania wyjaśniającego wpis albo odmowa dokonania wpisu oświadczenia o powierzeniu pracy cudzoziemcowi do ewidencji oświadczeń następuje nie później niż w terminie 7 dni roboczych od dnia otrzymania tego oświadczenia, a w sprawach wymagających postępowania wyjaśniającego – nie później niż w terminie 30 dni od dnia otrzymania tego oświadczenia.
+**Art. 66.** W sprawach niewymagających postępowania wyjaśniającego wpis albo odmowa dokonania wpisu oświadczenia o powierzeniu pracy cudzoziemcowi do ewidencji oświadczeń następuje niepóźniej niż w terminie 7 dni roboczych od dnia otrzymania tego oświadczenia, a w sprawach wymagających postępowania wyjaśniającego – niepóźniej niż w terminie 30 dni od dnia otrzymania tego oświadczenia.
 
 **Art. 67.**
 
@@ -807,7 +796,7 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
 - 1. Polski podmiot powierzający pracę cudzoziemcowi, którego oświadczenie o powierzeniu pracy cudzoziemcowi zostało wpisane do ewidencji oświadczeń:
   - 1) uwzględnia w umowie z cudzoziemcem warunki określone w oświadczeniu o powierzeniu pracy cudzoziemcowi lub zmianę warunków, która nie wymaga nowego oświadczenia;
   - 2) przekazuje organowi, który wpisał oświadczenie o powierzeniu pracy cudzoziemcowi do ewidencji oświadczeń, umowę z cudzoziemcem w języku polskim za pomocą systemu teleinformatycznego, o którym mowa w art. 26 ust. 1 pkt 7 lit. a ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia, lub kopię umowy z cudzoziemcem w języku polskim za pomocą systemu teleinformatycznego, o którym mowa w art. 26 ust. 1 pkt 7 lit. b ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia, przed powierzeniem pracy cudzoziemcowi;
-  - 3) dostosowuje wysokość wynagrodzenia cudzoziemca do kwoty nie niższej niż aktualna wysokość minimalnego wynagrodzenia za pracę lub kwota określona według minimalnej stawki godzinowej, o których mowa w przepisach o minimalnym wynagrodzeniu za pracę;
+  - 3) dostosowuje wysokość wynagrodzenia cudzoziemca do kwoty nieniższej niż aktualna wysokość minimalnego wynagrodzenia za pracę lub kwota określona według minimalnej stawki godzinowej, o których mowa w przepisach o minimalnym wynagrodzeniu za pracę;
   - 4) podwyższa wynagrodzenie cudzoziemca proporcjonalnie do zwiększenia wymiaru czasu pracy cudzoziemca zatrudnionego w niepełnym wymiarze czasu pracy lub liczby godzin, w których cudzoziemiec wykonuje pracę na podstawie umowy cywilnoprawnej;
   - 5) przekazuje cudzoziemcowi oświadczenie o powierzeniu pracy cudzoziemcowi wpisane do ewidencji oświadczeń;
   - 6) zachowuje należytą staranność w postępowaniu w sprawie wpisu oświadczenia o powierzeniu pracy cudzoziemcowi do ewidencji oświadczeń;
@@ -820,12 +809,9 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
 
 - 1) nastąpiła zmiana siedziby, miejsca stałego pobytu, stałego miejsca prowadzenia działalności gospodarczej, nazwy lub formy prawnej polskiego podmiotu powierzającego pracę cudzoziemcowi lub pracodawcy użytkownika;
 - 2) nastąpiło przejście zakładu pracy lub jego części na innego pracodawcę;
-- 3) zwiększono wymiar czasu pracy lub liczbę godzin pracy w tygodniu lub miesiącu określone w oświadczeniu o powierzeniu pracy cudzoziemcowi nie więcej niż do pełnego wymiaru czasu pracy;
+- 3) zwiększono wymiar czasu pracy lub liczbę godzin pracy w tygodniu lub miesiącu określone w oświadczeniu o powierzeniu pracy cudzoziemcowi niewięcej niż do pełnego wymiaru czasu pracy;
 - 4) nastąpiła zmiana nazwy stanowiska pracy bez zmiany zakresu obowiązków cudzoziemca;
-
-*Zmiana od 8.07.2026 r. (Dz. U. 2026 poz. 473): dodany pkt 5 w art. 69*
-
-- 5) **<polski podmiot powierzający pracę cudzoziemcowi i cudzoziemiec zawarli umowę o pracę zamiast umowy cywilnoprawnej albo w decyzji, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy, stwierdzono istnienie stosunku pracy.>**
+- 5) polski podmiot powierzający pracę cudzoziemcowi i cudzoziemiec zawarli umowę o pracę zamiast umowy cywilnoprawnej albo w decyzji, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy, stwierdzono istnienie stosunku pracy.
 
 **Art. 70.**
 
@@ -839,7 +825,7 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
 
 **Art. 71.**
 
-- 1. Jeżeli polski podmiot powierzający pracę cudzoziemcowi, który zatrudniał cudzoziemca na podstawie umowy o pracę przez okres nie krótszy niż 3 miesiące w związku z oświadczeniem o powierzeniu pracy cudzoziemcowi wpisanym do ewidencji oświadczeń, złożył przed dniem zakończenia pracy określonym w oświadczeniu wniosek o wydanie zezwolenia na pracę dla tego cudzoziemca na tym samym stanowisku na podstawie umowy o pracę, a wniosek nie zawiera braków formalnych lub braki formalne zostały uzupełnione w terminie, pracę cudzoziemca na warunkach nie gorszych niż określone w oświadczeniu wpisanym do ewidencji oświadczeń uważa się za legalną od dnia zakończenia pracy określonego w oświadczeniu do dnia wydania zezwolenia na pracę lub doręczenia decyzji odmownej w tej sprawie.
+- 1. Jeżeli polski podmiot powierzający pracę cudzoziemcowi, który zatrudniał cudzoziemca na podstawie umowy o pracę przez okres niekrótszy niż 3 miesiące w związku z oświadczeniem o powierzeniu pracy cudzoziemcowi wpisanym do ewidencji oświadczeń, złożył przed dniem zakończenia pracy określonym w oświadczeniu wniosek o wydanie zezwolenia na pracę dla tego cudzoziemca na tym samym stanowisku na podstawie umowy o pracę, a wniosek nie zawiera braków formalnych lub braki formalne zostały uzupełnione w terminie, pracę cudzoziemca na warunkach nie gorszych niż określone w oświadczeniu wpisanym do ewidencji oświadczeń uważa się za legalną od dnia zakończenia pracy określonego w oświadczeniu do dnia wydania zezwolenia na pracę lub doręczenia decyzji odmownej w tej sprawie.
 - 2. Przepisu ust. 1 nie stosuje się w przypadku zawieszenia postępowania na wniosek strony.
 - 3. W przypadku nieprawidłowego działania systemu teleinformatycznego, o którym mowa w art. 26 ust. 1 pkt 7 lit. b ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia, które powoduje brak możliwości złożenia wniosku o wydanie zezwolenia na pracę, przepis ust. 1 stosuje się odpowiednio, jeżeli wniosek został złożony pierwszego dnia roboczego następującego po dniu usunięcia nieprawidłowości.
 - 4. Przepisy ust. 1 i 2 stosuje się odpowiednio w przypadku wniosku cudzoziemca o udzielenie zezwolenia na pobyt czasowy, o którym mowa w art. 114 ust. 1 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, w celu kontynuacji zatrudnienia u danego polskiego podmiotu powierzającego pracę cudzoziemcowi na tym samym stanowisku na podstawie umowy o pracę.
@@ -857,8 +843,8 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
     - a) jednostką organizacyjną,
     - b) osobą fizyczną prowadzącą działalność gospodarczą.
 - 2. Założenie indywidualnego konta wymaga uwierzytelnienia:
-  - 1) zgodnie z metodami wymienionymi w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717) albo
-  - 2) z wykorzystaniem certyfikatu podstawowego, o którym mowa w art. 2 pkt 2 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717).
+  - 1) zgodnie z metodami wymienionymi w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2026 r. poz. 1241) albo
+  - 2) z wykorzystaniem certyfikatu podstawowego, o którym mowa w art. 2 pkt 2 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2026 r. poz. 1232).
 - 3. Zakładając indywidualne konto:
   - 1) osoba fizyczna, o której mowa w ust. 1 pkt 1, podaje następujące dane:
     - a) identyfikator użytkownika, o którym mowa w przepisach wydanych na podstawie art. 20d ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne,
@@ -933,10 +919,10 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
 - 5. Organ prowadzący postępowanie w sprawie zezwolenia na pracę lub oświadczenia o powierzeniu pracy cudzoziemcowi pozyskuje od organów Krajowej Administracji Skarbowej nieodpłatnie, w drodze teletransmisji danych, w celu ustalenia okoliczności istotnych w postępowaniu informacje o:
   - 1) przychodzie i dochodzie albo stracie podmiotu powierzającego pracę cudzoziemcowi, podlegającym opodatkowaniu podatkiem dochodowym od osób fizycznych albo podatkiem dochodowym od osób prawnych;
   - 2) zaległościach podmiotu powierzającego pracę cudzoziemcowi z tytułu podatku dochodowego od osób fizycznych albo podatku dochodowego od osób prawnych;
-  - 3) liczbie podatników wykazanych przez płatnika w deklaracjach dotyczących pobranych zaliczek na podatek dochodowy od osób fizycznych, uzyskujących od tego płatnika dochody, o których mowa w art. 32 ust. 1 i art. 42e ust. 1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz. 163, 340, 368 i 620).
+  - 3) liczbie podatników wykazanych przez płatnika w deklaracjach dotyczących pobranych zaliczek na podatek dochodowy od osób fizycznych, uzyskujących od tego płatnika dochody, o których mowa w art. 32 ust. 1 i art. 42e ust. 1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2026 r. poz. 592, z późn. zm.).
 - 6. Organ prowadzący postępowanie w sprawie zezwolenia na pracę lub oświadczenia o powierzeniu pracy cudzoziemcowi pozyskuje z systemu teleinformatycznego Zakładu Ubezpieczeń Społecznych nieodpłatnie, w drodze teletransmisji danych, w celu ustalenia okoliczności istotnych w postępowaniu informacje dotyczące:
   - 1) dopełniania obowiązku zgłoszenia pracowników lub innych osób objętych obowiązkowym ubezpieczeniem społecznym do ubezpieczenia społecznego;
-  - 2) dopełniania obowiązku zgłoszenia umowy o dzieło, o której mowa w art. 36 ust. 17 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2025 r. poz. 350 i 620);
+  - 2) dopełniania obowiązku zgłoszenia umowy o dzieło, o której mowa w art. 36 ust. 17 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych;
   - 3) liczby osób zgłoszonych do ubezpieczenia;
   - 4) zaległości podmiotu powierzającego pracę cudzoziemcowi w opłacaniu składek na ubezpieczenia społeczne, ubezpieczenie zdrowotne, Fundusz Pracy, Fundusz Gwarantowanych Świadczeń Pracowniczych, Fundusz Emerytur Pomostowych oraz Fundusz Solidarnościowy.
 - 7. Organ prowadzący postępowanie w sprawie zezwolenia na pracę sezonową pozyskuje z Kasy Rolniczego Ubezpieczenia Społecznego nieodpłatnie, w drodze teletransmisji danych, w celu ustalenia okoliczności istotnych w postępowaniu informacje dotyczące:
@@ -949,7 +935,7 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
   - 1) informacje o wizach i dokumentach wydanych przez organy Rzeczypospolitej Polskiej, uprawniających do wjazdu i legalnego pobytu cudzoziemców na terytorium Rzeczypospolitej Polskiej,
   - 2) informacje o obowiązującym wpisie cudzoziemca do wykazu cudzoziemców, których pobyt na terytorium Rzeczypospolitej Polskiej jest niepożądany, o którym mowa w art. 434 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach
 - 9. Organ prowadzący postępowanie w sprawie zezwolenia na pracę lub oświadczenia o powierzeniu pracy cudzoziemcowi pozyskuje z Krajowego Rejestru Sądowego udostępniane przez Centralną Informację Krajowego Rejestru Sądowego nieodpłatnie dane, w drodze teletransmisji danych, w celu ustalenia okoliczności istotnych dla tego postępowania.
-- 10. Organ prowadzący postępowanie w sprawie zezwolenia na pracę lub oświadczenia o powierzeniu pracy cudzoziemcowi pozyskuje z Centralnej Ewidencji i Informacji o Działalności Gospodarczej nieodpłatnie dane, w drodze teletransmisji danych, w celu ustalenia okoliczności istotnych dla tego postępowania na zasadach i w trybie określonych w art. 48 ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2022 r. poz. 541 oraz z 2024 r. poz. 1841).
+- 10. Organ prowadzący postępowanie w sprawie zezwolenia na pracę lub oświadczenia o powierzeniu pracy cudzoziemcowi pozyskuje z Centralnej Ewidencji i Informacji o Działalności Gospodarczej nieodpłatnie dane, w drodze teletransmisji danych, w celu ustalenia okoliczności istotnych dla tego postępowania na zasadach i w trybie określonych w art. 48 ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2026 r. poz. 30, 507 i 734).
 - 11. Organ prowadzący postępowanie w sprawie zezwolenia na pracę lub oświadczenia o powierzeniu pracy cudzoziemcowi pozyskuje z rejestru PESEL, nieodpłatnie, w drodze teletransmisji danych, w celu ustalenia okoliczności istotnych w postępowaniu dane osób fizycznych:
   - 1) będących polskimi podmiotami powierzającymi pracę cudzoziemcowi, obejmujące:
     - a) imiona i nazwisko,
@@ -982,15 +968,15 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
   - 9) Prezesowi Kasy Rolniczego Ubezpieczenia Społecznego w celu prowadzenia postępowań w sprawach z zakresu ubezpieczenia społecznego rolników oraz ubezpieczenia zdrowotnego;
   - 10) Zakładowi Ubezpieczeń Społecznych w celu realizacji zadań w zakresie ubezpieczeń społecznych;
   - 11) Głównemu Inspektorowi Transportu Drogowego w celu realizacji jego zadań ustawowych;
-  - 12) Służbie Kontrwywiadu Wojskowego w celu realizacji zadań, o których mowa w art. 5 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego (Dz. U. z 2024 r. poz. 1405 oraz z 2025 r. poz. 179);
+  - 12) Służbie Kontrwywiadu Wojskowego w celu realizacji zadań, o których mowa w art. 5 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego (Dz. U. z 2026 r. poz. 157 i 1281);
   - 13) Agencji Bezpieczeństwa Wewnętrznego w celu realizacji jej zadań ustawowych;
-  - 14) Centralnemu Biuru Antykorupcyjnemu w celu realizacji zadań, o których mowa w art. 2 ustawy z dnia 9 czerwca 2006 r. o Centralnym Biurze Antykorupcyjnym (Dz. U. z 2024 r. poz. 184, 1222 i 1871 oraz z 2025 r. poz. 179);
+  - 14) Centralnemu Biuru Antykorupcyjnemu w celu realizacji zadań, o których mowa w art. 2 ustawy z dnia 9 czerwca 2006 r. o Centralnym Biurze Antykorupcyjnym (Dz. U. z 2025 r. poz. 712 i 718 oraz z 2026 r. poz. 1123 i 1281);
   - 15) Generalnemu Inspektorowi Informacji Finansowej w celu realizacji jego zadań ustawowych.
 - 2. Przepis ust. 1 stosuje się wobec podmiotów wymienionych w tym przepisie, które spełniają łącznie następujące warunki:
   - 1) posiadają możliwość identyfikacji osoby uzyskującej informacje oraz zakresu, daty i celu ich uzyskania;
   - 2) stosują odpowiednie środki techniczne i organizacyjne zapewniające bezpieczeństwo przetwarzanych danych;
   - 3) zapewniają, że dostęp do danych osobowych jest nadzorowany i rejestrowany zgodnie z przepisami o ochronie danych osobowych.
-- 3. Dane uzyskane na podstawie ust. 1 mogą być przetwarzane nie dłużej niż jest to niezbędne do prowadzenia po-stępowania.
+- 3. Dane uzyskane na podstawie ust. 1 mogą być przetwarzane niedłużej niż jest to niezbędne do prowadzenia postępowania.
 - 4. Dane, o których mowa w ust. 1, są udostępniane podmiotom, o których mowa w ust. 1, z systemu teleinformatycznego prowadzonego przez ministra właściwego do spraw pracy.
 
 **Art. 77.** Po upływie 10 lat od dnia wydania postanowienia lub decyzji ostatecznej w sprawie wydania zezwolenia na pracę, uchylenia zezwolenia na pracę lub pozostawienia wniosku w sprawie zezwolenia na pracę bez rozpoznania organy prowadzące rejestry, o których mowa w art. 73 ust. 3, usuwają z nich dane osobowe cudzoziemca, dane podmiotu powierzającego pracę cudzoziemcowi oraz dane pracodawcy użytkownika lub podmiotu, do którego cudzoziemiec został delegowany na terytorium Rzeczypospolitej Polskiej.
@@ -1004,7 +990,7 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
 - 3. Program aktywizacyjny dla cudzoziemców wraz z kosztami jego obsługi jest finansowany z Funduszu Pracy.
 - 4. Powierzenie realizacji zadań w zakresie programu aktywizacyjnego dla cudzoziemców odbywa się po przeprowadzeniu konkursu ofert ogłaszanego przez ministra właściwego do spraw pracy.
 - 5. Konkurs ofert jest kierowany do:
-  - 1) podmiotów ekonomii społecznej, o których mowa w art. 2 pkt 5 ustawy z dnia 5 sierpnia 2022 r. o ekonomii społecznej (Dz. U. z 2024 r. poz. 113 i 1635 oraz z 2025 r. poz. 620);
+  - 1) podmiotów ekonomii społecznej, o których mowa w art. 2 pkt 5 ustawy z dnia 5 sierpnia 2022 r. o ekonomii społecznej (Dz. U. z 2025 r. poz. 806 oraz z 2026 r. poz. 986);
   - 2) publicznych służb zatrudnienia;
   - 3) Ochotniczych Hufców Pracy;
   - 4) agencji zatrudnienia;
@@ -1054,7 +1040,7 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
 
 **Art. 81.**
 
-- 1. Do środków z Funduszu Pracy przekazanych na realizację programu aktywizacyjnego dla cudzoziemców stosuje się odpowiednio przepisy art. 57, art. 168 i art. 169 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, 1572, 1717, 1756 i 1907 oraz z 2025 r. poz. 39).
+- 1. Do środków z Funduszu Pracy przekazanych na realizację programu aktywizacyjnego dla cudzoziemców stosuje się odpowiednio przepisy art. 57, art. 168 i art. 169 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2026 r. poz. 1447).
 - 2. Środki Funduszu Pracy przyznane na realizację programu aktywizacyjnego dla cudzoziemców:
   – podlegają zwrotowi na rachunek bankowy dysponenta Funduszu Pracy.
   - 1) wykorzystane niezgodnie z przeznaczeniem,
@@ -1066,11 +1052,11 @@ o wsparciu” – w przypadku przedsiębiorcy korzystającego ze wsparcia, o kt�
 **Art. 82.**
 
 - 1. Minister właściwy do spraw pracy może dofinansować z Funduszu Pracy koszty szkoleń z języka polskiego dla cudzoziemców przebywających legalnie na terytorium Rzeczypospolitej Polskiej, posiadających:
-  - 1) dyplom, o którym mowa w art. 7 ust. 2a pkt 7 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2024 r. poz. 1287 i 1897 oraz z 2025 r. poz. 619), z wyłączeniem obowiązku posiadania uwierzytelnień, o których mowa w tym przepisie – na wniosek okręgowej izby lekarskiej, o której mowa w art. 3 ust. 1 ustawy z dnia 2 grudnia 2009 r. o izbach lekarskich (Dz. U. z 2021 r. poz. 1342 oraz z 2023 r. poz. 1234), zwanej dalej „okręgową
-izbą lekarską”;
-  - 2) dyplom, o którym mowa w art. 35a ust. 1 pkt 7 ustawy z dnia 15 lipca 2011 r. o zawodach pielęgniarki i położnej (Dz. U. z 2024 r. poz. 814, 854 i 1897 oraz z 2025 r. poz. 129 i 619), z wyłączeniem obowiązku posiadania uwierzytelnień, o których mowa w tym przepisie – na wniosek okręgowej izby pielęgniarek i położnych, o której mowa w art. 2 ust. 4 pkt 2 ustawy z dnia 1 lipca 2011 r. o samorządzie pielęgniarek i położnych (Dz. U. z 2021 r. poz. 628 oraz z 2025 r. poz. 619), zwanej dalej „okręgową izbą pielęgniarek i położnych”.
+  - 1) dyplom, o którym mowa w art. 7 ust. 2a pkt 7 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2026 r. poz. 37, 203 i 791), z wyłączeniem obowiązku posiadania uwierzytelnień, o których mowa w tym przepisie – na wniosek okręgowej izby lekarskiej, o której mowa w art. 3 ust. 1 ustawy z dnia 2 grudnia 2009 r. o izbach lekarskich (Dz. U. z 2021 r. poz. 1342 oraz z 2023 r. poz. 1234), zwanej dalej „okręgową izbą lekarską”;
+  - 2) dyplom, o którym mowa w art. 35a ust. 1 pkt 7 ustawy z dnia 15 lipca 2011 r. o zawodach pielęgniarki i położnej (Dz. U. z 2026 r. poz. 15, 26, 203, 986 i 1123), z wyłączeniem obowiązku posiadania uwierzytelnień, o których mowa w tym przepisie – na wniosek okręgowej izby pielęgniarek i położnych, o której mowa w art. 2 ust. 4 pkt 2 ustawy z dnia 1 lipca 2011 r. o samorządzie pielęgniarek i położnych (Dz. U. z 2025 r. poz. 1760), zwanej dalej „okręgową
+izbą pielęgniarek i położnych”.
 - 2. Dofinansowanie kosztów szkoleń, o których mowa w ust. 1, nie może przekraczać kwoty 3000 zł dla jednej osoby za jedno szkolenie. Cudzoziemiec, o którym mowa w ust. 1, może wziąć udział w maksymalnie trzech szkoleniach.
-- 3. Okręgowa izba lekarska albo okręgowa izba pielęgniarek i położnych składa do ministra właściwego do spraw pracy, nie częściej niż raz w miesiącu, wniosek o dofinansowanie kosztów szkoleń, o których mowa w ust. 1, zawierający:
+- 3. Okręgowa izba lekarska albo okręgowa izba pielęgniarek i położnych składa do ministra właściwego do spraw pracy, nieczęściej niż raz w miesiącu, wniosek o dofinansowanie kosztów szkoleń, o których mowa w ust. 1, zawierający:
   - 1) nazwę i adres instytucji przeprowadzających szkolenia;
   - 2) terminy i zakres szkoleń oraz liczbę godzin szkoleń;
   - 3) planowaną wysokość kosztów szkoleń;
@@ -1109,19 +1095,19 @@ izbą lekarską”;
 **Art. 84.**
 
 - 1. Kto nielegalnie powierza pracę cudzoziemcowi, podlega karze grzywny od 3000 zł do 50 000 zł.
-- 2. Cudzoziemiec, który nielegalnie wykonuje pracę, podlega karze grzywny nie niższej niż 1000 zł.
+- 2. Cudzoziemiec, który nielegalnie wykonuje pracę, podlega karze grzywny nieniższej niż 1000 zł.
 - 3. Kto za pomocą wprowadzenia cudzoziemca w błąd, wyzyskania błędu, wykorzystania zależności służbowej lub niezdolności do należytego pojmowania przedsiębranego działania doprowadza cudzoziemca do nielegalnego wykonywania pracy, podlega karze grzywny od 6000 zł do 50 000 zł.
 - 4. Kto żąda od cudzoziemca korzyści majątkowej w zamian za podjęcie działań zmierzających do uzyskania zezwolenia na pracę lub innego dokumentu uprawniającego do wykonywania pracy, podlega karze grzywny od 6000 zł do 50 000 zł.
 - 5. Kto za pomocą wprowadzenia w błąd, wyzyskania błędu lub niezdolności do należytego pojmowania przedsiębranego działania doprowadza inną osobę do nielegalnego zatrudnienia cudzoziemca, podlega karze grzywny od 6000 zł do 50 000 zł.
 - 6. Kto nie dopełnia obowiązku, o którym mowa w art. 5 ust. 2, art. 5a ust. 1 lub 5, art. 17 ust. 1 pkt 2 lub art. 68 ust. 1 pkt 2, podlega karze grzywny od 1000 zł do 3000 zł.
-- 7. Kto nie dopełnia obowiązku, o którym mowa w art. 18 ust. 2 lub art. 19, podlega karze grzywny nie niższej niż 500 zł.
+- 7. Kto nie dopełnia obowiązku, o którym mowa w art. 18 ust. 2 lub art. 19, podlega karze grzywny nieniższej niż 500 zł.
 - 8. Kto nie dopełnia obowiązku, o którym mowa w art. 59 ust. 1, podlega karze grzywny od 500 zł do 2000 zł.
 - 9. Kto, zawierając umowę, o której mowa w art. 59 ust. 3, ustala czynsz z naruszeniem warunków wskazanych w tym przepisie, podlega karze grzywny od 200 zł do 2000 zł.
 - 10. Kto nie dopełnia obowiązku, o którym mowa w art. 70 ust. 1 pkt 1 lub 2, lub przekazuje nieprawdziwe informacje o podjęciu, niepodjęciu lub zakończeniu pracy przez cudzoziemca na podstawie oświadczenia o powierzeniu pracy cudzoziemcowi, podlega karze grzywny od 500 do 5000 zł.
-- 11. Kto powierza pracę cudzoziemcowi skierowanemu do wykonywania pracy przez podmiot niebędący agencją zatrudnienia, podlega karze grzywny nie niższej niż 6000 zł.
-- 12. Kto, powierzając pracę cudzoziemcowi, kieruje go do wykonywania pracy na rzecz i pod kierownictwem innego podmiotu na innej podstawie niż umowa przewidująca wykonywanie pracy tymczasowej, podlega karze grzywny nie niższej niż 3000 zł.
-- 13. Karę grzywny, o której mowa w ust. 1, wymierza się w kwocie nie niższej niż 3000 zł za jednego cudzoziemca.
-- 14. Karę grzywny, o której mowa w ust. 3–5 i 11, wymierza się w kwocie nie niższej niż 6000 zł za jednego cudzoziemca.
+- 11. Kto powierza pracę cudzoziemcowi skierowanemu do wykonywania pracy przez podmiot niebędący agencją zatrudnienia, podlega karze grzywny nieniższej niż 6000 zł.
+- 12. Kto, powierzając pracę cudzoziemcowi, kieruje go do wykonywania pracy na rzecz i pod kierownictwem innego podmiotu na innej podstawie niż umowa przewidująca wykonywanie pracy tymczasowej, podlega karze grzywny nieniższej niż 3000 zł.
+- 13. Karę grzywny, o której mowa w ust. 1, wymierza się w kwocie nieniższej niż 3000 zł za jednego cudzoziemca.
+- 14. Karę grzywny, o której mowa w ust. 3–5 i 11, wymierza się w kwocie nieniższej niż 6000 zł za jednego cudzoziemca.
 
 **Art. 85.** Nie podlega karze za wykroczenie określone w art. 84 ust. 1, polegające na powierzeniu pracy cudzoziemcowi nieposiadającemu ważnej wizy lub innego dokumentu uprawniającego do pobytu na terytorium Rzeczypospolitej Polskiej, kto, zatrudniając cudzoziemca, spełnił łącznie następujące warunki:
 
@@ -1132,662 +1118,11 @@ izbą lekarską”;
 
 - 1. Środki z tytułu orzeczonych i wyegzekwowanych kar grzywien, o których mowa w art. 84, stanowią przychód Funduszu Pracy.
 - 2. Orzeczone i wyegzekwowane kary grzywien, o których mowa w art. 84, sądy przekazują bezpośrednio właściwym ze względu na siedzibę lub miejsce zamieszkania ukaranego powiatowym urzędom pracy na wyodrębniony rachunek bankowy powiatowego urzędu pracy lub samorządu powiatu, w trybie i terminach określonych w przepisach dotyczących sposobu wykonywania budżetu państwa.
-- 3. Orzekanie w sprawach o czyny, o których mowa w art. 84, następuje w trybie przepisów ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2024 r. poz. 977 i 1544 oraz z 2025 r. poz. 620).
+- 3. Orzekanie w sprawach o czyny, o których mowa w art. 84, następuje w trybie przepisów ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2026 r. poz. 1336).
 
 ## Rozdział 10 **Zmiany w przepisach**
 
-**Art. 87.** W ustawie z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2024 r. poz. 915, z późn. zm.) wprowadza się następujące zmiany:
-
-- 1) w art. 1 w ust. 2 w pkt 4 w lit. i wyrazy „w ustawie z dnia 20 kwietnia 2004 r.
-o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2024 r. poz. 475)”
-zastępuje się wyrazami „w ustawie z dnia 20 marca 2025 r. o warunkach
-dopuszczalności powierzania pracy cudzoziemcom na terytorium
-Rzeczypospolitej Polskiej (Dz. U. poz. 621)”;
-- 2) w art. 10d w ust. 23a wyrazy „art. 4 ust. 7 ustawy z dnia 20 kwietnia 2004 r.
-o promocji zatrudnienia i instytucjach rynku pracy” zastępuje się wyrazami „art.
-14a pkt 1 ustawy z dnia 15 czerwca 2012 r. o skutkach powierzania
-wykonywania pracy cudzoziemcom przebywającym wbrew przepisom na
-terytorium Rzeczypospolitej Polskiej”.
-
-**Art. 88.** W ustawie z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników (Dz. U. z 2025 r. poz. 197 i 620) w art. 1 ust. 1 otrzymuje brzmienie: „1. Ubezpieczenie społeczne rolników, zwane dalej „ubezpieczeniem”,
-obejmuje, na zasadach określonych w ustawie, rolników i pracujących z nimi
-domowników oraz pomocników rolnika, którzy:
-
-- 1) są obywatelami polskimi;
-- 2) są obywatelami państw członkowskich Unii Europejskiej lub państw
-członkowskich Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) –
-stron umowy o Europejskim Obszarze Gospodarczym lub Konfederacji
-Szwajcarskiej;
-- 3) w rozumieniu art. 2 pkt 4 lit. a ustawy z dnia 14 lipca 2006 r. o wjeździe na
-terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego
-terytorium obywateli państw członkowskich Unii Europejskiej i członków
-ich rodzin (Dz. U. z 2024 r. poz. 633 i 1688 oraz z 2025 r. poz. 619) są
-członkami rodzin osób, o których mowa w pkt 2, dołączającymi do tych
-osób lub z nimi przebywającymi;
-- 4) w rozumieniu art. 2 pkt 4 lit. b ustawy z dnia 14 lipca 2006 r. o wjeździe na
-terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego
-terytorium obywateli państw członkowskich Unii Europejskiej i członków
-ich rodzin są członkami rodziny obywatela polskiego przebywającymi
-z nim na terytorium Rzeczypospolitej Polskiej;
-- 5) są osobami, o których mowa w art. 19 ust. 2 i 3 lub art. 19a ustawy z dnia
-14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej,
-pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich
-Unii Europejskiej i członków ich rodzin;
-- 6) są obywatelami Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii
-Północnej, o których mowa w art. 10 ust. 1 lit. b oraz d Umowy
-o wystąpieniu Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii
-Północnej z Unii Europejskiej i Europejskiej Wspólnoty Energii Atomowej
-(Dz. Urz. UE L 29 z 31.01.2020, str. 7, z późn. zm.), lub członkami ich
-rodzin, o których mowa w art. 10 ust. 1 lit. e oraz f tej umowy;
-- 7) są cudzoziemcami, o których mowa w art. 3 ust. 1 lub 3 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej (Dz. U.
-poz. 621).”.
-
-**Art. 89.** W ustawie z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. z 2024 r. poz. 706 i 1907) w art. 121 w § 9a wyrazy „przepisów ustawy z dnia
-20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy (Dz. U.
-z 2023 r. poz. 735, 1429, 1723 i 1737)” zastępuje się wyrazami „ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na
-terytorium Rzeczypospolitej Polskiej (Dz. U. poz. 621).”.
-
-**Art. 90.** W ustawie z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111 i 497) w art. 299 w § 3 w pkt 17 kropkę zastępuje się średnikiem i dodaje się pkt 18–20 w brzmieniu: „18) wojewodom w zakresie prowadzonych postępowań w sprawach zezwoleń
-na pracę;
-19) starostom w zakresie prowadzonych postępowań o wydanie zezwolenia na
-pracę sezonową lub wpis oświadczenia o powierzeniu pracy
-cudzoziemcowi do ewidencji oświadczeń o powierzeniu pracy
-cudzoziemcowi, o której mowa w art. 73 ust. 2 ustawy z dnia 20 marca
-2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na
-terytorium Rzeczypospolitej Polskiej (Dz. U. poz. 621);
-20) ministrowi właściwemu do spraw pracy w zakresie prowadzonych
-postępowań w sprawach zezwoleń na pracę i oświadczeń o powierzeniu
-pracy cudzoziemcowi.”.
-
-**Art. 91.** W ustawie z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2024 r. poz. 977 i 1544 oraz z 2025 r. poz. 620) w art. 96:
-
-- 1) w § 1a w pkt 2 na końcu skreśla się przecinek i uchyla się pkt 3;
-- 2) po § 1ae dodaje się § 1af w brzmieniu: „§ 1af. W postępowaniu mandatowym, w sprawach o czyny określone w:
-1) art. 84 ustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności
-powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej
-(Dz. U. poz. 621), w których oskarżycielem publicznym jest właściwy
-organ Państwowej Inspekcji Pracy lub Straży Granicznej,
-2) art. 465 ust. 1a ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U.
-z 2024 r. poz. 769, 1222 i 1688 oraz z 2025 r. poz. 619), w których
-oskarżycielem publicznym jest właściwy organ Straży Granicznej
-– można nałożyć grzywnę w wysokości do 10 000 zł.”.
-
-**Art. 92.** W ustawie z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 223, 389 i 619) w art. 35 ust. 1 i 2 otrzymują brzmienie: „1. Jeżeli sprawa dotycząca udzielenia ochrony międzynarodowej nie
-została załatwiona w terminie, o którym mowa w art. 34 ust. 1, i opóźnienie nie
-nastąpiło z winy wnioskodawcy, Szef Urzędu, na wniosek osoby, której dotyczy
-wniosek o udzielenie ochrony międzynarodowej, wydaje zaświadczenie, które
-wraz z tymczasowym zaświadczeniem tożsamości cudzoziemca uprawnia tę
-osobę do wykonywania pracy na terytorium Rzeczypospolitej Polskiej na zasa-
-dach i w trybie określonych w ustawie z dnia 20 marca 2025 r. o warunkach
-dopuszczalności powierzania pracy cudzoziemcom na terytorium
-Rzeczypospolitej Polskiej (Dz. U. poz. 621).
-2. W zaświadczeniu, o którym mowa w ust. 1, potwierdza się, że sprawa
-dotycząca udzielenia ochrony międzynarodowej nie została zakończona
-w terminie 6 miesięcy i opóźnienie nie nastąpiło z winy wnioskodawcy, oraz
-wskazuje się imię (imiona) i nazwisko cudzoziemca uprawnionego do
-wykonywania pracy na terytorium Rzeczypospolitej Polskiej na zasadach
-i w trybie określonych w ustawie z dnia 20 marca 2025 r. o warunkach
-dopuszczalności powierzania pracy cudzoziemcom na terytorium
-Rzeczypospolitej Polskiej.”.
-
-**Art. 93.** W ustawie z dnia 7 września 2007 r. o Karcie Polaka (Dz. U. z 2023 r. poz. 192) w art. 6 w ust. 1 pkt 1 otrzymuje brzmienie: „1) wykonywania pracy na zasadach określonych w ustawie z dnia 20 marca
-2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na
-terytorium Rzeczypospolitej Polskiej (Dz. U. poz. 621);”.
-
-**Art. 94.** W ustawie z dnia 30 kwietnia 2010 r. o Polskiej Akademii Nauk (Dz. U. z 2020 r. poz. 1796) art. 93 otrzymuje brzmienie: „Art. 93. W jednostkach naukowych na stanowiskach, o których mowa
-w art. 88, osoba nieposiadająca obywatelstwa polskiego może być zatrudniona
-bez zezwolenia na pracę lub oświadczenia o powierzeniu pracy cudzoziemcowi,
-o którym mowa w art. 3 ust. 3 ustawy z dnia 20 marca 2025 r. o warunkach
-dopuszczalności powierzania pracy cudzoziemcom na terytorium
-Rzeczypospolitej Polskiej (Dz. U. poz. 621).”.
-
-**Art. 95.** W ustawie z dnia 15 czerwca 2012 r. o skutkach powierzania wykonywania pracy cudzoziemcom przebywającym wbrew przepisom na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2021 r. poz. 1745) wprowadza się następujące zmiany:
-
-- 1) w art. 1 w ust. 1 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu: „3) zadania właściwych ministrów w zakresie monitorowania zjawiska
-powierzania wykonywania pracy cudzoziemcom przebywającym wbrew
-przepisom na terytorium Rzeczypospolitej Polskiej.”;
-- 2) uchyla się art. 2 i art. 3;
-- 3) w art. 13 pkt 1 otrzymuje brzmienie: „1) wypełnił obowiązki, o których mowa w art. 4 ust. 2 i 4 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej (Dz. U. poz. 621),
-chyba że wiedział, że przedstawiony dokument uprawniający do pobytu na
-terytorium Rzeczypospolitej Polskiej został sfałszowany;”;
-- 4) po art. 14 dodaje się art. 14a w brzmieniu: „Art. 14a. Minister właściwy do spraw pracy w uzgodnieniu z ministrem
-właściwym do spraw wewnętrznych:
-1) określa – na podstawie oceny ryzyka powierzania wykonywania pracy
-cudzoziemcom przebywającym bez ważnego dokumentu uprawniającego
-do pobytu na terytorium Rzeczypospolitej Polskiej – sektory działalności
-na poziomie sekcji, zgodnie z Polską Klasyfikacją Działalności (PKD),
-o szczególnym natężeniu powierzania wykonywania pracy cudzoziemcom
-przebywającym bez ważnego dokumentu uprawniającego do pobytu na
-terytorium Rzeczypospolitej Polskiej;
-2) przygotowuje – na podstawie informacji przekazanych przez Straż
-Graniczną i Państwową Inspekcję Pracy – i przekazuje Komisji
-Europejskiej:
-a) co roku, do dnia 30 czerwca – informacje o liczbie przeprowadzonych
-w poprzednim roku kontroli w zakresie powierzania wykonywania
-pracy cudzoziemcom przebywającym bez ważnego dokumentu
-uprawniającego do pobytu na terytorium Rzeczypospolitej Polskiej
-oraz procentowym udziale podmiotów powierzających wykonywanie
-pracy tym cudzoziemcom w każdym sektorze, o którym mowa
-w pkt 1,
-b) co trzy lata – sprawozdania z realizacji ustawy.”.
-
-**Art. 96.** W ustawie z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2024 r. poz. 769, 1222 i 1688 oraz z 2025 r. poz. 619) wprowadza się następujące zmiany:
-
-- 1) w art. 3 pkt 23 otrzymuje brzmienie: „23) wykonywanie pracy – wykonywanie pracy przez cudzoziemca w związku
-z powierzeniem mu pracy w rozumieniu art. 2 pkt 9 ustawy z dnia 20 marca
-2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na
-terytorium Rzeczypospolitej Polskiej (Dz. U. poz. 621);”;
-- 2) użyte w art. 7 w ust. 2, w art. 13 w pkt 18, w art. 77 w ust. 1 w pkt 1 w lit. g i w ust. 11, w art. 106 w ust. 1a w pkt 1, w pkt 2 w lit. g i w pkt 3 oraz w ust. 1b, w art. 114 w ust. 1 w pkt 4 oraz w ust. 4b, w art. 114a w ust. 1, w art. 117 w pkt 1 we wprowadzeniu do wyliczenia, w art. 118 w ust. 1 w pkt 1 i w ust. 2, w art. 121 w ust. 1, w art. 122 w pkt 2, w art. 123 w ust. 1 we wprowadzeniu do wyliczenia i w ust. 2, w art. 127a w ust. 1, w art. 142a w ust. 1, w art. 187 w pkt 5 oraz w art. 337 w ust. 3 i 4, w różnej liczbie i różnym przypadku, wyrazy „podmiot powierzający wykonywanie pracy” lub „podmiot powierzający
-wykonywanie pracy cudzoziemcowi” zastępuje się użytymi w odpowiedniej
-liczbie i odpowiednim przypadku wyrazami „podmiot powierzający pracę
-cudzoziemcowi”;
-- 3) w art. 60 w ust. 1 pkt 5 i 5a otrzymują brzmienie: „5) wykonywania pracy na podstawie wpisanego do ewidencji oświadczeń
-o powierzeniu pracy cudzoziemcowi, o której mowa w art. 73 ust. 2 ustawy
-z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej, oświadczenia
-o powierzeniu pracy cudzoziemcowi;
-5a) wykonywania pracy na podstawie zezwolenia na pracę sezonową;”;
-- 4) art. 64 otrzymuje brzmienie: „Art. 64. 1. Wiza w celu, o którym mowa w art. 60 ust. 1 pkt 6, może być
-wydana cudzoziemcowi, który przedstawi zezwolenie na pracę, o którym mowa
-w art. 32, art. 37 lub art. 42 ustawy z dnia 20 marca 2025 r. o warunkach
-dopuszczalności powierzania pracy cudzoziemcom na terytorium
-Rzeczypospolitej Polskiej, chyba że zezwolenie to nie jest wymagane.
-2. Wiza w celu, o którym mowa w art. 60 ust. 1 pkt 5, może być wydana
-cudzoziemcowi, który przedstawi oświadczenie o powierzeniu pracy
-cudzoziemcowi wpisane do ewidencji oświadczeń o powierzeniu pracy
-cudzoziemcowi, o której mowa w art. 73 ust. 2 ustawy z dnia 20 marca 2025 r.
-o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium
-Rzeczypospolitej Polskiej.
-3. Wiza w celu, o którym mowa w art. 60 ust. 1 pkt 5a, może być wydana
-cudzoziemcowi, którego dotyczy wniosek o wydanie zezwolenia na pracę
-sezonową wpisany do ewidencji oświadczeń o powierzeniu pracy
-cudzoziemcowi, o której mowa w art. 73 ust. 2 ustawy z dnia 20 marca 2025 r.
-o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium
-Rzeczypospolitej Polskiej, jeżeli cudzoziemiec przedstawi zaświadczenie,
-o którym mowa w art. 50 ust. 1 pkt 2 tej ustawy. Zaświadczenie wydane na
-okresy, o których mowa w art. 53 ustawy z dnia 20 marca 2025 r. o warunkach
-dopuszczalności powierzania pracy cudzoziemcom na terytorium
-Rzeczypospolitej Polskiej, jest ważne do końca ostatniego okresu pracy
-wskazanego w tym zaświadczeniu.
-4. Wizę w celu, o którym mowa w art. 60 ust. 1 pkt 6, wydaje się na okres
-pobytu, który odpowiada okresowi wskazanemu w zezwoleniu na pracę,
-o którym mowa w art. 32, art. 37 lub art. 42 ustawy z dnia 20 marca 2025 r.
-o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium
-Rzeczypospolitej Polskiej, lub dokumencie dotyczącym zatrudnienia
-cudzoziemca, innym niż zaświadczenie, o którym mowa w art. 50 ust. 1 pkt 2 tej
-ustawy, lub oświadczenie o powierzeniu pracy cudzoziemcowi wpisane do
-ewidencji oświadczeń o powierzeniu pracy cudzoziemcowi, o której mowa
-w art. 73 ust. 2 tej ustawy. Okres ten nie może być dłuższy niż przewidziany dla
-danego typu wizy.
-5. Wizę w celu, o którym mowa w art. 60 ust. 1 pkt 5, wydaje się na okres
-pobytu, który odpowiada okresowi wskazanemu w oświadczeniu o powierzeniu
-pracy cudzoziemcowi wpisanym do ewidencji oświadczeń o powierzeniu pracy
-cudzoziemcowi, o której mowa w art. 73 ust. 2 ustawy z dnia 20 marca 2025 r.
-o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium
-Rzeczypospolitej Polskiej. Okres ten nie może być dłuższy niż przewidziany dla
-danego typu wizy.
-6. Wizę w celu, o którym mowa w art. 60 ust. 1 pkt 5a, wydaje się na okres
-pobytu, który odpowiada okresowi wskazanemu w zaświadczeniu, o którym
-mowa w art. 50 ust. 1 pkt 2 ustawy z dnia 20 marca 2025 r. o warunkach
-dopuszczalności powierzania pracy cudzoziemcom na terytorium
-Rzeczypospolitej Polskiej. Okres ten nie może być dłuższy niż przewidziany dla
-danego typu wizy.
-7. W przypadku wizy wydawanej w celu, o którym mowa
-w art. 60 ust. 1 pkt 5a, okres pobytu, na który się ją wydaje, nie może być dłuższy
-niż 9 miesięcy w roku kalendarzowym, z uwzględnieniem ograniczeń
-wynikających dla wiz Schengen.”;
-- 5) w art. 65:
-  - a) w ust. 1d w pkt 2 w lit. a tiret pierwsze i drugie otrzymują brzmienie: „– ukaraną za wykroczenie, o którym mowa w art. 84 ust. 1 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej, która w ciągu
-2 lat od ukarania została ponownie ukarana za podobne wykroczenie,
-lub
-    - – ukaraną za wykroczenia, o których mowa w art. 84 ust. 3–5 ustawy
-z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania
-pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej, lub”,
-  - b) w ust. 1e w pkt 2 w lit. a tiret pierwsze i drugie otrzymują brzmienie: „– ukaraną za wykroczenie, o którym mowa w art. 84 ust. 1 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej, która w ciągu
-2 lat od ukarania została ponownie ukarana za podobne wykroczenie,
-lub
-    - – ukaraną za wykroczenia, o których mowa w art. 84 ust. 3–5 ustawy
-z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania
-pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej, lub”;
-- 6) w art. 77:
-  - a) w ust. 1 w pkt 1 lit. sa otrzymuje brzmienie: „sa) informacje o posiadanym zezwoleniu na pracę, zaświadczeniu o wpisie
-wniosku do ewidencji wniosków w sprawie pracy sezonowej, o której
-mowa w art. 73 ust. 2 ustawy z dnia 20 marca 2025 r. o warunkach
-dopuszczalności powierzania pracy cudzoziemcom na terytorium
-Rzeczypospolitej Polskiej, oświadczeniu o powierzeniu pracy
-cudzoziemcowi lub zwolnieniu z wymogu posiadania zezwolenia na
-pracę,”,
-  - b) po ust. 9 dodaje się ust. 9a w brzmieniu: „9a. Konsul rozpatruje wnioski o wydanie wizy z uwzględnieniem
-pierwszeństwa cudzoziemców mających wykonywać pracę:
-1) u przedsiębiorców określonych w wykazie, o którym mowa
-w art. 28 ust. 1 ustawy z dnia 20 marca 2025 r. o warunkach
-dopuszczalności powierzania pracy cudzoziemcom na terytorium
-Rzeczypospolitej Polskiej, lub
-2) w grupie zawodów określonej w wykazie, o którym mowa
-w art. 29 ust. 1 ustawy z dnia 20 marca 2025 r. o warunkach
-dopuszczalności powierzania pracy cudzoziemcom na terytorium
-Rzeczypospolitej Polskiej.”;
-- 7) w art. 90:
-  - a) w ust. 1c w pkt 6 w lit. a tiret pierwsze i drugie otrzymują brzmienie: „– ukaraną za wykroczenie, o którym mowa w art. 84 ust. 1 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej, która w ciągu
-2 lat od ukarania została ponownie ukarana za podobne wykroczenie,
-lub
-    - – ukaraną za wykroczenia, o których mowa w art. 84 ust. 3–5 ustawy
-z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania
-pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej, lub”,
-  - b) w ust. 1d w pkt 6 w lit. a tiret pierwsze i drugie otrzymują brzmienie: „– ukaraną za wykroczenie, o którym mowa w art. 84 ust. 1 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej, która w ciągu
-2 lat od ukarania została ponownie ukarana za podobne wykroczenie,
-lub
-    - – ukaraną za wykroczenia, o których mowa w art. 84 ust. 3–5 ustawy
-z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania
-pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej, lub”;
-- 8) w art. 106 w ust. 1a:
-  - a) wprowadzenie do wyliczenia otrzymuje brzmienie: „Cudzoziemiec ubiegający się o udzielenie zezwolenia na pobyt czasowy
-i pracę, zezwolenia na pobyt czasowy w celu wykonywania pracy
-w zawodzie wymagającym wysokich kwalifikacji albo zezwolenia na pobyt
-czasowy w celu prowadzenia działalności gospodarczej, jeżeli celem jego
-pobytu jest wykonywanie pracy przez pełnienie funkcji w zarządzie spółki
-z ograniczoną odpowiedzialnością lub spółki akcyjnej, którą utworzył lub
-której udziały lub akcje objął lub nabył, lub prowadzenie spraw spółki
-komandytowej lub komandytowo-akcyjnej przez komplementariusza, lub
-działanie w charakterze prokurenta, składając wniosek o udzielenie
-zezwolenia na pobyt czasowy dołącza do niego wypełniony przez podmiot
-powierzający pracę cudzoziemcowi załącznik zawierający:”,
-  - b) w pkt 2 po lit. a dodaje się lit. aa w brzmieniu: „aa) zawód, zgodny z klasyfikacją zawodów i specjalności na potrzeby
-rynku pracy,”;
-- 9) w art. 114:
-  - a) w ust. 1 pkt 3 otrzymuje brzmienie: „3) cudzoziemiec będzie wykonywał pracę w zawodzie, który nie znajduje
-się na liście zawodów, o której mowa w art. 31 ust. 3 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej;”,
-  - b) uchyla się ust. 3 i 3a,
-  - c) ust. 4 otrzymuje brzmienie: „4. Przepisu ust. 1 pkt 3 i 4 nie stosuje się, gdy cudzoziemiec spełnia
-warunki zwolnienia z wymogu posiadania zezwolenia na pracę określone
-odrębnymi przepisami.”;
-- 10) w art. 116 pkt 4 otrzymuje brzmienie: „4) przebywa na terytorium Rzeczypospolitej Polskiej w celu wykonywania
-pracy w zakresie działalności określonych w przepisach wydanych na
-podstawie art. 45 ust. 2 ustawy z dnia 20 marca 2025 r. o warunkach
-dopuszczalności powierzania pracy cudzoziemcom na terytorium
-Rzeczypospolitej Polskiej, lub”;
-- 11) w art. 117:
-  - a) w pkt 1:
-    - – lit. a–c otrzymują brzmienie: „a) został prawomocnie ukarany za wykroczenie, o którym mowa
-w art. 84 ust. 1 ustawy z dnia 20 marca 2025 r. o warunkach
-dopuszczalności powierzania pracy cudzoziemcom na terytorium
-Rzeczypospolitej Polskiej, i w ciągu 2 lat od ukarania został
-ponownie ukarany za podobne wykroczenie lub
-b) został prawomocnie ukarany za wykroczenia, o których mowa
-w art. 84 ust. 3–5 ustawy z dnia 20 marca 2025 r. o warunkach
-dopuszczalności powierzania pracy cudzoziemcom na terytorium
-Rzeczypospolitej Polskiej, lub
-c) jest osobą fizyczną skazaną prawomocnym wyrokiem za
-przestępstwo, o którym mowa w art. 218–221, art. 270, art. 271,
-art. 272, art. 273 lub art. 275 Kodeksu karnego, lub”,
-    - – uchyla się lit. d,
-    - – w lit. f średnik zastępuje się wyrazami „ , lub” i dodaje się lit. g–j w brzmieniu: „g) jest osobą fizyczną prawomocnie skazaną za przestępstwo,
-o którym mowa w art. 189a Kodeksu karnego, lub skazaną
-w innym państwie za przestępstwo, o którym mowa w Protokole
-o zapobieganiu, zwalczaniu oraz karaniu za handel ludźmi,
-w szczególności kobietami i dziećmi, uzupełniającym Konwencję
-Narodów Zjednoczonych przeciwko międzynarodowej
-przestępczości zorganizowanej, przyjętym przez Zgromadzenie
-Ogólne Narodów Zjednoczonych dnia 15 listopada 2000 r. (Dz. U.
-z 2005 r. poz. 160), lub
-h) nie dopełnia obowiązku opłacania składek na ubezpieczenia
-społeczne, ubezpieczenie zdrowotne, Fundusz Pracy, Fundusz
-Gwarantowanych Świadczeń Pracowniczych, Fundusz Emerytur
-Pomostowych oraz Fundusz Solidarnościowy albo nie dopełnia
-obowiązku opłacania składek na ubezpieczenie społeczne
-rolników, z wyjątkiem przypadków, gdy uzyskał przewidziane
-prawem odroczenie terminu płatności lub rozłożenie na raty
-zaległych płatności lub gdy wysokość nieopłaconej składki nie
-przekracza kwoty kosztów upomnienia w postępowaniu
-egzekucyjnym, lub
-i) nie dopełnia obowiązku zgłoszenia do ubezpieczenia społecznego
-pracowników lub innych osób objętych obowiązkowym
-ubezpieczeniem społecznym, lub
-j) zalega z uiszczeniem podatku dochodowego od osób fizycznych
-lub podatku dochodowego od osób prawnych, z wyjątkiem
-przypadków, gdy uzyskał przewidziane prawem zwolnienie,
-odroczenie, rozłożenie na raty zaległych płatności lub wstrzymanie
-w całości wykonania decyzji właściwego organu;”,
-  - b) w pkt 2 w lit. b wyrazy „ , lub” zastępuje się średnikiem i uchyla lit. c;
-- 12) art. 117a otrzymuje brzmienie: „Art. 117a. Udzielenia zezwolenia na pobyt czasowy i pracę odmawia się,
-jeżeli:
-1) podmiot powierzający pracę cudzoziemcowi lub pracodawca użytkownik
-nie prowadzi działalności uzasadniającej zatrudnienie danego cudzoziemca
-w danym okresie, w tym ma zawieszoną działalność gospodarczą, został
-wykreślony z właściwego rejestru lub jego działalność jest w okresie
-likwidacji lub
-2) podmiot powierzający pracę cudzoziemcowi nie posiada środków
-finansowych ani źródeł dochodu niezbędnych do pokrycia zobowiązań
-wynikających z zatrudnienia cudzoziemca, lub
-3) podmiot powierzający pracę cudzoziemcowi został ustanowiony lub działa
-głównie w celu ułatwiania cudzoziemcom wjazdu na terytorium
-Rzeczypospolitej Polskiej, lub
-4) z okoliczności sprawy wynika, że cudzoziemiec byłby zatrudniony przez
-podmiot, który nie jest agencją pracy tymczasowej działającą na terytorium
-Rzeczypospolitej Polskiej zgodnie z obowiązującymi przepisami, a praca
-byłaby wykonywana na rzecz osoby trzeciej.”;
-- 13) w art. 117b wyrazy „art. 88ca ustawy z dnia 20 kwietnia 2004 r. o promocji
-zatrudnienia i instytucjach rynku pracy” zastępuje się wyrazami „art. 27 ustawy
-z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy cudzo-
-ziemcom na terytorium Rzeczypospolitej Polskiej”;
-- 14) w art. 118:
-  - a) w ust. 1 pkt 2 i 3 otrzymują brzmienie: „2) stanowisko lub rodzaj pracy;
-3) najniższe wynagrodzenie, które będzie otrzymywać cudzoziemiec na
-danym stanowisku;”;
-  - b) ust. 3 i 4 otrzymują brzmienie: „3. Przepisu ust. 1 nie stosuje się, gdy cudzoziemiec spełnia warunki
-zwolnienia z wymogu posiadania zezwolenia na pracę określone odrębnymi
-przepisami.
-4. W przypadku, o którym mowa w ust. 3, w decyzji o udzieleniu
-zezwolenia na pobyt czasowy i pracę, poza okresem ważności zezwolenia,
-zamieszcza się informację, że cudzoziemiec jest uprawniony do
-wykonywania pracy na warunkach określonych w przepisie będącym
-podstawą zwolnienia z wymogu posiadania zezwolenia na pracę.”;
-- 15) art. 119 otrzymuje brzmienie: „Art. 119. 1. Zmiana lub udzielenie nowego zezwolenia na pobyt czasowy
-i pracę nie są wymagane, jeżeli:
-1) nastąpiła zmiana siedziby lub miejsca zamieszkania, nazwy lub formy
-prawnej:
-a) podmiotu powierzającego pracę cudzoziemcowi,
-b) pracodawcy użytkownika;
-2) nastąpiło przejście zakładu pracy lub jego części na innego pracodawcę;
-3) zwiększono wymiar czasu pracy określony w zezwoleniu na pobyt czasowy
-i pracę przy jednoczesnym proporcjonalnym zwiększeniu wynagrodzenia;
-4) nastąpiła zmiana nazwy stanowiska pracy bez zmiany zakresu obowiązków
-cudzoziemca;
-5) zastąpiono umowę cywilnoprawną umową o pracę.
-2. Podmiot powierzający pracę cudzoziemcowi zawiadamia pisemnie
-wojewodę, który udzielił zezwolenia na pobyt czasowy i pracę, w terminie 15 dni
-roboczych, o okolicznościach, o których mowa w ust. 1.
-3. Jeżeli zezwolenia na pobyt czasowy i pracę udzielił Szef Urzędu
-w drugiej instancji, zawiadomienie, o którym mowa w ust. 2, kieruje się do
-wojewody, który orzekał w sprawie udzielenia zezwolenia na pobyt czasowy
-i pracę w pierwszej instancji.”;
-- 16) w art. 120:
-  - a) w ust. 1 pkt 1 otrzymuje brzmienie: „1) u innego podmiotu powierzającego pracę lub w warunkach zwolnienia
-z wymogu posiadania zezwolenia na pracę, lub”,
-  - b) w ust. 4 pkt 2 otrzymuje brzmienie: „2) podmiot powierzający pracę cudzoziemcowi nie spełnia warunków,
-o których mowa w art. 114 ust. 1 pkt 3 lub 4, lub”,
-  - c) ust. 5 otrzymuje brzmienie: „5. Wojewoda może odmówić zmiany zezwolenia na pobyt czasowy
-i pracę w przypadkach, o których mowa w ust. 1 pkt 1, jeżeli:
-1) podmiot powierzający pracę cudzoziemcowi lub pracodawca
-użytkownik nie prowadzi działalności uzasadniającej zatrudnienie
-danego cudzoziemca w danym okresie, w tym zawiesił działalność,
-został wykreślony z właściwego rejestru lub jego działalność jest
-w okresie likwidacji lub
-2) podmiot powierzający pracę cudzoziemcowi nie posiada środków
-finansowych ani źródeł dochodu niezbędnych do pokrycia zobowiązań
-wynikających z zatrudnienia cudzoziemca.”,
-  - d) w ust. 6 pkt 2 otrzymuje brzmienie: „2) podmiot powierzający pracę cudzoziemcowi nie spełnia warunków,
-o których mowa w art. 114 ust. 1 pkt 3, 4 lub 5.”;
-- 17) w art. 120a w ust. 2 w pkt 1 wyrazy „podmiot powierzający mu wykonywanie
-pracy” zastępuje się wyrazami „podmiot powierzający pracę cudzoziemcowi”;
-- 18) w art. 121 dodaje się ust. 4 w brzmieniu: „4. Podmiot powierzający pracę cudzoziemcowi wymieniony
-w zezwoleniu na pobyt czasowy i pracę zawiadamia pisemnie wojewodę, który
-udzielił tego zezwolenia, a w przypadku gdy zezwolenia na pobyt czasowy
-i pracę udzielił Szef Urzędu w drugiej instancji – wojewodę, który orzekał
-w sprawie udzielenia zezwolenia na pobyt czasowy i pracę w pierwszej instancji,
-o utracie pracy u niego przez cudzoziemca, któremu udzielono tego zezwolenia,
-w terminie 15 dni od tego zdarzenia.”;
-- 19) uchyla się art. 125;
-- 20) w art. 127 pkt 2 otrzymuje brzmienie: „2) cudzoziemiec będzie wykonywał pracę w zawodzie, który nie znajduje się
-na liście zawodów, o której mowa w art. 31 ust. 3 ustawy z dnia 20 marca
-2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na
-terytorium Rzeczypospolitej Polskiej;”;
-- 21) art. 129 otrzymuje brzmienie: „Art. 129. Przepisu art. 127 pkt 2 nie stosuje się, gdy:
-1) cudzoziemiec, bezpośrednio przed złożeniem wniosku, posiadał
-zezwolenie na pracę lub zezwolenie na pobyt czasowy i pracę, lub
-zezwolenie, o którym mowa w art. 127, u tego samego podmiotu
-powierzającego mu pracę na tym samym stanowisku lub
-2) cudzoziemiec był już legalnie zatrudniony na terytorium Rzeczypospolitej
-Polskiej przez okres 2 lat na podstawie zezwolenia, o którym mowa
-w art. 127, lub
-3) cudzoziemiec spełnia warunki zwolnienia z obowiązku posiadania
-zezwolenia na pracę określone odrębnymi przepisami.”;
-- 22) uchyla się art. 136;
-- 23) w art. 139f w ust. 1 w pkt 4 w lit. a tiret pierwsze i drugie otrzymują brzmienie: „– ukaraną za wykroczenie, o którym mowa w art. 84 ust. 1 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej, która w ciągu 2 lat
-od ukarania została ponownie ukarana za podobne wykroczenie, lub
-  - – ukaraną za wykroczenia, o których mowa w art. 84 ust. 3–5 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej, lub”;
-- 24) w art. 139s w ust. 1 w pkt 3 w lit. a tiret pierwsze i drugie otrzymują brzmienie: „– ukaraną za wykroczenie, o którym mowa w art. 84 ust. 1 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej, która w ciągu 2 lat
-od ukarania została ponownie ukarana za podobne wykroczenie, lub
-  - – ukaraną za wykroczenia, o których mowa w art. 84 ust. 3–5 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej, lub”;
-- 25) w art. 140 w ust. 1 pkt 1 otrzymuje brzmienie: „1) posiada zezwolenie na pracę w rozumieniu ustawy z dnia 20 marca 2025 r.
-o warunkach dopuszczalności powierzania pracy cudzoziemcom na
-terytorium Rzeczypospolitej Polskiej albo pisemne oświadczenie
-pracodawcy o zamiarze zatrudnienia go, jeżeli zezwolenie na pracę nie jest
-wymagane;”;
-- 26) w art. 142 w ust. 1 w pkt 3 w lit. a wyrazy „art. 87 ust. 1 pkt 1–9 ustawy z dnia
-20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy”
-zastępuje się wyrazami „art. 1 ust. 4 pkt 6 oraz art. 3 ust. 1 pkt 1–12 ustawy
-z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej”;
-- 27) w art. 143a:
-  - a) w ust. 1 pkt 1 otrzymuje brzmienie: „1) podmiot powierzający pracę cudzoziemcowi;”,
-  - b) ust. 2 otrzymuje brzmienie: „2. Jeżeli cudzoziemiec spełnia warunki zwolnienia z wymogu
-posiadania zezwolenia na pracę określone odrębnymi przepisami, w decyzji
-o udzieleniu zezwolenia na pobyt czasowy w celu prowadzenia działalności
-gospodarczej, poza okresem ważności zezwolenia, zamieszcza się
-informację, że cudzoziemiec jest uprawniony do wykonywania pracy na
-warunkach określonych w przepisie będącym podstawą zwolnienia
-z wymogu posiadania zezwolenia na pracę.”;
-- 28) w art. 144 w ust. 15 w pkt 5 lit. a i b otrzymują brzmienie: „a) ukaraną za wykroczenie, o którym mowa w art. 84 ust. 1 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej, która w ciągu 2 lat
-od ukarania została ponownie ukarana za podobne wykroczenie, lub
-  - b) ukaraną za wykroczenia, o których mowa w art. 84 ust. 3–5 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej, lub”;
-- 29) w art. 144a w ust. 1 w pkt 3 w lit. e tiret pierwsze i drugie otrzymują brzmienie: „– ukaraną za wykroczenie, o którym mowa w art. 84 ust. 1 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej, która w ciągu 2 lat
-od ukarania została ponownie ukarana za podobne wykroczenie, lub
-  - – ukaraną za wykroczenia, o których mowa w art. 84 ust. 3–5 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej, lub”;
-- 30) w art. 157d w ust. 1 w pkt 2 w lit. a tiret pierwsze i drugie otrzymują brzmienie: „– ukaraną za wykroczenie, o którym mowa w art. 84 ust. 1 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej, która w ciągu 2 lat
-od ukarania została ponownie ukarana za podobne wykroczenie, lub
-  - – ukaraną za wykroczenia, o których mowa w art. 84 ust. 3–5 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej, lub”;
-- 31) w art. 157j w ust. 1 w pkt 2 w lit. a tiret pierwsze i drugie otrzymują brzmienie: „– ukaraną za wykroczenie, o którym mowa w art. 84 ust. 1 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej, która w ciągu 2 lat
-od ukarania została ponownie ukarana za podobne wykroczenie, lub
-  - – ukaraną za wykroczenia, o których mowa w art. 84 ust. 3–5 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej, lub”;
-- 32) w art. 185a w ust. 1:
-  - a) wprowadzenie do wyliczenia otrzymuje brzmienie: „Zezwolenia na pobyt czasowy ze względu na pracę sezonową udziela się
-cudzoziemcowi w przypadku, gdy celem jego pobytu na terytorium
-Rzeczypospolitej Polskiej jest wykonywanie pracy w zakresie działalności
-określonych w przepisach wydanych na podstawie art. 45 ust. 2 ustawy
-z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej u podmiotu
-powierzającego pracę cudzoziemcowi, który dotychczas zatrudniał tego
-cudzoziemca, lub u innego podmiotu powierzającego pracę cudzo-
-ziemcowi, jeżeli cudzoziemiec spełnia łącznie następujące warunki:”,
-  - b) w pkt 1 wyrazy „art. 88p ust. 1 pkt 1 ustawy z dnia 20 kwietnia 2004 r.
-o promocji zatrudnienia i instytucjach rynku pracy” zastępuje się wyrazami
-„art. 73 ust. 2 ustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności
-powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej
-Polskiej”;
-- 33) w art. 244 w ust. 1 pkt 11 otrzymuje brzmienie: „11) adnotację „dostęp do rynku pracy” – w przypadku zezwolenia udzielonego
-cudzoziemcowi, który jest uprawniony do wykonywania pracy na
-terytorium Rzeczypospolitej Polskiej lub jest zwolniony z wymogu
-posiadania zezwolenia na pracę;”;
-- 34) w art. 302:
-  - a) w ust. 1 w pkt 4 wyrazy „oświadczenia o powierzeniu wykonywania pracy
-cudzoziemcowi” zastępuje się wyrazami „oświadczenia o powierzeniu
-pracy cudzoziemcowi”,
-  - b) w ust. 4 wyrazy „art. 120 ust. 3 ustawy z dnia 20 kwietnia 2004 r.
-o promocji zatrudnienia i instytucjach rynku pracy” zastępuje się wyrazami
-„art. 84 ust. 3 ustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności
-powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej
-Polskiej”;
-- 35) w art. 307 ust. 1 otrzymuje brzmienie: „1. W dniu, w którym decyzja o zobowiązaniu cudzoziemca do powrotu
-stanie się ostateczna, z mocy prawa następuje unieważnienie wizy krajowej,
-wygaśnięcie zezwolenia na pobyt czasowy, wygaśnięcie zezwolenia na pracę lub
-unieważnienie wpisu oświadczenia o powierzeniu pracy cudzoziemcowi do
-ewidencji oświadczeń o powierzeniu pracy cudzoziemcowi, o której mowa
-w art. 73 ust. 2 ustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności
-powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej.”;
-- 36) art. 381 otrzymuje brzmienie: „Art. 381. Wykonanie decyzji o zobowiązaniu cudzoziemca do powrotu
-wydanej przez organ wydającego państwa członkowskiego powoduje
-unieważnienie z mocy prawa wizy krajowej, zezwolenia na przekraczanie
-granicy w ramach małego ruchu granicznego lub wpisu oświadczenia
-o powierzeniu pracy cudzoziemcowi do ewidencji oświadczeń o powierzeniu
-pracy cudzoziemcowi, o której mowa w art. 73 ust. 2 ustawy z dnia 20 marca
-2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na
-terytorium Rzeczypospolitej Polskiej, lub wygaśnięcie z mocy prawa zezwolenia
-na pracę.”.
-
-**Art. 97.** W ustawie z dnia 10 czerwca 2016 r. o delegowaniu pracowników w ramach świadczenia usług (Dz. U. z 2024 r. poz. 73) art. 26 otrzymuje brzmienie: „Art. 26. Przepisy ustawy stosuje się odpowiednio w przypadku
-wykonywania pracy na terytorium Rzeczypospolitej Polskiej przez pracownika
-skierowanego do tej pracy przez pracodawcę mającego siedzibę w państwie nie-
-będącym państwem członkowskim, z zastrzeżeniem przepisów art. 41 pkt 2 i 3
-ustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej (Dz. U. poz. 621).”.
-
-**Art. 98.** W ustawie z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, 1222 i 1871 oraz z 2025 r. poz. 222) wprowadza się następujące zmiany:
-
-- 1) w art. 48 w ust. 11 w pkt 14 kropkę zastępuje się średnikiem i dodaje się pkt 15 i 16 w brzmieniu: „15) kontrola jest przeprowadzana na podstawie przepisów art. 1 ust. 2 pkt 13a
-ustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2024 r.
-poz. 915, z późn. zm.);
-16) kontrola jest przeprowadzana na podstawie przepisów art. 10 ust. 1 pkt 4
-ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy (Dz. U.
-z 2024 r. poz. 1712 oraz z 2025 r. poz. 321, 368 i 620).”;
-- 2) w art. 54 w ust. 1 w pkt 14 kropkę zastępuje się średnikiem i dodaje się pkt 15 i 16 w brzmieniu: „15) kontrola jest przeprowadzana na podstawie przepisów art. 1 ust. 2 pkt 13a
-ustawy z dnia 12 października 1990 r. o Straży Granicznej;
-16) kontrola jest przeprowadzana na podstawie przepisów art. 10 ust. 1 pkt 4
-ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy.”.
-
-**Art. 99.** W ustawie z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 89 i 619) w art. 4 po ust. 3 dodaje się ust. 3a w brzmieniu: „3a. Prawo do podejmowania i wykonywania działalności gospodarczej
-w formie spółki z ograniczoną odpowiedzialnością, prostej spółki akcyjnej
-i spółki akcyjnej, o którym mowa w ust. 3, nie obejmuje prawa do:
-
-- 1) spełniania powtarzających się świadczeń niepieniężnych, o których mowa
-w art. 176 lub art. 356 ustawy z dnia 15 września 2000 r. – Kodeks spółek
-handlowych (Dz. U. z 2024 r. poz. 18 i 96), lub
-- 2) świadczenia pracy lub usług w zamian za akcje prostej spółki akcyjnej.”.
-
-**Art. 100.** W ustawie z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, 1871 i 1897 oraz z 2025 r. poz. 619 i 620) w art. 325 ust. 1 otrzymuje brzmienie: „1. Powierzenie cudzoziemcowi pracy polegającej na realizacji zadań
-związanych z kształceniem i prowadzeniem działalności naukowej w podmiocie,
-o którym mowa w art. 7 ust. 1 pkt 1–7, nie wymaga uzyskania zezwolenia na
-pracę lub oświadczenia o powierzeniu pracy cudzoziemcowi.”.
-
-**Art. 101.** W ustawie z dnia 12 marca 2022 r. o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa (Dz. U. z 2025 r. poz. 337 i 620) wprowadza się następujące zmiany:
-
-- 1) w art. 2 w ust. 8 wyrazy „art. 87 ust. 1 pkt 6 ustawy z dnia 20 kwietnia 2004 r.
-o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2023 r. poz. 735,
-1429, 1723 i 1737)” zastępuje się wyrazami „art. 3 ust. 1 pkt 12 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej (Dz. U. poz. 621)”;
-- 2) w art. 22:
-  - a) w ust. 1 pkt 2 otrzymuje brzmienie: „2) podmiot powierzający pracę cudzoziemcowi powiadomi, w terminie
-7 dni od dnia podjęcia pracy przez obywatela Ukrainy, powiatowy
-urząd pracy właściwy ze względu na siedzibę lub miejsce
-zamieszkania podmiotu o powierzeniu pracy temu obywatelowi;”,
-  - b) ust. 2 i 3 otrzymują brzmienie: „2. Podmiot powierzający pracę cudzoziemcowi składa ponownie
-powiadomienie, o którym mowa w ust. 1 pkt 2, w terminie 7 dni od
-wystąpienia następujących okoliczności:
-1) zmienił się rodzaj umowy pomiędzy podmiotem powierzającym pracę
-cudzoziemcowi a obywatelem Ukrainy lub
-2) zmieniło się stanowisko lub rodzaj wykonywanej pracy, lub
-3) zmniejszono wymiar czasu pracy lub liczbę godzin pracy w tygodniu
-lub miesiącu określoną w powiadomieniu, lub
-4) obniżono miesięczną lub godzinową stawkę wynagrodzenia określoną
-w powiadomieniu.
-3. Obowiązek powiadomienia, o którym mowa w ust. 1 pkt 2, nie
-dotyczy przypadków, o których mowa w art. 3 ust. 1–3 i 5 ustawy z dnia
-20 marca 2025 r. o warunkach dopuszczalności powierzania pracy
-cudzoziemcom na terytorium Rzeczypospolitej Polskiej.”,
-  - c) ust. 5 otrzymuje brzmienie: „5. Jeżeli obywatel Ukrainy rozpoczął pracę zgodnie z przepisami
-art. 87 ustawy z dnia 20 kwietnia 2004 r. o promocji zatrudnienia
-i instytucjach rynku pracy (Dz. U. z 2025 r. poz. 214) lub art. 3 ust. 1–3
-ustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania
-pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej przed
-wydaniem mu zezwolenia na pobyt czasowy i pracę, o którym mowa
-w art. 114 ust. 1 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach,
-i zamierza kontynuować pracę na rzecz tego samego podmiotu
-powierzającego pracę cudzoziemcowi na warunkach określonych w ust. 1,
-powiadomienie, o którym mowa w ust. 1 pkt 2, składa się w terminie 7 dni
-od dnia przekazania informacji zgodnie z ust. 6.”,
-  - d) w ust. 6 wyrazy „podmiot powierzający wykonywanie pracy” zastępuje się wyrazami „podmiot powierzający pracę cudzoziemcowi”,
-  - e) ust. 8 i 9 otrzymują brzmienie: „8. Powiadomienie, o którym mowa w ust. 1 pkt 2, następuje za
-pośrednictwem systemu teleinformatycznego, o którym mowa
-w art. 26 ust. 1 pkt 7 lit. b ustawy z dnia 20 marca 2025 r. o rynku pracy
-i służbach zatrudnienia (Dz. U. poz. 620).
-9. W powiadomieniu, o którym mowa w ust. 1 pkt 2, podmiot
-powierzający pracę cudzoziemcowi przekazuje:
-1) informacje dotyczące podmiotu powierzającego pracę
-cudzoziemcowi:
-a) nazwę albo imię (imiona) i nazwisko,
-b) adres siedziby albo miejsca zamieszkania,
-c) numer telefonu lub adres poczty elektronicznej o charakterze
-służbowym,
-d) numer identyfikacji podatkowej (NIP) i numer identyfikacyjny
-REGON – w przypadku podmiotu prowadzącego działalność
-gospodarczą albo numer PESEL – w przypadku osoby fizycznej,
-e) numer wpisu do rejestru podmiotów prowadzących agencje
-zatrudnienia – w przypadku podmiotu powierzającego pracę
-cudzoziemcowi prowadzącego agencję zatrudnienia świadczącą
-usługi pracy tymczasowej,
-f) symbol PKD oraz opis wykonywanej działalności związanej
-z pracą obywateli Ukrainy;
-2) dane osobowe obywatela Ukrainy:
-a) imię (imiona) i nazwisko,
-b) obywatelstwo,
-c) rodzaj, numer i serię dokumentu podróży lub innego dokumentu
-stwierdzającego lub pozwalającego ustalić tożsamość oraz
-państwo, w którym wydano ten dokument,
-d) numer PESEL albo w przypadku osób nieposiadających tego
-numeru – datę urodzenia i płeć;
-3) rodzaj umowy między podmiotem powierzającym pracę
-cudzoziemcowi a obywatelem Ukrainy;
-4) stanowisko lub rodzaj wykonywanej pracy;
-5) miejsce wykonywanej pracy;
-6) miesięczną lub godzinową stawkę wynagrodzenia;
-7) wymiar czasu pracy lub liczbę godzin pracy w tygodniu lub
-w miesiącu;
-8) liczbę wszystkich osób wykonujących pracę na podstawie umowy
-o pracę i na podstawie umów cywilnoprawnych według stanu na dzień
-23 lutego 2022 r. oraz na dzień złożenia powiadomienia.”,
-  - f) ust. 14 otrzymuje brzmienie: „14. W przypadku gdy podmiot powierzający pracę cudzoziemcowi
-nie dopełnił warunków powiadomienia o powierzeniu pracy obywatelowi
-Ukrainy, o których mowa w ust. 1 pkt 2–5 i ust. 2, przepisu art. 84 ust. 2
-ustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania
-pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej nie stosuje
-się.”,
-  - g) ust. 17 otrzymuje brzmienie: „17. Minister właściwy do spraw pracy może określić, w drodze
-rozporządzenia, stosunek liczby obywateli Ukrainy, o których mowa
-w ust. 1, którym podmiot powierzający pracę może powierzyć pracę, do
-liczby wszystkich osób, którym ten podmiot powierza pracę, kierując się
-względami bezpieczeństwa państwa i porządku publicznego, ochroną
-lokalnych rynków pracy oraz zasadą komplementarności zatrudnienia
-cudzoziemców w stosunku do obywateli polskich.”.
+**Art. 87–101.** (pominięte)
 
 ## Rozdział 11 **Przepisy przejściowe i przepis końcowy**
 
@@ -1837,7 +1172,7 @@ cudzoziemców w stosunku do obywateli polskich.”.
 
 **Art. 113.** Dotychczasowe przepisy wykonawcze wydane na podstawie:
 
-  – nie dłużej jednak niż przez 6 miesięcy od dnia wejścia w życie niniejszej ustawy.
+  – niedłużej jednak niż przez 6 miesięcy od dnia wejścia w życie niniejszej ustawy.
 - 1) art. 90 ust. 1 ustawy z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy, zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 11 i art. 62 ust. 6,
 - 2) art. 90 ust. 4 ustawy z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy, zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 3 ust. 7,
 - 3) art. 90 ust. 9 ustawy z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy, zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 45 ust. 2,

@@ -3,7 +3,7 @@ id: "DU/1991/31"
 adres: "Dz.U. 1991 nr 9 poz. 31"
 tytul: "Ustawa z dnia 12 stycznia 1991 r. o podatkach i opłatach lokalnych."
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 707, z 2026 r. poz. 1354."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 707, z 2026 r. poz. 1354, 1542."
 ---
 
 # Ustawa z dnia 12 stycznia 1991 r. o podatkach i opłatach lokalnych.
@@ -82,7 +82,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 707, z 2026 r. poz
 **Art. 1b.**
 
 - 1. Ulgi i zwolnienia podatkowe w zakresie podatków i opłat lokalnych przyznane kościołom i związkom wyznaniowym regulują odrębne ustawy.
-- 2. Zwolnienia z podatku od nieruchomości przyznane z tytułu prowadzenia działalności gospodarczej na terenie specjalnych stref ekonomicznych regulują przepisy ustawy z dnia 2 października 2003 r. o zmianie ustawy o specjalnych strefach ekonomicznych i niektórych ustaw (Dz. U. poz. 1840, z późn. zm.).
+
+*Zmiana od 31.12.2027 r. (Dz. U. 2026 poz. 1542): przepis uchylający ust. 2 w art. 1b*
+
+- 2. ~~[Zwolnienia z podatku od nieruchomości przyznane z tytułu prowadzenia działalności gospodarczej na terenie specjalnych stref ekonomicznych regulują przepisy ustawy z dnia 2 października 2003 r. o zmianie ustawy o specjalnych strefach ekonomicznych i niektórych ustaw (Dz. U. poz. 1840, z późn. zm.).]~~
 - 3. Zwolnienie z podatku od nieruchomości gruntów i budynków wchodzących w skład nieruchomości przeznaczonych na budowę dróg publicznych, nabytych odpowiednio na własność lub w trwały zarząd:
   – regulują przepisy ustawy z dnia 10 kwietnia 2003 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych (Dz. U. z 2024 r. poz. 311).
   - 1) Skarbu Państwa oraz przekazanych Generalnej Dyrekcji Dróg Krajowych i Autostrad,
@@ -240,7 +243,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 707, z 2026 r. poz
   - 5b) Centrum Łukasiewicz i instytuty działające w ramach Sieci Badawczej Łukasiewicz, z wyjątkiem przedmiotów opodatkowania zajętych na działalność gospodarczą;
   - 5c) Centrum Dialogu im. Juliusza Mieroszewskiego, z wyjątkiem przedmiotów opodatkowania zajętych na działalność gospodarczą.
   - 6) (uchylony)
-- 3. Rada gminy, w drodze uchwały, może wprowadzić inne zwolnienia przedmiotowe niż określone w ust. 1 oraz w art. 10 ust. 1 ustawy z dnia 2 października 2003 r. o zmianie ustawy o specjalnych strefach ekonomicznych i niektórych ustaw.
+
+*Zmiana od 31.12.2027 r. (Dz. U. 2026 poz. 1542): zmiana w ust. 3 w art. 7*
+
+- 3. Rada gminy, w drodze uchwały, może wprowadzić inne zwolnienia przedmiotowe niż określone w ust. 1 ~~[oraz w art. 10 ust. 1 ustawy z dnia 2 października 2003 r. o zmianie ustawy o specjalnych strefach ekonomicznych i niektórych ustaw]~~.
 - 4. Z tytułu zwolnienia, o którym mowa w ust. 2 pkt 5a, jednostkom samorządu terytorialnego przysługuje z budżetu państwa zwrot utraconych dochodów za przedmioty opodatkowania, które podlegają opodatkowaniu i nie są z niego zwolnione na podstawie innych przepisów niniejszej ustawy.
 - 5. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, zasady i tryb zwrotu utraconych dochodów, o których mowa w ust. 4, kierując się potrzebą zabezpieczenia budżetów gmin przed utratą dochodów z tytułu zwolnień w opłatach i podatkach.
 - 6. Z tytułu zwolnienia, o którym mowa w ust. 1 pkt 8a, gminom przysługuje zwrot utraconych dochodów ze środków Państwowego Gospodarstwa Wodnego Wody Polskie.

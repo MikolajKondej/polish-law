@@ -3,7 +3,7 @@ id: "DU/1997/926"
 adres: "Dz.U. 1997 nr 137 poz. 926"
 tytul: "Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa."
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 622, 825, 846, 875, 1098, 1154, 1206."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 622, 825, 846, 875, 1098, 1154, 1206, 1542."
 ---
 
 # Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa.
@@ -5805,7 +5805,8 @@ skarbowej.”.
 - 5) sądowi, prokuratorowi, a także upoważnionym na piśmie przez prokuratora funkcjonariuszom Policji, Agencji Bezpieczeństwa Wewnętrznego, Straży Granicznej lub Centralnego Biura Antykorupcyjnego – w związku z toczącym się postępowaniem;
 - 5a) Agencji Bezpieczeństwa Wewnętrznego, Służbie Kontrwywiadu Wojskowego, Agencji Wywiadu, Służbie Wywiadu Wojskowego, Centralnemu Biuru Antykorupcyjnemu, Policji, Żandarmerii Wojskowej, Straży Granicznej, Służbie Więziennej, Służbie Ochrony Państwa i ich posiadającym sporządzone na piśmie upoważnienie funkcjonariuszom lub żołnierzom w zakresie niezbędnym do przeprowadzenia postępowania sprawdzającego na podstawie przepisów o ochronie informacji niejawnych;
 - 5b) Centralnemu Biuru Antykorupcyjnemu, Biuru Nadzoru Wewnętrznego, Policji, Żandarmerii Wojskowej, Straży Granicznej i ich posiadającym sporządzone na piśmie upoważnienie funkcjonariuszom lub żołnierzom, jeżeli jest to konieczne dla skutecznego zapobieżenia przestępstwom lub ich wykrycia, ustalenia sprawców i uzyskania dowodów albo ujawnienia mienia zagrożonego przepadkiem;
-- 6) biegłym powołanym w toku postępowania podatkowego lub kontroli podatkowej – w zakresie określonym przez organ podatkowy;
+- 6) biegłym powołanym w toku postępowania podatkowego lub kontroli podatkowej
+  - – w zakresie określonym przez organ podatkowy;
 - 6a) wojewodzie i Szefowi Urzędu do Spraw Cudzoziemców – w zakresie prowadzonych postępowań dotyczących legalizacji pobytu cudzoziemców na terytorium Rzeczypospolitej Polskiej;
 - 6aa) wojewodzie – w zakresie kontroli celno-skarbowych przestrzegania przepisów wydanych na podstawie art. 46 ust. 4 pkt 2 ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2025 r. poz. 1675 oraz z 2026 r. poz. 26);
 - 6ab) ministrowi właściwemu do spraw zagranicznych oraz konsulowi – w zakresie niezbędnym do przeprowadzenia postępowania w sprawie wydania, cofnięcia lub unieważnienia wizy;
@@ -5857,7 +5858,11 @@ skarbowej.”.
   - 18) wojewodom w zakresie prowadzonych postępowań w sprawach zezwoleń na pracę;
   - 19) starostom w zakresie prowadzonych postępowań o wydanie zezwolenia na pracę sezonową lub wpis oświadczenia o powierzeniu pracy cudzoziemcowi do ewidencji oświadczeń o powierzeniu pracy cudzoziemcowi, o której mowa w art. 73 ust. 2 ustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej (Dz. U. poz. 621 i 1794 oraz z 2026 r. poz. 203 i 473);
   - 20) ministrowi właściwemu do spraw pracy w zakresie prowadzonych postępowań w sprawach zezwoleń na pracę i oświadczeń o powierzeniu pracy cudzoziemcowi;
-  - 21) Krajowemu ośrodkowi bilansowania i zarządzania emisjami, o którym mowa w art. 3 ust. 1 ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji, Mazowieckiemu Wojewódzkiemu Inspektorowi Ochrony Środowiska oraz Głównemu Inspektorowi Ochrony Środowiska w zakresie niezbędnym do realizacji ich zadań ustawowych, o których mowa w rozdziale 9b tej ustawy.
+  - 21) Krajowemu ośrodkowi bilansowania i zarządzania emisjami, o którym mowa w art. 3 ust. 1 ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji, Mazowieckiemu Wojewódzkiemu Inspektorowi Ochrony Środowiska oraz Głównemu Inspektorowi Ochrony Środowiska w zakresie niezbędnym do realizacji ich zadań ustawowych, o których mowa w rozdziale 9b tej ustawy;
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): dodany pkt 22 w § 3 w art. 299*
+
+  - 22) **<ministrowi właściwemu do spraw gospodarki w celu realizacji zadań ustawowych związanych z udzielaniem przedsiębiorcom wsparcia na realizację nowych inwestycji, o których mowa w ustawie z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji.>**
 - § 4. Informacje o numerach rachunków bankowych posiadanych przez podatników mogą być udostępniane:
   - 1) Zakładowi Ubezpieczeń Społecznych i Kasie Rolniczego Ubezpieczenia Społecznego;
   - 2) organom egzekucyjnym w związku z toczącym się postępowaniem egzekucyjnym;

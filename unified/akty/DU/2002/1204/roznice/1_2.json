@@ -1,0 +1,657 @@
+{
+  "schemat": 1,
+  "id": "DU/2002/1204",
+  "tytul": "Ustawa z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną.",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T21:22:08+00:00",
+    "do": "2026-12-05T21:22:12+00:00",
+    "sha256": "05426b805161ea7026fc9049b6cc52767a39ec6a7235a1236c590ce0a8b5ebb9"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-15T23:33:54+00:00",
+    "do": "2026-12-15T23:33:57+00:00",
+    "sha256": "101fb762b3401cf242b5976309aedb4b27dbe86a9d380fedfe3f21e53e2ad3c0"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 26,
+    "usunieto": 43,
+    "zmieniono": 4
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_1/pkt_1a",
+      "cytat": "art. 1 pkt 1a",
+      "przed": null,
+      "po": "tryb certyfikacji organów pozasądowego rozstrzygania sporów;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_1/pkt_1a@wejdzie_w_zycie",
+      "cytat": "art. 1 pkt 1a",
+      "przed": "<tryb certyfikacji organów pozasądowego rozstrzygania sporów;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_1/pkt_1b",
+      "cytat": "art. 1 pkt 1b",
+      "przed": null,
+      "po": "tryb przyznawania statusu zaufanego podmiotu sygnalizującego;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_1/pkt_1b@wejdzie_w_zycie",
+      "cytat": "art. 1 pkt 1b",
+      "przed": "tryb przyznawania statusu zaufanego podmiotu sygnalizującego;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_1/pkt_1c",
+      "cytat": "art. 1 pkt 1c",
+      "przed": null,
+      "po": "tryb przyznawania statusu zweryfikowanego badacza;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_1/pkt_1c@wejdzie_w_zycie",
+      "cytat": "art. 1 pkt 1c",
+      "przed": "tryb przyznawania statusu zweryfikowanego badacza;>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_1/pkt_2",
+      "cytat": "art. 1 pkt 2",
+      "przed": null,
+      "po": "(uchylony)",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_1/pkt_2@traci_moc",
+      "cytat": "art. 1 pkt 2",
+      "przed": "[zasady wyłączania odpowiedzialności usługodawcy z tytułu świadczenia usług drogą elektroniczną;]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_1/pkt_4",
+      "cytat": "art. 1 pkt 4",
+      "przed": null,
+      "po": "zadania właściwych organów, o których mowa w art. 49 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem 2022/2065”, w tym koordynatora do spraw usług cyfrowych, o którym mowa w art. 49 ust. 2 tego rozporządzenia;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_1/pkt_4@wejdzie_w_zycie",
+      "cytat": "art. 1 pkt 4",
+      "przed": "<zadania właściwych organów, o których mowa w art. 49 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem 2022/2065”, w tym koordynatora do spraw usług cyfrowych, o którym mowa w art. 49 ust. 2 tego rozporządzenia;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_1/pkt_5",
+      "cytat": "art. 1 pkt 5",
+      "przed": null,
+      "po": "tryb postępowania w sprawie naruszenia obowiązków wynikających z rozporządzenia 2022/2065;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_1/pkt_5@wejdzie_w_zycie",
+      "cytat": "art. 1 pkt 5",
+      "przed": "tryb postępowania w sprawie naruszenia obowiązków wynikających z rozporządzenia 2022/2065;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_1/pkt_6",
+      "cytat": "art. 1 pkt 6",
+      "przed": null,
+      "po": "odpowiedzialność cywilną za naruszenie obowiązków wynikających z rozporządzenia 2022/2065 i tryb postępowania przed sądem;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_1/pkt_6@wejdzie_w_zycie",
+      "cytat": "art. 1 pkt 6",
+      "przed": "odpowiedzialność cywilną za naruszenie obowiązków wynikających z rozporządzenia 2022/2065 i tryb postępowania przed sądem;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_1/pkt_7",
+      "cytat": "art. 1 pkt 7",
+      "przed": null,
+      "po": "administracyjne kary pieniężne za naruszenie obowiązków wynikających z rozporządzenia 2022/2065.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_1/pkt_7@wejdzie_w_zycie",
+      "cytat": "art. 1 pkt 7",
+      "przed": "administracyjne kary pieniężne za naruszenie obowiązków wynikających z rozporządzenia 2022/2065.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_2/pkt_1a",
+      "cytat": "art. 2 pkt 1a",
+      "przed": null,
+      "po": "dostawca bardzo dużej platformy internetowej lub bardzo dużej wyszukiwarki internetowej – usługodawcę świadczącego usługę platformy internetowej lub wyszukiwarki internetowej, wobec których Komisja Europejska podjęła decyzję, o której mowa w art. 33 ust. 4 rozporządzenia 2022/2065;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_2/pkt_1a@wejdzie_w_zycie",
+      "cytat": "art. 2 pkt 1a",
+      "przed": "<dostawca bardzo dużej platformy internetowej lub bardzo dużej wyszukiwarki internetowej – usługodawcę świadczącego usługę platformy internetowej lub wyszukiwarki internetowej, wobec których Komisja Europejska podjęła decyzję, o której mowa w art. 33 ust. 4 rozporządzenia 2022/2065;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_2/pkt_1b",
+      "cytat": "art. 2 pkt 1b",
+      "przed": null,
+      "po": "dostawca usługi pośredniej – usługodawcę świadczącego usługę pośrednią;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_2/pkt_1b@wejdzie_w_zycie",
+      "cytat": "art. 2 pkt 1b",
+      "przed": "dostawca usługi pośredniej – usługodawcę świadczącego usługę pośrednią;>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_2/pkt_2a",
+      "cytat": "art. 2 pkt 2a",
+      "przed": null,
+      "po": "interfejs internetowy – interfejs internetowy w rozumieniu art. 3 lit. m rozporządzenia 2022/2065;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_2/pkt_2a@wejdzie_w_zycie",
+      "cytat": "art. 2 pkt 2a",
+      "przed": "<interfejs internetowy – interfejs internetowy w rozumieniu art. 3 lit. m rozporządzenia 2022/2065;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_2/pkt_2b",
+      "cytat": "art. 2 pkt 2b",
+      "przed": null,
+      "po": "koordynator do spraw usług cyfrowych – koordynatora do spraw usług cyfrowych, o którym mowa w art. 49 ust. 2 rozporządzenia 2022/2065;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_2/pkt_2b@wejdzie_w_zycie",
+      "cytat": "art. 2 pkt 2b",
+      "przed": "koordynator do spraw usług cyfrowych – koordynatora do spraw usług cyfrowych, o którym mowa w art. 49 ust. 2 rozporządzenia 2022/2065;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_2/pkt_2c",
+      "cytat": "art. 2 pkt 2c",
+      "przed": null,
+      "po": "nielegalne treści – nielegalne treści w rozumieniu art. 3 lit. h rozporządzenia 2022/2065;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_2/pkt_2c@wejdzie_w_zycie",
+      "cytat": "art. 2 pkt 2c",
+      "przed": "nielegalne treści – nielegalne treści w rozumieniu art. 3 lit. h rozporządzenia 2022/2065;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_2/pkt_2d",
+      "cytat": "art. 2 pkt 2d",
+      "przed": null,
+      "po": "obrót – obrót w rozumieniu art. 3 lit. x rozporządzenia 2022/2065;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_2/pkt_2d@wejdzie_w_zycie",
+      "cytat": "art. 2 pkt 2d",
+      "przed": "obrót – obrót w rozumieniu art. 3 lit. x rozporządzenia 2022/2065;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_2/pkt_2e",
+      "cytat": "art. 2 pkt 2e",
+      "przed": null,
+      "po": "platforma internetowa – platformę internetową w rozumieniu art. 3 lit. i rozporządzenia 2022/2065;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_2/pkt_2e@wejdzie_w_zycie",
+      "cytat": "art. 2 pkt 2e",
+      "przed": "platforma internetowa – platformę internetową w rozumieniu art. 3 lit. i rozporządzenia 2022/2065;>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_2/pkt_5a",
+      "cytat": "art. 2 pkt 5a",
+      "przed": null,
+      "po": "usługa pośrednia – usługę pośrednią w rozumieniu art. 3 lit. g rozporządzenia 2022/2065;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_2/pkt_5a@wejdzie_w_zycie",
+      "cytat": "art. 2 pkt 5a",
+      "przed": "<usługa pośrednia – usługę pośrednią w rozumieniu art. 3 lit. g rozporządzenia 2022/2065;>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_2/pkt_9",
+      "cytat": "art. 2 pkt 9",
+      "przed": null,
+      "po": "właściwy organ – właściwy organ, o którym mowa w art. 49 ust. 1 rozporządzenia 2022/2065;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_2/pkt_9@wejdzie_w_zycie",
+      "cytat": "art. 2 pkt 9",
+      "przed": "<właściwy organ – właściwy organ, o którym mowa w art. 49 ust. 1 rozporządzenia 2022/2065;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_2/pkt_10",
+      "cytat": "art. 2 pkt 10",
+      "przed": null,
+      "po": "wyszukiwarka internetowa – wyszukiwarkę internetową w rozumieniu art. 3 lit. j rozporządzenia 2022/2065.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_2/pkt_10@wejdzie_w_zycie",
+      "cytat": "art. 2 pkt 10",
+      "przed": "wyszukiwarka internetowa – wyszukiwarkę internetową w rozumieniu art. 3 lit. j rozporządzenia 2022/2065.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2002/1204#art_3",
+      "cytat": "art. 3",
+      "przed": "<1.> Przepisów ustawy nie stosuje się do: przedsiębiorcę telekomunikacyjnego usług telekomunikacyjnych.>",
+      "po": "",
+      "slowa": [
+        [
+          "-",
+          "<1.> Przepisów ustawy nie stosuje się do: przedsiębiorcę telekomunikacyjnego usług telekomunikacyjnych.>"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_3/ust_1",
+      "cytat": "art. 3 ust. 1",
+      "przed": null,
+      "po": "Przepisów ustawy nie stosuje się do:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_3/pkt_1",
+      "cytat": "art. 3 pkt 1",
+      "przed": "rozpowszechniania lub rozprowadzania programów radiowych lub programów telewizyjnych i związanych z nimi przekazów tekstowych w rozumieniu ustawy z dnia 29 grudnia 1992 r. o radiofonii i telewizji (Dz. U. z 2022 r. poz. 1722 oraz z 2024 r. poz. 96 i 1222), z wyłączeniem programów rozpowszechnianych wyłącznie w systemie teleinformatycznym;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_3/ust_1/pkt_1",
+      "cytat": "art. 3 ust. 1 pkt 1",
+      "przed": null,
+      "po": "rozpowszechniania lub rozprowadzania programów radiowych lub programów telewizyjnych i związanych z nimi przekazów tekstowych w rozumieniu ustawy z dnia 29 grudnia 1992 r. o radiofonii i telewizji (Dz. U. z 2022 r. poz. 1722 oraz z 2024 r. poz. 96 i 1222), z wyłączeniem programów rozpowszechnianych wyłącznie w systemie teleinformatycznym;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_3/pkt_2",
+      "cytat": "art. 3 pkt 2",
+      "przed": "używania poczty elektronicznej lub innego równorzędnego środka komunikacji elektronicznej między osobami fizycznymi, w celach osobistych niezwiązanych z prowadzoną przez te osoby, chociażby ubocznie, działalnością zarobkową lub wykonywanym przez nie zawodem;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_3/ust_1/pkt_2",
+      "cytat": "art. 3 ust. 1 pkt 2",
+      "przed": null,
+      "po": "używania poczty elektronicznej lub innego równorzędnego środka komunikacji elektronicznej między osobami fizycznymi, w celach osobistych niezwiązanych z prowadzoną przez te osoby, chociażby ubocznie, działalnością zarobkową lub wykonywanym przez nie zawodem;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_3/pkt_3@traci_moc",
+      "cytat": "art. 3 pkt 3",
+      "przed": "[świadczenia przez przedsiębiorcę telekomunikacyjnego usług telekomunikacyjnych, z wyłączeniem art. 12–15;]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_3/ust_1/pkt_3",
+      "cytat": "art. 3 ust. 1 pkt 3",
+      "przed": null,
+      "po": "świadczenia przez przedsiębiorcę telekomunikacyjnego usług komunikacji elektronicznej, chyba że ustawa stanowi inaczej;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_3/pkt_3~nowe@wejdzie_w_zycie",
+      "cytat": "art. 3 pkt 3",
+      "przed": "<świadczenia przez przedsiębiorcę telekomunikacyjnego usług komunikacji elektronicznej, chyba że ustawa stanowi inaczej;>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_3/ust_1/pkt_4",
+      "cytat": "art. 3 ust. 1 pkt 4",
+      "przed": null,
+      "po": "(uchylony)",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_3/pkt_4",
+      "cytat": "art. 3 pkt 4",
+      "przed": "(uchylony)",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_3/ust_1/pkt_5",
+      "cytat": "art. 3 ust. 1 pkt 5",
+      "przed": null,
+      "po": "(uchylony)",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_3/pkt_5",
+      "cytat": "art. 3 pkt 5",
+      "przed": "(uchylony)",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_3/ust_1/pkt_6",
+      "cytat": "art. 3 ust. 1 pkt 6",
+      "przed": null,
+      "po": "świadczenia usług drogą elektroniczną, jeżeli odbywa się ono w ramach struktury organizacyjnej usługodawcy, przy czym usługa świadczona drogą elektroniczną służy wyłącznie do kierowania pracą lub procesami gospodarczymi tego podmiotu.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_3/pkt_6",
+      "cytat": "art. 3 pkt 6",
+      "przed": "świadczenia usług drogą elektroniczną, jeżeli odbywa się ono w ramach struktury organizacyjnej usługodawcy, przy czym usługa świadczona drogą elektroniczną służy wyłącznie do kierowania pracą lub procesami gospodarczymi tego podmiotu. <2. Przepisy rozdziałów 4a–4f stosuje się do świadczenia przez",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2002/1204#art_3/ust_2",
+      "cytat": "art. 3 ust. 2",
+      "przed": null,
+      "po": "Przepisy rozdziałów 4a–4f stosuje się do świadczenia przez przedsiębiorcę telekomunikacyjnego usług telekomunikacyjnych.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_12",
+      "cytat": "art. 12",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_12/ust_1",
+      "cytat": "art. 12 ust. 1",
+      "przed": "Usługodawca, który świadczy usługi drogą elektroniczną obejmujące transmisję w sieci telekomunikacyjnej danych przekazywanych przez odbiorcę usługi lub zapewnienie dostępu do sieci telekomunikacyjnej w rozumieniu ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej, nie ponosi odpowiedzialności za treść tych danych, jeżeli:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_12/ust_1/pkt_1",
+      "cytat": "art. 12 ust. 1 pkt 1",
+      "przed": "nie jest inicjatorem przekazu danych;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_12/ust_1/pkt_2",
+      "cytat": "art. 12 ust. 1 pkt 2",
+      "przed": "nie wybiera odbiorcy przekazu danych;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2002/1204#art_15a/ust_1/pkt_1",
+      "cytat": "art. 15a ust. 1 pkt 1",
+      "przed": "Prezes Urzędu Ochrony Konkurencji i Konsumentów, zwany dalej „Prezesem UOKiK”, w zakresie:",
+      "po": "Prezes Urzędu Ochrony Konkurencji i Konsumentów, zwany dalej „Prezesem\nUOKiK”, w zakresie:",
+      "slowa": [
+        [
+          "=",
+          "Prezes Urzędu Ochrony Konkurencji i Konsumentów, zwany dalej „Prezesem"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "UOKiK”, w zakresie:"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_12/ust_1/pkt_3",
+      "cytat": "art. 12 ust. 1 pkt 3",
+      "przed": "nie wybiera oraz nie modyfikuje informacji zawartych w przekazie.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_12/ust_2",
+      "cytat": "art. 12 ust. 2",
+      "przed": "Wyłączenie odpowiedzialności, o którym mowa w ust. 1, obejmuje także automatyczne i krótkotrwałe pośrednie przechowywanie transmitowanych danych, jeżeli działanie to ma wyłącznie na celu przeprowadzenie transmisji, a dane nie są przechowywane dłużej, niż jest to w zwykłych warunkach konieczne dla zrealizowania transmisji.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_13",
+      "cytat": "art. 13",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_13/ust_1",
+      "cytat": "art. 13 ust. 1",
+      "przed": "Nie ponosi odpowiedzialności za przechowywane dane ten, kto transmitując dane oraz zapewniając automatyczne i krótkotrwałe pośrednie przechowywanie tych danych w celu przyspieszenia ponownego dostępu do nich na żądanie innego podmiotu:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_13/ust_1/pkt_1",
+      "cytat": "art. 13 ust. 1 pkt 1",
+      "przed": "nie modyfikuje danych;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_13/ust_1/pkt_2",
+      "cytat": "art. 13 ust. 1 pkt 2",
+      "przed": "posługuje się uznanymi i stosowanymi zwykle w tego rodzaju działalności technikami informatycznymi określającymi parametry techniczne dostępu do danych i ich aktualizowania oraz",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_13/ust_1/pkt_3",
+      "cytat": "art. 13 ust. 1 pkt 3",
+      "przed": "nie zakłóca posługiwania się technikami informatycznymi uznanymi i stosowanymi zwykle w tego rodzaju działalności w zakresie zbierania informacji o korzystaniu ze zgromadzonych danych.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_13/ust_2",
+      "cytat": "art. 13 ust. 2",
+      "przed": "Nie ponosi odpowiedzialności za przechowywane dane ten, kto przy zachowaniu warunków, o których mowa w ust. 1, niezwłocznie usunie dane albo uniemożliwi dostęp do przechowywanych danych, gdy uzyska wiadomość, że dane zostały usunięte z początkowego źródła transmisji lub dostęp do nich został uniemożliwiony, albo gdy sąd lub inny właściwy organ nakazał usunięcie danych lub uniemożliwienie do nich dostępu.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_14",
+      "cytat": "art. 14",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_14/ust_1",
+      "cytat": "art. 14 ust. 1",
+      "przed": "Nie ponosi odpowiedzialności za przechowywane dane ten, kto udostępniając zasoby systemu teleinformatycznego w celu przechowywania danych przez usługobiorcę nie wie o bezprawnym charakterze danych lub związanej z nimi działalności, a w razie otrzymania urzędowego zawiadomienia lub uzyskania wiarygodnej wiadomości o bezprawnym charakterze danych lub związanej z nimi działalności niezwłocznie uniemożliwi dostęp do tych danych.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_14/ust_2",
+      "cytat": "art. 14 ust. 2",
+      "przed": "Usługodawca, który otrzymał urzędowe zawiadomienie o bezprawnym charakterze przechowywanych danych dostarczonych przez usługobiorcę i uniemożliwił dostęp do tych danych, nie ponosi odpowiedzialności względem tego usługobiorcy za szkodę powstałą w wyniku uniemożliwienia dostępu do tych danych.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_14/ust_3",
+      "cytat": "art. 14 ust. 3",
+      "przed": "Usługodawca, który uzyskał wiarygodną wiadomość o bezprawnym charakterze przechowywanych danych dostarczonych przez usługobiorcę i uniemożliwił dostęp do tych danych, nie odpowiada względem tego usługobiorcy za szkodę powstałą w wyniku uniemożliwienia dostępu do tych danych, jeżeli niezwłocznie zawiadomił usługobiorcę o zamiarze uniemożliwienia do nich dostępu.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_14/ust_4",
+      "cytat": "art. 14 ust. 4",
+      "przed": "Przepisów ust. 1–3 nie stosuje się, jeżeli usługodawca przejął kontrolę nad usługobiorcą w rozumieniu przepisów o ochronie konkurencji i konsumentów.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2002/1204#art_15",
+      "cytat": "art. 15",
+      "przed": "Podmiot, który świadczy usługi określone w art. 12–14, nie jest obowiązany do sprawdzania przekazywanych, przechowywanych lub udostępnianych przez niego danych, o których mowa w art. 12–14.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2002/1204#art_15f/ust_15",
+      "cytat": "art. 15f ust. 15",
+      "przed": "Tryb pracy Rady określa regulamin ustalony przez koordynatora do spraw usług cyfrowych.>",
+      "po": "Tryb pracy Rady określa regulamin ustalony przez koordynatora do spraw usług cyfrowych.",
+      "slowa": [
+        [
+          "=",
+          "Tryb pracy Rady określa regulamin ustalony przez koordynatora do spraw usług "
+        ],
+        [
+          "-",
+          "cyfrowych.>"
+        ],
+        [
+          "+",
+          "cyfrowych.>"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2002/1204#art_22zzs",
+      "cytat": "art. 22zzs",
+      "przed": "W zakresie nieuregulowanym w niniejszej ustawie oraz ustawie z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego do administracyjnych kar pieniężnych stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, z późn. zm.), z tym że uprawnienia organów podatkowych określone w tych przepisach przysługują właściwemu organowi nakładającemu administracyjną karę pieniężną, o której mowa w art. 22zzn ust. 1–4, 6 i 7.>",
+      "po": "W zakresie nieuregulowanym w niniejszej ustawie oraz ustawie z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego do administracyjnych kar pieniężnych stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, z późn. zm.), z tym że uprawnienia organów podatkowych określone w tych przepisach przysługują właściwemu organowi nakładającemu administracyjną karę pieniężną, o której mowa w art. 22zzn ust. 1–4, 6 i 7.",
+      "slowa": [
+        [
+          "=",
+          "W zakresie nieuregulowanym w niniejszej ustawie oraz ustawie z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego do administracyjnych kar pieniężnych stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, z późn. zm.), z tym że uprawnienia organów podatkowych określone w tych przepisach przysługują właściwemu organowi nakładającemu administracyjną karę pieniężną, o której mowa w art. 22zzn ust. 1–4, 6 i "
+        ],
+        [
+          "-",
+          "7.>"
+        ],
+        [
+          "+",
+          "7.>"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schemat": 1,
+  "id": "DU/2019/2019",
+  "tytul": "Ustawa z dnia 11 września 2019 r. - Prawo zamówień publicznych",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-06T00:09:51+00:00",
+    "do": "2026-12-06T00:09:57+00:00",
+    "sha256": "b0dfe809a2164c5b4172ec335239141d16598054dfb96a9b4a5f37025af6b937"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-15T23:44:48+00:00",
+    "do": "2026-12-15T23:44:54+00:00",
+    "sha256": "9ed48a2869f1ed1140bea4652fb5948d5c6f6c82583209360e96fa45c33c0aea"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 2,
+    "usunieto": 1,
+    "zmieniono": 2
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2019/2019#art_11/ust_5/pkt_9@traci_moc",
+      "cytat": "art. 11 ust. 5 pkt 9",
+      "przed": null,
+      "po": "[udzielanych przez zarządzającego specjalną strefą ekonomiczną, o którym mowa w ustawie z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604 oraz z 2025 r. poz. 1173), będącego podmiotem, o którym mowa w art. 4 pkt 3;]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2019/2019#art_11/ust_5/pkt_9",
+      "cytat": "art. 11 ust. 5 pkt 9",
+      "przed": "udzielanych przez zarządzającego specjalną strefą ekonomiczną, o którym mowa w ustawie z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604 oraz z 2025 r. poz. 1173), będącego podmiotem, o którym mowa w art. 4 pkt 3;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2019/2019#art_11/ust_5/pkt_9~nowe@wejdzie_w_zycie",
+      "cytat": "art. 11 ust. 5 pkt 9",
+      "przed": null,
+      "po": "<udzielanych przez zarządzającego obszarem w rozumieniu art. 2 pkt 4 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469 oraz z 2026 r. poz. 1542);>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2019/2019#art_214/ust_1/pkt_10",
+      "cytat": "art. 214 ust. 1 pkt 10",
+      "przed": "zamówienie na dostawy jest dokonywane na rynku towarowym, na którym regulowana i nadzorowana wielostronna struktura handlowa w sposób naturalny gwarantuje ceny rynkowe, w tym na giełdzie towarowej w rozumieniu ustawy z dnia 26 października 2000 r. o giełdach towarowych (Dz. U. z 2025 r. poz. 1119 oraz z 2026 r. poz. 176 i 516), giełdzie towarowej innych państw członkowskich Europejskiego Obszaru Gospodarczego lub gdy dokonuje zakupu świadectw pochodzenia, świadectw pochodzenia biogazu rolniczego, świadectw pochodzenia z kogeneracji oraz świadectw efektywności energetycznej na giełdzie towarowej w rozumieniu ustawy z dnia 26 października 2000 r. o giełdach towarowych, lub na giełdzie towarowej innych państw członkowskich Europejskiego Obszaru Gospodarczego;",
+      "po": "zamówienie na dostawy jest dokonywane na rynku towarowym, na którym regulowana i nadzorowana wielostronna struktura handlowa w sposób naturalny gwarantuje ceny rynkowe, w tym na giełdzie towarowej w rozumieniu ustawy z dnia 26 października 2000 r. o giełdach towarowych (Dz. U. z 2025 r. poz. 1119 oraz z 2026 r. poz. 176 i 516), giełdzie towarowej innych państw członkowskich Europejskiego Obszaru Gospodarczego lub gdy dokonuje zakupu świadectw pochodzenia, świadectw pochodzenia z kogeneracji oraz świadectw efektywności energetycznej na giełdzie towarowej w rozumieniu ustawy z dnia 26 października 2000 r. o giełdach towarowych, lub na giełdzie towarowej innych państw członkowskich Europejskiego Obszaru Gospodarczego;",
+      "slowa": [
+        [
+          "=",
+          "zamówienie na dostawy jest dokonywane na rynku towarowym, na którym regulowana i nadzorowana wielostronna struktura handlowa w sposób naturalny gwarantuje ceny rynkowe, w tym na giełdzie towarowej w rozumieniu ustawy z dnia 26 października 2000 r. o giełdach towarowych (Dz. U. z 2025 r. poz. 1119 oraz z 2026 r. poz. 176 i 516), giełdzie towarowej innych państw członkowskich Europejskiego Obszaru Gospodarczego lub gdy dokonuje zakupu świadectw pochodzenia, świadectw pochodzenia "
+        ],
+        [
+          "-",
+          "biogazu rolniczego, świadectw pochodzenia "
+        ],
+        [
+          "=",
+          "z kogeneracji oraz świadectw efektywności energetycznej na giełdzie towarowej w rozumieniu ustawy z dnia 26 października 2000 r. o giełdach towarowych, lub na giełdzie towarowej innych państw członkowskich Europejskiego Obszaru Gospodarczego;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2019/2019#art_364/ust_1/pkt_1",
+      "cytat": "art. 364 ust. 1 pkt 1",
+      "przed": "dostawy energii oraz paliw do wytwarzania energii, a także zakup świadectw pochodzenia lub świadectw pochodzenia biogazu rolniczego, w celu wykonania obowiązku, o którym mowa w art. 52 ust. 1 pkt 1 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2026 r. poz. 68 i 516), zakup świadectw efektywności energetycznej, w celu wykonania obowiązku, o którym mowa w art. 10 ust. 1 pkt 2 ustawy z dnia 20 maja 2016 r. o efektywności energetycznej (Dz. U. z 2025 r. poz. 711), oraz zakup gwarancji pochodzenia, o których mowa w art. 120 ust. 1 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii;",
+      "po": "dostawy energii oraz paliw do wytwarzania energii, a także zakup świadectw pochodzenia, w celu wykonania obowiązku, o którym mowa w art. 52 ust. 1 pkt 1 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2026 r. poz. 68 i 516), zakup świadectw efektywności energetycznej, w celu wykonania obowiązku, o którym mowa w art. 10 ust. 1 pkt 2 ustawy z dnia 20 maja 2016 r. o efektywności energetycznej (Dz. U. z 2025 r. poz. 711), oraz zakup gwarancji pochodzenia, o których mowa w art. 120 ust. 1 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii;",
+      "slowa": [
+        [
+          "=",
+          "dostawy energii oraz paliw do wytwarzania energii, a także zakup świadectw "
+        ],
+        [
+          "-",
+          "pochodzenia lub świadectw pochodzenia biogazu rolniczego,"
+        ],
+        [
+          "+",
+          "pochodzenia"
+        ],
+        [
+          "=",
+          " w celu wykonania obowiązku, o którym mowa w art. 52 ust. 1 pkt 1 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2026 r. poz. 68 i 516), zakup świadectw efektywności energetycznej, w celu wykonania obowiązku, o którym mowa w art. 10 ust. 1 pkt 2 ustawy z dnia 20 maja 2016 r. o efektywności energetycznej (Dz. U. z 2025 r. poz. 711), oraz zakup gwarancji pochodzenia, o których mowa w art. 120 ust. 1 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii;"
+        ]
+      ]
+    }
+  ]
+}

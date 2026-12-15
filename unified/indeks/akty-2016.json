@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-11T19:51:25+00:00",
+  "wygenerowano": "2026-12-15T23:48:17+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -198,14 +198,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2016,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1492, 1509.",
-      "jednostek": 3341,
-      "sha256": "13b2a66cd8bbe15bf9768bda7e2c27bf9f8fcafe55dcb95d9119da2cd723d354",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1492, 1509, 1542.",
+      "jednostek": 3343,
+      "sha256": "b75c5a066738a4b601ca4e0567fc1636a954684b716ed3039636f0ce2a407a19",
       "katalog": "akty/DU/2016/1947",
       "md": "akty/DU/2016/1947/akt.md",
       "json": "akty/DU/2016/1947/akt.json",
       "jednostki": "akty/DU/2016/1947/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2016/195",
@@ -300,14 +300,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2016,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 373.",
-      "jednostek": 654,
-      "sha256": "01f696cf9a1d6a4300fc33ed2e995886915adffa24602bc812d1e8825e05baf9",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 373, 1542.",
+      "jednostek": 656,
+      "sha256": "c18ca267ab44c25a645cb41cb7fdd9ec51b3e9890d9ea158043115251111eebb",
       "katalog": "akty/DU/2016/2259",
       "md": "akty/DU/2016/2259/akt.md",
       "json": "akty/DU/2016/2259/akt.json",
       "jednostki": "akty/DU/2016/2259/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2016/2261",
@@ -368,14 +368,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2016,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 559, z 2026 r. poz. 317.",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 559, z 2026 r. poz. 317, 1542.",
       "jednostek": 26,
-      "sha256": "ac75e802d4d8ab536913883a61fe8490fa676fcfcf1d72bab723d1e10da01956",
+      "sha256": "86f52bdc959bb2dad42f90c982896252d534bbb560542934a7b849252e4a4b4d",
       "katalog": "akty/DU/2016/585",
       "md": "akty/DU/2016/585/akt.md",
       "json": "akty/DU/2016/585/akt.json",
       "jednostki": "akty/DU/2016/585/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2016/64",

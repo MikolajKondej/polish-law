@@ -3,7 +3,7 @@ id: "DU/2015/1322"
 adres: "Dz.U. 2015 poz. 1322"
 tytul: "Ustawa z dnia 10 lipca 2015 r. o Agencji Mienia Wojskowego"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 817."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 817, z 2026 r. poz. 1542."
 ---
 
 # Ustawa z dnia 10 lipca 2015 r. o Agencji Mienia Wojskowego
@@ -575,7 +575,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 817."
   - 6) nieodpłatnym przekazywaniu nieruchomości do zasobu nieruchomości Skarbu Państwa, którymi gospodaruje starosta wykonujący zadanie z zakresu administracji rządowej lub agencje wykonawcze, jeżeli nieruchomości te stały się zbędne do wykonywania zadań Agencji;
   - 7) sprzedaży jednostkom samorządu terytorialnego, a także samorządowym jednostkom organizacyjnym, na ich wniosek, nieruchomości lub ich części stanowiących przedmiot najmu przez te podmioty;
   - 8) sprzedaży, likwidacji lub utylizacji mienia ruchomego.
-- 2. Prezes Agencji, na wniosek Ministra Obrony Narodowej złożony w porozumieniu z ministrem właściwym do spraw gospodarki, może nieodpłatnie, w drodze umowy, przekazać na własność zarządzającemu specjalną strefą ekonomiczną w rozumieniu ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604) nieruchomości przeznaczone w miejscowym planie zagospodarowania przestrzennego na cele inwestycyjne. Koszty związane z przygotowaniem geodezyjnym i prawnym nieruchomości ponosi zarządzający.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1542): nowe brzmienie zdania pierwszego w ust. 2 w art. 54*
+
+- 2. ~~[Prezes Agencji, na wniosek Ministra Obrony Narodowej złożony w porozumieniu z ministrem właściwym do spraw gospodarki, może nieodpłatnie, w drodze umowy, przekazać na własność zarządzającemu specjalną strefą ekonomiczną w rozumieniu ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604) nieruchomości przeznaczone w miejscowym planie zagospodarowania przestrzennego na cele inwestycyjne.]~~ **<Prezes Agencji, na wniosek Ministra Obrony Narodowej złożony w porozumieniu z ministrem właściwym do spraw gospodarki, może nieodpłatnie, w drodze umowy, przekazać na własność zarządzającemu obszarem w rozumieniu art. 2 pkt 4 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469 oraz z 2026 r. poz. 1542) nieruchomości przeznaczone w miejscowym planie zagospodarowania przestrzennego na cele inwestycyjne.>** Koszty związane z przygotowaniem geodezyjnym i prawnym nieruchomości ponosi zarządzający.
 - 3. Mienie ruchome przydatne do celów ochrony przeciwpożarowej, likwidacji skutków klęsk żywiołowych i zagrożeń środowiska oraz do innych celów związanych z bezpieczeństwem państwa Agencja może sprzedawać, w drodze przetargu ograniczonego, jednostkom samorządu terytorialnego oraz prowadzącym działalność statutową w tym zakresie stowarzyszeniom i fundacjom, a także przedsiębiorcom wykonującym zadania w dziedzinie obronności i bezpieczeństwa państwa.
 - 4. Mienie, z wyjątkiem nieruchomości, którego zagospodarowanie na zasadach określonych w ust. 1 nie jest możliwe, a względy ekonomiczne nie uzasadniają jego utrzymywania, może zostać przekazane nieodpłatnie.
 - 5. Do nieruchomości będących w zasobie Agencji nie stosuje się przepisu art. 19 ust. 1 pkt 3 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2024 r. poz. 1145, 1222, 1717 i 1881) oraz przepisów tej ustawy dotyczących ograniczonego w czasie roszczenia o sprzedaż nieruchomości gruntowej na rzecz jej użytkownika wieczystego.

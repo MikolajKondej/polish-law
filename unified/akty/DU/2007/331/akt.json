@@ -8,13 +8,13 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2007-02-16",
   "data_wejscia_w_zycie": "2007-04-21",
-  "data_ostatniej_zmiany": "2026-10-16T12:13:56",
+  "data_ostatniej_zmiany": "2026-12-15T14:32:43",
   "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1714, z 2026 r. poz. 1296.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20070331Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2007/331/text/U/D20070331Lj.pdf",
-    "sha256": "59e7116a2b8952f6b523d21c35cfa6a79554c624d8eada69be06f273044484e2",
+    "sha256": "e75e96c36dc62b0bbfd91cc141a61843fea1ef0569823aa5a7ba2d6de213c94a",
     "strony": 127,
     "jednostek": 1504
   },
@@ -62,8 +62,6 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1714, z 2026 r. poz. 1296.",
-    "Dodany ust. 2b w art. 29 wejdzie w życie z dn. 6.11.2026 r. (Dz. U. z 2026 r. poz. 1296).",
-    "Dodany pkt 7ba w art. 31 wejdzie w życie z dn. 6.11.2026 r. (Dz. U. z 2026 r. poz. 1296)."
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1714, z 2026 r. poz. 1296."
   ]
 }

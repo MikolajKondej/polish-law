@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "1994-02-04",
   "data_wejscia_w_zycie": "1994-05-23",
-  "data_ostatniej_zmiany": "2026-11-09T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 24, z 2026 r. poz. 1296.",
+  "data_ostatniej_zmiany": "2026-12-15T14:53:22",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 24, z 2026 r. poz. 1296, 1477.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D19940083Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf",
-    "sha256": "ec39b5ec512a6bb746c43f3067e1a60c650f68c3699c47d5e0b004d8156e05d0",
-    "strony": 82,
-    "jednostek": 918
+    "sha256": "d10c54ffe3017143c1249b0d2f501702a23a299641200203b70d2b8ff4d5abc1",
+    "strony": 83,
+    "jednostek": 932
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -42,7 +42,6 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 24, z 2026 r. poz. 1296.",
-    "Nowe brzmienie ust. 3 w art. 22[1] wejdzie w życie z dn. 6.11.2026 r. (Dz. U. z 2026 r. poz. 1296)."
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 24, z 2026 r. poz. 1296, 1477."
   ]
 }

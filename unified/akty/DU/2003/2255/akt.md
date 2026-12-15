@@ -3,7 +3,7 @@ id: "DU/2003/2255"
 adres: "Dz.U. 2003 nr 228 poz. 2255"
 tytul: "Ustawa z dnia 28 listopada 2003 r. o świadczeniach rodzinnych"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1240."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1240, 1542."
 ---
 
 # Ustawa z dnia 28 listopada 2003 r. o świadczeniach rodzinnych
@@ -69,7 +69,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1240."
     - – kwoty diet nieopodatkowane podatkiem dochodowym od osób fizycznych, otrzymywane przez osoby wykonujące czynności związane z pełnieniem obowiązków społecznych i obywatelskich,
     - – należności pieniężne otrzymywane z tytułu wynajmu pokoi gościnnych w budynkach mieszkalnych położonych na terenach wiejskich w gospodarstwie rolnym osobom przebywającym na wypoczynku oraz uzyskane z tytułu wyżywienia tych osób,
     - – dodatki za tajne nauczanie określone w ustawie z dnia 26 stycznia 1982 r. – Karta Nauczyciela (Dz. U. z 2026 r. poz. 515),
-    - – dochody uzyskane z działalności gospodarczej prowadzonej na podstawie zezwolenia na terenie specjalnej strefy ekonomicznej określonej w przepisach o specjalnych strefach ekonomicznych,
+
+*Zmiana od 31.12.2027 r. (Dz. U. 2026 poz. 1542): przepis uchylający tiret dziewiętnaste w lit. c w pkt 1 w art. 3*
+
+    - – ~~[dochody uzyskane z działalności gospodarczej prowadzonej na podstawie zezwolenia na terenie specjalnej strefy ekonomicznej określonej w przepisach o specjalnych strefach ekonomicznych,]~~
     - – ekwiwalenty pieniężne za deputaty węglowe określone w przepisach o komercjalizacji, restrukturyzacji i prywatyzacji przedsiębiorstwa państwowego „Polskie Koleje Państwowe”,
     - – ekwiwalenty z tytułu prawa do bezpłatnego węgla określone w przepisach o restrukturyzacji górnictwa węgla kamiennego w latach 2003–2006,
     - – świadczenia określone w przepisach o wykonywaniu mandatu posła i senatora,

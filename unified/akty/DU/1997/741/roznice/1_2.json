@@ -1,0 +1,70 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/741",
+  "tytul": "Ustawa z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami.",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T20:41:53+00:00",
+    "do": "2026-12-09T11:56:54+00:00",
+    "sha256": "35dd86651833d4a8cecd040ef635b889c6e886a29f89c087ede6c5cc57a96fac"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-15T23:31:41+00:00",
+    "do": "2026-12-15T23:31:47+00:00",
+    "sha256": "4b871b1f86909d6c7da5f2d8d4c9d6ca16ae34247aaa59fbe4d2feee83a72436"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 2,
+    "usunieto": 1,
+    "zmieniono": 1
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/741#art_37/ust_2/pkt_8@traci_moc",
+      "cytat": "art. 37 ust. 2 pkt 8",
+      "przed": null,
+      "po": "[jest zbywana na rzecz zarządzającego specjalną strefą ekonomiczną, na której terenie jest położona;]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/741#art_37/ust_2/pkt_8",
+      "cytat": "art. 37 ust. 2 pkt 8",
+      "przed": "jest zbywana na rzecz zarządzającego specjalną strefą ekonomiczną, na której terenie jest położona;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/741#art_37/ust_2/pkt_8~nowe@wejdzie_w_zycie",
+      "cytat": "art. 37 ust. 2 pkt 8",
+      "przed": null,
+      "po": "<jest zbywana na rzecz zarządzającego obszarem w rozumieniu art. 2 pkt 4 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469 oraz z 2026 r. poz. 1542) oraz jest położona na obszarze zarządzanym przez tego zarządzającego, a także jest przeznaczona na cele produkcyjne, usługowe lub produkcyjno-usługowe, zgodnie z obowiązującym miejscowym planem zagospodarowania przestrzennego;>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/741#art_198f",
+      "cytat": "art. 198f",
+      "przed": "Kto prowadzi działalność gospodarczą z zakresu pośrednictwa w obrocie nieruchomościami z naruszeniem warunku, o którym mowa w art. 180a, podlega karze pieniężnej w wysokości od dwukrotnego do pięciokrotnego przeciętnego miesięcznego wynagrodzenia w gospodarce narodowej w roku poprzedzającym rok, w którym stwierdzono naruszenie, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 20 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych. Przepisy art. 198c ust. 2–8 stosuje się odpowiednio. Dział VIa Przepisy epizodyczne dotyczące roszczenia o sprzedaż nieruchomości gruntowej na rzecz jej użytkownika wieczystego",
+      "po": "Kto prowadzi działalność gospodarczą z zakresu pośrednictwa w obrocie nieruchomościami z naruszeniem warunku, o którym mowa w art. 180a, podlega karze pieniężnej w wysokości od dwukrotnego do pięciokrotnego przeciętnego miesięcznego wynagrodzenia w gospodarce narodowej w roku poprzedzającym rok, w którym stwierdzono naruszenie, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 20 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych. Przepisy art. 198c ust. 2–8 stosuje się odpowiednio. Przepisy epizodyczne dotyczące roszczenia o sprzedaż nieruchomości gruntowej na rzecz jej użytkownika wieczystego",
+      "slowa": [
+        [
+          "=",
+          "Kto prowadzi działalność gospodarczą z zakresu pośrednictwa w obrocie nieruchomościami z naruszeniem warunku, o którym mowa w art. 180a, podlega karze pieniężnej w wysokości od dwukrotnego do pięciokrotnego przeciętnego miesięcznego wynagrodzenia w gospodarce narodowej w roku poprzedzającym rok, w którym stwierdzono naruszenie, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 20 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych. Przepisy art. 198c ust. 2–8 stosuje się odpowiednio. "
+        ],
+        [
+          "-",
+          "Dział VIa "
+        ],
+        [
+          "=",
+          "Przepisy epizodyczne dotyczące roszczenia o sprzedaż nieruchomości gruntowej na rzecz jej użytkownika wieczystego"
+        ]
+      ]
+    }
+  ]
+}

@@ -160,13 +160,13 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1066."
 - 2. Podstawą oznaczenia lokalu w księdze wieczystej jest zaświadczenie o położeniu i powierzchni lokalu, wydane przez spółdzielnię mieszkaniową, a domu jednorodzinnego – zaświadczenie wydane przez spółdzielnię oraz dane katastru nieruchomości.
 - 3. O założeniu księgi wieczystej, o której mowa w art. 24¹, oraz o wpisie hipoteki do tej księgi sąd prowadzący księgę wieczystą zawiadamia spółdzielnię.
 
-*Zmiana od 17.06.2027 r.: dodany ust. 4w art. 26*
+*Zmiana od 17.06.2027 r. (Dz. U. 2025 poz. 1792): dodany ust. 4w art. 26*
 
 - 4. **<Do danych ujawnianych w księdze wieczystej nie stosuje się przepisów art. 48a ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2026 r. poz. 851).>**
 
 **Art. 27.**
 
-- 1. W razie niezgodności danych katastru nieruchomości1792). z oznaczeniem nieruchomości w księdze wieczystej sąd rejonowy dokonuje – na wniosek właściciela nieruchomości lub wieczystego użytkownika – sprostowania oznaczenia nieruchomości na podstawie danych katastru nieruchomości.
+- 1. W razie niezgodności danych katastru nieruchomości z oznaczeniem nieruchomości w księdze wieczystej sąd rejonowy dokonuje – na wniosek właściciela nieruchomości lub wieczystego użytkownika – sprostowania oznaczenia nieruchomości na podstawie danych katastru nieruchomości.
 - 2. Sprostowanie, o którym mowa w ust. 1, może być dokonane także z urzędu, na skutek bezpośredniego sprawdzenia danych w bazie danych katastru nieruchomości lub zawiadomienia jednostki prowadzącej kataster nieruchomości.
 - 3. Do zawiadomienia, o którym mowa w ust. 2, dołącza się wypis z operatu katastralnego, a gdy jest to niezbędne – także wyrys z mapy katastralnej lub inny dokument stanowiący podstawę sprostowania oznaczenia nieruchomości.
 - 4. Organ prowadzący kataster nieruchomości zapewni nieodpłatnie sądom prowadzącym księgi wieczyste, w celu sprawdzenia oznaczenia nieruchomości, bezpośredni dostęp do bazy danych katastru nieruchomości poprzez zintegrowany system informacji o nieruchomościach.

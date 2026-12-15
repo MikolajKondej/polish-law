@@ -8,13 +8,13 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2016-04-14",
   "data_wejscia_w_zycie": "2016-04-30",
-  "data_ostatniej_zmiany": "2026-11-23T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 559, z 2026 r. poz. 317.",
+  "data_ostatniej_zmiany": "2026-12-15T09:52:43",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 559, z 2026 r. poz. 317, 1542.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20160585Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2016/585/text/U/D20160585Lj.pdf",
-    "sha256": "ac75e802d4d8ab536913883a61fe8490fa676fcfcf1d72bab723d1e10da01956",
+    "sha256": "86f52bdc959bb2dad42f90c982896252d534bbb560542934a7b849252e4a4b4d",
     "strony": 3,
     "jednostek": 26
   },
@@ -38,6 +38,7 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 559, z 2026 r. poz. 317."
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 559, z 2026 r. poz. 317, 1542.",
+    "Przepis uchylający pkt 2 w ust. 1 w art. 2 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1542)."
   ]
 }
