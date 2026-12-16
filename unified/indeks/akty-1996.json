@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-15T23:48:17+00:00",
+  "wygenerowano": "2026-12-16T14:39:20+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -234,12 +234,12 @@
       "rok": 1996,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2018 r. poz. 2017, z 2025 r. poz. 1792, z 2026 r. poz. 1073.",
       "jednostek": 230,
-      "sha256": "247fb0f50a7708efaccc43186fdd67b1a892232bd8e651889b3edaf006e145cb",
+      "sha256": "f75efcde969cc467b8cf0b9cceeb86d9b33dfba676bea77e6c72b3026068fc68",
       "katalog": "akty/DU/1996/703",
       "md": "akty/DU/1996/703/akt.md",
       "json": "akty/DU/1996/703/akt.json",
       "jednostki": "akty/DU/1996/703/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1996/722",

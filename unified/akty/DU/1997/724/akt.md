@@ -57,16 +57,11 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1485."
 - 22) (uchylony)
 - 23) (uchylony)
 - 24) „kurczętach brojlerach” – rozumie się przez to ptaki z gatunku Gallus gallus utrzymywane w celu pozyskania mięsa;
+- 25) „schronisku dla zwierząt” – rozumie się przez to zakład w rozumieniu art. 4 pkt 27 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/429 z dnia 9 marca 2016 r. w sprawie przenośnych chorób zwierząt oraz zmieniającego i uchylającego niektóre akty w dziedzinie zdrowia zwierząt („Prawo o zdrowiu zwierząt”) (Dz. Urz. UE L 84 z 31.03.2016, str. 1, z późn. zm.), w którym są utrzymywane zwierzęta bezdomne inne niż zwierzęta gospodarskie, z wyłączeniem domu tymczasowego;
 
-*Zmiana od 11.12.2026 r. (Dz. U. 2026 poz. 755): zmiana w pkt 25 w art. 4*
+*Zmiana od 28.07.2027 r. (Dz. U. 2026 poz. 1005): dodany pkt 26 w art. 4*
 
-- 25) ~~[„schronisku dla zwierząt” – rozumie się przez to zakład w rozumieniu art. 4 pkt 27 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/429 z dnia 9 marca 2016 r. w sprawie przenośnych chorób zwierząt oraz zmieniającego i uchylającego niektóre akty w dziedzinie zdrowia zwierząt („Prawo o zdrowiu zwierząt”) (Dz. Urz. UE L 84 z 31.03.2016, str. 1, z późn. zm.), w którym są utrzymywane zwierzęta bezdomne inne niż zwierzęta gospodarskie;]~~
-- 25) **<„schronisku dla zwierząt” – rozumie się przez to zakład w rozumieniu art. 4 pkt 27 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/429 z dnia 9 marca 2016 r. w sprawie przenośnych chorób zwierząt oraz zmieniającego i uchylającego niektóre akty w dziedzinie zdrowia zwierząt („Prawo o zdrowiu zwierząt”) (Dz. Urz. UE L 84 z 31.03.2016, str. 1, z późn. zm.), w którym są utrzymywane zwierzęta bezdomne inne niż zwierzęta gospodarskie, z wyłączeniem domu tymczasowego;>**
-
-*Zmiana od 11.12.2026 r. (Dz. U. 2026 poz. 755): dodany pkt 26 w art. 4*
-
-- 26) **<„domu tymczasowym” – rozumie się przez to gospodarstwo domowe, w którym zwierzę bezdomne zostało umieszczone przez podmiot prowadzący schronisko dla zwierząt albo przez organizację społeczną, której statutowym celem działania jest ochrona zwierząt, w celu zapewnienia temu zwierzęciu opieki;>**
-- 26) **<„kojcu” – rozumie się przez to miejsce, w którym utrzymuje się psa na ograniczonej przestrzeni poza lokalem mieszkalnym, z której nieuwiązany pies nie może samodzielne wyjść, znajdujące się na ogrodzonym lub nieogrodzonym terenie.>**
+- 26) „domu tymczasowym” – rozumie się przez to gospodarstwo domowe, w którym zwierzę bezdomne zostało umieszczone przez podmiot prowadzący schronisko dla zwierząt albo przez organizację społeczną, której statutowym celem działania jest ochrona zwierząt, w celu zapewnienia temu zwierzęciu opieki; **<26) „kojcu” – rozumie się przez to miejsce, w którym utrzymuje się psa na ograniczonej przestrzeni poza lokalem mieszkalnym, z której nieuwiązany pies nie może samodzielne wyjść, znajdujące się na ogrodzonym lub nieogrodzonym terenie.>**
 
 **Art. 5.** Każde zwierzę wymaga humanitarnego traktowania.
 
@@ -229,18 +224,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1485."
 
 - 1. Zapobieganie bezdomności zwierząt i zapewnienie opieki bezdomnym zwierzętom oraz ich wyłapywanie należy do zadań własnych gmin.
 - 2. Minister właściwy do spraw administracji publicznej w porozumieniu z ministrem właściwym do spraw środowiska określi, w drodze rozporządzenia, zasady i warunki wyłapywania bezdomnych zwierząt.
-
-*Zmiana od 11.12.2026 r. (Dz. U. 2026 poz. 755): zmiana w ust. 3 i nowe brzmienie ust. 4 w art. 11*
-
-- 3. ~~[Zabrania się odławiania zwierząt bezdomnych bez zapewnienia im miejsca w schronisku dla zwierząt, chyba że zwierzę stwarza poważne zagrożenie dla ludzi lub innych zwierząt. Odławianie bezdomnych zwierząt odbywa się wyłącznie na podstawie uchwały rady gminy, o której mowa w art. 11a.]~~
-- 3. **<Zabrania się odławiania zwierząt bezdomnych bez zapewnienia im miejsca w schronisku dla zwierząt lub w domu tymczasowym, chyba że zwierzę stwarza poważne zagrożenie dla ludzi lub innych zwierząt. Odławianie bezdomnych zwierząt odbywa się wyłącznie na podstawie uchwały rady gminy, o której mowa w art. 11a.>**
-
-*Zmiana od 11.12.2026 r. (Dz. U. 2026 poz. 755): zmiana w ust. 3 i nowe brzmienie ust. 4 w art. 11*
-
-- 4. ~~[Organizacje społeczne, których statutowym celem działania jest ochrona zwierząt, mogą zapewniać bezdomnym zwierzętom opiekę i w tym celu prowadzić schroniska dla zwierząt, w porozumieniu z właściwymi organami samorządu terytorialnego.]~~
-- 4. **<Organizacje społeczne, których statutowym celem działania jest ochrona zwierząt, w porozumieniu z właściwymi organami samorządu terytorialnego, mogą zapewniać bezdomnym zwierzętom opiekę i w tym celu:**
-  - 1) **prowadzić schroniska dla zwierząt;**
-  - 2) **umieszczać te zwierzęta w domach tymczasowych.>**
+- 3. Zabrania się odławiania zwierząt bezdomnych bez zapewnienia im miejsca w schronisku dla zwierząt lub w domu tymczasowym, chyba że zwierzę stwarza poważne zagrożenie dla ludzi lub innych zwierząt. Odławianie bezdomnych zwierząt odbywa się wyłącznie na podstawie uchwały rady gminy, o której mowa w art. 11a.
+- 4. Organizacje społeczne, których statutowym celem działania jest ochrona zwierząt, w porozumieniu z właściwymi organami samorządu terytorialnego, mogą zapewniać bezdomnym zwierzętom opiekę i w tym celu:
+  - 1) prowadzić schroniska dla zwierząt;
+  - 2) umieszczać te zwierzęta w domach tymczasowych.
 
 *Zmiana od 11.06.2028 r. (Dz. U. 2026 poz. 755): dodany ust. 5 w art. 11*
 
@@ -250,11 +237,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1485."
 
 - 1. Rada gminy wypełniając obowiązek, o którym mowa w art. 11 ust. 1, określa, w drodze uchwały, corocznie do dnia 31 marca, program opieki nad zwierzętami bezdomnymi oraz zapobiegania bezdomności zwierząt.
 - 2. Program, o którym mowa w ust. 1, obejmuje w szczególności:
-
-*Zmiana od 11.12.2026 r. (Dz. U. 2026 poz. 755): zmiana w pkt 1 w ust. 1 w art. 11a*
-
-  - 1) ~~[zapewnienie bezdomnym zwierzętom miejsca w schronisku dla zwierząt;]~~
-  - 1) **<zapewnienie bezdomnym zwierzętom miejsca w schronisku dla zwierząt lub w domu tymczasowym;>**
+  - 1) zapewnienie bezdomnym zwierzętom miejsca w schronisku dla zwierząt lub w domu tymczasowym;
   - 2) opiekę nad wolno żyjącymi kotami, w tym ich dokarmianie;
   - 3) odławianie bezdomnych zwierząt;
   - 4) obligatoryjną sterylizację albo kastrację zwierząt w schroniskach dla zwierząt;
@@ -268,11 +251,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1485."
 - 3. ~~[Program, o którym mowa w ust. 1, może obejmować plan znakowania zwierząt w gminie.]~~
 - 3. **<Program, o którym mowa w ust. 1, może przewidywać refundację kosztów oznakowania i rejestracji psów lub kotów zgodnie z przepisami ustawy z dnia 15 maja 2026 r. o Krajowym Rejestrze Oznakowanych Psów i Kotów i określać jej tryb i warunki.>**
 - 3a. Program, o którym mowa w ust. 1, może obejmować plan sterylizacji lub kastracji zwierząt w gminie, przy pełnym poszanowaniu praw właścicieli zwierząt lub innych osób, pod których opieką zwierzęta pozostają.
-
-*Zmiana od 11.12.2026 r. (Dz. U. 2026 poz. 755): zmiana w ust. 4 w art. 11a*
-
-- 4. ~~[Realizacja zadań, o których mowa w ust. 2 pkt 3–6, może zostać powierzona podmiotowi prowadzącemu schronisko dla zwierząt.]~~
-- 4. **<Realizacja zadań, o których mowa w ust. 2 pkt 3–6, może zostać powierzona podmiotowi prowadzącemu schronisko dla zwierząt lub organizacji, o której mowa w art. 11 ust. 4, zapewniającej opiekę bezdomnym zwierzętom w domu tymczasowym.>**
+- 4. Realizacja zadań, o których mowa w ust. 2 pkt 3–6, może zostać powierzona podmiotowi prowadzącemu schronisko dla zwierząt lub organizacji, o której mowa w art. 11 ust. 4, zapewniającej opiekę bezdomnym zwierzętom w domu tymczasowym.
 - 5. Program, o którym mowa w ust. 1, zawiera wskazanie wysokości środków finansowych przeznaczonych na jego realizację oraz sposób wydatkowania tych środków. Koszty realizacji programu ponosi gmina.
 - 6. Projekt programu, o którym mowa w ust. 1, przygotowuje wójt (burmistrz, prezydent miasta).
 - 7. Projekt programu, o którym mowa w ust. 1, wójt (burmistrz, prezydent miasta) najpóźniej do dnia 1 lutego przekazuje do zaopiniowania:
@@ -283,60 +262,27 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1485."
 
 **Art. 11b.**
 
-*Zmiana od 11.12.2026 r. (Dz. U. 2026 poz. 755): nowe brzmienie ust. 1 w art. 11b*
-
-- 1. ~~[Podmiot prowadzący schronisko dla zwierząt jest obowiązany do zapewnienia utrzymywanym w nim zwierzętom opieki, w tym opieki weterynaryjnej, i właściwych warunków bytowania.]~~
-- 1. **<Podmiot prowadzący schronisko dla zwierząt i organizacja, o której mowa w art. 11 ust. 4, zapewniająca opiekę bezdomnym zwierzętom w domu tymczasowym są obowiązane do zapewnienia zwierzętom utrzymywanym odpowiednio w schronisku dla zwierząt albo w domu tymczasowym, opieki, w tym opieki weterynaryjnej, i właściwych warunków bytowania.>**
-
-*Zmiana od 11.12.2026 r. (Dz. U. 2026 poz. 755): zmiana w ust. 2, dodany ust. 2a i nowe brzmienie wprowadzenia do wyliczenia w art. 11b*
-
-- 2. ~~[Zwierzętom utrzymywanym w schronisku dla zwierząt w pomieszczeniach, kojcach lub klatkach zapewnia się możliwość swobodnego poruszania się, ochronę przed niekorzystnymi warunkami atmosferycznymi i stały dostęp do wody.]~~
-- 2. **<Zwierzętom utrzymywanym w schronisku dla zwierząt i w domu tymczasowym w pomieszczeniach, kojcach lub klatkach zapewnia się możliwość swobodnego poruszania się, ochronę przed niekorzystnymi warunkami atmosferycznymi i stały dostęp do wody.>**
-
-*Zmiana od 11.12.2026 r. (Dz. U. 2026 poz. 755): zmiana w ust. 2, dodany ust. 2a i nowe brzmienie wprowadzenia do wyliczenia w art. 11b*
-
-- 2a. **<Podmiot prowadzący schronisko dla zwierząt może zapewnić opiekę, o której mowa w ust. 1, także przez umieszczenie zwierzęcia wprowadzonego do tego schroniska w domu tymczasowym.>**
-
-*Zmiana od 11.12.2026 r. (Dz. U. 2026 poz. 755): zmiana w ust. 2, dodany ust. 2a i nowe brzmienie wprowadzenia do wyliczenia w art. 11b*
-
-- 3. ~~[Podmiot prowadzący schronisko dla zwierząt jest obowiązany do:]~~ **<Podmiot prowadzący schronisko dla zwierząt i organizacja, o której mowa w art. 11 ust. 4, zapewniająca opiekę bezdomnym zwierzętom w domu tymczasowym są obowiązane do:>**
+- 1. Podmiot prowadzący schronisko dla zwierząt i organizacja, o której mowa w art. 11 ust. 4, zapewniająca opiekę bezdomnym zwierzętom w domu tymczasowym są obowiązane do zapewnienia zwierzętom utrzymywanym odpowiednio w schronisku dla zwierząt albo w domu tymczasowym, opieki, w tym opieki weterynaryjnej, i właściwych warunków bytowania.
+- 2. Zwierzętom utrzymywanym w schronisku dla zwierząt i w domu tymczasowym w pomieszczeniach, kojcach lub klatkach zapewnia się możliwość swobodnego poruszania się, ochronę przed niekorzystnymi warunkami atmosferycznymi i stały dostęp do wody.
+- 2a. Podmiot prowadzący schronisko dla zwierząt może zapewnić opiekę, o której mowa w ust. 1, także przez umieszczenie zwierzęcia wprowadzonego do tego schroniska w domu tymczasowym.
+- 3. Podmiot prowadzący schronisko dla zwierząt i organizacja, o której mowa w art. 11 ust. 4, zapewniająca opiekę bezdomnym zwierzętom w domu tymczasowym są obowiązane do:
 
 *Zmiana od 11.06.2028 r. (Dz. U. 2026 poz. 755): przepis uchylający pkt 1 w ust. 3 w art. 11b*
 
   - 1) ~~[oznakowania utrzymywanych w nim psów i kotów;]~~
-
-*Zmiana od 11.12.2026 r. (Dz. U. 2026 poz. 755): nowe brzmienie pkt 2 w ust. 3 w art. 11b*
-
-  - 2) ~~[prowadzenia dokumentacji dotyczącej utrzymywanych w nim zwierząt zawierającej:~~
-    - a) ~~imię, nazwisko, miejsce zamieszkania i adres osoby, która nabyła zwierzę od podmiotu prowadzącego schronisko dla zwierząt, albo nazwę, siedzibę i adres podmiotu, który nabył zwierzę od podmiotu prowadzącego schronisko dla zwierząt,~~
-    - b) ~~inne informacje związane z utrzymywaniem zwierzęcia w schronisku dla zwierząt niebędące danymi osobowymi.]~~
-  - 2) **<prowadzenia dokumentacji dotyczącej zwierząt utrzymywanych odpowiednio w schronisku dla zwierząt lub w domu tymczasowym zawierającej:**
-    - a) **adres domu tymczasowego, w którym umieszczono określone zwierzęta, oraz imię i nazwisko osoby, która prowadzi ten dom tymczasowy,**
-    - b) **imię, nazwisko, miejsce zamieszkania i adres osoby, która nabyła zwierzę od podmiotu prowadzącego schronisko dla zwierząt albo od organizacji, o której mowa w art. 11 ust. 4, zapewniającej opiekę bezdomnym zwierzętom w domu tymczasowym albo nazwę, siedzibę i adres podmiotu, który nabył zwierzę od podmiotu prowadzącego schronisko dla zwierząt albo od organizacji, o której mowa w art. 11 ust. 4, zapewniającej opiekę bezdomnym zwierzętom w domu tymczasowym,**
-    - c) **inne informacje związane z utrzymywaniem zwierzęcia w schronisku dla zwierząt lub w domu tymczasowym niebędące danymi osobowymi.**
-
-*Zmiana od 11.12.2026 r. (Dz. U. 2026 poz. 755): zmiana w ust. 2, dodany ust. 2a i nowe brzmienie wprowadzenia do wyliczenia w art. 11b*
-
+  - 2) prowadzenia dokumentacji dotyczącej zwierząt utrzymywanych odpowiednio w schronisku dla zwierząt lub w domu tymczasowym zawierającej:
+    - a) adres domu tymczasowego, w którym umieszczono określone zwierzęta, oraz imię i nazwisko osoby, która prowadzi ten dom tymczasowy,
+    - b) imię, nazwisko, miejsce zamieszkania i adres osoby, która nabyła zwierzę od podmiotu prowadzącego schronisko dla zwierząt albo od organizacji, o której mowa w art. 11 ust. 4, zapewniającej opiekę bezdomnym zwierzętom w domu tymczasowym albo nazwę, siedzibę i adres podmiotu, który nabył zwierzę od podmiotu prowadzącego schronisko dla zwierząt albo od organizacji, o której mowa w art. 11 ust. 4, zapewniającej opiekę bezdomnym zwierzętom w domu tymczasowym,
+    - c) inne informacje związane z utrzymywaniem zwierzęcia w schronisku dla zwierząt lub w domu tymczasowym niebędące danymi osobowymi.
 - 4. Minister właściwy do spraw rolnictwa określi, w drodze rozporządzenia:
-  ~~[– mając na względzie liczbę zwierząt utrzymywanych w schronisku dla zwierząt, zapewnienie tym zwierzętom opieki i właściwych warunków bytowania, w tym potrzebę ograniczenia negatywnego wpływu lokalizacji schroniska dla zwierząt na stan fizyczny i psychiczny utrzymywanych zwierząt, w którym najlepiej znoszą warunki bytowania narzucone przez człowieka, zapewnienie kontroli stanu zdrowia tych zwierząt i profilaktyki chorób, możliwości identyfikacji tych zwierząt i ograniczenia ich rozmnażania się oraz umożliwienie organom Inspekcji Weterynaryjnej sprawowania nadzoru nad schroniskami dla zwierząt.]~~ **<– mając na względzie liczbę zwierząt utrzymywanych w schronisku dla zwierząt i w domu tymczasowym, zapewnienie tym zwierzętom opieki i właściwych warunków bytowania, w tym potrzebę ograniczenia negatywnego wpływu lokalizacji schroniska dla zwierząt na stan fizyczny i psychiczny utrzymywanych zwierząt, w którym najlepiej znoszą warunki bytowania narzucone przez człowieka, zapewnienie kontroli stanu zdrowia tych zwierząt i profilaktyki chorób, możliwości identyfikacji tych zwierząt i ograniczenia ich rozmnażania się, a także potrzebę uwzględnienia specyfiki zapewniania opieki zwierzętom w domach tymczasowych oraz umożliwienie organom Inspekcji Weterynaryjnej sprawowania nadzoru nad schroniskami dla zwierząt i kontroli warunków utrzymywania zwierząt w domach tymczasowych.>**
-*Zmiana od 11.12.2026 r. (Dz. U. 2026 poz. 755): zmiana w pkt 1 i 2 w ust. 4 w art. 11b*
-
-  - 1) ~~[minimalne warunki utrzymywania psów i kotów w schronisku dla zwierząt, w tym minimalne warunki dotyczące lokalizacji schroniska dla zwierząt,]~~
-  - 1) **<minimalne warunki utrzymywania psów i kotów w schronisku dla zwierząt i w domu tymczasowym, w tym minimalne warunki dotyczące lokalizacji schroniska dla zwierząt,>**
-
-*Zmiana od 11.12.2026 r. (Dz. U. 2026 poz. 755): zmiana w pkt 1 i 2 w ust. 4 w art. 11b*
-
-  - 2) ~~[zakres opieki sprawowanej nad psami i kotami utrzymywanymi w schronisku dla zwierząt, wymagania dotyczące osoby sprawującej tę opiekę, sposób dokumentowania tej opieki oraz wymagania dotyczące osoby, która odpowiada za przestrzeganie przepisów dotyczących minimalnych warunków utrzymywania psów i kotów w schronisku dla zwierząt oraz przepisów o ochronie zwierząt,]~~
-  - 2) **<zakres opieki sprawowanej nad psami i kotami utrzymywanymi w schronisku dla zwierząt i w domu tymczasowym, wymagania dotyczące osoby sprawującej tę opiekę, sposób dokumentowania tej opieki oraz wymagania dotyczące osoby, która odpowiada za przestrzeganie przepisów dotyczących minimalnych warunków utrzymywania psów i kotów w schronisku dla zwierząt oraz przepisów o ochronie zwierząt,>**
+  – mając na względzie liczbę zwierząt utrzymywanych w schronisku dla zwierząt i w domu tymczasowym, zapewnienie tym zwierzętom opieki i właściwych warunków bytowania, w tym potrzebę ograniczenia negatywnego wpływu lokalizacji schroniska dla zwierząt na stan fizyczny i psychiczny utrzymywanych zwierząt, w którym najlepiej znoszą warunki bytowania narzucone przez człowieka, zapewnienie kontroli stanu zdrowia tych zwierząt i profilaktyki chorób, możliwości identyfikacji tych zwierząt i ograniczenia ich rozmnażania się, a także potrzebę uwzględnienia specyfiki zapewniania opieki zwierzętom w domach tymczasowych oraz umożliwienie organom Inspekcji Weterynaryjnej sprawowania nadzoru nad schroniskami dla zwierząt i kontroli warunków utrzymywania zwierząt w domach tymczasowych.
+  - 1) minimalne warunki utrzymywania psów i kotów w schronisku dla zwierząt i w domu tymczasowym, w tym minimalne warunki dotyczące lokalizacji schroniska dla zwierząt,
+  - 2) zakres opieki sprawowanej nad psami i kotami utrzymywanymi w schronisku dla zwierząt i w domu tymczasowym, wymagania dotyczące osoby sprawującej tę opiekę, sposób dokumentowania tej opieki oraz wymagania dotyczące osoby, która odpowiada za przestrzeganie przepisów dotyczących minimalnych warunków utrzymywania psów i kotów w schronisku dla zwierząt oraz przepisów o ochronie zwierząt,
 
 *Zmiana od 11.06.2028 r. (Dz. U. 2026 poz. 755): przepis uchylający pkt 3 w ust. 4 w art. 11b*
 
   - 3) ~~[sposób i termin oznakowania psów i kotów utrzymywanych w schronisku dla zwierząt,]~~
-
-*Zmiana od 11.12.2026 r. (Dz. U. 2026 poz. 755): zmiana w pkt 4 w ust. 4 w art. 11b*
-
-  - 4) ~~[szczegółowy zakres informacji niebędących danymi osobowymi, jakie są zawarte w dokumentacji dotyczącej zwierząt utrzymywanych w schronisku dla zwierząt, sposób prowadzenia lub udostępniania tej dokumentacji oraz okres jej przechowywania]~~
-  - 4) **<szczegółowy zakres informacji niebędących danymi osobowymi, jakie są zawarte w dokumentacji dotyczącej zwierząt utrzymywanych w schronisku dla zwierząt i w domu tymczasowym, sposób prowadzenia lub udostępniania tej dokumentacji oraz okres jej przechowywania>**
+  - 4) szczegółowy zakres informacji niebędących danymi osobowymi, jakie są zawarte w dokumentacji dotyczącej zwierząt utrzymywanych w schronisku dla zwierząt i w domu tymczasowym, sposób prowadzenia lub udostępniania tej dokumentacji oraz okres jej przechowywania
 
 **Art. 11c.**
 

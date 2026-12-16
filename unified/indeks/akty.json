@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-15T23:48:17+00:00",
+  "wygenerowano": "2026-12-16T14:39:20+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -9720,12 +9720,12 @@
       "rok": 2001,
       "stan_na": "Opracowano na podstawie: t.j. Dz.U. z 2023 r. poz. 1170, z 2026 r. poz. 1296.",
       "jednostek": 1746,
-      "sha256": "798a2b2117c910fe7cf20e6488210601b425457437e5667da9186b6cf6dd1d06",
+      "sha256": "26c3484f06367e4df7bb193a45a90c3bcd3e0c07b631e251670f1d4a939cc8f1",
       "katalog": "akty/DU/2001/508",
       "md": "akty/DU/2001/508/akt.md",
       "json": "akty/DU/2001/508/akt.json",
       "jednostki": "akty/DU/2001/508/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2001/509",
@@ -11181,13 +11181,13 @@
       "w_mocy": "IN_FORCE",
       "rok": 1997,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1485.",
-      "jednostek": 520,
-      "sha256": "92e72231dd9c56312a17f18d0dbe19d3217cd95e89b2e82782eaa5d9ee61be5c",
+      "jednostek": 506,
+      "sha256": "13c7982c2119bdab99aa6b96f694173d071d310b7b6cf32d18dd2dcc5209f6b5",
       "katalog": "akty/DU/1997/724",
       "md": "akty/DU/1997/724/akt.md",
       "json": "akty/DU/1997/724/akt.json",
       "jednostki": "akty/DU/1997/724/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1997/738",
@@ -11675,12 +11675,12 @@
       "rok": 1996,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2018 r. poz. 2017, z 2025 r. poz. 1792, z 2026 r. poz. 1073.",
       "jednostek": 230,
-      "sha256": "247fb0f50a7708efaccc43186fdd67b1a892232bd8e651889b3edaf006e145cb",
+      "sha256": "f75efcde969cc467b8cf0b9cceeb86d9b33dfba676bea77e6c72b3026068fc68",
       "katalog": "akty/DU/1996/703",
       "md": "akty/DU/1996/703/akt.md",
       "json": "akty/DU/1996/703/akt.json",
       "jednostki": "akty/DU/1996/703/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1996/722",
@@ -11776,13 +11776,13 @@
       "w_mocy": "IN_FORCE",
       "rok": 1995,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 851.",
-      "jednostek": 810,
-      "sha256": "317a960025de7b34a430f0bd6296ccf816153792d8dd3b225079e6773b299734",
+      "jednostek": 805,
+      "sha256": "4256e6d6f678e0785ae0dac9bfd0d7380bb12dd22d49c39ba2d6226be99736b4",
       "katalog": "akty/DU/1995/439",
       "md": "akty/DU/1995/439/akt.md",
       "json": "akty/DU/1995/439/akt.json",
       "jednostki": "akty/DU/1995/439/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1995/479",
@@ -12984,12 +12984,12 @@
       "rok": 1989,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1389.",
       "jednostek": 1237,
-      "sha256": "4f3cd08cd292d4a9a2784a61d8ef6dcf738c1935ab0f5601b00ff835a1c892e4",
+      "sha256": "36b11802f1cfeadf29929437d5f3aacf01c27f08e12f2c45265754b7ae20bb50",
       "katalog": "akty/DU/1989/163",
       "md": "akty/DU/1989/163/akt.md",
       "json": "akty/DU/1989/163/akt.json",
       "jednostki": "akty/DU/1989/163/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1989/195",
@@ -13866,14 +13866,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1920,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2017 r. poz. 2278, z 2026 r. poz. 1099.",
-      "jednostek": 124,
-      "sha256": "08596ff0199bcd730b850ad93424c9f1fcdb5eaadd387e2ea38dbc94575e5a0f",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2017 r. poz. 2278, z 2026 r. poz. 1099, 1542.",
+      "jednostek": 125,
+      "sha256": "89b6ec47a143e7cfca3daa5be062bf00a0fe5d7c6ae29036e1fc7faccebd1803",
       "katalog": "akty/DU/1920/178",
       "md": "akty/DU/1920/178/akt.md",
       "json": "akty/DU/1920/178/akt.json",
       "jednostki": "akty/DU/1920/178/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     }
   ]
 }

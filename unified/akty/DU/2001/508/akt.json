@@ -8,13 +8,13 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2000-06-30",
   "data_wejscia_w_zycie": "2001-08-22",
-  "data_ostatniej_zmiany": "2026-10-16T12:03:12",
+  "data_ostatniej_zmiany": "2026-12-16T10:47:32",
   "stan_na": "Opracowano na podstawie: t.j. Dz.U. z 2023 r. poz. 1170, z 2026 r. poz. 1296.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20010508Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/508/text/U/D20010508Lj.pdf",
-    "sha256": "798a2b2117c910fe7cf20e6488210601b425457437e5667da9186b6cf6dd1d06",
+    "sha256": "26c3484f06367e4df7bb193a45a90c3bcd3e0c07b631e251670f1d4a939cc8f1",
     "strony": 143,
     "jednostek": 1746
   },
@@ -46,7 +46,6 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz.U. z 2023 r. poz. 1170, z 2026 r. poz. 1296.",
-    "Nowe brzmienie zdania drugiego w ust. 3 w art. 296 wejdzie w życie z dn. 6.11.2026 r. (Dz. U. z 2026 r. poz. 1296)."
+    "Opracowano na podstawie: t.j. Dz.U. z 2023 r. poz. 1170, z 2026 r. poz. 1296."
   ]
 }

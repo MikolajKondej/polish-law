@@ -3,7 +3,7 @@ id: "DU/1920/178"
 adres: "Dz.U. 1920 nr 31 poz. 178"
 tytul: "Ustawa z dnia 24 marca 1920 r. o nabywaniu nieruchomości przez cudzoziemców"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2017 r. poz. 2278, z 2026 r. poz. 1099."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2017 r. poz. 2278, z 2026 r. poz. 1099, 1542."
 ---
 
 # Ustawa z dnia 24 marca 1920 r. o nabywaniu nieruchomości przez cudzoziemców
@@ -50,15 +50,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2017 r. poz. 2278, z 2026 r. po
 
 **Art. 2.**
 
-*Zmiana od 19.11.2026 r. (Dz. U. 2026 poz. 1099): zmiany w ust. 1 i 2 w art. 2*
-
-- 1. ~~[Minister Spraw Wewnętrznych]~~ **<Minister właściwy do spraw wewnętrznych>** przed wydaniem decyzji w sprawie zezwolenia może:
+- 1. Minister właściwy do spraw wewnętrznych przed wydaniem decyzji w sprawie zezwolenia może:
   - 1) zażądać przedstawienia dowodów i informacji niezbędnych do rozpatrzenia wniosku oraz do dokonania sprawdzenia, o którym mowa w pkt 2;
   - 2) dokonać, także przy pomocy właściwych organów administracji rządowej, sprawdzenia, czy nabycie nieruchomości przez cudzoziemca nie spowoduje zagrożenia obronności, bezpieczeństwa państwa lub porządku publicznego, a także czy będzie ono zgodne z interesem państwa.
-
-*Zmiana od 19.11.2026 r. (Dz. U. 2026 poz. 1099): zmiany w ust. 1 i 2 w art. 2*
-
-- 2. ~~[Minister Spraw Wewnętrznych]~~ **<Minister właściwy do spraw wewnętrznych>** może w zezwoleniu określić dla cudzoziemca zamierzającego nabyć nieruchomość specjalne warunki, od których spełnienia będzie uzależniona możliwość jej nabycia.
+- 2. Minister właściwy do spraw wewnętrznych może w zezwoleniu określić dla cudzoziemca zamierzającego nabyć nieruchomość specjalne warunki, od których spełnienia będzie uzależniona możliwość jej nabycia.
 
 **Art. 2a.** Minister właściwy do spraw wewnętrznych może zwracać się do innych niż określone w art. 2 ust. 1 pkt 2 organów administracji publicznej, organizacji zawodowych i instytucji państwowych o wyrażenie opinii oraz przekazanie dokumentów i informacji, w szczególności zawartych w ewidencji gruntów i budynków, niezbędnych do realizacji zadań, o których mowa w art. 1 ust. 1, art. 3e oraz w art. 8 ust. 4.
 
@@ -70,9 +65,11 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2017 r. poz. 2278, z 2026 r. po
   - 3) specjalne warunki, w sytuacji określonej w art. 2 ust. 2.
 - 2. Zezwolenie jest ważne dwa lata od dnia wydania.
 
-**Art. 3a.** Decyzję w sprawie zezwolenia na nabycie nieruchomości położonej na terenie specjalnej strefy ekonomicznej, ustanowionej na podstawie odrębnych przepisów, wydaje się w terminie miesiąca od dnia złożenia wniosku przez stronę.
+*3a wejdzie w życie z dn. 31.12.2027 r. (Dz. U. z 2026 r. poz.*
 
-**Art. 3b.** Postępowanie w sprawie wydania zezwolenia umarza się, gdy wystąpi o to cudzoziemiec, na którego wniosek je wszczęto, a także gdy właściciel lub wieczysty użytkownik nieruchomości oświadczy, że nie zamierza jej zbyć na rzecz cudzoziemca ubiegającego się o zezwolenie.
+**Art. 3a.** ~~[Decyzję w sprawie zezwolenia na nabycie nieruchomości położonej na Przepis terenie specjalnej strefy ekonomicznej, ustanowionej na podstawie odrębnychuchylający art. przepisów, wydaje się w terminie miesiąca od dnia złożenia wniosku przez stronę.]~~
+
+**Art. 3b.** Postępowanie w sprawie wydania zezwolenia umarza się, gdy wystąpi 1542). o to cudzoziemiec, na którego wniosek je wszczęto, a także gdy właściciel lub wieczysty użytkownik nieruchomości oświadczy, że nie zamierza jej zbyć na rzecz cudzoziemca ubiegającego się o zezwolenie.
 
 **Art. 3c.** Organ wydający decyzję lub postanowienie w postępowaniu toczącym się na podstawie przepisów ustawy może odstąpić od uzasadnienia faktycznego, jeżeli wymaga tego obronność lub bezpieczeństwo państwa.
 
@@ -104,9 +101,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2017 r. poz. 2278, z 2026 r. po
 
 **Art. 4.** Minister właściwy do spraw wewnętrznych przedstawia Sejmowi corocznie, w terminie do dnia 31 marca, szczegółowe sprawozdanie z realizacji ustawy, a w szczególności o liczbie udzielonych zezwoleń, rodzaju i obszarze oraz terytorialnym rozmieszczeniu nieruchomości, których one dotyczą, a także liczbie decyzji odmawiających udzielenia zezwolenia.
 
-*Zmiana od 19.11.2026 r. (Dz. U. 2026 poz. 1099): zmiana w art. 5*
-
-**Art. 5.** Bez przedstawienia zezwolenia ~~[Ministra Spraw Wewnętrznych]~~, **<ministra właściwego do spraw wewnętrznych>** a w przypadku ustanowienia w zezwoleniu specjalnych warunków – także dowodu z dokumentu urzędowego o ich spełnieniu, nie można dokonywać czynności prawnych oraz wpisów prawa własności i prawa użytkowania wieczystego.
+**Art. 5.** Bez przedstawienia zezwolenia ministra właściwego do spraw wewnętrznych a w przypadku ustanowienia w zezwoleniu specjalnych warunków – także dowodu z dokumentu urzędowego o ich spełnieniu, nie można dokonywać czynności prawnych oraz wpisów prawa własności i prawa użytkowania wieczystego.
 
 **Art. 5a.** (uchylony)
 
@@ -159,25 +154,14 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2017 r. poz. 2278, z 2026 r. po
   - 1) wypis aktu notarialnego oraz kopię umowy z podpisami notarialnie poświadczonymi, na mocy których cudzoziemiec nabył nieruchomość położoną na terytorium Rzeczypospolitej Polskiej lub nabył lub objął udziały, akcje lub ogół praw i obowiązków w spółce handlowej będącej właścicielem lub wieczystym użytkownikiem nieruchomości położonych na terytorium Rzeczypospolitej Polskiej;
   - 2) wypis aktu poświadczenia dziedziczenia wraz z wypisem protokołu dziedziczenia, jeżeli w akcie poświadczenia dziedziczenia stwierdzono dziedziczenie przez cudzoziemca, zaś w poprzedzającym go protokole dziedziczenia stawający złożyli oświadczenie o tym, że w skład spadku wchodzą własność lub wieczyste użytkowanie nieruchomości położonych na terytorium Rzeczypospolitej Polskiej lub udziały, akcje lub ogół praw i obowiązków w spółce handlowej będącej właścicielem lub wieczystym użytkownikiem nieruchomości położonych na terytorium Rzeczypospolitej Polskiej;
   - 3) odpis europejskiego poświadczenia spadkowego, jeżeli stwierdzono w nim dziedziczenie przez cudzoziemca, zaś w skład spadku wchodzą własność lub wieczyste użytkowanie nieruchomości położonych na terytorium Rzeczypospolitej Polskiej lub udziały, akcje lub ogół praw i obowiązków w spółce handlowej będącej właścicielem lub wieczystym użytkownikiem nieruchomości położonych na terytorium Rzeczypospolitej Polskiej.
-
-*Zmiana od 19.11.2026 r. (Dz. U. 2026 poz. 1099): dodane ust. 1a– 1d w art. 8a*
-
-- 1a. **<Wykonanie obowiązku, o którym mowa w ust. 1, notariusz realizuje poprzez umieszczenie elektronicznych wypisów, kopii lub odpisów dokumentów w Centralnym Repozytorium Elektronicznych Wypisów Aktów Notarialnych, zwanym dalej „Repozytorium”, w formacie umożliwiającym elektroniczne przeszukiwanie ich treści określonym w przepisach wydanych na podstawie art. 92a § 7 ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie (Dz. U. z 2026 r. poz. 614 i 1099).**
-
-*Zmiana od 19.11.2026 r. (Dz. U. 2026 poz. 1099): dodane ust. 1a– 1d w art. 8a*
-
-- 1b. **Krajowa Rada Notarialna zapewnia niezwłoczne przesłanie za pośrednictwem systemu teleinformatycznego ministrowi właściwemu do spraw wewnętrznych elektronicznych wypisów, kopii lub odpisów dokumentów umieszczonych przez notariuszy w Repozytorium na podstawie ust. 1a.**
-
-*Zmiana od 19.11.2026 r. (Dz. U. 2026 poz. 1099): dodane ust. 1a– 1d w art. 8a*
-
-- 1c. **Za umieszczenie na podstawie ust. 1a elektronicznych wypisów, kopii lub odpisów dokumentów w Repozytorium notariusz pobiera od stron czynności notarialnej opłatę, którą przekazuje Krajowej Radzie Notarialnej.**
-
-*Zmiana od 19.11.2026 r. (Dz. U. 2026 poz. 1099): dodane ust. 1a– 1d w art. 8a*
-
-- 1d. **Minister właściwy do spraw wewnętrznych, po zasięgnięciu opinii Krajowej Rady Notarialnej, określi, w drodze rozporządzenia:**
-  **– mając na względzie konieczność zapewnienia wykonywania obowiązków przez notariuszy i Krajową Radę Notarialną, jak również wysokość kosztów administracyjnych prowadzenia Repozytorium oraz jego niedochodowy charakter i niezbędny rozwój.>**
-  - 1) **okres przechowywania elektronicznych wypisów, kopii lub odpisów dokumentów, o których mowa w ust. 1, w Repozytorium,**
-  - 2) **sposób uiszczania i wysokość opłaty za umieszczenie elektronicznych wypisów, kopii lub odpisów dokumentów, o których mowa w ust. 1, w Repozytorium**
+- 1a. Wykonanie obowiązku, o którym mowa w ust. 1, notariusz realizuje poprzez umieszczenie elektronicznych wypisów, kopii lub odpisów dokumentów w Centralnym Repozytorium Elektronicznych Wypisów Aktów Notarialnych, zwanym dalej „Repozytorium”, w formacie umożliwiającym elektroniczne przeszukiwanie ich treści określonym w przepisach wydanych na podstawie art. 92a § 7 ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie (Dz. U. z 2026 r. poz. 614 i
+  - 1099) .
+- 1b. Krajowa Rada Notarialna zapewnia niezwłoczne przesłanie za pośrednictwem systemu teleinformatycznego ministrowi właściwemu do spraw wewnętrznych elektronicznych wypisów, kopii lub odpisów dokumentów umieszczonych przez notariuszy w Repozytorium na podstawie ust. 1a.
+- 1c. Za umieszczenie na podstawie ust. 1a elektronicznych wypisów, kopii lub odpisów dokumentów w Repozytorium notariusz pobiera od stron czynności notarialnej opłatę, którą przekazuje Krajowej Radzie Notarialnej.
+- 1d. Minister właściwy do spraw wewnętrznych, po zasięgnięciu opinii Krajowej Rady Notarialnej, określi, w drodze rozporządzenia:
+  – mając na względzie konieczność zapewnienia wykonywania obowiązków przez notariuszy i Krajową Radę Notarialną, jak również wysokość kosztów administracyjnych prowadzenia Repozytorium oraz jego niedochodowy charakter i niezbędny rozwój.
+  - 1) okres przechowywania elektronicznych wypisów, kopii lub odpisów dokumentów, o których mowa w ust. 1, w Repozytorium,
+  - 2) sposób uiszczania i wysokość opłaty za umieszczenie elektronicznych wypisów, kopii lub odpisów dokumentów, o których mowa w ust. 1, w Repozytorium
 - 2. Sąd, w terminie określonym w ust. 1, przesyła ministrowi właściwemu do spraw wewnętrznych:
   - 1) odpis prawomocnego orzeczenia o stwierdzeniu nabycia spadku oraz odpis prawomocnego orzeczenia, na którego podstawie cudzoziemiec nabył nieruchomość położoną na terytorium Rzeczypospolitej Polskiej lub nabył lub objął udziały, akcje lub ogół praw i obowiązków w spółce handlowej, w tym odpis europejskiego poświadczenia spadkowego;
   - 2) kopie dokumentów złożonych do akt rejestrowych, z których wynika, że doszło do nabycia lub objęcia udziałów, akcji lub ogółu praw i obowiązków przez cudzoziemca w spółce handlowej będącej właścicielem lub wieczystym użytkownikiem nieruchomości położonych na terytorium Rzeczypospolitej Polskiej, a w szczególności kopie umów, orzeczeń sądowych, aktów poświadczenia dziedziczenia wraz z protokołami dziedziczenia, list wspólników, a w przypadku gdy nabycie lub objęcie podlegają wpisowi do rejestru przedsiębiorców – także odpisy wydanych w tym przedmiocie postanowień.

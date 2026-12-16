@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-15T23:48:17+00:00",
+  "wygenerowano": "2026-12-16T14:39:20+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -98,12 +98,12 @@
       "rok": 1989,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1389.",
       "jednostek": 1237,
-      "sha256": "4f3cd08cd292d4a9a2784a61d8ef6dcf738c1935ab0f5601b00ff835a1c892e4",
+      "sha256": "36b11802f1cfeadf29929437d5f3aacf01c27f08e12f2c45265754b7ae20bb50",
       "katalog": "akty/DU/1989/163",
       "md": "akty/DU/1989/163/akt.md",
       "json": "akty/DU/1989/163/akt.json",
       "jednostki": "akty/DU/1989/163/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1989/195",

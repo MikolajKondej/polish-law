@@ -8,14 +8,14 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "1989-05-17",
   "data_wejscia_w_zycie": "1989-07-01",
-  "data_ostatniej_zmiany": "2026-11-02T09:57:36",
+  "data_ostatniej_zmiany": "2026-12-16T10:53:34",
   "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1389.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D19890163Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1989/163/text/U/D19890163Lj.pdf",
-    "sha256": "4f3cd08cd292d4a9a2784a61d8ef6dcf738c1935ab0f5601b00ff835a1c892e4",
-    "strony": 114,
+    "sha256": "36b11802f1cfeadf29929437d5f3aacf01c27f08e12f2c45265754b7ae20bb50",
+    "strony": 116,
     "jednostek": 1237
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",

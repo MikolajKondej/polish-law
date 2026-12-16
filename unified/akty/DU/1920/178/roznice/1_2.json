@@ -1,0 +1,269 @@
+{
+  "schemat": 1,
+  "id": "DU/1920/178",
+  "tytul": "Ustawa z dnia 24 marca 1920 r. o nabywaniu nieruchomości przez cudzoziemców",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T19:45:04+00:00",
+    "do": "2026-12-09T10:48:38+00:00",
+    "sha256": "08596ff0199bcd730b850ad93424c9f1fcdb5eaadd387e2ea38dbc94575e5a0f"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-16T14:35:30+00:00",
+    "do": "2026-12-16T14:35:33+00:00",
+    "sha256": "89b6ec47a143e7cfca3daa5be062bf00a0fe5d7c6ae29036e1fc7faccebd1803"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 8,
+    "usunieto": 7,
+    "zmieniono": 4
+  },
+  "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1920/178#art_2/ust_1",
+      "cytat": "art. 2 ust. 1",
+      "przed": "[Minister Spraw Wewnętrznych] <Minister właściwy do spraw wewnętrznych> przed wydaniem decyzji w sprawie zezwolenia może:",
+      "po": "Minister właściwy do spraw wewnętrznych przed wydaniem decyzji w sprawie zezwolenia może:",
+      "slowa": [
+        [
+          "-",
+          "[Minister Spraw Wewnętrznych] <Minister"
+        ],
+        [
+          "+",
+          "[Minister"
+        ],
+        [
+          "=",
+          " właściwy do spraw "
+        ],
+        [
+          "-",
+          "wewnętrznych>"
+        ],
+        [
+          "+",
+          "właściwy"
+        ],
+        [
+          "=",
+          " przed wydaniem decyzji w sprawie zezwolenia może:"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1920/178#art_2/ust_2",
+      "cytat": "art. 2 ust. 2",
+      "przed": "[Minister Spraw Wewnętrznych] <Minister właściwy do spraw wewnętrznych> może w zezwoleniu określić dla cudzoziemca zamierzającego nabyć nieruchomość specjalne warunki, od których spełnienia będzie uzależniona możliwość jej nabycia.",
+      "po": "Minister właściwy do spraw wewnętrznych może w zezwoleniu określić dla cudzoziemca zamierzającego nabyć nieruchomość specjalne warunki, od których spełnienia będzie uzależniona możliwość jej nabycia.",
+      "slowa": [
+        [
+          "-",
+          "[Minister Spraw Wewnętrznych] <Minister"
+        ],
+        [
+          "+",
+          "[Minister"
+        ],
+        [
+          "=",
+          " właściwy do spraw "
+        ],
+        [
+          "-",
+          "wewnętrznych>"
+        ],
+        [
+          "+",
+          "właściwy"
+        ],
+        [
+          "=",
+          " może w zezwoleniu określić dla cudzoziemca zamierzającego nabyć nieruchomość specjalne warunki, od których spełnienia będzie uzależniona możliwość jej nabycia."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1920/178#art_3a@traci_moc",
+      "cytat": "art. 3a",
+      "przed": null,
+      "po": "[Decyzję w sprawie zezwolenia na nabycie nieruchomości położonej na Przepis terenie specjalnej strefy ekonomicznej, ustanowionej na podstawie odrębnychuchylający art. przepisów, wydaje się w terminie miesiąca od dnia złożenia wniosku przez stronę.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1920/178#art_3a",
+      "cytat": "art. 3a",
+      "przed": "Decyzję w sprawie zezwolenia na nabycie nieruchomości położonej na terenie specjalnej strefy ekonomicznej, ustanowionej na podstawie odrębnych przepisów, wydaje się w terminie miesiąca od dnia złożenia wniosku przez stronę.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1920/178#art_3b",
+      "cytat": "art. 3b",
+      "przed": "Postępowanie w sprawie wydania zezwolenia umarza się, gdy wystąpi o to cudzoziemiec, na którego wniosek je wszczęto, a także gdy właściciel lub wieczysty użytkownik nieruchomości oświadczy, że nie zamierza jej zbyć na rzecz cudzoziemca ubiegającego się o zezwolenie.",
+      "po": "Postępowanie w sprawie wydania zezwolenia umarza się, gdy wystąpi 1542). o to cudzoziemiec, na którego wniosek je wszczęto, a także gdy właściciel lub wieczysty użytkownik nieruchomości oświadczy, że nie zamierza jej zbyć na rzecz cudzoziemca ubiegającego się o zezwolenie.",
+      "slowa": [
+        [
+          "=",
+          "Postępowanie w sprawie wydania zezwolenia umarza się, gdy wystąpi"
+        ],
+        [
+          "+",
+          " o"
+        ],
+        [
+          "=",
+          " o to cudzoziemiec, na którego wniosek je wszczęto, a także gdy właściciel lub wieczysty użytkownik nieruchomości oświadczy, że nie zamierza jej zbyć na rzecz cudzoziemca ubiegającego się o zezwolenie."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1920/178#art_5",
+      "cytat": "art. 5",
+      "przed": "Bez przedstawienia zezwolenia [Ministra Spraw Wewnętrznych], <ministra właściwego do spraw wewnętrznych> a w przypadku ustanowienia w zezwoleniu specjalnych warunków – także dowodu z dokumentu urzędowego o ich spełnieniu, nie można dokonywać czynności prawnych oraz wpisów prawa własności i prawa użytkowania wieczystego.",
+      "po": "Bez przedstawienia zezwolenia ministra właściwego do spraw wewnętrznych a w przypadku ustanowienia w zezwoleniu specjalnych warunków – także dowodu z dokumentu urzędowego o ich spełnieniu, nie można dokonywać czynności prawnych oraz wpisów prawa własności i prawa użytkowania wieczystego.",
+      "slowa": [
+        [
+          "=",
+          "Bez przedstawienia zezwolenia "
+        ],
+        [
+          "-",
+          "[Ministra Spraw Wewnętrznych], <ministra"
+        ],
+        [
+          "+",
+          "[Ministra"
+        ],
+        [
+          "=",
+          " właściwego do spraw "
+        ],
+        [
+          "-",
+          "wewnętrznych>"
+        ],
+        [
+          "+",
+          "właściwego"
+        ],
+        [
+          "=",
+          " a w przypadku ustanowienia w zezwoleniu specjalnych warunków – także dowodu z dokumentu urzędowego o ich spełnieniu, nie można dokonywać czynności prawnych oraz wpisów prawa własności i prawa użytkowania wieczystego."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1920/178#art_8a/ust_1a",
+      "cytat": "art. 8a ust. 1a",
+      "przed": null,
+      "po": "Wykonanie obowiązku, o którym mowa w ust. 1, notariusz realizuje poprzez umieszczenie elektronicznych wypisów, kopii lub odpisów dokumentów w Centralnym Repozytorium Elektronicznych Wypisów Aktów Notarialnych, zwanym dalej „Repozytorium”, w formacie umożliwiającym elektroniczne przeszukiwanie ich treści określonym w przepisach wydanych na podstawie art. 92a § 7 ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie (Dz. U. z 2026 r. poz. 614 i",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1920/178#art_8a/ust_1a@wejdzie_w_zycie",
+      "cytat": "art. 8a ust. 1a",
+      "przed": "<Wykonanie obowiązku, o którym mowa w ust. 1, notariusz realizuje poprzez umieszczenie elektronicznych wypisów, kopii lub odpisów dokumentów w Centralnym Repozytorium Elektronicznych Wypisów Aktów Notarialnych, zwanym dalej „Repozytorium”, w formacie umożliwiającym elektroniczne przeszukiwanie ich treści określonym w przepisach wydanych na podstawie art. 92a § 7 ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie (Dz. U. z 2026 r. poz. 614 i 1099).",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1920/178#art_8a/ust_1a/pkt_1099",
+      "cytat": "art. 8a ust. 1a pkt 1099",
+      "przed": null,
+      "po": ".",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1920/178#art_8a/ust_1b@wejdzie_w_zycie",
+      "cytat": "art. 8a ust. 1b",
+      "przed": "Krajowa Rada Notarialna zapewnia niezwłoczne przesłanie za pośrednictwem systemu teleinformatycznego ministrowi właściwemu do spraw wewnętrznych elektronicznych wypisów, kopii lub odpisów dokumentów umieszczonych przez notariuszy w Repozytorium na podstawie ust. 1a.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1920/178#art_8a/ust_1b",
+      "cytat": "art. 8a ust. 1b",
+      "przed": null,
+      "po": "Krajowa Rada Notarialna zapewnia niezwłoczne przesłanie za pośrednictwem systemu teleinformatycznego ministrowi właściwemu do spraw wewnętrznych elektronicznych wypisów, kopii lub odpisów dokumentów umieszczonych przez notariuszy w Repozytorium na podstawie ust. 1a.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1920/178#art_8a/ust_1c@wejdzie_w_zycie",
+      "cytat": "art. 8a ust. 1c",
+      "przed": "Za umieszczenie na podstawie ust. 1a elektronicznych wypisów, kopii lub odpisów dokumentów w Repozytorium notariusz pobiera od stron czynności notarialnej opłatę, którą przekazuje Krajowej Radzie Notarialnej.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1920/178#art_8a/ust_1c",
+      "cytat": "art. 8a ust. 1c",
+      "przed": null,
+      "po": "Za umieszczenie na podstawie ust. 1a elektronicznych wypisów, kopii lub odpisów dokumentów w Repozytorium notariusz pobiera od stron czynności notarialnej opłatę, którą przekazuje Krajowej Radzie Notarialnej.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1920/178#art_8a/ust_1d@wejdzie_w_zycie",
+      "cytat": "art. 8a ust. 1d",
+      "przed": "Minister właściwy do spraw wewnętrznych, po zasięgnięciu opinii Krajowej Rady Notarialnej, określi, w drodze rozporządzenia: – mając na względzie konieczność zapewnienia wykonywania obowiązków przez notariuszy i Krajową Radę Notarialną, jak również wysokość kosztów administracyjnych prowadzenia Repozytorium oraz jego niedochodowy charakter i niezbędny rozwój.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1920/178#art_8a/ust_1d",
+      "cytat": "art. 8a ust. 1d",
+      "przed": null,
+      "po": "Minister właściwy do spraw wewnętrznych, po zasięgnięciu opinii Krajowej Rady Notarialnej, określi, w drodze rozporządzenia: – mając na względzie konieczność zapewnienia wykonywania obowiązków przez notariuszy i Krajową Radę Notarialną, jak również wysokość kosztów administracyjnych prowadzenia Repozytorium oraz jego niedochodowy charakter i niezbędny rozwój.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1920/178#art_8a/ust_1d/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 8a ust. 1d pkt 1",
+      "przed": "okres przechowywania elektronicznych wypisów, kopii lub odpisów dokumentów, o których mowa w ust. 1, w Repozytorium,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1920/178#art_8a/ust_1d/pkt_1",
+      "cytat": "art. 8a ust. 1d pkt 1",
+      "przed": null,
+      "po": "okres przechowywania elektronicznych wypisów, kopii lub odpisów dokumentów, o których mowa w ust. 1, w Repozytorium,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1920/178#art_8a/ust_1d/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 8a ust. 1d pkt 2",
+      "przed": "sposób uiszczania i wysokość opłaty za umieszczenie elektronicznych wypisów, kopii lub odpisów dokumentów, o których mowa w ust. 1, w Repozytorium",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1920/178#art_8a/ust_1d/pkt_2",
+      "cytat": "art. 8a ust. 1d pkt 2",
+      "przed": null,
+      "po": "sposób uiszczania i wysokość opłaty za umieszczenie elektronicznych wypisów, kopii lub odpisów dokumentów, o których mowa w ust. 1, w Repozytorium",
+      "slowa": null
+    }
+  ]
+}

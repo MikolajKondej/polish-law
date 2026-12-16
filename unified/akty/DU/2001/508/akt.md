@@ -673,7 +673,7 @@ Urzędu Patentowego”.
   - 2) będzie wykorzystywała próbkę lub substancję z niej pochodzącą jedynie do celów doświadczalnych
 - 8. Jeżeli Urząd Patentowy wyda decyzję o odmowie udzielenia patentu albo umorzeniu postępowania, na wniosek zgłaszającego złożony w terminie określonym w ust. 5, przez okres 20 lat od daty dokonania zgłoszenia, dostęp do depozytu materiału biologicznego będzie ograniczony do osób, o których mowa w ust. 5. Przepis ust. 7 stosuje się odpowiednio.
 
-**Art. 93⁷.** Jeżeli materiał biologiczny zdeponowany zgodnie z art. 93⁶ przestał być dostępny w kolekcji, nowego depozytu można dokonać na warunkach określonych w umowie międzynarodowej.
+**Art. 93⁷.** Jeżeli materiał biologiczny zdeponowany zgodnie z art. 93 ⁶ przestał być dostępny w kolekcji, nowego depozytu można dokonać na warunkach określonych w umowie międzynarodowej.
 
 ### Dział III **Wzory użytkowe i prawa ochronne na wzory użytkowe**
 
@@ -2061,7 +2061,7 @@ Patentowego” o uznaniu jego ochrony.
 
 **Art. 264.**
 
-- 1. Do powołanych przez Prezesa Urzędu Patentowego ekspertów należy orzekanie w sprawach, o których mowa w art. 261 ust. 2 pkt 2–3¹, a także w sprawach dokonywania wpisów do rejestrów, o których mowa w art. 228 ust. 1.
+- 1. Do powołanych przez Prezesa Urzędu Patentowego ekspertów należy orzekanie w sprawach, o których mowa w art. 261 ust. 2 pkt 2–3 ¹, a także w sprawach dokonywania wpisów do rejestrów, o których mowa w art. 228 ust. 1.
 - 1¹. W sprawach, o których mowa w art. 261 ust. 2 pkt 2, eksperci mogą orzekać również w zespołach orzekających.
 - 2. Ekspert reprezentuje Urząd Patentowy w postępowaniu przed sądem administracyjnym w sprawach, o których mowa w art. 248 i 257.
 - 3. Ekspertowi, o którym mowa w ust. 1, mogą być powierzone dodatkowe funkcje, w szczególności kierownicza, koordynacyjna lub kontrolna, lub dodatkowe zadania związane z prowadzeniem działalności edukacyjnej w zakresie ochrony własności przemysłowej.
@@ -2357,10 +2357,7 @@ kierować się zasadami godności i uczciwości.”.
 - 2¹. Naruszenie prawa ochronnego na znak towarowy, o którym mowa w ust. 2, polega także na używaniu znaku towarowego:
   - 1) jako nazwy handlowej lub nazwy przedsiębiorstwa albo jako części tych nazw, chyba że pozostaje ono bez wpływu na możliwość odróżnienia towarów w obrocie;
   - 2) w reklamie stanowiącej czyn nieuczciwej konkurencji zgodnie z art. 16 ust. 3 i 4 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2022 r. poz. 1233).
-
-*Zmiana od 6.11.2026 r. (Dz. U. 2026 poz. 1296): nowe brzmienie zdania drugiego w ust. 3 w art. 296*
-
-- 3. Z roszczeniami, o których mowa w ust. 1, można wystąpić również przeciwko osobie, która tylko wprowadza do obrotu oznaczone już znakiem towarowym towary, jeżeli nie pochodzą one od uprawnionego albo osoby, która miała jego zezwolenie na używanie znaku towarowego, jak również przeciwko osobie, z usług której korzystano przy naruszeniu prawa ochronnego na znak towarowy. ~~[Przepisu nie stosuje się do osoby, której odpowiedzialność jest wyłączona na podstawie art. 12–15 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną.]~~ **<Przepisu nie stosuje się do osoby, której odpowiedzialność jest wyłączona na podstawie art. 4– 6 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.).>**
+- 3. Z roszczeniami, o których mowa w ust. 1, można wystąpić również przeciwko osobie, która tylko wprowadza do obrotu oznaczone już znakiem towarowym towary, jeżeli nie pochodzą one od uprawnionego albo osoby, która miała jego zezwolenie na używanie znaku towarowego, jak również przeciwko osobie, z usług której korzystano przy naruszeniu prawa ochronnego na znak towarowy. Przepisu nie stosuje się do osoby, której odpowiedzialność jest wyłączona na podstawie art. 4–6 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.).
 - 3¹. W postępowaniu w sprawie naruszenia prawa ochronnego na znak towarowy uprawnionemu nie przysługuje prawo zakazania używania później zarejestrowanego znaku towarowego, jeżeli ten późniejszy znak towarowy nie mógłby zostać unieważniony na podstawie art. 165 ust. 1 i 3 lub art. 166 ust. 3.
 - 3². W postępowaniu w sprawie naruszenia prawa ochronnego na znak towarowy uprawnionemu nie przysługuje prawo zakazania używania później zarejestrowanego znaku towarowego Unii Europejskiej, jeżeli ten późniejszy znak towarowy nie mógłby zostać unieważniony zgodnie z art. 60 ust. 1, 3 lub 4, art. 61 ust. 2 lub art. 64 ust. 3 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/1001 z dnia 14 czerwca 2017 r. w sprawie znaku towarowego Unii Europejskiej.
 - 3³. W przypadku gdy uprawnionemu z prawa ochronnego na znak towarowy nie przysługuje prawo zakazania używania późniejszego znaku towarowego na podstawie ust. 3¹ lub 3², uprawnionemu do późniejszego znaku towarowego nie przysługuje, w ramach postępowania w sprawie naruszenia prawa ochronnego na ten znak, prawo zakazania używania wcześniejszego znaku towarowego, nawet jeśli nie można już się powoływać na prawo do wcześniejszego znaku towarowego przeciwko późniejszemu znakowi towarowemu.

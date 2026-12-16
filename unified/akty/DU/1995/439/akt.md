@@ -650,18 +650,11 @@ nr 223/2009”.
   - 1) oświatowej obejmującej prowadzenie przedszkola, szkoły, placówki lub innej jednostki organizacyjnej, o której mowa w art. 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2025 r. poz. 1043, z późn. zm.);
   - 2) o której mowa w art. 5 ust. 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców.
 - 3. Wpisowi do rejestru REGON podlegają następujące informacje o podmiotach wymienionych w ust. 1 w zakresie prowadzonej przez nie działalności:
-
-*Zmiana od 17.12.2026 r. (Dz. U. 2025 poz. 1792): nowe brzmienie pkt 1 w ust. 3 w art. 42*
-
-  - 1) ~~[nazwa i adres siedziby, a w przypadku osób fizycznych prowadzących działalność gospodarczą – dodatkowo nazwisko i imiona oraz miejsce zamieszkania i identyfikator systemu ewidencji ludności (PESEL), o ile taki posiada;]~~ ~~[<1) nazwa, adres siedziby – w przypadku podmiotu niebędącego osobą fizyczną prowadzącą działalność gospodarczą, adres miejsca wykonywania działalności, o ile takie miejsce posiada, adres do doręczeń oraz nazwa podmiotu, na którego adres jest kierowana korespondencja, a w przypadku osoby fizycznej prowadzącej działalność gospodarczą – dodatkowo imiona i nazwisko oraz adres miejsca zamieszkania i numer PESEL, o ile taki posiada;>]~~
-  - 1) **<nazwa, adres siedziby – w przypadku podmiotu niebędącego osobą fizyczną prowadzącą działalność gospodarczą, adres miejsca wykonywania działalności, o ile takie miejsce posiada, adres do doręczeń oraz nazwa podmiotu, na którego adres jest kierowana korespondencja, a w przypadku osoby fizycznej prowadzącej działalność gospodarczą – dodatkowo imiona i nazwisko oraz adres miejsca zamieszkania i numer PESEL, a jeżeli takiego nie posiada – niepowtarzalny identyfikator nadany przez państwo członkowskie Unii Europejskiej do celów transgranicznej identyfikacji, o którym mowa w rozporządzeniu wykonawczym Komisji (UE) 2015/1501 z dnia 8 września 2015 r. w sprawie ram interoperacyjności na podstawie art. 12 ust. 8 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym (Dz. Urz. UE L 235 z 09.09.2015, str. 1, z późn. zm.);>**
+  - 1) nazwa, adres siedziby – w przypadku podmiotu niebędącego osobą fizyczną prowadzącą działalność gospodarczą, adres miejsca wykonywania działalności, o ile takie miejsce posiada, adres do doręczeń oraz nazwa podmiotu, na którego adres jest kierowana korespondencja, a w przypadku osoby fizycznej prowadzącej działalność gospodarczą – dodatkowo imiona i nazwisko oraz adres miejsca zamieszkania i numer PESEL, a jeżeli takiego nie posiada – niepowtarzalny identyfikator nadany przez państwo członkowskie Unii Europejskiej do celów transgranicznej identyfikacji, o którym mowa w rozporządzeniu wykonawczym Komisji (UE) 2015/1501 z dnia 8 września 2015 r. w sprawie ram interoperacyjności na podstawie art. 12 ust. 8 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym (Dz. Urz. UE L 235 z 09.09.2015, str. 1, z późn. zm.);>
   - 2) numer identyfikacji podatkowej (NIP) oraz informacje o jego unieważnieniu lub uchyleniu;
   - 2a) numery identyfikacyjne REGON wspólników spółki cywilnej, o ile takie posiadają, nazwisko i imiona albo firma wspólników spółki cywilnej wraz z numerem PESEL osoby fizycznej prowadzącej działalność, o ile taki posiada;
   - 3) forma prawna – podstawowa i szczególna – oraz forma własności;
-
-*Zmiana od 17.12.2026 r. (Dz. U. 2025 poz. 1792): dodany pkt 3 w ust. 3 w art. 42*
-
-  - 3a) **<typ podmiotu będącego jednostką sektora finansów publicznych – jednostka budżetowa albo samorządowy zakład budżetowy, jeżeli dotyczy;>**
+  - 3a) typ podmiotu będącego jednostką sektora finansów publicznych – jednostka budżetowa albo samorządowy zakład budżetowy, jeżeli dotyczy;
   - 4) wykonywana działalność, w tym przedmiot przeważającej działalności według Polskiej Klasyfikacji Działalności (PKD);
   - 5) daty:
     - a) powstania podmiotu,
@@ -670,10 +663,7 @@ nr 223/2009”.
     - d) wpisu do ewidencji lub rejestru,
     - e) orzeczenia o ogłoszeniu upadłości,
     - f) zakończenia postępowania upadłościowego,
-
-*Brzmienie lit. g w pkt 5 w ust. 3 w art. 42 wejdzie w życie z dn. 17.12.2026 r. (Dz. U. z 2025 r. poz. 1792).*
-
-    - g) **<orzeczenia o otwarciu likwidacji i zakończenia postępowania likwidacyjnego,>**
+    - g) orzeczenia o otwarciu likwidacji i zakończenia postępowania likwidacyjnego,
     - h) zaprzestania wykonywania działalności – w przypadku osób fizycznych wpisanych do Centralnej Ewidencji i Informacji o Działalności Gospodarczej, jeżeli została zgłoszona,
     - i) zakończenia działalności, jeżeli została zgłoszona,
     - j) zgonu albo znalezienia zwłok – w przypadku:
@@ -691,16 +681,9 @@ nr 223/2009”.
         - – – adresu miejsca wykonywania działalności w przypadku osoby fizycznej prowadzącej działalność gospodarczą,
       - – pkt 2, o ile dana jednostka lokalna posiada numer identyfikacji podatkowej (NIP),
       - – pkt 4–8,
-
-*Zmiana: nota nieodczytana*
-
-      - – **<pkt 10, o ile dana jednostka lokalna posiada takie dane kontaktowe,>**
+      - – pkt 10, o ile dana jednostka lokalna posiada takie dane kontaktowe,
     - b) o samodzielnym sporządzaniu sprawozdania finansowego;
-
-*Zmiana: nota nieodczytana*
-
-  - 10) ~~[numer telefonu i faksu siedziby, adres poczty elektronicznej oraz strony internetowej, o ile podmiot takie posiada i poda je do rejestru podmiotów.]~~
-  - 10) **<numer telefonu i faksu, adres poczty elektronicznej i strony internetowej oraz adres do doręczeń elektronicznych, o ile podmiot takie posiada.>**
+  - 10) numer telefonu i faksu, adres poczty elektronicznej i strony internetowej oraz adres do doręczeń elektronicznych, o ile podmiot takie posiada.
 - 3a. W przypadku podmiotów wpisanych do Krajowego Rejestru Sądowego, z wyłączeniem rejestru dłużników niewypłacalnych i podmiotów, o których mowa w art. 49a ust. 1 ustawy o Krajowym Rejestrze Sądowym, wpisowi do rejestru REGON podlegają:
 
 *Zmiana od 17.06.2027 r. (Dz. U. 2025 poz. 1792): nowe brzmienie pkt 1 i 2 w ust. 3a w art. 42*
@@ -713,11 +696,7 @@ nr 223/2009”.
   - 2) ~~[dane uzupełniające: przewidywana liczba pracujących, forma własności na podstawie procentowego udziału własności w ogólnej wartości kapitału, powierzchnia ogólna gospodarstw rolnych i użytków rolnych, przeważający rodzaj działalności statutowej dla podmiotów podlegających wpisowi do rejestru stowarzyszeń, innych organizacji społecznych i zawodowych, fundacji oraz samodzielnych publicznych zakładów opieki zdrowotnej oraz dane kontaktowe: numer telefonu i faksu, adres poczty elektronicznej oraz strony internetowej, o ile podmiot takie posiada.]~~
   - 2) **<dane uzupełniające: przewidywana liczba pracujących, forma własności na podstawie procentowego udziału własności w ogólnej wartości kapitału, powierzchnia ogólna gospodarstw rolnych i użytków rolnych, przedmiot przeważającej działalności statutowej dla podmiotów podlegających wpisowi do rejestru stowarzyszeń, innych organizacji społecznych i zawodowych, fundacji oraz samodzielnych publicznych zakładów opieki zdrowotnej oraz dane kontaktowe: numer telefonu i faksu, adres poczty elektronicznej i strony internetowej, o ile podmiot takie posiada, a także adres do doręczeń.>**
 - 4. Jednostką lokalną jest zorganizowana całość (zakład, oddział, filia) położona w miejscu zidentyfikowanym odrębnym adresem, pod którym lub z którego prowadzona jest działalność co najmniej przez jedną osobę pracującą.
-
-*Zmiana od 17.12.2026 r. (Dz. U. 2025 poz. 1792): nowe brzmienie ust. 5 w art. 42*
-
-- 5. ~~[Podmioty, o których mowa w ust. 1, mają obowiązek wypełniania i składania wniosku o wpis do rejestru podmiotów oraz informowania o zachodzących zmianach w zakresie danych określonych w ust. 3 pkt 1–6.]~~
-- 5. **<Podmioty, o których mowa w ust. 1, są obowiązane do złożenia wniosku o wpis do rejestru REGON oraz informowania o zmianach w zakresie danych określonych w ust. 3 pkt 1–6 i 10.>**
+- 5. Podmioty, o których mowa w ust. 1, są obowiązane do złożenia wniosku o wpis do rejestru REGON oraz informowania o zmianach w zakresie danych określonych w ust. 3 pkt 1–6 i 10.
 - 6. Wniosek o wpis do rejestru REGON składa się w wybranym urzędzie statystycznym – w terminie 14 dni od dnia zaistnienia okoliczności uzasadniających wpis, a wniosek o zmianę informacji objętych wpisem oraz wniosek o skreślenie wpisu z tego rejestru – w terminie 7 dni od dnia zaistnienia okoliczności uzasadniających zmianę lub skreślenie. Do wniosku dołącza się dokumenty określone przepisami innych ustaw, potwierdzające powstanie podmiotu albo podjęcie działalności, zmianę cech objętych wpisem albo skreślenie podmiotu.
 - 6a. Podmioty wpisane do Krajowego Rejestru Sądowego, z wyłączeniem rejestru dłużników niewypłacalnych oraz podmiotów, o których mowa w art. 49a ust. 1 ustawy o Krajowym Rejestrze Sądowym, dokonują zgłoszenia wyłącznie w zakresie danych uzupełniających określonych w ust. 3a pkt 2 – w terminie 21 dni od dnia wpisu do Krajowego Rejestru Sądowego, a zgłoszenia aktualizacyjnego – w terminie 7 dni od dnia zaistnienia okoliczności uzasadniających zmianę lub skreślenie danych z rejestru REGON, do właściwego naczelnika urzędu skarbowego.
 - 6b. Podmioty wpisane do Krajowego Rejestru Sądowego mogą złożyć dla jednostek lokalnych wniosek, o którym mowa w ust. 6.
@@ -749,14 +728,8 @@ nr 223/2009”.
 *Brzmienie pkt 1 w ust. 2 w art. 42a wejdzie w życie z dn. 17.06.2027 r. (Dz. U. z 2025 r. poz. 1792).*
 
   - 1) **<danych przekazywanych z Centralnego Rejestru Podmiotów – Krajowej Ewidencji Podatników – w zakresie informacji o numerze identyfikacji podatkowej (NIP) oraz informacji o jego unieważnieniu lub uchyleniu;>**
-
-*Zmiana: nota nieodczytana*
-
-  - 2) **<danych z rejestru PESEL – w zakresie numeru PESEL, imion i nazwiska osoby fizycznej, o ile w danym przypadku jest to możliwe;**
-
-*Brzmienie pkt 2 i 3 w ust. 2 w art. 42a wejdzie w życie z dn. 17.12.2026 r. (Dz. U. z 2025 r. poz. 1792).*
-
-  - 3) **danych przekazywanych z systemów informacyjnych Zakładu Ubezpieczeń Społecznych – w zakresie informacji o liczbie pracujących;>**
+  - 2) danych z rejestru PESEL – w zakresie numeru PESEL, imion i nazwiska osoby fizycznej, o ile w danym przypadku jest to możliwe;
+  - 3) danych przekazywanych z systemów informacyjnych Zakładu Ubezpieczeń Społecznych – w zakresie informacji o liczbie pracujących;
   - 4) zmian w rejestrze TERYT – w zakresie adresu siedziby, adresu miejsca wykonywania działalności, miejsca zamieszkania i adresu do doręczeń, o ile w danym przypadku jest to możliwe;
   - 5) danych otrzymanych od organów prowadzących ewidencje lub rejestry albo danych ujawnionych w tych ewidencjach lub rejestrach;
   - 6) art. 40b ust. 3;
@@ -766,14 +739,8 @@ nr 223/2009”.
     - b) jako jednostek sektora finansów publicznych.
 - 3. Wpis zostaje skreślony z rejestru REGON z urzędu w przypadku:
   - 1) wielokrotnego nadania numeru identyfikacyjnego REGON;
-
-*Brzmienie pkt 2 i 3 w ust. 3 w art. 42a wejdzie w życie z dn. 17.12.2026 r. (Dz. U. z 2025 r. poz. 1792).*
-
-  - 2) **<zgonu osoby fizycznej prowadzącej działalność gospodarczą niepodlegającą wpisowi do Centralnej Ewidencji i Informacji o Działalności Gospodarczej – na podstawie danych z rejestru PESEL, a jeżeli osobie tej nie został nadany numer PESEL – na podstawie wiarygodnej informacji o dacie zgonu albo znalezienia zwłok tej osoby fizycznej wpisanej do rejestru REGON;**
-
-*Zmiana: nota nieodczytana*
-
-  - 3) **skreślenia wpisu stowarzyszenia z wykazów stowarzyszeń nadzorowanych przez starostów lub prezydentów miast;>**
+  - 2) zgonu osoby fizycznej prowadzącej działalność gospodarczą niepodlegającą wpisowi do Centralnej Ewidencji i Informacji o Działalności Gospodarczej – na podstawie danych z rejestru PESEL, a jeżeli osobie tej nie został nadany numer PESEL – na podstawie wiarygodnej informacji o dacie zgonu albo znalezienia zwłok tej osoby fizycznej wpisanej do rejestru REGON;
+  - 3) skreślenia wpisu stowarzyszenia z wykazów stowarzyszeń nadzorowanych przez starostów lub prezydentów miast;
   - 4) zniesienia lub likwidacji podmiotu;
   - 5) niewpisania podmiotu do właściwej ewidencji lub właściwego rejestru, jeżeli wpis ten jest wymagany na podstawie odrębnych przepisów.
 - 4. W przypadku, o którym mowa w ust. 3 pkt 1, urząd statystyczny dokonuje skreślenia wpisu z rejestru REGON po poinformowaniu podmiotu, którego dany wpis dotyczy.
@@ -811,43 +778,18 @@ nr 223/2009”.
 
 **Art. 45.**
 
-*Zmiana od 17.12.2026 r. (Dz. U. 2025 poz. 1792): nowe brzmienie ust. 1 w art. 45*
-
-- 1. ~~[W zakresie numeru identyfikacyjnego oraz informacji, o których mowa w art. 42 ust. 3 pkt 1–6 i 9, z wyłączeniem identyfikatora systemu ewidencji ludności PESEL i adresu zamieszkania osoby fizycznej prowadzącej działalność gospodarczą, o ile nie jest adresem prowadzenia działalności, rejestr podmiotów jest jawny i dostępny dla osób trzecich w formach określonych w ust. 2 i 3 oraz w art. 45a. Dodatkowo udostępniane są dane dotyczące numeru telefonu i faksu siedziby, adresu poczty elektronicznej oraz strony internetowej, o ile podmiot je poda do rejestru.]~~ ~~[<1. W zakresie numeru identyfikacyjnego REGON oraz informacji, o których mowa w art. 42 ust. 3 pkt 1–4, 5 lit. a–i, j tiret pierwsze oraz lit. k i l, a także pkt 6 i 9, z wyłączeniem numeru PESEL i adresu zamieszkania osoby fizycznej prowadzącej działalność gospodarczą, jeżeli nie został wskazany jako adres wykonywania działalności, rejestr REGON jest jawny i dostępny dla osób trzecich w formach określonych w ust. 2 i 3 oraz w art. 45a. Dodatkowo są udostępniane dane dotyczące: adresu do doręczeń oraz nazwy podmiotu, na którego adres jest kierowana korespondencja, numeru telefonu i faksu, adresu poczty elektronicznej, adresu do doręczeń elektronicznych oraz strony internetowej, w przypadku gdy podmiot nie sprzeciwił się ich udostępnieniu.>]~~
-- 1. **<W zakresie numeru identyfikacyjnego REGON oraz informacji, o których mowa w art. 42 ust. 3 pkt 1–4, 5 lit. a–i, j tiret pierwsze oraz lit. k i l, a także pkt 6 i 9, z wyłączeniem numeru PESEL, niepowtarzalnego identyfikatora, o którym mowa w art. 42 ust. 3 pkt 1, i adresu zamieszkania osoby fizycznej prowadzącej działalność gospodarczą, jeżeli nie został wskazany jako adres wykonywania działalności, rejestr REGON jest jawny i dostępny dla osób trzecich w formach określonych w ust. 2 i 3 oraz w art. 45a. Dodatkowo są udostępniane dane dotyczące: adresu do doręczeń oraz nazwy podmiotu, na którego adres jest kierowana korespondencja, numeru telefonu i faksu, adresu poczty elektronicznej, adresu do doręczeń elektronicznych oraz strony internetowej, w przypadku gdy podmiot nie sprzeciwił się ich udostępnieniu.>**
-
-*Zmiana od 17.12.2026 r. (Dz. U. 2025 poz. 1792): dodane ust. 1a-1d w art. 45*
-
-- 1a. **<Sprzeciw, o którym mowa w ust. 1 zdanie drugie, jest zgłaszany przez podmiot na wniosku składanym w wybranym urzędzie statystycznym. Przepisy art. 42 ust. 6 i 7 stosuje się odpowiednio.**
-
-*Zmiana od 17.12.2026 r. (Dz. U. 2025 poz. 1792): dodane ust. 1a-1d w art. 45*
-
-- 1b. **Sprzeciw, o którym mowa w ust. 1 zdanie drugie, nie ma zastosowania do podmiotów publicznych i nie dotyczy danych ujawnianych w Centralnej Ewidencji i Informacji o Działalności Gospodarczej, Krajowym Rejestrze Sądowym oraz Rejestrze Szkół i Placówek Oświatowych, a także danych kontaktowych przekazywanych z Centralnego Rejestru Podmiotów – Krajowej Ewidencji Podatników, w przypadku gdy podmiot wyraził zgodę na ich udostępnienie.**
-
-*Zmiana od 17.12.2026 r. (Dz. U. 2025 poz. 1792): dodane ust. 1a-1d w art. 45*
-
-- 1c. **W przypadku podmiotów, które zgodnie z danymi i informacjami przekazanymi z Centralnej Ewidencji i Informacji o Działalności Gospodarczej nie podjęły działalności gospodarczej po uzyskaniu wpisu do rejestru REGON, informacje o wpisie tej działalności nie są udostępniane.**
-
-*Zmiana od 17.12.2026 r. (Dz. U. 2025 poz. 1792): dodane ust. 1a-1d w art. 45*
-
-- 1d. **W przypadku osób fizycznych prowadzących działalność gospodarczą, które zostały skreślone z rejestru REGON, informacje i dane, o których mowa w ust. 1, są udostępniane przez 10 lat od dnia ich skreślenia z rejestru.>**
+- 1. W zakresie numeru identyfikacyjnego REGON oraz informacji, o których mowa w art. 42 ust. 3 pkt 1–4, 5 lit. a–i, j tiret pierwsze oraz lit. k i l, a także pkt 6 i 9, z wyłączeniem numeru PESEL, niepowtarzalnego identyfikatora, o którym mowa w art. 42 ust. 3 pkt 1, i adresu zamieszkania osoby fizycznej prowadzącej działalność gospodarczą, jeżeli nie został wskazany jako adres wykonywania działalności, rejestr REGON jest jawny i dostępny dla osób trzecich w formach określonych w ust. 2 i 3 oraz w art. 45a. Dodatkowo są udostępniane dane dotyczące: adresu do doręczeń oraz nazwy podmiotu, na którego adres jest kierowana korespondencja, numeru telefonu i faksu, adresu poczty elektronicznej, adresu do doręczeń elektronicznych oraz strony internetowej, w przypadku gdy podmiot nie sprzeciwił się ich udostępnieniu.
+- 1a. Sprzeciw, o którym mowa w ust. 1 zdanie drugie, jest zgłaszany przez podmiot na wniosku składanym w wybranym urzędzie statystycznym. Przepisy art. 42 ust. 6 i 7 stosuje się odpowiednio.
+- 1b. Sprzeciw, o którym mowa w ust. 1 zdanie drugie, nie ma zastosowania do podmiotów publicznych i nie dotyczy danych ujawnianych w Centralnej Ewidencji i Informacji o Działalności Gospodarczej, Krajowym Rejestrze Sądowym oraz Rejestrze Szkół i Placówek Oświatowych, a także danych kontaktowych przekazywanych z Centralnego Rejestru Podmiotów – Krajowej Ewidencji Podatników, w przypadku gdy podmiot wyraził zgodę na ich udostępnienie.
+- 1c. W przypadku podmiotów, które zgodnie z danymi i informacjami przekazanymi z Centralnej Ewidencji i Informacji o Działalności Gospodarczej nie podjęły działalności gospodarczej po uzyskaniu wpisu do rejestru REGON, informacje o wpisie tej działalności nie są udostępniane.
+- 1d. W przypadku osób fizycznych prowadzących działalność gospodarczą, które zostały skreślone z rejestru REGON, informacje i dane, o których mowa w ust. 1, są udostępniane przez 10 lat od dnia ich skreślenia z rejestru.
 - 2. Główny Urząd Statystyczny wydaje okresowo katalogi wybranych grup podmiotów wpisanych do rejestru REGON.
 - 3. Główny Urząd Statystyczny oraz urzędy statystyczne udostępniają na indywidualne odpłatne zamówienia wyciągi danych zawartych w rejestrze REGON.
 - 4. Katalogi i wyciągi, o których mowa w ust. 2 i 3, mogą być wydawane drukiem lub w innej formie z wykorzystaniem dostępnych środków techniki.
+- 5. Dane zawarte w rejestrze REGON udostępnia się nieodpłatnie podmiotom wchodzącym w skład systemu szkolnictwa wyższego i nauki lub działającym na rzecz tego systemu, o których mowa w art. 7 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm.), do celów prowadzenia przez nie badań naukowych, na pisemny wniosek tych podmiotów.
+- 6. Jeżeli udostępnienie danych zawartych w rejestrze REGON do celów, o których mowa w ust. 5, wymaga poniesienia kosztów, dane te udostępnia się pod warunkiem uiszczenia przez wnioskodawcę opłaty w wysokości odpowiadającej tym kosztom.
 
-*Zmiana od 17.12.2026 r. (Dz. U. 2025 poz. 1792): dodane ust. 5 i 6 w art. 45*
-
-- 5. **<Dane zawarte w rejestrze REGON udostępnia się nieodpłatnie podmiotom wchodzącym w skład systemu szkolnictwa wyższego i nauki lub działającym na rzecz tego systemu, o których mowa w art. 7 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm.), do celów prowadzenia przez nie badań naukowych, na pisemny wniosek tych podmiotów.**
-
-*Zmiana od 17.12.2026 r. (Dz. U. 2025 poz. 1792): dodane ust. 5 i 6 w art. 45*
-
-- 6. **Jeżeli udostępnienie danych zawartych w rejestrze REGON do celów, o których mowa w ust. 5, wymaga poniesienia kosztów, dane te udostępnia się pod warunkiem uiszczenia przez wnioskodawcę opłaty w wysokości odpowiadającej tym kosztom.>**
-
-*Zmiana od 17.12.2026 r. (Dz. U. 2025 poz. 1792): nowe brzmienie art. 45a*
-
-**Art. 45a.** ~~[Główny Urząd Statystyczny udostępnia zawarte w rejestrze podmiotów informacje, o których mowa w art. 45 ust. 1, na stronie internetowej Głównego Urzędu Statystycznego lub za pośrednictwem ePUAP.]~~
-
-**Art. 45a.** **<Główny Urząd Statystyczny udostępnia informacje, o których mowa w art. 45 ust. 1, zawarte w rejestrze REGON, na stronie internetowej Głównego Urzędu Statystycznego oraz za pomocą usług sieciowych.>**
+**Art. 45a.** Główny Urząd Statystyczny udostępnia informacje, o których mowa w art. 45 ust. 1, zawarte w rejestrze REGON, na stronie internetowej Głównego Urzędu Statystycznego oraz za pomocą usług sieciowych.
 
 **Art. 46.**
 

@@ -1506,7 +1506,7 @@ i w załącznikach do tego wniosku informacje są zgodne z prawdą.”.
 - 3) art. 5 i art. 18 ust. 2 pkt 4 dekretu z dnia 23 marca 1956 r. o ochronie granic państwowych (Dz. U. poz. 51, z 1959 r. poz. 168, z 1969 r. poz. 95, z 1977 r. poz. 162 oraz z 1990 r. poz. 198);
 - 4) ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292 i 1907, z 2025 r. poz. 1168 i 1673 oraz z 2026 r. poz. 483 i 875);
 - 5) ustawy z dnia 24 października 1974 r. – Prawo budowlane (Dz. U. poz. 229, z późn. zm.);
-- 6) ustawy z dnia 24 października 1974 r. – Prawo wodne (Dz. U. poz. 230, z późn.
+- 6) ustawy z dnia 24 października 1974 r. – Prawo wodne (Dz. U. poz. 230, z późn. zm.12))13);
 - 7) ustawy z dnia 16 września 1982 r. o pracownikach urzędów państwowych (Dz. U. z 2025 r. poz. 1459 oraz z 2026 r. poz. 26 i 160).
 
 **Art. 55–57.** (pominięte)
@@ -1651,20 +1651,20 @@ Lp. 1. 2.	Nazwa materiału zasobu Kopia arkusza mapy ewidencji gruntów i 
 		2. AJ przyjmuje wartość: 1) 1,0 – dla mapy w skali 1:500; 2) 0,8 – dla mapy w skali 1:1000; 3) 0,5 – dla mapy w skali 1:2000; 4) 0,3 – dla mapy w skali 1:5000.
 		3. PD przyjmuje wartość 1,0.
 	⁣4,1⁣Kopia rejestru gruntów w postaci drukowanej Kopia rejestru gruntów w postaci elektronicznej	⁣12,1⁣Obręb ewidencyjny		1. LR przyjmuje wartość 1,0.
-5.	1000,0 zł	2. PD przyjmuje wartość: 1) 1,0 – dla obrębów ewidencyjnych o powierzchni większej niż 600 ha; 2) 0,7 – dla obrębów ewidencyjnych o powierzchni w przedziale 300–600 ha; 3) 0,5 – dla obrębów ewidencyjnych o powierzchni mniejszej niż 300 ha, ale większej niż 100 ha;
-6.	700,0 zł	4) 0,3 – dla obrębów ewidencyjnych o powierzchni niewiększej niż 100 ha.
+5.	1) 1000,0 zł	2. PD przyjmuje wartość: 1) 1,0 – dla obrębów ewidencyjnych o powierzchni większej niż 600 ha; 2) 0,7 – dla obrębów ewidencyjnych o powierzchni w przedziale 300–600 ha; 3) 0,5 – dla obrębów ewidencyjnych o powierzchni mniejszej niż 300 ha, ale większej niż 100 ha;
+6.	1) 700,0 zł	4) 0,3 – dla obrębów ewidencyjnych o powierzchni niewiększej niż 100 ha.
 		3. AJ przyjmuje wartość: 1) 1,0 – w przypadku udostępniania kopii rejestru o pełnej treści; 2) 0,7 – w przypadku udostępniania kopii rejestru bez danych osobowych.
 	⁣2,1⁣Kopia kartoteki budynków w granicach miasta w postaci drukowanej		1. PD przyjmuje wartość:
 7.	1000,0 zł	1) 1,0 – dla obrębów ewidencyjnych o powierzchni większej niż 600 ha;
 			2) 0,7 – dla obrębów ewidencyjnych o powierzchni w przedziale 300–600 ha;
-8.	Kopia kartoteki budynków w granicach obszaru wiejskiego w postaci drukowanej	600,0 zł	3) 0,5 – dla obrębów ewidencyjnych o powierzchni mniejszej niż 300 ha, ale większej niż 100 ha;
-9.	Kopia kartoteki budynków w granicach miasta w postaci elektronicznej	700,0 zł	4) 0,3 – dla obrębów ewidencyjnych o powierzchni niewiększej niż 100 ha. 2. LR i AJ przyjmują wartość 1,0.
-10.	Kopia kartoteki budynków w granicach obszaru wiejskiego w postaci elektronicznej	400,0 zł	
-11.	Kopia rejestru budynków w granicach miasta w postaci drukowanej	200,0 zł	
+8.	Kopia kartoteki budynków w granicach obszaru wiejskiego w postaci drukowanej	600,0 zł1)	3) 0,5 – dla obrębów ewidencyjnych o powierzchni mniejszej niż 300 ha, ale większej niż 100 ha;
+9.	Kopia kartoteki budynków w granicach miasta w postaci elektronicznej	1) 700,0 zł	4) 0,3 – dla obrębów ewidencyjnych o powierzchni niewiększej niż 100 ha. 2. LR i AJ przyjmują wartość 1,0.
+10.	Kopia kartoteki budynków w granicach obszaru wiejskiego w postaci elektronicznej	1) 400,0 zł	
+11.	Kopia rejestru budynków w granicach miasta w postaci drukowanej	1) 200,0 zł	
 12.	Kopia rejestru budynków w granicach obszaru wiejskiego w postaci drukowanej	1) 20,0 zł	
-13.	Kopia rejestru budynków w granicach miasta w postaci elektronicznej	⁣6,1⁣	150,0 zł	⁣6,1⁣
+13.	Kopia rejestru budynków w granicach miasta w postaci elektronicznej	⁣6,1⁣	1) 150,0 zł	⁣6,1⁣
 14.	Kopia rejestru budynków w granicach obszaru wiejskiego w postaci elektronicznej	15,0 zł
-15.	Kopia rejestru lub kartoteki lokali w granicach miasta w postaci drukowanej	700,0 zł
+15.	Kopia rejestru lub kartoteki lokali w granicach miasta w postaci drukowanej	1) 700,0 zł
 16.	Kopia rejestru lub kartoteki lokali w granicach obszaru wiejskiego w postaci drukowanej	100,0 zł
 17.	Kopia rejestru lub kartoteki lokali w granicach miasta w postaci elektronicznej	500,0 zł
 18.	Kopia rejestru lub kartoteki lokali w granicach obszaru wiejskiego w postaci elektronicznej	70,0 zł

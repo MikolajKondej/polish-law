@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-15T23:48:17+00:00",
+  "wygenerowano": "2026-12-16T14:39:20+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -63,13 +63,13 @@
       "w_mocy": "IN_FORCE",
       "rok": 1995,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 851.",
-      "jednostek": 810,
-      "sha256": "317a960025de7b34a430f0bd6296ccf816153792d8dd3b225079e6773b299734",
+      "jednostek": 805,
+      "sha256": "4256e6d6f678e0785ae0dac9bfd0d7380bb12dd22d49c39ba2d6226be99736b4",
       "katalog": "akty/DU/1995/439",
       "md": "akty/DU/1995/439/akt.md",
       "json": "akty/DU/1995/439/akt.json",
       "jednostki": "akty/DU/1995/439/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1995/479",

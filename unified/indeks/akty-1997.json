@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-15T23:48:17+00:00",
+  "wygenerowano": "2026-12-16T14:39:20+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -420,13 +420,13 @@
       "w_mocy": "IN_FORCE",
       "rok": 1997,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1485.",
-      "jednostek": 520,
-      "sha256": "92e72231dd9c56312a17f18d0dbe19d3217cd95e89b2e82782eaa5d9ee61be5c",
+      "jednostek": 506,
+      "sha256": "13c7982c2119bdab99aa6b96f694173d071d310b7b6cf32d18dd2dcc5209f6b5",
       "katalog": "akty/DU/1997/724",
       "md": "akty/DU/1997/724/akt.md",
       "json": "akty/DU/1997/724/akt.json",
       "jednostki": "akty/DU/1997/724/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1997/738",

@@ -1,0 +1,353 @@
+{
+  "schemat": 1,
+  "id": "DU/1995/439",
+  "tytul": "Ustawa z dnia 29 czerwca 1995 r. o statystyce publicznej.",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T20:22:50+00:00",
+    "do": "2026-12-15T23:30:34+00:00",
+    "sha256": "317a960025de7b34a430f0bd6296ccf816153792d8dd3b225079e6773b299734"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-16T14:36:21+00:00",
+    "do": "2026-12-16T14:36:24+00:00",
+    "sha256": "4256e6d6f678e0785ae0dac9bfd0d7380bb12dd22d49c39ba2d6226be99736b4"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 18,
+    "usunieto": 23,
+    "zmieniono": 0
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1995/439#art_42/ust_3/pkt_1",
+      "cytat": "art. 42 ust. 3 pkt 1",
+      "przed": null,
+      "po": "nazwa, adres siedziby – w przypadku podmiotu niebędącego osobą fizyczną prowadzącą działalność gospodarczą, adres miejsca wykonywania działalności, o ile takie miejsce posiada, adres do doręczeń oraz nazwa podmiotu, na którego adres jest kierowana korespondencja, a w przypadku osoby fizycznej prowadzącej działalność gospodarczą – dodatkowo imiona i nazwisko oraz adres miejsca zamieszkania i numer PESEL, a jeżeli takiego nie posiada – niepowtarzalny identyfikator nadany przez państwo członkowskie Unii Europejskiej do celów transgranicznej identyfikacji, o którym mowa w rozporządzeniu wykonawczym Komisji (UE) 2015/1501 z dnia 8 września 2015 r. w sprawie ram interoperacyjności na podstawie art. 12 ust. 8 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym (Dz. Urz. UE L 235 z 09.09.2015, str. 1, z późn. zm.);>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_42/ust_3/pkt_1@traci_moc",
+      "cytat": "art. 42 ust. 3 pkt 1",
+      "przed": "[nazwa i adres siedziby, a w przypadku osób fizycznych prowadzących działalność gospodarczą – dodatkowo nazwisko i imiona oraz miejsce zamieszkania i identyfikator systemu ewidencji ludności (PESEL), o ile taki posiada;] [<1) nazwa, adres siedziby – w przypadku podmiotu niebędącego osobą fizyczną prowadzącą działalność gospodarczą, adres miejsca wykonywania działalności, o ile takie miejsce posiada, adres do doręczeń oraz nazwa podmiotu, na którego adres jest kierowana korespondencja, a w przypadku osoby fizycznej prowadzącej działalność gospodarczą – dodatkowo imiona i nazwisko oraz adres miejsca zamieszkania i numer PESEL, o ile taki posiada;>]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_42/ust_3/pkt_1~nowe@wejdzie_w_zycie",
+      "cytat": "art. 42 ust. 3 pkt 1",
+      "przed": "<nazwa, adres siedziby – w przypadku podmiotu niebędącego osobą fizyczną prowadzącą działalność gospodarczą, adres miejsca wykonywania działalności, o ile takie miejsce posiada, adres do doręczeń oraz nazwa podmiotu, na którego adres jest kierowana korespondencja, a w przypadku osoby fizycznej prowadzącej działalność gospodarczą – dodatkowo imiona i nazwisko oraz adres miejsca zamieszkania i numer PESEL, a jeżeli takiego nie posiada – niepowtarzalny identyfikator nadany przez państwo członkowskie Unii Europejskiej do celów transgranicznej identyfikacji, o którym mowa w rozporządzeniu wykonawczym Komisji (UE) 2015/1501 z dnia 8 września 2015 r. w sprawie ram interoperacyjności na podstawie art. 12 ust. 8 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym (Dz. Urz. UE L 235 z 09.09.2015, str. 1, z późn. zm.);>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1995/439#art_42/ust_3/pkt_3a",
+      "cytat": "art. 42 ust. 3 pkt 3a",
+      "przed": null,
+      "po": "typ podmiotu będącego jednostką sektora finansów publicznych – jednostka budżetowa albo samorządowy zakład budżetowy, jeżeli dotyczy;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_42/ust_3/pkt_3a@wejdzie_w_zycie",
+      "cytat": "art. 42 ust. 3 pkt 3a",
+      "przed": "<typ podmiotu będącego jednostką sektora finansów publicznych – jednostka budżetowa albo samorządowy zakład budżetowy, jeżeli dotyczy;>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1995/439#art_42/ust_3/pkt_5/lit_g",
+      "cytat": "art. 42 ust. 3 pkt 5 lit. g",
+      "przed": null,
+      "po": "orzeczenia o otwarciu likwidacji i zakończenia postępowania likwidacyjnego,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_42/ust_3/pkt_5/lit_g@wejdzie_w_zycie",
+      "cytat": "art. 42 ust. 3 pkt 5 lit. g",
+      "przed": "<orzeczenia o otwarciu likwidacji i zakończenia postępowania likwidacyjnego,>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1995/439#art_42/ust_3/pkt_9/lit_a/tiret_4",
+      "cytat": "art. 42 ust. 3 pkt 9 lit. a tiret 4",
+      "przed": null,
+      "po": "pkt 10, o ile dana jednostka lokalna posiada takie dane kontaktowe,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_42/ust_3/pkt_9/lit_a/tiret_4@wejdzie_w_zycie",
+      "cytat": "art. 42 ust. 3 pkt 9 lit. a tiret 4",
+      "przed": "<pkt 10, o ile dana jednostka lokalna posiada takie dane kontaktowe,>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1995/439#art_42/ust_3/pkt_10",
+      "cytat": "art. 42 ust. 3 pkt 10",
+      "przed": null,
+      "po": "numer telefonu i faksu, adres poczty elektronicznej i strony internetowej oraz adres do doręczeń elektronicznych, o ile podmiot takie posiada.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_42/ust_3/pkt_10@traci_moc",
+      "cytat": "art. 42 ust. 3 pkt 10",
+      "przed": "[numer telefonu i faksu siedziby, adres poczty elektronicznej oraz strony internetowej, o ile podmiot takie posiada i poda je do rejestru podmiotów.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_42/ust_3/pkt_10~nowe@wejdzie_w_zycie",
+      "cytat": "art. 42 ust. 3 pkt 10",
+      "przed": "<numer telefonu i faksu, adres poczty elektronicznej i strony internetowej oraz adres do doręczeń elektronicznych, o ile podmiot takie posiada.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1995/439#art_42/ust_5",
+      "cytat": "art. 42 ust. 5",
+      "przed": null,
+      "po": "Podmioty, o których mowa w ust. 1, są obowiązane do złożenia wniosku o wpis do rejestru REGON oraz informowania o zmianach w zakresie danych określonych w ust. 3 pkt 1–6 i 10.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_42/ust_5@traci_moc",
+      "cytat": "art. 42 ust. 5",
+      "przed": "[Podmioty, o których mowa w ust. 1, mają obowiązek wypełniania i składania wniosku o wpis do rejestru podmiotów oraz informowania o zachodzących zmianach w zakresie danych określonych w ust. 3 pkt 1–6.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_42/ust_5~nowe@wejdzie_w_zycie",
+      "cytat": "art. 42 ust. 5",
+      "przed": "<Podmioty, o których mowa w ust. 1, są obowiązane do złożenia wniosku o wpis do rejestru REGON oraz informowania o zmianach w zakresie danych określonych w ust. 3 pkt 1–6 i 10.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1995/439#art_42a/ust_2/pkt_2",
+      "cytat": "art. 42a ust. 2 pkt 2",
+      "przed": null,
+      "po": "danych z rejestru PESEL – w zakresie numeru PESEL, imion i nazwiska osoby fizycznej, o ile w danym przypadku jest to możliwe;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1995/439#art_42a/ust_2/pkt_3",
+      "cytat": "art. 42a ust. 2 pkt 3",
+      "przed": null,
+      "po": "danych przekazywanych z systemów informacyjnych Zakładu Ubezpieczeń Społecznych – w zakresie informacji o liczbie pracujących;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_42a/ust_2/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 42a ust. 2 pkt 2",
+      "przed": "<danych z rejestru PESEL – w zakresie numeru PESEL, imion i nazwiska osoby fizycznej, o ile w danym przypadku jest to możliwe;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_42a/ust_2/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 42a ust. 2 pkt 3",
+      "przed": "danych przekazywanych z systemów informacyjnych Zakładu Ubezpieczeń Społecznych – w zakresie informacji o liczbie pracujących;>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1995/439#art_42a/ust_3/pkt_2",
+      "cytat": "art. 42a ust. 3 pkt 2",
+      "przed": null,
+      "po": "zgonu osoby fizycznej prowadzącej działalność gospodarczą niepodlegającą wpisowi do Centralnej Ewidencji i Informacji o Działalności Gospodarczej – na podstawie danych z rejestru PESEL, a jeżeli osobie tej nie został nadany numer PESEL – na podstawie wiarygodnej informacji o dacie zgonu albo znalezienia zwłok tej osoby fizycznej wpisanej do rejestru REGON;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1995/439#art_42a/ust_3/pkt_3",
+      "cytat": "art. 42a ust. 3 pkt 3",
+      "przed": null,
+      "po": "skreślenia wpisu stowarzyszenia z wykazów stowarzyszeń nadzorowanych przez starostów lub prezydentów miast;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_42a/ust_3/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 42a ust. 3 pkt 2",
+      "przed": "<zgonu osoby fizycznej prowadzącej działalność gospodarczą niepodlegającą wpisowi do Centralnej Ewidencji i Informacji o Działalności Gospodarczej – na podstawie danych z rejestru PESEL, a jeżeli osobie tej nie został nadany numer PESEL – na podstawie wiarygodnej informacji o dacie zgonu albo znalezienia zwłok tej osoby fizycznej wpisanej do rejestru REGON;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_42a/ust_3/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 42a ust. 3 pkt 3",
+      "przed": "skreślenia wpisu stowarzyszenia z wykazów stowarzyszeń nadzorowanych przez starostów lub prezydentów miast;>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1995/439#art_45/ust_1",
+      "cytat": "art. 45 ust. 1",
+      "przed": null,
+      "po": "W zakresie numeru identyfikacyjnego REGON oraz informacji, o których mowa w art. 42 ust. 3 pkt 1–4, 5 lit. a–i, j tiret pierwsze oraz lit. k i l, a także pkt 6 i 9, z wyłączeniem numeru PESEL, niepowtarzalnego identyfikatora, o którym mowa w art. 42 ust. 3 pkt 1, i adresu zamieszkania osoby fizycznej prowadzącej działalność gospodarczą, jeżeli nie został wskazany jako adres wykonywania działalności, rejestr REGON jest jawny i dostępny dla osób trzecich w formach określonych w ust. 2 i 3 oraz w art. 45a. Dodatkowo są udostępniane dane dotyczące: adresu do doręczeń oraz nazwy podmiotu, na którego adres jest kierowana korespondencja, numeru telefonu i faksu, adresu poczty elektronicznej, adresu do doręczeń elektronicznych oraz strony internetowej, w przypadku gdy podmiot nie sprzeciwił się ich udostępnieniu.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1995/439#art_45/ust_1a",
+      "cytat": "art. 45 ust. 1a",
+      "przed": null,
+      "po": "Sprzeciw, o którym mowa w ust. 1 zdanie drugie, jest zgłaszany przez podmiot na wniosku składanym w wybranym urzędzie statystycznym. Przepisy art. 42 ust. 6 i 7 stosuje się odpowiednio.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1995/439#art_45/ust_1b",
+      "cytat": "art. 45 ust. 1b",
+      "przed": null,
+      "po": "Sprzeciw, o którym mowa w ust. 1 zdanie drugie, nie ma zastosowania do podmiotów publicznych i nie dotyczy danych ujawnianych w Centralnej Ewidencji i Informacji o Działalności Gospodarczej, Krajowym Rejestrze Sądowym oraz Rejestrze Szkół i Placówek Oświatowych, a także danych kontaktowych przekazywanych z Centralnego Rejestru Podmiotów – Krajowej Ewidencji Podatników, w przypadku gdy podmiot wyraził zgodę na ich udostępnienie.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1995/439#art_45/ust_1c",
+      "cytat": "art. 45 ust. 1c",
+      "przed": null,
+      "po": "W przypadku podmiotów, które zgodnie z danymi i informacjami przekazanymi z Centralnej Ewidencji i Informacji o Działalności Gospodarczej nie podjęły działalności gospodarczej po uzyskaniu wpisu do rejestru REGON, informacje o wpisie tej działalności nie są udostępniane.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_45/ust_1@traci_moc",
+      "cytat": "art. 45 ust. 1",
+      "przed": "[W zakresie numeru identyfikacyjnego oraz informacji, o których mowa w art. 42 ust. 3 pkt 1–6 i 9, z wyłączeniem identyfikatora systemu ewidencji ludności PESEL i adresu zamieszkania osoby fizycznej prowadzącej działalność gospodarczą, o ile nie jest adresem prowadzenia działalności, rejestr podmiotów jest jawny i dostępny dla osób trzecich w formach określonych w ust. 2 i 3 oraz w art. 45a. Dodatkowo udostępniane są dane dotyczące numeru telefonu i faksu siedziby, adresu poczty elektronicznej oraz strony internetowej, o ile podmiot je poda do rejestru.] [<1. W zakresie numeru identyfikacyjnego REGON oraz informacji, o których mowa w art. 42 ust. 3 pkt 1–4, 5 lit. a–i, j tiret pierwsze oraz lit. k i l, a także pkt 6 i 9, z wyłączeniem numeru PESEL i adresu zamieszkania osoby fizycznej prowadzącej działalność gospodarczą, jeżeli nie został wskazany jako adres wykonywania działalności, rejestr REGON jest jawny i dostępny dla osób trzecich w formach określonych w ust. 2 i 3 oraz w art. 45a. Dodatkowo są udostępniane dane dotyczące: adresu do doręczeń oraz nazwy podmiotu, na którego adres jest kierowana korespondencja, numeru telefonu i faksu, adresu poczty elektronicznej, adresu do doręczeń elektronicznych oraz strony internetowej, w przypadku gdy podmiot nie sprzeciwił się ich udostępnieniu.>]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1995/439#art_45/ust_1d",
+      "cytat": "art. 45 ust. 1d",
+      "przed": null,
+      "po": "W przypadku osób fizycznych prowadzących działalność gospodarczą, które zostały skreślone z rejestru REGON, informacje i dane, o których mowa w ust. 1, są udostępniane przez 10 lat od dnia ich skreślenia z rejestru.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_45/ust_1~nowe@wejdzie_w_zycie",
+      "cytat": "art. 45 ust. 1",
+      "przed": "<W zakresie numeru identyfikacyjnego REGON oraz informacji, o których mowa w art. 42 ust. 3 pkt 1–4, 5 lit. a–i, j tiret pierwsze oraz lit. k i l, a także pkt 6 i 9, z wyłączeniem numeru PESEL, niepowtarzalnego identyfikatora, o którym mowa w art. 42 ust. 3 pkt 1, i adresu zamieszkania osoby fizycznej prowadzącej działalność gospodarczą, jeżeli nie został wskazany jako adres wykonywania działalności, rejestr REGON jest jawny i dostępny dla osób trzecich w formach określonych w ust. 2 i 3 oraz w art. 45a. Dodatkowo są udostępniane dane dotyczące: adresu do doręczeń oraz nazwy podmiotu, na którego adres jest kierowana korespondencja, numeru telefonu i faksu, adresu poczty elektronicznej, adresu do doręczeń elektronicznych oraz strony internetowej, w przypadku gdy podmiot nie sprzeciwił się ich udostępnieniu.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_45/ust_1a@wejdzie_w_zycie",
+      "cytat": "art. 45 ust. 1a",
+      "przed": "<Sprzeciw, o którym mowa w ust. 1 zdanie drugie, jest zgłaszany przez podmiot na wniosku składanym w wybranym urzędzie statystycznym. Przepisy art. 42 ust. 6 i 7 stosuje się odpowiednio.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_45/ust_1b@wejdzie_w_zycie",
+      "cytat": "art. 45 ust. 1b",
+      "przed": "Sprzeciw, o którym mowa w ust. 1 zdanie drugie, nie ma zastosowania do podmiotów publicznych i nie dotyczy danych ujawnianych w Centralnej Ewidencji i Informacji o Działalności Gospodarczej, Krajowym Rejestrze Sądowym oraz Rejestrze Szkół i Placówek Oświatowych, a także danych kontaktowych przekazywanych z Centralnego Rejestru Podmiotów – Krajowej Ewidencji Podatników, w przypadku gdy podmiot wyraził zgodę na ich udostępnienie.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_45/ust_1c@wejdzie_w_zycie",
+      "cytat": "art. 45 ust. 1c",
+      "przed": "W przypadku podmiotów, które zgodnie z danymi i informacjami przekazanymi z Centralnej Ewidencji i Informacji o Działalności Gospodarczej nie podjęły działalności gospodarczej po uzyskaniu wpisu do rejestru REGON, informacje o wpisie tej działalności nie są udostępniane.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1995/439#art_45/ust_5",
+      "cytat": "art. 45 ust. 5",
+      "przed": null,
+      "po": "Dane zawarte w rejestrze REGON udostępnia się nieodpłatnie podmiotom wchodzącym w skład systemu szkolnictwa wyższego i nauki lub działającym na rzecz tego systemu, o których mowa w art. 7 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm.), do celów prowadzenia przez nie badań naukowych, na pisemny wniosek tych podmiotów.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_45/ust_1d@wejdzie_w_zycie",
+      "cytat": "art. 45 ust. 1d",
+      "przed": "W przypadku osób fizycznych prowadzących działalność gospodarczą, które zostały skreślone z rejestru REGON, informacje i dane, o których mowa w ust. 1, są udostępniane przez 10 lat od dnia ich skreślenia z rejestru.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1995/439#art_45/ust_6",
+      "cytat": "art. 45 ust. 6",
+      "przed": null,
+      "po": "Jeżeli udostępnienie danych zawartych w rejestrze REGON do celów, o których mowa w ust. 5, wymaga poniesienia kosztów, dane te udostępnia się pod warunkiem uiszczenia przez wnioskodawcę opłaty w wysokości odpowiadającej tym kosztom.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1995/439#art_45a",
+      "cytat": "art. 45a",
+      "przed": null,
+      "po": "Główny Urząd Statystyczny udostępnia informacje, o których mowa w art. 45 ust. 1, zawarte w rejestrze REGON, na stronie internetowej Głównego Urzędu Statystycznego oraz za pomocą usług sieciowych.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_45/ust_5@wejdzie_w_zycie",
+      "cytat": "art. 45 ust. 5",
+      "przed": "<Dane zawarte w rejestrze REGON udostępnia się nieodpłatnie podmiotom wchodzącym w skład systemu szkolnictwa wyższego i nauki lub działającym na rzecz tego systemu, o których mowa w art. 7 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm.), do celów prowadzenia przez nie badań naukowych, na pisemny wniosek tych podmiotów.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_45/ust_6@wejdzie_w_zycie",
+      "cytat": "art. 45 ust. 6",
+      "przed": "Jeżeli udostępnienie danych zawartych w rejestrze REGON do celów, o których mowa w ust. 5, wymaga poniesienia kosztów, dane te udostępnia się pod warunkiem uiszczenia przez wnioskodawcę opłaty w wysokości odpowiadającej tym kosztom.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_45a@traci_moc",
+      "cytat": "art. 45a",
+      "przed": "[Główny Urząd Statystyczny udostępnia zawarte w rejestrze podmiotów informacje, o których mowa w art. 45 ust. 1, na stronie internetowej Głównego Urzędu Statystycznego lub za pośrednictwem ePUAP.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1995/439#art_45a~nowe@wejdzie_w_zycie",
+      "cytat": "art. 45a",
+      "przed": "<Główny Urząd Statystyczny udostępnia informacje, o których mowa w art. 45 ust. 1, zawarte w rejestrze REGON, na stronie internetowej Głównego Urzędu Statystycznego oraz za pomocą usług sieciowych.>",
+      "po": null,
+      "slowa": null
+    }
+  ]
+}

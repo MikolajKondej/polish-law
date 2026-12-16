@@ -8,13 +8,13 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "1996-12-06",
   "data_wejscia_w_zycie": "1998-01-01",
-  "data_ostatniej_zmiany": "2026-08-18T09:10:39",
+  "data_ostatniej_zmiany": "2026-12-16T10:25:31",
   "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2018 r. poz. 2017, z 2025 r. poz. 1792, z 2026 r. poz. 1073.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D19960703Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1996/703/text/U/D19960703Lj.pdf",
-    "sha256": "247fb0f50a7708efaccc43186fdd67b1a892232bd8e651889b3edaf006e145cb",
+    "sha256": "f75efcde969cc467b8cf0b9cceeb86d9b33dfba676bea77e6c72b3026068fc68",
     "strony": 20,
     "jednostek": 230
   },

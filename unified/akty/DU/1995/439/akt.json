@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "1995-06-29",
   "data_wejscia_w_zycie": "1995-11-01",
-  "data_ostatniej_zmiany": "2026-12-14T00:00:00",
+  "data_ostatniej_zmiany": "2026-12-16T10:39:59",
   "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 851.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D19950439Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1995/439/text/U/D19950439Lj.pdf",
-    "sha256": "317a960025de7b34a430f0bd6296ccf816153792d8dd3b225079e6773b299734",
-    "strony": 59,
-    "jednostek": 810
+    "sha256": "4256e6d6f678e0785ae0dac9bfd0d7380bb12dd22d49c39ba2d6226be99736b4",
+    "strony": 58,
+    "jednostek": 805
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -55,22 +55,9 @@
   ],
   "noty_na_marginesie": [
     "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 851.",
-    "Nowe brzmienie pkt 1 w ust. 3 w art. 42 wejdzie w życie z dn. 17.12.2026 r. (Dz. U. z 2025 r. poz. 1792).",
-    "Zmiana pkt 1 w ust. 3 w art. 42 wejdzie w życie z dn. 18.12.2026 r. (Dz. U. z 2026 r. poz. 507).",
-    "Dodany pkt 3 w ust. 3 w art. 42 wejdzie w życie z dn. 17.12.2026 r. (Dz. U. z 2025 r. poz. 1792).",
-    "Brzmienie lit. g w pkt 5 w ust. 3 w art. 42 wejdzie w życie z dn. 17.12.2026 r. (Dz. U. z 2025 r. poz. 1792).",
-    "Brzmienie tiret czwarte w pkt 9 oraz nowe brzmienia pkt 10 w ust. 3 w art. 42 wejdą w życie z dn. 17.12.2026 r. (Dz. U. z 2025 r. poz. 1792).",
     "Nowe brzmienie pkt 1 i 2 w ust. 3a w art. 42 wejdzie w życie z dn. 17.06.2027 r. (Dz. U. z 2025 r. poz. 1792).",
-    "Nowe brzmienie ust. 5 w art. 42 wejdzie w życie z dn. 17.12.2026 r. (Dz. U. z 2025 r. poz. 1792).",
     "Nowe brzmienie pkt 1 w ust. 7 w art. 42 wejdzie w życie z dn. 1.11.2028 r. (Dz. U. z 2026 r. poz. 507).",
     "Brzmienie pkt 1 w ust. 2 w art. 42a wejdzie w życie z dn. 17.06.2027 r. (Dz. U. z 2025 r. poz. 1792).",
-    "Brzmienie pkt 2 i 3 w ust. 2 w art. 42a wejdzie w życie z dn. 17.12.2026 r. (Dz. U. z 2025 r. poz. 1792).",
-    "Brzmienie pkt 2 i 3 w ust. 3 w art. 42a wejdzie w życie z dn. 17.12.2026 r. (Dz. U. z 2025 r. poz. 1792).",
-    "Nowe brzmienie ust. 1 w art. 45 wejdzie w życie z dn. 17.12.2026 r. (Dz. U. z 2025 r. poz. 1792).",
-    "Zmiana w ust. 1 w art. 45 wejdzie w życie z dn. 18.12.2026 r. (Dz. U. z 2026 r. poz. 507).",
-    "Dodane ust. 1a-1d w art. 45 wejdą w życie z dn. 17.12.2026 r. (Dz. U. z 2025 r. poz. 1792).",
-    "Dodane ust. 5 i 6 w art. 45 wejdą w życie z dn. 17.12.2026 r. (Dz. U. z 2025 r. poz. 1792).",
-    "Nowe brzmienie art. 45a wejdzie w życie z dn. 17.12.2026 r. (Dz. U. z 2025 r. poz. 1792).",
     "Dodany pkt 2a, nowe brzmienie pkt 4 w ust. 2 oraz przepis uchylający ust. 2a-3 w art. 47 wejdą w życie z dn. 17.06.2027 r. (Dz. U. z 2025 r. poz. 1792).",
     "Dodane art. 47a-47l wejdą w życie z dn. 17.06.2027 r. (Dz. U. z 2025 r. poz. 1792).",
     "Przepis uchylający ust. 2 i dodane ust. 3 w art. 48 oraz art. 48a wejdą w życie z dn. 17.06.2027 r. (Dz. U. z 2025 r. poz. 1792)."

@@ -1,0 +1,487 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/724",
+  "tytul": "Ustawa z dnia 21 sierpnia 1997 r. o ochronie zwierząt.",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T20:40:45+00:00",
+    "do": "2026-12-09T11:55:31+00:00",
+    "sha256": "92e72231dd9c56312a17f18d0dbe19d3217cd95e89b2e82782eaa5d9ee61be5c"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-16T14:36:47+00:00",
+    "do": "2026-12-16T14:36:50+00:00",
+    "sha256": "13c7982c2119bdab99aa6b96f694173d071d310b7b6cf32d18dd2dcc5209f6b5"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 18,
+    "usunieto": 32,
+    "zmieniono": 2
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/724#art_4/pkt_25",
+      "cytat": "art. 4 pkt 25",
+      "przed": null,
+      "po": "„schronisku dla zwierząt” – rozumie się przez to zakład w rozumieniu art. 4 pkt 27 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/429 z dnia 9 marca 2016 r. w sprawie przenośnych chorób zwierząt oraz zmieniającego i uchylającego niektóre akty w dziedzinie zdrowia zwierząt („Prawo o zdrowiu zwierząt”) (Dz. Urz. UE L 84 z 31.03.2016, str. 1, z późn. zm.), w którym są utrzymywane zwierzęta bezdomne inne niż zwierzęta gospodarskie, z wyłączeniem domu tymczasowego;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_4/pkt_25@traci_moc",
+      "cytat": "art. 4 pkt 25",
+      "przed": "[„schronisku dla zwierząt” – rozumie się przez to zakład w rozumieniu art. 4 pkt 27 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/429 z dnia 9 marca 2016 r. w sprawie przenośnych chorób zwierząt oraz zmieniającego i uchylającego niektóre akty w dziedzinie zdrowia zwierząt („Prawo o zdrowiu zwierząt”) (Dz. Urz. UE L 84 z 31.03.2016, str. 1, z późn. zm.), w którym są utrzymywane zwierzęta bezdomne inne niż zwierzęta gospodarskie;]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/724#art_4/pkt_26",
+      "cytat": "art. 4 pkt 26",
+      "przed": null,
+      "po": "„domu tymczasowym” – rozumie się przez to gospodarstwo domowe, w którym zwierzę bezdomne zostało umieszczone przez podmiot prowadzący schronisko dla zwierząt albo przez organizację społeczną, której statutowym celem działania jest ochrona zwierząt, w celu zapewnienia temu zwierzęciu opieki; <26) „kojcu” – rozumie się przez to miejsce, w którym utrzymuje się psa na ograniczonej przestrzeni poza lokalem mieszkalnym, z której nieuwiązany pies nie może samodzielne wyjść, znajdujące się na ogrodzonym lub nieogrodzonym terenie.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_4/pkt_25~nowe@wejdzie_w_zycie",
+      "cytat": "art. 4 pkt 25",
+      "przed": "<„schronisku dla zwierząt” – rozumie się przez to zakład w rozumieniu art. 4 pkt 27 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/429 z dnia 9 marca 2016 r. w sprawie przenośnych chorób zwierząt oraz zmieniającego i uchylającego niektóre akty w dziedzinie zdrowia zwierząt („Prawo o zdrowiu zwierząt”) (Dz. Urz. UE L 84 z 31.03.2016, str. 1, z późn. zm.), w którym są utrzymywane zwierzęta bezdomne inne niż zwierzęta gospodarskie, z wyłączeniem domu tymczasowego;>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_4/pkt_26@wejdzie_w_zycie",
+      "cytat": "art. 4 pkt 26",
+      "przed": "<„domu tymczasowym” – rozumie się przez to gospodarstwo domowe, w którym zwierzę bezdomne zostało umieszczone przez podmiot prowadzący schronisko dla zwierząt albo przez organizację społeczną, której statutowym celem działania jest ochrona zwierząt, w celu zapewnienia temu zwierzęciu opieki;>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_4/pkt_26~nowe@wejdzie_w_zycie",
+      "cytat": "art. 4 pkt 26",
+      "przed": "<„kojcu” – rozumie się przez to miejsce, w którym utrzymuje się psa na ograniczonej przestrzeni poza lokalem mieszkalnym, z której nieuwiązany pies nie może samodzielne wyjść, znajdujące się na ogrodzonym lub nieogrodzonym terenie.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/724#art_11/ust_3",
+      "cytat": "art. 11 ust. 3",
+      "przed": null,
+      "po": "Zabrania się odławiania zwierząt bezdomnych bez zapewnienia im miejsca w schronisku dla zwierząt lub w domu tymczasowym, chyba że zwierzę stwarza poważne zagrożenie dla ludzi lub innych zwierząt. Odławianie bezdomnych zwierząt odbywa się wyłącznie na podstawie uchwały rady gminy, o której mowa w art. 11a.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/724#art_11/ust_4",
+      "cytat": "art. 11 ust. 4",
+      "przed": null,
+      "po": "Organizacje społeczne, których statutowym celem działania jest ochrona zwierząt, w porozumieniu z właściwymi organami samorządu terytorialnego, mogą zapewniać bezdomnym zwierzętom opiekę i w tym celu:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/724#art_11/ust_4/pkt_1",
+      "cytat": "art. 11 ust. 4 pkt 1",
+      "przed": null,
+      "po": "prowadzić schroniska dla zwierząt;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11/ust_3@traci_moc",
+      "cytat": "art. 11 ust. 3",
+      "przed": "[Zabrania się odławiania zwierząt bezdomnych bez zapewnienia im miejsca w schronisku dla zwierząt, chyba że zwierzę stwarza poważne zagrożenie dla ludzi lub innych zwierząt. Odławianie bezdomnych zwierząt odbywa się wyłącznie na podstawie uchwały rady gminy, o której mowa w art. 11a.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/724#art_11/ust_4/pkt_2",
+      "cytat": "art. 11 ust. 4 pkt 2",
+      "przed": null,
+      "po": "umieszczać te zwierzęta w domach tymczasowych.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11/ust_3~nowe@wejdzie_w_zycie",
+      "cytat": "art. 11 ust. 3",
+      "przed": "<Zabrania się odławiania zwierząt bezdomnych bez zapewnienia im miejsca w schronisku dla zwierząt lub w domu tymczasowym, chyba że zwierzę stwarza poważne zagrożenie dla ludzi lub innych zwierząt. Odławianie bezdomnych zwierząt odbywa się wyłącznie na podstawie uchwały rady gminy, o której mowa w art. 11a.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11/ust_4@traci_moc",
+      "cytat": "art. 11 ust. 4",
+      "przed": "[Organizacje społeczne, których statutowym celem działania jest ochrona zwierząt, mogą zapewniać bezdomnym zwierzętom opiekę i w tym celu prowadzić schroniska dla zwierząt, w porozumieniu z właściwymi organami samorządu terytorialnego.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11/ust_4~nowe@wejdzie_w_zycie",
+      "cytat": "art. 11 ust. 4",
+      "przed": "<Organizacje społeczne, których statutowym celem działania jest ochrona zwierząt, w porozumieniu z właściwymi organami samorządu terytorialnego, mogą zapewniać bezdomnym zwierzętom opiekę i w tym celu:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11/ust_4~nowe/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 11 ust. 4 pkt 1",
+      "przed": "prowadzić schroniska dla zwierząt;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11/ust_4~nowe/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 11 ust. 4 pkt 2",
+      "przed": "umieszczać te zwierzęta w domach tymczasowych.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/724#art_11a/ust_2/pkt_1",
+      "cytat": "art. 11a ust. 2 pkt 1",
+      "przed": null,
+      "po": "zapewnienie bezdomnym zwierzętom miejsca w schronisku dla zwierząt lub w domu tymczasowym;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11a/ust_2/pkt_1@traci_moc",
+      "cytat": "art. 11a ust. 2 pkt 1",
+      "przed": "[zapewnienie bezdomnym zwierzętom miejsca w schronisku dla zwierząt;]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11a/ust_2/pkt_1~nowe@wejdzie_w_zycie",
+      "cytat": "art. 11a ust. 2 pkt 1",
+      "przed": "<zapewnienie bezdomnym zwierzętom miejsca w schronisku dla zwierząt lub w domu tymczasowym;>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/724#art_11a/ust_4",
+      "cytat": "art. 11a ust. 4",
+      "przed": null,
+      "po": "Realizacja zadań, o których mowa w ust. 2 pkt 3–6, może zostać powierzona podmiotowi prowadzącemu schronisko dla zwierząt lub organizacji, o której mowa w art. 11 ust. 4, zapewniającej opiekę bezdomnym zwierzętom w domu tymczasowym.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11a/ust_4@traci_moc",
+      "cytat": "art. 11a ust. 4",
+      "przed": "[Realizacja zadań, o których mowa w ust. 2 pkt 3–6, może zostać powierzona podmiotowi prowadzącemu schronisko dla zwierząt.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11a/ust_4~nowe@wejdzie_w_zycie",
+      "cytat": "art. 11a ust. 4",
+      "przed": "<Realizacja zadań, o których mowa w ust. 2 pkt 3–6, może zostać powierzona podmiotowi prowadzącemu schronisko dla zwierząt lub organizacji, o której mowa w art. 11 ust. 4, zapewniającej opiekę bezdomnym zwierzętom w domu tymczasowym.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/724#art_11b/ust_1",
+      "cytat": "art. 11b ust. 1",
+      "przed": null,
+      "po": "Podmiot prowadzący schronisko dla zwierząt i organizacja, o której mowa w art. 11 ust. 4, zapewniająca opiekę bezdomnym zwierzętom w domu tymczasowym są obowiązane do zapewnienia zwierzętom utrzymywanym odpowiednio w schronisku dla zwierząt albo w domu tymczasowym, opieki, w tym opieki weterynaryjnej, i właściwych warunków bytowania.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/724#art_11b/ust_2",
+      "cytat": "art. 11b ust. 2",
+      "przed": null,
+      "po": "Zwierzętom utrzymywanym w schronisku dla zwierząt i w domu tymczasowym w pomieszczeniach, kojcach lub klatkach zapewnia się możliwość swobodnego poruszania się, ochronę przed niekorzystnymi warunkami atmosferycznymi i stały dostęp do wody.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/724#art_11b/ust_2a",
+      "cytat": "art. 11b ust. 2a",
+      "przed": null,
+      "po": "Podmiot prowadzący schronisko dla zwierząt może zapewnić opiekę, o której mowa w ust. 1, także przez umieszczenie zwierzęcia wprowadzonego do tego schroniska w domu tymczasowym.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/724#art_11b/ust_3",
+      "cytat": "art. 11b ust. 3",
+      "przed": "[Podmiot prowadzący schronisko dla zwierząt jest obowiązany do:] <Podmiot prowadzący schronisko dla zwierząt i organizacja, o której mowa w art. 11 ust. 4, zapewniająca opiekę bezdomnym zwierzętom w domu tymczasowym są obowiązane do:>",
+      "po": "Podmiot prowadzący schronisko dla zwierząt i organizacja, o której mowa w art. 11 ust. 4, zapewniająca opiekę bezdomnym zwierzętom w domu tymczasowym są obowiązane do:",
+      "slowa": [
+        [
+          "-",
+          "[Podmiot prowadzący schronisko dla zwierząt jest obowiązany do:] <Podmiot"
+        ],
+        [
+          "+",
+          "[Podmiot"
+        ],
+        [
+          "=",
+          " prowadzący schronisko dla zwierząt i organizacja, o której mowa w art. 11 ust. 4, zapewniająca opiekę bezdomnym zwierzętom w domu tymczasowym są obowiązane "
+        ],
+        [
+          "-",
+          "do:>"
+        ],
+        [
+          "+",
+          "opiekę"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/724#art_11b/ust_3/pkt_2",
+      "cytat": "art. 11b ust. 3 pkt 2",
+      "przed": null,
+      "po": "prowadzenia dokumentacji dotyczącej zwierząt utrzymywanych odpowiednio w schronisku dla zwierząt lub w domu tymczasowym zawierającej:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/724#art_11b/ust_3/pkt_2/lit_a",
+      "cytat": "art. 11b ust. 3 pkt 2 lit. a",
+      "przed": null,
+      "po": "adres domu tymczasowego, w którym umieszczono określone zwierzęta, oraz imię i nazwisko osoby, która prowadzi ten dom tymczasowy,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11b/ust_1@traci_moc",
+      "cytat": "art. 11b ust. 1",
+      "przed": "[Podmiot prowadzący schronisko dla zwierząt jest obowiązany do zapewnienia utrzymywanym w nim zwierzętom opieki, w tym opieki weterynaryjnej, i właściwych warunków bytowania.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/724#art_11b/ust_3/pkt_2/lit_b",
+      "cytat": "art. 11b ust. 3 pkt 2 lit. b",
+      "przed": null,
+      "po": "imię, nazwisko, miejsce zamieszkania i adres osoby, która nabyła zwierzę od podmiotu prowadzącego schronisko dla zwierząt albo od organizacji, o której mowa w art. 11 ust. 4, zapewniającej opiekę bezdomnym zwierzętom w domu tymczasowym albo nazwę, siedzibę i adres podmiotu, który nabył zwierzę od podmiotu prowadzącego schronisko dla zwierząt albo od organizacji, o której mowa w art. 11 ust. 4, zapewniającej opiekę bezdomnym zwierzętom w domu tymczasowym,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11b/ust_1~nowe@wejdzie_w_zycie",
+      "cytat": "art. 11b ust. 1",
+      "przed": "<Podmiot prowadzący schronisko dla zwierząt i organizacja, o której mowa w art. 11 ust. 4, zapewniająca opiekę bezdomnym zwierzętom w domu tymczasowym są obowiązane do zapewnienia zwierzętom utrzymywanym odpowiednio w schronisku dla zwierząt albo w domu tymczasowym, opieki, w tym opieki weterynaryjnej, i właściwych warunków bytowania.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/724#art_11b/ust_3/pkt_2/lit_c",
+      "cytat": "art. 11b ust. 3 pkt 2 lit. c",
+      "przed": null,
+      "po": "inne informacje związane z utrzymywaniem zwierzęcia w schronisku dla zwierząt lub w domu tymczasowym niebędące danymi osobowymi.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11b/ust_2@traci_moc",
+      "cytat": "art. 11b ust. 2",
+      "przed": "[Zwierzętom utrzymywanym w schronisku dla zwierząt w pomieszczeniach, kojcach lub klatkach zapewnia się możliwość swobodnego poruszania się, ochronę przed niekorzystnymi warunkami atmosferycznymi i stały dostęp do wody.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/724#art_11b/ust_4",
+      "cytat": "art. 11b ust. 4",
+      "przed": "Minister właściwy do spraw rolnictwa określi, w drodze rozporządzenia: [– mając na względzie liczbę zwierząt utrzymywanych w schronisku dla zwierząt, zapewnienie tym zwierzętom opieki i właściwych warunków bytowania, w tym potrzebę ograniczenia negatywnego wpływu lokalizacji schroniska dla zwierząt na stan fizyczny i psychiczny utrzymywanych zwierząt, w którym najlepiej znoszą warunki bytowania narzucone przez człowieka, zapewnienie kontroli stanu zdrowia tych zwierząt i profilaktyki chorób, możliwości identyfikacji tych zwierząt i ograniczenia ich rozmnażania się oraz umożliwienie organom Inspekcji Weterynaryjnej sprawowania nadzoru nad schroniskami dla zwierząt.] <– mając na względzie liczbę zwierząt utrzymywanych w schronisku dla zwierząt i w domu tymczasowym, zapewnienie tym zwierzętom opieki i właściwych warunków bytowania, w tym potrzebę ograniczenia negatywnego wpływu lokalizacji schroniska dla zwierząt na stan fizyczny i psychiczny utrzymywanych zwierząt, w którym najlepiej znoszą warunki bytowania narzucone przez człowieka, zapewnienie kontroli stanu zdrowia tych zwierząt i profilaktyki chorób, możliwości identyfikacji tych zwierząt i ograniczenia ich rozmnażania się, a także potrzebę uwzględnienia specyfiki zapewniania opieki zwierzętom w domach tymczasowych oraz umożliwienie organom Inspekcji Weterynaryjnej sprawowania nadzoru nad schroniskami dla zwierząt i kontroli warunków utrzymywania zwierząt w domach tymczasowych.>",
+      "po": "Minister właściwy do spraw rolnictwa określi, w drodze rozporządzenia: – mając na względzie liczbę zwierząt utrzymywanych w schronisku dla zwierząt i w domu tymczasowym, zapewnienie tym zwierzętom opieki i właściwych warunków bytowania, w tym potrzebę ograniczenia negatywnego wpływu lokalizacji schroniska dla zwierząt na stan fizyczny i psychiczny utrzymywanych zwierząt, w którym najlepiej znoszą warunki bytowania narzucone przez człowieka, zapewnienie kontroli stanu zdrowia tych zwierząt i profilaktyki chorób, możliwości identyfikacji tych zwierząt i ograniczenia ich rozmnażania się, a także potrzebę uwzględnienia specyfiki zapewniania opieki zwierzętom w domach tymczasowych oraz umożliwienie organom Inspekcji Weterynaryjnej sprawowania nadzoru nad schroniskami dla zwierząt i kontroli warunków utrzymywania zwierząt w domach tymczasowych.",
+      "slowa": [
+        [
+          "=",
+          "Minister właściwy do spraw rolnictwa określi, w drodze rozporządzenia: "
+        ],
+        [
+          "-",
+          "[– mając na względzie liczbę zwierząt utrzymywanych w schronisku dla zwierząt, zapewnienie tym zwierzętom opieki i właściwych warunków bytowania, w tym potrzebę ograniczenia negatywnego wpływu lokalizacji schroniska dla zwierząt na stan fizyczny i psychiczny utrzymywanych zwierząt, w którym najlepiej znoszą warunki bytowania narzucone przez człowieka, zapewnienie kontroli stanu zdrowia tych zwierząt i profilaktyki chorób, możliwości identyfikacji tych zwierząt i ograniczenia ich rozmnażania się oraz umożliwienie organom Inspekcji Weterynaryjnej sprawowania nadzoru nad schroniskami dla zwierząt.] <–"
+        ],
+        [
+          "+",
+          "[–"
+        ],
+        [
+          "=",
+          " mając na względzie liczbę zwierząt utrzymywanych w schronisku dla zwierząt i w domu tymczasowym, zapewnienie tym zwierzętom opieki i właściwych warunków bytowania, w tym potrzebę ograniczenia negatywnego wpływu lokalizacji schroniska dla zwierząt na stan fizyczny i psychiczny utrzymywanych zwierząt, w którym najlepiej znoszą warunki bytowania narzucone przez człowieka, zapewnienie kontroli stanu zdrowia tych zwierząt i profilaktyki chorób, możliwości identyfikacji tych zwierząt i ograniczenia ich rozmnażania się, a także potrzebę uwzględnienia specyfiki zapewniania opieki zwierzętom w domach tymczasowych oraz umożliwienie organom Inspekcji Weterynaryjnej sprawowania nadzoru nad schroniskami dla zwierząt i kontroli warunków utrzymywania zwierząt w domach "
+        ],
+        [
+          "-",
+          "tymczasowych.>"
+        ],
+        [
+          "+",
+          "bytowania,"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11b/ust_2~nowe@wejdzie_w_zycie",
+      "cytat": "art. 11b ust. 2",
+      "przed": "<Zwierzętom utrzymywanym w schronisku dla zwierząt i w domu tymczasowym w pomieszczeniach, kojcach lub klatkach zapewnia się możliwość swobodnego poruszania się, ochronę przed niekorzystnymi warunkami atmosferycznymi i stały dostęp do wody.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/724#art_11b/ust_4/pkt_1",
+      "cytat": "art. 11b ust. 4 pkt 1",
+      "przed": null,
+      "po": "minimalne warunki utrzymywania psów i kotów w schronisku dla zwierząt i w domu tymczasowym, w tym minimalne warunki dotyczące lokalizacji schroniska dla zwierząt,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11b/ust_2a@wejdzie_w_zycie",
+      "cytat": "art. 11b ust. 2a",
+      "przed": "<Podmiot prowadzący schronisko dla zwierząt może zapewnić opiekę, o której mowa w ust. 1, także przez umieszczenie zwierzęcia wprowadzonego do tego schroniska w domu tymczasowym.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/724#art_11b/ust_4/pkt_2",
+      "cytat": "art. 11b ust. 4 pkt 2",
+      "przed": null,
+      "po": "zakres opieki sprawowanej nad psami i kotami utrzymywanymi w schronisku dla zwierząt i w domu tymczasowym, wymagania dotyczące osoby sprawującej tę opiekę, sposób dokumentowania tej opieki oraz wymagania dotyczące osoby, która odpowiada za przestrzeganie przepisów dotyczących minimalnych warunków utrzymywania psów i kotów w schronisku dla zwierząt oraz przepisów o ochronie zwierząt,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/724#art_11b/ust_4/pkt_4",
+      "cytat": "art. 11b ust. 4 pkt 4",
+      "przed": null,
+      "po": "szczegółowy zakres informacji niebędących danymi osobowymi, jakie są zawarte w dokumentacji dotyczącej zwierząt utrzymywanych w schronisku dla zwierząt i w domu tymczasowym, sposób prowadzenia lub udostępniania tej dokumentacji oraz okres jej przechowywania",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11b/ust_3/pkt_2@traci_moc",
+      "cytat": "art. 11b ust. 3 pkt 2",
+      "przed": "[prowadzenia dokumentacji dotyczącej utrzymywanych w nim zwierząt zawierającej:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11b/ust_3/pkt_2/lit_a@traci_moc",
+      "cytat": "art. 11b ust. 3 pkt 2 lit. a",
+      "przed": "imię, nazwisko, miejsce zamieszkania i adres osoby, która nabyła zwierzę od podmiotu prowadzącego schronisko dla zwierząt, albo nazwę, siedzibę i adres podmiotu, który nabył zwierzę od podmiotu prowadzącego schronisko dla zwierząt,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11b/ust_3/pkt_2/lit_b@traci_moc",
+      "cytat": "art. 11b ust. 3 pkt 2 lit. b",
+      "przed": "inne informacje związane z utrzymywaniem zwierzęcia w schronisku dla zwierząt niebędące danymi osobowymi.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11b/ust_3/pkt_2~nowe@wejdzie_w_zycie",
+      "cytat": "art. 11b ust. 3 pkt 2",
+      "przed": "<prowadzenia dokumentacji dotyczącej zwierząt utrzymywanych odpowiednio w schronisku dla zwierząt lub w domu tymczasowym zawierającej:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11b/ust_3/pkt_2~nowe/lit_a@wejdzie_w_zycie",
+      "cytat": "art. 11b ust. 3 pkt 2 lit. a",
+      "przed": "adres domu tymczasowego, w którym umieszczono określone zwierzęta, oraz imię i nazwisko osoby, która prowadzi ten dom tymczasowy,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11b/ust_3/pkt_2~nowe/lit_b@wejdzie_w_zycie",
+      "cytat": "art. 11b ust. 3 pkt 2 lit. b",
+      "przed": "imię, nazwisko, miejsce zamieszkania i adres osoby, która nabyła zwierzę od podmiotu prowadzącego schronisko dla zwierząt albo od organizacji, o której mowa w art. 11 ust. 4, zapewniającej opiekę bezdomnym zwierzętom w domu tymczasowym albo nazwę, siedzibę i adres podmiotu, który nabył zwierzę od podmiotu prowadzącego schronisko dla zwierząt albo od organizacji, o której mowa w art. 11 ust. 4, zapewniającej opiekę bezdomnym zwierzętom w domu tymczasowym,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11b/ust_3/pkt_2~nowe/lit_c@wejdzie_w_zycie",
+      "cytat": "art. 11b ust. 3 pkt 2 lit. c",
+      "przed": "inne informacje związane z utrzymywaniem zwierzęcia w schronisku dla zwierząt lub w domu tymczasowym niebędące danymi osobowymi.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11b/ust_4/pkt_1@traci_moc",
+      "cytat": "art. 11b ust. 4 pkt 1",
+      "przed": "[minimalne warunki utrzymywania psów i kotów w schronisku dla zwierząt, w tym minimalne warunki dotyczące lokalizacji schroniska dla zwierząt,]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11b/ust_4/pkt_1~nowe@wejdzie_w_zycie",
+      "cytat": "art. 11b ust. 4 pkt 1",
+      "przed": "<minimalne warunki utrzymywania psów i kotów w schronisku dla zwierząt i w domu tymczasowym, w tym minimalne warunki dotyczące lokalizacji schroniska dla zwierząt,>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11b/ust_4/pkt_2@traci_moc",
+      "cytat": "art. 11b ust. 4 pkt 2",
+      "przed": "[zakres opieki sprawowanej nad psami i kotami utrzymywanymi w schronisku dla zwierząt, wymagania dotyczące osoby sprawującej tę opiekę, sposób dokumentowania tej opieki oraz wymagania dotyczące osoby, która odpowiada za przestrzeganie przepisów dotyczących minimalnych warunków utrzymywania psów i kotów w schronisku dla zwierząt oraz przepisów o ochronie zwierząt,]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11b/ust_4/pkt_2~nowe@wejdzie_w_zycie",
+      "cytat": "art. 11b ust. 4 pkt 2",
+      "przed": "<zakres opieki sprawowanej nad psami i kotami utrzymywanymi w schronisku dla zwierząt i w domu tymczasowym, wymagania dotyczące osoby sprawującej tę opiekę, sposób dokumentowania tej opieki oraz wymagania dotyczące osoby, która odpowiada za przestrzeganie przepisów dotyczących minimalnych warunków utrzymywania psów i kotów w schronisku dla zwierząt oraz przepisów o ochronie zwierząt,>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11b/ust_4/pkt_4@traci_moc",
+      "cytat": "art. 11b ust. 4 pkt 4",
+      "przed": "[szczegółowy zakres informacji niebędących danymi osobowymi, jakie są zawarte w dokumentacji dotyczącej zwierząt utrzymywanych w schronisku dla zwierząt, sposób prowadzenia lub udostępniania tej dokumentacji oraz okres jej przechowywania]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1997/724#art_11b/ust_4/pkt_4~nowe@wejdzie_w_zycie",
+      "cytat": "art. 11b ust. 4 pkt 4",
+      "przed": "<szczegółowy zakres informacji niebędących danymi osobowymi, jakie są zawarte w dokumentacji dotyczącej zwierząt utrzymywanych w schronisku dla zwierząt i w domu tymczasowym, sposób prowadzenia lub udostępniania tej dokumentacji oraz okres jej przechowywania>",
+      "po": null,
+      "slowa": null
+    }
+  ]
+}
