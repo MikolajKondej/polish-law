@@ -3,7 +3,7 @@ id: "DU/2011/654"
 adres: "Dz.U. 2011 nr 112 poz. 654"
 tytul: "Ustawa z dnia 15 kwietnia 2011 r. o działalności leczniczej"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 156, 972."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 156, 972, 1607."
 ---
 
 # Ustawa z dnia 15 kwietnia 2011 r. o działalności leczniczej
@@ -382,6 +382,26 @@ zamówienie”.
 - 3. Udzielenie zamówienia następuje w trybie konkursu ofert.
 - 4. Do konkursu ofert stosuje się odpowiednio art. 140, art. 141, art. 146 ust. 1, art. 147, art. 148 ust. 1, art. 149, art. 150, art. 151 ust. 1, 2 i 4–6, art. 152, art. 153 i art. 154 ust. 1 i 2 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, przy czym prawa i obowiązki Prezesa Funduszu i dyrektora oddziału wojewódzkiego Funduszu wykonuje kierownik podmiotu leczniczego udzielającego zamówienia.
 - 4a. Przepisów ust. 3 i 4 nie stosuje się do zamówień, których wartość nie przekracza wyrażonej w złotych równowartości kwoty 30 000 euro liczonej według średniego kursu złotego w stosunku do euro, ustalonego zgodnie z art. 3 ust. 2 pkt 2 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych.
+
+*Zmiana od 4.01.2027 r. (Dz. U. 2026 poz. 1607): dodane ust. 4b– 4e w art. 26*
+
+- 4b. **<Udzielający zamówienia umieszcza ogłoszenie o konkursie ofert na swojej stronie internetowej oraz w systemie teleinformatycznym, o którym mowa w art. 7 ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia (Dz. U. z 2026 r. poz. 1304).**
+
+*Zmiana od 4.01.2027 r. (Dz. U. 2026 poz. 1607): dodane ust. 4b– 4e w art. 26*
+
+- 4c. **Udzielający zamówienia niezwłocznie po otwarciu ofert umieszcza na swojej stronie internetowej oraz w systemie teleinformatycznym, o którym mowa w art. 7 ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia:**
+  - 1) **imiona i nazwiska, nazwy albo firmy podmiotów wykonujących działalność leczniczą lub osób legitymujących się nabyciem fachowych kwalifikacji do udzielania świadczeń zdrowotnych w określonym zakresie lub w określonej dziedzinie medycyny, których oferty zostały otwarte;**
+  - 2) **informacje o warunkach, o których mowa w art. 27 ust. 4 pkt 5, zaproponowanych w ofercie.**
+
+*Zmiana od 4.01.2027 r. (Dz. U. 2026 poz. 1607): dodane ust. 4b– 4e w art. 26*
+
+- 4d. **Dane i informacje, o których mowa w ust. 4c, przechowuje się:**
+  - 1) **3 miesiące – w przypadku podmiotów, których oferty nie zostały wybrane;**
+  - 2) **12 miesięcy – w przypadku podmiotu, którego oferta została wybrana.**
+
+*Zmiana od 4.01.2027 r. (Dz. U. 2026 poz. 1607): dodane ust. 4b– 4e w art. 26*
+
+- 4e. **Ogłoszenia, dane i informacje, o których mowa w ust. 4b i 4c, są udostępniane przez jednostkę podległą ministrowi właściwemu do spraw zdrowia właściwą w zakresie systemów informacyjnych w ochronie zdrowia w systemie teleinformatycznym, o którym mowa w art. 7 ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, w celu zapewnienia jawności postępowań konkursowych oraz przejrzystości gospodarowania środkami publicznymi, a także zapewnienia powszechnego dostępu do tych ogłoszeń, danych i informacji oraz możliwości ich wyszukiwania.>**
 - 5. Do udzielenia zamówienia nie stosuje się przepisów ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych.
 
 **Art. 26a.**
@@ -401,6 +421,10 @@ zamówienie”.
 **Art. 27.**
 
 - 1. Z przyjmującym zamówienie udzielający zamówienia zawiera umowę na czas udzielania świadczeń zdrowotnych w określonym zakresie lub na czas określony. Umowa nie może być zawarta na okres krótszy niż 3 miesiące, chyba że rodzaj i liczba świadczeń zdrowotnych uzasadniają zawarcie umowy na okres krótszy.
+
+*Zmiana od 4.01.2027 r. (Dz. U. 2026 poz. 1607): dodany ust. 1a w art. 27*
+
+- 1a. **<Jeżeli w wyniku konkursu ofert wyłoniono przyjmującego zamówienie, ale nie została zawarta z nim umowa, udzielający zamówienia niezwłocznie umieszcza na swojej stronie internetowej oraz w systemie teleinformatycznym, o którym mowa w art. 7 ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, informację w tym zakresie.>**
 - 2. Przyjmujący zamówienie zobowiązuje się do udzielania świadczeń zdrowotnych w zakresie oraz na zasadach określonych w umowie, a udzielający zamówienia do zapłaty wynagrodzenia za udzielanie tych świadczeń.
 - 3. Umowa wymaga formy pisemnej pod rygorem nieważności.
 - 4. Umowa zawiera w szczególności:
@@ -408,11 +432,19 @@ zamówienie”.
   - 2) określenie sposobu organizacji udzielania świadczeń zdrowotnych, w tym miejsca, dni i godzin udzielania świadczeń zdrowotnych;
   - 3) minimalną liczbę osób udzielających określonych świadczeń zdrowotnych;
   - 4) przyjęcie przez przyjmującego zamówienie obowiązku poddania się kontroli przeprowadzanej przez udzielającego zamówienia;
-  - 5) określenie rodzajów i sposobu kalkulacji należności, jaką udzielający zamówienia przekazuje przyjmującemu zamówienie z tytułu realizacji zamówienia, a w przypadku ustalenia stawki ryczałtowej – określenie jej wysokości;
+
+*Zmiana od 4.01.2027 r. (Dz. U. 2026 poz. 1607): nowe brzmienie pkt 5 w ust. 4 w art. 27*
+
+  - 5) ~~[określenie rodzajów i sposobu kalkulacji należności, jaką udzielający zamówienia przekazuje przyjmującemu zamówienie z tytułu realizacji zamówienia, a w przypadku ustalenia stawki ryczałtowej – określenie jej wysokości;]~~
+  - 5) **<kwotę należności albo określenie rodzajów i sposobu kalkulacji należności, jaką udzielający zamówienia przekazuje przyjmującemu zamówienie z tytułu realizacji zamówienia, a w przypadku ustalenia stawki ryczałtowej – określenie jej wysokości;>**
   - 6) ustalenie zasad rozliczeń oraz zasad i terminów przekazywania należności;
   - 7) ustalenie trybu przekazywania udzielającemu zamówienia informacji o realizacji przyjętego zamówienia;
   - 8) postanowienia dotyczące szczegółowych okoliczności uzasadniających rozwiązanie umowy za wypowiedzeniem oraz okres wypowiedzenia;
   - 9) zobowiązanie przyjmującego zamówienie do prowadzenia określonej sprawozdawczości statystycznej.
+
+*Zmiana od 4.01.2027 r. (Dz. U. 2026 poz. 1607): dodany ust. 4a w art. 27*
+
+- 4a. **<Udzielający zamówienia niebędący jednostką sektora finansów publicznych niezwłocznie po zawarciu umowy, w przypadku gdy należność przyjmującego zamówienie z tytułu realizacji tej umowy jest finansowana ze środków publicznych, umieszcza na swojej stronie internetowej oraz w systemie teleinformatycznym, o którym mowa w art. 7 ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, dane, o których mowa w art. 26 ust. 4c pkt 1, oraz informacje o warunkach, o których mowa w ust. 4 pkt 5, dotyczące umowy. Przepis art. 26 ust. 4d stosuje się.>**
 - 5. Nieważna jest zmiana postanowień zawartej umowy niekorzystnych dla udzielającego zamówienia, jeżeli przy ich uwzględnieniu zachodziłaby konieczność zmiany treści oferty, na podstawie której dokonano wyboru przyjmującego zamówienie, chyba że konieczność wprowadzenia takich zmian wynika z okoliczności, których nie można było przewidzieć w chwili zawarcia umowy.
 - 6. Przyjmujący zamówienie nie może przenieść na osobę trzecią praw i obowiązków wynikających z umowy, chyba że umowa stanowi inaczej.
 - 7. Odpowiedzialność za szkodę wyrządzoną przy udzielaniu świadczeń w zakresie udzielonego zamówienia ponoszą solidarnie udzielający zamówienia i przyjmujący zamówienie.
@@ -1187,8 +1219,7 @@ dokonującym przekształcenia”, jest:
   - 2) ust. 1a, w jednostkach systemu.
 - 3. Czas pełnienia dyżuru medycznego wlicza się do czasu pracy.
 - 4. Praca w ramach pełnienia dyżuru medycznego może być planowana również w zakresie, w jakim będzie przekraczać 37 godzin 55 minut na tydzień w przyjętym okresie rozliczeniowym. Do pracy w ramach pełnienia dyżuru nie stosuje się przepisów art. 151 § 3, art. 151³ i art. 151⁴ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
-- 5. Do wynagrodzenia za pracę w ramach pełnienia dyżuru medycznego stosuje się odpowiednio przepisy art. 151¹ § 1–3 ustawy z dnia 26 czerwca 1974 r.
-  - – Kodeks pracy.
+- 5. Do wynagrodzenia za pracę w ramach pełnienia dyżuru medycznego stosuje się odpowiednio przepisy art. 151¹ § 1–3 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 - 6. Zasad wynagradzania, o których mowa w przepisach art. 151¹ § 1–3 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, nie stosuje się do lekarzy stażystów, których zasady wynagradzania określają odrębne przepisy.
 
 *Zmiana od 1.01.2028 r. (Dz. U. 2018 poz. 1532): przepis uchylający art. 96*

@@ -9,14 +9,14 @@
   "data_ogloszenia": "2016-12-14",
   "data_wejscia_w_zycie": "2017-09-01",
   "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 820, 904, 982, 1036, 1123, 1527.",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 820, 904, 982, 1036, 1123, 1527, 1605.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20170059Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2017/59/text/U/D20170059Lj.pdf",
-    "sha256": "09cd926448cfadf15d8afa1860a4a3ab7df54f144934bf4555704649e8c3aa16",
-    "strony": 270,
-    "jednostek": 2969
+    "sha256": "b10340a43232dc44a40ae410a6f0e9743326a5aee98637d21fe714e26138f784",
+    "strony": 281,
+    "jednostek": 2968
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -54,7 +54,7 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 820, 904, 982, 1036, 1123, 1527.",
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 820, 904, 982, 1036, 1123, 1527, 1605.",
     "Nowe brzmienie preambuły wejdzie w życie z dn. 1.03.2027 r. (Dz. U. z 2026 r. poz. 1527).",
     "Nowe brzmienie pkt 9 w art. 1 wejdzie w życie z dn. 1.03.2027 r. (Dz. U. z 2026 r. poz. 1527).",
     "Dodany pkt 12a i 13a w art. 1 wejdą w życie z dn. 1.03.2027 r. (Dz. U. z 2026 r. poz. 1527).",
@@ -77,6 +77,7 @@
     "Nowe brzmienia ust. 8 i 9 w art. 32 wejdą w życie z dn. 19.05.2028 r. (Dz. U. z 2026 r. poz. 187).",
     "Przepis uchylający art. 75 i art. 76 wejdzie w życie z dn. 1.03.2027 r. (Dz. U. z 2026 r. poz. 1527).",
     "Nowe brzmienie pkt 6 w ust. 1 w art. 109 wejdzie w życie z dn. 1.09.2027 r. (Dz. U. z 2026 r. poz. 1527).",
+    "Nowe brzmienie pkt 3 w ust. 11 w art. 122 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1605).",
     "Dodany pkt 3a w ust. 16 w art. 165 wejdzie w życie z dn. 1.09.2027 r. (Dz. U. z 2026 r. poz. 203)."
   ]
 }

@@ -3,7 +3,7 @@ id: "DU/2017/1566"
 adres: "Dz.U. 2017 poz. 1566"
 tytul: "Ustawa z dnia 20 lipca 2017 r. - Prawo wodne"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1335, 1358."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1335, 1358, 1632."
 ---
 
 # Ustawa z dnia 20 lipca 2017 r. - Prawo wodne
@@ -207,11 +207,11 @@ Polskimi”, ustala przebieg granic obszarów dorzeczy, granic regionów wodnych
 - 30a) nawozach – rozumie się przez to każdą substancję zawierającą związek azotu lub związki azotu rolniczo wykorzystywaną w celu zwiększenia wzrostu roślinności, a także odchody zwierzęce, pozostałości z gospodarstw rybackich oraz osady ściekowe;
 - 30b) nawozach naturalnych – rozumie się przez to nawozy pochodzące od zwierząt gospodarskich – obornik, gnojówka, gnojowica, pomiot ptasi, przeznaczone do rolniczego wykorzystania, w tym również w formie przetworzonej:
   - a) nawóz naturalny płynny:
-    - – gnojowica – mieszanina kału i moczu zwierząt z domieszką wody,
+    - – gnojowica – mieszanina kału i moczu zwierząt z domieszką wody,
     - – gnojówka – odciek z obornika (przefermentowany mocz zwierząt),
   - b) nawóz naturalny stały:
-    - – obornik – mieszanina kału i moczu zwierząt wraz ze ściółką, w szczególności słomą, trocinami lub korą,
-    - – pomiot ptasi – odchody drobiu z bezściołowego systemu utrzymywania zwierząt gospodarskich;
+    - – obornik – mieszanina kału i moczu zwierząt wraz ze ściółką, w szczególności słomą, trocinami lub korą,
+    - – pomiot ptasi – odchody drobiu z bezściołowego systemu utrzymywania zwierząt gospodarskich;
 - 31) obszarze dorzecza – rozumie się przez to obszar lądu i morza składający się z jednego lub wielu sąsiadujących ze sobą dorzeczy wraz ze związanymi z nimi wodami podziemnymi, morskimi wodami wewnętrznymi, wodami przejściowymi i wodami przybrzeżnymi, będący główną jednostką przestrzenną gospodarowania wodami;
 - 32) obszarach chronionych – rozumie się przez to:
   - a) jednolite części wód przeznaczone do poboru wody na potrzeby zaopatrzenia ludności w wodę przeznaczoną do spożycia przez ludzi,
@@ -4619,8 +4619,14 @@ nościami”, ponosi się za:
 - 1. Z czynności kontrolnych sporządza się protokół kontroli, o której mowa w art. 335 ust. 1, którego jeden egzemplarz doręcza się kontrolowanemu.
 - 2. Protokół kontroli podpisują:
   - 1) organy wykonujące kontrolę albo minister właściwy do spraw gospodarki wodnej, albo ich upoważnieni pracownicy;
-  - 2) kontrolowany albo upoważniony przedstawiciel kontrolowanego, którzy mogą wnieść do protokołu kontroli umotywowane zastrzeżenia i uwagi.
-- 3. W przypadku odmowy podpisania protokołu kontroli przez kontrolowanego albo jego upoważnionego przedstawiciela czyni się o tym wzmiankę w protokole kontroli, a odmawiający podpisu może w terminie 7 dni od dnia dokonania odmowy podpisania protokołu kontroli przedstawić swoje stanowisko na piśmie organowi wykonującemu kontrolę albo ministrowi właściwemu do spraw gospodarki wodnej.
+  - 2) kontrolowany albo upoważniony przedstawiciel kontrolowanego.
+- 3. W przypadku odmowy podpisania protokołu kontroli przez kontrolowanego albo jego upoważnionego przedstawiciela czyni się o tym wzmiankę w protokole kontroli.
+- 3a. Kontrolowany albo jego upoważniony przedstawiciel mogą:
+  - 1) wnieść umotywowane zastrzeżenia do protokołu kontroli w terminie 7 dni od dnia jego podpisania;
+  - 2) przedstawić swoje stanowisko na piśmie organowi wykonującemu kontrolę albo ministrowi właściwemu do spraw gospodarki wodnej w terminie 7 dni od dnia odmowy podpisania protokołu kontroli.
+- 3b. Organ wykonujący kontrolę albo minister właściwy do spraw gospodarki wodnej rozpatrują wniesione zastrzeżenia albo przedstawione stanowisko w terminie 7 dni od dnia ich otrzymania.
+- 3c. W przypadku uwzględnienia wniesionych zastrzeżeń albo przedstawionego stanowiska organ wykonujący kontrolę albo minister właściwy do spraw gospodarki wodnej zmieniają lub uzupełniają protokół kontroli i ponownie przedkładają go do podpisu kontrolowanemu albo jego upoważnionemu przedstawicielowi. Do zmienionego lub uzupełnionego protokołu kontroli stosuje się ust. 2 i 3.
+- 3d. W przypadku nieuwzględnienia wniesionych zastrzeżeń albo przedstawionego stanowiska organ wykonujący kontrolę albo minister właściwy do spraw gospodarki wodnej niezwłocznie przekazują swoje stanowisko na piśmie kontrolowanemu albo jego upoważnionemu przedstawicielowi.
 - 4. Odmowa podpisania protokołu kontroli nie stanowi przeszkody do podjęcia środków prawnych przewidzianych w przepisach ustawy.
 
 **Art. 341.**

@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-16T14:39:20+00:00",
+  "wygenerowano": "2026-12-18T10:02:26+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": {
     "DU/2025/621": [
@@ -39,7 +39,7 @@
     "DU/2025/620": [
       {
         "wersja": 1,
-        "aktualna": true,
+        "aktualna": false,
         "od": "2026-12-06T00:45:37+00:00",
         "do": "2026-12-06T00:45:42+00:00",
         "sha256": "28d063a8cc64162f03d23f07c26f1c59ec5975da91125c82bfb620e72ffe2660",
@@ -48,9 +48,25 @@
         "daty_szacowane": false,
         "stan_na": "Opracowano na podstawie: Dz. U. z 2025 r. poz. 620, 1746, 1794, z 2026 r. poz. 451, 507, 734, 1123.",
         "jednostek": 4091,
+        "md": "akty/DU/2025/620/wersje/1.md",
+        "jsonl": "akty/DU/2025/620/wersje/1.jsonl",
+        "roznice": null
+      },
+      {
+        "wersja": 2,
+        "aktualna": true,
+        "od": "2026-12-18T10:00:48+00:00",
+        "do": "2026-12-18T10:00:54+00:00",
+        "sha256": "023d6e2538d822860ef301fbecc36be966c95e5db307b6e1642a52986747ffe0",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2025/620/text/U/D20250620Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1575, 1605.",
+        "jednostek": 3857,
         "md": "akty/DU/2025/620/akt.md",
         "jsonl": "akty/DU/2025/620/jednostki.jsonl",
-        "roznice": null
+        "roznice": "akty/DU/2025/620/roznice/1_2.md",
+        "roznice_json": "akty/DU/2025/620/roznice/1_2.json"
       }
     ],
     "DU/2025/39": [
@@ -313,7 +329,7 @@
         "wersja": 1,
         "aktualna": true,
         "od": "2026-12-06T00:41:44+00:00",
-        "do": "2026-12-06T00:41:46+00:00",
+        "do": "2026-12-18T09:59:44+00:00",
         "sha256": "ae40bdad2184eda1d720f43a0687d9f991e209722376436654fc97f9736b1c0b",
         "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2023/1130/text/U/D20231130Lj.pdf",
         "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
@@ -466,7 +482,7 @@
         "wersja": 1,
         "aktualna": true,
         "od": "2026-12-06T00:39:42+00:00",
-        "do": "2026-12-06T00:39:45+00:00",
+        "do": "2026-12-18T09:59:33+00:00",
         "sha256": "547f7b2af75b4033d48e2abd71fbecdbd89a2a24e446b3f3585ad0b2cfba1eba",
         "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2023/28/text/U/D20230028Lj.pdf",
         "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
@@ -839,7 +855,7 @@
         "wersja": 1,
         "aktualna": true,
         "od": "2026-12-06T00:28:13+00:00",
-        "do": "2026-12-06T00:28:19+00:00",
+        "do": "2026-12-18T09:59:21+00:00",
         "sha256": "77863ed04aed86fc412c695ccb1a70780b6dc3e7ea3c12376f9c33c4d3b48488",
         "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2022/1079/text/U/D20221079Lj.pdf",
         "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
@@ -1144,7 +1160,7 @@
         "wersja": 1,
         "aktualna": true,
         "od": "2026-12-06T00:21:03+00:00",
-        "do": "2026-12-06T00:21:08+00:00",
+        "do": "2026-12-18T09:59:02+00:00",
         "sha256": "e3e457d394cef042ce561979bbaf0d940a50deff4dc8a26fbecfc5fb1180b523",
         "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2021/1718/text/U/D20211718Lj.pdf",
         "data_zmiany_w_zrodle": "2026-03-30T10:58:42",
@@ -1681,7 +1697,7 @@
         "wersja": 2,
         "aktualna": true,
         "od": "2026-12-15T23:44:48+00:00",
-        "do": "2026-12-15T23:44:54+00:00",
+        "do": "2026-12-18T09:58:43+00:00",
         "sha256": "9ed48a2869f1ed1140bea4652fb5948d5c6f6c82583209360e96fa45c33c0aea",
         "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2019/2019/text/U/D20192019Lj.pdf",
         "data_zmiany_w_zrodle": "2026-12-15T09:43:35",
@@ -2984,7 +3000,7 @@
     "DU/2017/1566": [
       {
         "wersja": 1,
-        "aktualna": true,
+        "aktualna": false,
         "od": "2026-12-05T23:41:09+00:00",
         "do": "2026-12-05T23:41:17+00:00",
         "sha256": "07d5ebe75fad3fe4a994cef15e015831b8d952a9e360146dfea1746a7df1889b",
@@ -2993,9 +3009,25 @@
         "daty_szacowane": false,
         "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1335, 1358.",
         "jednostek": 5583,
+        "md": "akty/DU/2017/1566/wersje/1.md",
+        "jsonl": "akty/DU/2017/1566/wersje/1.jsonl",
+        "roznice": null
+      },
+      {
+        "wersja": 2,
+        "aktualna": true,
+        "od": "2026-12-18T09:57:37+00:00",
+        "do": "2026-12-18T09:57:46+00:00",
+        "sha256": "938d2322916621e6fa74eae8c6558224d67cbca0a970f86b6aebfa72457f2290",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2017/1566/text/U/D20171566Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-17T14:51:44",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1335, 1358, 1632.",
+        "jednostek": 5589,
         "md": "akty/DU/2017/1566/akt.md",
         "jsonl": "akty/DU/2017/1566/jednostki.jsonl",
-        "roznice": null
+        "roznice": "akty/DU/2017/1566/roznice/1_2.md",
+        "roznice_json": "akty/DU/2017/1566/roznice/1_2.json"
       }
     ],
     "DU/2017/1530": [
@@ -3323,7 +3355,7 @@
     "DU/2017/59": [
       {
         "wersja": 1,
-        "aktualna": true,
+        "aktualna": false,
         "od": "2026-12-05T23:32:39+00:00",
         "do": "2026-12-05T23:32:45+00:00",
         "sha256": "09cd926448cfadf15d8afa1860a4a3ab7df54f144934bf4555704649e8c3aa16",
@@ -3332,9 +3364,25 @@
         "daty_szacowane": false,
         "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 820, 904, 982, 1036, 1123, 1527.",
         "jednostek": 2969,
+        "md": "akty/DU/2017/59/wersje/1.md",
+        "jsonl": "akty/DU/2017/59/wersje/1.jsonl",
+        "roznice": null
+      },
+      {
+        "wersja": 2,
+        "aktualna": true,
+        "od": "2026-12-18T09:56:05+00:00",
+        "do": "2026-12-18T09:56:14+00:00",
+        "sha256": "b10340a43232dc44a40ae410a6f0e9743326a5aee98637d21fe714e26138f784",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2017/59/text/U/D20170059Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 820, 904, 982, 1036, 1123, 1527, 1605.",
+        "jednostek": 2968,
         "md": "akty/DU/2017/59/akt.md",
         "jsonl": "akty/DU/2017/59/jednostki.jsonl",
-        "roznice": null
+        "roznice": "akty/DU/2017/59/roznice/1_2.md",
+        "roznice_json": "akty/DU/2017/59/roznice/1_2.json"
       }
     ],
     "DU/2017/32": [
@@ -5512,7 +5560,7 @@
         "wersja": 2,
         "aktualna": true,
         "od": "2026-12-15T23:38:41+00:00",
-        "do": "2026-12-15T23:38:46+00:00",
+        "do": "2026-12-18T09:55:07+00:00",
         "sha256": "6cdb4939eb150b11da5b10914fa52564dc990059c17920e0a09a12ea22b80b8c",
         "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1039/text/U/D20111039Lj.pdf",
         "data_zmiany_w_zrodle": "2026-12-15T14:39:50",
@@ -5681,7 +5729,7 @@
     "DU/2011/657": [
       {
         "wersja": 1,
-        "aktualna": true,
+        "aktualna": false,
         "od": "2026-12-05T22:35:08+00:00",
         "do": "2026-12-05T22:35:14+00:00",
         "sha256": "be6d14273002891a62be9399c2240cee6ce9f7b453d5105107598d9952fae067",
@@ -5690,15 +5738,31 @@
         "daty_szacowane": false,
         "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1304.",
         "jednostek": 1169,
+        "md": "akty/DU/2011/657/wersje/1.md",
+        "jsonl": "akty/DU/2011/657/wersje/1.jsonl",
+        "roznice": null
+      },
+      {
+        "wersja": 2,
+        "aktualna": true,
+        "od": "2026-12-18T09:54:37+00:00",
+        "do": "2026-12-18T09:54:42+00:00",
+        "sha256": "dd8a1b1ed1b6f12a89547887346303cdd9bee46aaabb544c261edfd6e9ea4fb2",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/657/text/U/D20110657Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-17T15:02:40",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1304, 1607.",
+        "jednostek": 1170,
         "md": "akty/DU/2011/657/akt.md",
         "jsonl": "akty/DU/2011/657/jednostki.jsonl",
-        "roznice": null
+        "roznice": "akty/DU/2011/657/roznice/1_2.md",
+        "roznice_json": "akty/DU/2011/657/roznice/1_2.json"
       }
     ],
     "DU/2011/654": [
       {
         "wersja": 1,
-        "aktualna": true,
+        "aktualna": false,
         "od": "2026-12-05T22:34:39+00:00",
         "do": "2026-12-05T22:34:43+00:00",
         "sha256": "9234a8bb08a08d6bfeb755c9bf1768cdeebe97727b179fbffc2385feb7a75fd1",
@@ -5707,9 +5771,25 @@
         "daty_szacowane": false,
         "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 156, 972.",
         "jednostek": 1497,
+        "md": "akty/DU/2011/654/wersje/1.md",
+        "jsonl": "akty/DU/2011/654/wersje/1.jsonl",
+        "roznice": null
+      },
+      {
+        "wersja": 2,
+        "aktualna": true,
+        "od": "2026-12-18T09:54:11+00:00",
+        "do": "2026-12-18T09:54:16+00:00",
+        "sha256": "10e6c50970702350fcfc997ea2c78a988160e0f8f6ba7e4958f250e15b45ba25",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/654/text/U/D20110654Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-17T14:57:25",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 156, 972, 1607.",
+        "jednostek": 1507,
         "md": "akty/DU/2011/654/akt.md",
         "jsonl": "akty/DU/2011/654/jednostki.jsonl",
-        "roznice": null
+        "roznice": "akty/DU/2011/654/roznice/1_2.md",
+        "roznice_json": "akty/DU/2011/654/roznice/1_2.json"
       }
     ],
     "DU/2011/529": [
@@ -5802,7 +5882,7 @@
         "wersja": 1,
         "aktualna": true,
         "od": "2026-12-05T22:32:56+00:00",
-        "do": "2026-12-05T22:33:00+00:00",
+        "do": "2026-12-18T09:53:47+00:00",
         "sha256": "7ec4a4a2cfcf09eb4465f54b59370cd9e0bce46ae02eaddaa1e3b36ae95c96be",
         "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/235/text/U/D20110235Lj.pdf",
         "data_zmiany_w_zrodle": "2026-09-16T09:34:55",
@@ -8382,7 +8462,7 @@
         "wersja": 1,
         "aktualna": true,
         "od": "2026-12-05T21:45:18+00:00",
-        "do": "2026-12-05T21:45:24+00:00",
+        "do": "2026-12-18T09:53:22+00:00",
         "sha256": "bbd8951df737ba966210b64ed317b2ba4e246f1e02a4dc7b9f9e1b6bb5335ba5",
         "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/2135/text/U/D20042135Lj.pdf",
         "data_zmiany_w_zrodle": "2026-11-25T00:00:00",
@@ -10806,7 +10886,7 @@
         "wersja": 1,
         "aktualna": true,
         "od": "2026-12-05T20:54:49+00:00",
-        "do": "2026-12-09T12:12:10+00:00",
+        "do": "2026-12-18T09:52:13+00:00",
         "sha256": "f387804dbb3cf167fac8117220164ab98f4e07a4f9cbd8c9b53e1492cd4bdb2c",
         "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2000/443/text/U/D20000443Lj.pdf",
         "data_zmiany_w_zrodle": "2026-10-28T00:00:00",
@@ -11971,7 +12051,7 @@
         "wersja": 1,
         "aktualna": true,
         "od": "2026-12-05T20:31:15+00:00",
-        "do": "2026-12-09T11:44:58+00:00",
+        "do": "2026-12-18T09:52:02+00:00",
         "sha256": "4767c549d750c226919a76ea992924e84e356f902f17aa79fc9fb7385a371172",
         "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/251/text/U/D19970251Lj.pdf",
         "data_zmiany_w_zrodle": "2025-12-08T00:00:00",
@@ -12885,7 +12965,7 @@
         "wersja": 1,
         "aktualna": true,
         "od": "2026-12-05T20:16:44+00:00",
-        "do": "2026-12-09T11:25:52+00:00",
+        "do": "2026-12-18T09:51:53+00:00",
         "sha256": "ff26b4f491d77574799f35e4774ebe503abb13e20131566d1d3617f97d8ac12a",
         "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1994/323/text/U/D19940323Lj.pdf",
         "data_zmiany_w_zrodle": "2025-12-08T00:00:00",
@@ -13189,7 +13269,7 @@
         "wersja": 1,
         "aktualna": true,
         "od": "2026-12-05T20:12:55+00:00",
-        "do": "2026-12-09T11:20:18+00:00",
+        "do": "2026-12-18T09:51:40+00:00",
         "sha256": "d621131fbd082034da519291d33608faf1dc5fee249f72b368fdf3fa3d38393a",
         "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1991/464/text/U/D19910464Lj.pdf",
         "data_zmiany_w_zrodle": "2026-12-03T00:00:00",
@@ -13291,7 +13371,7 @@
         "wersja": 1,
         "aktualna": true,
         "od": "2026-12-05T20:10:10+00:00",
-        "do": "2026-12-09T11:17:08+00:00",
+        "do": "2026-12-18T09:51:23+00:00",
         "sha256": "d231661ecc7fd0f5ed59a6bc4fd3ab6c1adf9fce09163c0f02e8d726ad35e669",
         "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1991/335/text/U/D19910335Lj.pdf",
         "data_zmiany_w_zrodle": "2026-09-11T09:16:55",
@@ -13308,7 +13388,7 @@
         "wersja": 1,
         "aktualna": true,
         "od": "2026-12-05T20:09:53+00:00",
-        "do": "2026-12-09T11:16:48+00:00",
+        "do": "2026-12-18T09:51:08+00:00",
         "sha256": "dd669c7bf974730b6f17c7480210882f0370c1880d046bee9b96fbcfa591c7f7",
         "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1991/287/text/U/D19910287Lj.pdf",
         "data_zmiany_w_zrodle": "2025-12-08T00:00:00",
@@ -13427,7 +13507,7 @@
         "wersja": 1,
         "aktualna": true,
         "od": "2026-12-05T20:08:35+00:00",
-        "do": "2026-12-09T11:14:40+00:00",
+        "do": "2026-12-18T09:50:55+00:00",
         "sha256": "d6fb8531396582a64d5b6fd921459c7b33ac4ea267b713306a92b3d02c542c7d",
         "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1991/131/text/U/D19910131Lj.pdf",
         "data_zmiany_w_zrodle": "2026-12-02T00:00:00",
@@ -13696,7 +13776,7 @@
         "wersja": 1,
         "aktualna": true,
         "od": "2026-12-05T20:01:46+00:00",
-        "do": "2026-12-09T11:08:07+00:00",
+        "do": "2026-12-18T09:50:31+00:00",
         "sha256": "225e48ccd42b92d716583e83fe471f3d515cbd013775c007b9850c5aa293b156",
         "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1989/155/text/U/D19890155Lj.pdf",
         "data_zmiany_w_zrodle": "2025-12-08T00:00:00",

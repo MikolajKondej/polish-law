@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2017-07-20",
   "data_wejscia_w_zycie": "2018-01-01",
-  "data_ostatniej_zmiany": "2026-11-13T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1335, 1358.",
+  "data_ostatniej_zmiany": "2026-12-17T14:51:44",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1335, 1358, 1632.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20171566Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2017/1566/text/U/D20171566Lj.pdf",
-    "sha256": "07d5ebe75fad3fe4a994cef15e015831b8d952a9e360146dfea1746a7df1889b",
+    "sha256": "938d2322916621e6fa74eae8c6558224d67cbca0a970f86b6aebfa72457f2290",
     "strony": 456,
-    "jednostek": 5583
+    "jednostek": 5589
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -130,7 +130,7 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1335, 1358.",
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1335, 1358, 1632.",
     "Dodany pkt 69a w art. 16 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1156).",
     "Dodany pkt 5 w art. 17 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1156).",
     "Dodany pkt 14a w art. 34 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 1156).",

@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-16T14:39:20+00:00",
+  "wygenerowano": "2026-12-18T10:02:26+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -130,14 +130,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2017,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1335, 1358.",
-      "jednostek": 5583,
-      "sha256": "07d5ebe75fad3fe4a994cef15e015831b8d952a9e360146dfea1746a7df1889b",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1335, 1358, 1632.",
+      "jednostek": 5589,
+      "sha256": "938d2322916621e6fa74eae8c6558224d67cbca0a970f86b6aebfa72457f2290",
       "katalog": "akty/DU/2017/1566",
       "md": "akty/DU/2017/1566/akt.md",
       "json": "akty/DU/2017/1566/akt.json",
       "jednostki": "akty/DU/2017/1566/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2017/1909",
@@ -283,14 +283,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2017,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 820, 904, 982, 1036, 1123, 1527.",
-      "jednostek": 2969,
-      "sha256": "09cd926448cfadf15d8afa1860a4a3ab7df54f144934bf4555704649e8c3aa16",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 820, 904, 982, 1036, 1123, 1527, 1605.",
+      "jednostek": 2968,
+      "sha256": "b10340a43232dc44a40ae410a6f0e9743326a5aee98637d21fe714e26138f784",
       "katalog": "akty/DU/2017/59",
       "md": "akty/DU/2017/59/akt.md",
       "json": "akty/DU/2017/59/akt.json",
       "jednostki": "akty/DU/2017/59/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2017/599",

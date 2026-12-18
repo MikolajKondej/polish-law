@@ -1,0 +1,103 @@
+{
+  "schemat": 1,
+  "id": "DU/2017/59",
+  "tytul": "Ustawa z dnia 14 grudnia 2016 r. - Prawo oświatowe",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T23:32:39+00:00",
+    "do": "2026-12-05T23:32:45+00:00",
+    "sha256": "09cd926448cfadf15d8afa1860a4a3ab7df54f144934bf4555704649e8c3aa16"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-18T09:56:05+00:00",
+    "do": "2026-12-18T09:56:14+00:00",
+    "sha256": "b10340a43232dc44a40ae410a6f0e9743326a5aee98637d21fe714e26138f784"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 2,
+    "usunieto": 3,
+    "zmieniono": 2
+  },
+  "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2017/59#art_8/ust_17",
+      "cytat": "art. 8 ust. 17",
+      "przed": "Jednostki samorządu terytorialnego mogą zakładać i prowadzić szkoły i placówki, których prowadzenie nie należy do ich zadań własnych, po zawarciu porozumienia z jednostką samorządu terytorialnego, dla której prowadzenie danego typu szkoły lub placówki jest zadaniem własnym, a w przypadku szkół artystycznych",
+      "po": "Jednostki samorządu terytorialnego mogą zakładać i prowadzić szkoły i placówki, których prowadzenie nie należy do ich zadań własnych, po zawarciu porozumienia z jednostką samorządu terytorialnego, dla której prowadzenie danego typu szkoły lub placówki jest zadaniem własnym, a w przypadku szkół artystycznych – z ministrem właściwym do spraw kultury i ochrony dziedzictwa narodowego.",
+      "slowa": [
+        [
+          "=",
+          "Jednostki samorządu terytorialnego mogą zakładać i prowadzić szkoły i placówki, których prowadzenie nie należy do ich zadań własnych, po zawarciu porozumienia z jednostką samorządu terytorialnego, dla której prowadzenie danego typu szkoły lub placówki jest zadaniem własnym, a w przypadku szkół artystycznych"
+        ],
+        [
+          "+",
+          ""
+        ]
+      ]
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2017/59#art_8/ust_17/tiret_1",
+      "cytat": "art. 8 ust. 17 tiret 1",
+      "przed": "z ministrem właściwym do spraw kultury i ochrony dziedzictwa narodowego.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2017/59#art_47/ust_1/pkt_3/lit_a",
+      "cytat": "art. 47 ust. 1 pkt 3 lit. a",
+      "przed": "tygodniowy, a w przypadku szkół prowadzących zajęcia w formie zaocznej z wyjątkiem wymiaru godzin obowiązkowych zajęć edukacyjnych z zakresu kształcenia zawodowego w branżowej szkole II stopnia,",
+      "po": "tygodniowy, a w przypadku szkół prowadzących zajęcia w formie zaocznej – semestralny, wymiar godzin obowiązkowych zajęć edukacyjnych, z wyjątkiem wymiaru godzin obowiązkowych zajęć edukacyjnych z zakresu kształcenia zawodowego w branżowej szkole II stopnia,",
+      "slowa": [
+        [
+          "=",
+          "tygodniowy, a w przypadku szkół prowadzących zajęcia w formie zaocznej"
+        ],
+        [
+          "+",
+          " z wyjątkiem wymiaru godzin obowiązkowych zajęć edukacyjnych"
+        ],
+        [
+          "=",
+          " z wyjątkiem wymiaru godzin obowiązkowych zajęć edukacyjnych z zakresu kształcenia zawodowego w branżowej szkole II stopnia,"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2017/59#art_47/ust_1/pkt_3/lit_a/tiret_1",
+      "cytat": "art. 47 ust. 1 pkt 3 lit. a tiret 1",
+      "przed": "semestralny, wymiar godzin obowiązkowych zajęć edukacyjnych,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2017/59#art_122/ust_11/pkt_3@traci_moc",
+      "cytat": "art. 122 ust. 11 pkt 3",
+      "przed": null,
+      "po": "[wszystkie zaświadczenia o pomocy de minimis oraz pomocy de minimis w rolnictwie lub rybołówstwie w okresie wskazanym w art. 37 ust. 1 pkt 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500), albo oświadczenia o wielkości tej pomocy otrzymanej w tym okresie, albo oświadczenia o nieotrzymaniu takiej pomocy w tym okresie, oraz informacje określone w przepisach wydanych na podstawie art. 37 ust. 2a ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej – w przypadku gdy dofinansowanie ma być udzielone podmiotowi prowadzącemu działalność gospodarczą w rozumieniu art. 2 pkt 17 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2017/59#art_122/ust_11/pkt_3~nowe@wejdzie_w_zycie",
+      "cytat": "art. 122 ust. 11 pkt 3",
+      "przed": null,
+      "po": "<informacje określone w przepisach wydanych na podstawie art. 37 ust. 2a ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500 i 1605) – w przypadku gdy dofinansowanie ma być udzielone podmiotowi prowadzącemu działalność gospodarczą w rozumieniu art. 2 pkt 17 tej ustawy.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2017/59#art_122/ust_11/pkt_3",
+      "cytat": "art. 122 ust. 11 pkt 3",
+      "przed": "wszystkie zaświadczenia o pomocy de minimis oraz pomocy de minimis w rolnictwie lub rybołówstwie w okresie wskazanym w art. 37 ust. 1 pkt 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500), albo oświadczenia o wielkości tej pomocy otrzymanej w tym okresie, albo oświadczenia o nieotrzymaniu takiej pomocy w tym okresie, oraz informacje określone w przepisach wydanych na podstawie art. 37 ust. 2a ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej – w przypadku gdy dofinansowanie ma być udzielone podmiotowi prowadzącemu działalność gospodarczą w rozumieniu art. 2 pkt 17 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej.",
+      "po": null,
+      "slowa": null
+    }
+  ]
+}

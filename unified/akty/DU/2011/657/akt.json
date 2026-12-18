@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2011-04-28",
   "data_wejscia_w_zycie": "2012-01-01",
-  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1304.",
+  "data_ostatniej_zmiany": "2026-12-17T15:02:40",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1304, 1607.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20110657Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/657/text/U/D20110657Lj.pdf",
-    "sha256": "be6d14273002891a62be9399c2240cee6ce9f7b453d5105107598d9952fae067",
+    "sha256": "dd8a1b1ed1b6f12a89547887346303cdd9bee46aaabb544c261edfd6e9ea4fb2",
     "strony": 99,
-    "jednostek": 1169
+    "jednostek": 1170
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -78,10 +78,11 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1304.",
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1304, 1607.",
     "Zmiana w pkt 11 w ust. 3 w art. 3 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2025 r. poz. 1705).",
     "Nowe brzmienie lit. c w pkt 2 w ust. 1 w art. 5 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2025 r. poz. 1705).",
     "Zmiana w ust. 3a w art. 5 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2025 r. poz. 1705).",
+    "Dodany pkt 20 w ust. 1 w art. 7 wejdzie w życie z dn. 4.01.2027 r. (Dz. U. z 2026 r. poz. 1607).",
     "Nowe brzmienie art. 24 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2025 r. poz. 1705)."
   ]
 }

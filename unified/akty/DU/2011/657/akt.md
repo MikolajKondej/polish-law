@@ -3,7 +3,7 @@ id: "DU/2011/657"
 adres: "Dz.U. 2011 nr 113 poz. 657"
 tytul: "Ustawa z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1304."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1304, 1607."
 ---
 
 # Ustawa z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia
@@ -222,7 +222,11 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1304."
   - 16) dokonywanie oceny spełniania przez świadczeniobiorców kryteriów włączenia do programu zdrowotnego w celu weryfikacji dopuszczalności dokonania zgłoszenia centralnego, o którym mowa w art. 23e ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, na świadczenie realizowane w ramach programu zdrowotnego;
   - 17) generowanie i udostępnianie na podstawie zindywidualizowanych jednostkowych danych medycznych zawartych w SIM analiz i raportów służących do oceny stanu zdrowia usługobiorcy oraz stosowanych u niego terapii;
   - 18) przekazywanie przez podmioty, o których mowa w art. 11c ust. 3, do SIM danych dotyczących usługobiorcy rejestrowanych przez wyroby medyczne lub aplikacje wspierające dobrostan;
-  - 19) przechowywanie i udostępnianie dokumentacji medycznej w postaci elektronicznej, o której mowa w przepisach wydanych na podstawie art. 30 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta, w przypadku, o którym mowa w art. 30a ust. 9 tej ustawy.
+  - 19) przechowywanie i udostępnianie dokumentacji medycznej w postaci elektronicznej, o której mowa w przepisach wydanych na podstawie art. 30 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta, w przypadku, o którym mowa w art. 30a ust. 9 tej ustawy;
+
+*Zmiana od 4.01.2027 r. (Dz. U. 2026 poz. 1607): dodany pkt 20 w ust. 1 w art. 7*
+
+  - 20) **<przechowywanie i udostępnianie ogłoszeń, danych i informacji, o których mowa w art. 26 ust. 4b i 4c oraz art. 27 ust. 1a, ust. 4 pkt 5 i ust. 4a ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej.>**
 - 1a. W systemie, o którym mowa w ust. 1, na potrzeby centralnej elektronicznej rejestracji, o której mowa w art. 23c ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, są przetwarzane dane:
   - 1) o których mowa w art. 23c ust. 3 pkt 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych;
   - 2) zawarte w centralnym wykazie oczekujących, o którym mowa w art. 19a ust. 4 pkt 3 lit. b ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych;

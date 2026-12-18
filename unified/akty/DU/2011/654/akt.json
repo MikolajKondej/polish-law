@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2011-04-15",
   "data_wejscia_w_zycie": "2011-07-01",
-  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 156, 972.",
+  "data_ostatniej_zmiany": "2026-12-17T14:57:25",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 156, 972, 1607.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20110654Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/654/text/U/D20110654Lj.pdf",
-    "sha256": "9234a8bb08a08d6bfeb755c9bf1768cdeebe97727b179fbffc2385feb7a75fd1",
-    "strony": 117,
-    "jednostek": 1497
+    "sha256": "10e6c50970702350fcfc997ea2c78a988160e0f8f6ba7e4958f250e15b45ba25",
+    "strony": 118,
+    "jednostek": 1507
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -66,7 +66,11 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 156, 972.",
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 156, 972, 1607.",
+    "Dodane ust. 4b– 4e w art. 26 wejdą w życie z dn. 4.01.2027 r. (Dz. U. z 2026 r. poz. 1607).",
+    "Dodany ust. 1a w art. 27 wejdzie w życie z dn. 4.01.2027 r. (Dz. U. z 2026 r. poz. 1607).",
+    "Nowe brzmienie pkt 5 w ust. 4 w art. 27 wejdzie w życie z dn. 4.01.2027 r. (Dz. U. z 2026 r. poz. 1607).",
+    "Dodany ust. 4a w art. 27 wejdzie w życie z dn. 4.01.2027 r. (Dz. U. z 2026 r. poz. 1607).",
     "Przepis uchylający art. 96 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2018 r. poz. 1532)."
   ]
 }

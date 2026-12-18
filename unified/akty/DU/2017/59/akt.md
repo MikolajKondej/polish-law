@@ -3,7 +3,7 @@ id: "DU/2017/59"
 adres: "Dz.U. 2017 poz. 59"
 tytul: "Ustawa z dnia 14 grudnia 2016 r. - Prawo oświatowe"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 820, 904, 982, 1036, 1123, 1527."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 820, 904, 982, 1036, 1123, 1527, 1605."
 ---
 
 # Ustawa z dnia 14 grudnia 2016 r. - Prawo oświatowe
@@ -247,8 +247,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 820, 904, 982, 103
   - 2) publiczne branżowe centra umiejętności prowadzące działalność w dziedzinach zawodowych określonych w przepisach wydanych na podstawie art. 46c ust. 1, do których przyporządkowano co najmniej jeden zawód, dla którego zgodnie z klasyfikacją zawodów szkolnictwa branżowego ci ministrowie są właściwi.
 - 15. Zakładanie i prowadzenie publicznych przedszkoli, w tym z oddziałami integracyjnymi lub specjalnymi, przedszkoli integracyjnych i specjalnych oraz innych form wychowania przedszkolnego, o których mowa w art. 32 ust. 2, szkół podstawowych, w tym integracyjnych oraz z oddziałami integracyjnymi lub specjalnymi, z wyjątkiem szkół podstawowych specjalnych, szkół podstawowych dwujęzycznych, szkół artystycznych oraz szkół przy zakładach karnych, szkół w okręgowych ośrodkach wychowawczych, zakładach poprawczych i schroniskach dla nieletnich, należy do zadań własnych gminy.
 - 16. Zakładanie i prowadzenie publicznych szkół podstawowych specjalnych, szkół podstawowych dwujęzycznych, szkół ponadpodstawowych, w tym integracyjnych oraz z oddziałami integracyjnymi lub specjalnymi, szkół sportowych, szkół mistrzostwa sportowego, placówek, o których mowa w art. 2 pkt 3 i 5–8, oraz placówek kształcenia ustawicznego i centrów kształcenia zawodowego, o których mowa w art. 2 pkt 4, z wyjątkiem szkół i placówek o znaczeniu regionalnym i ponadregionalnym, należy do zadań własnych powiatu, z zastrzeżeniem ust. 6.
-- 17. Jednostki samorządu terytorialnego mogą zakładać i prowadzić szkoły i placówki, których prowadzenie nie należy do ich zadań własnych, po zawarciu porozumienia z jednostką samorządu terytorialnego, dla której prowadzenie danego typu szkoły lub placówki jest zadaniem własnym, a w przypadku szkół artystycznych
-  - – z ministrem właściwym do spraw kultury i ochrony dziedzictwa narodowego.
+- 17. Jednostki samorządu terytorialnego mogą zakładać i prowadzić szkoły i placówki, których prowadzenie nie należy do ich zadań własnych, po zawarciu porozumienia z jednostką samorządu terytorialnego, dla której prowadzenie danego typu szkoły lub placówki jest zadaniem własnym, a w przypadku szkół artystycznych – z ministrem właściwym do spraw kultury i ochrony dziedzictwa narodowego.
 - 18. Przepis ust. 17 stosuje się również w przypadku przekazywania szkół i placówek pomiędzy jednostkami samorządu terytorialnego.
 - 19. Prowadzenie szkół artystycznych oraz placówek, o których mowa w art. 2 pkt 8, dla uczniów szkół artystycznych, a także placówek doskonalenia nauczycieli szkół artystycznych może być przekazywane w drodze porozumienia między ministrem właściwym do spraw kultury i ochrony dziedzictwa narodowego a jednostką samorządu terytorialnego.
 - 20. Prowadzenie publicznych szkół rolniczych i placówek rolniczych o znaczeniu regionalnym i ponadregionalnym, publicznych szkół leśnych oraz publicznych szkół morskich, publicznych szkół żeglugi śródlądowej i publicznych szkół rybołówstwa może być przekazywane w drodze porozumienia zawieranego między właściwym ministrem a jednostką samorządu terytorialnego.
@@ -1324,9 +1323,7 @@ Społecznego”, oraz opinię Komisji Wspólnej Rządu i Samorządu Terytorialne
   - 2) (uchylony)
   - 3) ramowe plany nauczania dla poszczególnych typów szkół, w tym:
     – uwzględniając zakres celów kształcenia i treści nauczania określonych w podstawie programowej kształcenia ogólnego lub podstawie programowej kształcenia w zawodzie szkolnictwa branżowego, potrzebę dostosowania oferty edukacyjnej szkół do potrzeb i zainteresowań uczniów oraz potrzeb rynku pracy, a także realizację zajęć edukacyjnych, o których mowa w art. 109 ust. 2, oraz możliwość przygotowania uczniów do uzyskania umiejętności przydatnych do wykonywania określonego zawodu;
-    - a) tygodniowy, a w przypadku szkół prowadzących zajęcia w formie zaocznej
-      z wyjątkiem wymiaru godzin obowiązkowych zajęć edukacyjnych z zakresu kształcenia zawodowego w branżowej szkole II stopnia,
-      - – semestralny, wymiar godzin obowiązkowych zajęć edukacyjnych,
+    - a) tygodniowy, a w przypadku szkół prowadzących zajęcia w formie zaocznej – semestralny, wymiar godzin obowiązkowych zajęć edukacyjnych, z wyjątkiem wymiaru godzin obowiązkowych zajęć edukacyjnych z zakresu kształcenia zawodowego w branżowej szkole II stopnia,
     - b) minimalny tygodniowy wymiar godzin zajęć rewalidacyjnych dla uczniów niepełnosprawnych,
     - c) minimalny wymiar godzin zajęć z zakresu doradztwa zawodowego,
     - d) maksymalny tygodniowy wymiar i przeznaczenie godzin, które organ prowadzący może dodatkowo przyznać w roku szkolnym na realizację zajęć edukacyjnych, w szczególności dodatkowych zajęć edukacyjnych i zajęć z języka migowego, lub na zwiększenie liczby godzin wybranych obowiązkowych zajęć edukacyjnych,
@@ -2662,7 +2659,11 @@ Polski”, w terminie do końca lutego roku, w którym jest dokonywana waloryzac
 - 11. Dofinansowanie jest przyznawane po spełnieniu warunków, o których mowa odpowiednio w ust. 8 pkt 1 albo 2, na wniosek pracodawcy złożony w terminie 3 miesięcy od dnia ogłoszenia wyników egzaminu. Do wniosku dołącza się:
   - 1) kopie dokumentów potwierdzających spełnienie warunku posiadania kwalifikacji, o których mowa w ust. 8;
   - 2) kopię umowy o pracę z młodocianym pracownikiem zawartej w celu przygotowania zawodowego;
-  - 3) wszystkie zaświadczenia o pomocy de minimis oraz pomocy de minimis w rolnictwie lub rybołówstwie w okresie wskazanym w art. 37 ust. 1 pkt 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500), albo oświadczenia o wielkości tej pomocy otrzymanej w tym okresie, albo oświadczenia o nieotrzymaniu takiej pomocy w tym okresie, oraz informacje określone w przepisach wydanych na podstawie art. 37 ust. 2a ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej – w przypadku gdy dofinansowanie ma być udzielone podmiotowi prowadzącemu działalność gospodarczą w rozumieniu art. 2 pkt 17 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej.
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): nowe brzmienie pkt 3 w ust. 11 w art. 122*
+
+  - 3) ~~[wszystkie zaświadczenia o pomocy de minimis oraz pomocy de minimis w rolnictwie lub rybołówstwie w okresie wskazanym w art. 37 ust. 1 pkt 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500), albo oświadczenia o wielkości tej pomocy otrzymanej w tym okresie, albo oświadczenia o nieotrzymaniu takiej pomocy w tym okresie, oraz informacje określone w przepisach wydanych na podstawie art. 37 ust. 2a ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej – w przypadku gdy dofinansowanie ma być udzielone podmiotowi prowadzącemu działalność gospodarczą w rozumieniu art. 2 pkt 17 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej.]~~
+  - 3) **<informacje określone w przepisach wydanych na podstawie art. 37 ust. 2a ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500 i 1605) – w przypadku gdy dofinansowanie ma być udzielone podmiotowi prowadzącemu działalność gospodarczą w rozumieniu art. 2 pkt 17 tej ustawy.>**
 - 12. W przypadku, o którym mowa w ust. 8 pkt 1, do wniosku dołącza się również kopię dyplomu, certyfikatu, świadectwa albo zaświadczenie potwierdzające zdanie egzaminu.
 - 13. W przypadku, o którym mowa w ust. 8 pkt 2, do wniosku dołącza się również kopię świadectwa pracy albo zaświadczenie potwierdzające okres zatrudnienia oraz odpowiednio:
   - 1) kopię świadectwa ukończenia branżowej szkoły I stopnia – w przypadku młodocianego pracownika, który przystąpił do egzaminu zawodowego albo egzaminu czeladniczego, albo został zwolniony z egzaminu zawodowego na podstawie art. 44zzzgb ustawy o systemie oświaty, albo

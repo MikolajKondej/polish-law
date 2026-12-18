@@ -475,157 +475,159 @@ rodzic” (Dz. U. poz. 858 oraz z 2025 r. poz. 619).]~~
 - 8. **W przypadku wprowadzenia monitoringu dyrektor żłobka oraz osoba kierująca pracą klubu dziecięcego oznacza pomieszczenia i teren monitorowany w sposób widoczny i czytelny, za pomocą odpowiednich znaków lub ogłoszeń dźwiękowych, niepóźniej niż dzień przed jego uruchomieniem.**
 - 9. **Dyrektor żłobka oraz osoba kierująca pracą klubu dziecięcego uzgadnia z organem prowadzącym odpowiednio żłobek lub klub dziecięcy odpowiednie środki techniczne i organizacyjne w celu ochrony przechowywanych nagrań obrazu oraz danych osobowych dzieci, personelu i innych osób, które w wyniku tych nagrań można zidentyfikować, uzyskanych w wyniku monitoringu, a następnie wprowadza te środki techniczne.>**
 
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1123): przepis uchylający rozdz. 3*
+
 ## Rozdział 3 **[Rejestr żłobków i klubów dziecięcych**
 
-**Art. 26.** Prowadzenie żłobka lub klubu dziecięcego jest działalnością regulowaną w rozumieniu ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, 1222 i 1871 oraz z 2025 r. poz. 222, 621 i 622) i wymaga wpisu do rejestru żłobków i klubów dziecięcych, zwanego dalej „rejestrem”.
+**Art. 26.** ~~Prowadzenie żłobka lub klubu dziecięcego jest działalnością regulowaną w rozumieniu ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, 1222 i 1871 oraz z 2025 r. poz. 222, 621 i 622) i wymaga wpisu do rejestru żłobków i klubów dziecięcych, zwanego dalej „rejestrem”.~~
 
 **Art. 27.**
 
-- 1. Rejestr prowadzi wójt, burmistrz lub prezydent miasta właściwy ze względu na miejsce prowadzenia żłobka lub klubu dziecięcego przy użyciu systemu teleinformatycznego, o którym mowa w art. 62a.
-- 2. Wójt, burmistrz lub prezydent miasta publikuje rejestr za pośrednictwem systemu teleinformatycznego, o którym mowa w art. 62a.
-- 3. Dane zawarte w rejestrze publikowane są przy użyciu systemu teleinformatycznego, o którym mowa w art. 62a, na stronach podmiotowych właściwej gminy oraz ministra właściwego do spraw rodziny.
-- 4. Rejestr zawiera:
-  - 1) nazwę lub imię i nazwisko oraz siedzibę lub adres podmiotu prowadzącego żłobek lub klub dziecięcy;
-  - 2) numer NIP podmiotu prowadzącego żłobek lub klub dziecięcy;
-  - 3) miejsce prowadzenia żłobka lub klubu dziecięcego;
-  - 4) informację o zawieszaniu prowadzenia żłobka lub klubu dziecięcego;
-  - 5) informację o godzinach pracy żłobka lub klubu dziecięcego;
-  - 6) adres poczty elektronicznej i numer telefonu żłobka lub klubu dziecięcego;
-  - 7) liczbę miejsc w żłobku lub klubie dziecięcym;
-  - 8) liczbę dzieci zapisanych do żłobka lub klubu dziecięcego;
-  - 9) informację, czy żłobek lub klub dziecięcy jest dostosowany do potrzeb dzieci niepełnosprawnych lub wymagających szczególnej opieki;
-  - 9a) informację o uwzględnieniu przez żłobek lub klub dziecięcy poszczególnych standardów opieki określonych:
-    - a) w przepisach wydanych na podstawie art. 6c, z podziałem na poszczególne standardy niezbędne i fakultatywne,
-    - b) na podstawie przepisów odrębnych;
-  - 10) informacje o opłacie za pobyt dziecka w żłobku lub klubie dziecięcym rozumianej jako:
-    - a) wydatki na funkcjonowanie jednego miejsca opieki miesięcznie, bez wydatków inwestycyjnych i wydatków na remonty – w przypadku żłobków lub klubów dziecięcych prowadzonych przez jednostki samorządu terytorialnego,
-    - b) maksymalna miesięczna wysokość opłat za pobyt dziecka w żłobku lub klubie dziecięcym, jaką poniósłby rodzic w przypadku braku ulg lub dofinansowań ze środków publicznych – w przypadku żłobków lub klubów dziecięcych prowadzonych przez podmioty inne niż jednostki samorządu terytorialnego;
-  - 10a) informacje o ulgach i dofinansowaniu ze środków publicznych wpływających na wysokość opłaty za pobyt dziecka w żłobku lub klubie dziecięcym;
-  - 10b) wysokość opłat za wyżywienie;
-  - 11) dane dotyczące dziecka uczęszczającego do żłobka lub klubu dziecięcego:
-    - a) imię (imiona) i nazwisko,
-    - b) datę urodzenia,
-    - c) numer PESEL, a w przypadku gdy nie nadano numeru PESEL – numer i serię dokumentu potwierdzającego tożsamość,
-    - ca) (uchylona)
-    - d) datę rozpoczęcia i zakończenia uczęszczania przez dziecko do danego żłobka lub klubu dziecięcego,
-    - e) wysokość opłaty za pobyt danego dziecka w żłobku lub klubie dziecięcym w poszczególnych miesiącach, z uwzględnieniem:
-      - – środków finansowych pozyskanych z programów, w tym rządowych lub resortowych, służących rozwojowi instytucji opieki nad dziećmi w wieku do lat 3,
-      - – ulg przyznanych:
-        - – – przez podmiot prowadzący żłobek lub klub dziecięcy – w przypadku odpowiednio żłobków lub klubów dziecięcych prowadzonych przez podmioty, o których mowa w art. 8 ust. 1 pkt 2 lub 3,
-        - – – w związku z uzyskaniem przez podmiot prowadzący żłobek lub klub dziecięcy dotacji z budżetu jednostki samorządu terytorialnego,
-    - f) informację, czy dziecko jest niepełnosprawne lub wymaga szczególnej opieki;
-  - 12) dane dotyczące rodziców dziecka uczęszczającego do żłobka lub klubu dziecięcego:
-    - a) imię (imiona) i nazwisko,
-    - b) datę urodzenia,
-    - c) numer PESEL, a w przypadku gdy nie nadano numeru PESEL – numer i serię dokumentu potwierdzającego tożsamość,
-    - ca) (uchylona)
-    - d) adres poczty elektronicznej i numer telefonu;
-  - 13) numer rachunku bankowego podmiotu prowadzącego żłobek lub klub dziecięcy;
-  - 14) informacje o dofinansowaniu miejsc opieki ze środków publicznych obejmujące:
-    - a) informację, czy żłobek lub klub dziecięcy otrzymał lub otrzymuje środki finansowe pozyskane z programów, w tym rządowych lub resortowych, służących rozwojowi instytucji opieki nad dziećmi w wieku do lat 3, ze wskazaniem źródła pochodzenia poszczególnych środków finansowych, ich wysokości i kwoty przypadającej na jedno miejsce na dane dziecko odpowiednio w żłobku lub klubie dziecięcym,
-    - b) informację, czy żłobek lub klub dziecięcy otrzymał lub otrzymuje środki finansowe pozyskane z dotacji z budżetu jednostki samorządu terytorialnego, ze wskazaniem źródła pochodzenia poszczególnych środków finansowych, ich wysokości i kwoty przypadającej na jedno miejsce na dane dziecko odpowiednio w żłobku lub klubie dziecięcym.
-- 5. Adres będącego osobą fizyczną podmiotu prowadzącego żłobek lub klub dziecięcy, jeżeli jest inny niż adres prowadzenia przez tę osobę żłobka lub klubu dziecięcego, informacja o spełnianiu poszczególnych fakultatywnych standardów opieki określonych w przepisach wydanych na podstawie art. 6c oraz dane i informacje, o których mowa w ust. 4 pkt 11–13, nie podlegają ujawnieniu na stronach podmiotowych gminy prowadzącej rejestr i ministra właściwego do spraw rodziny.
-- 6. Informacje, o których mowa w ust. 4, są przetwarzane przez ministra właściwego do spraw rodziny w celu umożliwienia prowadzenia rejestru, monitorowania spełniania przez żłobki i kluby dziecięce standardów opieki określonych w przepisach wydanych na podstawie art. 6c oraz umożliwienia uzyskania przez rodziców świadczenia „aktywni rodzice w pracy” lub świadczenia „aktywnie w żłobku”, o których mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka – „Aktywny rodzic”, realizacji prawa do tych świadczeń przez Zakład Ubezpieczeń Społecznych, a także monitorowania realizacji tego prawa.
+- 1. ~~Rejestr prowadzi wójt, burmistrz lub prezydent miasta właściwy ze względu na miejsce prowadzenia żłobka lub klubu dziecięcego przy użyciu systemu teleinformatycznego, o którym mowa w art. 62a.~~
+- 2. ~~Wójt, burmistrz lub prezydent miasta publikuje rejestr za pośrednictwem systemu teleinformatycznego, o którym mowa w art. 62a.~~
+- 3. ~~Dane zawarte w rejestrze publikowane są przy użyciu systemu teleinformatycznego, o którym mowa w art. 62a, na stronach podmiotowych właściwej gminy oraz ministra właściwego do spraw rodziny.~~
+- 4. ~~Rejestr zawiera:~~
+  - 1) ~~nazwę lub imię i nazwisko oraz siedzibę lub adres podmiotu prowadzącego żłobek lub klub dziecięcy;~~
+  - 2) ~~numer NIP podmiotu prowadzącego żłobek lub klub dziecięcy;~~
+  - 3) ~~miejsce prowadzenia żłobka lub klubu dziecięcego;~~
+  - 4) ~~informację o zawieszaniu prowadzenia żłobka lub klubu dziecięcego;~~
+  - 5) ~~informację o godzinach pracy żłobka lub klubu dziecięcego;~~
+  - 6) ~~adres poczty elektronicznej i numer telefonu żłobka lub klubu dziecięcego;~~
+  - 7) ~~liczbę miejsc w żłobku lub klubie dziecięcym;~~
+  - 8) ~~liczbę dzieci zapisanych do żłobka lub klubu dziecięcego;~~
+  - 9) ~~informację, czy żłobek lub klub dziecięcy jest dostosowany do potrzeb dzieci niepełnosprawnych lub wymagających szczególnej opieki;~~
+  - 9a) ~~informację o uwzględnieniu przez żłobek lub klub dziecięcy poszczególnych standardów opieki określonych:~~
+    - a) ~~w przepisach wydanych na podstawie art. 6c, z podziałem na poszczególne standardy niezbędne i fakultatywne,~~
+    - b) ~~na podstawie przepisów odrębnych;~~
+  - 10) ~~informacje o opłacie za pobyt dziecka w żłobku lub klubie dziecięcym rozumianej jako:~~
+    - a) ~~wydatki na funkcjonowanie jednego miejsca opieki miesięcznie, bez wydatków inwestycyjnych i wydatków na remonty – w przypadku żłobków lub klubów dziecięcych prowadzonych przez jednostki samorządu terytorialnego,~~
+    - b) ~~maksymalna miesięczna wysokość opłat za pobyt dziecka w żłobku lub klubie dziecięcym, jaką poniósłby rodzic w przypadku braku ulg lub dofinansowań ze środków publicznych – w przypadku żłobków lub klubów dziecięcych prowadzonych przez podmioty inne niż jednostki samorządu terytorialnego;~~
+  - 10a) ~~informacje o ulgach i dofinansowaniu ze środków publicznych wpływających na wysokość opłaty za pobyt dziecka w żłobku lub klubie dziecięcym;~~
+  - 10b) ~~wysokość opłat za wyżywienie;~~
+  - 11) ~~dane dotyczące dziecka uczęszczającego do żłobka lub klubu dziecięcego:~~
+    - a) ~~imię (imiona) i nazwisko,~~
+    - b) ~~datę urodzenia,~~
+    - c) ~~numer PESEL, a w przypadku gdy nie nadano numeru PESEL – numer i serię dokumentu potwierdzającego tożsamość,~~
+    - ca) ~~(uchylona)~~
+    - d) ~~datę rozpoczęcia i zakończenia uczęszczania przez dziecko do danego żłobka lub klubu dziecięcego,~~
+    - e) ~~wysokość opłaty za pobyt danego dziecka w żłobku lub klubie dziecięcym w poszczególnych miesiącach, z uwzględnieniem:~~
+      - – ~~środków finansowych pozyskanych z programów, w tym rządowych lub resortowych, służących rozwojowi instytucji opieki nad dziećmi w wieku do lat 3,~~
+      - – ~~ulg przyznanych:~~
+        - – – ~~przez podmiot prowadzący żłobek lub klub dziecięcy – w przypadku odpowiednio żłobków lub klubów dziecięcych prowadzonych przez podmioty, o których mowa w art. 8 ust. 1 pkt 2 lub 3,~~
+        - – – ~~w związku z uzyskaniem przez podmiot prowadzący żłobek lub klub dziecięcy dotacji z budżetu jednostki samorządu terytorialnego,~~
+    - f) ~~informację, czy dziecko jest niepełnosprawne lub wymaga szczególnej opieki;~~
+  - 12) ~~dane dotyczące rodziców dziecka uczęszczającego do żłobka lub klubu dziecięcego:~~
+    - a) ~~imię (imiona) i nazwisko,~~
+    - b) ~~datę urodzenia,~~
+    - c) ~~numer PESEL, a w przypadku gdy nie nadano numeru PESEL – numer i serię dokumentu potwierdzającego tożsamość,~~
+    - ca) ~~(uchylona)~~
+    - d) ~~adres poczty elektronicznej i numer telefonu;~~
+  - 13) ~~numer rachunku bankowego podmiotu prowadzącego żłobek lub klub dziecięcy;~~
+  - 14) ~~informacje o dofinansowaniu miejsc opieki ze środków publicznych obejmujące:~~
+    - a) ~~informację, czy żłobek lub klub dziecięcy otrzymał lub otrzymuje środki finansowe pozyskane z programów, w tym rządowych lub resortowych, służących rozwojowi instytucji opieki nad dziećmi w wieku do lat 3, ze wskazaniem źródła pochodzenia poszczególnych środków finansowych, ich wysokości i kwoty przypadającej na jedno miejsce na dane dziecko odpowiednio w żłobku lub klubie dziecięcym,~~
+    - b) ~~informację, czy żłobek lub klub dziecięcy otrzymał lub otrzymuje środki finansowe pozyskane z dotacji z budżetu jednostki samorządu terytorialnego, ze wskazaniem źródła pochodzenia poszczególnych środków finansowych, ich wysokości i kwoty przypadającej na jedno miejsce na dane dziecko odpowiednio w żłobku lub klubie dziecięcym.~~
+- 5. ~~Adres będącego osobą fizyczną podmiotu prowadzącego żłobek lub klub dziecięcy, jeżeli jest inny niż adres prowadzenia przez tę osobę żłobka lub klubu dziecięcego, informacja o spełnianiu poszczególnych fakultatywnych standardów opieki określonych w przepisach wydanych na podstawie art. 6c oraz dane i informacje, o których mowa w ust. 4 pkt 11–13, nie podlegają ujawnieniu na stronach podmiotowych gminy prowadzącej rejestr i ministra właściwego do spraw rodziny.~~
+- 6. ~~Informacje, o których mowa w ust. 4, są przetwarzane przez ministra właściwego do spraw rodziny w celu umożliwienia prowadzenia rejestru, monitorowania spełniania przez żłobki i kluby dziecięce standardów opieki określonych w przepisach wydanych na podstawie art. 6c oraz umożliwienia uzyskania przez rodziców świadczenia „aktywni rodzice w pracy” lub świadczenia „aktywnie w żłobku”, o których mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka – „Aktywny rodzic”, realizacji prawa do tych świadczeń przez Zakład Ubezpieczeń Społecznych, a także monitorowania realizacji tego prawa.~~
 
 **Art. 28.**
 
-- 1. Wójt, burmistrz lub prezydent miasta dokonuje wpisu do rejestru na podstawie wniosku o wpis do rejestru, złożonego przez podmiot zamierzający prowadzić żłobek lub klub dziecięcy. Wniosek zawiera:
-  - 1) w przypadku osoby prawnej lub jednostki organizacyjnej nieposiadającej osobowości prawnej – numer lub indeks identyfikujący podmiot we właściwym rejestrze publicznym, potwierdzający status podmiotu;
-  - 2) numer NIP, o ile wnioskodawcy taki numer nadano;
-  - 2a) adres poczty elektronicznej oraz numer telefonu podmiotu zamierzającego prowadzić żłobek lub klub dziecięcy;
-  - 3) decyzję potwierdzającą spełnienie wymagań przeciwpożarowych, o której mowa w art. 25 ust. 2;
-  - 3a) odpowiednio decyzję potwierdzającą spełnienie wymagań sanitarno-lokalowych, o której mowa w art. 25 ust. 2a pkt 1, lub opinię, o której mowa w art. 25 ust. 2a pkt 2;
-  - 4) w przypadku osoby fizycznej zaświadczenie o niekaralności za przestępstwo popełnione umyślnie;
-  - 5) oświadczenie o posiadaniu tytułu prawnego do lokalu, w którym ma być prowadzony żłobek lub klub dziecięcy;
-  - 5a) oświadczenie o uwzględnianiu przez żłobek lub klub dziecięcy niezbędnych standardów opieki określonych w przepisach wydanych na podstawie art. 6c;
-  - 6) w przypadku osoby fizycznej – numer PESEL;
-  - 7) informację o godzinach pracy żłobka lub klubu dziecięcego;
-  - 8) adres poczty elektronicznej i numer telefonu żłobka lub klubu dziecięcego;
-  - 9) informację, czy żłobek lub klub dziecięcy jest dostosowany do potrzeb dzieci niepełnosprawnych lub wymagających szczególnej opieki;
-  - 10) wysokość opłat w żłobku lub klubie dziecięcym;
-  - 11) numer rachunku bankowego podmiotu prowadzącego żłobek lub klub dziecięcy.
-- 2. (uchylony)
-- 3. Wraz z wnioskiem, o którym mowa w ust. 1, podmiot przedstawia stosowne oświadczenie, w celu potwierdzenia dokonanej opłaty, o której mowa w art. 33.
-- 4. W celu sprawdzenia zgodności danych, o których mowa w ust. 1, wójt, burmistrz lub prezydent miasta może żądać: odpisu z odpowiedniego rejestru, dokumentu potwierdzającego tożsamość, zaświadczenia o niekaralności lub dokumentu potwierdzającego tytuł prawny do lokalu, w którym ma być prowadzony żłobek lub klub dziecięcy. Przedstawienie tych dokumentów nie jest wymagane, w przypadku gdy wójt, burmistrz lub prezydent miasta może bezpłatnie uzyskać dostęp do danych wynikających z tych dokumentów, dane te są mu znane z urzędu lub możliwe do ustalenia na podstawie danych, którymi rozporządza.
-- 5. Po dokonaniu wpisu do rejestru, wójt, burmistrz lub prezydent miasta, w terminie 3 dni od dokonania wpisu, umożliwia podmiotowi prowadzącemu żłobek lub klub dziecięcy dostęp do systemu teleinformatycznego, o którym mowa w art. 62a, w zakresie dotyczącym:
-  - 1) dokonywania przez podmiot wpisany do rejestru samodzielnych zmian danych lub informacji, o których mowa w art. 27 ust. 4 pkt 5, 6, 8, 9a i 10–14;
-  - 2) sporządzania i przekazywania sprawozdań, o których mowa w art. 64 ust. 1.
+- 1. ~~Wójt, burmistrz lub prezydent miasta dokonuje wpisu do rejestru na podstawie wniosku o wpis do rejestru, złożonego przez podmiot zamierzający prowadzić żłobek lub klub dziecięcy. Wniosek zawiera:~~
+  - 1) ~~w przypadku osoby prawnej lub jednostki organizacyjnej nieposiadającej osobowości prawnej – numer lub indeks identyfikujący podmiot we właściwym rejestrze publicznym, potwierdzający status podmiotu;~~
+  - 2) ~~numer NIP, o ile wnioskodawcy taki numer nadano;~~
+  - 2a) ~~adres poczty elektronicznej oraz numer telefonu podmiotu zamierzającego prowadzić żłobek lub klub dziecięcy;~~
+  - 3) ~~decyzję potwierdzającą spełnienie wymagań przeciwpożarowych, o której mowa w art. 25 ust. 2;~~
+  - 3a) ~~odpowiednio decyzję potwierdzającą spełnienie wymagań sanitarno-lokalowych, o której mowa w art. 25 ust. 2a pkt 1, lub opinię, o której mowa w art. 25 ust. 2a pkt 2;~~
+  - 4) ~~w przypadku osoby fizycznej zaświadczenie o niekaralności za przestępstwo popełnione umyślnie;~~
+  - 5) ~~oświadczenie o posiadaniu tytułu prawnego do lokalu, w którym ma być prowadzony żłobek lub klub dziecięcy;~~
+  - 5a) ~~oświadczenie o uwzględnianiu przez żłobek lub klub dziecięcy niezbędnych standardów opieki określonych w przepisach wydanych na podstawie art. 6c;~~
+  - 6) ~~w przypadku osoby fizycznej – numer PESEL;~~
+  - 7) ~~informację o godzinach pracy żłobka lub klubu dziecięcego;~~
+  - 8) ~~adres poczty elektronicznej i numer telefonu żłobka lub klubu dziecięcego;~~
+  - 9) ~~informację, czy żłobek lub klub dziecięcy jest dostosowany do potrzeb dzieci niepełnosprawnych lub wymagających szczególnej opieki;~~
+  - 10) ~~wysokość opłat w żłobku lub klubie dziecięcym;~~
+  - 11) ~~numer rachunku bankowego podmiotu prowadzącego żłobek lub klub dziecięcy.~~
+- 2. ~~(uchylony)~~
+- 3. ~~Wraz z wnioskiem, o którym mowa w ust. 1, podmiot przedstawia stosowne oświadczenie, w celu potwierdzenia dokonanej opłaty, o której mowa w art. 33.~~
+- 4. ~~W celu sprawdzenia zgodności danych, o których mowa w ust. 1, wójt, burmistrz lub prezydent miasta może żądać: odpisu z odpowiedniego rejestru, dokumentu potwierdzającego tożsamość, zaświadczenia o niekaralności lub dokumentu potwierdzającego tytuł prawny do lokalu, w którym ma być prowadzony żłobek lub klub dziecięcy. Przedstawienie tych dokumentów nie jest wymagane, w przypadku gdy wójt, burmistrz lub prezydent miasta może bezpłatnie uzyskać dostęp do danych wynikających z tych dokumentów, dane te są mu znane z urzędu lub możliwe do ustalenia na podstawie danych, którymi rozporządza.~~
+- 5. ~~Po dokonaniu wpisu do rejestru, wójt, burmistrz lub prezydent miasta, w terminie 3 dni od dokonania wpisu, umożliwia podmiotowi prowadzącemu żłobek lub klub dziecięcy dostęp do systemu teleinformatycznego, o którym mowa w art. 62a, w zakresie dotyczącym:~~
+  - 1) ~~dokonywania przez podmiot wpisany do rejestru samodzielnych zmian danych lub informacji, o których mowa w art. 27 ust. 4 pkt 5, 6, 8, 9a i 10–14;~~
+  - 2) ~~sporządzania i przekazywania sprawozdań, o których mowa w art. 64 ust. 1.~~
 
-**Art. 28a.** Organ prowadzący rejestr prostuje z urzędu wpis do rejestru zawierający oczywiste błędy, niezgodności z treścią wniosku przedsiębiorcy lub niezgodności ze stanem faktycznym wynikającym z innych rejestrów publicznych.
+**Art. 28a.** ~~Organ prowadzący rejestr prostuje z urzędu wpis do rejestru zawierający oczywiste błędy, niezgodności z treścią wniosku przedsiębiorcy lub niezgodności ze stanem faktycznym wynikającym z innych rejestrów publicznych.~~
 
-**Art. 29.** (uchylony)
+**Art. 29.** ~~(uchylony)~~
 
 **Art. 30.**
 
-- 1. Wójt, burmistrz lub prezydent miasta wydaje z urzędu zaświadczenie o dokonaniu wpisu podmiotu do rejestru.
-- 2. Zaświadczenie zawiera następujące dane:
-  - 1) nazwę organu, który dokonał wpisu do rejestru;
-  - 2) datę i numer wpisu do rejestru;
-  - 3) formę organizacyjną opieki oraz jej nazwę;
-  - 4) nazwę lub imię i nazwisko podmiotu prowadzącego żłobek lub klub dziecięcy;
-  - 5) miejsce prowadzenia żłobka lub klubu dziecięcego.
+- 1. ~~Wójt, burmistrz lub prezydent miasta wydaje z urzędu zaświadczenie o dokonaniu wpisu podmiotu do rejestru.~~
+- 2. ~~Zaświadczenie zawiera następujące dane:~~
+  - 1) ~~nazwę organu, który dokonał wpisu do rejestru;~~
+  - 2) ~~datę i numer wpisu do rejestru;~~
+  - 3) ~~formę organizacyjną opieki oraz jej nazwę;~~
+  - 4) ~~nazwę lub imię i nazwisko podmiotu prowadzącego żłobek lub klub dziecięcy;~~
+  - 5) ~~miejsce prowadzenia żłobka lub klubu dziecięcego.~~
 
 **Art. 30a.**
 
-- 1. Organ prowadzący rejestr jest obowiązany dokonać wpisu podmiotu do rejestru w terminie 7 dni od dnia wpływu do tego organu wniosku o wpis wraz z dołączonymi do niego dokumentami, o których mowa w art. 28 ust. 1 i 3.
-- 2. Jeżeli organ prowadzący rejestr nie dokona wpisu w terminie, o którym mowa w ust. 1, a od dnia wpływu wniosku do tego organu upłynęło 14 dni, podmiot może rozpocząć działalność. Nie dotyczy to przypadku, gdy organ wezwał podmiot do uzupełnienia wniosku o wpis nie później niż przed upływem 7 dni od dnia jego otrzymania. W takiej sytuacji termin, o którym mowa w zdaniu pierwszym, biegnie odpowiednio od dnia wpływu uzupełnienia wniosku o wpis.
+- 1. ~~Organ prowadzący rejestr jest obowiązany dokonać wpisu podmiotu do rejestru w terminie 7 dni od dnia wpływu do tego organu wniosku o wpis wraz z dołączonymi do niego dokumentami, o których mowa w art. 28 ust. 1 i 3.~~
+- 2. ~~Jeżeli organ prowadzący rejestr nie dokona wpisu w terminie, o którym mowa w ust. 1, a od dnia wpływu wniosku do tego organu upłynęło 14 dni, podmiot może rozpocząć działalność. Nie dotyczy to przypadku, gdy organ wezwał podmiot do uzupełnienia wniosku o wpis nie później niż przed upływem 7 dni od dnia jego otrzymania. W takiej sytuacji termin, o którym mowa w zdaniu pierwszym, biegnie odpowiednio od dnia wpływu uzupełnienia wniosku o wpis.~~
 
-**Art. 31.** Wójt, burmistrz lub prezydent miasta odmawia wpisu do rejestru, w przypadku gdy:
+**Art. 31.** ~~Wójt, burmistrz lub prezydent miasta odmawia wpisu do rejestru, w przypadku gdy:~~
 
-- 1) podmiot nie spełnia warunków wymaganych do utworzenia i prowadzenia żłobka lub klubu dziecięcego;
-- 2) wydano prawomocne orzeczenie zakazujące przedsiębiorcy wykonywania działalności gospodarczej objętej wpisem;
-- 3) w stosunku do przedsiębiorcy wydano decyzję o zakazie wykonywania działalności objętej wpisem, w okresie 3 lat poprzedzających złożenie wniosku.
+- 1) ~~podmiot nie spełnia warunków wymaganych do utworzenia i prowadzenia żłobka lub klubu dziecięcego;~~
+- 2) ~~wydano prawomocne orzeczenie zakazujące przedsiębiorcy wykonywania działalności gospodarczej objętej wpisem;~~
+- 3) ~~w stosunku do przedsiębiorcy wydano decyzję o zakazie wykonywania działalności objętej wpisem, w okresie 3 lat poprzedzających złożenie wniosku.~~
 
-**Art. 32.** Wykreślenie z rejestru następuje w przypadku:
+**Art. 32.** ~~Wykreślenie z rejestru następuje w przypadku:~~
 
-- 1) złożenia przez podmiot wpisany do rejestru wniosku o wykreślenie;
-- 2) nieusunięcia przez podmiot, w wyznaczonym terminie, nieprawidłowości w zakresie prowadzenia żłobka lub klubu dziecięcego;
-- 3) przekazania we wniosku oraz dołączonych do niego dokumentach, o których mowa w art. 28, informacji niezgodnych ze stanem faktycznym;
-- 4) wydania prawomocnego orzeczenia zakazującego przedsiębiorcy wykonywania działalności gospodarczej objętej wpisem;
-- 5) (uchylony)
-- 6) uzyskania przez organ prowadzący rejestr informacji z Centralnej Ewidencji i Informacji o Działalności Gospodarczej albo Krajowego Rejestru Sądowego o wykreśleniu przedsiębiorcy.
+- 1) ~~złożenia przez podmiot wpisany do rejestru wniosku o wykreślenie;~~
+- 2) ~~nieusunięcia przez podmiot, w wyznaczonym terminie, nieprawidłowości w zakresie prowadzenia żłobka lub klubu dziecięcego;~~
+- 3) ~~przekazania we wniosku oraz dołączonych do niego dokumentach, o których mowa w art. 28, informacji niezgodnych ze stanem faktycznym;~~
+- 4) ~~wydania prawomocnego orzeczenia zakazującego przedsiębiorcy wykonywania działalności gospodarczej objętej wpisem;~~
+- 5) ~~(uchylony)~~
+- 6) ~~uzyskania przez organ prowadzący rejestr informacji z Centralnej Ewidencji i Informacji o Działalności Gospodarczej albo Krajowego Rejestru Sądowego o wykreśleniu przedsiębiorcy.~~
 
-**Art. 32a.** Wraz z wykreśleniem z rejestru z przyczyn, o których mowa w art. 32 pkt 2 lub 3, wójt, burmistrz lub prezydent miasta może wydać decyzję o zakazie wykonywania przez przedsiębiorcę działalności objętej wpisem, mając na uwadze skalę, zakres oraz powtarzalność naruszeń.
+**Art. 32a.** ~~Wraz z wykreśleniem z rejestru z przyczyn, o których mowa w art. 32 pkt 2 lub 3, wójt, burmistrz lub prezydent miasta może wydać decyzję o zakazie wykonywania przez przedsiębiorcę działalności objętej wpisem, mając na uwadze skalę, zakres oraz powtarzalność naruszeń.~~
 
 **Art. 32b.**
 
-- 1. Przedsiębiorca, w stosunku do którego wydano decyzję, o której mowa w art. 32a, może uzyskać ponowny wpis do rejestru w tym samym zakresie działalności nie wcześniej niż po upływie 3 lat od dnia wydania decyzji.
-- 2. Przepis ust. 1 stosuje się odpowiednio do podmiotu, który wykonywał działalność bez wpisu do rejestru. Nie dotyczy to sytuacji określonej w art. 30a ust. 2.
+- 1. ~~Przedsiębiorca, w stosunku do którego wydano decyzję, o której mowa w art. 32a, może uzyskać ponowny wpis do rejestru w tym samym zakresie działalności nie wcześniej niż po upływie 3 lat od dnia wydania decyzji.~~
+- 2. ~~Przepis ust. 1 stosuje się odpowiednio do podmiotu, który wykonywał działalność bez wpisu do rejestru. Nie dotyczy to sytuacji określonej w art. 30a ust. 2.~~
 
 **Art. 33.**
 
-- 1. Wpis do rejestru podlega opłacie, która stanowi dochód własny gminy.
-- 2. Wysokość opłaty ustala rada gminy w drodze uchwały.
-- 3. Wysokość opłaty nie może być wyższa niż 1000 zł.
-- 4. Zmiany w rejestrze oraz wykreślenie z rejestru są zwolnione z opłaty.
-- 5. Gmina jest zwolniona z opłaty za wpis do rejestru.
+- 1. ~~Wpis do rejestru podlega opłacie, która stanowi dochód własny gminy.~~
+- 2. ~~Wysokość opłaty ustala rada gminy w drodze uchwały.~~
+- 3. ~~Wysokość opłaty nie może być wyższa niż 1000 zł.~~
+- 4. ~~Zmiany w rejestrze oraz wykreślenie z rejestru są zwolnione z opłaty.~~
+- 5. ~~Gmina jest zwolniona z opłaty za wpis do rejestru.~~
 
-**Art. 34.** Odmowa wpisu do rejestru oraz wykreślenie z rejestru następują w drodze decyzji administracyjnej.
+**Art. 34.** ~~Odmowa wpisu do rejestru oraz wykreślenie z rejestru następują w drodze decyzji administracyjnej.~~
 
 **Art. 35.**
 
-- 1. W przypadku zmiany danych lub informacji zawartych w rejestrze podmiot wpisany do rejestru jest zobowiązany do:
-  - 1) wystąpienia, w terminie 14 dni od dnia zaistnienia zmian, do organu prowadzącego rejestr z wnioskiem o zmianę danych lub informacji – w przypadku danych lub informacji, o których mowa w art. 27 ust. 4 pkt 1–4, 7 i 9;
-  - 2) dokonania zmian za pośrednictwem systemu teleinformatycznego, o którym mowa w art. 62a, w terminie:
-    - a) 3 dni od dnia zaistnienia zmian – w przypadku danych lub informacji, o których mowa w art. 27 ust. 4 pkt 5, 6, 8, 9a i 10,
-    - b) 5 dni roboczych liczonych od pierwszego dnia danego miesiąca, według stanu na ostatni dzień poprzedzającego miesiąca – w przypadku danych lub informacji, o których mowa w art. 27 ust. 4 pkt 11–14.
-- 2. Po otrzymaniu informacji, o której mowa w ust. 1 pkt 1, organ prowadzący rejestr dokonuje zmian w rejestrze oraz z urzędu wydaje podmiotowi wpisanemu do rejestru zaświadczenie, o którym mowa w art. 30, uwzględniające te zmiany.
+- 1. ~~W przypadku zmiany danych lub informacji zawartych w rejestrze podmiot wpisany do rejestru jest zobowiązany do:~~
+  - 1) ~~wystąpienia, w terminie 14 dni od dnia zaistnienia zmian, do organu prowadzącego rejestr z wnioskiem o zmianę danych lub informacji – w przypadku danych lub informacji, o których mowa w art. 27 ust. 4 pkt 1–4, 7 i 9;~~
+  - 2) ~~dokonania zmian za pośrednictwem systemu teleinformatycznego, o którym mowa w art. 62a, w terminie:~~
+    - a) ~~3 dni od dnia zaistnienia zmian – w przypadku danych lub informacji, o których mowa w art. 27 ust. 4 pkt 5, 6, 8, 9a i 10,~~
+    - b) ~~5 dni roboczych liczonych od pierwszego dnia danego miesiąca, według stanu na ostatni dzień poprzedzającego miesiąca – w przypadku danych lub informacji, o których mowa w art. 27 ust. 4 pkt 11–14.~~
+- 2. ~~Po otrzymaniu informacji, o której mowa w ust. 1 pkt 1, organ prowadzący rejestr dokonuje zmian w rejestrze oraz z urzędu wydaje podmiotowi wpisanemu do rejestru zaświadczenie, o którym mowa w art. 30, uwzględniające te zmiany.~~
 
-**Art. 35a.** (uchylony)
+**Art. 35a.** ~~(uchylony)~~
 
 **Art. 35b.**
 
-- 1. Wnioski, o których mowa w art. 28 ust. 1, art. 32 pkt 1 i art. 35 ust. 1 pkt 1, oraz dokumenty, o których mowa w art. 25 ust. 2 i 2a, są składane wyłącznie drogą elektroniczną za pomocą systemu teleinformatycznego, o którym mowa w art. 62a.
-- 2. Wnioski, o których mowa w art. 28 ust. 1, art. 32 pkt 1 i art. 35 ust. 1 pkt 1, składane są zgodnie z wzorami określonymi przez ministra właściwego do spraw rodziny zamieszczonymi w systemie teleinformatycznym, o którym mowa w art. 62a.
-- 3. Wniosek jest składany za pomocą systemu teleinformatycznego, o którym mowa w art. 62a, po zastosowaniu zapewnionych w tym systemie sposobów potwierdzenia pochodzenia oraz integralności przesłanych danych w postaci elektronicznej. Uwierzytelnianie użytkowników w tym systemie wymaga użycia profilu zaufanego, profilu osobistego, innego środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej, o którym mowa w art. 21a ust. 1 pkt 2 lit. a ustawy z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej (Dz. U. z 2024 r. poz. 1725), adekwatnie do poziomu bezpieczeństwa środka identyfikacji elektronicznej wymaganego dla usług świadczonych w tym systemie, danych weryfikowanych za pomocą kwalifikowanego certyfikatu podpisu elektronicznego, jeżeli te dane pozwalają na identyfikację i uwierzytelnienie wymagane w celu realizacji usługi online, albo innych technologii, jeżeli zostaną udostępnione w tym systemie.
-- 4. Do wniosku dołącza się:
-  - 1) oryginały dokumentów, o których mowa w art. 25 ust. 2 i 2a, w postaci elektronicznej lub
-  - 2) elektroniczne kopie dokumentów, o których mowa w art. 25 ust. 2 i 2a, po uwierzytelnieniu ich w sposób określony w ust. 3.
-- 5. W sprawach z wniosków, o których mowa w art. 28 ust. 1, art. 32 pkt 1 i art. 35 ust. 1 pkt 1, wójt, burmistrz lub prezydent miasta doręcza pisma wyłącznie za pomocą systemu teleinformatycznego, o którym mowa w art. 62a.]
-
-## Rozdział 4 **[Dzienny opiekun] <Punkt opieki dziennej>**
+- 1. ~~Wnioski, o których mowa w art. 28 ust. 1, art. 32 pkt 1 i art. 35 ust. 1 pkt 1, oraz dokumenty, o których mowa w art. 25 ust. 2 i 2a, są składane wyłącznie drogą elektroniczną za pomocą systemu teleinformatycznego, o którym mowa w art. 62a.~~
+- 2. ~~Wnioski, o których mowa w art. 28 ust. 1, art. 32 pkt 1 i art. 35 ust. 1 pkt 1, składane są zgodnie z wzorami określonymi przez ministra właściwego do spraw rodziny zamieszczonymi w systemie teleinformatycznym, o którym mowa w art. 62a.~~
+- 3. ~~Wniosek jest składany za pomocą systemu teleinformatycznego, o którym mowa w art. 62a, po zastosowaniu zapewnionych w tym systemie sposobów potwierdzenia pochodzenia oraz integralności przesłanych danych w postaci elektronicznej. Uwierzytelnianie użytkowników w tym systemie wymaga użycia profilu zaufanego, profilu osobistego, innego środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej, o którym mowa w art. 21a ust. 1 pkt 2 lit. a ustawy z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej (Dz. U. z 2024 r. poz. 1725), adekwatnie do poziomu bezpieczeństwa środka identyfikacji elektronicznej wymaganego dla usług świadczonych w tym systemie, danych weryfikowanych za pomocą kwalifikowanego certyfikatu podpisu elektronicznego, jeżeli te dane pozwalają na identyfikację i uwierzytelnienie wymagane w celu realizacji usługi online, albo innych technologii, jeżeli zostaną udostępnione w tym systemie.~~
+- 4. ~~Do wniosku dołącza się:~~
+  - 1) ~~oryginały dokumentów, o których mowa w art. 25 ust. 2 i 2a, w postaci elektronicznej lub~~
+  - 2) ~~elektroniczne kopie dokumentów, o których mowa w art. 25 ust. 2 i 2a, po uwierzytelnieniu ich w sposób określony w ust. 3.~~
+- 5. ~~W sprawach z wniosków, o których mowa w art. 28 ust. 1, art. 32 pkt 1 i art. 35 ust. 1 pkt 1, wójt, burmistrz lub prezydent miasta doręcza pisma wyłącznie za pomocą systemu teleinformatycznego, o którym mowa w art. 62a.]~~
 
 *Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1123): nowe brzmienie tyt. rozdz. 4 i przepis uchylający art. 36*
+
+## Rozdział 4 **[Dzienny opiekun] <Punkt opieki dziennej>**
 
 **Art. 36.**
 
@@ -644,8 +646,6 @@ rodzic” (Dz. U. poz. 858 oraz z 2025 r. poz. 619).]~~
   - 6) ~~wysokość wynagrodzenia oraz sposób i termin jego wypłaty;~~
   - 7) ~~czas, na jaki umowa została zawarta;~~
   - 8) ~~warunki i sposób zmiany, a także rozwiązania umowy.]~~
-
-*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1123): dodane art. 36a i 36b*
 
 **Art. 36a.**
 
@@ -670,8 +670,6 @@ rodzic” (Dz. U. poz. 858 oraz z 2025 r. poz. 619).]~~
   - 8) **czas, na jaki umowa została zawarta;**
   - 9) **warunki i sposób zmiany, a także rozwiązania umowy.**
 
-*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1123): dodane art. 36a i 36b*
-
 **Art. 36b.**
 
 - 1. **Prowadzenie punktu opieki dziennej wymaga wpisu do prowadzonego przez wójta, burmistrza lub prezydenta miasta rejestru, o którym mowa w art. 47i ust. 1, w części dotyczącej danych o punktach opieki dziennej.**
@@ -685,8 +683,6 @@ rodzic” (Dz. U. poz. 858 oraz z 2025 r. poz. 619).]~~
 - 1) zapewnienie dziecku opieki w warunkach bytowych zbliżonych do warunków domowych;
 - 2) zagwarantowanie dziecku właściwej opieki pielęgnacyjnej oraz edukacyjnej, z uwzględnieniem indywidualnych potrzeb dziecka;
 - 3) prowadzenie zajęć opiekuńczo-wychowawczych i edukacyjnych, uwzględniających rozwój psychomotoryczny dziecka, właściwych do wieku dziecka.
-
-*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1123): nowe brzmienia wprow. do wyliczenia w art. 37 i art. 38*
 
 **Art. 38.**
 
@@ -785,8 +781,6 @@ rodzic” (Dz. U. poz. 858 oraz z 2025 r. poz. 619).]~~
 
 - 7. ~~Jeżeli nieprawidłowości, o których mowa w ust. 6, nie zostaną w terminie wyznaczonym przez wójta, burmistrza lub prezydenta miasta usunięte przez podmiot występujący o wpis do wykazu, wójt, burmistrz lub prezydent miasta mogą odmówić wpisu do wykazu. Odmowa wpisu do wykazu następuje w formie decyzji.]~~
 
-*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1123): nowe brzmienie art. 40*
-
 **Art. 40.**
 
 - 1. ~~[Dzienny opiekun prowadzący zajęcia z dziećmi, nad którymi sprawuje opiekę, współpracuje z rodzicami tych dzieci, w szczególności przez prowadzenie konsultacji i udzielanie porad rodzicom w zakresie pracy z dziećmi.~~
@@ -798,14 +792,10 @@ rodzic” (Dz. U. poz. 858 oraz z 2025 r. poz. 619).]~~
 - 2. **Dzienny opiekun informuje rodziców o zasadach udzielania dziecku pierwszej pomocy oraz o standardach opieki określonych w przepisach wydanych na podstawie art. 6c, dotyczących punktu opieki dziennej.**
 - 3. **Rodzice dzieci objętych opieką w punkcie opieki dziennej mogą uczestniczyć w zajęciach prowadzonych w punkcie opieki dziennej, jeżeli zostali poinformowani o zasadach udzielania dziecku pierwszej pomocy oraz o standardach opieki określonych w przepisach wydanych na podstawie art. 6c, dotyczących punktu opieki dziennej.>**
 
-*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1123): dodany art. 40a*
-
 **Art. 40a.**
 
 - 1. **<Dzienny opiekun podczas lub w związku z pełnieniem obowiązków służbowych korzysta z ochrony przewidzianej dla funkcjonariuszy publicznych na zasadach określonych w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny.**
 - 2. **Podmiot, który zatrudnia dziennego opiekuna, jest obowiązany z urzędu występować w obronie tego dziennego opiekuna, gdy ustalone dla niego uprawnienia zostaną naruszone.>**
-
-*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1123): dodany art. 40b*
 
 **Art. 40b.**
 
@@ -813,8 +803,6 @@ rodzic” (Dz. U. poz. 858 oraz z 2025 r. poz. 619).]~~
 - 2. **Zapewnienie dzieciom opieki w przypadku, o którym mowa w ust. 1, odbywa się na podstawie umowy zawartej przez podmiot prowadzący punkt opieki dziennej z dziennym opiekunem zastępującym dziennego opiekuna czasowo niesprawującego opieki nad dziećmi. Do umowy przepisy art. 36a ust. 4 stosuje się odpowiednio.**
 - 3. **O zawartej umowie, o której mowa w ust. 2, oraz o warunkach z niej wynikających podmiot prowadzący punkt opieki dziennej zawiadamia rodziców dzieci, nad którymi dzienny opiekun sprawuje opiekę.**
 - 4. **Podmiot prowadzący punkt opieki dziennej informuje rodziców dzieci, nad którymi dany dzienny opiekun sprawuje opiekę, o terminie czasowego niesprawowania opieki przez tego dziennego opiekuna w związku z jego wypoczynkiem, niepóźniej niż w terminie 14 dni przed planowanym rozpoczęciem wypoczynku.>**
-
-*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1123): dodany art. 40c*
 
 **Art. 40c.**
 
@@ -831,8 +819,6 @@ rodzic” (Dz. U. poz. 858 oraz z 2025 r. poz. 619).]~~
 - 2. ~~[Podmiot zatrudniający dziennego opiekuna jest zobowiązany do zawarcia umowy ubezpieczenia dziennego opiekuna od odpowiedzialności cywilnej oraz opłacania i finansowania składki na to ubezpieczenie.]~~
 - 2. **<Podmiot prowadzący punkt opieki dziennej jest obowiązany do zawarcia umowy ubezpieczenia dziennego opiekuna od odpowiedzialności cywilnej oraz opłacania i finansowania składki na to ubezpieczenie.>**
 - 3. W przypadku gdy dziennego opiekuna zatrudniają podmioty, o których mowa w art. 8 ust. 1 pkt 1, umowa, o której mowa w ust. 2, zawierana jest na zasadach określonych w ustawie z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320 oraz z 2025 r. poz. 620).
-
-*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1123): nowe brzmienie art. 42 oraz dodane art. 42a i 42b*
 
 **Art. 42.**
 
@@ -851,11 +837,7 @@ rodzic” (Dz. U. poz. 858 oraz z 2025 r. poz. 619).]~~
 - 5. **Z zachowaniem zasad określonych w art. 38, w jednym lokalu może być sprawowana opieka nad niewięcej niż 16 dzieci.**
 - 6. **Minister właściwy do spraw rodziny określi, w drodze rozporządzenia, wymagania lokalowe, jakie musi spełniać lokal, w którym ma być prowadzony punkt opieki dziennej, uwzględniając konieczność zapewnienia odpowiedniej jakości opieki sprawowanej nad dziećmi i warunków ochrony przeciwpożarowej.>**
 
-*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1123): nowe brzmienie art. 42 oraz dodane art. 42a i 42b*
-
 **Art. 42a.** **<Podmiot prowadzący punkt opieki dziennej jest obowiązany zapewnić dzieciom objętym opieką w tym punkcie dostęp do miejsca odbywania zajęć na zewnątrz.**
-
-*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1123): nowe brzmienie art. 42 oraz dodane art. 42a i 42b*
 
 **Art. 42b.**
 
@@ -863,11 +845,7 @@ rodzic” (Dz. U. poz. 858 oraz z 2025 r. poz. 619).]~~
 - 2. **W przypadku gdy lokal, w którym będzie prowadzony punkt opieki dziennej, nie spełnia warunków, o których mowa w art. 42 ust. 1, wójt, burmistrz lub prezydent miasta wzywa podmiot występujący o wpis do rejestru, o którym mowa w art. 47i ust. 1, w części dotyczącej danych o punktach opieki dziennej, do usunięcia nieprawidłowości w wyznaczonym terminie.**
 - 3. **Jeżeli nieprawidłowości, o których mowa w ust. 2, nie zostaną w terminie wyznaczonym przez wójta, burmistrza lub prezydenta miasta usunięte przez podmiot występujący o wpis do rejestru, o którym mowa w art. 47i ust. 1, w części dotyczącej danych o punktach opieki dziennej, wójt, burmistrz lub prezydent miasta odmawia wpisu do rejestru. Odmowa wpisu do rejestru, o którym mowa w art. 47i ust. 1, następuje w drodze decyzji.>**
 
-*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1123): przepis uchylający art. 43 i nowe brzmienie art. 44*
-
 **Art. 43.** ~~[Maksymalną wysokość wynagrodzenia dziennego opiekuna zatrudnianego przez jednostki samorządu terytorialnego oraz zasady jego ustalania określa, w drodze uchwały, odpowiednio rada gminy, rada powiatu lub sejmik województwa.]~~
-
-*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1123): przepis uchylający art. 43 i nowe brzmienie art. 44*
 
 **Art. 44.** ~~[Rodzice są zobowiązani do ponoszenia opłat za pobyt oraz wyżywienie dzieci u dziennego opiekuna.]~~
 
@@ -877,8 +855,6 @@ rodzic” (Dz. U. poz. 858 oraz z 2025 r. poz. 619).]~~
 - 2. **Wysokość opłaty za wyżywienie w punkcie opieki dziennej ustala podmiot prowadzący punkt opieki dziennej.>**
 
 **Art. 45.** Podmioty, o których mowa w art. 8 ust. 1 pkt 1, wybierają dziennych opiekunów w sposób otwarty i konkurencyjny.
-
-*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1123): przepis uchylający art. 46-47a*
 
 **Art. 46.**
 
@@ -925,15 +901,11 @@ rodzic” (Dz. U. poz. 858 oraz z 2025 r. poz. 619).]~~
 - 4. ~~Adres będącego osobą fizyczną podmiotu zatrudniającego dziennego opiekuna, jeżeli jest inny niż adres sprawowania opieki przez dziennego opiekuna, informacja o spełnianiu poszczególnych fakultatywnych standardów opieki określonych w przepisach wydanych na podstawie art. 6c oraz dane i informacje, o których mowa w ust. 2 pkt 9–11, nie podlegają ujawnieniu na stronach podmiotowych gminy prowadzącej wykaz i ministra właściwego do spraw rodziny.~~
 - 5. ~~Informacje, o których mowa w ust. 2, są przetwarzane przez ministra właściwego do spraw rodziny w celu umożliwienia prowadzenia wykazu, monitorowania spełniania przez dziennych opiekunów standardów opieki określonych w przepisach wydanych na podstawie art. 6c oraz ustalenia lub weryfikacji prawa do świadczenia „aktywni rodzice w pracy” lub świadczenia „aktywnie w żłobku”, o których mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka – „Aktywny rodzic”, realizacji prawa do tych świadczeń przez Zakład Ubezpieczeń Społecznych, a także monitorowania realizacji tego prawa.~~
 
-*Zmiana: nota nieodczytana*
-
 **Art. 46a.**
 
 - 1. ~~Podmiot zatrudniający dziennego opiekuna zobowiązany jest do zgłaszania dziennych opiekunów do wykazu w terminie 14 dni od dnia zatrudnienia dziennego opiekuna.~~
 - 2. ~~Dzienny opiekun może objąć dziecko opieką najwcześniej w dniu wpisu tego dziennego opiekuna do wykazu.~~
 - 3. ~~Jeżeli organ prowadzący wykaz nie dokona wpisu w terminie, o którym mowa w art. 46b ust. 6a, a od dnia wpływu zgłoszenia do tego organu upłynęło 14 dni, dzienny opiekun może objąć dziecko opieką. Nie dotyczy to przypadku, gdy organ wezwał podmiot zatrudniający dziennego opiekuna do uzupełnienia zgłoszenia, nie później niż przed upływem 7 dni od dnia jego otrzymania. W takiej sytuacji termin, o którym mowa w zdaniu pierwszym, biegnie odpowiednio od dnia wpływu uzupełnienia zgłoszenia.~~
-
-*Zmiana: nota nieodczytana*
 
 **Art. 46b.**
 
@@ -959,11 +931,7 @@ rodzic” (Dz. U. poz. 858 oraz z 2025 r. poz. 619).]~~
   - 1) ~~dokonywania przez podmiot zatrudniający dziennych opiekunów oraz osobę, o której mowa w art. 36 ust. 1 pkt 1, którzy zostali wpisani do wykazu, samodzielnych zmian danych lub informacji, o których mowa w art. 46 ust. 2 pkt 7a i 9–12;~~
   - 2) ~~sporządzania i przekazywania sprawozdań, o których mowa w art. 64 ust. 1.~~
 
-*Zmiana: nota nieodczytana*
-
 **Art. 47.** ~~W przypadku rozwiązania lub wygaśnięcia umowy z dziennym opiekunem następuje wykreślenie dziennego opiekuna z wykazu.~~
-
-*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1123): przepis uchylający art. 46-47a*
 
 **Art. 47a.** ~~W przypadku zmiany danych lub informacji zawartych w wykazie, podmiot zatrudniający dziennego opiekuna oraz osoba, o której mowa w art. 36 ust. 1 pkt 1, zobowiązani są do:~~
 
@@ -971,8 +939,6 @@ rodzic” (Dz. U. poz. 858 oraz z 2025 r. poz. 619).]~~
 - 2) ~~dokonania zmian, za pośrednictwem systemu teleinformatycznego, o którym mowa w art. 62a, w terminie:~~
   - a) ~~3 dni od dnia zaistnienia zmian – w przypadku danych lub informacji, o których mowa w art. 46 ust. 2 pkt 6–8,~~
   - b) ~~5 dni roboczych liczonych od pierwszego dnia danego miesiąca, według stanu na ostatni dzień poprzedzającego miesiąca – w przypadku danych lub informacji, o których mowa w art. 46 ust. 2 pkt 9–12.]~~
-
-*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1123): nowe brzmienie art. 47b*
 
 **Art. 47b.**
 
@@ -988,8 +954,6 @@ rodzic”.~~
 - 2. **Podmiot prowadzący punkt opieki dziennej, który otrzymał świadczenie „aktywnie w żłobku”, o którym mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka – „Aktywny rodzic”, i nie obniżył opłaty rodzica za pobyt dziecka w punkcie opieki dziennej o kwotę otrzymanego świadczenia „aktywnie
 w żłobku”, jest obowiązany do zwrotu tego świadczenia. Przepisy art. 52 ust. 3–6 i 8–10 ustawy z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka – „Aktywny rodzic” stosuje się odpowiednio.>**
 
-*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1123): dodany art. 47c*
-
 **Art. 47c.**
 
 - 1. **<W celu zapewnienia bezpieczeństwa dzieci lub personelu lub ochrony mienia podmiot prowadzący punkt opieki dziennej jest obowiązany wprowadzić szczególny nadzór nad pomieszczeniami punktu opieki dziennej lub terenem wokół punktu opieki dziennej w postaci monitoringu. Przepisy art. 25b ust. 2–5 stosuje się odpowiednio.**
@@ -998,25 +962,27 @@ w żłobku”, jest obowiązany do zwrotu tego świadczenia. Przepisy art. 52 us
 - 4. **Podmiot prowadzący punkt opieki dziennej oznacza pomieszczenia i teren monitorowany w sposób widoczny i czytelny, za pomocą odpowiednich znaków lub ogłoszeń dźwiękowych, niepóźniej niż dzień przed jego uruchomieniem.**
 - 5. **Podmiot prowadzący punkt opieki dziennej wprowadza odpowiednie środki techniczne i organizacyjne w celu ochrony przechowywanych nagrań obrazu oraz danych osobowych dzieci, personelu i innych osób, które w wyniku tych nagrań można zidentyfikować, uzyskanych w wyniku monitoringu.>**
 
-## Rozdział 4a **<Legitymacja służbowa opiekuna w żłobku lub klubie dziecięcym i dziennego opiekuna <Art. 47d. 1. Opiekunowi w żłobku lub klubie dziecięcym, dziennemu opiekunowi zatrudnionemu w punkcie opieki dziennej oraz dziennemu opiekunowi prowadzącemu działalność na własny rachunek wydaje się legitymację służbową, zwaną dalej „legitymacją opiekunki albo opiekuna** małego dziecka”, potwierdzającą zatrudnienie jako opiekun w żłobku lub klubie dziecięcym albo jako dzienny opiekun w punkcie opieki dziennej lub prowadzenie jako dzienny opiekun działalności na własny rachunek oraz poświadczającą prawo do uprawnień, o których mowa w art. 4 ust. 7 pkt 4 lub 5 ustawy z dnia 20 czerwca 1992 r. o uprawnieniach do ulgowych przejazdów środkami publicznego transportu zbiorowego (Dz. U. z 2024 r. poz. 380 oraz z 2026 r. poz. 1123).
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1123): dodane rozdz. 4a i 4b (z wyjątkami)*
 
-- 2. Legitymacja opiekunki albo opiekuna małego dziecka jest udostępniana w postaci dokumentu mobilnego, o którym mowa w art. 2 pkt 7 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717 oraz z 2025 r. poz. 1019), po uwierzytelnieniu osoby zainteresowanej przy użyciu certyfikatu podstawowego, o którym mowa w art. 2 pkt 2 tej ustawy, a w przypadku osób, które nie są uprawnione do dostępu do aplikacji mObywatel, legitymacja jest wydawana w postaci dokumentu z tworzywa sztucznego.
-- 3. Legitymację opiekunki albo opiekuna małego dziecka mającą postać dokumentu z tworzywa sztucznego wydaje minister właściwy do spraw rodziny.
-- 4. Minister właściwy do spraw rodziny zapewnia produkcję i personalizację blankietów legitymacji opiekunki albo opiekuna małego dziecka mających postać dokumentów z tworzywa sztucznego oraz dystrybucję tych legitymacji.
-- 5. Minister właściwy do spraw rodziny może dokonać wyboru podmiotu odpowiedzialnego za wykonanie zadania, o którym mowa w ust. 4. Art. 47e. 1. Legitymacja opiekunki albo opiekuna małego dziecka zawiera:
-  miasta niezgodności treści wniosku, o którym mowa w ust. 1, z danymi, o których mowa w art. 47k pkt 1, 2, pkt 3 lit. a, pkt 4 lit. a i pkt 8, zawartymi w rejestrze, o którym mowa w art. 47i ust. 1, wójt, burmistrz lub prezydent miasta wzywa wnioskodawcę do sprostowania, w terminie 14 dni, danych zawartych we wniosku.
-- 1) imię (imiona) i nazwisko opiekuna w żłobku lub klubie dziecięcym albo dziennego opiekuna;
-- 2) wizerunek twarzy opiekuna w żłobku lub klubie dziecięcym albo dziennego opiekuna;
-- 3) numer legitymacji;
-- 4) datę wydania legitymacji – w przypadku legitymacji mającej postać dokumentu z tworzywa sztucznego;
-- 5) dane organu wydającego legitymację – w przypadku legitymacji mającej postać dokumentu z tworzywa sztucznego. 2. Legitymację opiekunki albo opiekuna małego dziecka wydaje się na czas zatrudnienia jako opiekun w żłobku lub klubie dziecięcym albo jako dzienny opiekun w punkcie opieki dziennej lub na czas prowadzenia jako dzienny opiekun działalności na własny rachunek, z tym że w przypadku legitymacji mającej postać dokumentu z tworzywa sztucznego – niedłużej niż na rok. Art. 47f. 1. Legitymację opiekunki albo opiekuna małego dziecka mającą postać dokumentu z tworzywa sztucznego wydaje się na wniosek opiekuna w żłobku lub klubie dziecięcym albo dziennego opiekuna składany do wójta, burmistrza lub prezydenta miasta. 2. Wniosek, o którym mowa w ust. 1, zawiera: 1) imię (imiona) i nazwisko opiekuna w żłobku lub klubie dziecięcym albo dziennego opiekuna; 2) numer PESEL opiekuna w żłobku lub klubie dziecięcym albo dziennego opiekuna, a w przypadku gdy nie nadano numeru PESEL – numer i serię dokumentu potwierdzającego tożsamość; 3) nazwę i adres żłobka, klubu dziecięcego lub punktu opieki dziennej, w którym jest zatrudniony opiekun albo dzienny opiekun, albo nazwę i adres punktu opieki dziennej, w którym dzienny opiekun prowadzi działalność na własny rachunek; 4) adres do doręczeń; 5) adres poczty elektronicznej opiekuna w żłobku lub klubie dziecięcym albo dziennego opiekuna – o ile posiada. 3. Do wniosku, o którym mowa w ust. 1, opiekun w żłobku lub klubie dziecięcym albo dzienny opiekun dołącza fotografię zgodną z wymogami dla fotografii załączanej do wniosku o wydanie dowodu osobistego na podstawie ustawy z dnia 6 sierpnia 2010 r. o dowodach osobistych (Dz. U. z 2025 r. poz. 1753). 4. Wójt, burmistrz lub prezydent miasta weryfikuje zgodność danych zawartych we wniosku, o którym mowa w ust. 1, z danymi, o których mowa w art. 47k pkt 1, 2, pkt 3 lit. a, pkt 4 lit. a i pkt 8, zawartymi w rejestrze, o którym mowa w art. 47i ust. 1. 5. W przypadku stwierdzenia przez wójta, burmistrza lub prezydenta
-- 6. Jeżeli wnioskodawca nie sprostuje w terminie, o którym mowa w ust. 5, danych zawartych we wniosku, o którym mowa w ust. 1, wójt, burmistrz lub prezydent miasta pozostawia wniosek bez rozpoznania.
-- 7. Jeżeli wójt, burmistrz lub prezydent miasta potwierdzi zgodność danych zawartych we wniosku, o którym mowa w ust. 1, z danymi, o których mowa w art. 47k pkt 1, 2, pkt 3 lit. a, pkt 4 lit. a i pkt 8, zawartymi w rejestrze, o którym mowa w art. 47i ust. 1, przekazuje ten wniosek, wraz z dołączoną do niego fotografią, o której mowa w ust. 3, ministrowi właściwemu do spraw rodziny w celu wydania legitymacji opiekunki albo opiekuna małego dziecka mającej postać dokumentu z tworzywa sztucznego. Art. 47g. 1. Legitymację opiekunki albo opiekuna małego dziecka mającą postać dokumentu z tworzywa sztucznego unieważnia się niezwłocznie w przypadku:
-  z ministrem właściwym do spraw informatyzacji określi, w drodze rozporządzenia, wzór legitymacji opiekunki albo opiekuna małego dziecka oraz sposób unieważnienia legitymacji opiekunki albo opiekuna małego dziecka mającej postać dokumentu z tworzywa sztucznego, uwzględniając konieczność zapewnienia identyfikacji opiekuna w żłobku lub klubie dziecięcym albo dziennego opiekuna, a także konieczność właściwego zabezpieczenia legitymacji opiekunki albo opiekuna małego dziecka przed jej przerobieniem lub podrobieniem.>
-- 1) utraty zatrudnienia przez opiekuna w żłobku lub klubie dziecięcym albo dziennego opiekuna;
-- 2) wykreślenia z rejestru, o którym mowa w art. 47i ust. 1, żłobka, klubu dziecięcego albo punktu opieki dziennej, w których opiekun w żłobku lub klubie dziecięcym albo dzienny opiekun sprawują opiekę nad dzieckiem;
-- 3) błędu w numerze legitymacji;
-- 4) zmiany imienia lub nazwiska opiekuna w żłobku lub klubie dziecięcym albo dziennego opiekuna. 2. W przypadku gdy legitymacja opiekunki albo opiekuna małego dziecka mająca postać dokumentu z tworzywa sztucznego zostanie zgubiona, skradziona lub w inny sposób utracona, minister właściwy do spraw rodziny wydaje duplikat legitymacji, za zwrotem kosztów jej wytworzenia wnoszonych na rachunek bankowy urzędu obsługującego ministra właściwego do spraw rodziny. Przepisy art. 47f stosuje się. 3. W przypadkach, o których mowa w ust. 1 lub 2, dotychczas posiadana legitymacja opiekunki albo opiekuna małego dziecka mająca postać dokumentu z tworzywa sztucznego podlega zwrotowi do wójta, burmistrza lub prezydenta miasta, który weryfikował wniosek o jej wydanie, a następnie podlega unieważnieniu przez tego wójta, burmistrza lub prezydenta miasta. 4. W przypadku unieważnienia legitymacji opiekunki albo opiekuna małego dziecka z przyczyn określonych w ust. 1 pkt 3 lub 4 opiekunowi w żłobku lub klubie dziecięcym albo dziennemu opiekunowi wydaje się nową legitymację. Art. 47h. Minister właściwy do spraw rodziny w porozumieniu
+## Rozdział 4a **<Legitymacja służbowa opiekuna w żłobku lub klubie dziecięcym i dziennego opiekuna <Art. 47d. 1. Opiekunowi w żłobku lub klubie dziecięcym, dziennemu opiekunowi zatrudnionemu w punkcie opieki dziennej oraz dziennemu opiekunowi prowadzącemu działalność na własny rachunek wydaje się legitymację służbową, zwaną dalej „legitymacją opiekunki albo opiekuna** **małego dziecka”, potwierdzającą zatrudnienie jako opiekun w żłobku lub klubie dziecięcym albo jako dzienny opiekun w punkcie opieki dziennej lub prowadzenie jako dzienny opiekun działalności na własny rachunek oraz poświadczającą prawo do uprawnień, o których mowa w art. 4 ust. 7 pkt 4 lub 5 ustawy z dnia 20 czerwca 1992 r. o uprawnieniach do ulgowych przejazdów środkami publicznego transportu zbiorowego (Dz. U. z 2024 r. poz. 380 oraz z 2026 r. poz. 1123).**
+
+- 2. **Legitymacja opiekunki albo opiekuna małego dziecka jest udostępniana w postaci dokumentu mobilnego, o którym mowa w art. 2 pkt 7 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717 oraz z 2025 r. poz. 1019), po uwierzytelnieniu osoby zainteresowanej przy użyciu certyfikatu podstawowego, o którym mowa w art. 2 pkt 2 tej ustawy, a w przypadku osób, które nie są uprawnione do dostępu do aplikacji mObywatel, legitymacja jest wydawana w postaci dokumentu z tworzywa sztucznego.**
+- 3. **Legitymację opiekunki albo opiekuna małego dziecka mającą postać dokumentu z tworzywa sztucznego wydaje minister właściwy do spraw rodziny.**
+- 4. **Minister właściwy do spraw rodziny zapewnia produkcję i personalizację blankietów legitymacji opiekunki albo opiekuna małego dziecka mających postać dokumentów z tworzywa sztucznego oraz dystrybucję tych legitymacji.**
+- 5. **Minister właściwy do spraw rodziny może dokonać wyboru podmiotu odpowiedzialnego za wykonanie zadania, o którym mowa w ust. 4. Art. 47e. 1. Legitymacja opiekunki albo opiekuna małego dziecka zawiera:**
+  **miasta niezgodności treści wniosku, o którym mowa w ust. 1, z danymi, o których mowa w art. 47k pkt 1, 2, pkt 3 lit. a, pkt 4 lit. a i pkt 8, zawartymi w rejestrze, o którym mowa w art. 47i ust. 1, wójt, burmistrz lub prezydent miasta wzywa wnioskodawcę do sprostowania, w terminie 14 dni, danych zawartych we wniosku.**
+- 1) **imię (imiona) i nazwisko opiekuna w żłobku lub klubie dziecięcym albo dziennego opiekuna;**
+- 2) **wizerunek twarzy opiekuna w żłobku lub klubie dziecięcym albo dziennego opiekuna;**
+- 3) **numer legitymacji;**
+- 4) **datę wydania legitymacji – w przypadku legitymacji mającej postać dokumentu z tworzywa sztucznego;**
+- 5) **dane organu wydającego legitymację – w przypadku legitymacji mającej postać dokumentu z tworzywa sztucznego. 2. Legitymację opiekunki albo opiekuna małego dziecka wydaje się na czas zatrudnienia jako opiekun w żłobku lub klubie dziecięcym albo jako dzienny opiekun w punkcie opieki dziennej lub na czas prowadzenia jako dzienny opiekun działalności na własny rachunek, z tym że w przypadku legitymacji mającej postać dokumentu z tworzywa sztucznego – niedłużej niż na rok. Art. 47f. 1. Legitymację opiekunki albo opiekuna małego dziecka mającą postać dokumentu z tworzywa sztucznego wydaje się na wniosek opiekuna w żłobku lub klubie dziecięcym albo dziennego opiekuna składany do wójta, burmistrza lub prezydenta miasta. 2. Wniosek, o którym mowa w ust. 1, zawiera: 1) imię (imiona) i nazwisko opiekuna w żłobku lub klubie dziecięcym albo dziennego opiekuna; 2) numer PESEL opiekuna w żłobku lub klubie dziecięcym albo dziennego opiekuna, a w przypadku gdy nie nadano numeru PESEL – numer i serię dokumentu potwierdzającego tożsamość; 3) nazwę i adres żłobka, klubu dziecięcego lub punktu opieki dziennej, w którym jest zatrudniony opiekun albo dzienny opiekun, albo nazwę i adres punktu opieki dziennej, w którym dzienny opiekun prowadzi działalność na własny rachunek; 4) adres do doręczeń; 5) adres poczty elektronicznej opiekuna w żłobku lub klubie dziecięcym albo dziennego opiekuna – o ile posiada. 3. Do wniosku, o którym mowa w ust. 1, opiekun w żłobku lub klubie dziecięcym albo dzienny opiekun dołącza fotografię zgodną z wymogami dla fotografii załączanej do wniosku o wydanie dowodu osobistego na podstawie ustawy z dnia 6 sierpnia 2010 r. o dowodach osobistych (Dz. U. z 2025 r. poz. 1753). 4. Wójt, burmistrz lub prezydent miasta weryfikuje zgodność danych zawartych we wniosku, o którym mowa w ust. 1, z danymi, o których mowa w art. 47k pkt 1, 2, pkt 3 lit. a, pkt 4 lit. a i pkt 8, zawartymi w rejestrze, o którym mowa w art. 47i ust. 1. 5. W przypadku stwierdzenia przez wójta, burmistrza lub prezydenta**
+- 6. **Jeżeli wnioskodawca nie sprostuje w terminie, o którym mowa w ust. 5, danych zawartych we wniosku, o którym mowa w ust. 1, wójt, burmistrz lub prezydent miasta pozostawia wniosek bez rozpoznania.**
+- 7. **Jeżeli wójt, burmistrz lub prezydent miasta potwierdzi zgodność danych zawartych we wniosku, o którym mowa w ust. 1, z danymi, o których mowa w art. 47k pkt 1, 2, pkt 3 lit. a, pkt 4 lit. a i pkt 8, zawartymi w rejestrze, o którym mowa w art. 47i ust. 1, przekazuje ten wniosek, wraz z dołączoną do niego fotografią, o której mowa w ust. 3, ministrowi właściwemu do spraw rodziny w celu wydania legitymacji opiekunki albo opiekuna małego dziecka mającej postać dokumentu z tworzywa sztucznego. Art. 47g. 1. Legitymację opiekunki albo opiekuna małego dziecka mającą postać dokumentu z tworzywa sztucznego unieważnia się niezwłocznie w przypadku:**
+  **z ministrem właściwym do spraw informatyzacji określi, w drodze rozporządzenia, wzór legitymacji opiekunki albo opiekuna małego dziecka oraz sposób unieważnienia legitymacji opiekunki albo opiekuna małego dziecka mającej postać dokumentu z tworzywa sztucznego, uwzględniając konieczność zapewnienia identyfikacji opiekuna w żłobku lub klubie dziecięcym albo dziennego opiekuna, a także konieczność właściwego zabezpieczenia legitymacji opiekunki albo opiekuna małego dziecka przed jej przerobieniem lub podrobieniem.>**
+- 1) **utraty zatrudnienia przez opiekuna w żłobku lub klubie dziecięcym albo dziennego opiekuna;**
+- 2) **wykreślenia z rejestru, o którym mowa w art. 47i ust. 1, żłobka, klubu dziecięcego albo punktu opieki dziennej, w których opiekun w żłobku lub klubie dziecięcym albo dzienny opiekun sprawują opiekę nad dzieckiem;**
+- 3) **błędu w numerze legitymacji;**
+- 4) **zmiany imienia lub nazwiska opiekuna w żłobku lub klubie dziecięcym albo dziennego opiekuna. 2. W przypadku gdy legitymacja opiekunki albo opiekuna małego dziecka mająca postać dokumentu z tworzywa sztucznego zostanie zgubiona, skradziona lub w inny sposób utracona, minister właściwy do spraw rodziny wydaje duplikat legitymacji, za zwrotem kosztów jej wytworzenia wnoszonych na rachunek bankowy urzędu obsługującego ministra właściwego do spraw rodziny. Przepisy art. 47f stosuje się. 3. W przypadkach, o których mowa w ust. 1 lub 2, dotychczas posiadana legitymacja opiekunki albo opiekuna małego dziecka mająca postać dokumentu z tworzywa sztucznego podlega zwrotowi do wójta, burmistrza lub prezydenta miasta, który weryfikował wniosek o jej wydanie, a następnie podlega unieważnieniu przez tego wójta, burmistrza lub prezydenta miasta. 4. W przypadku unieważnienia legitymacji opiekunki albo opiekuna małego dziecka z przyczyn określonych w ust. 1 pkt 3 lub 4 opiekunowi w żłobku lub klubie dziecięcym albo dziennemu opiekunowi wydaje się nową legitymację. Art. 47h. Minister właściwy do spraw rodziny w porozumieniu**
 
 ## Rozdział 4b **Rejestr instytucji opieki nad dziećmi w wieku do lat 3**
 
@@ -1460,89 +1426,91 @@ niającą”.
   - 1) do 25 lutego za okres od 1 lipca do 31 grudnia;
   - 2) do 25 sierpnia za okres od 1 stycznia do 30 czerwca.
 
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1123): dodany rozdz. 6a*
+
 ## Rozdział 6a **<Opiekunka i Opiekun Małego Dziecka**
 
-**Art. 53a.** Przez opiekunkę albo opiekuna małego dziecka, o których mowa w niniejszym rozdziale, rozumie się osobę zatrudnioną do wykonywania pracy lub świadczenia usług w żłobku, klubie dziecięcym lub punkcie opieki dziennej.
+**Art. 53a.** **Przez opiekunkę albo opiekuna małego dziecka, o których mowa w niniejszym rozdziale, rozumie się osobę zatrudnioną do wykonywania pracy lub świadczenia usług w żłobku, klubie dziecięcym lub punkcie opieki dziennej.**
 
-**Art. 53b.** Dzień 4 kwietnia ustanawia się Dniem Opiekunki i Opiekuna Małego Dziecka.
+**Art. 53b.** **Dzień 4 kwietnia ustanawia się Dniem Opiekunki i Opiekuna Małego Dziecka.**
 
 **Art. 53c.**
 
-- 1. Opiekunce i opiekunowi małego dziecka, a w uzasadnionych przypadkach – także innym osobom, za szczególne zasługi oraz wybitne, nowatorskie rozwiązania i zaangażowanie w obszarze sprawowania opieki nad dziećmi w wieku do lat 3 lub wybitne osiągnięcia w pracy edukacyjno-wychowawczo-opiekuńczej w obszarze opieki nad dziećmi w wieku do lat 3 może zostać przyznana nagroda pieniężna, zwana dalej „nagrodą”.
-- 2. Nagroda może zostać przyznana w szczególności:
-  - 1) autorom wybitnych prac pedagogicznych lub popularnonaukowych w dziedzinie rozwoju małego dziecka;
-  - 2) autorom programu wspierania rodzin dzieci w wieku do lat 3 w podnoszeniu kompetencji rodzicielskich;
-  - 3) opiekunkom i opiekunom małego dziecka inicjującym i podejmującym nowatorskie formy i metody pracy edukacyjnej z dziećmi w wieku do lat 3;
-  - 4) opiekunkom i opiekunom małego dziecka, których działalność w sposób wyróżniający się przyczynia się do podnoszenia jakości opieki wczesnodziecięcej;
-  - 5) opiekunkom i opiekunom małego dziecka, których działalność przyczynia się do zwiększenia świadomości lokalnej w zakresie znaczenia i metod rozwoju poznawczego, emocjonalnego i fizycznego dziecka;
-  - 6) osobom współpracującym z administracją rządową i samorządową oraz z innymi podmiotami w zakresie zapewnienia dostępu do wysokiej jakości usług opieki nad dziećmi w wieku do lat 3.
-- 3. Nagroda nie może zostać przyznana osobie, która:
-  - 1) została skazana prawomocnym wyrokiem za przestępstwo umyślne na karę pozbawienia wolności, aresztu wojskowego lub dożywotniego pozbawienia wolności lub
-  - 2) figuruje w bazie danych Rejestru Sprawców Przestępstw na Tle Seksualnym z dostępem ograniczonym lub bazie danych Rejestru osób, w stosunku do których Państwowa Komisja do spraw przeciwdziałania wykorzystaniu seksualnemu małoletnich poniżej lat 15 wydała postanowienie o wpisie w Rejestrze.
+- 1. **Opiekunce i opiekunowi małego dziecka, a w uzasadnionych przypadkach – także innym osobom, za szczególne zasługi oraz wybitne, nowatorskie rozwiązania i zaangażowanie w obszarze sprawowania opieki nad dziećmi w wieku do lat 3 lub wybitne osiągnięcia w pracy edukacyjno-wychowawczo-opiekuńczej w obszarze opieki nad dziećmi w wieku do lat 3 może zostać przyznana nagroda pieniężna, zwana dalej „nagrodą”.**
+- 2. **Nagroda może zostać przyznana w szczególności:**
+  - 1) **autorom wybitnych prac pedagogicznych lub popularnonaukowych w dziedzinie rozwoju małego dziecka;**
+  - 2) **autorom programu wspierania rodzin dzieci w wieku do lat 3 w podnoszeniu kompetencji rodzicielskich;**
+  - 3) **opiekunkom i opiekunom małego dziecka inicjującym i podejmującym nowatorskie formy i metody pracy edukacyjnej z dziećmi w wieku do lat 3;**
+  - 4) **opiekunkom i opiekunom małego dziecka, których działalność w sposób wyróżniający się przyczynia się do podnoszenia jakości opieki wczesnodziecięcej;**
+  - 5) **opiekunkom i opiekunom małego dziecka, których działalność przyczynia się do zwiększenia świadomości lokalnej w zakresie znaczenia i metod rozwoju poznawczego, emocjonalnego i fizycznego dziecka;**
+  - 6) **osobom współpracującym z administracją rządową i samorządową oraz z innymi podmiotami w zakresie zapewnienia dostępu do wysokiej jakości usług opieki nad dziećmi w wieku do lat 3.**
+- 3. **Nagroda nie może zostać przyznana osobie, która:**
+  - 1) **została skazana prawomocnym wyrokiem za przestępstwo umyślne na karę pozbawienia wolności, aresztu wojskowego lub dożywotniego pozbawienia wolności lub**
+  - 2) **figuruje w bazie danych Rejestru Sprawców Przestępstw na Tle Seksualnym z dostępem ograniczonym lub bazie danych Rejestru osób, w stosunku do których Państwowa Komisja do spraw przeciwdziałania wykorzystaniu seksualnemu małoletnich poniżej lat 15 wydała postanowienie o wpisie w Rejestrze.**
 
-**Art. 53d.** Nagrodę może przyznać minister właściwy do spraw rodziny, wojewoda, wójt, burmistrz lub prezydent miasta – z własnej inicjatywy albo na wniosek osób lub podmiotów określonych w art. 53f.
+**Art. 53d.** **Nagrodę może przyznać minister właściwy do spraw rodziny, wojewoda, wójt, burmistrz lub prezydent miasta – z własnej inicjatywy albo na wniosek osób lub podmiotów określonych w art. 53f.**
 
 **Art. 53e.**
 
-- 1. Nagroda jest przyznawana w wysokości niewyższej niż:
-  - 1) dwukrotność minimalnego wynagrodzenia za pracę, o którym mowa w ustawie z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773) – w przypadku nagrody przyznawanej przez ministra właściwego do spraw rodziny;
-  - 2) półtorakrotność minimalnego wynagrodzenia za pracę, o którym mowa w ustawie z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę – w przypadku nagrody przyznawanej przez wojewodę;
-  - 3) określona w uchwale rady gminy – w przypadku nagrody przyznawanej przez wójta, burmistrza lub prezydenta miasta.
-- 2. Rada gminy określa w drodze uchwały maksymalną wysokość nagrody.
+- 1. **Nagroda jest przyznawana w wysokości niewyższej niż:**
+  - 1) **dwukrotność minimalnego wynagrodzenia za pracę, o którym mowa w ustawie z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773) – w przypadku nagrody przyznawanej przez ministra właściwego do spraw rodziny;**
+  - 2) **półtorakrotność minimalnego wynagrodzenia za pracę, o którym mowa w ustawie z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę – w przypadku nagrody przyznawanej przez wojewodę;**
+  - 3) **określona w uchwale rady gminy – w przypadku nagrody przyznawanej przez wójta, burmistrza lub prezydenta miasta.**
+- 2. **Rada gminy określa w drodze uchwały maksymalną wysokość nagrody.**
 
 **Art. 53f.**
 
-- 1. Wniosek o przyznanie nagrody przez ministra właściwego do spraw rodziny mogą złożyć:
-  - 1) wojewoda;
-  - 2) marszałek województwa;
-  - 3) starosta;
-  - 4) wójt, burmistrz lub prezydent miasta;
-  - 5) organy organizacji pozarządowych, działających od co najmniej 5 lat w obszarze opieki nad dziećmi w wieku do lat 3.
-- 2. Wniosek o przyznanie nagrody przez wojewodę mogą złożyć:
-  - 1) marszałek województwa;
-  - 2) starosta;
-  - 3) wójt, burmistrz lub prezydent miasta;
-  - 4) organy organizacji pozarządowych, działających od co najmniej 5 lat w obszarze opieki nad dziećmi w wieku do lat 3.
-- 3. Wniosek o przyznanie nagrody przez wójta, burmistrza lub prezydenta miasta mogą złożyć:
-  - 1) organy organizacji pozarządowych, działających od co najmniej 5 lat w obszarze opieki nad dziećmi w wieku do lat 3;
-  - 2) dyrektor żłobka prowadzonego na terenie gminy, której organem wykonawczym jest wójt, burmistrz lub prezydent miasta rozpatrujący wniosek – w przypadku gdy wniosek dotyczy opiekuna zatrudnionego w żłobku, którym kieruje ten dyrektor;
-  - 3) osoba kierująca pracą klubu dziecięcego prowadzonego na terenie gminy, której organem wykonawczym jest wójt, burmistrz lub prezydent miasta rozpatrujący wniosek – w przypadku gdy wniosek dotyczy opiekuna zatrudnionego w klubie dziecięcym, którym kieruje ta osoba;
-  - 4) podmiot, który zatrudnia dziennego opiekuna na terenie gminy, której organem wykonawczym jest wójt, burmistrz lub prezydent miasta rozpatrujący wniosek – w przypadku gdy wniosek dotyczy dziennego opiekuna zatrudnionego przez ten podmiot.
-- 4. Wniosek podmiotów, o których mowa w ust. 1 pkt 5 i ust. 2 pkt 4, wymaga pozytywnej opinii:
-  - 1) wojewody – w przypadku nagrody przyznawanej przez ministra właściwego do spraw rodziny;
-  - 2) odpowiednio wójta, burmistrza lub prezydenta miasta – w przypadku nagrody przyznawanej przez wojewodę.
+- 1. **Wniosek o przyznanie nagrody przez ministra właściwego do spraw rodziny mogą złożyć:**
+  - 1) **wojewoda;**
+  - 2) **marszałek województwa;**
+  - 3) **starosta;**
+  - 4) **wójt, burmistrz lub prezydent miasta;**
+  - 5) **organy organizacji pozarządowych, działających od co najmniej 5 lat w obszarze opieki nad dziećmi w wieku do lat 3.**
+- 2. **Wniosek o przyznanie nagrody przez wojewodę mogą złożyć:**
+  - 1) **marszałek województwa;**
+  - 2) **starosta;**
+  - 3) **wójt, burmistrz lub prezydent miasta;**
+  - 4) **organy organizacji pozarządowych, działających od co najmniej 5 lat w obszarze opieki nad dziećmi w wieku do lat 3.**
+- 3. **Wniosek o przyznanie nagrody przez wójta, burmistrza lub prezydenta miasta mogą złożyć:**
+  - 1) **organy organizacji pozarządowych, działających od co najmniej 5 lat w obszarze opieki nad dziećmi w wieku do lat 3;**
+  - 2) **dyrektor żłobka prowadzonego na terenie gminy, której organem wykonawczym jest wójt, burmistrz lub prezydent miasta rozpatrujący wniosek – w przypadku gdy wniosek dotyczy opiekuna zatrudnionego w żłobku, którym kieruje ten dyrektor;**
+  - 3) **osoba kierująca pracą klubu dziecięcego prowadzonego na terenie gminy, której organem wykonawczym jest wójt, burmistrz lub prezydent miasta rozpatrujący wniosek – w przypadku gdy wniosek dotyczy opiekuna zatrudnionego w klubie dziecięcym, którym kieruje ta osoba;**
+  - 4) **podmiot, który zatrudnia dziennego opiekuna na terenie gminy, której organem wykonawczym jest wójt, burmistrz lub prezydent miasta rozpatrujący wniosek – w przypadku gdy wniosek dotyczy dziennego opiekuna zatrudnionego przez ten podmiot.**
+- 4. **Wniosek podmiotów, o których mowa w ust. 1 pkt 5 i ust. 2 pkt 4, wymaga pozytywnej opinii:**
+  - 1) **wojewody – w przypadku nagrody przyznawanej przez ministra właściwego do spraw rodziny;**
+  - 2) **odpowiednio wójta, burmistrza lub prezydenta miasta – w przypadku nagrody przyznawanej przez wojewodę.**
 
 **Art. 53g.**
 
-- 1. Wniosek o przyznanie nagrody zawiera:
-  - 1) dane osoby, której dotyczy wniosek:
-    - a) imię (imiona) i nazwisko,
-    - b) miejsce pracy lub miejsce prowadzonej działalności wraz z adresem,
-    - c) stanowisko,
-    - d) staż pracy;
-  - 2) dane wnioskodawcy:
-    - a) imię i nazwisko albo nazwę organu lub organizacji pozarządowej,
-    - b) adres,
-    - c) numer telefonu;
-  - 3) uzasadnienie wniosku zawierające opis działalności i osiągnięć kandydata zgłoszonego do przyznania nagrody.
+- 1. **Wniosek o przyznanie nagrody zawiera:**
+  - 1) **dane osoby, której dotyczy wniosek:**
+    - a) **imię (imiona) i nazwisko,**
+    - b) **miejsce pracy lub miejsce prowadzonej działalności wraz z adresem,**
+    - c) **stanowisko,**
+    - d) **staż pracy;**
+  - 2) **dane wnioskodawcy:**
+    - a) **imię i nazwisko albo nazwę organu lub organizacji pozarządowej,**
+    - b) **adres,**
+    - c) **numer telefonu;**
+  - 3) **uzasadnienie wniosku zawierające opis działalności i osiągnięć kandydata zgłoszonego do przyznania nagrody.**
 
-**Art. 53h.** Nagrodę przyznaje się wraz z pisemną informacją o powodach przyznania tej nagrody oraz o jej wysokości.
+**Art. 53h.** **Nagrodę przyznaje się wraz z pisemną informacją o powodach przyznania tej nagrody oraz o jej wysokości.**
 
-**Art. 53i.** Nagrodę mogą przyznać wojewoda, wójt, burmistrz lub prezydent miasta właściwi ze względu na miejsce zamieszkania osoby lub zatrudnienia osoby, której jest przyznawana nagroda.
+**Art. 53i.** **Nagrodę mogą przyznać wojewoda, wójt, burmistrz lub prezydent miasta właściwi ze względu na miejsce zamieszkania osoby lub zatrudnienia osoby, której jest przyznawana nagroda.**
 
-**Art. 53j.** Minister właściwy do spraw rodziny określi, w drodze rozporządzenia:
+**Art. 53j.** **Minister właściwy do spraw rodziny określi, w drodze rozporządzenia:**
 
-  – mając na uwadze potrzebę uhonorowania pracy oraz zaangażowania opiekunek i opiekunów małego dziecka lub innych osób, którzy swoją działalnością szczególnie zasłużyli się w obszarze opieki nad dziećmi w wieku do lat 3, potrzebę sprawnego i rzetelnego prowadzenia postępowania w sprawie o przyznanie nagrody, jak również uwzględniając uroczysty charakter aktu wręczenia pisemnej informacji o przyznaniu nagrody oraz potrzebę jej sprawnego przekazania.
-- 1) sposób i tryb składania wniosku o przyznanie nagrody,
-- 2) sposób postępowania w sprawach o przyznanie nagrody,
-- 3) sposób wręczania pisemnej informacji o przyznaniu nagrody,
-- 4) sposób przekazania nagrody
+  **– mając na uwadze potrzebę uhonorowania pracy oraz zaangażowania opiekunek i opiekunów małego dziecka lub innych osób, którzy swoją działalnością szczególnie zasłużyli się w obszarze opieki nad dziećmi w wieku do lat 3, potrzebę sprawnego i rzetelnego prowadzenia postępowania w sprawie o przyznanie nagrody, jak również uwzględniając uroczysty charakter aktu wręczenia pisemnej informacji o przyznaniu nagrody oraz potrzebę jej sprawnego przekazania.**
+- 1) **sposób i tryb składania wniosku o przyznanie nagrody,**
+- 2) **sposób postępowania w sprawach o przyznanie nagrody,**
+- 3) **sposób wręczania pisemnej informacji o przyznaniu nagrody,**
+- 4) **sposób przekazania nagrody**
 
-**Art. 53k.** W sprawach o przyznanie nagrody nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).>
-
-## Rozdział 7 **[Nadzór nad żłobkami, klubami dziecięcymi oraz dziennymi opiekunami] <Nadzór nad żłobkami, klubami dziecięcymi oraz punktami opieki dzienne>**
+**Art. 53k.** **W sprawach o przyznanie nagrody nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).>**
 
 *Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1123): nowe brzmienie tyt. rozdz. 7 i art. 54*
+
+## Rozdział 7 **[Nadzór nad żłobkami, klubami dziecięcymi oraz dziennymi opiekunami] <Nadzór nad żłobkami, klubami dziecięcymi oraz punktami opieki dzienne>**
 
 **Art. 54.**
 
@@ -1596,8 +1564,6 @@ rodzic”,**
 
   - 3) ~~[dostępu do dokumentacji pracowniczej osób zatrudnionych w nadzorowanych żłobkach lub klubach dziecięcych lub zatrudnionych przez podmiot zatrudniający dziennego opiekuna.]~~
   - 3) **<dostępu do związanej z wykonywanymi obowiązkami służbowymi dokumentacji pracowniczej osób zatrudnionych w nadzorowanych żłobkach, klubach dziecięcych lub punktach opieki dziennej.>**
-
-*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1123): nowe brzmienia pkt 3 w ust. 2 w art. 56 i art. 57*
 
 **Art. 57.**
 
