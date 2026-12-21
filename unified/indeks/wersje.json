@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-18T10:02:26+00:00",
+  "wygenerowano": "2026-12-21T10:55:50+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": {
     "DU/2025/621": [
@@ -10037,7 +10037,7 @@
     "DU/2001/1070": [
       {
         "wersja": 1,
-        "aktualna": true,
+        "aktualna": false,
         "od": "2026-12-05T21:11:37+00:00",
         "do": "2026-12-05T21:11:41+00:00",
         "sha256": "8c8ea5bd527da5b5b3de2fcb20c5eb138d7af8d6b7250a674efc44c6af8f20a5",
@@ -10046,9 +10046,25 @@
         "daty_szacowane": false,
         "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 334, 1907, z 2025 r. poz. 526, 820, 1172, 1178, 1609, z 2026 r. poz. 26, 370, 1123.",
         "jednostek": 2095,
+        "md": "akty/DU/2001/1070/wersje/1.md",
+        "jsonl": "akty/DU/2001/1070/wersje/1.jsonl",
+        "roznice": null
+      },
+      {
+        "wersja": 2,
+        "aktualna": true,
+        "od": "2026-12-21T10:53:38+00:00",
+        "do": "2026-12-21T10:53:44+00:00",
+        "sha256": "a137efea3fa4c81db3842dae744e83357e251f1decf62635a1598cc763569a0f",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/1070/text/U/D20011070Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-18T12:24:54",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 334, 1907, z 2025 r. poz. 526, 820, 1172, 1178, 1609, z 2026 r. poz. 26, 370, 1123, 1621.",
+        "jednostek": 2107,
         "md": "akty/DU/2001/1070/akt.md",
         "jsonl": "akty/DU/2001/1070/jednostki.jsonl",
-        "roznice": null
+        "roznice": "akty/DU/2001/1070/roznice/1_2.md",
+        "roznice_json": "akty/DU/2001/1070/roznice/1_2.json"
       }
     ],
     "DU/2001/1051": [
@@ -10324,7 +10340,7 @@
       },
       {
         "wersja": 2,
-        "aktualna": true,
+        "aktualna": false,
         "od": "2026-12-10T18:35:59+00:00",
         "do": "2026-12-10T18:36:05+00:00",
         "sha256": "7af1aaade68da5a9b0c376d530513ff151ad05c9a3555e265a0b37ced30b2b87",
@@ -10333,10 +10349,26 @@
         "daty_szacowane": false,
         "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1453, 1604.",
         "jednostek": 4202,
-        "md": "akty/DU/2001/627/akt.md",
-        "jsonl": "akty/DU/2001/627/jednostki.jsonl",
+        "md": "akty/DU/2001/627/wersje/2.md",
+        "jsonl": "akty/DU/2001/627/wersje/2.jsonl",
         "roznice": "akty/DU/2001/627/roznice/1_2.md",
         "roznice_json": "akty/DU/2001/627/roznice/1_2.json"
+      },
+      {
+        "wersja": 3,
+        "aktualna": true,
+        "od": "2026-12-21T10:52:42+00:00",
+        "do": "2026-12-21T10:52:47+00:00",
+        "sha256": "7fdaea4894854e703059fb0d8cf39ab49654f458bfbaad5c0b8cc7478fc579ea",
+        "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/627/text/U/D20010627Lj.pdf",
+        "data_zmiany_w_zrodle": "2026-12-18T12:29:41",
+        "daty_szacowane": false,
+        "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1453, 1604, 1632.",
+        "jednostek": 4209,
+        "md": "akty/DU/2001/627/akt.md",
+        "jsonl": "akty/DU/2001/627/jednostki.jsonl",
+        "roznice": "akty/DU/2001/627/roznice/2_3.md",
+        "roznice_json": "akty/DU/2001/627/roznice/2_3.json"
       }
     ],
     "DU/2001/539": [
@@ -11748,7 +11780,7 @@
         "wersja": 1,
         "aktualna": true,
         "od": "2026-12-05T20:40:01+00:00",
-        "do": "2026-12-09T11:54:44+00:00",
+        "do": "2026-12-21T10:51:30+00:00",
         "sha256": "b3dfdcdee4b6c3d1dce39024c67c0d89b4c46af9a8c9e1cff997ca4aed6edf3f",
         "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/679/text/U/D19970679Lj.pdf",
         "data_zmiany_w_zrodle": "2026-11-09T10:18:22",

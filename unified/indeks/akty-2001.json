@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-18T10:02:26+00:00",
+  "wygenerowano": "2026-12-21T10:55:50+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -28,14 +28,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2001,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 334, 1907, z 2025 r. poz. 526, 820, 1172, 1178, 1609, z 2026 r. poz. 26, 370, 1123.",
-      "jednostek": 2095,
-      "sha256": "8c8ea5bd527da5b5b3de2fcb20c5eb138d7af8d6b7250a674efc44c6af8f20a5",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 334, 1907, z 2025 r. poz. 526, 820, 1172, 1178, 1609, z 2026 r. poz. 26, 370, 1123, 1621.",
+      "jednostek": 2107,
+      "sha256": "a137efea3fa4c81db3842dae744e83357e251f1decf62635a1598cc763569a0f",
       "katalog": "akty/DU/2001/1070",
       "md": "akty/DU/2001/1070/akt.md",
       "json": "akty/DU/2001/1070/akt.json",
       "jednostki": "akty/DU/2001/1070/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2001/1071",
@@ -487,14 +487,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2001,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1453, 1604.",
-      "jednostek": 4202,
-      "sha256": "7af1aaade68da5a9b0c376d530513ff151ad05c9a3555e265a0b37ced30b2b87",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1453, 1604, 1632.",
+      "jednostek": 4209,
+      "sha256": "7fdaea4894854e703059fb0d8cf39ab49654f458bfbaad5c0b8cc7478fc579ea",
       "katalog": "akty/DU/2001/627",
       "md": "akty/DU/2001/627/akt.md",
       "json": "akty/DU/2001/627/akt.json",
       "jednostki": "akty/DU/2001/627/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 3
     },
     {
       "id": "DU/2001/636",

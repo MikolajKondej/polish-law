@@ -3,7 +3,7 @@ id: "DU/2001/1070"
 adres: "Dz.U. 2001 nr 98 poz. 1070"
 tytul: "Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów powszechnych."
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 334, 1907, z 2025 r. poz. 526, 820, 1172, 1178, 1609, z 2026 r. poz. 26, 370, 1123."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 334, 1907, z 2025 r. poz. 526, 820, 1172, 1178, 1609, z 2026 r. poz. 26, 370, 1123, 1621."
 ---
 
 # Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów powszechnych.
@@ -49,7 +49,8 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 334, 1907, z 2025 
 
 - § 1. Językiem urzędowym przed sądami jest język polski.
 - § 2. Osoba niewładająca w wystarczającym stopniu językiem polskim ma prawo do występowania przed sądem w znanym przez nią języku i bezpłatnego korzystania z pomocy tłumacza.
-- § 3. O przyznaniu tłumacza osobie, o której mowa w § 2, orzeka sąd właściwy do rozpoznania sprawy w pierwszej instancji. Wniosek o przyznanie tłumacza zgłoszony w toku sprawy rozpoznaje sąd tej instancji, w której sprawa się toczy.
+- § 2a. Osoba doświadczająca trwale lub okresowo trudności w komunikowaniu się ma prawo do występowania przed sądem przy użyciu wybranej przez siebie formy komunikowania się, o której mowa w art. 3 pkt 2–4 ustawy z dnia 19 sierpnia 2011 r. o języku migowym i innych środkach komunikowania się (Dz. U. z 2023 r. poz. 20), i bezpłatnego korzystania z pomocy tłumacza.
+- § 3. O przyznaniu tłumacza osobie, o której mowa w § 2 lub 2a, orzeka sąd właściwy do rozpoznania sprawy w pierwszej instancji. Wniosek o przyznanie tłumacza zgłoszony w toku sprawy rozpoznaje sąd tej instancji, w której sprawa się toczy.
 
 **Art. 6.** Osoby pozostające ze sobą w stosunku pokrewieństwa w linii prostej lub powinowactwa w linii prostej albo w stosunku przysposobienia, małżonkowie oraz rodzeństwo nie mogą być sędziami, asesorami sądowymi albo referendarzami sądowymi w tym samym wydziale sądu.
 
@@ -2344,8 +2345,19 @@ i uczciwości oraz dochować tajemnicy prawnie chronionej.”; składający ślu
 
 **Art. 157.**
 
-- § 1. Prezes sądu okręgowego ustanawia biegłych sądowych i prowadzi ich listę.
-- § 1a. Biegły wpisany na listę biegłych sądowych ma obowiązek posiadania konta w portalu informacyjnym. W przypadku skreślenia biegłego z listy biegłych sądowych prezes właściwego sądu okręgowego występuje do Ministra Sprawiedliwości o usunięcie konta w portalu informacyjnym.
+- § 1. Prezes sądu okręgowego ustanawia biegłych sądowych i prowadzi ich listę w sądowym systemie teleinformatycznym.
+- § 1a. Biegły wpisany na listę biegłych sądowych ma obowiązek posiadania konta w portalu informacyjnym.
+- § 1b. Na liście biegłych sądowych zamieszcza się następujące dane dotyczące biegłego sądowego:
+  - 1) imię i nazwisko;
+  - 2) numer PESEL, a w przypadku nieposiadania numeru PESEL – rodzaj, serię i numer dokumentu potwierdzającego tożsamość;
+  - 3) adres do korespondencji;
+  - 4) adres poczty elektronicznej;
+  - 5) numer telefonu, o ile taki numer posiada;
+  - 6) termin, do którego biegły sądowy został ustanowiony;
+  - 7) informacje dotyczące specjalizacji.
+- § 1c. Prezes sądu okręgowego zapewnia sądom powszechnym, sądom wojskowym, Prokuratorowi Generalnemu, prokuratorom powszechnych jednostek organizacyjnych prokuratury oraz prokuratorom Instytutu Pamięci Narodowej – Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu i Ministrowi Sprawiedliwości dostęp do listy biegłych sądowych za pośrednictwem sądowego systemu teleinformatycznego.
+- § 1d. Lista biegłych sądowych zawierająca wyłącznie dane, o których mowa w § 1b pkt 1, 6 i 7, jest dostępna w siedzibie sądu okręgowego prowadzącego listę oraz za pośrednictwem wyszukiwarki biegłych sądowych dostępnej w ogólnodostępnych sieciach teleinformatycznych. Biegły sądowy może wyrazić zgodę na ujawnienie na liście biegłych sądowych dostępnej w siedzibie sądu okręgowego prowadzącego listę oraz za pośrednictwem wyszukiwarki biegłych sądowych dostępnej w ogólnodostępnych sieciach teleinformatycznych także danych, o których mowa w § 1b pkt 3–5. Prezes sądu okręgowego zamieszcza w Biuletynie Informacji Publicznej na stronie podmiotowej sądu informację o adresie, pod którym w ogólnodostępnych sieciach teleinformatycznych jest dostępna wyszukiwarka biegłych sądowych.
+- § 1e. Dane, o których mowa w § 1b, prezes sądu okręgowego przechowuje przez okres 10 lat, liczony od początku roku kalendarzowego następującego po roku, w którym biegły sądowy został skreślony z listy biegłych sądowych.
 - § 2. Minister Sprawiedliwości określi, w drodze rozporządzenia, tryb ustanawiania biegłych sądowych, pełnienia przez nich czynności oraz zwalniania ich z funkcji. W tym samym trybie Minister Sprawiedliwości może również określić szczegółowe zasady powoływania i działania zespołów biegłych sądowych.
 - § 3. W związku z wykonywaniem czynności wynikających z postanowienia o zasięgnięciu opinii biegły korzysta z ochrony prawnej przewidzianej dla funkcjonariuszy publicznych.
 
@@ -2578,11 +2590,11 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
 - § 6. Minister Sprawiedliwości przetwarza dane, w tym dane osobowe znajdujące się w sądowych systemach teleinformatycznych, wyłącznie w zakresie niezbędnym dla realizacji ustawowych zadań Ministra Sprawiedliwości, w szczególności związanych z informatyzacją sądownictwa.
 - § 7. Minister Sprawiedliwości może powierzyć, w drodze zarządzenia, dyrektorom sądów apelacyjnych wykonywanie niektórych zadań związanych z informatyzacją sądownictwa, mając na uwadze efektywność wymiaru sprawiedliwości oraz możliwości techniczne i organizacyjne sądów, a także potrzebę sprawnego działania sądowego systemu teleinformatycznego przy jednoczesnym zapewnieniu odpowiedniego poziomu bezpieczeństwa.
 - § 8. Minister Sprawiedliwości może powierzyć, w drodze porozumienia, innym niż dyrektorzy sądów apelacyjnych podmiotom realizującym zadania publiczne, o których mowa w art. 2 ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2023 r. poz. 57, 1123, 1234 i 1703), wykonywanie niektórych zadań związanych z informatyzacją sądownictwa.
-- § 9. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw informatyzacji określi, w drodze rozporządzenia:
-  – mając na uwadze zapewnienie spójności sądowych systemów teleinformatycznych stosowanych w sądach powszechnych, w szczególności w zakresie jednorodności zakresu i rodzaju danych, a także zachowanie zgodności z minimalnymi wymogami i sposobem stwierdzania zgodności oprogramowania, określonymi na podstawie ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.
-  - 1) opis sądowych systemów teleinformatycznych stosowanych w sądach powszechnych, zawierający strukturę systemu, wymaganą minimalną funkcjonalność systemu oraz zakres komunikacji między elementami struktury systemu,
-  - 2) wymagania standaryzujące w zakresie bezpieczeństwa, wydajności i rozwoju systemu,
-  - 3) sposób postępowania w zakresie stwierdzania zgodności oprogramowania z opisem systemu
+- § 9. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw informatyzacji może określić, w drodze rozporządzenia, dla jednego lub kilku sądowych systemów teleinformatycznych:
+  – mając na uwadze zapewnienie spójności sądowych systemów teleinformatycznych, w szczególności w zakresie jednorodności zakresu i rodzaju danych, a także zachowanie zgodności z minimalnymi wymaganiami i sposobem stwierdzania zgodności oprogramowania, określonymi na podstawie ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.
+  - 1) opis danego systemu zawierający jego strukturę, wymaganą minimalną funkcjonalność oraz zakres komunikacji między elementami jego struktury,
+  - 2) wymagania standaryzujące w zakresie bezpieczeństwa, wydajności i rozwoju danego systemu,
+  - 3) sposób postępowania w zakresie stwierdzania zgodności oprogramowania z opisem danego systemu
 
 **Art. 175db.** Administratorami danych osobowych przetwarzanych w postępowaniach sądowych w ramach sprawowania wymiaru sprawiedliwości albo realizacji zadań z zakresu ochrony prawnej są sądy.
 

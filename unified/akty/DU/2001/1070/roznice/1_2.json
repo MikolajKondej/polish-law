@@ -1,0 +1,376 @@
+{
+  "schemat": 1,
+  "id": "DU/2001/1070",
+  "tytul": "Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów powszechnych.",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T21:11:37+00:00",
+    "do": "2026-12-05T21:11:41+00:00",
+    "sha256": "8c8ea5bd527da5b5b3de2fcb20c5eb138d7af8d6b7250a674efc44c6af8f20a5"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-21T10:53:38+00:00",
+    "do": "2026-12-21T10:53:44+00:00",
+    "sha256": "a137efea3fa4c81db3842dae744e83357e251f1decf62635a1598cc763569a0f"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 12,
+    "usunieto": 0,
+    "zmieniono": 7
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2001/1070#art_5/par_2a",
+      "cytat": "art. 5 § 2a",
+      "przed": null,
+      "po": "Osoba doświadczająca trwale lub okresowo trudności w komunikowaniu się ma prawo do występowania przed sądem przy użyciu wybranej przez siebie formy komunikowania się, o której mowa w art. 3 pkt 2–4 ustawy z dnia 19 sierpnia 2011 r. o języku migowym i innych środkach komunikowania się (Dz. U. z 2023 r. poz. 20), i bezpłatnego korzystania z pomocy tłumacza.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2001/1070#art_5/par_3",
+      "cytat": "art. 5 § 3",
+      "przed": "O przyznaniu tłumacza osobie, o której mowa w § 2, orzeka sąd właściwy do rozpoznania sprawy w pierwszej instancji. Wniosek o przyznanie tłumacza zgłoszony w toku sprawy rozpoznaje sąd tej instancji, w której sprawa się toczy.",
+      "po": "O przyznaniu tłumacza osobie, o której mowa w § 2 lub 2a, orzeka sąd właściwy do rozpoznania sprawy w pierwszej instancji. Wniosek o przyznanie tłumacza zgłoszony w toku sprawy rozpoznaje sąd tej instancji, w której sprawa się toczy.",
+      "slowa": [
+        [
+          "=",
+          "O przyznaniu tłumacza osobie, o której mowa w § "
+        ],
+        [
+          "-",
+          "2,"
+        ],
+        [
+          "+",
+          "2, orzeka sąd"
+        ],
+        [
+          "=",
+          " orzeka sąd właściwy do rozpoznania sprawy w pierwszej instancji. Wniosek o przyznanie tłumacza zgłoszony w toku sprawy rozpoznaje sąd tej instancji, w której sprawa się toczy."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2001/1070#art_157/par_1",
+      "cytat": "art. 157 § 1",
+      "przed": "Prezes sądu okręgowego ustanawia biegłych sądowych i prowadzi ich listę.",
+      "po": "Prezes sądu okręgowego ustanawia biegłych sądowych i prowadzi ich listę w sądowym systemie teleinformatycznym.",
+      "slowa": [
+        [
+          "=",
+          "Prezes sądu okręgowego ustanawia biegłych sądowych i prowadzi ich "
+        ],
+        [
+          "-",
+          "listę."
+        ],
+        [
+          "+",
+          "listę."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2001/1070#art_157/par_1a",
+      "cytat": "art. 157 § 1a",
+      "przed": "Biegły wpisany na listę biegłych sądowych ma obowiązek posiadania konta w portalu informacyjnym. W przypadku skreślenia biegłego z listy biegłych sądowych prezes właściwego sądu okręgowego występuje do Ministra Sprawiedliwości o usunięcie konta w portalu informacyjnym.",
+      "po": "Biegły wpisany na listę biegłych sądowych ma obowiązek posiadania konta w portalu informacyjnym.",
+      "slowa": [
+        [
+          "=",
+          "Biegły wpisany na listę biegłych sądowych ma obowiązek posiadania konta w portalu informacyjnym."
+        ],
+        [
+          "-",
+          " W przypadku skreślenia biegłego z listy biegłych sądowych prezes właściwego sądu okręgowego występuje do Ministra Sprawiedliwości o usunięcie konta w portalu informacyjnym."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2001/1070#art_157/par_1b",
+      "cytat": "art. 157 § 1b",
+      "przed": null,
+      "po": "Na liście biegłych sądowych zamieszcza się następujące dane dotyczące biegłego sądowego:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2001/1070#art_157/par_1b/pkt_1",
+      "cytat": "art. 157 § 1b pkt 1",
+      "przed": null,
+      "po": "imię i nazwisko;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2001/1070#art_157/par_1b/pkt_2",
+      "cytat": "art. 157 § 1b pkt 2",
+      "przed": null,
+      "po": "numer PESEL, a w przypadku nieposiadania numeru PESEL – rodzaj, serię i numer dokumentu potwierdzającego tożsamość;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2001/1070#art_157/par_1b/pkt_3",
+      "cytat": "art. 157 § 1b pkt 3",
+      "przed": null,
+      "po": "adres do korespondencji;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2001/1070#art_157/par_1b/pkt_4",
+      "cytat": "art. 157 § 1b pkt 4",
+      "przed": null,
+      "po": "adres poczty elektronicznej;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2001/1070#art_157/par_1b/pkt_5",
+      "cytat": "art. 157 § 1b pkt 5",
+      "przed": null,
+      "po": "numer telefonu, o ile taki numer posiada;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2001/1070#art_157/par_1b/pkt_6",
+      "cytat": "art. 157 § 1b pkt 6",
+      "przed": null,
+      "po": "termin, do którego biegły sądowy został ustanowiony;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2001/1070#art_157/par_1b/pkt_7",
+      "cytat": "art. 157 § 1b pkt 7",
+      "przed": null,
+      "po": "informacje dotyczące specjalizacji.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2001/1070#art_157/par_1c",
+      "cytat": "art. 157 § 1c",
+      "przed": null,
+      "po": "Prezes sądu okręgowego zapewnia sądom powszechnym, sądom wojskowym, Prokuratorowi Generalnemu, prokuratorom powszechnych jednostek organizacyjnych prokuratury oraz prokuratorom Instytutu Pamięci Narodowej – Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu i Ministrowi Sprawiedliwości dostęp do listy biegłych sądowych za pośrednictwem sądowego systemu teleinformatycznego.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2001/1070#art_157/par_1d",
+      "cytat": "art. 157 § 1d",
+      "przed": null,
+      "po": "Lista biegłych sądowych zawierająca wyłącznie dane, o których mowa w § 1b pkt 1, 6 i 7, jest dostępna w siedzibie sądu okręgowego prowadzącego listę oraz za pośrednictwem wyszukiwarki biegłych sądowych dostępnej w ogólnodostępnych sieciach teleinformatycznych. Biegły sądowy może wyrazić zgodę na ujawnienie na liście biegłych sądowych dostępnej w siedzibie sądu okręgowego prowadzącego listę oraz za pośrednictwem wyszukiwarki biegłych sądowych dostępnej w ogólnodostępnych sieciach teleinformatycznych także danych, o których mowa w § 1b pkt 3–5. Prezes sądu okręgowego zamieszcza w Biuletynie Informacji Publicznej na stronie podmiotowej sądu informację o adresie, pod którym w ogólnodostępnych sieciach teleinformatycznych jest dostępna wyszukiwarka biegłych sądowych.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2001/1070#art_157/par_1e",
+      "cytat": "art. 157 § 1e",
+      "przed": null,
+      "po": "Dane, o których mowa w § 1b, prezes sądu okręgowego przechowuje przez okres 10 lat, liczony od początku roku kalendarzowego następującego po roku, w którym biegły sądowy został skreślony z listy biegłych sądowych.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2001/1070#art_175da/par_9",
+      "cytat": "art. 175da § 9",
+      "przed": "Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw informatyzacji określi, w drodze rozporządzenia: – mając na uwadze zapewnienie spójności sądowych systemów teleinformatycznych stosowanych w sądach powszechnych, w szczególności w zakresie jednorodności zakresu i rodzaju danych, a także zachowanie zgodności z minimalnymi wymogami i sposobem stwierdzania zgodności oprogramowania, określonymi na podstawie ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.",
+      "po": "Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw informatyzacji może określić, w drodze rozporządzenia, dla jednego lub kilku sądowych systemów teleinformatycznych: – mając na uwadze zapewnienie spójności sądowych systemów teleinformatycznych, w szczególności w zakresie jednorodności zakresu i rodzaju danych, a także zachowanie zgodności z minimalnymi wymaganiami i sposobem stwierdzania zgodności oprogramowania, określonymi na podstawie ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.",
+      "slowa": [
+        [
+          "=",
+          "Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw informatyzacji "
+        ],
+        [
+          "-",
+          "określi,"
+        ],
+        [
+          "+",
+          "określi, w"
+        ],
+        [
+          "=",
+          " w drodze "
+        ],
+        [
+          "-",
+          "rozporządzenia:"
+        ],
+        [
+          "+",
+          "– mając na uwadze zapewnienie spójności sądowych systemów"
+        ],
+        [
+          "=",
+          " – mając na uwadze zapewnienie spójności sądowych systemów "
+        ],
+        [
+          "-",
+          "teleinformatycznych stosowanych w sądach powszechnych,"
+        ],
+        [
+          "+",
+          "zakresie"
+        ],
+        [
+          "=",
+          " w szczególności w zakresie jednorodności zakresu i rodzaju danych, a także zachowanie zgodności z minimalnymi "
+        ],
+        [
+          "-",
+          "wymogami"
+        ],
+        [
+          "+",
+          "zgodności"
+        ],
+        [
+          "=",
+          " i sposobem stwierdzania zgodności oprogramowania, określonymi na podstawie ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2001/1070#art_175da/par_9/pkt_1",
+      "cytat": "art. 175da § 9 pkt 1",
+      "przed": "opis sądowych systemów teleinformatycznych stosowanych w sądach powszechnych, zawierający strukturę systemu, wymaganą minimalną funkcjonalność systemu oraz zakres komunikacji między elementami struktury systemu,",
+      "po": "opis danego systemu zawierający jego strukturę, wymaganą minimalną funkcjonalność oraz zakres komunikacji między elementami jego struktury,",
+      "slowa": [
+        [
+          "=",
+          "opis "
+        ],
+        [
+          "-",
+          "sądowych"
+        ],
+        [
+          "+",
+          "sądowych"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "systemów teleinformatycznych stosowanych w sądach powszechnych,"
+        ],
+        [
+          "+",
+          "systemów"
+        ],
+        [
+          "=",
+          " zawierający "
+        ],
+        [
+          "-",
+          "strukturę"
+        ],
+        [
+          "+",
+          "stosowanych"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "systemu,"
+        ],
+        [
+          "+",
+          "w"
+        ],
+        [
+          "=",
+          " wymaganą minimalną funkcjonalność"
+        ],
+        [
+          "-",
+          " systemu"
+        ],
+        [
+          "=",
+          " oraz zakres komunikacji między elementami "
+        ],
+        [
+          "-",
+          "struktury"
+        ],
+        [
+          "+",
+          "systemu"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "systemu,"
+        ],
+        [
+          "+",
+          "oraz"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2001/1070#art_175da/par_9/pkt_2",
+      "cytat": "art. 175da § 9 pkt 2",
+      "przed": "wymagania standaryzujące w zakresie bezpieczeństwa, wydajności i rozwoju systemu,",
+      "po": "wymagania standaryzujące w zakresie bezpieczeństwa, wydajności i rozwoju danego systemu,",
+      "slowa": [
+        [
+          "=",
+          "wymagania standaryzujące w zakresie bezpieczeństwa, wydajności i rozwoju "
+        ],
+        [
+          "+",
+          "systemu,"
+        ],
+        [
+          "=",
+          "systemu,"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2001/1070#art_175da/par_9/pkt_3",
+      "cytat": "art. 175da § 9 pkt 3",
+      "przed": "sposób postępowania w zakresie stwierdzania zgodności oprogramowania z opisem systemu",
+      "po": "sposób postępowania w zakresie stwierdzania zgodności oprogramowania z opisem danego systemu",
+      "slowa": [
+        [
+          "=",
+          "sposób postępowania w zakresie stwierdzania zgodności oprogramowania z opisem "
+        ],
+        [
+          "+",
+          "systemu"
+        ],
+        [
+          "=",
+          "systemu"
+        ]
+      ]
+    }
+  ]
+}
