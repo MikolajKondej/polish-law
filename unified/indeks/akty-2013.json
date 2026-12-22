@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-21T10:55:50+00:00",
+  "wygenerowano": "2026-12-22T10:46:23+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -45,14 +45,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2013,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1694.",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1694, z 2026 r. poz. 1605.",
       "jednostek": 216,
-      "sha256": "262e9eaff0560a24499361031f82df0f8b1dc1920ec9926916398e018d6d27bb",
+      "sha256": "127bd884a085860c80379297f8f419947999b781e44c36abe43fb7519b1507af",
       "katalog": "akty/DU/2013/1291",
       "md": "akty/DU/2013/1291/akt.md",
       "json": "akty/DU/2013/1291/akt.json",
       "jednostki": "akty/DU/2013/1291/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2013/1304",
@@ -113,14 +113,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2013,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1328.",
-      "jednostek": 2848,
-      "sha256": "bd8ee72c6aaa0b891f89cf91cca6b65a97539e30b5db1a5b842a5d1f993f73a6",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1328, 1605.",
+      "jednostek": 2851,
+      "sha256": "78a146ead34dd1e6d2d6e4d12b8e37271fff349e5b577516e7fd738041617c35",
       "katalog": "akty/DU/2013/21",
       "md": "akty/DU/2013/21/akt.md",
       "json": "akty/DU/2013/21/akt.json",
       "jednostki": "akty/DU/2013/21/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2013/403",

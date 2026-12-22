@@ -3,7 +3,7 @@ id: "DU/2004/535"
 adres: "Dz.U. 2004 nr 54 poz. 535"
 tytul: "Ustawa z dnia 11 marca 2004 r. o podatku od towarów i usług"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1263, 1270, 1446, 1509."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1263, 1270, 1446, 1509, 1556."
 ---
 
 # Ustawa z dnia 11 marca 2004 r. o podatku od towarów i usług
@@ -240,12 +240,17 @@ urzędu skarbowego”;
 
 **Art. 7a.**
 
-- 1. W przypadku gdy podatnik ułatwia, poprzez użycie interfejsu elektronicznego, takiego jak platforma, platforma handlowa, portal lub podobne środki, zwanego dalej „interfejsem elektronicznym”, sprzedaż na odległość towarów importowanych w przesyłkach o wartości rzeczywistej nieprzekraczającej wyrażonej w złotych kwoty odpowiadającej równowartości 150 euro, [uznaje się, że podatnik ten samodzielnie otrzymał towary i dokonał ich dostawy] <przyjmuje się, że podatnik ten sam otrzymał te towary i dokonał ich dostawy>.
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1509): zmiana w ust. 1, nowe brzmienie pkt 2 i cz. wspólnej w ust. 2 w art. 7a*
+
+- 1. W przypadku gdy podatnik ułatwia, poprzez użycie interfejsu elektronicznego, takiego jak platforma, platforma handlowa, portal lub podobne środki, zwanego dalej „interfejsem elektronicznym”, sprzedaż na odległość towarów importowanych w przesyłkach o wartości rzeczywistej nieprzekraczającej wyrażonej w złotych kwoty odpowiadającej równowartości 150 euro, ~~[uznaje się, że podatnik ten samodzielnie otrzymał towary i dokonał ich dostawy]~~ **<przyjmuje się, że podatnik ten sam otrzymał te towary i dokonał ich dostawy>**.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1509): zmiana w ust. 1, nowe brzmienie pkt 2 i cz. wspólnej w ust. 2 w art. 7a*
+
 - 2. W przypadku gdy podatnik ułatwia, poprzez użycie interfejsu elektronicznego, dokonanie na terytorium Unii Europejskiej przez podatnika nieposiadającego siedziby działalności gospodarczej lub stałego miejsca prowadzenia działalności gospodarczej na terytorium Unii Europejskiej:
-  [– uznaje się, że podatnik, który ułatwia tę dostawę, samodzielnie otrzymał towary i dokonał ich dostawy.] <– przyjmuje się, że podatnik, który ułatwia tę dostawę, sam otrzymał te towary i dokonał ich dostawy.>
+  ~~[– uznaje się, że podatnik, który ułatwia tę dostawę, samodzielnie otrzymał towary i dokonał ich dostawy.]~~ **<– przyjmuje się, że podatnik, który ułatwia tę dostawę, sam otrzymał te towary i dokonał ich dostawy.>**
   - 1) wewnątrzwspólnotowej sprzedaży towarów na odległość lub
 
-*Zmiana: nota nieodczytana*
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1509): zmiana w ust. 1, nowe brzmienie pkt 2 i cz. wspólnej w ust. 2 w art. 7a*
 
   - 2) ~~[dostawy towarów na rzecz podmiotu niebędącego podatnikiem]~~
   - 2) **<dostawy towarów na rzecz:**
@@ -400,7 +405,7 @@ urzędu skarbowego”;
   - 7) towary mają być czasowo używane na terytorium państwa członkowskiego innym niż terytorium kraju, w celu świadczenia usług przez podatnika posiadającego siedzibę działalności gospodarczej na terytorium kraju, który przemieścił lub na rzecz którego przemieszczono te towary;
   - 8) towary mają być czasowo używane przez tego podatnika na terytorium państwa członkowskiego innym niż terytorium kraju, niedłużej jednak niż przez 24 miesiące, pod warunkiem że import takich towarów z terytorium państwa trzeciego z uwagi na ich przywóz czasowy byłby zwolniony od cła;
 
-*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1270): zmiana (skreślenie wyrazów) w pkt 9 w ust. 4 w art. 13*
+*Zmiana (skreślenie wyrazów) w pkt 9 w ust. 4 w art. 13*
 
   - 9) przemieszczeniu podlega gaz w systemie gazowym, energia elektryczna ~~[w systemie elektroenergetycznym]~~, energia cieplna lub chłodnicza przez sieci dystrybucji energii cieplnej lub chłodniczej.
 - 5. W przypadku gdy ustaną okoliczności, o których mowa w ust. 4, przemieszczenie towarów uznaje się za wewnątrzwspólnotową dostawę towarów.
@@ -909,20 +914,20 @@ urzędu skarbowego”;
   - 3) **<suma całkowitej wartości dostaw towarów, o których mowa w pkt 2, oraz całkowitej wartości usług, o których mowa w art. 28k ust. 1, świadczonych na rzecz podmiotów, o których mowa w art. 28k ust. 2 pkt 2, pomniejszona o kwotę podatku lub podatku od wartości dodanej, nie przekroczyła w trakcie roku podatkowego ani w poprzednim roku podatkowym kwoty 10 000 euro lub jej równowartości wyrażonej w walucie krajowej państwa członkowskiego, o którym mowa w pkt 1, przy czym w przypadku dostawcy posiadającego siedzibę działalności gospodarczej, a w razie braku takiej siedziby – stałe miejsce zamieszkania lub zwykłe miejsce pobytu, na terytorium kraju, wyrażona w złotych równowartość kwoty w euro wynosi 42 000 zł.>**
 - 2. Jeżeli w trakcie roku podatkowego kwota, o której mowa w ust. 1 pkt 3, zostanie przekroczona, przepis art. 22 ust. 1 pkt 1a stosuje się, począwszy od dostawy, w związku z którą przekroczono tę kwotę.
 
-*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1509): nowe brzmienie zd. drugiego w ust. 3, dodany ust. 3a oraz zmiany w ust. 5 i 6 w art. 22a*
+*Zmiana od 1.01.2027 r.: nowe brzmienie zd. drugiego w ust. 3, dodany ust. 3a oraz zmiany w ust. 5 i 6 w art. 22a*
 
 - 3. Dostawca, do którego ma zastosowanie przepis ust. 1, może wskazać jako miejsce dostawy miejsce, o którym mowa w art. 22 ust. 1 pkt 1a. ~~[Dostawca, którego towary w momencie rozpoczęcia ich wysyłki lub transportu znajdują się na terytorium kraju, wskazuje miejsce dostawy przez złożenie zawiadomienia o takim wyborze w terminie do 10. dnia miesiąca następującego po miesiącu, w którym dokonano tego wyboru, na zasadach określonych w art. 28p.]~~**<Dostawca posiadający siedzibę działalności gospodarczej, a w razie braku takiej siedziby – stałe miejsce zamieszkania lub zwykłe miejsce pobytu, na terytorium kraju wskazuje miejsce dostawy przez złożenie zawiadomienia o takim wyborze w terminie do 10. dnia miesiąca następującego po miesiącu, w którym dokonano tego wyboru, na zasadach określonych w art. 28p.>**
 
-*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1509): nowe brzmienie zd. drugiego w ust. 3, dodany ust. 3a oraz zmiany w ust. 5 i 6 w art. 22a*
+*Zmiana od 1.01.2027 r.: nowe brzmienie zd. drugiego w ust. 3, dodany ust. 3a oraz zmiany w ust. 5 i 6 w art. 22a*
 
 - 3a. **<W przypadku gdy dostawca został zidentyfikowany na potrzeby procedury szczególnej, o której mowa w dziale XII w rozdziale 6a, uznaje się, że dostawca ten dokonał wyboru, o którym mowa w ust. 3.>**
 - 4. W terminie 30 dni od dnia dokonania pierwszej dostawy towarów po skorzystaniu z wyboru, o którym mowa w ust. 3, dostawca, z wyjątkiem dostawcy będącego podatnikiem zidentyfikowanym na potrzeby procedury szczególnej, o której mowa w dziale XII w rozdziale 6a, jest obowiązany przedstawić naczelnikowi urzędu skarbowego dokument potwierdzający zawiadomienie właściwego organu podatkowego w państwie członkowskim innym niż Rzeczpospolita Polska o zamiarze rozliczania w tym państwie członkowskim podatku od wartości dodanej z tytułu wewnątrzwspólnotowej sprzedaży towarów na odległość.
 
-*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1509): nowe brzmienie zd. drugiego w ust. 3, dodany ust. 3a oraz zmiany w ust. 5 i 6 w art. 22a*
+*Zmiana od 1.01.2027 r.: nowe brzmienie zd. drugiego w ust. 3, dodany ust. 3a oraz zmiany w ust. 5 i 6 w art. 22a*
 
 - 5. ~~[W przypadku, o którym mowa w ust. 3]~~**<W przypadkach, o których mowa w ust. 3 i 3a>**, dostawca nie może zmienić miejsca dostawy towarów wcześniej niż po upływie 2 kolejnych lat, licząc od dnia dokonania pierwszej dostawy, dla której miejsce dostawy zostało określone zgodnie z art. 22 ust. 1 pkt 1a.
 
-*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1509): nowe brzmienie zd. drugiego w ust. 3, dodany ust. 3a oraz zmiany w ust. 5 i 6 w art. 22a*
+*Zmiana od 1.01.2027 r.: nowe brzmienie zd. drugiego w ust. 3, dodany ust. 3a oraz zmiany w ust. 5 i 6 w art. 22a*
 
 - 6. Dostawca ~~[, którego towary w momencie rozpoczęcia ich wysyłki lub transportu znajdują się na terytorium kraju,]~~ **<posiadający siedzibę działalności gospodarczej, a w razie braku takiej siedziby – stałe miejsce zamieszkania lub zwykłe miejsce pobytu, na terytorium kraju>** może ponownie określić miejsce dostawy towarów zgodnie z ust. 1, po uprzednim zawiadomieniu o rezygnacji z dokonanego wyboru, o którym mowa w ust. 3, przed początkiem miesiąca, w którym rezygnuje z określenia miejsca dostawy towarów zgodnie z art. 22 ust. 1 pkt 1a, na zasadach określonych w art. 28p.
 - 7. Warunkiem uznania dostawy towarów w ramach wewnątrzwspólnotowej sprzedaży towarów na odległość za dostawę dokonaną na terytorium państwa członkowskiego zakończenia wysyłki lub transportu towarów do nabywcy, w przypadku gdy towary w momencie rozpoczęcia ich wysyłki lub transportu znajdują się na terytorium kraju, jest otrzymanie przez dostawcę, przed upływem terminu do złożenia deklaracji podatkowej za dany okres rozliczeniowy, dowodów, że towary zostały dostarczone do nabywcy na terytorium państwa członkowskiego zakończenia wysyłki lub transportu towarów.
@@ -1467,10 +1472,7 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
   – przepisy ust. 14a–14g stosuje się odpowiednio.
   - 1) opodatkowania podatkiem czynności uprzednio zwolnionych od podatku,
   - 2) zwolnienia od podatku czynności uprzednio opodatkowanych podatkiem
-
-*Zmiana od 1.12.2026 r. (Dz. U. 2026 poz. 1270): dodany ust. 14i w art. 41*
-
-- 14i. **<Do różnicy w wartości kaucji, o której mowa w art. 29a ust. 12c, stosuje się stawkę podatku właściwą dla produktu w opakowaniu objętym systemem kaucyjnym, obowiązującą na ostatni dzień roku, w rozliczeniu za który dokonuje się opodatkowania.>**
+- 14i. Do różnicy w wartości kaucji, o której mowa w art. 29a ust. 12c, stosuje się stawkę podatku właściwą dla produktu w opakowaniu objętym systemem kaucyjnym, obowiązującą na ostatni dzień roku, w rozliczeniu za który dokonuje się opodatkowania.
 - 15. (uchylony)
 - 16. Minister właściwy do spraw finansów publicznych, w drodze rozporządzenia, może obniżać stawki podatku do wysokości 0 %, 5 % lub 7 % dla dostaw niektórych towarów i świadczenia niektórych usług albo dla części tych dostaw lub części świadczenia usług oraz określać warunki stosowania obniżonych stawek, uwzględniając:
   - 1) specyfikę obrotu niektórymi towarami i świadczenia niektórych usług;
@@ -1716,6 +1718,7 @@ co do jej istoty w decyzji lub postanowieniu organu podatkowego.”. Treść oś
     - d) inne niż wymienione w lit. a–c placówki zapewniające całodobową opiekę osobom niepełnosprawnym, przewlekle chorym lub osobom w podeszłym wieku na podstawie zezwolenia wojewody, wpisane do rejestru prowadzonego przez wojewodę,
     - e) specjalistyczne ośrodki wsparcia dla osób doznających przemocy domowej;
   - 23) usługi opieki nad osobami niepełnosprawnymi, przewlekle chorymi lub osobami w podeszłym wieku, świadczone w miejscu ich zamieszkania przez podmioty inne niż wymienione w pkt 22, oraz dostawę towarów ściśle z tymi usługami związaną;
+  - 23a) usługi, o których mowa w art. 48 ustawy z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami (Dz. U. poz. 1556), inne niż wymienione w pkt 23, oraz dostawę towarów ściśle z tymi usługami związaną;
   - 24) usługi w zakresie opieki nad dziećmi i młodzieżą oraz dostawę towarów i świadczenie usług ściśle z tymi usługami związane, wykonywane:
     - a) w formach i na zasadach określonych w przepisach o pomocy społecznej, w przepisach o systemie oświaty oraz w przepisach ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2026 r. poz. 820, 904, 982, 1036 i 1123),
     - b) przez podmioty sprawujące opiekę nad dziećmi w wieku do 3 lat;
@@ -1801,7 +1804,7 @@ co do jej istoty w decyzji lub postanowieniu organu podatkowego.”. Treść oś
 - 17. Zwolnienia, o których mowa w ust. 1 pkt 18, 18a, 22–24, 26, 28, 29, 31, 32 i 33 lit. a, nie mają zastosowania do dostawy towarów lub świadczenia usług ściśle związanych z usługami podstawowymi, jeżeli:
   - 1) nie są one niezbędne do wykonania usługi podstawowej, zwolnionej zgodnie z ust. 1 pkt 18, 18a, 22–24, 26, 28, 29, 31, 32 i 33 lit. a lub
   - 2) ich głównym celem jest osiągnięcie dodatkowego dochodu przez podatnika, przez konkurencyjne wykonywanie tych czynności w stosunku do podatników niekorzystających z takiego zwolnienia.
-- 17a. Zwolnienia, o których mowa w ust. 1 pkt 18a, 23, 26, 28, 29 i 33 lit. a, mają zastosowanie do dostawy towarów lub świadczenia usług ściśle związanych z usługami podstawowymi, dokonywanych przez podmioty świadczące usługi podstawowe.
+- 17a. Zwolnienia, o których mowa w ust. 1 pkt 18a, 23, 23a, 26, 28, 29 i 33 lit. a, mają zastosowanie do dostawy towarów lub świadczenia usług ściśle związanych z usługami podstawowymi, dokonywanych przez podmioty świadczące usługi podstawowe.
 - 18. Zwolnienia, o których mowa w ust. 1 pkt 31, 32 i 33 lit. a, stosuje się, pod warunkiem że podmioty wykonujące czynności, o których mowa w tych przepisach, nie osiągają w sposób systematyczny zysków z tej działalności, a w przypadku ich osiągnięcia są one przeznaczane w całości na kontynuację lub doskonalenie świadczonych usług.
 - 19. Zwolnienie, o którym mowa w ust. 1 pkt 33, nie ma zastosowania do:
   - 1) usług związanych z filmami i nagraniami na wszelkich nośnikach;
@@ -2988,13 +2991,16 @@ co do jej istoty w decyzji lub postanowieniu organu podatkowego.”. Treść oś
   - 3) mimo podjętych udokumentowanych prób nie ma możliwości skontaktowania się z tym podmiotem albo jego pełnomocnikiem, lub
   - 4) podmiot albo jego pełnomocnik nie stawia się na wezwania naczelnika urzędu skarbowego, lub
   - 5) z posiadanych informacji wynika, że podatnik może prowadzić działania z zamiarem wykorzystania działalności banków w rozumieniu art. 119zg pkt 1 Ordynacji podatkowej lub spółdzielczych kas oszczędnościowo-kredytowych do celów mających związek z wyłudzeniami skarbowymi w rozumieniu art. 119zg pkt 9 Ordynacji podatkowej, lub
-  - 6) wobec tego podmiotu sąd orzekł, na podstawie odrębnych przepisów, zakaz prowadzenia działalności gospodarczej [.] <, lub>
 
-*Zmiana: nota nieodczytana*
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1270): zmiana (dodanie wyrazów) w pkt 6 oraz dodane pkt 7 i 8 w ust. 4a w art. 96*
+
+  - 6) wobec tego podmiotu sąd orzekł, na podstawie odrębnych przepisów, zakaz prowadzenia działalności gospodarczej [.] **<, lub>**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1270): zmiana (dodanie wyrazów) w pkt 6 oraz dodane pkt 7 i 8 w ust. 4a w art. 96*
 
   - 7) **<podmiot nie ustanowił przedstawiciela podatkowego pomimo takiego obowiązku, lub**
 
-*Zmiana: nota nieodczytana*
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1270): zmiana (dodanie wyrazów) w pkt 6 oraz dodane pkt 7 i 8 w ust. 4a w art. 96*
 
   - 8) **podmiot, który został wykreślony z rejestru na podstawie ust. 9a pkt 2, nie złożył zaległych deklaracji pomimo takiego obowiązku.>**
 - 4b. W przypadku zarejestrowania podatnika, którego zgłoszenie rejestracyjne zostało złożone przez pełnomocnika, pełnomocnik odpowiada solidarnie wraz z zarejestrowanym podatnikiem do kwoty 500 000 zł za zaległości podatkowe podatnika powstałe z tytułu czynności wykonanych w ciągu 6 miesięcy od dnia zarejestrowania podatnika jako podatnika VAT czynnego.
@@ -5318,7 +5324,8 @@ RR KOREKTA”, przy czym przepis ust. 5b stosuje się odpowiednio.
   - 3) kwotę należnego VAT ogółem.
 - 5. W przypadku stwierdzenia błędów w złożonej deklaracji VAT ich korekta dokonywana jest w deklaracji VAT składanej za bieżący okres rozliczeniowy, niepóźniej jednak niż w ciągu 3 lat, licząc od dnia upływu terminu do złożenia deklaracji VAT, w której stwierdzono błędy. W deklaracji VAT, w której dokonuje się korekty, należy wskazać właściwe państwo członkowskie konsumpcji, okres rozliczeniowy i kwotę VAT, w odniesieniu do której dokonywana jest korekta.
 - 6. Kwoty w deklaracji VAT wyrażane są w euro.
-- 7. W przypadku gdy płatności z tytułu sprzedaży na odległość towarów importowanych dokonywano w innych walutach niż euro, do ich przeliczenia na euro stosuje się kurs wymiany opublikowany przez Europejski Bank Centralny w ostatnim dniu danego okresu rozliczeniowego, a jeżeli nie zostanie opublikowany w tym dniu – kurs wymiany opublikowany następnego dnia.
+- 7. W przypadku gdy płatności z tytułu sprzedaży na odległość towarów importowanych dokonywano w innych walutach niż euro, do ich przeliczenia na euro stosuje się kurs wymiany opublikowany przez Europejski Bank Centralny w ostatnim dniu danego okresu rozliczeniowego, a jeżeli nie zostanie opublikowany w tym dniu
+  - – kurs wymiany opublikowany następnego dnia.
 - 8. Podatnik, a w przypadku podatnika reprezentowanego przez pośrednika – pośrednik, jest obowiązany do wpłacania kwot VAT w euro, wskazując deklarację VAT, której dotyczy wpłata, w terminie, o którym mowa w ust. 2, na rachunek bankowy właściwego urzędu skarbowego. Przepis ust. 3 stosuje się odpowiednio.
 
 **Art. 138ga.**
@@ -6191,7 +6198,7 @@ Poz.	CN lub PKWiU CN	Nazwa towaru lub usługi (grupy towarów lub usług) To
 12	bez względu na CN	Ziemia ogrodnicza Towary związane z ochroną zdrowia
 13	bez względu na CN	Wyroby medyczne, wyposażenie wyrobów medycznych, systemy i zestawy zabiegowe, w rozumieniu przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/745 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych, zmiany dyrektywy 2001/83/WE, rozporządzenia (WE) nr 178/2002 i rozporządzenia (WE) nr 1223/2009 oraz uchylenia dyrektyw Rady 90/385/EWG i 93/42/EWG (Dz. Urz. UE L 117 z 05.05.2017, str. 1, z późn. zm.), oraz wyroby medyczne do diagnostyki in vitro i wyposażenie wyrobów medycznych do diagnostyki in vitro, w rozumieniu przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/746 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych do diagnostyki in vitro oraz uchylenia dyrektywy 98/79/WE i decyzji Komisji 2010/227/UE (Dz. Urz. UE L 117 z 05.05.2017, str. 176, z późn. zm.), dopuszczone do obrotu na terytorium Rzeczypospolitej Polskiej
 14	bez względu na CN	Produkty lecznicze dopuszczone do obrotu na terytorium Rzeczypospolitej Polskiej zgodnie z przepisami ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2026 r. poz. 612, 791, 1004 i 1079) oraz te, które uzyskały pozwolenie wydane przez Radę Unii Europejskiej lub Komisję Europejską Nowe
-[15 <15	bez względu na CN bez względu na CN CN	Środki odkażające o właściwościach bakteriobójczych, grzybobójczych i wirusobójczych, mające zastosowanie wyłącznie w ochronie zdrowia, na które zostało wydane pozwolenie dn. 1.01.2027 tymczasowe albo dokonany wpis do rejestru produktów biobójczych w rozumieniu ustawy (Dz. U. z 2026 r. z dnia 9 października 2015 r. o produktach biobójczych (Dz. U. z 2021 r. poz. 24 orapzo z. 1270). z 2025 r. poz. 1709 i 1716)] Środki dezynfekujące o właściwościach bakteriobójczych, grzybobójczych i wirusobójczych, mające zastosowanie wyłącznie w ochronie zdrowia, udostępniane i stosowane na terytorium Rzeczypospolitej Polskiej na podstawie przepisów ustawy z dnia 9 października 2015 r. o produktach biobójczych (Dz. U. z 2021 r. poz. 24 oraz z 2025 r. poz. 1709 i 1716) lub rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 528/2012 z dnia 22 maja 2012 r. w sprawie udostępniania na rynku i stosowania produktów biobójczych (Dz. Urz. UE L 167 z 27.06.2012, str. 1, z późn. zm.)> Pozostałe towary
+[15 <15	bez względu na CN bez względu na CN CN	Środki odkażające o właściwościach bakteriobójczych, grzybobójczych i wirusobójczych, mające zastosowanie wyłącznie w ochronie zdrowia, na które zostało wydane pozwolenie dn. 1.01.2027 tymczasowe albo dokonany wpis do rejestru produktów biobójczych w rozumieniu ustawy z dnia 9 października 2015 r. o produktach biobójczych (Dz. U. z 2021 r. poz. 24 oraz z 2025 r. poz. 1709 i 1716)] Środki dezynfekujące o właściwościach bakteriobójczych, grzybobójczych i wirusobójczych, mające zastosowanie wyłącznie w ochronie zdrowia, udostępniane i stosowane na terytorium Rzeczypospolitej Polskiej na podstawie przepisów ustawy z dnia 9 października 2015 r. o produktach biobójczych (Dz. U. z 2021 r. poz. 24 oraz z 2025 r. poz. 1709 i 1716) lub rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 528/2012 z dnia 22 maja 2012 r. w sprawie udostępniania na rynku i stosowania produktów biobójczych (Dz. Urz. UE L 167 z 27.06.2012, str. 1, z późn. zm.)> Pozostałe towary
 16	ex 2201	Wody, włącznie z naturalnymi lub sztucznymi wodami mineralnymi i wodami gazowanymi, niezawierające dodatku cukru lub innego środka słodzącego ani aromatyzującego; lód i śnieg – wyłącznie woda dostarczana za pośrednictwem sieci wodociągowych, cysternami lub innymi środkami transportu
 17	ex 49	Książki, gazety, obrazki i pozostałe wyroby przemysłu poligraficznego, drukowane; manuskrypty, maszynopisy i plany – wyłącznie towary objęte następującymi CN: 1) ex 4902 Gazety, dzienniki i czasopisma, nawet ilustrowane lub zawierające materiały reklamowe – z wyłączeniem czasopism regionalnych lub lokalnych, 2) ex 4911 Pozostałe artykuły drukowane, włącznie z drukowanymi obrazkami i fotografiami – wyłącznie roczniki, z wyłączeniem czasopism regionalnych lub lokalnych
 18	ex 8523 PKWiU	Dyski, taśmy, półprzewodnikowe urządzenia pamięci trwałej, „karty inteligentne” i inne nośniki do rejestrowania dźwięku lub innych zjawisk, nawet nagrane, włączając matryce i wzorce do produkcji dysków, ale wyłączając produkty objęte działem CN 37 – wyłącznie publikacje objęte poz. 17 Usługi (grupa usług)
@@ -6252,6 +6259,8 @@ Poz.	CN lub PKWiU CN	Nazwa towaru lub usługi (grupy towarów lub usług) To
 73	bez względu na PKWIU	Usługi udzielenia licencji lub inne usługi o podobnym charakterze w stosunku do wyrobów, o których mowa w poz. 13
 brzmienie
 r.
+(Dz. U. z 2026 r.
+poz. 1270).
 Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 302 z 22.11.2019, str. 129, Dz. Urz. UE L 48
 z 11.02.2021, str. 6, Dz. Urz. UE L 356 z 08.10.2021, str. 8, Dz. Urz. UE L 427 z 30.11.2021, str. 120, 130 i 140,
 Dz. Urz. UE L 83 z 10.03.2022, str. 66, Dz. Urz. UE L 161 z 16.06.2022, str. 121 oraz Dz. Urz. UE L 183 z 08.07.2022,

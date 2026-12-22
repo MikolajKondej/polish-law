@@ -1,0 +1,73 @@
+{
+  "schemat": 1,
+  "id": "DU/2008/634",
+  "tytul": "Ustawa z dnia 9 maja 2008 r. o Agencji Restrukturyzacji i Modernizacji Rolnictwa",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T22:10:49+00:00",
+    "do": "2026-12-05T22:10:53+00:00",
+    "sha256": "9469ea922388bd2ee37d7193ac4021cada522e71fe355d64f034e59fa4f19cb9"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-22T10:34:08+00:00",
+    "do": "2026-12-22T10:34:14+00:00",
+    "sha256": "b86cbe1c352aff04d1ace0a9d8f0733bef693a58777eb76ead3cc21f700df30b"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 4,
+    "usunieto": 2,
+    "zmieniono": 0
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2008/634#art_27a/ust_2@traci_moc",
+      "cytat": "art. 27a ust. 2",
+      "przed": null,
+      "po": "[W przypadku pomocy udzielanej zgodnie z przepisami rozporządzenia nr 1408/2013 do wniosku o pomoc dołącza się oświadczenie albo zaświadczenia dotyczące pomocy de minimis oraz informacje niezbędne do udzielenia tej pomocy, o których mowa w art. 37 ust. 2 pkt 1 i 3 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500).]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2008/634#art_27a/ust_2",
+      "cytat": "art. 27a ust. 2",
+      "przed": "W przypadku pomocy udzielanej zgodnie z przepisami rozporządzenia nr 1408/2013 do wniosku o pomoc dołącza się oświadczenie albo zaświadczenia dotyczące pomocy de minimis oraz informacje niezbędne do udzielenia tej pomocy, o których mowa w art. 37 ust. 2 pkt 1 i 3 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500).",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2008/634#art_27a/ust_2~nowe@wejdzie_w_zycie",
+      "cytat": "art. 27a ust. 2",
+      "przed": null,
+      "po": "<W przypadku pomocy udzielanej zgodnie z przepisami rozporządzenia nr 1408/2013 do wniosku o pomoc dołącza się informacje niezbędne do udzielenia pomocy, o których mowa w art. 37 ust. 2 pkt 3 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500 i 1605).>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2008/634#art_39a/ust_6/pkt_2",
+      "cytat": "art. 39a ust. 6 pkt 2",
+      "przed": "oświadczenie albo zaświadczenia dotyczące pomocy de minimis oraz informacje niezbędne do udzielenia tej pomocy, o których mowa w art. 37 ust. 2 pkt 1 i 3 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej – w przypadku pomocy udzielanej zgodnie z przepisami rozporządzenia nr 1408/2013.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2008/634#art_39a/ust_6/pkt_2@traci_moc",
+      "cytat": "art. 39a ust. 6 pkt 2",
+      "przed": null,
+      "po": "[oświadczenie albo zaświadczenia dotyczące pomocy de minimis oraz informacje niezbędne do udzielenia tej pomocy, o których mowa w art. 37 ust. 2 pkt 1 i 3 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej – w przypadku pomocy udzielanej zgodnie z przepisami rozporządzenia nr 1408/2013.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2008/634#art_39a/ust_6/pkt_2~nowe@wejdzie_w_zycie",
+      "cytat": "art. 39a ust. 6 pkt 2",
+      "przed": null,
+      "po": "<informacje niezbędne do udzielenia pomocy, o których mowa w art. 37 ust. 2 pkt 3 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej – w przypadku pomocy udzielanej zgodnie z przepisami rozporządzenia nr 1408/2013.>",
+      "slowa": null
+    }
+  ]
+}

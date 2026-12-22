@@ -3,7 +3,7 @@ id: "DU/2008/634"
 adres: "Dz.U. 2008 nr 98 poz. 634"
 tytul: "Ustawa z dnia 9 maja 2008 r. o Agencji Restrukturyzacji i Modernizacji Rolnictwa"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 942."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 942, 1605."
 ---
 
 # Ustawa z dnia 9 maja 2008 r. o Agencji Restrukturyzacji i Modernizacji Rolnictwa
@@ -507,7 +507,11 @@ spółki”, stosuje się przepisy o informatyzacji działalności podmiotów re
 **Art. 27a.**
 
 - 1. Jeżeli wnioskodawcą jest dłużnik prowadzący działalność w zakresie podstawowej produkcji produktów rolnych, pomoc, o której mowa w art. 24 i art. 27 ust. 1a, stanowi pomoc de minimis w rolnictwie i może być udzielona zgodnie z przepisami rozporządzenia Komisji (UE) nr 1408/2013 z dnia 18 grudnia 2013 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej do pomocy de minimis w sektorze rolnym (Dz. Urz. UE L 352 z 24.12.2013, str. 9, z późn. zm.), zwanego dalej „rozporządzeniem nr 1408/2013”, oraz przepisami o postępowaniu w sprawach dotyczących pomocy publicznej.
-- 2. W przypadku pomocy udzielanej zgodnie z przepisami rozporządzenia nr 1408/2013 do wniosku o pomoc dołącza się oświadczenie albo zaświadczenia dotyczące pomocy de minimis oraz informacje niezbędne do udzielenia tej pomocy, o których mowa w art. 37 ust. 2 pkt 1 i 3 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500).
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): nowe brzmienie ust. 2 w art. 27a*
+
+- 2. ~~[W przypadku pomocy udzielanej zgodnie z przepisami rozporządzenia nr 1408/2013 do wniosku o pomoc dołącza się oświadczenie albo zaświadczenia dotyczące pomocy de minimis oraz informacje niezbędne do udzielenia tej pomocy, o których mowa w art. 37 ust. 2 pkt 1 i 3 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500).]~~
+- 2. **<W przypadku pomocy udzielanej zgodnie z przepisami rozporządzenia nr 1408/2013 do wniosku o pomoc dołącza się informacje niezbędne do udzielenia pomocy, o których mowa w art. 37 ust. 2 pkt 3 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500 i 1605).>**
 
 **Art. 28.**
 
@@ -619,7 +623,11 @@ spółki”, stosuje się przepisy o informatyzacji działalności podmiotów re
   - 5) podpis dłużnika.
 - 6. Do wniosków, o których mowa w ust. 1 i 2, dołącza się:
   - 1) dokumenty potwierdzające ustalenie prawa do emerytury lub renty z tytułu niezdolności do pracy na podstawie przepisów o ubezpieczeniu społecznym rolników lub prawa do emerytury lub renty z tytułu niezdolności do pracy z Funduszu Ubezpieczeń Społecznych;
-  - 2) oświadczenie albo zaświadczenia dotyczące pomocy de minimis oraz informacje niezbędne do udzielenia tej pomocy, o których mowa w art. 37 ust. 2 pkt 1 i 3 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej – w przypadku pomocy udzielanej zgodnie z przepisami rozporządzenia nr 1408/2013.
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): nowe brzmienie pkt 2 w ust. 6 w art. 39a*
+
+  - 2) ~~[oświadczenie albo zaświadczenia dotyczące pomocy de minimis oraz informacje niezbędne do udzielenia tej pomocy, o których mowa w art. 37 ust. 2 pkt 1 i 3 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej – w przypadku pomocy udzielanej zgodnie z przepisami rozporządzenia nr 1408/2013.]~~
+  - 2) **<informacje niezbędne do udzielenia pomocy, o których mowa w art. 37 ust. 2 pkt 3 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej – w przypadku pomocy udzielanej zgodnie z przepisami rozporządzenia nr 1408/2013.>**
 - 7. Umorzenie wierzytelności, o których mowa w art. 39, następuje na podstawie złożonego na piśmie oświadczenia Prezesa Agencji.
 - 8. Oświadczenie, o którym mowa w ust. 7, zawiera:
   - 1) imię, nazwisko, miejsce zamieszkania i adres dłużnika;

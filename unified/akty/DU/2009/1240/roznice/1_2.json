@@ -1,0 +1,89 @@
+{
+  "schemat": 1,
+  "id": "DU/2009/1240",
+  "tytul": "Ustawa z dnia 27 sierpnia 2009 r. o finansach publicznych",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T22:22:28+00:00",
+    "do": "2026-12-05T22:22:34+00:00",
+    "sha256": "3beebf864211b617cd788126b11f93c86800fb562e5aa25bcfc2157146f7f9b9"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-22T10:35:51+00:00",
+    "do": "2026-12-22T10:36:01+00:00",
+    "sha256": "3e8f6176eeb70b1542b2b4fe4efb2ceddeeb28e3ff97435f26ff279f1c8e8610"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 6,
+    "usunieto": 2,
+    "zmieniono": 0
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2009/1240#art_50/ust_6/pkt_4d",
+      "cytat": "art. 50 ust. 6 pkt 4d",
+      "przed": null,
+      "po": "realizacji asystencji osobistej i kosztów jej obsługi, o których mowa w ustawie z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami (Dz. U. poz. 1556);",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2009/1240#art_53/ust_3",
+      "cytat": "art. 53 ust. 3",
+      "przed": "Minister właściwy do spraw zagranicznych może, w drodze zarządzenia, powierzyć określone obowiązki w zakresie gospodarki finansowej jednostki podległej temu ministrowi, mającej siedzibę poza granicami Rzeczypospolitej Polskiej, kierownikowi innej jednostki podległej temu ministrowi. Przepis ust. 2 stosuje się odpowiednio.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2009/1240#art_53/ust_3@traci_moc",
+      "cytat": "art. 53 ust. 3",
+      "przed": null,
+      "po": "[Minister właściwy do spraw zagranicznych może, w drodze zarządzenia, powierzyć określone obowiązki w zakresie gospodarki finansowej jednostki podległej temu ministrowi, mającej siedzibę poza granicami Rzeczypospolitej Polskiej, kierownikowi innej jednostki podległej temu ministrowi. Przepis ust. 2 stosuje się odpowiednio.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2009/1240#art_53/ust_4",
+      "cytat": "art. 53 ust. 4",
+      "przed": "Kierownik jednostki, któremu powierzono zgodnie z ust. 3 określone obowiązki w zakresie gospodarki finansowej innej jednostki, jest odpowiedzialny za gospodarkę finansową tej jednostki w zakresie powierzonych obowiązków.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2009/1240#art_53/ust_3~nowe@wejdzie_w_zycie",
+      "cytat": "art. 53 ust. 3",
+      "przed": null,
+      "po": "<Minister właściwy do spraw zagranicznych może, w drodze zarządzenia, powierzyć określone obowiązki w zakresie gospodarki finansowej, rachunkowości i sprawozdawczości jednostki podległej temu ministrowi, mającej siedzibę poza granicami Rzeczypospolitej Polskiej, kierownikowi innej jednostki podległej temu ministrowi. Przepis ust. 2 stosuje się odpowiednio.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2009/1240#art_53/ust_4@traci_moc",
+      "cytat": "art. 53 ust. 4",
+      "przed": null,
+      "po": "[Kierownik jednostki, któremu powierzono zgodnie z ust. 3 określone obowiązki w zakresie gospodarki finansowej innej jednostki, jest odpowiedzialny za gospodarkę finansową tej jednostki w zakresie powierzonych obowiązków.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2009/1240#art_53/ust_4~nowe@wejdzie_w_zycie",
+      "cytat": "art. 53 ust. 4",
+      "przed": null,
+      "po": "<Kierownik jednostki, któremu powierzono zgodnie z ust. 3 określone obowiązki w zakresie gospodarki finansowej, rachunkowości i sprawozdawczości innej jednostki, jest odpowiedzialny za gospodarkę finansową, rachunkowość i sprawozdawczość tej jednostki w zakresie powierzonych mu obowiązków.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2009/1240#art_54/ust_2b@wejdzie_w_zycie",
+      "cytat": "art. 54 ust. 2b",
+      "przed": null,
+      "po": "<Jeżeli w ramach wspólnej obsługi finansowej, o której mowa w art. 42b ust. 1 ustawy z dnia 21 stycznia 2021 r. o służbie zagranicznej, jednostka obsługująca zapewnia realizację zadań głównego księgowego jednostki sektora finansów publicznych przez osobę spełniającą wymogi, o których mowa w ust. 9, w jednostce obsługiwanej nie zatrudnia się głównego księgowego.>",
+      "slowa": null
+    }
+  ]
+}

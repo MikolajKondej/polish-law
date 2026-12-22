@@ -1,0 +1,246 @@
+{
+  "schemat": 1,
+  "id": "DU/1992/254",
+  "tytul": "Ustawa z dnia 20 czerwca 1992 r. o uprawnieniach do ulgowych przejazdów środkami publicznego transportu zbiorowego",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T20:13:20+00:00",
+    "do": "2026-12-09T11:20:56+00:00",
+    "sha256": "1c26ff5e194ec85973c4dc2c6c74d106e547a5330574b007c70bc93c66f9c34c"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-22T10:30:40+00:00",
+    "do": "2026-12-22T10:30:44+00:00",
+    "sha256": "2f2ab28105947d018bf078e68327506be808187ebbad95fe218a169802ae0653"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 10,
+    "usunieto": 15,
+    "zmieniono": 1
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1992/254#art_1a/ust_4/pkt_1a",
+      "cytat": "art. 1a ust. 4 pkt 1a",
+      "przed": null,
+      "po": "asystentach osobistych – należy przez to rozumieć asystentów osobistych, o których mowa w ustawie z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami (Dz. U. poz. 1556);",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1992/254#art_1a/ust_4/pkt_3a@traci_moc",
+      "cytat": "art. 1a ust. 4 pkt 3a",
+      "przed": "[środkach publicznego transportu zbiorowego – należy przez to rozumieć środki transportu wykorzystywane w transporcie kolejowym lub drogowym, w przewozie o charakterze użyteczności publicznej, o którym mowa w przepisach ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym (Dz. U. z 2023 r. poz. 2778);]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1992/254#art_1a/ust_4/pkt_3a",
+      "cytat": "art. 1a ust. 4 pkt 3a",
+      "przed": null,
+      "po": "środkach publicznego transportu zbiorowego – należy przez to rozumieć środki transportu wykorzystywane w transporcie kolejowym lub drogowym;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1992/254#art_1a/ust_4/pkt_3a~nowe@wejdzie_w_zycie",
+      "cytat": "art. 1a ust. 4 pkt 3a",
+      "przed": "<środkach publicznego transportu zbiorowego – należy przez to rozumieć środki transportu wykorzystywane w transporcie kolejowym lub drogowym;>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1992/254#art_2/ust_3",
+      "cytat": "art. 2 ust. 3",
+      "przed": "Do ulgi 95 % przy przejazdach środkami publicznego transportu zbiorowego kolejowego oraz autobusowego, na podstawie biletów jednorazowych, jest uprawniony przewodnik lub opiekun towarzyszący w podróży osobie niewidomej albo osobie niezdolnej do samodzielnej egzystencji.",
+      "po": "Do ulgi 95 % przy przejazdach środkami publicznego transportu zbiorowego kolejowego oraz autobusowego, na podstawie biletów jednorazowych, jest uprawniony przewodnik lub opiekun towarzyszący w podróży osobie niewidomej albo osobie niezdolnej do samodzielnej egzystencji, a także asystent osobisty towarzyszący w podróży osobie, na rzecz której świadczy asystencję osobistą.",
+      "slowa": [
+        [
+          "=",
+          "Do ulgi 95 % przy przejazdach środkami publicznego transportu zbiorowego kolejowego oraz autobusowego, na podstawie biletów jednorazowych, jest uprawniony przewodnik lub opiekun towarzyszący w podróży osobie niewidomej albo osobie niezdolnej do samodzielnej "
+        ],
+        [
+          "-",
+          "egzystencji."
+        ],
+        [
+          "+",
+          "egzystencji."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1992/254#art_8a/ust_1a",
+      "cytat": "art. 8a ust. 1a",
+      "przed": null,
+      "po": "(uchylony)",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1992/254#art_8a/ust_1a@traci_moc",
+      "cytat": "art. 8a ust. 1a",
+      "przed": "[Koszty związane z finansowaniem ustawowych uprawnień do bezpłatnych lub ulgowych przejazdów pokrywane są z budżetu państwa.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1992/254#art_8a/ust_2",
+      "cytat": "art. 8a ust. 2",
+      "przed": null,
+      "po": "(uchylony)",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1992/254#art_8a/ust_2@traci_moc",
+      "cytat": "art. 8a ust. 2",
+      "przed": "Samorządy województw, z zastrzeżeniem ust. 2a, przekazują przewoźnikom wykonującym krajowe autobusowe przewozy pasażerskie dopłaty do tych przewozów z tytułu stosowania obowiązujących ustawowych ulg w przewozach pasażerskich, z zastrzeżeniem ust. 4.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1992/254#art_8a/ust_2a",
+      "cytat": "art. 8a ust. 2a",
+      "przed": null,
+      "po": "(uchylony)",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1992/254#art_8a/ust_2a@traci_moc",
+      "cytat": "art. 8a ust. 2a",
+      "przed": "Właściwość miejscową samorządu województwa ustala się według miejsca:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1992/254#art_8a/ust_3",
+      "cytat": "art. 8a ust. 3",
+      "przed": null,
+      "po": "(uchylony)",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1992/254#art_8a/ust_2a/pkt_1@traci_moc",
+      "cytat": "art. 8a ust. 2a pkt 1",
+      "przed": "zamieszkania lub siedziby przewoźnika – w przypadku przewozów realizowanych na trasach wykraczających poza obszar co najmniej jednego województwa;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1992/254#art_8a/ust_4",
+      "cytat": "art. 8a ust. 4",
+      "przed": null,
+      "po": "(uchylony)",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1992/254#art_8a/ust_2a/pkt_2@traci_moc",
+      "cytat": "art. 8a ust. 2a pkt 2",
+      "przed": "wykonywania przewozów – w przypadku przewozów niewykraczających poza obszar województwa.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1992/254#art_8a/ust_5",
+      "cytat": "art. 8a ust. 5",
+      "przed": null,
+      "po": "(uchylony)",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1992/254#art_8a/ust_3@traci_moc",
+      "cytat": "art. 8a ust. 3",
+      "przed": "Kwotę dopłaty, o której mowa w ust. 2, stanowi różnica pomiędzy wartością sprzedaży biletów obliczoną według cen nieuwzględniających ustawowych ulg a wartością sprzedaży tych biletów w cenach uwzględniających te ulgi.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1992/254#art_8a/ust_6",
+      "cytat": "art. 8a ust. 6",
+      "przed": null,
+      "po": "(uchylony)",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1992/254#art_8a/ust_4@traci_moc",
+      "cytat": "art. 8a ust. 4",
+      "przed": "Uprawnienie do otrzymywania dopłat, o których mowa w ust. 2, nabywa przewoźnik, który:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1992/254#art_8b",
+      "cytat": "art. 8b",
+      "przed": null,
+      "po": "(uchylony)",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1992/254#art_8a/ust_4/pkt_1@traci_moc",
+      "cytat": "art. 8a ust. 4 pkt 1",
+      "przed": "posiada zezwolenie na wykonywanie przewozów regularnych osób w krajowym transporcie drogowym, wydane zgodnie z przepisami ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2022 r. poz. 2201, z późn. zm.);",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1992/254#art_8a/ust_4/pkt_2@traci_moc",
+      "cytat": "art. 8a ust. 4 pkt 2",
+      "przed": "stosuje kasy rejestrujące posiadające pozytywną opinię ministra właściwego do spraw finansów publicznych, które umożliwiają określenie kwoty dopłat do przewozów w podziale na poszczególne kategorie ulg ustawowych;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1992/254#art_8a/ust_4/pkt_3@traci_moc",
+      "cytat": "art. 8a ust. 4 pkt 3",
+      "przed": "zawarł umowę z samorządem województwa określającą zasady przekazywania przewoźnikom dopłat.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1992/254#art_8a/ust_5@traci_moc",
+      "cytat": "art. 8a ust. 5",
+      "przed": "Zmiany w programach kas rejestrujących, uwzględniających zasady określone w ust. 3 i 4 pkt 2, wymagają uzyskania pozytywnej opinii ministra właściwego do spraw finansów publicznych.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1992/254#art_8a/ust_6@traci_moc",
+      "cytat": "art. 8a ust. 6",
+      "przed": "Zasad finansowania określonych w ust. 1–4 nie stosuje się do przejazdów dzieci do lat 4 objętych ulgą 100 %.]",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1992/254#art_8b@traci_moc",
+      "cytat": "art. 8b",
+      "przed": "[Przewoźnicy kolejowi, wykonujący krajowe przewozy pasażerskie, otrzymują z tytułu obowiązujących ustawowych ulg dotację przedmiotową na podstawie art. 22 ustawy z dnia 27 czerwca 1997 r. o transporcie kolejowym (Dz. U. poz. 591, z późn. zm.).]",
+      "po": null,
+      "slowa": null
+    }
+  ]
+}

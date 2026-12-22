@@ -3,7 +3,7 @@ id: "DU/2006/1635"
 adres: "Dz.U. 2006 nr 225 poz. 1635"
 tytul: "Ustawa z dnia 16 listopada 2006 r. o opłacie skarbowej"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1395."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1395, 1556."
 ---
 
 # Ustawa z dnia 16 listopada 2006 r. o opłacie skarbowej
@@ -52,10 +52,11 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1395."
   - 6) dokonanie czynności urzędowej i wydanie zaświadczenia w sprawach o zmianę imienia (imion) lub nazwiska osób, którym bezprawnie je zmieniono, a także zstępnych i małżonków tych osób;
   - 7) wydanie zezwolenia przez ministra właściwego do spraw środowiska lub wojewodę na działania związane z czynną ochroną przyrody;
   - 8) wydanie zaświadczenia przez Prezesa Krajowego Zasobu Nieruchomości, o którym mowa w ustawie z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości (Dz. U. z 2025 r. poz. 834 oraz z 2026 r. poz. 39, 426 i 986), w sprawach z zakresu wykonywania zadań własnych;
-  - 9) wydanie zaświadczenia, o którym mowa w art. 411 ust. 10g ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647, z późn. zm.), wymaganego do uzyskania dofinansowania z Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej lub wojewódzkiego funduszu ochrony środowiska i gospodarki wodnej.
-- 2. Jeżeli zaświadczenie, którego wydanie nie podlega opłacie skarbowej zostanie użyte w innej sprawie niż wymieniona w ust. 1, wydanie tego zaświadczenia podlega opłacie skarbowej.
+  - 9) wydanie zaświadczenia, o którym mowa w art. 411 ust. 10g ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647, z późn. zm.), wymaganego do uzyskania dofinansowania z Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej lub wojewódzkiego funduszu ochrony środowiska i gospodarki wodnej;
+  - 10) wydanie zaświadczenia potwierdzającego pełnienie funkcji asystenta osobistego, o którym mowa w ustawie z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami (Dz. U. poz. 1556).
+- 2. Jeżeli zaświadczenie, którego wydanie nie podlega opłacie skarbowej zostanie użyte w innej sprawie niż wymieniona w ust. 1, wydanie tego zaświadczenia podlega opłacie skarbowej. Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 119 z 21.04.2022, str. 1, Dz. Urz. UE L 181 z 07.07.2022, str. 35 oraz Dz. Urz. UE L 227 z 01.09.2022, str. 136. Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1080, 1812 i 1863 oraz z 2026 r. poz. 176, 426, 605, 607, 635, 912, 982 i 1157.
 
-**Art. 3.** Nie podlega opłacie skarbowej: dokonanie czynności urzędowej, wydanie zaświadczenia oraz zezwolenia (pozwolenia, koncesji), jeżeli na podstawie odrębnych przepisów podlegają innym opłatom o charakterze publicznoprawnym lub są od tych opłat zwolnione. Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 119 z 21.04.2022, str. 1, Dz. Urz. UE L 181 z 07.07.2022, str. 35 oraz Dz. Urz. UE L 227 z 01.09.2022, str. 136. Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1080, 1812 i 1863 oraz z 2026 r. poz. 176, 426, 605, 607, 635, 912, 982 i 1157.
+**Art. 3.** Nie podlega opłacie skarbowej: dokonanie czynności urzędowej, wydanie zaświadczenia oraz zezwolenia (pozwolenia, koncesji), jeżeli na podstawie odrębnych przepisów podlegają innym opłatom o charakterze publicznoprawnym lub są od tych opłat zwolnione.
 
 **Art. 3a.**
 

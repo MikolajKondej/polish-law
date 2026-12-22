@@ -1,0 +1,106 @@
+{
+  "schemat": 1,
+  "id": "DU/2013/1291",
+  "tytul": "Ustawa z dnia 11 października 2013 r. o szczególnych rozwiązaniach związanych z ochroną miejsc pracy",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T22:54:38+00:00",
+    "do": "2026-12-05T22:54:44+00:00",
+    "sha256": "262e9eaff0560a24499361031f82df0f8b1dc1920ec9926916398e018d6d27bb"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-22T10:39:18+00:00",
+    "do": "2026-12-22T10:39:23+00:00",
+    "sha256": "127bd884a085860c80379297f8f419947999b781e44c36abe43fb7519b1507af"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 2,
+    "usunieto": 2,
+    "zmieniono": 1
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1291#art_8/ust_3/pkt_8@traci_moc",
+      "cytat": "art. 8 ust. 3 pkt 8",
+      "przed": null,
+      "po": "[rodzaju i wysokości otrzymanej pomocy de minimis w okresie ostatnich 3 lat kalendarzowych;]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1291#art_8/ust_3/pkt_8",
+      "cytat": "art. 8 ust. 3 pkt 8",
+      "przed": "rodzaju i wysokości otrzymanej pomocy de minimis w okresie ostatnich 3 lat kalendarzowych;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1291#art_18/ust_3/pkt_4@traci_moc",
+      "cytat": "art. 18 ust. 3 pkt 4",
+      "przed": null,
+      "po": "[oświadczenie przedsiębiorcy o rodzaju i wysokości pomocy de minimis otrzymanej w okresie ostatnich trzech lat kalendarzowych.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1291#art_18/ust_3/pkt_4",
+      "cytat": "art. 18 ust. 3 pkt 4",
+      "przed": "oświadczenie przedsiębiorcy o rodzaju i wysokości pomocy de minimis otrzymanej w okresie ostatnich trzech lat kalendarzowych.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2013/1291#art_18/ust_4",
+      "cytat": "art. 18 ust. 4",
+      "przed": "Oświadczenia, o których mowa w ust. 3 pkt 2–4, przedsiębiorca składa pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie\nfałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań.",
+      "po": "[Oświadczenia, o których mowa w ust. 3 pkt 2–4] <Oświadczenia, o których mowa w ust. 3 pkt 2 i 3>, przedsiębiorca składa pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego\noświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań.",
+      "slowa": [
+        [
+          "-",
+          "Oświadczenia,"
+        ],
+        [
+          "+",
+          "Oświadczenia,"
+        ],
+        [
+          "=",
+          " o których mowa w ust. 3 pkt "
+        ],
+        [
+          "-",
+          "2–4,"
+        ],
+        [
+          "+",
+          "2–4, przedsiębiorca składa pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający"
+        ],
+        [
+          "=",
+          " przedsiębiorca składa pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie"
+        ],
+        [
+          "+",
+          " składanie"
+        ],
+        [
+          "=",
+          "\n"
+        ],
+        [
+          "-",
+          "fałszywego "
+        ],
+        [
+          "=",
+          "oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań."
+        ]
+      ]
+    }
+  ]
+}

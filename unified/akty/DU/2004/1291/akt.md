@@ -3,7 +3,7 @@ id: "DU/2004/1291"
 adres: "Dz.U. 2004 nr 123 poz. 1291"
 tytul: "Ustawa z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 500."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 500, 1605."
 ---
 
 # Ustawa z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej
@@ -48,8 +48,8 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 500."
 - 15) notyfikacji – należy przez to rozumieć przekazanie Komisji, zgodnie z art. 108 TFUE, projektu programu pomocowego, projektu pomocy indywidualnej lub projektu pomocy indywidualnej na restrukturyzację, wraz z informacjami niezbędnymi dla oceny zgodności pomocy publicznej z rynkiem wewnętrznym;
 - 16) beneficjencie pomocy – należy przez to rozumieć podmiot prowadzący działalność gospodarczą, w tym podmiot prowadzący działalność w zakresie rolnictwa lub rybołówstwa, bez względu na formę organizacyjno-prawną oraz sposób finansowania, który otrzymał pomoc publiczną;
 - 17) działalności gospodarczej – należy przez to rozumieć działalność gospodarczą, do której mają zastosowanie reguły konkurencji określone w przepisach części trzeciej tytułu VII rozdziału 1 TFUE;
-- 18) aplikacji SHRIMP – należy przez to rozumieć aplikację informatyczną, pod nazwą System Harmonogramowania, Rejestracji i Monitorowania Pomocy Publicznej, służącą do monitorowania pomocy publicznej innej niż pomoc publiczna w rolnictwie lub rybołówstwie;
-- 19) aplikacji SRPP – należy przez to rozumieć aplikację informatyczną, pod nazwą System Rejestracji Pomocy Publicznej, służącą do monitorowania pomocy publicznej w rolnictwie lub rybołówstwie.
+- 18) aplikacji SHRIMP – należy przez to rozumieć aplikację informatyczną, pod nazwą System Harmonogramowania, Rejestracji i Monitorowania Pomocy Publicznej, służącą do monitorowania pomocy publicznej innej niż pomoc publiczna w rolnictwie lub rybołówstwie oraz do uzyskiwania przez podmioty udzielające pomocy dostępu do danych zgromadzonych w rejestrach, o których mowa w art. 39a ust. 1 i 2;
+- 19) aplikacji SRPP – należy przez to rozumieć aplikację informatyczną, pod nazwą System Rejestracji Pomocy Publicznej, służącą do monitorowania pomocy publicznej w rolnictwie lub rybołówstwie oraz do uzyskiwania przez podmioty udzielające pomocy dostępu do danych zgromadzonych w rejestrach, o których mowa w art. 39a ust. 1 i 2.
 
 **Art. 3.** Zasady dopuszczalności udzielania pomocy publicznej określają przepisy art. 14, art. 42, art. 93 oraz art. 106–109 TFUE.
 
@@ -332,20 +332,38 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 500."
 **Art. 37.**
 
 - 1. Podmiot ubiegający się o pomoc de minimis jest zobowiązany do przedstawienia podmiotowi udzielającemu pomocy, wraz z wnioskiem o udzielenie pomocy:
-  - 1) wszystkich zaświadczeń o pomocy de minimis oraz pomocy de minimis w rolnictwie lub rybołówstwie, jakie otrzymał w okresie 3 lat poprzedzających dzień złożenia wniosku o udzielenie pomocy, albo oświadczenia o wielkości tej pomocy otrzymanej w tym okresie, albo oświadczenia o nieotrzymaniu takiej pomocy w tym okresie;
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): przepis uchylający pkt 1 w ust. 1 w art. 37*
+
+  - 1) ~~[wszystkich zaświadczeń o pomocy de minimis oraz pomocy de minimis w rolnictwie lub rybołówstwie, jakie otrzymał w okresie 3 lat poprzedzających dzień złożenia wniosku o udzielenie pomocy, albo oświadczenia o wielkości tej pomocy otrzymanej w tym okresie, albo oświadczenia o nieotrzymaniu takiej pomocy w tym okresie;]~~
   - 2) informacji niezbędnych do udzielenia pomocy de minimis, dotyczących w szczególności wnioskodawcy i prowadzonej przez niego działalności gospodarczej oraz wielkości i przeznaczenia pomocy publicznej otrzymanej w odniesieniu do tych samych kosztów kwalifikujących się do objęcia pomocą, na pokrycie których ma być przeznaczona pomoc de minimis.
 - 2. Podmiot ubiegający się o:
-  - 1) pomoc de minimis w rolnictwie jest zobowiązany do przedstawienia podmiotowi udzielającemu pomocy, wraz z wnioskiem o udzielenie pomocy, wszystkich zaświadczeń o pomocy de minimis w rolnictwie lub rybołówstwie oraz pomocy de minimis, jakie otrzymał w okresie 3 lat poprzedzających dzień złożenia wniosku o udzielenie pomocy, albo oświadczenia o wielkości tej pomocy otrzymanej w tym okresie, albo oświadczenia o nieotrzymaniu takiej pomocy w tym okresie;
-  - 2) pomoc de minimis w rybołówstwie jest zobowiązany do przedstawienia podmiotowi udzielającemu pomocy, wraz z wnioskiem o udzielenie pomocy, wszystkich zaświadczeń o pomocy de minimis w rolnictwie lub rybołówstwie oraz pomocy de minimis, jakie otrzymał w roku, w którym ubiega się o pomoc, oraz w okresie 2 poprzedzających go lat podatkowych, albo oświadczenia o wielkości tej pomocy otrzymanej w roku, w którym ubiega się o pomoc, oraz w okresie 2 poprzedzających go lat podatkowych, albo oświadczenia o nieotrzymaniu takiej pomocy w roku, w którym ubiega się o pomoc, oraz w okresie 2 poprzedzających go lat podatkowych;
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): przepis uchylający pkt 1 i 2 w ust. 2 w art. 37*
+
+  - 1) ~~[pomoc de minimis w rolnictwie jest zobowiązany do przedstawienia podmiotowi udzielającemu pomocy, wraz z wnioskiem o udzielenie pomocy, wszystkich zaświadczeń o pomocy de minimis w rolnictwie lub rybołówstwie oraz pomocy de minimis, jakie otrzymał w okresie 3 lat poprzedzających dzień złożenia wniosku o udzielenie pomocy, albo oświadczenia o wielkości tej pomocy otrzymanej w tym okresie, albo oświadczenia o nieotrzymaniu takiej pomocy w tym okresie;~~
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): przepis uchylający pkt 1 i 2 w ust. 2 w art. 37*
+
+  - 2) ~~pomoc de minimis w rybołówstwie jest zobowiązany do przedstawienia podmiotowi udzielającemu pomocy, wraz z wnioskiem o udzielenie pomocy, wszystkich zaświadczeń o pomocy de minimis w rolnictwie lub rybołówstwie oraz pomocy de minimis, jakie otrzymał w roku, w którym ubiega się o pomoc, oraz w okresie 2 poprzedzających go lat podatkowych, albo oświadczenia o wielkości tej pomocy otrzymanej w roku, w którym ubiega się o pomoc, oraz w okresie 2 poprzedzających go lat podatkowych, albo oświadczenia o nieotrzymaniu takiej pomocy w roku, w którym ubiega się o pomoc, oraz w okresie 2 poprzedzających go lat podatkowych;]~~
   - 3) pomoc de minimis w rolnictwie lub rybołówstwie jest zobowiązany do przedstawienia podmiotowi udzielającemu pomocy, wraz z wnioskiem o udzielenie pomocy, informacji niezbędnych do udzielenia pomocy de minimis w rolnictwie lub rybołówstwie, dotyczących w szczególności wnioskodawcy i prowadzonej przez niego działalności gospodarczej oraz wielkości i przeznaczenia pomocy publicznej otrzymanej w odniesieniu do tych samych kosztów kwalifikujących się do objęcia pomocą, na pokrycie których ma być przeznaczona pomoc de minimis w rolnictwie lub rybołówstwie.
 - 2a. Rada Ministrów określi, w drodze rozporządzenia, zakres informacji, o których mowa w ust. 1 pkt 2 oraz ust. 2 pkt 3, oraz wzór formularza informacji, kierując się koniecznością zapewnienia zupełności i przejrzystości przedstawianych informacji.
 - 3. Prezes Urzędu przedstawia Komisji, na jej wniosek, informacje o pomocy de minimis.
 - 4. Minister właściwy do spraw rolnictwa przedstawia Komisji, na jej wniosek, informacje o pomocy de minimis w rolnictwie lub rybołówstwie.
 - 5. Podmiot ubiegający się o pomoc inną niż pomoc de minimis lub pomoc de minimis w rolnictwie lub rybołówstwie jest zobowiązany do przedstawienia podmiotowi udzielającemu pomocy, wraz z wnioskiem o jej udzielenie, informacji dotyczących wnioskodawcy i prowadzonej przez niego działalności gospodarczej oraz informacji o otrzymanej pomocy publicznej, zawierających w szczególności wskazanie dnia i podstawy prawnej jej udzielenia, formy i przeznaczenia, albo oświadczenia o nieotrzymaniu pomocy.
-- 5a. W przypadku pomocy publicznej przewidzianej w akcie normatywnym, o którym mowa w art. 6 ust. 2, zaświadczenia, oświadczenia lub informacje, o których mowa w ust. 1, 2 lub 5, beneficjent pomocy składa każdorazowo z deklaracją, zeznaniem rocznym lub innym dokumentem, z których wynika wartość pomocy.
-- 5b. W przypadku pomocy de minimis przewidzianej w akcie normatywnym, o którym mowa w art. 6 ust. 2, gdy z deklaracji, zeznania rocznego lub innego dokumentu nie wynika wartość pomocy, zaświadczenia, oświadczenia lub informacje, o których mowa w ust. 1 lub 2, składa beneficjent pomocy wraz z informacją, o której mowa w art. 5 ust. 3ba.
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): zmiana w ust. 5a i 5b w art. 37*
+
+- 5a. W przypadku pomocy publicznej przewidzianej w akcie normatywnym, o którym mowa w art. 6 ust. 2, ~~[zaświadczenia, oświadczenia lub informacje, o których mowa w ust. 1, 2 lub 5]~~ **<informacje lub oświadczenie, o których mowa w ust. 1 pkt 2, ust. 2 pkt 3 lub ust. 5>**, beneficjent pomocy składa każdorazowo z deklaracją, zeznaniem rocznym lub innym dokumentem, z których wynika wartość pomocy.
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): zmiana w ust. 5a i 5b w art. 37*
+
+- 5b. W przypadku pomocy de minimis przewidzianej w akcie normatywnym, o którym mowa w art. 6 ust. 2, gdy z deklaracji, zeznania rocznego lub innego dokumentu nie wynika wartość pomocy, ~~[zaświadczenia, oświadczenia lub informacje, o których mowa w ust. 1 lub 2]~~ **<informacje, o których mowa w ust. 1 pkt 2 lub ust. 2 pkt 3>**, składa beneficjent pomocy wraz z informacją, o której mowa w art. 5 ust. 3ba.
 - 6. Rada Ministrów określi, w drodze rozporządzenia, zakres informacji oraz oświadczenia, o których mowa w ust. 5, oraz wzory formularzy informacji, biorąc pod uwagę przeznaczenie planowanej pomocy oraz konieczność zapewnienia nieprzekroczenia dopuszczalnej wielkości pomocy udzielonej w związku z realizacją danego przedsięwzięcia przez poszczególne podmioty ubiegające się o pomoc oraz uwzględniając wymagania z zakresu sprawozdawczości.
-- 7. Do czasu przekazania przez podmiot ubiegający się o pomoc zaświadczeń, oświadczeń lub informacji, o których mowa w ust. 1, 2 i 5, pomoc nie może być udzielona temu podmiotowi.
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): zmiana w ust. 7 w art. 37*
+
+- 7. Do czasu przekazania przez podmiot ubiegający się o pomoc ~~[zaświadczeń, oświadczeń lub informacji, o których mowa w ust. 1, 2 i 5]~~ **<informacji lub oświadczenia, o których mowa w ust. 1 pkt 2, ust. 2 pkt 3 oraz w ust. 5>**, pomoc nie może być udzielona temu podmiotowi.
 - 8. Obowiązku przedstawiania informacji, o których mowa w ust. 1 pkt 2, ust. 2 pkt 3 oraz w ust. 5, nie stosuje się, jeżeli informacje te przekazuje się podmiotowi udzielającemu pomocy na podstawie odrębnych ustaw.
 
 **Art. 38.**
@@ -358,6 +376,103 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 500."
 
 - 1. Beneficjent pomocy oraz podmiot ubiegający się o pomoc jest zobowiązany do przekazywania informacji o dotyczącej ich pomocy publicznej Prezesowi Urzędu, a w zakresie pomocy publicznej w rolnictwie lub rybołówstwie – ministrowi właściwemu do spraw rolnictwa, lub podmiotowi udzielającemu pomocy – na ich żądanie, w zakresie i terminach określonych w żądaniu.
 - 2. Termin określony w żądaniu, o którym mowa w ust. 1, nie może być krótszy niż 14 dni, chyba że o informacje dotyczące udzielonej pomocy występuje Komisja.
+
+**Art. 39a.**
+
+- 1. Prezes Urzędu prowadzi Centralny Rejestr Pomocy Publicznej, w którym są gromadzone i przetwarzane dane o udzielonej pomocy publicznej innej niż pomoc publiczna w rolnictwie lub rybołówstwie obejmujące:
+  – zawarte w sprawozdaniach, o których mowa w art. 32 ust. 1.
+  - 1) dane identyfikujące beneficjenta pomocy obejmujące jego:
+    - a) imię i nazwisko albo nazwę,
+    - b) numer identyfikacji podatkowej,
+  - 2) dane o działalności prowadzonej przez beneficjenta pomocy,
+  - 3) dane identyfikujące podmiot udzielający pomocy,
+  - 4) informacje o rodzajach, formach, wielkości i przeznaczeniu udzielonej pomocy publicznej
+- 2. Minister właściwy do spraw rolnictwa prowadzi Centralny Rejestr Pomocy Publicznej w Rolnictwie lub Rybołówstwie, w którym są gromadzone i przetwarzane dane o udzielonej pomocy publicznej w rolnictwie lub rybołówstwie obejmujące:
+  – zawarte w sprawozdaniach, o których mowa w art. 32a ust. 1.
+  - 1) dane identyfikujące beneficjenta pomocy obejmujące jego:
+    - a) imię i nazwisko albo nazwę,
+    - b) numer identyfikacji podatkowej, numer Powszechnego Elektronicznego Systemu Ewidencji Ludności, zwany dalej „numerem PESEL”, lub oznaczenie identyfikujące dokument potwierdzający jego tożsamość,
+  - 2) dane o działalności prowadzonej przez beneficjenta pomocy,
+  - 3) dane identyfikujące podmiot udzielający pomocy,
+  - 4) informacje o rodzajach, formach, wielkości i przeznaczeniu udzielonej pomocy publicznej
+- 3. Dane zgromadzone w rejestrach, o których mowa w ust. 1 i 2, są przechowywane przez 10 lat od dnia udzielenia pomocy.
+- 4. Odpowiednio Prezes Urzędu albo minister właściwy do spraw rolnictwa prowadzą rejestry, o których mowa w ust. 1 i 2, z wykorzystaniem systemów teleinformatycznych, w tym:
+  - 1) zapewniają ochronę przed nieuprawnionym dostępem do rejestru;
+  - 2) zapewniają integralność danych w rejestrze;
+  - 3) przeciwdziałają uszkodzeniom systemu teleinformatycznego, z wykorzystaniem którego rejestr jest prowadzony;
+  - 4) określają zasady bezpieczeństwa przetwarzanych w rejestrze danych, w tym danych osobowych;
+  - 5) określają zasady zgłaszania naruszenia ochrony przetwarzanych w rejestrze danych osobowych;
+  - 6) zapewniają rozliczalność działań dokonywanych na danych w rejestrze.
+- 5. Odpowiednio Prezes Urzędu albo minister właściwy do spraw rolnictwa są administratorami danych przetwarzanych w rejestrach, o których mowa w ust. 1 i 2.
+
+**Art. 39b.**
+
+- 1. Odpowiednio Prezes Urzędu albo minister właściwy do spraw rolnictwa zapewniają możliwość nieodpłatnego zapoznania się za pomocą środków komunikacji elektronicznej przy wykorzystaniu systemu teleinformatycznego, w którym jest prowadzony rejestr – w zakresie niezbędnym do przestrzegania wielkości limitów pomocy de minimis oraz pomocy de minimis w rolnictwie lub rybołówstwie oraz przestrzegania krajowego limitu skumulowanej kwoty pomocy de minimis w rolnictwie lub rybołówstwie – z następującymi danymi spośród danych zgromadzonych w rejestrach, o których mowa w art. 39a ust. 1 i 2:
+  - 1) danymi identyfikującymi beneficjenta pomocy określonymi odpowiednio w art. 39a ust. 1 pkt 1 i ust. 2 pkt 1;
+  - 2) danymi identyfikującymi podmiot udzielający pomocy;
+  - 3) wartością udzielonej pomocy;
+  - 4) dniem udzielenia pomocy;
+  - 5) formą pomocy;
+  - 6) klasą działalności beneficjenta pomocy, w związku z którą została udzielona pomoc.
+- 2. Dane określone w ust. 1 są udostępniane w odniesieniu do beneficjenta pomocy wskazanego przez podanie jako kryterium wyszukiwania jego numeru identyfikacji podatkowej, numeru PESEL albo oznaczenia identyfikującego dokument potwierdzający jego tożsamość.
+- 3. W przypadku wskazania beneficjenta pomocy przez podanie jako kryterium wyszukiwania:
+  - 1) numeru PESEL albo oznaczenia identyfikującego dokument potwierdzający tożsamość – zakres udostępnianych danych nie obejmuje imienia i nazwiska ani numeru identyfikacji podatkowej beneficjenta pomocy;
+  - 2) numeru identyfikacji podatkowej – zakres udostępnianych danych nie obejmuje numeru PESEL beneficjenta pomocy.
+- 4. Przepisu ust. 3 nie stosuje się w przypadku udostępniania danych określonych w ust. 1 podmiotowi udzielającemu pomocy uwierzytelnionemu danymi dostępu odpowiednio do aplikacji SHRIMP albo do aplikacji SRPP.
+- 5. W przypadku udostępniania danych określonych w ust. 1 z rejestru, o którym mowa w art. 39a ust. 2, równocześnie udostępnia się sumaryczną informację dotyczącą wykorzystania krajowego limitu skumulowanej kwoty pomocy de minimis w rolnictwie lub rybołówstwie.
+
+**Art. 39c.**
+
+- 1. Odpowiednio Prezes Urzędu albo minister właściwy do spraw rolnictwa mogą udostępniać w sposób określony w art. 39b ust. 1 następujące dane spośród danych zgromadzonych w rejestrach, o których mowa w art. 39a ust. 1 i 2, w zakresie informacji o udzielonej pomocy publicznej lub pomocy publicznej w rolnictwie lub rybołówstwie innej niż pomoc de minimis oraz pomoc de minimis w rolnictwie lub rybołówstwie:
+  – z zachowaniem przepisów o ochronie informacji niejawnych i innych informacji prawnie chronionych, w tym z zastosowaniem w razie potrzeby pseudonimizacji udostępnianych danych osobowych lub innych środków technicznych zapewniających skuteczną ochronę danych osobowych.
+  - 1) dane identyfikujące beneficjenta pomocy obejmujące jego imię i nazwisko albo nazwę oraz numer identyfikacji podatkowej,
+  - 2) dane identyfikujące podmiot udzielający pomocy,
+  - 3) wskazanie kategorii, do której należy beneficjent pomocy w dniu udzielenia pomocy ze względu na wielkość jego przedsiębiorstwa,
+  - 4) region, w którym beneficjent pomocy ma siedzibę albo miejsce zamieszkania, stanowiący jednostkę terytorialną poziomu NUTS 2, o której mowa w rozporządzeniu (WE) nr 1059/2003 Parlamentu Europejskiego i Rady z dnia 26 maja 2003 r. w sprawie ustalenia wspólnej klasyfikacji Jednostek Terytorialnych do Celów Statystycznych (NUTS) (Dz. Urz. UE L 154 z 21.06.2003, str. 1, z późn. zm. – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 14, t. 1, str. 196),
+  - 5) klasę działalności beneficjenta pomocy, w związku z którą została udzielona pomoc,
+  - 6) wartość udzielonej pomocy,
+  - 7) formę pomocy,
+  - 8) dzień udzielenia pomocy,
+  - 9) przeznaczenie pomocy,
+  - 10) numer środka pomocowego nadany przez Komisję Europejską,
+  - 11) w przypadku pomocy stanowiącej rekompensatę z tytułu świadczenia usług publicznych, udzielonej przedsiębiorcy, któremu powierzono świadczenie usług w ogólnym interesie gospodarczym – również okres powierzenia świadczenia usługi oraz podstawę prawną udzielenia pomocy
+- 2. Odpowiednio Prezes Urzędu i minister właściwy do spraw rolnictwa zamieszczają w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego dany organ informację dotyczącą rozpoczęcia i zakończenia udostępniania danych określonych w ust. 1 w sposób określony w art. 39b ust. 1.
+
+**Art. 39d.**
+
+- 1. Odpowiednio Prezes Urzędu albo minister właściwy do spraw rolnictwa udostępniają dane zgromadzone w rejestrach, o których mowa w art. 39a ust. 1 i 2, za pomocą urządzeń teletransmisji danych:
+  - 1) podmiotom udzielającym pomocy – w zakresie niezbędnym do realizacji ich ustawowo określonych zadań dotyczących udzielania pomocy publicznej;
+  - 2) podmiotom uprawnionym – w zakresie niezbędnym do realizacji ich ustawowo określonych zadań;
+  - 3) organom Krajowej Administracji Skarbowej niebędącym podmiotami udzielającymi pomocy – na zasadach określonych w art. 46 ust. 2a, art. 47 ust. 6 oraz art. 127 ust. 3 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej.
+- 2. Podmiotami uprawnionymi, o których mowa w ust. 1 pkt 2, są:
+  - 1) sądy;
+  - 2) prokuratura;
+  - 3) Policja;
+  - 4) Centralne Biuro Antykorupcyjne;
+  - 5) Generalny Inspektor Informacji Finansowej.
+- 3. Podmiotom określonym w ust. 1 pkt 1 i 2 dane zgromadzone w rejestrach, o których mowa w art. 39a ust. 1 i 2, udostępnia się w sposób określony w ust. 1, jeżeli dany podmiot spełnia łącznie następujące warunki:
+  - 1) posiada urządzenia lub systemy teleinformatyczne przeznaczone do komunikowania się między tym podmiotem a rejestrem, umożliwiające identyfikację osoby, której udostępniono dane z rejestru, zakres udostępnionych danych oraz datę ich udostępnienia;
+  - 2) posiada zabezpieczenia techniczne i organizacyjne właściwe dla przetwarzania danych osobowych, w szczególności uniemożliwiające dostęp osób nieuprawnionych do przetwarzania danych osobowych i wykorzystanie danych niezgodnie z celem ich udostępnienia;
+  - 3) w przypadku podmiotów uprawnionych, o których mowa w ust. 1 pkt 2 – udostępnianie danych z rejestru w sposób określony w ust. 1 jest uzasadnione specyfiką lub zakresem ustawowo określonych zadań danego podmiotu uprawnionego.
+- 4. Rozpoczęcie udostępniania danych w sposób określony w ust. 1:
+  - 1) podmiotowi udzielającemu pomocy – następuje na podstawie zgłoszenia podmiotu udzielającego pomocy złożonego z wykorzystaniem odpowiednio aplikacji SHRIMP albo aplikacji SRPP, do którego podmiot udzielający pomocy dołącza oświadczenie o posiadaniu urządzeń lub systemów i zabezpieczeń określonych w ust. 3 pkt 1 i 2;
+  - 2) podmiotowi uprawnionemu, o którym mowa w ust. 1 pkt 2 – następuje po złożeniu jednorazowego wniosku, do którego podmiot uprawniony dołącza oświadczenie o posiadaniu urządzeń lub systemów i zabezpieczeń określonych w ust. 3 pkt 1 i 2.
+- 5. W sprawach udostępniania danych zgromadzonych w rejestrze w sposób określony w ust. 1 odpowiednio Prezes Urzędu albo minister właściwy do spraw rolnictwa:
+  - 1) rozpoczynają udostępnianie danych w ten sposób – w drodze czynności materialno-technicznej;
+  - 2) zaprzestają udostępniania danych w ten sposób na wniosek danego podmiotu albo po utracie przez podmiot udzielający pomocy kompetencji do udzielania pomocy publicznej – w drodze czynności materialno-technicznej;
+  - 3) odmawiają udostępniania danych w ten sposób podmiotowi, o którym mowa w ust. 1 pkt 2 i 3 – w drodze decyzji administracyjnej;
+  - 4) cofają udostępnianie danych w ten sposób – w drodze decyzji administracyjnej.
+- 6. Cofnięcie udostępniania danych zgromadzonych w rejestrze w sposób określony w ust. 1 następuje:
+  - 1) w przypadku braku uzasadnienia dla dalszego udostępniania danych w sposób określony w ust. 1 podmiotowi, o którym mowa w ust. 1 pkt 2 i 3;
+  - 2) w przypadku stwierdzenia, że przestały być spełnione warunki, o których mowa odpowiednio w ust. 3 pkt 1 i 2, art. 46 ust. 2a pkt 1 i 2, art. 47 ust. 6 albo art. 127 ust. 3 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej.
+- 7. Decyzja o cofnięciu udostępniania danych zgromadzonych w rejestrze w sposób określony w ust. 1 podlega natychmiastowemu wykonaniu.
+
+**Art. 39e.**
+
+- 1. Podmiot udzielający pomocy, z urzędu lub na wniosek podmiotu, którego dane dotyczą, sprawdza zgodność danych zgromadzonych w rejestrach, o których mowa w art. 39a ust. 1 i 2, ze stanem faktycznym w zakresie udzielonej przez ten podmiot pomocy i w przypadku stwierdzenia niezgodności danych ze stanem faktycznym niezwłocznie składa, aktualizuje lub koryguje sprawozdanie, o którym mowa w art. 32 ust. 1 albo art. 32a ust. 1.
+- 2. Podmiot udzielający pomocy, który usunął niezgodność danych zgromadzonych w rejestrach, o których mowa w art. 39a ust. 1 i 2, ze stanem faktycznym, zawiadamia podmiot, którego dane były, na jego wniosek, sprawdzane, o sposobie załatwienia sprawy.
+- 3. Odpowiednio Prezes Urzędu albo minister właściwy do spraw rolnictwa niezwłocznie informują podmiot udzielający pomocy o możliwej niezgodności danych zgromadzonych w rejestrach, o których mowa w art. 39a ust. 1 i 2, ze stanem faktycznym w zakresie udzielonej przez ten podmiot pomocy, jeżeli niezgodność taka wynika z informacji otrzymanych od podmiotów udzielających pomocy na podstawie art. 33 ust. 1–3 albo z informacji otrzymanych od beneficjentów pomocy na podstawie art. 39 ust. 1.
+- 4. Podmiot udzielający pomocy niezwłocznie po otrzymaniu informacji, o której mowa w ust. 3, składa, aktualizuje lub koryguje sprawozdanie, o którym mowa w art. 32 ust. 1 albo art. 32a ust. 1, albo informuje odpowiednio Prezesa Urzędu albo ministra właściwego do spraw rolnictwa o zgodności danych zgromadzonych w rejestrze ze stanem faktycznym.
 
 **Art. 40.**
 

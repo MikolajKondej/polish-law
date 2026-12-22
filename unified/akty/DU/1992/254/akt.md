@@ -3,7 +3,7 @@ id: "DU/1992/254"
 adres: "Dz.U. 1992 nr 54 poz. 254"
 tytul: "Ustawa z dnia 20 czerwca 1992 r. o uprawnieniach do ulgowych przejazdów środkami publicznego transportu zbiorowego"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 380, z 2026 r. poz. 1123."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 380, z 2026 r. poz. 1123, 1556."
 ---
 
 # Ustawa z dnia 20 czerwca 1992 r. o uprawnieniach do ulgowych przejazdów środkami publicznego transportu zbiorowego
@@ -22,13 +22,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 380, z 2026 r. poz
 - 3. Przewoźnicy wykonujący publiczny transport zbiorowy mogą wprowadzić uprawnienia do bezpłatnych albo ulgowych przejazdów dla swoich pracowników oraz emerytów i rencistów i najbliższych członków rodzin.
 - 4. Ilekroć w ustawie jest mowa o:
   - 1) osobach niezdolnych do samodzielnej egzystencji – należy przez to rozumieć osoby całkowicie niezdolne do pracy oraz niezdolne do samodzielnej egzystencji, w rozumieniu przepisów o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych, albo posiadające znaczny stopień niepełnosprawności, w rozumieniu przepisów o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych, bądź inwalidów I grupy, jeżeli orzeczenie o zaliczeniu do I grupy inwalidzkiej nie utraciło mocy;
+  - 1a) asystentach osobistych – należy przez to rozumieć asystentów osobistych, o których mowa w ustawie z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami (Dz. U. poz. 1556);
   - 2) dzieciach i młodzieży dotkniętych inwalidztwem lub niepełnosprawnych – należy przez to rozumieć dzieci i młodzież dotknięte inwalidztwem lub niepełnosprawne do ukończenia 24 roku życia oraz studentów dotkniętych inwalidztwem lub niepełnosprawnych do ukończenia 26 roku życia;
   - 3) opiekunach lub przewodnikach – należy przez to rozumieć jedną osobę pełnoletnią, a w przypadku przewodnika osoby niewidomej – osobę, która ukończyła 13 lat, albo psa – przewodnika;
-
-*Zmiana od 1.01.2026 r. (Dz. U. 2023 poz. 1720): nowe brzmienie pkt 3a w ust. 3 art. 1a*
-
-  - 3a) ~~[środkach publicznego transportu zbiorowego – należy przez to rozumieć środki transportu wykorzystywane w transporcie kolejowym lub drogowym, w przewozie o charakterze użyteczności publicznej, o którym mowa w przepisach ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym (Dz. U. z 2023 r. poz. 2778);]~~
-  - 3a) **<środkach publicznego transportu zbiorowego – należy przez to rozumieć środki transportu wykorzystywane w transporcie kolejowym lub drogowym;>**
+  - 3a) środkach publicznego transportu zbiorowego – należy przez to rozumieć środki transportu wykorzystywane w transporcie kolejowym lub drogowym;
   - 4) uldze 100 % – należy przez to rozumieć uprawnienie do uzyskania w kasie biletowej przewoźnika biletu z ulgą 100 % wydawanego nieodpłatnie.
 - 5. Ilekroć w odrębnych przepisach jest mowa o środkach publicznego transportu zbiorowego, w których przysługuje ulga za przejazd, z wyłączeniem komunikacji miejskiej, przez środki publicznego transportu zbiorowego należy rozumieć środki określone w ust. 4 pkt 3a.
 
@@ -54,7 +51,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 380, z 2026 r. poz
   - 5) żołnierze Żandarmerii Wojskowej oraz wojskowych organów porządkowych wykonujący czynności urzędowe patrolowania i inne czynności służbowe w środkach transportu zbiorowego.
 - 2. Do ulgi 100 % przy przejazdach środkami publicznego transportu zbiorowego autobusowego w komunikacji zwykłej i przyspieszonej, na podstawie biletów jednorazowych, są uprawnione dzieci do 4 lat, pod warunkiem niekorzystania przez dziecko z oddzielnego miejsca do siedzenia.
 - 2a. Do ulgi 100 % przy przejazdach środkami publicznego transportu zbiorowego autobusowego w komunikacji zwykłej, pospiesznej, przyspieszonej i ekspresowej, na podstawie biletów jednorazowych, są uprawnieni funkcjonariusze Straży Granicznej w czasie wykonywania czynności służbowych związanych z zapobieganiem i przeciwdziałaniem nielegalnej migracji, realizowanych na szlakach komunikacyjnych o szczególnym znaczeniu międzynarodowym.
-- 3. Do ulgi 95 % przy przejazdach środkami publicznego transportu zbiorowego kolejowego oraz autobusowego, na podstawie biletów jednorazowych, jest uprawniony przewodnik lub opiekun towarzyszący w podróży osobie niewidomej albo osobie niezdolnej do samodzielnej egzystencji.
+- 3. Do ulgi 95 % przy przejazdach środkami publicznego transportu zbiorowego kolejowego oraz autobusowego, na podstawie biletów jednorazowych, jest uprawniony przewodnik lub opiekun towarzyszący w podróży osobie niewidomej albo osobie niezdolnej do samodzielnej egzystencji, a także asystent osobisty towarzyszący w podróży osobie, na rzecz której świadczy asystencję osobistą.
 - 4. Do ulgi 78 % przy przejazdach środkami publicznego transportu zbiorowego autobusowego w komunikacji zwykłej i przyspieszonej, na podstawie biletów jednorazowych, są uprawnione osoby wymienione w ust. 1, z wyjątkiem osób, o których mowa w ust. 1 pkt 2a.
 - 5. Do ulgi 78 % przy przejazdach środkami publicznego transportu zbiorowego kolejowego oraz autobusowego są uprawnione następujące osoby:
   Uprawnienie to obejmuje wyłącznie przejazd z miejsca zamieszkania lub miejsca pobytu do przedszkola, szkoły, szkoły wyższej, placówki opiekuńczo-wychowawczej, placówki oświatowo-wychowawczej, specjalnego ośrodka szkolno-wychowawczego, specjalnego ośrodka wychowawczego, ośrodka umożliwiającego dzieciom i młodzieży spełnianie obowiązku szkolnego i obowiązku nauki, ośrodka rehabilitacyjno-wychowawczego, domu pomocy społecznej, ośrodka wsparcia, zakładu opieki zdrowotnej, poradni psychologiczno-pedagogicznej, w tym poradni specjalistycznej, a także na turnus rehabilitacyjny – i z powrotem.
@@ -136,43 +133,15 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 380, z 2026 r. poz
 **Art. 8a.**
 
 - 1. (uchylony)
+- 1a. (uchylony)
+- 2. (uchylony)
+- 2a. (uchylony)
+- 3. (uchylony)
+- 4. (uchylony)
+- 5. (uchylony)
+- 6. (uchylony)
 
-*Zmiana od 1.01.2026 r. (Dz. U. 2023 poz. 2778): przepis uchylający ust. 1a–6 w art. 8a*
-
-- 1a. ~~[Koszty związane z finansowaniem ustawowych uprawnień do bezpłatnych lub ulgowych przejazdów pokrywane są z budżetu państwa.~~
-
-*Zmiana od 1.01.2026 r. (Dz. U. 2023 poz. 2778): przepis uchylający ust. 1a–6 w art. 8a*
-
-- 2. ~~Samorządy województw, z zastrzeżeniem ust. 2a, przekazują przewoźnikom wykonującym krajowe autobusowe przewozy pasażerskie dopłaty do tych przewozów z tytułu stosowania obowiązujących ustawowych ulg w przewozach pasażerskich, z zastrzeżeniem ust. 4.~~
-
-*Zmiana: nota nieodczytana*
-
-- 2a. ~~Właściwość miejscową samorządu województwa ustala się według miejsca:~~
-  - 1) ~~zamieszkania lub siedziby przewoźnika – w przypadku przewozów realizowanych na trasach wykraczających poza obszar co najmniej jednego województwa;~~
-  - 2) ~~wykonywania przewozów – w przypadku przewozów niewykraczających poza obszar województwa.~~
-
-*Zmiana: nota nieodczytana*
-
-- 3. ~~Kwotę dopłaty, o której mowa w ust. 2, stanowi różnica pomiędzy wartością sprzedaży biletów obliczoną według cen nieuwzględniających ustawowych ulg a wartością sprzedaży tych biletów w cenach uwzględniających te ulgi.~~
-
-*Zmiana: nota nieodczytana*
-
-- 4. ~~Uprawnienie do otrzymywania dopłat, o których mowa w ust. 2, nabywa przewoźnik, który:~~
-  - 1) ~~posiada zezwolenie na wykonywanie przewozów regularnych osób w krajowym transporcie drogowym, wydane zgodnie z przepisami ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2022 r. poz. 2201, z późn. zm.);~~
-  - 2) ~~stosuje kasy rejestrujące posiadające pozytywną opinię ministra właściwego do spraw finansów publicznych, które umożliwiają określenie kwoty dopłat do przewozów w podziale na poszczególne kategorie ulg ustawowych;~~
-  - 3) ~~zawarł umowę z samorządem województwa określającą zasady przekazywania przewoźnikom dopłat.~~
-
-*Zmiana: nota nieodczytana*
-
-- 5. ~~Zmiany w programach kas rejestrujących, uwzględniających zasady określone w ust. 3 i 4 pkt 2, wymagają uzyskania pozytywnej opinii ministra właściwego do spraw finansów publicznych.~~
-
-*Zmiana od 1.01.2026 r. (Dz. U. 2023 poz. 2778): przepis uchylający ust. 1a–6 w art. 8a*
-
-- 6. ~~Zasad finansowania określonych w ust. 1–4 nie stosuje się do przejazdów dzieci do lat 4 objętych ulgą 100 %.]~~
-
-*Zmiana od 1.01.2026 r. (Dz. U. 2023 poz. 2778): przepis uchylający art. 8b*
-
-**Art. 8b.** ~~[Przewoźnicy kolejowi, wykonujący krajowe przewozy pasażerskie, otrzymują z tytułu obowiązujących ustawowych ulg dotację przedmiotową na podstawie art. 22 ustawy z dnia 27 czerwca 1997 r. o transporcie kolejowym (Dz. U. poz. 591, z późn. zm.).]~~
+**Art. 8b.** (uchylony)
 
 **Art. 9.**
 

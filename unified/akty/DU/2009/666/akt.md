@@ -3,7 +3,7 @@ id: "DU/2009/666"
 adres: "Dz.U. 2009 nr 79 poz. 666"
 tytul: "Ustawa z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 809."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 809, z 2026 r. poz. 1605."
 ---
 
 # Ustawa z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach
@@ -46,14 +46,21 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 809."
   - 1) wprowadzającego baterie lub akumulatory, który w danym roku kalendarzowym wprowadził do obrotu baterie przenośne lub akumulatory przenośne o łącznej masie nieprzekraczającej 1 kg;
   - 2) wprowadzającego baterie lub akumulatory, który w danym roku kalendarzowym wprowadził do obrotu baterie przemysłowe lub akumulatory przemysłowe, baterie samochodowe lub akumulatory samochodowe o łącznej masie nieprzekraczającej 100 kg.
 - 2. Zwolnienie, o którym mowa w ust. 1, ma zastosowanie, jeżeli:
-  - 1) przedsiębiorca, o którym mowa w ust. 1, złoży marszałkowi województwa, w terminie do dnia 15 marca każdego roku:
-    - a) zaświadczenie lub oświadczenie o pomocy de minimis w zakresie, o którym mowa w art. 37 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468),
-    - b) informacje, których zakres został określony w przepisach wydanych na podstawie art. 37 ust. 2a ustawy, o której mowa w lit. a, a w przypadku przedsiębiorców, do których nie stosuje się przepisów o rachunkowości, także inne dokumenty pozwalające ocenić sytuację finansową przedsiębiorcy za okres 3 ostatnich lat obrotowych;
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): nowe brzmienie pkt 1 w ust. 2 w art. 4a*
+
+  - 1) ~~[przedsiębiorca, o którym mowa w ust. 1, złoży marszałkowi województwa, w terminie do dnia 15 marca każdego roku:~~
+    - a) ~~zaświadczenie lub oświadczenie o pomocy de minimis w zakresie, o którym mowa w art. 37 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468),~~
+    - b) ~~informacje, których zakres został określony w przepisach wydanych na podstawie art. 37 ust. 2a ustawy, o której mowa w lit. a, a w przypadku przedsiębiorców, do których nie stosuje się przepisów o rachunkowości, także inne dokumenty pozwalające ocenić sytuację finansową przedsiębiorcy za okres 3 ostatnich lat obrotowych;]~~
+  - 1) **<przedsiębiorca, o którym mowa w ust. 1, złoży marszałkowi województwa w terminie do dnia 15 marca każdego roku informacje, których zakres został określony w przepisach wydanych na podstawie art. 37 ust. 2a ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500 i 1605), a w przypadku przedsiębiorców, do których nie stosuje się przepisów o rachunkowości, także inne dokumenty pozwalające ocenić sytuację finansową przedsiębiorcy za okres 3 ostatnich lat obrotowych;>**
   - 2) stanowi pomoc de minimis:
     - a) udzielaną w zakresie i na zasadach określonych w bezpośrednio obowiązujących aktach prawa Unii Europejskiej dotyczących pomocy w ramach zasady de minimis albo
     - b) w rolnictwie udzielaną w zakresie i na zasadach określonych w bezpośrednio obowiązujących aktach prawa Unii Europejskiej dotyczących pomocy w ramach zasady de minimis w rolnictwie.
 - 3. Wartość pomocy de minimis odpowiada wartości zwolnienia z opłaty produktowej, obliczanej z zastosowaniem stawki opłaty produktowej dla zużytych baterii przenośnych lub zużytych akumulatorów przenośnych, wskazanej w przepisach wydanych na podstawie art. 40 ust. 2.
-- 4. Zaświadczenia lub oświadczenia, o których mowa w ust. 2 pkt 1 lit. a, oraz informacje i dokumenty, o których mowa w ust. 2 pkt 1 lit. b, przekazuje się za pośrednictwem Bazy danych o produktach i opakowaniach oraz o gospodarce odpadami, o której mowa w art. 79 ustawy z dnia 14 grudnia 2012 r. o odpadach (Dz. U. z 2023 r. poz. 1587, z późn. zm.).
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): zmiana w ust. 4 w art. 4a*
+
+- 4. ~~[Zaświadczenia lub oświadczenia, o których mowa w ust. 2 pkt 1 lit. a, oraz informacje i dokumenty, o których mowa w ust. 2 pkt 1 lit. b]~~ **<Informacje i dokumenty, o których mowa w ust. 2 pkt 1>**, przekazuje się za pośrednictwem Bazy danych o produktach i opakowaniach oraz o gospodarce odpadami, o której mowa w art. 79 ustawy z dnia 14 grudnia 2012 r. o odpadach (Dz. U. z 2023 r. poz. 1587, z późn. zm.).
 
 **Art. 5.** W sprawach dotyczących zużytych baterii i zużytych akumulatorów w zakresie nieuregulowanym w ustawie stosuje się przepisy ustawy z dnia 14 grudnia 2012 r. o odpadach.
 

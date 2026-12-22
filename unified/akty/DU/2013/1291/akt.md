@@ -3,7 +3,7 @@ id: "DU/2013/1291"
 adres: "Dz.U. 2013 poz. 1291"
 tytul: "Ustawa z dnia 11 października 2013 r. o szczególnych rozwiązaniach związanych z ochroną miejsc pracy"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1694."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1694, z 2026 r. poz. 1605."
 ---
 
 # Ustawa z dnia 11 października 2013 r. o szczególnych rozwiązaniach związanych z ochroną miejsc pracy
@@ -84,7 +84,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1694."
   - 5) nieprzeznaczeniu świadczeń, o których mowa w art. 5 ust. 1 pkt 1 i ust. 2 pkt 1 oraz środków, o których mowa w art. 5 ust. 3, dla pracowników zatrudnionych na podstawie umów, o których mowa w art. 3 ust. 2;
   - 6) liczbie zatrudnianych pracowników;
   - 7) numerze rachunku bankowego albo numerze rachunku prowadzonego w spółdzielczej kasie oszczędnościowo-kredytowej właściwego dla prowadzonej działalności gospodarczej;
-  - 8) rodzaju i wysokości otrzymanej pomocy de minimis w okresie ostatnich 3 lat kalendarzowych;
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): przepis uchylający pkt 8 w ust. 3 w art. 8*
+
+  - 8) ~~[rodzaju i wysokości otrzymanej pomocy de minimis w okresie ostatnich 3 lat kalendarzowych;]~~
   - 9) obowiązującej u przedsiębiorcy stopie procentowej składki na ubezpieczenie wypadkowe;
   - 10) nieosiągnięciu przez pracowników objętych wykazem pracowników uprawnionych do świadczeń wypłacanych z Funduszu w roku, w którym jest dokonywana wypłata świadczeń, kwoty ograniczenia rocznej podstawy wymiaru składek na ubezpieczenia emerytalne i rentowe, stanowiącej 30-krotność prognozowanego przeciętnego wynagrodzenia miesięcznego w gospodarce narodowej na dany rok kalendarzowy, a jeżeli taką podstawę wymiaru osiągnęli w tym roku – oświadczenie, że naliczone składki na ubezpieczenia emerytalne i rentowe wykazane w wykazie pracowników uprawnionych do świadczeń wypłacanych z Funduszu obliczone zostały tylko od tej części podstawy wymiaru składek, która nie spowodowała przekroczenia kwoty ograniczenia rocznej podstawy wymiaru składek.
 - 4. Oświadczenia, o których mowa w ust. 3, przedsiębiorca składa pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego
@@ -154,9 +157,15 @@ oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności 
   - 1) kopię umowy o wypłatę świadczeń wraz z kopią wykazu;
   - 2) oświadczenie przedsiębiorcy, że wybrana przez niego do realizacji oferta instytucji szkoleniowej będzie konkurencyjna w stosunku do ofert innych instytucji szkoleniowych oferujących podobne szkolenia;
   - 3) oświadczenie przedsiębiorcy, że szkolenie jest uzasadnione obecnymi lub przyszłymi potrzebami przedsiębiorcy;
-  - 4) oświadczenie przedsiębiorcy o rodzaju i wysokości pomocy de minimis otrzymanej w okresie ostatnich trzech lat kalendarzowych.
-- 4. Oświadczenia, o których mowa w ust. 3 pkt 2–4, przedsiębiorca składa pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie
-fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań.
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): przepis uchylający pkt 4 w ust. 3 i zmiana w ust. 4 w art. 18*
+
+  - 4) ~~[oświadczenie przedsiębiorcy o rodzaju i wysokości pomocy de minimis otrzymanej w okresie ostatnich trzech lat kalendarzowych.]~~
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): przepis uchylający pkt 4 w ust. 3 i zmiana w ust. 4 w art. 18*
+
+- 4. ~~[Oświadczenia, o których mowa w ust. 3 pkt 2–4]~~ **<Oświadczenia, o których mowa w ust. 3 pkt 2 i 3>**, przedsiębiorca składa pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego
+oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań.
 - 5. W razie stwierdzenia braków formalnych wniosku o dofinansowanie kosztów szkolenia pracowników objętych szczególnymi rozwiązaniami na rzecz ochrony miejsc pracy lub niespełniania warunków, o których mowa w ust. 1, starosta (prezydent miasta na prawach powiatu), w terminie 7 dni roboczych od dnia wpływu wniosku, wzywa przedsiębiorcę do uzupełnienia lub poprawienia wniosku w terminie 7 dni roboczych od dnia otrzymania wezwania. Po bezskutecznym upływie terminu wniosek o dofinansowanie kosztów szkolenia pracowników pozostawia się bez rozpoznania.
 - 6. Szkolenia inicjuje, organizuje i finansuje ze środków własnych i uzyskanego dofinansowania kosztów szkolenia przedsiębiorca.
 - 7. Przedsiębiorca, kierując pracownika na szkolenie, o którym mowa w ust. 1, zawiera z nim umowę określającą prawa i obowiązki stron. Do zawartej umowy nie stosuje się art. 103¹–103⁶ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.

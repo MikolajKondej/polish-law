@@ -3,7 +3,7 @@ id: "DU/2015/978"
 adres: "Dz.U. 2015 poz. 978"
 tytul: "Ustawa z dnia 15 maja 2015 r. - Prawo restrukturyzacyjne"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 533, 1206."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 533, 1206, 1605."
 ---
 
 # Ustawa z dnia 15 maja 2015 r. - Prawo restrukturyzacyjne
@@ -1747,7 +1747,9 @@ złożenie fałszywego oświadczenia.”.
 - 4. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzór karty do głosowania, mając na uwadze rodzaj informacji, których umieszczenie na karcie do głosowania jest niezbędne, oraz jej kompletność i czytelność.
 - 5. Przez inne dane umożliwiające jednoznaczną identyfikację, o których mowa w ust. 1 pkt 1 i 2, rozumie się dane, o których mowa w art. 86 ust. 6.
 
-**Art. 214.** Jeżeli propozycje układowe przewidują, że dłużnikowi ma zostać udzielone wsparcie, o którym mowa w art. 140, wierzycielowi, który ma udzielić wsparcia, doręcza się plan restrukturyzacyjny oraz test prywatnego wierzyciela lub test prywatnego inwestora, o których mowa w art. 140, wraz z dokumentami, o których mowa w art. 37 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468 i 1652).
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): zmiana w art. 214*
+
+**Art. 214.** Jeżeli propozycje układowe przewidują, że dłużnikowi ma zostać udzielone wsparcie, o którym mowa w art. 140, wierzycielowi, który ma udzielić wsparcia, doręcza się plan restrukturyzacyjny oraz test prywatnego wierzyciela lub test prywatnego inwestora, o których mowa w art. 140,~~[wraz z dokumentami, o których mowa w art. 37 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468 i 1652)]~~ **<wraz z dokumentami i informacjami, o których mowa w art. 37 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500 i 1605)>**.
 
 **Art. 215.** Głos wierzyciela zachowuje ważność, o ile wniosek dłużnika o zatwierdzenie układu wpłynął do sądu przed upływem czterech miesięcy od dnia oddania głosu.
 

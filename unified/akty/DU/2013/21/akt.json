@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2012-12-14",
   "data_wejscia_w_zycie": "2013-01-23",
-  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1328.",
+  "data_ostatniej_zmiany": "2026-12-22T08:24:11",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1328, 1605.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20130021Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2013/21/text/U/D20130021Lj.pdf",
-    "sha256": "bd8ee72c6aaa0b891f89cf91cca6b65a97539e30b5db1a5b842a5d1f993f73a6",
-    "strony": 274,
-    "jednostek": 2848
+    "sha256": "78a146ead34dd1e6d2d6e4d12b8e37271fff349e5b577516e7fd738041617c35",
+    "strony": 275,
+    "jednostek": 2851
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -94,11 +94,13 @@
     },
     {
       "numer": 19,
-      "tekst": "Ustawa została ogłoszona w dniu 8 stycznia 2013 r. 240"
+      "tekst": "Ustawa została ogłoszona w dniu 8 stycznia 2013 r."
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1328.",
-    "Dodany ust. 4–9 w art. 44 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 875)."
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1328, 1605.",
+    "Dodany ust. 4–9 w art. 44 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 875).",
+    "Zmiana w pkt 6– 8 w ust. 7 w art. 49 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1605).",
+    "Nowe brzmienie pkt 7–9 w ust. 5 w art. 79 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1605)."
   ]
 }

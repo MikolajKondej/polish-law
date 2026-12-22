@@ -9,12 +9,12 @@
   "data_ogloszenia": "2013-10-11",
   "data_wejscia_w_zycie": "2013-11-21",
   "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1694.",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1694, z 2026 r. poz. 1605.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20131291Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2013/1291/text/U/D20131291Lj.pdf",
-    "sha256": "262e9eaff0560a24499361031f82df0f8b1dc1920ec9926916398e018d6d27bb",
+    "sha256": "127bd884a085860c80379297f8f419947999b781e44c36abe43fb7519b1507af",
     "strony": 24,
     "jednostek": 216
   },
@@ -30,6 +30,8 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1694."
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1694, z 2026 r. poz. 1605.",
+    "Przepis uchylający pkt 8 w ust. 3 w art. 8 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1605).",
+    "Przepis uchylający pkt 4 w ust. 3 i zmiana w ust. 4 w art. 18 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1605)."
   ]
 }

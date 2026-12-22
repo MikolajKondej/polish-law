@@ -3,7 +3,7 @@ id: "DU/2009/1240"
 adres: "Dz.U. 2009 nr 157 poz. 1240"
 tytul: "Ustawa z dnia 27 sierpnia 2009 r. o finansach publicznych"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1447."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1447, 1556, 1590."
 ---
 
 # Ustawa z dnia 27 sierpnia 2009 r. o finansach publicznych
@@ -809,6 +809,7 @@ Umów JSFP”, informacje o umowie zawartej przez jednostkę sektora finansów p
   - 4a) (uchylony)
   - 4b) wypłat i obsługi świadczenia wspierającego, o którym mowa w ustawie z dnia 7 lipca 2023 r. o świadczeniu wspierającym (Dz. U. z 2026 r. poz. 873);
   - 4c) wypłat i obsługi świadczeń „aktywny rodzic”, o których mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka – „Aktywny rodzic” (Dz. U. z 2026 r. poz. 532 i 1123);
+  - 4d) realizacji asystencji osobistej i kosztów jej obsługi, o których mowa w ustawie z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami (Dz. U. poz. 1556);
   - 5) składek na ubezpieczenie społeczne za osoby przebywające na urlopach wychowawczych i macierzyńskich oraz za osoby niepełnosprawne;
   - 6) świadczeń emerytalno-rentowych funkcjonariuszy i uprawnionych członków ich rodzin oraz uposażeń sędziów i prokuratorów w stanie spoczynku;
   - 6a) świadczenia pieniężnego, o którym mowa w ustawie z dnia 8 lutego 2023 r. o świadczeniu pieniężnym przysługującym członkom rodziny funkcjonariuszy lub żołnierzy zawodowych, których śmierć nastąpiła w związku ze służbą albo podjęciem poza służbą czynności ratowania życia lub zdrowia ludzkiego albo mienia (Dz. U. poz. 658);
@@ -857,8 +858,16 @@ samorządu terytorialnego”;
 
 - 1. Kierownik jednostki jest odpowiedzialny za całość gospodarki finansowej tej jednostki, z zastrzeżeniem ust. 5.
 - 2. Kierownik jednostki może powierzyć określone obowiązki w zakresie gospodarki finansowej pracownikom jednostki. Przyjęcie obowiązków przez te osoby powinno być potwierdzone dokumentem w formie odrębnego imiennego upoważnienia albo wskazania w regulaminie organizacyjnym tej jednostki.
-- 3. Minister właściwy do spraw zagranicznych może, w drodze zarządzenia, powierzyć określone obowiązki w zakresie gospodarki finansowej jednostki podległej temu ministrowi, mającej siedzibę poza granicami Rzeczypospolitej Polskiej, kierownikowi innej jednostki podległej temu ministrowi. Przepis ust. 2 stosuje się odpowiednio.
-- 4. Kierownik jednostki, któremu powierzono zgodnie z ust. 3 określone obowiązki w zakresie gospodarki finansowej innej jednostki, jest odpowiedzialny za gospodarkę finansową tej jednostki w zakresie powierzonych obowiązków.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1590): nowe brzmienia ust. 3 i 4 w art. 53*
+
+- 3. ~~[Minister właściwy do spraw zagranicznych może, w drodze zarządzenia, powierzyć określone obowiązki w zakresie gospodarki finansowej jednostki podległej temu ministrowi, mającej siedzibę poza granicami Rzeczypospolitej Polskiej, kierownikowi innej jednostki podległej temu ministrowi. Przepis ust. 2 stosuje się odpowiednio.]~~
+- 3. **<Minister właściwy do spraw zagranicznych może, w drodze zarządzenia, powierzyć określone obowiązki w zakresie gospodarki finansowej, rachunkowości i sprawozdawczości jednostki podległej temu ministrowi, mającej siedzibę poza granicami Rzeczypospolitej Polskiej, kierownikowi innej jednostki podległej temu ministrowi. Przepis ust. 2 stosuje się odpowiednio.>**
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1590): nowe brzmienia ust. 3 i 4 w art. 53*
+
+- 4. ~~[Kierownik jednostki, któremu powierzono zgodnie z ust. 3 określone obowiązki w zakresie gospodarki finansowej innej jednostki, jest odpowiedzialny za gospodarkę finansową tej jednostki w zakresie powierzonych obowiązków.]~~
+- 4. **<Kierownik jednostki, któremu powierzono zgodnie z ust. 3 określone obowiązki w zakresie gospodarki finansowej, rachunkowości i sprawozdawczości innej jednostki, jest odpowiedzialny za gospodarkę finansową, rachunkowość i sprawozdawczość tej jednostki w zakresie powierzonych mu obowiązków.>**
 - 5. Kierownik jednostki obsługującej, o której mowa w art. 10b ust. 1 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2026 r. poz. 662 i 912), art. 6b ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2025 r. poz. 1684 oraz z 2026 r. poz. 252 i 912), art. 8d ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa (Dz. U. z 2026 r. poz. 720), art. 16b ust. 1 ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim (Dz. U. z 2025 r. poz. 186 oraz z 2026 r. poz. 912) i art. 22 ust. 1 ustawy z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim (Dz. U. poz. 912), jest odpowiedzialny za gospodarkę finansową oraz rachunkowość i sprawozdawczość jednostki obsługiwanej, o której mowa w art. 10a pkt 1 i 2 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 6a pkt 1 i 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym, art. 8c pkt 1 i 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa, art. 16a ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim i art. 21 ustawy z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim, w zakresie obowiązków powierzonych uchwałą, o której mowa w art. 10b ust. 2 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 6b ust. 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym, art. 8d ust. 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa, art. 16b ust. 2 ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim i art. 22 ust. 2 ustawy z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim, albo porozumieniem, o którym mowa w art. 10b ust. 3 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 6b ust. 3 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym i art. 8d ust. 3 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa. Przepis ust. 2 stosuje się odpowiednio.
 
 **Art. 54.**
@@ -880,6 +889,10 @@ samorządu terytorialnego”;
     - c) jest wpisana do rejestru biegłych rewidentów na podstawie odrębnych przepisów,
     - d) posiada certyfikat księgowy uprawniający do usługowego prowadzenia ksiąg rachunkowych albo świadectwo kwalifikacyjne uprawniające do usługowego prowadzenia ksiąg rachunkowych, wydane na podstawie odrębnych przepisów.
 - 2a. Jeżeli w ramach wspólnej obsługi, o której mowa w art. 10a ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 6a ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym i art. 8c ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa, art. 16a ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim i art. 21 ustawy z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim, jednostka obsługująca zaliczana do sektora finansów publicznych zapewnia realizację zadań głównego księgowego jednostki sektora finansów publicznych przez osobę spełniającą wymogi, o których mowa w ust. 2, w jednostce obsługiwanej nie zatrudnia się głównego księgowego.
+
+*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1590): dodany ust. 2b w art. 54*
+
+- 2b. **<Jeżeli w ramach wspólnej obsługi finansowej, o której mowa w art. 42b ust. 1 ustawy z dnia 21 stycznia 2021 r. o służbie zagranicznej, jednostka obsługująca zapewnia realizację zadań głównego księgowego jednostki sektora finansów publicznych przez osobę spełniającą wymogi, o których mowa w ust. 9, w jednostce obsługiwanej nie zatrudnia się głównego księgowego.>**
 - 3. Dowodem dokonania przez głównego księgowego wstępnej kontroli, o której mowa w ust. 1 pkt 3, jest jego podpis złożony na dokumentach dotyczących danej operacji. Złożenie podpisu przez głównego księgowego na dokumencie, obok podpisu pracownika właściwego rzeczowo, oznacza, że:
   - 1) nie zgłasza zastrzeżeń do przedstawionej przez właściwych rzeczowo pracowników oceny prawidłowości tej operacji i jej zgodności z prawem;
   - 2) nie zgłasza zastrzeżeń do kompletności oraz formalno-rachunkowej rzetelności i prawidłowości dokumentów dotyczących tej operacji;

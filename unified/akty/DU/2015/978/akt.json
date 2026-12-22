@@ -9,13 +9,13 @@
   "data_ogloszenia": "2015-05-15",
   "data_wejscia_w_zycie": "2016-01-01",
   "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 533, 1206.",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 533, 1206, 1605.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20150978Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2015/978/text/U/D20150978Lj.pdf",
-    "sha256": "506c1c72a58e80c9e0e36bec2c29dce251f7426c238121c3126a769f81814078",
-    "strony": 175,
+    "sha256": "eb4779cf3041cf5bfc13da80b8f0a92b91b1cb0974f8d9d426d686ca9db01f9f",
+    "strony": 176,
     "jednostek": 1931
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
@@ -82,8 +82,9 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 533, 1206.",
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 533, 1206, 1605.",
     "Nowe brzmienie pkt 4 w ust. 2 w art. 4 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
-    "Przepis uchylający pkt 4 w ust. 4 w art. 156 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176)."
+    "Przepis uchylający pkt 4 w ust. 4 w art. 156 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. z 2026 r. poz. 176).",
+    "Zmiana w art. 214 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1605)."
   ]
 }

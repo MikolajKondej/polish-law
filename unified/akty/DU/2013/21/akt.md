@@ -3,7 +3,7 @@ id: "DU/2013/21"
 adres: "Dz.U. 2013 poz. 21"
 tytul: "Ustawa z dnia 14 grudnia 2012 r. o odpadach"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1328."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1328, 1605."
 ---
 
 # Ustawa z dnia 14 grudnia 2012 r. o odpadach
@@ -1161,9 +1161,18 @@ reprezentującymi”
   - 3) rodzaju i wysokości zabezpieczenia finansowego, o którym mowa w art. 27 ust. 1 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym;
   - 4) numeru PESEL;
   - 5) adresu e-mail;
-  - 6) informacji i dokumentów, o których mowa w art. 4a ust. 2 pkt 1 lit. b ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach;
-  - 7) informacji, o których mowa w art. 7 ust. 1 pkt 1 lit. b ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi;
-  - 8) informacji, o których mowa w art. 15 ust. 8 pkt 1 lit. b oraz art. 76 ust. 2 pkt 1 lit. b ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): zmiana w pkt 6– 8 w ust. 7 w art. 49*
+
+  - 6) informacji i dokumentów, o których mowa ~~[w art. 4a ust. 2 pkt 1 lit. b]~~ **<w art. 4a ust. 2 pkt 1>** ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach;
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): zmiana w pkt 6– 8 w ust. 7 w art. 49*
+
+  - 7) informacji, o których mowa ~~[w art. 7 ust. 1 pkt 1 lit. b]~~ **<w art. 7 ust. 1 pkt 1>** ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi;
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): zmiana w pkt 6– 8 w ust. 7 w art. 49*
+
+  - 8) informacji, o których mowa ~~[w art. 15 ust. 8 pkt 1 lit. b oraz art. 76 ust. 2 pkt 1 lit. b]~~ **<w art. 15 ust. 8 pkt 1 oraz art. 76 ust. 2 pkt 1>** ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
 - 8. Rejestr zawiera linki do rejestrów prowadzonych w innych niż Rzeczpospolita Polska państwach członkowskich w rozumieniu ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym w celu ułatwienia rejestracji w nich.
 - 9. Rejestr zawiera wykaz funkcjonujących spalarni odpadów i współspalarni odpadów, w podziale na województwa oraz w podziale na instalacje o przepustowości poniżej 2 Mg na godzinę oraz instalacje o mocy przerobowej 2 Mg na godzinę lub więcej.
 
@@ -1972,9 +1981,21 @@ odpadów”.
   - 4) dokumentach, o których mowa w art. 11 ust. 2 ustawy z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej, oraz zaświadczeniach, o których mowa w art. 8d ust. 9 tej ustawy;
   - 5) zaświadczeniach, o których mowa w art. 53 ust. 1, art. 55 ust. 1 i art. 57 ust. 1 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym;
   - 6) zaświadczeniach, o których mowa w art. 59a ust. 1 oraz art. 64a ust. 1 ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach;
-  - 7) zaświadczeniach, oświadczeniach, informacjach oraz dokumentach, o których mowa w art. 4a ust. 2 pkt 1 lit. a oraz lit. b ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach;
-  - 8) zaświadczeniach, oświadczeniach oraz informacjach, o których mowa w art. 7 ust. 1 pkt 1 lit. a oraz lit. b ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi;
-  - 9) zaświadczeniach, oświadczeniach oraz informacjach, o których mowa w art. 15 ust. 8 pkt 1 oraz art. 76 ust. 2 pkt 1 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): nowe brzmienie pkt 7–9 w ust. 5 w art. 79*
+
+  - 7) ~~[zaświadczeniach, oświadczeniach, informacjach oraz dokumentach, o których mowa w art. 4a ust. 2 pkt 1 lit. a oraz lit. b ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach;]~~
+  - 7) **<informacjach oraz dokumentach, o których mowa w art. 4a ust. 2 pkt 1 ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach;>**
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): nowe brzmienie pkt 7–9 w ust. 5 w art. 79*
+
+  - 8) ~~[zaświadczeniach, oświadczeniach oraz informacjach, o których mowa w art. 7 ust. 1 pkt 1 lit. a oraz lit. b ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi;]~~
+  - 8) **<informacjach, o których mowa w art. 7 ust. 1 pkt 1 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi;>**
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): nowe brzmienie pkt 7–9 w ust. 5 w art. 79*
+
+  - 9) ~~[zaświadczeniach, oświadczeniach oraz informacjach, o których mowa w art. 15 ust. 8 pkt 1 oraz art. 76 ust. 2 pkt 1 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.]~~
+  - 9) **<informacjach, o których mowa w art. 15 ust. 8 pkt 1 oraz art. 76 ust. 2 pkt 1 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.>**
 - 6. Baza danych o produktach i opakowaniach oraz o gospodarce odpadami umożliwia dla danego rodzaju odpadów identyfikację ich wytwórcy oraz kolejnych posiadaczy tych odpadów.
 - 7. W celu dokonywania czynności w BDO gromadzi się w niej również informacje: imię, nazwisko, numer PESEL oraz adres e-mail osoby fizycznej, która jest użytkownikiem BDO upoważnionym przez podmiot, niezbędne do dokonywania tych czynności.
 
@@ -3499,7 +3520,7 @@ CCF = 1, jeżeli HDD ≥ 3350
 CCF = 1,12, jeżeli HDD ≤ 2150
 CCF = – (0,12/1 200) × HDD + 1,335, kiedy 2150 < HDD < 3350
 (Uzyskaną wartość CCF zaokrągla się do trzech miejsc po przecinku).
-241
+242
 1537.TO
 Za wartość HDD (stopniodni grzania) uznaje się średnią wartości rocznych HDD dla lokalizacji instalacji do termicznego
 przekształcania odpadów z 20 kolejnych lat przed rokiem, za który oblicza się CCF. Aby obliczyć wartość HDD, należy zastosować
@@ -3512,7 +3533,7 @@ z okresu d dni. Obliczenia należy wykonywać codziennie (d = 1), sumując wynik
 (*****)	Jeżeli nie istnieje inny właściwy kod R, może to obejmować procesy wstępne poprzedzające przetwarzanie wstępne odpadów,
 jak np. demontaż, sortowanie, kruszenie, zagęszczanie, granulację, suszenie, rozdrabnianie, kondycjonowanie, przepakowywanie,
 separację, tworzenie mieszanek lub mieszanie przed poddaniem któremukolwiek z procesów wymienionych w pozycji R1–R11.
-242
+243
 1537.TO
 
 ## Załącznik nr 2 NIEWYCZERPUJĄCY WYKAZ PROCESÓW UNIESZKODLIWIANIA
@@ -3529,7 +3550,7 @@ D9 D10 Przekształcanie termiczne na lądzie D11 Przekształcanie termiczne na m
 (**) Jeżeli nie istnieje inny właściwy kod D, mogą tu być uwzględnione procesy wstępne poprzedzające unieszkodliwienie, w tym wstępna
 obróbka, jak np. sortowanie, kruszenie, zagęszczanie, granulacja, suszenie, rozdrabnianie, kondycjonowanie lub separacja przed
 poddaniem któremukolwiek spośród procesów wymienionych w pozycjach D1–D12.
-243
+244
 1537.TO
 
 ## Załącznik nr 2a NIEWYCZERPUJĄCY WYKAZ KATEGORII ODPADÓW NIEPALNYCH
@@ -3554,11 +3575,11 @@ i odpadów oklein;
 16) odpadowy siarczan żelazowy;
 17) osady z dekarbonizacji wody;
 18) odpady z fizykochemicznej obróbki kamienia wapiennego – z przesiewu i przepału kamienia wapiennego.
-244
+245
 1537.TO
 
 ## Załącznik nr 3 (uchylony)
-245
+246
 1537.TO
 
 ## Załącznik nr 4 SKŁADNIKI, KTÓRE MOGĄ POWODOWAĆ, ŻE ODPADY SĄ ODPADAMI NIEBEZPIECZNYMI
@@ -3602,7 +3623,7 @@ i odpadów oklein;
 38) fenole, związki fenolowe,
 39) halogenowane rozpuszczalniki,
 40) rozpuszczalniki organiczne, z wyjątkiem rozpuszczalników halogenowanych,
-246
+247
 1537.TO
 41) związki halogenoorganiczne, z wyjątkiem obojętnych materiałów spolimeryzowanych i innych substancji, o których
 mowa w niniejszym załączniku,
@@ -3616,11 +3637,11 @@ załącznika,
 48) jakiekolwiek pochodne polichlorowanego dibenzofuranu,
 49) jakiekolwiek pochodne polichlorowanej dibenzo-p-dioksyny,
 50) węglowodory i ich związki z tlenem, azotem lub siarką nieuwzględnione w inny sposób w niniejszym załączniku.
-247
+248
 1537.TO
 
-## Załącznik nr 4a PRZYKŁADOWE INSTRUMENTY EKONOMICZNE I INNE ŚRODKI, KTÓRE MAJĄ ZACHĘCAĆ
-DO STOSOWANIA HIERARCHII SPOSOBÓW POSTĘPOWANIA Z ODPADAMI
+## Załącznik nr 4a PRZYKŁADOWE INSTRUMENTY EKONOMICZNE I INNE ŚRODKI, KTÓRE MAJĄ ZACHĘCAĆ DO
+STOSOWANIA HIERARCHII SPOSOBÓW POSTĘPOWANIA Z ODPADAMI
 1.	Opłatyzaskładowanieispalanieodpadóworazograniczeniawstosowaniutychprocesówzachęcającedozapobiegania powstawaniuodpadówidorecyklingu,przyutrzymaniuskładowaniajakonajmniejpożądanejmetodygospodarowania odpadami.
 2.	Systemy opłat proporcjonalnych do ilości odpadów pobieranych od wytwórców odpadów na podstawie rzeczywistej ilości wytwarzanych odpadów i zachęcających do segregowania u źródła odpadów podlegających recyklingowi oraz do zmniejszenia ilości odpadów mieszanych.
 3.	Zachęty podatkowe do nieodpłatnego oddawania produktów, zwłaszcza żywności.
@@ -3638,7 +3659,7 @@ DO STOSOWANIA HIERARCHII SPOSOBÓW POSTĘPOWANIA Z ODPADAMI
 15.	Wspieraniestałego dialogu iwspółpracy między wszystkimizainteresowanymistronamidotyczących gospodarowania
 odpadami oraz zachęcanie do zawierania dobrowolnych porozumień i do sporządzania przez przedsiębiorstwa sprawo-
 zdań dotyczących odpadów.
-248
+249
 1537.TO
 
 ## Załącznik nr 5 PRZYKŁADY ŚRODKÓW SŁUŻĄCYCH ZAPOBIEGANIU POWSTAWANIU ODPADÓW
@@ -3681,7 +3702,7 @@ na temat ekologicznych zamówień publicznych, opublikowanym przez Komisję Euro
 16. Propagowanie ponownego użycia lub naprawy wyrzucanych produktów lub ich składników, w szczególności przez
 stosowanie środków edukacyjnych, ekonomicznych, logistycznych i innych, takich jak wspieranie lub tworzenie
 akredytowanych sieci napraw i ponownego użycia, zwłaszcza w regionach gęsto zaludnionych.
-249
+250
 1537.TO
 
 ## Załącznik nr 5a WZÓR KARTY PRZEKAZANIA ODPADÓW
@@ -3692,7 +3713,7 @@ Prawo budowlane)	Wytwarzanie odpadów – w wyniku świadczenia usług (w rozumi
 odpadów	Dodatkowe informacje o miejscu wytwarzania
 ⁣1,2⁣MIEJSCE PROWADZENIA DZIAŁALNOŚCI	⁣1,2⁣Adres	⁣1,2⁣MIEJSCE PROWADZENIA DZIAŁALNOŚCI
 ⁣1,2⁣Numer miejsca prowadzenia działalności	⁣1,2⁣	⁣1,2⁣Numer miejsca prowadzenia działalności
-250
+251
 1537.TO
 Nazwa miejsca prowadzenia działalności	⁣1,2⁣	⁣2,3⁣	działalności	Nazwa miejsca prowadzenia	⁣2,1⁣
 Adres miejsca prowadzenia działalności	⁣1,2⁣	działalności	Adres miejsca prowadzenia
@@ -3709,7 +3730,7 @@ na odpady inne niż niebezpieczne	Zmiana statusu odpadów niebezpiecznych		Rodza
 ⁣1,9⁣INFORMACJE DOTYCZĄCE TRANSPORTU
 Rodzaj środka transportu	Numer rejestracyjny środka transportu/							
 ⁣1,2⁣Data rozpoczęcia transportu	⁣1,3⁣Godzina rozpoczęcia transportu	⁣1,2⁣Faktyczna data rozpoczęcia transportu	⁣1,2⁣Faktyczna godzina rozpoczęcia transportu
-251
+252
 1537.TO
 ⁣1,6⁣INFORMACJE O PRZEJĘCIU ODPADÓW
 ⁣1,2⁣Masa przejętych odpadów [Mg]	⁣1,2⁣Data potwierdzenia przejęcia odpadów	⁣1,2⁣Godzina potwierdzenia przejęcia odpadów
@@ -3719,7 +3740,7 @@ Uwagi	⁣1,5⁣
 	Imię i nazwisko osoby zatwierdzającej kartę	Imię i nazwisko osoby potwierdzającej transport		Imię i nazwisko osoby potwierdzającej przejęcie odpadów	
 Data	Godzina	Data	Godzina10)	Data	Godzina
 ⁣1,6⁣INFORMACJE DODATKOWE
-252
+253
 1537.TO
 Objaśnienia:
 Nie dotyczy odbierającego odpady komunalne, który prowadzi działalność na podstawie wpisu do rejestru określonego
@@ -3747,7 +3768,7 @@ w rozumieniu ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, np. dr
 wodny śródlądowy, hydrauliczny, pneumatyczny, taśmociągowy, inny.
 Podać w formie: rrrr-mm-dd, gdzie rrrr- oznacza rok, mm- oznacza miesiąc, dd- oznacza dzień.
 Podać w formie: gg-mm, gdzie gg- oznacza godzinę, mm- oznacza minuty.
-253
+254
 1537.TO
 
 ## Załącznik nr 5b WZÓR KARTY PRZEKAZANIA ODPADÓW KOMUNALNYCH – TRYB PRZEKAZANIA ODPADÓW
@@ -3765,7 +3786,7 @@ Numer karty		Status karty		Rok kalendarzowy
 ⁣1,2⁣NIP EUROPEJSKI	⁣1,2⁣NIP EUROPEJSKI	⁣1,2⁣NIP EUROPEJSKI
 ⁣1,6⁣INFORMACJE DOTYCZĄCE PRZEKAZYWANYCH ODPADÓW KOMUNALNYCH
 Nazwa gminy			Obszar gminy		
-254
+255
 1537.TO
 ⁣1,2⁣Kod i rodzaj odpadów	⁣1,8⁣
 ⁣1,2⁣Masa odpadów [Mg]	⁣1,8⁣
@@ -3779,7 +3800,7 @@ Zatwierdzenie karty przekazania odpadów komunalnych					Potwierdzenie transport
 Imię i nazwisko osoby zatwierdzającej kartę					Imię i nazwisko osoby potwierdzającej transport		⁣1,3⁣Imię i nazwisko osoby potwierdzającej przejęcie
 Data	Godzina		Data		Godzina		⁣1,2⁣Data	Godzina
 ⁣1,10⁣INFORMACJE DODATKOWE
-255
+256
 1537.TO
 Objaśnienia:
 Dotyczy odbierającego odpady komunalne od właścicieli nieruchomości, który uzyskał wpis do rejestru określonego
@@ -3797,7 +3818,7 @@ w rozumieniu ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, np. dr
 powietrzny, wodny śródlądowy, hydrauliczny, pneumatyczny, taśmociągowy, inny.
 Podać w formie: rrrr-mm-dd, gdzie rrrr- oznacza rok, mm- oznacza miesiąc, dd- oznacza dzień.
 Podać w formie: gg-mm, gdzie gg- oznacza godzinę, mm- oznacza minuty.
-256
+257
 1537.TO
 WZÓR KARTY PRZEKAZANIA ODPADÓW KOMUNALNYCH – TRYB ODBIORU ODPADÓW
 ⁣1,6⁣KARTA PRZEKAZANIA ODPADÓW KOMUNALNYCH TRYB ODBIORU ODPADÓW KOMUNALNYCH
@@ -3814,7 +3835,7 @@ Numer karty		Status karty		Rok kalendarzowy
 ⁣1,2⁣NIP EUROPEJSKI	⁣1,2⁣NIP EUROPEJSKI	⁣1,2⁣NIP EUROPEJSKI
 ⁣1,6⁣INFORMACJE DOTYCZĄCE ODBIERANYCH ODPADÓW KOMUNALNYCH
 Nazwa gminy			Obszar gminy		
-257
+258
 1537.TO
 ⁣1,2⁣Kod i rodzaj odpadów	⁣1,6⁣
 ⁣1,2⁣Masa odpadów [Mg]	⁣1,6⁣
@@ -3828,7 +3849,7 @@ Data rozpoczęcia odbierania		Godzina rozpoczęcia odbierania		Data zakończenia
 Imię i nazwisko osoby zatwierdzającej kartę			Imię i nazwisko osoby potwierdzającej transport			Imię i nazwisko osoby potwierdzającej przejęcie	
 Data	Godzina		Data	Godzina	Data		Godzina
 ⁣1,8⁣INFORMACJE DODATKOWE
-258
+259
 1537.TO
 Objaśnienia:
 Dotyczy odbierającego odpady komunalne od właścicieli nieruchomości, który uzyskał wpis do rejestru określonego
@@ -3846,7 +3867,7 @@ w rozumieniu ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, np. dr
 wodny śródlądowy, hydrauliczny, pneumatyczny, taśmociągowy, inny.
 Podać w formie: rrrr-mm-dd, gdzie rrrr- oznacza rok, mm- oznacza miesiąc, dd- oznacza dzień.
 Podać w formie: gg-mm, gdzie gg- oznacza godzinę, mm- oznacza minuty.
-259
+260
 1537.TO
 
 ## Załącznik nr 5c WZÓR KARTY EWIDENCJI ODPADÓW
@@ -3866,7 +3887,7 @@ Ulica										Nr domu					Nr lokalu						Kod pocztowy
 							⁣3,3⁣Masa odpadów wydobytych ze składowiska [Mg]11)					Gospodarowanie odpadami										
 data (dd-		Masa wytworzonych odpadów [Mg]11), 12)			Masa odebranych			Odpady przyjęte przez posiadacza odpadów			We własnym zakresie						Odpady przekazane				
 mmrrrr)	w związku z eksploatacją instalacji		⁣1,2⁣poza instalacją	odpadów komunalnych [Mg]	11), 13)	Masa [Mg]11)		Nr karty przekazania odpadu14)	Masa 11) [Mg]	15) R/D	Sposób gospodarowania		16)	Masa 11) [Mg]		Nr karty przekazania odpadu		sporządzającej	Imię i nazwisko osoby	
-260
+261
 1537.TO
 Objaśnienia:
 Nie dotyczy komunalnych osadów ściekowych stosowanych w celach, o których mowa w art. 96 ust. 1, prowadzącego
@@ -3904,7 +3925,7 @@ niebezpieczne.
 Nie dotyczy odpadów komunalnych.
 Wypełnia podmiot, który uzyskał wpis do rejestru określonego w art. 9b ustawy z dnia 13 września 1996 r. o utrzymaniu
 czystości i porządku w gminach.
-261
+262
 1537.TO
 Podać numer karty przekazania odpadów, na podstawie której odpad został przyjęty. W przypadku przywozu odpadów
 na terytorium kraju należy wpisać – „Przywóz do RP”. W przypadku przyjmowania odpadów z innego miejsca
@@ -3925,7 +3946,7 @@ potrzeby zgodnie z przepisami wydanymi na podstawie art. 27 ust. 10, należy wpi
 przekazywania odpadów innemu posiadaczowi odpadów zwolnionemu z obowiązku prowadzenia ewidencji odpadów,
 należy wpisać – „Z”. W przypadku przekazywania do innego miejsca prowadzenia działalności danego posiadacza
 odpadów, należy wskazać to miejsce, podając – nazwę województwa, nazwę miejscowości, ulicę, nr domu i lokalu.
-262
+263
 1537.TO
 
 ## Załącznik nr 5d WZÓR KARTY EWIDENCJI KOMUNALNYCH OSADÓW ŚCIEKOWYCH
@@ -3949,7 +3970,7 @@ Ulica						Nr domu				Nr lokalu					Kod pocztowy
 	Zawartość substancji organicznych [% s.m.]							Miedź							
 															
 	Zawartość azotu ogólnego [% s.m.]							Nikiel							
-263
+264
 1537.TO
 ⁣7,1⁣	⁣1,5⁣w tym: azotu amonowego [% s.m.]	⁣1,3⁣		⁣1,5⁣
 ⁣1,5⁣Zawartość fosforu ogólnego [% s.m.]	⁣1,3⁣	Ołów	⁣1,5⁣
@@ -3961,7 +3982,7 @@ Ulica						Nr domu				Nr lokalu					Kod pocztowy
 ⁣1,15⁣Stosowanie komunalnych osadów ściekowych
 ⁣2,2⁣data (ddmm-rrrr)	Masa wytworzonych komunalnych osadów ściekowych	12)	komunalnych osadów ściekowych	Masa zastosowanych 13)	Cel zastosowania komunalnych osadów ściekowych	Imię i nazwisko lub nazwa władającego powierzchnią	Adres władającego powierzchnią ziemi15),16)		Nr karty Przekazania 17) odpadu	Data zastosowania komunalnych osadów	Miejsce stosowania komunalnych osadów	⁣2,1⁣Powierzchnia zastosowania komunalnych osadów ściekowych [ha]	⁣2,1⁣Grupa gleby19)
 [Mg]	[Mg s.m.]	[Mg]	[Mg s.m.]		ziemi				ściekowych	18) ściekowych
-264
+265
 1537.TO
 Objaśnienia:
 Dotyczy komunalnych osadów ściekowych stosowanych w celach, o których mowa w art. 96 ust. 1. W pozostałych
@@ -3997,7 +4018,7 @@ władającemu powierzchnią ziemi.
 Podać miejsce zastosowania komunalnych osadów ściekowych: nazwę województwa, powiatu, gminy, numer działki
 oraz nazwę i numer obrębu geodezyjnego.
 Wpisać: lekka, średnia, ciężka.
-265
+266
 1537.TO
 
 ## Załącznik nr 5e WZÓR KARTY EWIDENCJI ZUŻYTEGO SPRZĘTU ELEKTRYCZNEGO I ELEKTRONICZNEGO
@@ -4012,7 +4033,7 @@ Ulica	⁣1,4⁣	Nr domu	⁣1,6⁣Nr lokalu	⁣1,2⁣	⁣1,2⁣Kod pocztowy
 ⁣1,16⁣Miejsce prowadzenia działalności
 Województwo			Gmina		Miejscowość					Telefon służbowy				E-mail	
 Ulica					Nr domu					Nr lokalu				Kod pocztowy	
-266
+267
 1537.TO
 ⁣1,4⁣Działalność w zakresie:	W 					Zb			Od 			Un 		
 ⁣1,18⁣Zbieranie
@@ -4027,7 +4048,7 @@ wytworzonych odpadów [Mg]	1 g n i l k y c e R	Masa [Mg]12)	Nr karty przekazania
 			⁣1,2⁣		⁣1,2⁣		⁣1,2⁣	⁣1,2⁣	⁣1,2⁣	⁣1,2⁣	
 			⁣1,2⁣		⁣1,2⁣		⁣1,2⁣	⁣1,2⁣	⁣1,2⁣	⁣1,2⁣	
 			⁣1,2⁣		⁣1,2⁣		⁣1,2⁣	⁣1,2⁣	⁣1,2⁣	⁣1,2⁣	
-267
+268
 1537.TO
 Objaśnienia:
 Dotyczy prowadzącego zakład przetwarzania, o którym mowa w ustawie z dnia 11 września 2015 r. o zużytym sprzęcie
@@ -4064,7 +4085,7 @@ ponownego użycia i masą części składowych pochodzących ze zużytego sprzę
 Symbole R określają procesy odzysku zgodnie z załącznikiem nr 1 do ustawy. Symbole D określają procesy
 unieszkodliwiania odpadów zgodnie z załącznikiem nr 2 do ustawy.
 Zaznaczyć symbolem X, w przypadku gdy prowadzony proces jest recyklingiem w rozumieniu art. 3 ust. 1 pkt 23.
-268
+269
 1537.TO
 Podać masę części składowych pochodzących ze zużytego sprzętu przeznaczonych do ponownego użycia, powstałych
 na skutek przetworzenia w zakładzie przetwarzania, o którym mowa w ustawie z dnia 11 września 2015 r. o zużytym
@@ -4080,7 +4101,7 @@ potrzeby zgodnie z przepisami wydanymi na podstawie art. 27 ust. 10, należy wpi
 przekazywania odpadów innemu posiadaczowi odpadów zwolnionemu z obowiązku prowadzenia ewidencji odpadów,
 należy wpisać – „Z”. W przypadku przekazywania do innego miejsca prowadzenia działalności danego posiadacza odpadów,
 należy wskazać to miejsce, podając – nazwę województwa, nazwę miejscowości, ulicę, nr domu i lokalu.
-269
+270
 1537.TO
 
 ## Załącznik nr 5f WZÓR KARTY EWIDENCJI POJAZDÓW WYCOFANYCH Z EKSPLOATACJI
@@ -4099,12 +4120,12 @@ Ulica											Nr domu						Nr lokalu								Kod pocztowy
 ⁣3,3⁣data (dd-mm-rrrr)	⁣2,9⁣Pojazdy przyjęte do punktu zbierania pojazdów	⁣1,17⁣Przyjęte do stacji demontażu pojazdów od
 punktu zb		ierania pojazdów										bezpośrednio				
 ⁣1,3⁣Masa [Mg]9)	⁣1,2⁣Liczba[szt.]	⁣1,4⁣Nr karty przekazania 10) odpadu	odpadu	11)	Nr karty przekazania		⁣1,2⁣Masa [Mg]			Liczba [szt.]				Masa [Mg]		⁣1,3⁣Liczba [szt.]
-270
+271
 1537.TO
 ⁣1,17⁣Przetwarzanie
 ⁣2,1⁣data (ddmmrrrr)	⁣2,1⁣Kod odpadu	⁣2,1⁣Rodzaj odpadu	⁣2,1⁣Masa odpadów powstałych z demontażu pojazdów wycofanych z eksploatacji [Mg]	⁣2,1⁣Masa przeznaczonych do ponownego użycia przedmiotów wyposażenia i części [Mg]	⁣1,3⁣Masa odpadów poddanych na stacji demontażu [Mg]:	do [Mg]:		Masa odpadów przekazanych w kraju			⁣2,1⁣o d h c y n a u zj a ar k k e z w r p a i )9 n wei ó w d i al p d o d k o z a s s e ai Mn u	⁣2,1⁣)3 1 u d a p d o a i n a z a k e z r p y t r a k r N	⁣2,1⁣o ge n ni o d h c y n a z a k e z r p )9 w ó d a p d o a u s j a Mar k	⁣2,1⁣je c ą j a z d ą z r o p s y b o s o o k s i w z a n i ę i m I
 i w o g n i l k y c e r	i i g r e n e i w o k s y z d o	m o s e c o m r e pi g n ne z i c l kąi y ł i y g cwr e e r n z ż e i, n u u kk m s s y y y zz n d d n o o i	u g n il k y c er	ii g r e n e u k s y z d o	i w i g ó r s e e n c e o u r p k s g y n z d il k o y m c e e r i n ż i,e z n u kc h s ą c ł y y y zw nd ni o z	e c r ai p ę z rt s w a i n ei n b o r d z or	)3 1 u d a p d o a i n a z a k e z r p y t r a k r N
-271
+272
 1537.TO
 Objaśnienia:
 Dotyczy prowadzącego stację demontażu oraz prowadzącego punkt zbierania pojazdów, o których mowa w ustawie
@@ -4135,7 +4156,7 @@ Wypełnia prowadzący stację demontażu.
 Podać numer karty przekazania odpadów, na podstawie której odpad został przekazany innemu posiadaczowi odpadów
 w kraju. W przypadku przekazywania do innego miejsca prowadzenia działalności danego posiadacza odpadów, należy
 wskazać to miejsce, podając – nazwę województwa, nazwę miejscowości, ulicę, nr domu i lokalu.
-272
+273
 1537.TO
 
 ## Załącznik nr 5g WZÓR KARTY EWIDENCJI ODPADÓW NIEBEZPIECZNYCH
@@ -4150,7 +4171,7 @@ wskazać to miejsce, podając – nazwę województwa, nazwę miejscowości, uli
 	Podmiot prowadzi działalność jako							 sprzedawca odpadów							 pośrednik w obrocie odpadami						
 data	⁣2,3⁣Masa odpadów 8) [Mg]	⁣1,6⁣Posiadacz odpadów, który przekazuje odpad	⁣1,9⁣Posiadacz odpadów, który przejmuje odpad	⁣2,3⁣Imię i nazwisko osoby sporządzającej
 (ddmmrrrr)		Imię i nazwisko lub nazwa		Adres zamieszkania lub siedziby	Nr rejestrowy		⁣1,2⁣Imię i nazwisko lub nazwa	Adres	zamieszkania lub siedziby		Nr	rejestrowy		
-273
+274
 1537.TO
 Objaśnienia:
 Kartę sporządzają sprzedawca odpadów i pośrednik w obrocie odpadami, niebędący posiadaczami odpadów.
@@ -4161,7 +4182,7 @@ O ile posiada.
 Podać adres zamieszkania lub siedziby sprzedawcy odpadów lub pośrednika w obrocie odpadami.
 Zaznaczyć symbolem X właściwy kwadrat.
 Podać masę odpadów niebezpiecznych co najmniej do czwartego miejsca po przecinku.
-274
+275
 1537.TO
 
 ## Załącznik nr 6 (uchylony)

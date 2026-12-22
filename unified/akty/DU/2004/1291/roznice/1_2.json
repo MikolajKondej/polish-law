@@ -1,0 +1,898 @@
+{
+  "schemat": 1,
+  "id": "DU/2004/1291",
+  "tytul": "Ustawa z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T21:41:39+00:00",
+    "do": "2026-12-05T21:41:44+00:00",
+    "sha256": "71630f8709b9a71934deb6fa15737deffd3fcda04d961e7cd6a4f97cf05fac8f"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-22T10:32:57+00:00",
+    "do": "2026-12-22T10:33:01+00:00",
+    "sha256": "227d92855a7fb39c26d253d1e44f19868c55436389c7a4ae1dc060d1c59ba6c5"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 87,
+    "usunieto": 3,
+    "zmieniono": 5
+  },
+  "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2004/1291#art_2/pkt_18",
+      "cytat": "art. 2 pkt 18",
+      "przed": "aplikacji SHRIMP – należy przez to rozumieć aplikację informatyczną, pod nazwą System Harmonogramowania, Rejestracji i Monitorowania Pomocy Publicznej, służącą do monitorowania pomocy publicznej innej niż pomoc publiczna w rolnictwie lub rybołówstwie;",
+      "po": "aplikacji SHRIMP – należy przez to rozumieć aplikację informatyczną, pod nazwą System Harmonogramowania, Rejestracji i Monitorowania Pomocy Publicznej, służącą do monitorowania pomocy publicznej innej niż pomoc publiczna w rolnictwie lub rybołówstwie oraz do uzyskiwania przez podmioty udzielające pomocy dostępu do danych zgromadzonych w rejestrach, o których mowa w art. 39a ust. 1 i 2;",
+      "slowa": [
+        [
+          "=",
+          "aplikacji SHRIMP – należy przez to rozumieć aplikację informatyczną, pod nazwą System Harmonogramowania, Rejestracji i Monitorowania Pomocy Publicznej, służącą do monitorowania pomocy publicznej innej niż pomoc publiczna w rolnictwie lub "
+        ],
+        [
+          "-",
+          "rybołówstwie;"
+        ],
+        [
+          "+",
+          "rybołówstwie;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2004/1291#art_2/pkt_19",
+      "cytat": "art. 2 pkt 19",
+      "przed": "aplikacji SRPP – należy przez to rozumieć aplikację informatyczną, pod nazwą System Rejestracji Pomocy Publicznej, służącą do monitorowania pomocy publicznej w rolnictwie lub rybołówstwie.",
+      "po": "aplikacji SRPP – należy przez to rozumieć aplikację informatyczną, pod nazwą System Rejestracji Pomocy Publicznej, służącą do monitorowania pomocy publicznej w rolnictwie lub rybołówstwie oraz do uzyskiwania przez podmioty udzielające pomocy dostępu do danych zgromadzonych w rejestrach, o których mowa w art. 39a ust. 1 i 2.",
+      "slowa": [
+        [
+          "=",
+          "aplikacji SRPP – należy przez to rozumieć aplikację informatyczną, pod nazwą System Rejestracji Pomocy Publicznej, służącą do monitorowania pomocy publicznej w rolnictwie lub "
+        ],
+        [
+          "-",
+          "rybołówstwie."
+        ],
+        [
+          "+",
+          "rybołówstwie."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_37/ust_1/pkt_1@traci_moc",
+      "cytat": "art. 37 ust. 1 pkt 1",
+      "przed": null,
+      "po": "[wszystkich zaświadczeń o pomocy de minimis oraz pomocy de minimis w rolnictwie lub rybołówstwie, jakie otrzymał w okresie 3 lat poprzedzających dzień złożenia wniosku o udzielenie pomocy, albo oświadczenia o wielkości tej pomocy otrzymanej w tym okresie, albo oświadczenia o nieotrzymaniu takiej pomocy w tym okresie;]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2004/1291#art_37/ust_1/pkt_1",
+      "cytat": "art. 37 ust. 1 pkt 1",
+      "przed": "wszystkich zaświadczeń o pomocy de minimis oraz pomocy de minimis w rolnictwie lub rybołówstwie, jakie otrzymał w okresie 3 lat poprzedzających dzień złożenia wniosku o udzielenie pomocy, albo oświadczenia o wielkości tej pomocy otrzymanej w tym okresie, albo oświadczenia o nieotrzymaniu takiej pomocy w tym okresie;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_37/ust_2/pkt_1@traci_moc",
+      "cytat": "art. 37 ust. 2 pkt 1",
+      "przed": null,
+      "po": "[pomoc de minimis w rolnictwie jest zobowiązany do przedstawienia podmiotowi udzielającemu pomocy, wraz z wnioskiem o udzielenie pomocy, wszystkich zaświadczeń o pomocy de minimis w rolnictwie lub rybołówstwie oraz pomocy de minimis, jakie otrzymał w okresie 3 lat poprzedzających dzień złożenia wniosku o udzielenie pomocy, albo oświadczenia o wielkości tej pomocy otrzymanej w tym okresie, albo oświadczenia o nieotrzymaniu takiej pomocy w tym okresie;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2004/1291#art_37/ust_2/pkt_1",
+      "cytat": "art. 37 ust. 2 pkt 1",
+      "przed": "pomoc de minimis w rolnictwie jest zobowiązany do przedstawienia podmiotowi udzielającemu pomocy, wraz z wnioskiem o udzielenie pomocy, wszystkich zaświadczeń o pomocy de minimis w rolnictwie lub rybołówstwie oraz pomocy de minimis, jakie otrzymał w okresie 3 lat poprzedzających dzień złożenia wniosku o udzielenie pomocy, albo oświadczenia o wielkości tej pomocy otrzymanej w tym okresie, albo oświadczenia o nieotrzymaniu takiej pomocy w tym okresie;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_37/ust_2/pkt_2@traci_moc",
+      "cytat": "art. 37 ust. 2 pkt 2",
+      "przed": null,
+      "po": "pomoc de minimis w rybołówstwie jest zobowiązany do przedstawienia podmiotowi udzielającemu pomocy, wraz z wnioskiem o udzielenie pomocy, wszystkich zaświadczeń o pomocy de minimis w rolnictwie lub rybołówstwie oraz pomocy de minimis, jakie otrzymał w roku, w którym ubiega się o pomoc, oraz w okresie 2 poprzedzających go lat podatkowych, albo oświadczenia o wielkości tej pomocy otrzymanej w roku, w którym ubiega się o pomoc, oraz w okresie 2 poprzedzających go lat podatkowych, albo oświadczenia o nieotrzymaniu takiej pomocy w roku, w którym ubiega się o pomoc, oraz w okresie 2 poprzedzających go lat podatkowych;]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2004/1291#art_37/ust_2/pkt_2",
+      "cytat": "art. 37 ust. 2 pkt 2",
+      "przed": "pomoc de minimis w rybołówstwie jest zobowiązany do przedstawienia podmiotowi udzielającemu pomocy, wraz z wnioskiem o udzielenie pomocy, wszystkich zaświadczeń o pomocy de minimis w rolnictwie lub rybołówstwie oraz pomocy de minimis, jakie otrzymał w roku, w którym ubiega się o pomoc, oraz w okresie 2 poprzedzających go lat podatkowych, albo oświadczenia o wielkości tej pomocy otrzymanej w roku, w którym ubiega się o pomoc, oraz w okresie 2 poprzedzających go lat podatkowych, albo oświadczenia o nieotrzymaniu takiej pomocy w roku, w którym ubiega się o pomoc, oraz w okresie 2 poprzedzających go lat podatkowych;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2004/1291#art_37/ust_5a",
+      "cytat": "art. 37 ust. 5a",
+      "przed": "W przypadku pomocy publicznej przewidzianej w akcie normatywnym, o którym mowa w art. 6 ust. 2, zaświadczenia, oświadczenia lub informacje, o których mowa w ust. 1, 2 lub 5, beneficjent pomocy składa każdorazowo z deklaracją, zeznaniem rocznym lub innym dokumentem, z których wynika wartość pomocy.",
+      "po": "W przypadku pomocy publicznej przewidzianej w akcie normatywnym, o którym mowa w art. 6 ust. 2, [zaświadczenia, oświadczenia lub informacje, o których mowa w ust. 1, 2 lub 5] <informacje lub oświadczenie, o których mowa w ust. 1 pkt 2, ust. 2 pkt 3 lub ust. 5>, beneficjent pomocy składa każdorazowo z deklaracją, zeznaniem rocznym lub innym dokumentem, z których wynika wartość pomocy.",
+      "slowa": [
+        [
+          "=",
+          "W przypadku pomocy publicznej przewidzianej w akcie normatywnym, o którym mowa w art. 6 ust. 2, "
+        ],
+        [
+          "-",
+          "zaświadczenia,"
+        ],
+        [
+          "+",
+          "zaświadczenia,"
+        ],
+        [
+          "=",
+          " oświadczenia lub informacje, o których mowa w ust. 1, 2 lub "
+        ],
+        [
+          "-",
+          "5,"
+        ],
+        [
+          "+",
+          "5, beneficjent pomocy składa każdorazowo z deklaracją, zeznaniem rocznym lub innym dokumentem, z których wynika wartość pomocy."
+        ],
+        [
+          "=",
+          " beneficjent pomocy składa każdorazowo z deklaracją, zeznaniem rocznym lub innym dokumentem, z których wynika wartość pomocy."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2004/1291#art_37/ust_5b",
+      "cytat": "art. 37 ust. 5b",
+      "przed": "W przypadku pomocy de minimis przewidzianej w akcie normatywnym, o którym mowa w art. 6 ust. 2, gdy z deklaracji, zeznania rocznego lub innego dokumentu nie wynika wartość pomocy, zaświadczenia, oświadczenia lub informacje, o których mowa w ust. 1 lub 2, składa beneficjent pomocy wraz z informacją, o której mowa w art. 5 ust. 3ba.",
+      "po": "W przypadku pomocy de minimis przewidzianej w akcie normatywnym, o którym mowa w art. 6 ust. 2, gdy z deklaracji, zeznania rocznego lub innego dokumentu nie wynika wartość pomocy, [zaświadczenia, oświadczenia lub informacje, o których mowa w ust. 1 lub 2] <informacje, o których mowa w ust. 1 pkt 2 lub ust. 2 pkt 3>, składa beneficjent pomocy wraz z informacją, o której mowa w art. 5 ust. 3ba.",
+      "slowa": [
+        [
+          "=",
+          "W przypadku pomocy de minimis przewidzianej w akcie normatywnym, o którym mowa w art. 6 ust. 2, gdy z deklaracji, zeznania rocznego lub innego dokumentu nie wynika wartość pomocy, "
+        ],
+        [
+          "-",
+          "zaświadczenia,"
+        ],
+        [
+          "+",
+          "zaświadczenia,"
+        ],
+        [
+          "=",
+          " oświadczenia lub informacje, o których mowa w ust. 1 lub "
+        ],
+        [
+          "-",
+          "2,"
+        ],
+        [
+          "+",
+          "2, składa beneficjent pomocy wraz z informacją, o której mowa w art. 5 ust. 3ba."
+        ],
+        [
+          "=",
+          " składa beneficjent pomocy wraz z informacją, o której mowa w art. 5 ust. 3ba."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2004/1291#art_37/ust_7",
+      "cytat": "art. 37 ust. 7",
+      "przed": "Do czasu przekazania przez podmiot ubiegający się o pomoc zaświadczeń, oświadczeń lub informacji, o których mowa w ust. 1, 2 i 5, pomoc nie może być udzielona temu podmiotowi.",
+      "po": "Do czasu przekazania przez podmiot ubiegający się o pomoc [zaświadczeń, oświadczeń lub informacji, o których mowa w ust. 1, 2 i 5] <informacji lub oświadczenia, o których mowa w ust. 1 pkt 2, ust. 2 pkt 3 oraz w ust. 5>, pomoc nie może być udzielona temu podmiotowi.",
+      "slowa": [
+        [
+          "=",
+          "Do czasu przekazania przez podmiot ubiegający się o pomoc "
+        ],
+        [
+          "-",
+          "zaświadczeń,"
+        ],
+        [
+          "+",
+          "zaświadczeń,"
+        ],
+        [
+          "=",
+          " oświadczeń lub informacji, o których mowa w ust. 1, 2 i "
+        ],
+        [
+          "-",
+          "5,"
+        ],
+        [
+          "+",
+          "5, pomoc nie może być udzielona temu podmiotowi."
+        ],
+        [
+          "=",
+          " pomoc nie może być udzielona temu podmiotowi."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a",
+      "cytat": "art. 39a",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_1",
+      "cytat": "art. 39a ust. 1",
+      "przed": null,
+      "po": "Prezes Urzędu prowadzi Centralny Rejestr Pomocy Publicznej, w którym są gromadzone i przetwarzane dane o udzielonej pomocy publicznej innej niż pomoc publiczna w rolnictwie lub rybołówstwie obejmujące: – zawarte w sprawozdaniach, o których mowa w art. 32 ust. 1.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_1/pkt_1",
+      "cytat": "art. 39a ust. 1 pkt 1",
+      "przed": null,
+      "po": "dane identyfikujące beneficjenta pomocy obejmujące jego:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_1/pkt_1/lit_a",
+      "cytat": "art. 39a ust. 1 pkt 1 lit. a",
+      "przed": null,
+      "po": "imię i nazwisko albo nazwę,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_1/pkt_1/lit_b",
+      "cytat": "art. 39a ust. 1 pkt 1 lit. b",
+      "przed": null,
+      "po": "numer identyfikacji podatkowej,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_1/pkt_2",
+      "cytat": "art. 39a ust. 1 pkt 2",
+      "przed": null,
+      "po": "dane o działalności prowadzonej przez beneficjenta pomocy,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_1/pkt_3",
+      "cytat": "art. 39a ust. 1 pkt 3",
+      "przed": null,
+      "po": "dane identyfikujące podmiot udzielający pomocy,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_1/pkt_4",
+      "cytat": "art. 39a ust. 1 pkt 4",
+      "przed": null,
+      "po": "informacje o rodzajach, formach, wielkości i przeznaczeniu udzielonej pomocy publicznej",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_2",
+      "cytat": "art. 39a ust. 2",
+      "przed": null,
+      "po": "Minister właściwy do spraw rolnictwa prowadzi Centralny Rejestr Pomocy Publicznej w Rolnictwie lub Rybołówstwie, w którym są gromadzone i przetwarzane dane o udzielonej pomocy publicznej w rolnictwie lub rybołówstwie obejmujące: – zawarte w sprawozdaniach, o których mowa w art. 32a ust. 1.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_2/pkt_1",
+      "cytat": "art. 39a ust. 2 pkt 1",
+      "przed": null,
+      "po": "dane identyfikujące beneficjenta pomocy obejmujące jego:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_2/pkt_1/lit_a",
+      "cytat": "art. 39a ust. 2 pkt 1 lit. a",
+      "przed": null,
+      "po": "imię i nazwisko albo nazwę,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_2/pkt_1/lit_b",
+      "cytat": "art. 39a ust. 2 pkt 1 lit. b",
+      "przed": null,
+      "po": "numer identyfikacji podatkowej, numer Powszechnego Elektronicznego Systemu Ewidencji Ludności, zwany dalej „numerem PESEL”, lub oznaczenie identyfikujące dokument potwierdzający jego tożsamość,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_2/pkt_2",
+      "cytat": "art. 39a ust. 2 pkt 2",
+      "przed": null,
+      "po": "dane o działalności prowadzonej przez beneficjenta pomocy,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_2/pkt_3",
+      "cytat": "art. 39a ust. 2 pkt 3",
+      "przed": null,
+      "po": "dane identyfikujące podmiot udzielający pomocy,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_2/pkt_4",
+      "cytat": "art. 39a ust. 2 pkt 4",
+      "przed": null,
+      "po": "informacje o rodzajach, formach, wielkości i przeznaczeniu udzielonej pomocy publicznej",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_3",
+      "cytat": "art. 39a ust. 3",
+      "przed": null,
+      "po": "Dane zgromadzone w rejestrach, o których mowa w ust. 1 i 2, są przechowywane przez 10 lat od dnia udzielenia pomocy.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_4",
+      "cytat": "art. 39a ust. 4",
+      "przed": null,
+      "po": "Odpowiednio Prezes Urzędu albo minister właściwy do spraw rolnictwa prowadzą rejestry, o których mowa w ust. 1 i 2, z wykorzystaniem systemów teleinformatycznych, w tym:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_4/pkt_1",
+      "cytat": "art. 39a ust. 4 pkt 1",
+      "przed": null,
+      "po": "zapewniają ochronę przed nieuprawnionym dostępem do rejestru;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_4/pkt_2",
+      "cytat": "art. 39a ust. 4 pkt 2",
+      "przed": null,
+      "po": "zapewniają integralność danych w rejestrze;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_4/pkt_3",
+      "cytat": "art. 39a ust. 4 pkt 3",
+      "przed": null,
+      "po": "przeciwdziałają uszkodzeniom systemu teleinformatycznego, z wykorzystaniem którego rejestr jest prowadzony;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_4/pkt_4",
+      "cytat": "art. 39a ust. 4 pkt 4",
+      "przed": null,
+      "po": "określają zasady bezpieczeństwa przetwarzanych w rejestrze danych, w tym danych osobowych;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_4/pkt_5",
+      "cytat": "art. 39a ust. 4 pkt 5",
+      "przed": null,
+      "po": "określają zasady zgłaszania naruszenia ochrony przetwarzanych w rejestrze danych osobowych;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_4/pkt_6",
+      "cytat": "art. 39a ust. 4 pkt 6",
+      "przed": null,
+      "po": "zapewniają rozliczalność działań dokonywanych na danych w rejestrze.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39a/ust_5",
+      "cytat": "art. 39a ust. 5",
+      "przed": null,
+      "po": "Odpowiednio Prezes Urzędu albo minister właściwy do spraw rolnictwa są administratorami danych przetwarzanych w rejestrach, o których mowa w ust. 1 i 2.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39b",
+      "cytat": "art. 39b",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39b/ust_1",
+      "cytat": "art. 39b ust. 1",
+      "przed": null,
+      "po": "Odpowiednio Prezes Urzędu albo minister właściwy do spraw rolnictwa zapewniają możliwość nieodpłatnego zapoznania się za pomocą środków komunikacji elektronicznej przy wykorzystaniu systemu teleinformatycznego, w którym jest prowadzony rejestr – w zakresie niezbędnym do przestrzegania wielkości limitów pomocy de minimis oraz pomocy de minimis w rolnictwie lub rybołówstwie oraz przestrzegania krajowego limitu skumulowanej kwoty pomocy de minimis w rolnictwie lub rybołówstwie – z następującymi danymi spośród danych zgromadzonych w rejestrach, o których mowa w art. 39a ust. 1 i 2:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39b/ust_1/pkt_1",
+      "cytat": "art. 39b ust. 1 pkt 1",
+      "przed": null,
+      "po": "danymi identyfikującymi beneficjenta pomocy określonymi odpowiednio w art. 39a ust. 1 pkt 1 i ust. 2 pkt 1;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39b/ust_1/pkt_2",
+      "cytat": "art. 39b ust. 1 pkt 2",
+      "przed": null,
+      "po": "danymi identyfikującymi podmiot udzielający pomocy;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39b/ust_1/pkt_3",
+      "cytat": "art. 39b ust. 1 pkt 3",
+      "przed": null,
+      "po": "wartością udzielonej pomocy;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39b/ust_1/pkt_4",
+      "cytat": "art. 39b ust. 1 pkt 4",
+      "przed": null,
+      "po": "dniem udzielenia pomocy;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39b/ust_1/pkt_5",
+      "cytat": "art. 39b ust. 1 pkt 5",
+      "przed": null,
+      "po": "formą pomocy;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39b/ust_1/pkt_6",
+      "cytat": "art. 39b ust. 1 pkt 6",
+      "przed": null,
+      "po": "klasą działalności beneficjenta pomocy, w związku z którą została udzielona pomoc.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39b/ust_2",
+      "cytat": "art. 39b ust. 2",
+      "przed": null,
+      "po": "Dane określone w ust. 1 są udostępniane w odniesieniu do beneficjenta pomocy wskazanego przez podanie jako kryterium wyszukiwania jego numeru identyfikacji podatkowej, numeru PESEL albo oznaczenia identyfikującego dokument potwierdzający jego tożsamość.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39b/ust_3",
+      "cytat": "art. 39b ust. 3",
+      "przed": null,
+      "po": "W przypadku wskazania beneficjenta pomocy przez podanie jako kryterium wyszukiwania:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39b/ust_3/pkt_1",
+      "cytat": "art. 39b ust. 3 pkt 1",
+      "przed": null,
+      "po": "numeru PESEL albo oznaczenia identyfikującego dokument potwierdzający tożsamość – zakres udostępnianych danych nie obejmuje imienia i nazwiska ani numeru identyfikacji podatkowej beneficjenta pomocy;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39b/ust_3/pkt_2",
+      "cytat": "art. 39b ust. 3 pkt 2",
+      "przed": null,
+      "po": "numeru identyfikacji podatkowej – zakres udostępnianych danych nie obejmuje numeru PESEL beneficjenta pomocy.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39b/ust_4",
+      "cytat": "art. 39b ust. 4",
+      "przed": null,
+      "po": "Przepisu ust. 3 nie stosuje się w przypadku udostępniania danych określonych w ust. 1 podmiotowi udzielającemu pomocy uwierzytelnionemu danymi dostępu odpowiednio do aplikacji SHRIMP albo do aplikacji SRPP.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39b/ust_5",
+      "cytat": "art. 39b ust. 5",
+      "przed": null,
+      "po": "W przypadku udostępniania danych określonych w ust. 1 z rejestru, o którym mowa w art. 39a ust. 2, równocześnie udostępnia się sumaryczną informację dotyczącą wykorzystania krajowego limitu skumulowanej kwoty pomocy de minimis w rolnictwie lub rybołówstwie.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39c",
+      "cytat": "art. 39c",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39c/ust_1",
+      "cytat": "art. 39c ust. 1",
+      "przed": null,
+      "po": "Odpowiednio Prezes Urzędu albo minister właściwy do spraw rolnictwa mogą udostępniać w sposób określony w art. 39b ust. 1 następujące dane spośród danych zgromadzonych w rejestrach, o których mowa w art. 39a ust. 1 i 2, w zakresie informacji o udzielonej pomocy publicznej lub pomocy publicznej w rolnictwie lub rybołówstwie innej niż pomoc de minimis oraz pomoc de minimis w rolnictwie lub rybołówstwie: – z zachowaniem przepisów o ochronie informacji niejawnych i innych informacji prawnie chronionych, w tym z zastosowaniem w razie potrzeby pseudonimizacji udostępnianych danych osobowych lub innych środków technicznych zapewniających skuteczną ochronę danych osobowych.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39c/ust_1/pkt_1",
+      "cytat": "art. 39c ust. 1 pkt 1",
+      "przed": null,
+      "po": "dane identyfikujące beneficjenta pomocy obejmujące jego imię i nazwisko albo nazwę oraz numer identyfikacji podatkowej,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39c/ust_1/pkt_2",
+      "cytat": "art. 39c ust. 1 pkt 2",
+      "przed": null,
+      "po": "dane identyfikujące podmiot udzielający pomocy,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39c/ust_1/pkt_3",
+      "cytat": "art. 39c ust. 1 pkt 3",
+      "przed": null,
+      "po": "wskazanie kategorii, do której należy beneficjent pomocy w dniu udzielenia pomocy ze względu na wielkość jego przedsiębiorstwa,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39c/ust_1/pkt_4",
+      "cytat": "art. 39c ust. 1 pkt 4",
+      "przed": null,
+      "po": "region, w którym beneficjent pomocy ma siedzibę albo miejsce zamieszkania, stanowiący jednostkę terytorialną poziomu NUTS 2, o której mowa w rozporządzeniu (WE) nr 1059/2003 Parlamentu Europejskiego i Rady z dnia 26 maja 2003 r. w sprawie ustalenia wspólnej klasyfikacji Jednostek Terytorialnych do Celów Statystycznych (NUTS) (Dz. Urz. UE L 154 z 21.06.2003, str. 1, z późn. zm. – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 14, t. 1, str. 196),",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39c/ust_1/pkt_5",
+      "cytat": "art. 39c ust. 1 pkt 5",
+      "przed": null,
+      "po": "klasę działalności beneficjenta pomocy, w związku z którą została udzielona pomoc,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39c/ust_1/pkt_6",
+      "cytat": "art. 39c ust. 1 pkt 6",
+      "przed": null,
+      "po": "wartość udzielonej pomocy,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39c/ust_1/pkt_7",
+      "cytat": "art. 39c ust. 1 pkt 7",
+      "przed": null,
+      "po": "formę pomocy,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39c/ust_1/pkt_8",
+      "cytat": "art. 39c ust. 1 pkt 8",
+      "przed": null,
+      "po": "dzień udzielenia pomocy,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39c/ust_1/pkt_9",
+      "cytat": "art. 39c ust. 1 pkt 9",
+      "przed": null,
+      "po": "przeznaczenie pomocy,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39c/ust_1/pkt_10",
+      "cytat": "art. 39c ust. 1 pkt 10",
+      "przed": null,
+      "po": "numer środka pomocowego nadany przez Komisję Europejską,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39c/ust_1/pkt_11",
+      "cytat": "art. 39c ust. 1 pkt 11",
+      "przed": null,
+      "po": "w przypadku pomocy stanowiącej rekompensatę z tytułu świadczenia usług publicznych, udzielonej przedsiębiorcy, któremu powierzono świadczenie usług w ogólnym interesie gospodarczym – również okres powierzenia świadczenia usługi oraz podstawę prawną udzielenia pomocy",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39c/ust_2",
+      "cytat": "art. 39c ust. 2",
+      "przed": null,
+      "po": "Odpowiednio Prezes Urzędu i minister właściwy do spraw rolnictwa zamieszczają w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego dany organ informację dotyczącą rozpoczęcia i zakończenia udostępniania danych określonych w ust. 1 w sposób określony w art. 39b ust. 1.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d",
+      "cytat": "art. 39d",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_1",
+      "cytat": "art. 39d ust. 1",
+      "przed": null,
+      "po": "Odpowiednio Prezes Urzędu albo minister właściwy do spraw rolnictwa udostępniają dane zgromadzone w rejestrach, o których mowa w art. 39a ust. 1 i 2, za pomocą urządzeń teletransmisji danych:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_1/pkt_1",
+      "cytat": "art. 39d ust. 1 pkt 1",
+      "przed": null,
+      "po": "podmiotom udzielającym pomocy – w zakresie niezbędnym do realizacji ich ustawowo określonych zadań dotyczących udzielania pomocy publicznej;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_1/pkt_2",
+      "cytat": "art. 39d ust. 1 pkt 2",
+      "przed": null,
+      "po": "podmiotom uprawnionym – w zakresie niezbędnym do realizacji ich ustawowo określonych zadań;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_1/pkt_3",
+      "cytat": "art. 39d ust. 1 pkt 3",
+      "przed": null,
+      "po": "organom Krajowej Administracji Skarbowej niebędącym podmiotami udzielającymi pomocy – na zasadach określonych w art. 46 ust. 2a, art. 47 ust. 6 oraz art. 127 ust. 3 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_2",
+      "cytat": "art. 39d ust. 2",
+      "przed": null,
+      "po": "Podmiotami uprawnionymi, o których mowa w ust. 1 pkt 2, są:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_2/pkt_1",
+      "cytat": "art. 39d ust. 2 pkt 1",
+      "przed": null,
+      "po": "sądy;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_2/pkt_2",
+      "cytat": "art. 39d ust. 2 pkt 2",
+      "przed": null,
+      "po": "prokuratura;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_2/pkt_3",
+      "cytat": "art. 39d ust. 2 pkt 3",
+      "przed": null,
+      "po": "Policja;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_2/pkt_4",
+      "cytat": "art. 39d ust. 2 pkt 4",
+      "przed": null,
+      "po": "Centralne Biuro Antykorupcyjne;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_2/pkt_5",
+      "cytat": "art. 39d ust. 2 pkt 5",
+      "przed": null,
+      "po": "Generalny Inspektor Informacji Finansowej.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_3",
+      "cytat": "art. 39d ust. 3",
+      "przed": null,
+      "po": "Podmiotom określonym w ust. 1 pkt 1 i 2 dane zgromadzone w rejestrach, o których mowa w art. 39a ust. 1 i 2, udostępnia się w sposób określony w ust. 1, jeżeli dany podmiot spełnia łącznie następujące warunki:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_3/pkt_1",
+      "cytat": "art. 39d ust. 3 pkt 1",
+      "przed": null,
+      "po": "posiada urządzenia lub systemy teleinformatyczne przeznaczone do komunikowania się między tym podmiotem a rejestrem, umożliwiające identyfikację osoby, której udostępniono dane z rejestru, zakres udostępnionych danych oraz datę ich udostępnienia;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_3/pkt_2",
+      "cytat": "art. 39d ust. 3 pkt 2",
+      "przed": null,
+      "po": "posiada zabezpieczenia techniczne i organizacyjne właściwe dla przetwarzania danych osobowych, w szczególności uniemożliwiające dostęp osób nieuprawnionych do przetwarzania danych osobowych i wykorzystanie danych niezgodnie z celem ich udostępnienia;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_3/pkt_3",
+      "cytat": "art. 39d ust. 3 pkt 3",
+      "przed": null,
+      "po": "w przypadku podmiotów uprawnionych, o których mowa w ust. 1 pkt 2 – udostępnianie danych z rejestru w sposób określony w ust. 1 jest uzasadnione specyfiką lub zakresem ustawowo określonych zadań danego podmiotu uprawnionego.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_4",
+      "cytat": "art. 39d ust. 4",
+      "przed": null,
+      "po": "Rozpoczęcie udostępniania danych w sposób określony w ust. 1:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_4/pkt_1",
+      "cytat": "art. 39d ust. 4 pkt 1",
+      "przed": null,
+      "po": "podmiotowi udzielającemu pomocy – następuje na podstawie zgłoszenia podmiotu udzielającego pomocy złożonego z wykorzystaniem odpowiednio aplikacji SHRIMP albo aplikacji SRPP, do którego podmiot udzielający pomocy dołącza oświadczenie o posiadaniu urządzeń lub systemów i zabezpieczeń określonych w ust. 3 pkt 1 i 2;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_4/pkt_2",
+      "cytat": "art. 39d ust. 4 pkt 2",
+      "przed": null,
+      "po": "podmiotowi uprawnionemu, o którym mowa w ust. 1 pkt 2 – następuje po złożeniu jednorazowego wniosku, do którego podmiot uprawniony dołącza oświadczenie o posiadaniu urządzeń lub systemów i zabezpieczeń określonych w ust. 3 pkt 1 i 2.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_5",
+      "cytat": "art. 39d ust. 5",
+      "przed": null,
+      "po": "W sprawach udostępniania danych zgromadzonych w rejestrze w sposób określony w ust. 1 odpowiednio Prezes Urzędu albo minister właściwy do spraw rolnictwa:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_5/pkt_1",
+      "cytat": "art. 39d ust. 5 pkt 1",
+      "przed": null,
+      "po": "rozpoczynają udostępnianie danych w ten sposób – w drodze czynności materialno-technicznej;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_5/pkt_2",
+      "cytat": "art. 39d ust. 5 pkt 2",
+      "przed": null,
+      "po": "zaprzestają udostępniania danych w ten sposób na wniosek danego podmiotu albo po utracie przez podmiot udzielający pomocy kompetencji do udzielania pomocy publicznej – w drodze czynności materialno-technicznej;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_5/pkt_3",
+      "cytat": "art. 39d ust. 5 pkt 3",
+      "przed": null,
+      "po": "odmawiają udostępniania danych w ten sposób podmiotowi, o którym mowa w ust. 1 pkt 2 i 3 – w drodze decyzji administracyjnej;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_5/pkt_4",
+      "cytat": "art. 39d ust. 5 pkt 4",
+      "przed": null,
+      "po": "cofają udostępnianie danych w ten sposób – w drodze decyzji administracyjnej.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_6",
+      "cytat": "art. 39d ust. 6",
+      "przed": null,
+      "po": "Cofnięcie udostępniania danych zgromadzonych w rejestrze w sposób określony w ust. 1 następuje:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_6/pkt_1",
+      "cytat": "art. 39d ust. 6 pkt 1",
+      "przed": null,
+      "po": "w przypadku braku uzasadnienia dla dalszego udostępniania danych w sposób określony w ust. 1 podmiotowi, o którym mowa w ust. 1 pkt 2 i 3;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_6/pkt_2",
+      "cytat": "art. 39d ust. 6 pkt 2",
+      "przed": null,
+      "po": "w przypadku stwierdzenia, że przestały być spełnione warunki, o których mowa odpowiednio w ust. 3 pkt 1 i 2, art. 46 ust. 2a pkt 1 i 2, art. 47 ust. 6 albo art. 127 ust. 3 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39d/ust_7",
+      "cytat": "art. 39d ust. 7",
+      "przed": null,
+      "po": "Decyzja o cofnięciu udostępniania danych zgromadzonych w rejestrze w sposób określony w ust. 1 podlega natychmiastowemu wykonaniu.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39e",
+      "cytat": "art. 39e",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39e/ust_1",
+      "cytat": "art. 39e ust. 1",
+      "przed": null,
+      "po": "Podmiot udzielający pomocy, z urzędu lub na wniosek podmiotu, którego dane dotyczą, sprawdza zgodność danych zgromadzonych w rejestrach, o których mowa w art. 39a ust. 1 i 2, ze stanem faktycznym w zakresie udzielonej przez ten podmiot pomocy i w przypadku stwierdzenia niezgodności danych ze stanem faktycznym niezwłocznie składa, aktualizuje lub koryguje sprawozdanie, o którym mowa w art. 32 ust. 1 albo art. 32a ust. 1.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39e/ust_2",
+      "cytat": "art. 39e ust. 2",
+      "przed": null,
+      "po": "Podmiot udzielający pomocy, który usunął niezgodność danych zgromadzonych w rejestrach, o których mowa w art. 39a ust. 1 i 2, ze stanem faktycznym, zawiadamia podmiot, którego dane były, na jego wniosek, sprawdzane, o sposobie załatwienia sprawy.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39e/ust_3",
+      "cytat": "art. 39e ust. 3",
+      "przed": null,
+      "po": "Odpowiednio Prezes Urzędu albo minister właściwy do spraw rolnictwa niezwłocznie informują podmiot udzielający pomocy o możliwej niezgodności danych zgromadzonych w rejestrach, o których mowa w art. 39a ust. 1 i 2, ze stanem faktycznym w zakresie udzielonej przez ten podmiot pomocy, jeżeli niezgodność taka wynika z informacji otrzymanych od podmiotów udzielających pomocy na podstawie art. 33 ust. 1–3 albo z informacji otrzymanych od beneficjentów pomocy na podstawie art. 39 ust. 1.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2004/1291#art_39e/ust_4",
+      "cytat": "art. 39e ust. 4",
+      "przed": null,
+      "po": "Podmiot udzielający pomocy niezwłocznie po otrzymaniu informacji, o której mowa w ust. 3, składa, aktualizuje lub koryguje sprawozdanie, o którym mowa w art. 32 ust. 1 albo art. 32a ust. 1, albo informuje odpowiednio Prezesa Urzędu albo ministra właściwego do spraw rolnictwa o zgodności danych zgromadzonych w rejestrze ze stanem faktycznym.",
+      "slowa": null
+    }
+  ]
+}

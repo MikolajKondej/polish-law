@@ -1,0 +1,88 @@
+{
+  "schemat": 1,
+  "id": "DU/2006/1635",
+  "tytul": "Ustawa z dnia 16 listopada 2006 r. o opłacie skarbowej",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T22:03:02+00:00",
+    "do": "2026-12-05T22:03:06+00:00",
+    "sha256": "e2da598825f1a85181bdaff5e77fa3bfc65e78429633f79c463be71e04f9c7fd"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-22T10:33:45+00:00",
+    "do": "2026-12-22T10:33:49+00:00",
+    "sha256": "e49adbb9cd929122a2b5e26c89149218b32aa725862958243a56ca34a1f23dc1"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 1,
+    "usunieto": 0,
+    "zmieniono": 3
+  },
+  "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2006/1635#art_2/ust_1/pkt_9",
+      "cytat": "art. 2 ust. 1 pkt 9",
+      "przed": "wydanie zaświadczenia, o którym mowa w art. 411 ust. 10g ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647, z późn. zm.), wymaganego do uzyskania dofinansowania z Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej lub wojewódzkiego funduszu ochrony środowiska i gospodarki wodnej.",
+      "po": "wydanie zaświadczenia, o którym mowa w art. 411 ust. 10g ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647, z późn. zm.), wymaganego do uzyskania dofinansowania z Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej lub wojewódzkiego funduszu ochrony środowiska i gospodarki wodnej;",
+      "slowa": [
+        [
+          "=",
+          "wydanie zaświadczenia, o którym mowa w art. 411 ust. 10g ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647, z późn. zm.), wymaganego do uzyskania dofinansowania z Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej lub wojewódzkiego funduszu ochrony środowiska i gospodarki "
+        ],
+        [
+          "-",
+          "wodnej."
+        ],
+        [
+          "+",
+          "wodnej."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2006/1635#art_2/ust_1/pkt_10",
+      "cytat": "art. 2 ust. 1 pkt 10",
+      "przed": null,
+      "po": "wydanie zaświadczenia potwierdzającego pełnienie funkcji asystenta osobistego, o którym mowa w ustawie z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami (Dz. U. poz. 1556).",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2006/1635#art_2/ust_2",
+      "cytat": "art. 2 ust. 2",
+      "przed": "Jeżeli zaświadczenie, którego wydanie nie podlega opłacie skarbowej zostanie użyte w innej sprawie niż wymieniona w ust. 1, wydanie tego zaświadczenia podlega opłacie skarbowej.",
+      "po": "Jeżeli zaświadczenie, którego wydanie nie podlega opłacie skarbowej zostanie użyte w innej sprawie niż wymieniona w ust. 1, wydanie tego zaświadczenia podlega opłacie skarbowej. Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 119 z 21.04.2022, str. 1, Dz. Urz. UE L 181 z 07.07.2022, str. 35 oraz Dz. Urz. UE L 227 z 01.09.2022, str. 136. Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1080, 1812 i 1863 oraz z 2026 r. poz. 176, 426, 605, 607, 635, 912, 982 i 1157.",
+      "slowa": [
+        [
+          "=",
+          "Jeżeli zaświadczenie, którego wydanie nie podlega opłacie skarbowej zostanie użyte w innej sprawie niż wymieniona w ust. 1, wydanie tego zaświadczenia podlega opłacie skarbowej."
+        ],
+        [
+          "+",
+          ""
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2006/1635#art_3",
+      "cytat": "art. 3",
+      "przed": "Nie podlega opłacie skarbowej: dokonanie czynności urzędowej, wydanie zaświadczenia oraz zezwolenia (pozwolenia, koncesji), jeżeli na podstawie odrębnych przepisów podlegają innym opłatom o charakterze publicznoprawnym lub są od tych opłat zwolnione. Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 119 z 21.04.2022, str. 1, Dz. Urz. UE L 181 z 07.07.2022, str. 35 oraz Dz. Urz. UE L 227 z 01.09.2022, str. 136. Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1080, 1812 i 1863 oraz z 2026 r. poz. 176, 426, 605, 607, 635, 912, 982 i 1157.",
+      "po": "Nie podlega opłacie skarbowej: dokonanie czynności urzędowej, wydanie zaświadczenia oraz zezwolenia (pozwolenia, koncesji), jeżeli na podstawie odrębnych przepisów podlegają innym opłatom o charakterze publicznoprawnym lub są od tych opłat zwolnione.",
+      "slowa": [
+        [
+          "=",
+          "Nie podlega opłacie skarbowej: dokonanie czynności urzędowej, wydanie zaświadczenia oraz zezwolenia (pozwolenia, koncesji), jeżeli na podstawie odrębnych przepisów podlegają innym opłatom o charakterze publicznoprawnym lub są od tych opłat zwolnione."
+        ],
+        [
+          "-",
+          " Zmiany wymienionego rozporządzenia zostały ogłoszone w Dz. Urz. UE L 119 z 21.04.2022, str. 1, Dz. Urz. UE L 181 z 07.07.2022, str. 35 oraz Dz. Urz. UE L 227 z 01.09.2022, str. 136. Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2025 r. poz. 1080, 1812 i 1863 oraz z 2026 r. poz. 176, 426, 605, 607, 635, 912, 982 i 1157."
+        ]
+      ]
+    }
+  ]
+}

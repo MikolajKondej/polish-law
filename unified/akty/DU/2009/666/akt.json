@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2009-04-24",
   "data_wejscia_w_zycie": "2009-06-12",
-  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 809.",
+  "data_ostatniej_zmiany": "2026-12-21T14:01:12",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 809, z 2026 r. poz. 1605.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20090666Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2009/666/text/U/D20090666Lj.pdf",
-    "sha256": "2226ee49e7d524612223f0dddf1f10b1ce130d39a6833735c2dd53a18db0979b",
+    "sha256": "bc371896194fc7af1422a3c7d4a4804fdc1907dd0e3bd6946aeb3bfb0ae952d5",
     "strony": 53,
-    "jednostek": 542
+    "jednostek": 543
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -42,6 +42,8 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 809."
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 809, z 2026 r. poz. 1605.",
+    "Nowe brzmienie pkt 1 w ust. 2 w art. 4a wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1605).",
+    "Zmiana w ust. 4 w art. 4a wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1605)."
   ]
 }

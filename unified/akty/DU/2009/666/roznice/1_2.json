@@ -1,0 +1,114 @@
+{
+  "schemat": 1,
+  "id": "DU/2009/666",
+  "tytul": "Ustawa z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T22:19:30+00:00",
+    "do": "2026-12-05T22:19:35+00:00",
+    "sha256": "2226ee49e7d524612223f0dddf1f10b1ce130d39a6833735c2dd53a18db0979b"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-22T10:34:33+00:00",
+    "do": "2026-12-22T10:34:39+00:00",
+    "sha256": "bc371896194fc7af1422a3c7d4a4804fdc1907dd0e3bd6946aeb3bfb0ae952d5"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 4,
+    "usunieto": 3,
+    "zmieniono": 1
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2009/666#art_4a/ust_2/pkt_1@traci_moc",
+      "cytat": "art. 4a ust. 2 pkt 1",
+      "przed": null,
+      "po": "[przedsiębiorca, o którym mowa w ust. 1, złoży marszałkowi województwa, w terminie do dnia 15 marca każdego roku:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2009/666#art_4a/ust_2/pkt_1",
+      "cytat": "art. 4a ust. 2 pkt 1",
+      "przed": "przedsiębiorca, o którym mowa w ust. 1, złoży marszałkowi województwa, w terminie do dnia 15 marca każdego roku:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2009/666#art_4a/ust_2/pkt_1/lit_a@traci_moc",
+      "cytat": "art. 4a ust. 2 pkt 1 lit. a",
+      "przed": null,
+      "po": "zaświadczenie lub oświadczenie o pomocy de minimis w zakresie, o którym mowa w art. 37 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468),",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2009/666#art_4a/ust_2/pkt_1/lit_a",
+      "cytat": "art. 4a ust. 2 pkt 1 lit. a",
+      "przed": "zaświadczenie lub oświadczenie o pomocy de minimis w zakresie, o którym mowa w art. 37 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468),",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2009/666#art_4a/ust_2/pkt_1/lit_b@traci_moc",
+      "cytat": "art. 4a ust. 2 pkt 1 lit. b",
+      "przed": null,
+      "po": "informacje, których zakres został określony w przepisach wydanych na podstawie art. 37 ust. 2a ustawy, o której mowa w lit. a, a w przypadku przedsiębiorców, do których nie stosuje się przepisów o rachunkowości, także inne dokumenty pozwalające ocenić sytuację finansową przedsiębiorcy za okres 3 ostatnich lat obrotowych;]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2009/666#art_4a/ust_2/pkt_1/lit_b",
+      "cytat": "art. 4a ust. 2 pkt 1 lit. b",
+      "przed": "informacje, których zakres został określony w przepisach wydanych na podstawie art. 37 ust. 2a ustawy, o której mowa w lit. a, a w przypadku przedsiębiorców, do których nie stosuje się przepisów o rachunkowości, także inne dokumenty pozwalające ocenić sytuację finansową przedsiębiorcy za okres 3 ostatnich lat obrotowych;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2009/666#art_4a/ust_2/pkt_1~nowe@wejdzie_w_zycie",
+      "cytat": "art. 4a ust. 2 pkt 1",
+      "przed": null,
+      "po": "<przedsiębiorca, o którym mowa w ust. 1, złoży marszałkowi województwa w terminie do dnia 15 marca każdego roku informacje, których zakres został określony w przepisach wydanych na podstawie art. 37 ust. 2a ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500 i 1605), a w przypadku przedsiębiorców, do których nie stosuje się przepisów o rachunkowości, także inne dokumenty pozwalające ocenić sytuację finansową przedsiębiorcy za okres 3 ostatnich lat obrotowych;>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2009/666#art_4a/ust_4",
+      "cytat": "art. 4a ust. 4",
+      "przed": "Zaświadczenia lub oświadczenia, o których mowa w ust. 2 pkt 1 lit. a, oraz informacje i dokumenty, o których mowa w ust. 2 pkt 1 lit. b, przekazuje się za pośrednictwem Bazy danych o produktach i opakowaniach oraz o gospodarce odpadami, o której mowa w art. 79 ustawy z dnia 14 grudnia 2012 r. o odpadach (Dz. U. z 2023 r. poz. 1587, z późn. zm.).",
+      "po": "[Zaświadczenia lub oświadczenia, o których mowa w ust. 2 pkt 1 lit. a, oraz informacje i dokumenty, o których mowa w ust. 2 pkt 1 lit. b] <Informacje i dokumenty, o których mowa w ust. 2 pkt 1>, przekazuje się za pośrednictwem Bazy danych o produktach i opakowaniach oraz o gospodarce odpadami, o której mowa w art. 79 ustawy z dnia 14 grudnia 2012 r. o odpadach (Dz. U. z 2023 r. poz. 1587, z późn. zm.).",
+      "slowa": [
+        [
+          "-",
+          "Zaświadczenia"
+        ],
+        [
+          "+",
+          "Zaświadczenia"
+        ],
+        [
+          "=",
+          " lub oświadczenia, o których mowa w ust. 2 pkt 1 lit. a, oraz informacje i dokumenty, o których mowa w ust. 2 pkt 1 lit. "
+        ],
+        [
+          "-",
+          "b,"
+        ],
+        [
+          "+",
+          "b, przekazuje się za pośrednictwem Bazy danych o produktach i opakowaniach oraz"
+        ],
+        [
+          "=",
+          " przekazuje się za pośrednictwem Bazy danych o produktach i opakowaniach oraz o gospodarce odpadami, o której mowa w art. 79 ustawy z dnia 14 grudnia 2012 r. o odpadach (Dz. U. z 2023 r. poz. 1587, z późn. zm.)."
+        ]
+      ]
+    }
+  ]
+}

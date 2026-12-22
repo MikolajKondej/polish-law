@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-21T10:55:50+00:00",
+  "wygenerowano": "2026-12-22T10:46:23+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -521,14 +521,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1997,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 884, 1102.",
-      "jednostek": 1579,
-      "sha256": "ed0ab3a2dfcfa01046ce7810599d8a6b90b55cfa359b3e1208b353956c366b77",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 884, 1102, 1556.",
+      "jednostek": 1580,
+      "sha256": "8364bacdd34cc5359fbec8cc6c7e4450ea135101c2cf236a1d34c5d6d975ef12",
       "katalog": "akty/DU/1997/776",
       "md": "akty/DU/1997/776/akt.md",
       "json": "akty/DU/1997/776/akt.json",
       "jednostki": "akty/DU/1997/776/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1997/777",

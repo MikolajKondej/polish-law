@@ -3,7 +3,7 @@ id: "DU/1998/887"
 adres: "Dz.U. 1998 nr 137 poz. 887"
 tytul: "Ustawa z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych."
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1474."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1474, 1556, 1605."
 ---
 
 # Ustawa z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych.
@@ -108,7 +108,8 @@ chorobowym”;
   - zb) podmiot, w którym działa rada nadzorcza – w stosunku do członków rad nadzorczych,
   - zc) przedsiębiorstwo w spadku – w stosunku do pracowników i zleceniobiorców przedsiębiorstwa w spadku oraz osób przebywających na urlopie wychowawczym udzielonym w ramach stosunku pracy albo pobierających zasiłek macierzyński, z wyłączeniem osób, którym zasiłek macierzyński wypłaca Zakład; obowiązki przedsiębiorstwa w spadku wykonuje zarządca sukcesyjny, a w przypadku jego braku – osoby, o których mowa w art. 14 ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz. U. z 2021 r. poz. 170 oraz z 2026 r. poz. 507), dokonujące czynności, o których mowa w art. 13 tej ustawy,
   - zd) Kancelaria Prezydenta Rzeczypospolitej Polskiej – w stosunku do małżonka Prezydenta Rzeczypospolitej Polskiej,
-  - ze) ubezpieczony będący marynarzem zobowiązany do opłacenia składek na własne ubezpieczenia społeczne;
+  - ze) ubezpieczony będący marynarzem zobowiązany do opłacenia składek na własne ubezpieczenia społeczne,
+  - zf) realizator, o którym mowa w art. 2 pkt 7 ustawy z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami (Dz. U. poz. 1556) – w stosunku do asystentów osobistych, o których mowa w art. 2 pkt 2 tej ustawy, świadczących asystencję osobistą na podstawie kontraktu, o którym mowa w art. 2 pkt 4 tej ustawy;
 - 2a) podmiot zgłaszający ubezpieczonych do ubezpieczeń społecznych – podmiot niebędący płatnikiem składek, o którym mowa w pkt 2, który dokonał zgłoszenia do ubezpieczeń społecznych osób, o których mowa w art. 6 ust. 1 pkt 1 i 4 oraz art. 8 ust. 2a;
 - 3) składki – składki na ubezpieczenia społeczne osób wymienionych w pkt 1;
 - 4) zasiłki – zasiłki i świadczenie rehabilitacyjne z ubezpieczenia chorobowego oraz ubezpieczenia wypadkowego;
@@ -211,6 +212,9 @@ stypendium”;
 - 4b. Uczniowie szkół ponadpodstawowych lub studenci do ukończenia 26 lat, którzy pobierają stypendium w okresie odbywania szkolenia, stażu lub przygotowania zawodowego dorosłych, na które zostali skierowani przez inne niż powiatowy urząd pracy podmioty kierujące na szkolenie, staż lub przygotowanie zawodowe dorosłych, nie podlegają obowiązkowo ubezpieczeniom emerytalnemu i rentowym, pod warunkiem że stypendium pobierane jest w związku z realizacją takiego szkolenia, stażu lub przygotowania zawodowego dorosłych, których obowiązek odbycia wynika z programu nauczania.
 - 4ba. Uczniowie szkół ponadpodstawowych lub studenci do ukończenia 26 lat, którzy pobierają stypendium finansowane z udziałem środków Europejskiego Funduszu Społecznego lub Europejskiego Funduszu Społecznego Plus w okresie odbywania szkolenia, stażu lub przygotowania zawodowego dorosłych, na które zostali skierowani przez inne niż powiatowy urząd pracy podmioty kierujące na szkolenie, staż lub przygotowanie zawodowe dorosłych, nie podlegają obowiązkowo ubezpieczeniom emerytalnemu i rentowym.
 - 4c. Osoby określone w ust. 1 pkt 1 i 4, nie podlegają obowiązkowo ubezpieczeniom emerytalnemu i rentowym w części pobieranego dodatku, o którym mowa w art. 16j ust. 6 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2026 r. poz. 37, 203 i 791).
+- 4d. Asystenci osobiści świadczący asystencję osobistą na podstawie kontraktu, o którym mowa w art. 2 pkt 4 ustawy z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami, podlegają ubezpieczeniom emerytalnemu i rentowym, chorobowemu oraz wypadkowemu na zasadach określonych dla:
+  - 1) zleceniobiorców;
+  - 2) osób prowadzących pozarolniczą działalność gospodarczą.
 - 5. (uchylony)
 - 6. (uchylony)
 
@@ -332,6 +336,8 @@ stypendium”;
 - 1) pracownicy – od dnia nawiązania stosunku pracy do dnia ustania tego stosunku;
 - 2) osoby wykonujące pracę nakładczą oraz zleceniobiorcy – od dnia oznaczonego w umowie jako dzień rozpoczęcia jej wykonywania do dnia rozwiązania lub wygaśnięcia tej umowy;
 - 2a) (uchylony)
+- 2b) asystenci osobiści świadczący asystencję osobistą na podstawie kontraktu, o którym mowa w art. 2 pkt 4 ustawy z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami, podlegający ubezpieczeniom na zasadach określonych dla zleceniobiorców – od dnia oznaczonego w kontrakcie jako dzień rozpoczęcia świadczenia asystencji osobistej do dnia rozwiązania albo wygaśnięcia kontraktu, z wyłączeniem okresu, w którym asystencja osobista nie jest świadczona, o którym mowa w art. 50 ust. 1 tej ustawy;
+- 2c) asystenci osobiści świadczący asystencję osobistą na podstawie kontraktu, o którym mowa w art. 2 pkt 4 ustawy z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami, podlegający ubezpieczeniom na zasadach określonych dla osób prowadzących pozarolniczą działalność gospodarczą – od dnia rozpoczęcia wykonywania tej działalności do dnia zaprzestania wykonywania tej działalności, z wyłączeniem okresu, na który wykonywanie działalności zostało zawieszone na podstawie art. 36aa, przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców albo okresu, w którym asystencja osobista nie jest świadczona, o którym mowa w art. 50 ust. 1 ustawy z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami, jeżeli asystencja osobista była jedynym przedmiotem prowadzonej działalności gospodarczej;
 - 3) członkowie spółdzielni – od dnia rozpoczęcia wykonywania pracy na rzecz spółdzielni do dnia zakończenia jej wykonywania;
 - 4) osoby prowadzące pozarolniczą działalność, z wyłączeniem osób, o których mowa w pkt 4a i 4b – od dnia rozpoczęcia wykonywania działalności do dnia zaprzestania wykonywania tej działalności, z wyłączeniem okresu, na który wykonywanie działalności zostało zawieszone na podstawie art. 36aa oraz przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców;
 - 4a) wspólnicy jednoosobowych spółek z ograniczoną odpowiedzialnością – od dnia wpisania spółki do Krajowego Rejestru Sądowego albo od dnia nabycia udziałów w spółce do dnia wykreślenia spółki z Krajowego Rejestru Sądowego albo zbycia wszystkich udziałów w spółce, z wyłączeniem okresu, na który wykonywanie działalności przez spółkę zostało zawieszone na podstawie przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców;
@@ -919,9 +925,16 @@ z Funduszu Ubezpieczeń Społecznych”.
     - b) numer NIP i numer PESEL, a jeżeli nie nadano tych numerów lub jednego z nich ‒ serię i numer dowodu osobistego albo paszportu;
   - 2) wskazanie miesiąca kalendarzowego, w którym płatnik składek zamierza skorzystać ze zwolnienia z opłacenia składek, o których mowa w art. 17a;
   - 3) oświadczenia, że na dzień złożenia wniosku płatnik składek spełnia warunki, o których mowa w art. 17a ust. 1 pkt 2 i 3;
-  - 4) zaświadczenia o pomocy de minimis i pomocy de minimis w rolnictwie lub rybołówstwie, jaką otrzymał w okresie 3 lat poprzedzających dzień złożenia wniosku, albo oświadczenie o wielkości tej pomocy otrzymanej w tym okresie, albo oświadczenie o nieotrzymaniu takiej pomocy w tym okresie;
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): przepis uchylający pkt 4 w ust. 2 i zmiana w ust. 3 w art. 36d*
+
+  - 4) ~~[zaświadczenia o pomocy de minimis i pomocy de minimis w rolnictwie lub rybołówstwie, jaką otrzymał w okresie 3 lat poprzedzających dzień złożenia wniosku, albo oświadczenie o wielkości tej pomocy otrzymanej w tym okresie, albo oświadczenie o nieotrzymaniu takiej pomocy w tym okresie;]~~
   - 5) informacje niezbędne do udzielenia pomocy de minimis, dotyczące tego przedsiębiorcy i prowadzonej przez niego działalności gospodarczej oraz wielkości i przeznaczenia pomocy publicznej otrzymanej w odniesieniu do tych samych kosztów kwalifikowalnych, na których pokrycie ma być przeznaczona pomoc de minimis, o których mowa w art. 37 ust. 1 pkt 2 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500).
-- 3. Oświadczenia, o których mowa w ust. 2 pkt 3 i 4, są składane pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń. Składający oświadczenia jest obowiązany do zawarcia w nich klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): przepis uchylający pkt 4 w ust. 2 i zmiana w ust. 3 w art. 36d*
+
+- 3. ~~[Oświadczenia, o których mowa w ust. 2 pkt 3 i 4]~~ **<Oświadczenia, o których mowa w ust. 2 pkt 3>**, są składane pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń. Składający oświadczenia jest obowiązany do zawarcia w nich klauzuli następującej treści: „Jestem świadomy odpowiedzialności
+karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
 - 4. Wniosek, o którym mowa w art. 17a ust. 1, jest składany wyłącznie za pomocą profilu informacyjnego utworzonego w systemie teleinformatycznym udostępnionym przez Zakład, w formie dokumentu elektronicznego.
 - 5. Wniosek, o którym mowa w art. 17a ust. 1, złożony w innym terminie niż wskazany w ust. 1 lub nierozpatrzony do dnia zgonu wnioskodawcy pozostawia się bez rozpoznania.
 
@@ -953,7 +966,7 @@ z Funduszu Ubezpieczeń Społecznych”.
 - 2. Jeżeli w wyniku uprawomocnienia się decyzji, o której mowa w ust. 1, zostanie potwierdzone, że płatnikiem składek jest płatnik składek ustalony przez Zakład, Zakład sporządza za tego płatnika z urzędu dokumenty związane z ubezpieczeniami społecznymi określone w ustawie za okres wskazany w decyzji.
 - 3. Jeżeli podmiot zgłaszający ubezpieczonych do ubezpieczeń społecznych wypłacał świadczenia podlegające rozliczeniu w ciężar składek na ubezpieczenia społeczne za okres wskazany w decyzji, sporządzane przez Zakład dokumenty, o których mowa w ust. 2, uwzględniają te świadczenia.
 - 4. Składki nienależnie opłacone przez podmiot zgłaszający ubezpieczonych do ubezpieczeń społecznych za okres wskazany w decyzji, o której mowa w ust. 1, Zakład zalicza z urzędu na poczet należności z tytułu składek płatnika składek. Zakład dokonuje zaliczenia ustalonej do zaliczenia kwoty na poczet zaległych lub bieżących składek, a w razie ich braku – na poczet przyszłych składek. Przepisów art. 24 ust. 6a– 6f nie stosuje się.
-- 5. Kwotę do zaliczenia na poczet należności z tytułu składek na ubezpieczenia społeczne ustala się dla okresów rozliczeniowych wskazanych w decyzji, o której mowa w ust. 1, dla wszystkich ubezpieczonych płatnika składek, zgłoszonych za dany okres rozliczeniowy przez podmiot zgłaszający ubezpieczonych do ubezpieczeń społecznych według następującego wzoru: wpłata podmiotu zgłaszającego ubezpieczonych do ubezpieczeń społecznych za dany okres kwota zadeklarowanych składek kwota do rozliczeniowy za ubezpieczonego przez podmiot zaliczenia = zgłaszający ubezpieczonych za dany okres x łączna suma składek wykazanych w deklaracji rozliczeniowej przez podmiot do ubezpieczeń społecznych rozliczeniowy zgłaszający za dany okres rozliczeniowy ubezpieczonych do ubezpieczeń społecznych za dany okres rozliczeniowy
+- 5. Kwotę do zaliczenia na poczet należności z tytułu składek na ubezpieczenia społeczne ustala się dla okresów rozliczeniowych wskazanych w decyzji, o której mowa w ust. 1, dla wszystkich ubezpieczonych płatnika składek, zgłoszonych za dany okres rozliczeniowy przez podmiot zgłaszający ubezpieczonych do ubezpieczeń społecznych według następującego wzoru: wpłata podmiotu zgłaszającego ubezpieczonych do ubezpieczeń społecznych za dany okres kwota zadeklarowanych składek kwota do rozliczeniowy za ubezpieczonego przez podmiot zaliczenia = zgłaszający ubezpieczonych za dany okres x łączna suma składek wykazanych w deklaracji rozliczeniowej przez podmiot do ubezpieczeń rozliczeniowy zgłaszający za dany okres rozliczeniowy ubezpieczonych do ubezpieczeń społecznych za dany okres rozliczeniowy
 - 6. Kwotę do zaliczenia na poczet należności z tytułu składek na ubezpieczenia społeczne płatnika składek ustala się w zaokrągleniu do pełnych złotych w dół, a grosze pomija się.
 - 7. Do należności płatnika składek z tytułu składek na Fundusz Pracy, Fundusz Solidarnościowy, Fundusz Gwarantowanych Świadczeń Pracowniczych i Fundusz Emerytur Pomostowych oraz na ubezpieczenie zdrowotne ust. 4–6 stosuje się odpowiednio.
 
@@ -1141,8 +1154,7 @@ z Funduszu Ubezpieczeń Społecznych”.
 - 7b. Jeżeli konieczność korekty danych podanych w imiennym raporcie miesięcznym jest wynikiem stwierdzenia nieprawidłowości przez Zakład w drodze:
   - 1) decyzji – imienny raport miesięczny korygujący powinien być złożony niepóźniej niż w terminie 7 dni od uprawomocnienia się decyzji;
   - 2) kontroli – imienny raport miesięczny korygujący powinien być złożony niepóźniej niż w terminie 30 dni od dnia otrzymania protokołu kontroli albo otrzymania aneksu do protokołu kontroli lub informacji o sposobie rozpatrzenia zastrzeżeń, z uwzględnieniem art. 48d.
-- 8. Informacje zawarte w raportach, o których mowa w ust. 1–6, płatnik składek przekazuje ubezpieczonemu w podziale na poszczególne miesiące, za rok ubiegły w terminie do dnia 28 lutego roku następnego, na piśmie lub za zgodą ubezpieczonego
-  - – w formie dokumentu elektronicznego – w celu ich weryfikacji.
+- 8. Informacje zawarte w raportach, o których mowa w ust. 1–6, płatnik składek przekazuje ubezpieczonemu w podziale na poszczególne miesiące, za rok ubiegły w terminie do dnia 28 lutego roku następnego, na piśmie lub za zgodą ubezpieczonego – w formie dokumentu elektronicznego – w celu ich weryfikacji.
 - 8a. Informacja, o której mowa w ust. 8, powinna zawierać także datę jej sporządzenia oraz podpis płatnika składek lub osoby przez niego upoważnionej.
 - 8b. Informacje, o których mowa w ust. 8, płatnik składek jest obowiązany przekazać na żądanie ubezpieczonego – nieczęściej niż raz na miesiąc – za miesiąc poprzedni.
 - 9. Przepisy ust. 1–8b stosuje się odpowiednio do składek na ubezpieczenie zdrowotne, z zastrzeżeniem ust. 9a–10a.

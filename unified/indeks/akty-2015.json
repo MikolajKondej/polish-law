@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-21T10:55:50+00:00",
+  "wygenerowano": "2026-12-22T10:46:23+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -589,14 +589,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2015,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 533, 1206.",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 533, 1206, 1605.",
       "jednostek": 1931,
-      "sha256": "506c1c72a58e80c9e0e36bec2c29dce251f7426c238121c3126a769f81814078",
+      "sha256": "eb4779cf3041cf5bfc13da80b8f0a92b91b1cb0974f8d9d426d686ca9db01f9f",
       "katalog": "akty/DU/2015/978",
       "md": "akty/DU/2015/978/akt.md",
       "json": "akty/DU/2015/978/akt.json",
       "jednostki": "akty/DU/2015/978/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     }
   ]
 }
