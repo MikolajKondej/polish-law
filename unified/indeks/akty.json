@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-22T10:46:23+00:00",
+  "wygenerowano": "2026-12-23T10:35:25+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -4720,14 +4720,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2013,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1079, 1794, z 2026 r. poz. 203.",
-      "jednostek": 5810,
-      "sha256": "c9988fed9e9fb4576423ccfcb1f168f697178be92412ae37d011095c1b455c5a",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1079, 1794, z 2026 r. poz. 203, 1646.",
+      "jednostek": 5821,
+      "sha256": "7bcca8be713843a39f13c5765b671051515d89b64ca2fbe967d1b44b34f1f3d0",
       "katalog": "akty/DU/2013/1650",
       "md": "akty/DU/2013/1650/akt.md",
       "json": "akty/DU/2013/1650/akt.json",
       "jednostki": "akty/DU/2013/1650/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2013/21",
@@ -10466,14 +10466,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1999,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 485, z 2025 r. poz. 1795, z 2026 r. poz. 187.",
-      "jednostek": 610,
-      "sha256": "6e057609e1e18696d2d4059d524dee2e706fe8a8e4810d6f317204a8f3c9ea37",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 485, z 2025 r. poz. 1795, z 2026 r. poz. 187, 1646.",
+      "jednostek": 611,
+      "sha256": "068ebc8c4a87bff59d1e1bdefcf0bce3996c4441320984a376c6f6c2995cc8b9",
       "katalog": "akty/DU/1999/549",
       "md": "akty/DU/1999/549/akt.md",
       "json": "akty/DU/1999/549/akt.json",
       "jednostki": "akty/DU/1999/549/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1999/636",
@@ -11061,14 +11061,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1997,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1251, z 2025 r. poz. 820, 1006, 1676, 1734, 1843, 1872, z 2026 r. poz. 180, 875, 982, 1073, 1466.",
-      "jednostek": 4101,
-      "sha256": "b4a9076ff755bc9b76abf91d116d2520550c5035f90dcd7ff6a41373e636d150",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1251, z 2025 r. poz. 820, 1006, 1676, 1734, 1843, 1872, z 2026 r. poz. 180, 875, 982, 1073, 1466, 1646.",
+      "jednostek": 4108,
+      "sha256": "73af8c11c127f86538a522ec45df5f928635440bccebe15cd89903341bc90f8e",
       "katalog": "akty/DU/1997/602",
       "md": "akty/DU/1997/602/akt.md",
       "json": "akty/DU/1997/602/akt.json",
       "jednostki": "akty/DU/1997/602/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1997/604",
@@ -11571,14 +11571,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1996,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 529, z 2026 r. poz. 1281.",
-      "jednostek": 308,
-      "sha256": "2b9849628e4d7d878dd21fbc624a97124b091868757ecc65bd9a5127416ffd38",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 529, z 2026 r. poz. 1281, 1646.",
+      "jednostek": 315,
+      "sha256": "1fa4d9db422775019a356447bc00fcdc488ba71639e1e2e5ea7d2b95f73cc51f",
       "katalog": "akty/DU/1996/491",
       "md": "akty/DU/1996/491/akt.md",
       "json": "akty/DU/1996/491/akt.json",
       "jednostki": "akty/DU/1996/491/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1996/492",
@@ -12863,14 +12863,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1990,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 367, 646, 815, 821, 864, 1123, 1281.",
-      "jednostek": 3345,
-      "sha256": "047de2b39f476d1f7b790463b90fbdd5cb92f073c49ad54ddebd734889c7b13f",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 367, 646, 815, 821, 864, 1123, 1281, 1646.",
+      "jednostek": 3364,
+      "sha256": "bc6ca949819a767bddc16ecb29a270e107ec0d445e8e46c93b14a6bc8695eec4",
       "katalog": "akty/DU/1990/462",
       "md": "akty/DU/1990/462/akt.md",
       "json": "akty/DU/1990/462/akt.json",
       "jednostki": "akty/DU/1990/462/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1990/95",

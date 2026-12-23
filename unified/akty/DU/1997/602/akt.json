@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "1997-06-20",
   "data_wejscia_w_zycie": "1998-01-01",
-  "data_ostatniej_zmiany": "2026-12-08T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1251, z 2025 r. poz. 820, 1006, 1676, 1734, 1843, 1872, z 2026 r. poz. 180, 875, 982, 1073, 1466.",
+  "data_ostatniej_zmiany": "2026-12-22T14:12:42",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1251, z 2025 r. poz. 820, 1006, 1676, 1734, 1843, 1872, z 2026 r. poz. 180, 875, 982, 1073, 1466, 1646.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D19970602Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1997/602/text/U/D19970602Lj.pdf",
-    "sha256": "b4a9076ff755bc9b76abf91d116d2520550c5035f90dcd7ff6a41373e636d150",
-    "strony": 322,
-    "jednostek": 4101
+    "sha256": "73af8c11c127f86538a522ec45df5f928635440bccebe15cd89903341bc90f8e",
+    "strony": 323,
+    "jednostek": 4108
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -310,7 +310,7 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1251, z 2025 r. poz. 820, 1006, 1676, 1734, 1843, 1872, z 2026 r. poz. 180, 875, 982, 1073, 1466.",
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1251, z 2025 r. poz. 820, 1006, 1676, 1734, 1843, 1872, z 2026 r. poz. 180, 875, 982, 1073, 1466, 1646.",
     "Nowe brzmienie pkt 12 w ust. 1 w art. 53 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 875).",
     "Przepis uchylający ust. 1a i dodane ust. 1b-1g w art. 53 wejdą w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 875).",
     "Dodany ust. 3b w art. 72 wejdzie w życie z dn. 18.01.2027 r. (Dz. U. z 2025 r. poz. 1734).",
@@ -331,9 +331,9 @@
     "Dodany ust. 7c w art. 100aa wejdzie w życie z dn. określonym w komunikacie, o którym mowa w art. 21 ustawy z dnia 14 października 2021 r. o zmianie ustawy o transporcie drogowym oraz niektórych innych ustaw (Dz. U. poz. 1997, z 2022 r. poz. 1002, z 2025 r. poz. 1676, z 2026 r. poz. 982).",
     "Zmiana w pkt 1 w ust. 1 w art. 100ac wejdzie w życie z dn. 3.09.2026 r. (Dz. U. z 2025 r. poz. 1676).",
     "Dodany pkt 7a w ust. 1 w art. 100ac wejdzie w życie z dn. 3.09.2026 r. (Dz. U. z 2025 r. poz. 1676).",
+    "Dodany pkt 16 w ust. 1 w art. 100aa wejdzie w życie z dn. określonym w komunikacie, o którym mowa w art. 21 ustawy z dnia 14 października 2021 r. o zmianie ustawy o transporcie drogowym oraz niektórych innych ustaw",
     "Nowe brzmienie lit. f w pkt 1 w ust. 1 w art. 135 wejdzie w życie z dn. 3.09.2026 r. (Dz. U. z 2025 r. poz. 1676, z 2026 r. poz. 982).",
     "Przepis uchylający lit. j w pkt 1 w ust. 1 w art. 135a wejdzie w życie z dn. 3.09.2026 r. (Dz. U. z 2025 r. poz. 1676). Nowe brzmienie lit. a w pkt 2 w ust. 1 w art. 135 wejdzie w życie z dn. 3.03.2026 r. (Dz. U. z 2025 r. poz. 1676).",
-    "Dodany ust. 4a w art. 137 wejdzie w życie z dn. 3.09.2026 r. (Dz. U. z 2025 r. poz. 1676).",
-    "322"
+    "Dodany ust. 4a w art. 137 wejdzie w życie z dn. 3.09.2026 r. (Dz. U. z 2025 r. poz. 1676)."
   ]
 }

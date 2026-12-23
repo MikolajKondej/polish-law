@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-22T10:46:23+00:00",
+  "wygenerowano": "2026-12-23T10:35:25+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -96,14 +96,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2013,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1079, 1794, z 2026 r. poz. 203.",
-      "jednostek": 5810,
-      "sha256": "c9988fed9e9fb4576423ccfcb1f168f697178be92412ae37d011095c1b455c5a",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1079, 1794, z 2026 r. poz. 203, 1646.",
+      "jednostek": 5821,
+      "sha256": "7bcca8be713843a39f13c5765b671051515d89b64ca2fbe967d1b44b34f1f3d0",
       "katalog": "akty/DU/2013/1650",
       "md": "akty/DU/2013/1650/akt.md",
       "json": "akty/DU/2013/1650/akt.json",
       "jednostki": "akty/DU/2013/1650/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2013/21",

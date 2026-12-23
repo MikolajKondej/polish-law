@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-22T10:46:23+00:00",
+  "wygenerowano": "2026-12-23T10:35:25+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -96,14 +96,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1999,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 485, z 2025 r. poz. 1795, z 2026 r. poz. 187.",
-      "jednostek": 610,
-      "sha256": "6e057609e1e18696d2d4059d524dee2e706fe8a8e4810d6f317204a8f3c9ea37",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 485, z 2025 r. poz. 1795, z 2026 r. poz. 187, 1646.",
+      "jednostek": 611,
+      "sha256": "068ebc8c4a87bff59d1e1bdefcf0bce3996c4441320984a376c6f6c2995cc8b9",
       "katalog": "akty/DU/1999/549",
       "md": "akty/DU/1999/549/akt.md",
       "json": "akty/DU/1999/549/akt.json",
       "jednostki": "akty/DU/1999/549/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1999/636",

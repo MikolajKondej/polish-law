@@ -3,7 +3,7 @@ id: "DU/1997/602"
 adres: "Dz.U. 1997 nr 98 poz. 602"
 tytul: "Ustawa z dnia 20 czerwca 1997 r. - Prawo o ruchu drogowym."
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1251, z 2025 r. poz. 820, 1006, 1676, 1734, 1843, 1872, z 2026 r. poz. 180, 875, 982, 1073, 1466."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1251, z 2025 r. poz. 820, 1006, 1676, 1734, 1843, 1872, z 2026 r. poz. 180, 875, 982, 1073, 1466, 1646."
 ---
 
 # Ustawa z dnia 20 czerwca 1997 r. - Prawo o ruchu drogowym.
@@ -79,7 +79,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1251, z 2025 r. po
 - 35b) ładunek niepodzielny – ładunek, który bez niewspółmiernie wysokich kosztów lub ryzyka powstania szkody nie może być podzielony na dwa lub więcej mniejszych ładunków;
 - 35c) pilot – osobę odpowiedzialną za zapewnienie bezpieczeństwa ruchu drogowego oraz minimalizację utrudnień w ruchu drogowym w czasie przejazdu pojazdu;
 - 36) pojazd specjalny – pojazd samochodowy lub przyczepę przeznaczone do wykonywania specjalnej funkcji, która powoduje konieczność dostosowania nadwozia lub posiadania specjalnego wyposażenia; w pojeździe tym mogą być przewożone osoby i rzeczy związane z wykonywaniem tej funkcji;
-- 37) pojazd używany do celów specjalnych – pojazd samochodowy lub ciągnik rolniczy przystosowany w sposób szczególny do przewozu osób lub ładunków, używany przez Siły Zbrojne Rzeczypospolitej Polskiej, Policję, Agencję Bezpieczeństwa Wewnętrznego, Agencję Wywiadu, Służbę Kontrwywiadu Wojskowego, Służbę Wywiadu Wojskowego, Centralne Biuro Antykorupcyjne, Służbę Ochrony Państwa, Straż Graniczną, Służbę Celno-Skarbową, jednostki ochrony przeciwpożarowej, podmioty uprawnione do wykonywania ratownictwa wodnego, podmioty uprawnione do wykonywania ratownictwa górskiego, Morską Służbę Poszukiwania i Ratownictwa, Inspekcję Transportu Drogowego i Służbę Więzienną;
+- 37) pojazd używany do celów specjalnych – pojazd samochodowy lub ciągnik rolniczy przystosowany w sposób szczególny do przewozu osób lub ładunków, używany przez Siły Zbrojne Rzeczypospolitej Polskiej, Policję, Agencję Bezpieczeństwa Wewnętrznego, Agencję Wywiadu, Służbę Kontrwywiadu Wojskowego, Służbę Wywiadu Wojskowego, Centralne Biuro Antykorupcyjne, Służbę Ochrony Państwa, Straż Graniczną, Europejską Agencję Straży Granicznej i Przybrzeżnej, Służbę Celno-Skarbową, jednostki ochrony przeciwpożarowej, podmioty uprawnione do wykonywania ratownictwa wodnego, podmioty uprawnione do wykonywania ratownictwa górskiego, Morską Służbę Poszukiwania i Ratownictwa, Inspekcję Transportu Drogowego i Służbę Więzienną;
 - 38) pojazd uprzywilejowany – pojazd wysyłający sygnały świetlne w postaci niebieskich świateł błyskowych i jednocześnie sygnały dźwiękowe o zmiennym tonie, jadący z włączonymi światłami mijania lub drogowymi; określenie to obejmuje również pojazdy jadące w kolumnie, na której początku i na końcu znajdują się pojazdy uprzywilejowane wysyłające dodatkowo sygnały świetlne w postaci czerwonego światła błyskowego;
 - 39) pojazd zabytkowy – pojazd, który na podstawie odrębnych przepisów został wpisany do rejestru zabytków lub znajduje się w wojewódzkiej ewidencji zabytków, a także pojazd wpisany do inwentarza muzealiów, zgodnie z odrębnymi przepisami;
 - 40) samochód osobowy – pojazd samochodowy przeznaczony konstrukcyjnie do przewozu nie więcej niż 9 osób łącznie z kierowcą oraz ich bagażu;
@@ -777,7 +777,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1251, z 2025 r. po
   - 7) zespołu medycznego w czasie udzielania pomocy medycznej;
   - 8) konwojenta podczas przewożenia wartości pieniężnych;
   - 9) osoby chorej lub niepełnosprawnej przewożonej na noszach lub w wózku inwalidzkim;
-  - 10) dziecka w wieku poniżej 3 lat przewożonego pojazdem kategorii M2 i M3;
+  - 10) dziecka w wieku poniżej 3 lat przewożonego pojazdem kategorii M2 i M 3;
   - 11) dziecka przewożonego na zasadach przewidzianych w art. 2 ust. 2 ustawy z dnia 20 czerwca 1992 r. o uprawnieniach do ulgowych przejazdów środkami publicznego transportu zbiorowego (Dz. U. z 2024 r. poz. 380).
 - 2a. Kierujący pojazdem kategorii M2 i M3, o których mowa w załączniku nr 2 do ustawy, wyposażonym w pasy bezpieczeństwa jest obowiązany do poinformowania osób przewożonych pojazdem o obowiązku korzystania z tych pasów podczas jazdy, chyba że zostały one o tym obowiązku poinformowane:
   - 1) przez znajdującą się w pojeździe osobę kierującą przewożoną grupą lub
@@ -849,7 +849,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1251, z 2025 r. po
   - 2) przewożenia osoby, o której mowa w ust. 1 pkt 1, na rowerze lub motorowerze albo motocyklu, chyba że jest przewożona w bocznym wózku;
   - 3) przewożenia pasażera w sposób niezgodny z art. 39, 40 lub 63 ust. 1;
   - 4) przewożenia w foteliku bezpieczeństwa dla dziecka lub innym urządzeniu przytrzymującym dla dzieci dziecka siedzącego tyłem do kierunku jazdy na przednim siedzeniu pojazdu samochodowego wyposażonego w poduszkę powietrzną dla pasażera, która jest aktywna podczas przewożenia dziecka;
-  - 5) przewożenia dziecka w wieku poniżej 3 lat w pojeździe kategorii M1, N1, N2 i N3, o których mowa w załączniku nr 2 do ustawy, niewyposażonym w pasy bezpieczeństwa i fotelik bezpieczeństwa dla dziecka lub w pasy bezpieczeństwa i inne urządzenie przytrzymujące dla dzieci;
+  - 5) przewożenia dziecka w wieku poniżej 3 lat w pojeździe kategorii M1, N 1, N2 i N3, o których mowa w załączniku nr 2 do ustawy, niewyposażonym w pasy bezpieczeństwa i fotelik bezpieczeństwa dla dziecka lub w pasy bezpieczeństwa i inne urządzenie przytrzymujące dla dzieci;
   - 6) przewożenia na przednim siedzeniu pojazdu samochodowego, poza fotelikiem bezpieczeństwa dla dziecka lub innym urządzeniem przytrzymującym dla dzieci, dziecka mającego mniej niż 150 cm wzrostu.
 
 #### Oddział 2 **Zatrzymanie i postój**
@@ -971,6 +971,8 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1251, z 2025 r. po
   - 10e) Służby Parku Narodowego;
   - 10f) podmiotów uprawnionych do wykonywania ratownictwa wodnego;
   - 10g) Krajowej Administracji Skarbowej wykorzystywany przez Służbę Celno-Skarbową;
+  - 10h) Europejskiej Agencji Straży Granicznej i Przybrzeżnej, zwanej dalej „Agencją
+Frontex”;
   - 11) Inspekcji Transportu Drogowego;
 
 *Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 875): nowe brzmienie pkt 12 w ust. 1 w art. 53*
@@ -1170,10 +1172,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1251, z 2025 r. po
     - d) prędkość zespołu pojazdów nie przekracza 20 km/h;
   - 3) osób w przyczepie (przyczepach) kolejki turystycznej pod warunkiem, że osoby te przewożone są wyłącznie na miejscach siedzących;
   - 4) dzieci w przyczepie przystosowanej konstrukcyjnie do przewozu osób, ciągniętej przez rower lub wózek rowerowy.
-- 4. Przepisów ust. 1–3 nie stosuje się do przewozu pojazdami Sił Zbrojnych Rzeczypospolitej Polskiej, Policji, Straży Granicznej, Służby Więziennej oraz jednostek ochrony przeciwpożarowej.
+- 4. Przepisów ust. 1–3 nie stosuje się do przewozu pojazdami Sił Zbrojnych Rzeczypospolitej Polskiej, Policji, Straży Granicznej, Agencji Frontex, Służby Więziennej oraz jednostek ochrony przeciwpożarowej.
 - 5. Kierującemu pojazdem silnikowym, który przewozi osobę, zabrania się palenia tytoniu lub spożywania pokarmów w czasie jazdy. Nie dotyczy to kierującego samochodem ciężarowym, który przewozi osobę w kabinie kierowcy, i kierującego samochodem osobowym, z wyjątkiem taksówki.
 - 6. Minister Obrony Narodowej określi, w drodze rozporządzenia, warunki przewozu osób pojazdami Sił Zbrojnych Rzeczypospolitej Polskiej, mając na uwadze bezpieczeństwo przewożonych osób.
-- 7. Minister właściwy do spraw wewnętrznych i Minister Sprawiedliwości określą, w drodze rozporządzenia, warunki przewozu osób pojazdami Policji, Straży Granicznej, Służby Więziennej oraz jednostek ochrony przeciwpożarowej, mając na uwadze bezpieczeństwo przewożonych osób.
+- 7. Minister właściwy do spraw wewnętrznych i Minister Sprawiedliwości określą, w drodze rozporządzenia, warunki przewozu osób pojazdami Policji, Straży Granicznej, Agencji Frontex, Służby Więziennej oraz jednostek ochrony przeciwpożarowej, mając na uwadze bezpieczeństwo przewożonych osób.
 
 **Art. 64.**
 
@@ -1687,7 +1689,7 @@ Prawo o ruchu drogowym.”. Klauzula ta zastępuje pouczenie organu o odpowiedzi
   - 6) nie powodowało zakłóceń radioelektrycznych w stopniu przekraczającym wielkości określone w przepisach szczegółowych.
 - 1a. Pojazdy kategorii M2 oraz M3 powinny być wyposażone w homologowany ogranicznik prędkości ograniczający maksymalną prędkość tych pojazdów do 100 km/h, pojazdy kategorii N2 oraz N3 powinny być wyposażone w homologowany ogranicznik prędkości ograniczający maksymalną prędkość tych pojazdów do 90 km/h. Ogranicznik prędkości powinien być montowany przez producenta lub jednostkę przez niego upoważnioną.
 - 1b. Przepis ust. 1a nie dotyczy pojazdu:
-  - 1) specjalnego lub używanego do celów specjalnych Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Krajowej Administracji Skarbowej wykorzystywanego przez Służbę Celno-Skarbową, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Służby Więziennej, Sił Zbrojnych Rzeczypospolitej Polskiej, Służby Ochrony Państwa i jednostek ochrony przeciwpożarowej;
+  - 1) specjalnego lub używanego do celów specjalnych Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Krajowej Administracji Skarbowej wykorzystywanego przez Służbę Celno-Skarbową, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Agencji Frontex, Służby Więziennej, Sił Zbrojnych Rzeczypospolitej Polskiej, Służby Ochrony Państwa i jednostek ochrony przeciwpożarowej;
   - 2) zabytkowego;
   - 3) nierozwijającego, ze względów konstrukcyjnych, prędkości większej niż odpowiednio określone w ust. 1a;
   - 4) używanego do prowadzenia badań naukowych na drogach;
@@ -1743,7 +1745,8 @@ Prawo o ruchu drogowym.”. Klauzula ta zastępuje pouczenie organu o odpowiedzi
 - 5a. Minister właściwy do spraw transportu określi, w drodze rozporządzenia, warunki techniczne pojazdów wchodzących w skład kolejki turystycznej oraz zakres ich niezbędnego wyposażenia.
 - 6. Ministrowie Obrony Narodowej oraz właściwy do spraw wewnętrznych w porozumieniu z ministrem właściwym do spraw transportu określą, w drodze rozporządzenia, warunki techniczne pojazdów specjalnych i używanych do celów specjalnych Sił Zbrojnych Rzeczypospolitej Polskiej.
 - 7. Minister właściwy do spraw wewnętrznych, Minister Obrony Narodowej, minister właściwy do spraw finansów publicznych oraz Minister Sprawiedliwości, w porozumieniu z ministrem właściwym do spraw transportu, określą, w drodze rozporządzenia, warunki techniczne pojazdów specjalnych i używanych do celów specjalnych Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Służby Ochrony Państwa, Krajowej Administracji Skarbowej, Służby Więziennej, jednostek ochrony przeciwpożarowej, podmiotów uprawnionych do wykonywania ratownictwa wodnego, podmiotów uprawnionych do wykonywania ratownictwa górskiego i Morskiej Służby Poszukiwania i Ratownictwa.
-- 8. W rozporządzeniach, o których mowa w ust. 5–7, należy uwzględnić w szczególności:
+- 7a. Minister właściwy do spraw wewnętrznych, w porozumieniu z ministrem właściwym do spraw transportu, określi, w drodze rozporządzenia, warunki techniczne pojazdów specjalnych i używanych do celów specjalnych, należących do mienia Agencji Frontex i wykorzystywanych do wykonywania jej zadań statutowych.
+- 8. W rozporządzeniach, o których mowa w ust. 5–7a, należy uwzględnić w szczególności:
   - 1) konieczność zapewnienia bezpiecznego korzystania z pojazdów;
   - 2) zapewnienie możliwie najmniejszego negatywnego wpływu pojazdów na środowisko;
   - 3) przepisy i porozumienia międzynarodowe dotyczące pojazdów, ich wyposażenia i części;
@@ -1753,7 +1756,7 @@ Prawo o ruchu drogowym.”. Klauzula ta zastępuje pouczenie organu o odpowiedzi
 **Art. 66a.**
 
 - 1. Cechy identyfikacyjne, o których mowa w art. 66 ust. 3a, nadaje i umieszcza producent.
-- 2. Starosta właściwy w sprawach rejestracji pojazdu wydaje decyzję o nadaniu cech identyfikacyjnych w przypadku pojazdu:
+- 2. Starosta właściwy w sprawach rejestracji pojazdu albo organy, o których mowa w art. 73 ust. 3 i 3b, wydają decyzję o nadaniu cech identyfikacyjnych w przypadku pojazdu:
   - 1) zbudowanego przy wykorzystaniu nadwozia, podwozia lub ramy konstrukcji własnej, którego markę określa się jako „SAM”;
   - 2) w którym dokonano wymiany ramy lub podwozia na odpowiednio ramę lub podwozie bez numeru fabrycznego;
   - 3) odzyskanego po kradzieży, w którym cecha identyfikacyjna uległa zatarciu lub sfałszowaniu;
@@ -1762,7 +1765,10 @@ Prawo o ruchu drogowym.”. Klauzula ta zastępuje pouczenie organu o odpowiedzi
   - 6) w którym cecha identyfikacyjna uległa skorodowaniu lub została zniszczona podczas wypadku drogowego albo podczas naprawy;
   - 7) zabytkowego, w którym cecha identyfikacyjna nie została umieszczona.
 - 3. Okoliczności, o których mowa w ust. 2 pkt 6 i 7, powinny być potwierdzone pisemną opinią rzeczoznawcy samochodowego, o którym mowa w art. 79a; opinia powinna wskazywać pierwotną cechę identyfikacyjną lub jednoznacznie wykluczać ingerencję w pole numerowe w celu umyślnego jej zniszczenia lub zafałszowania albo wskazywać na brak oryginalnie umieszczonej cechy identyfikacyjnej.
-- 4. Umieszczone cechy identyfikacyjne starosta wpisuje w dowodzie rejestracyjnym i w karcie pojazdu, jeżeli była wydana.
+- 4. Umieszczone cechy identyfikacyjne starosta albo organy, o których mowa w art. 73 ust. 3 i 3b, wpisują w dowodzie rejestracyjnym.
+- 4a. Organy, o których mowa w art. 73 ust. 3 i 3b, wydają decyzję o wyrażeniu zgody na wykonanie i umieszczenie tabliczki znamionowej zastępczej w przypadku:
+  - 1) utraty aktualności treści tabliczki znamionowej w zakresie określenia cech identyfikacyjnych pojazdu;
+  - 2) braku, utraty lub zniszczenia tabliczki znamionowej pojazdu.
 - 5. Minister właściwy do spraw transportu, uwzględniając znaczenie cech identyfikacyjnych dla zapewnienia pewności i bezpieczeństwa obrotu pojazdami, określi, w drodze rozporządzenia, szczegółowy sposób oraz tryb ich nadawania i umieszczania w przypadkach, o których mowa w ust. 2.
 
 **Art. 67.**
@@ -1870,7 +1876,7 @@ Prawo o ruchu drogowym.”. Klauzula ta zastępuje pouczenie organu o odpowiedzi
   - 2) pojazdu zakupionego po przepadku na rzecz Skarbu Państwa lub na rzecz jednostki samorządu terytorialnego – w zakresie ust. 1 pkt 5;
   - 2a) pojazdu, którego własność przeszła na gminę na podstawie art. 50a ust. 2 zdanie drugie – w zakresie ust. 1 pkt 5;
   - 2b) pojazdu, wobec którego sąd orzekł przepadek na rzecz powiatu w związku z wnioskiem, o którym mowa w art. 130a ust. 10 zdanie pierwsze – w zakresie ust. 1 pkt 5;
-  - 3) pojazdu zakupionego od Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Krajowej Administracji Skarbowej lub Sił Zbrojnych Rzeczypospolitej Polskiej – w zakresie ust. 1 pkt 5;
+  - 3) pojazdu zakupionego od Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Agencji Frontex, Krajowej Administracji Skarbowej lub Sił Zbrojnych Rzeczypospolitej Polskiej – w zakresie ust. 1 pkt 5;
   - 4) (uchylony)
   - 5) pojazdu wycofanego czasowo z ruchu – w zakresie ust. 1 pkt 5; w tym przypadku zamiast dowodu rejestracyjnego wymaga się przedstawienia decyzji o czasowym wycofaniu pojazdu z ruchu;
   - 6) (uchylony)
@@ -1973,6 +1979,7 @@ wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny.�
 - 3. Rejestracji pojazdów Sił Zbrojnych Rzeczypospolitej Polskiej, Służby Ochrony Państwa, Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Krajowej Administracji Skarbowej wykorzystywanych przez Służbę Celno-Skarbową dokonują właściwe organy tych jednostek. Organy te wydają dowód rejestracyjny i zalegalizowane tablice (tablicę) rejestracyjne, chyba że dla danego pojazdu tablice (tablica) rejestracyjne nie są wymagane, a numer rejestracyjny umieszcza się bezpośrednio na pojeździe.
 - 3a. Wytwórca blankietów dowodów rejestracyjnych, pozwoleń czasowych i innych dokumentów wymaganych do rejestracji pojazdów, a także starostowie przekazują odpłatnie wojewodzie mazowieckiemu odpowiednio: blankiety dowodów rejestracyjnych, pozwoleń czasowych i innych dokumentów wymaganych do rejestracji pojazdów, a także zalegalizowane tablice rejestracyjne niezbędne do rejestracji, o której mowa w art. 76 ust. 4. Informacje dotyczące przekazanych blankietów dowodów rejestracyjnych, pozwoleń czasowych i innych dokumentów wymaganych do rejestracji oraz tablic rejestracyjnych podlegają ochronie zgodnie z przepisami o ochronie informacji niejawnych o klauzuli tajności „tajne” lub „ściśle
 tajne”.
+- 3b. Rejestracji pojazdów należących do mienia Agencji Frontex i wykorzystywanych do wykonywania jej zadań statutowych dokonuje Agencja Frontex. Agencja Frontex wydaje dowód rejestracyjny i zalegalizowane tablice (tablicę) rejestracyjne, chyba że dla danego pojazdu tablice (tablica) rejestracyjne nie są wymagane, a numer rejestracyjny umieszcza się bezpośrednio na pojeździe.
 - 4. Rejestracji pojazdu należącego do przedstawicielstwa dyplomatycznego, urzędu konsularnego i misji specjalnej państw obcych lub organizacji międzynarodowej, a także ich personelu korzystającego z przywilejów i immunitetów dyplomatycznych lub konsularnych na mocy ustaw, umów bądź powszechnie uznanych zwyczajów międzynarodowych lub na zasadzie wzajemności, dokonuje wojewoda mazowiecki na wniosek ministra właściwego do spraw zagranicznych.
 - 5. W razie powierzenia pojazdu przez zagraniczną osobę fizyczną lub prawną podmiotowi polskiemu, pojazd ten jest rejestrowany przez określony w ust. 1 organ właściwy ze względu na miejsce zamieszkania (siedzibę) podmiotu polskiego.
 
@@ -2330,6 +2337,7 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
   - 3) w porozumieniu z ministrem właściwym do spraw informatyzacji, szczegółowe czynności organów w sprawach związanych z dopuszczeniem pojazdu do ruchu oraz wzory dokumentów w tych sprawach.
 - 2. Minister Obrony Narodowej w porozumieniu z ministrem właściwym do spraw informatyzacji, ministrem właściwym do spraw transportu oraz ministrem właściwym do spraw wewnętrznych określi, w drodze rozporządzenia, warunki i tryb rejestracji oraz wzory dowodu rejestracyjnego i tablic rejestracyjnych pojazdów Sił Zbrojnych Rzeczypospolitej Polskiej oraz pojazdów należących do obcych sił zbrojnych przebywających na terytorium Rzeczypospolitej Polskiej, na podstawie umów międzynarodowych, o których mowa w art. 73 ust. 2b, a także jednostki organizacyjne właściwe w tych sprawach.
 - 2a. Minister Obrony Narodowej w porozumieniu z ministrem właściwym do spraw informatyzacji, ministrem właściwym do spraw transportu oraz ministrem właściwym do spraw wewnętrznych określi, w drodze rozporządzenia, warunki i tryb rejestracji oraz wzory dowodu rejestracyjnego i tablic rejestracyjnych pojazdów Służby Kontrwywiadu Wojskowego i Służby Wywiadu Wojskowego, a także jednostki organizacyjne właściwe w tych sprawach.
+- 2b. Minister właściwy do spraw wewnętrznych w porozumieniu z ministrem właściwym do spraw transportu oraz ministrem właściwym do spraw informatyzacji, po zasięgnięciu opinii Szefa Agencji Bezpieczeństwa Wewnętrznego, określi, w drodze rozporządzenia, sposób i tryb rejestracji oraz wzór dowodu rejestracyjnego i wzory tablic rejestracyjnych pojazdów Agencji Frontex, o których mowa w art. 73 ust. 3b.
 - 3. Minister właściwy do spraw wewnętrznych w porozumieniu z ministrem właściwym do spraw transportu, ministrem właściwym do spraw finansów publicznych, ministrem właściwym do spraw informatyzacji oraz Ministrem Obrony Narodowej oraz po zasięgnięciu opinii Szefa Agencji Bezpieczeństwa Wewnętrznego, Szefa Agencji Wywiadu, Szefa Centralnego Biura Antykorupcyjnego określi, w drodze rozporządzenia, warunki i tryb rejestracji oraz wzory dowodu rejestracyjnego i tablic rejestracyjnych pojazdów Służby Ochrony Państwa, Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Krajowej Administracji Skarbowej wykorzystywanych przez Służbę Celno-Skarbową, a także jednostki organizacyjne właściwe w tych sprawach.
 - 4. Prezes Rady Ministrów, uwzględniając wymagania wynikające z obowiązku ochrony informacji niejawnych określi, w drodze zarządzenia niepodlegającego ogłoszeniu:
   - 1) warunki i tryb rejestracji pojazdów resortu spraw wewnętrznych, obrony narodowej, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego i Krajowej Administracji Skarbowej wykorzystywanych przez Służbę Celno-Skarbową, wykorzystywanych do prowadzenia czynności operacyjno-rozpoznawczych;
@@ -2340,7 +2348,7 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
   - 2) prawidłowe zabezpieczenie dokumentów związanych z rejestracją, tablicami rejestracyjnymi i innymi oznaczeniami;
   - 2a) potrzebę ujednolicenia dokumentów związanych z rejestracją pojazdów oraz sposobu oznaczania pojazdów;
   - 3) koszty działania administracji publicznej w sprawach rejestracji pojazdów;
-  - 4) sposób wykorzystania pojazdów, o których mowa w ust. 2–3, przy wykonywaniu zadań określonych w przepisach dotyczących Służby Ochrony Państwa, Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej i Krajowej Administracji Skarbowej.
+  - 4) sposób wykorzystania pojazdów, o których mowa w ust. 2–3, przy wykonywaniu zadań określonych w przepisach dotyczących Służby Ochrony Państwa, Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Agencji Frontex i Krajowej Administracji Skarbowej.
 
 **Art. 77.** (uchylony)
 
@@ -2473,7 +2481,7 @@ karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje poucz
 *Zmiana od 18.01.2027 r. (Dz. U. 2025 poz. 1734): dodane lit. e w pkt 3 w ust. 2 i ust. 2a w art. 80a*
 
 - 2a. **<W ewidencji gromadzi się również dane dotyczące wniosków o rejestrację pojazdów oraz dane zamieszczone w tych wnioskach.>**
-- 3. W ewidencji wyodrębnia się zbiór danych i informacji o pojazdach, o których mowa w art. 73 ust. 3, poprzez jego umieszczenie w odrębnym środowisku informatycznym, spełniającym wymogi w zakresie bezpieczeństwa teleinformatycznego, o których mowa w ustawie z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2024 r. poz. 632).
+- 3. W ewidencji wyodrębnia się zbiór danych i informacji o pojazdach, o których mowa w art. 73 ust. 3 i 3b, poprzez jego umieszczenie w odrębnym środowisku informatycznym, spełniającym wymogi w zakresie bezpieczeństwa teleinformatycznego, o których mowa w ustawie z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2024 r. poz. 632).
 - 4. Ewidencję prowadzi minister właściwy do spraw informatyzacji w systemie teleinformatycznym. W rozumieniu niniejszej ustawy minister ten jest administratorem danych i informacji zgromadzonych w ewidencji.
 
 **Art. 80b.**
@@ -2597,11 +2605,11 @@ karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje poucz
 
   - 5) ~~[przez centralną informację o zastawach rejestrowych, za pośrednictwem systemu teleinformatycznego Ministra Sprawiedliwości, niezwłocznie po dokonaniu przez sąd wpisu zastawu rejestrowego do rejestru zastawów – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 7;]~~
   - 5) **<przez centralną informację o zastawach rejestrowych, za pośrednictwem systemu teleinformatycznego Ministra Sprawiedliwości, niezwłocznie po dokonaniu przez sąd wpisu zastawu rejestrowego do rejestru zastawów albo zamieszczeniu w systemie teleinformatycznym adnotacji, o której mowa w art. 41 ust. 2aa ustawy z dnia 6 grudnia 1996 r. o zastawie rejestrowym i rejestrze zastawów – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 7;>**
-  - 6) przez stacje kontroli pojazdów – z wyłączeniem pojazdów, o których mowa w art. 73 ust. 3 – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 10, 15 i 21, oraz w przypadku przeprowadzania badania technicznego lub dokonania odczytu drogomierza pojazdu niezarejestrowanego – także pkt 1 i 13;
+  - 6) przez stacje kontroli pojazdów – z wyłączeniem pojazdów, o których mowa w art. 73 ust. 3 i 3b – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 10, 15 i 21, oraz w przypadku przeprowadzania badania technicznego lub dokonania odczytu drogomierza pojazdu niezarejestrowanego – także pkt 1 i 13;
   - 6a) przez właściwą jednostkę organizacyjną Policji, Straży Granicznej, Inspekcji Transportu Drogowego, Żandarmerii Wojskowej lub Służby Celno-Skarbowej – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 22, a w przypadku odczytu drogomierza pojazdu niezarejestrowanego – także pkt 1 i 13;
   - 7) przez Ubezpieczeniowy Fundusz Gwarancyjny – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 11.
   - 8) przez marszałka województwa – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 16a;
-  - 9) przez stację demontażu lub punkty zbierania pojazdów – z wyłączeniem pojazdów, o których mowa w art. 73 ust. 3 – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 16;
+  - 9) przez stację demontażu lub punkty zbierania pojazdów – z wyłączeniem pojazdów, o których mowa w art. 73 ust. 3 i 3b – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 16;
   - 10) przez Dyrektora Transportowego Dozoru Technicznego – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 21a, oraz w przypadku wydania zezwolenia na odstępstwo od warunków technicznych, jakim powinien odpowiadać pojazd, dla pojazdu niezarejestrowanego – także w zakresie danych, o których mowa w art. 80b ust. 1 pkt 1 lit. a i pkt 13.
 
 *Zmiana: nota nieodczytana*
@@ -2795,7 +2803,7 @@ karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje poucz
   - 33) Krajowemu ośrodkowi bilansowania i zarządzania emisjami;
   - 34) Straży Leśnej i Straży Parku;
   - 35) podmiotowi odpowiedzialnemu za prowadzenie katalogu, o którym mowa w art. 80bh ust. 8.
-- 2. Dane o pojazdach, o których mowa w art. 73 ust. 3, udostępnia się wyłącznie podmiotom określonym w ust. 1 pkt 1–10 i 16 oraz w ust. 2a.
+- 2. Dane o pojazdach, o których mowa w art. 73 ust. 3 i 3b, udostępnia się wyłącznie podmiotom określonym w ust. 1 pkt 1–10 i 16 oraz w ust. 2a.
 - 2a. Dane lub informacje zgromadzone w ewidencji udostępnia się także ministrowi właściwemu do spraw wewnętrznych oraz ministrowi właściwemu do spraw finansów publicznych, w celu realizacji jego ustawowych zadań, za pomocą urządzeń teletransmisji danych, bez konieczności składania pisemnego wniosku.
 - 3. Zgromadzone w ewidencji dane mogą być udostępniane sądom za pośrednictwem systemu teleinformatycznego, którego administratorem jest Minister Sprawiedliwości, na wniosek tego ministra.
 - 3a. Zgromadzone w ewidencji dane udostępnia się zakładom ubezpieczeń za pośrednictwem systemu teleinformatycznego obsługującego Ubezpieczeniowy Fundusz Gwarancyjny, o którym mowa w ustawie z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych.
@@ -3358,7 +3366,7 @@ zakresie prowadzenia stacji kontroli pojazdów, określone w ustawie z dnia
   - 3) podpis osoby uprawnionej do reprezentowania przedsiębiorcy, ze wskazaniem imienia i nazwiska oraz pełnionej funkcji.
 - 5a. Minister właściwy do spraw transportu określi wzór wniosku o zmianę danych zawartych w rejestrze przedsiębiorców prowadzących stację kontroli pojazdów oraz wzór wniosku o wykreślenie z rejestru przedsiębiorców prowadzących stację kontroli pojazdów, w formie dokumentów elektronicznych w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.
 - 6. W rejestrze przedsiębiorców prowadzących stację kontroli pojazdów umieszcza się dane przedsiębiorcy, o których mowa w ust. 3, z wyjątkiem adresu zamieszkania, jeżeli jest on inny niż adres siedziby.
-- 7. Starosta może wyrazić zgodę na umieszczanie nadanych cech identyfikacyjnych pojazdu przez stację kontroli pojazdów.
+- 7. Starosta albo organy, o których mowa w art. 73 ust. 3 i 3b, mogą wyrazić zgodę na umieszczanie nadanych cech identyfikacyjnych pojazdu przez stację kontroli pojazdów.
 
 **Art. 83aa.** Właściwy starosta wydaje z urzędu zaświadczenie o dokonaniu wpisu do rejestru przedsiębiorców prowadzących stację kontroli pojazdów.
 
@@ -3449,7 +3457,7 @@ zakresie prowadzenia stacji kontroli pojazdów, określone w ustawie z dnia
 
 **Art. 86.**
 
-- 1. Do pojazdów Sił Zbrojnych Rzeczypospolitej Polskiej, Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Służby Ochrony Państwa, Straży Granicznej i Krajowej Administracji Skarbowej wykorzystywanych przez Służbę Celno-Skarbową, których dotyczą warunki i tryb rejestracji określone w art. 73 ust. 3 oraz w art. 76 ust. 4 pkt 1, oraz pojazdów należących do obcych sił zbrojnych przebywających na terytorium Rzeczypospolitej Polskiej na podstawie umów międzynarodowych, o których mowa w art. 73 ust. 2b, a także do pojazdów Państwowej Straży Pożarnej mają zastosowanie przepisy art. 83 ust. 1, z wyłączeniem wymogu posiadania zezwolenia starosty, o którym mowa w art. 83 ust. 1 pkt 1 lit. b.
+- 1. Do pojazdów Sił Zbrojnych Rzeczypospolitej Polskiej, Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Służby Ochrony Państwa, Straży Granicznej i Krajowej Administracji Skarbowej wykorzystywanych przez Służbę Celno-Skarbową, których dotyczą warunki i tryb rejestracji określone w art. 73 ust. 3 oraz w art. 76 ust. 4 pkt 1, pojazdów Agencji Frontex, o których mowa w art. 73 ust. 3b, oraz pojazdów należących do obcych sił zbrojnych przebywających na terytorium Rzeczypospolitej Polskiej na podstawie umów międzynarodowych, o których mowa w art. 73 ust. 2b, a także do pojazdów Państwowej Straży Pożarnej, mają zastosowanie przepisy art. 83 ust. 1.
 - 2. Badania techniczne pojazdów służb, o których mowa w ust. 1, są przeprowadzane:
   - 1) przez upoważnione komórki organizacyjne lub stacje kontroli pojazdów prowadzone przez służby, o których mowa w ust. 1, z wyłączeniem obcych sił zbrojnych przebywających na terytorium Rzeczypospolitej Polskiej;
   - 2) w stacjach kontroli pojazdów prowadzących działalność, o której mowa w art. 83 ust. 2.
@@ -3831,12 +3839,12 @@ zakresie prowadzenia stacji kontroli pojazdów, określone w ustawie z dnia
     - a) art. 100aa ust. 4 pkt 21 i 22 – w stosunku do osób, o których mowa w art. 100aa ust. 1 pkt 1–3,
     - b) art. 100aa ust. 5 pkt 16 i 16a w zakresie orzeczeń psychologicznych – w stosunku do osób, o których mowa w art. 100aa ust. 1 pkt 4 i 4a;
 
-*Dodany pkt 16 w ust. 1 w art. 100aa wejdzie w życie z dn. określonym w komunikacie, o którym mowa w art. 21 ustawy z dnia 14 października 2021 r. o zmianie ustawy o transporcie drogowym oraz niektórych innych ustaw (Dz. U. poz. 1997, z 2022 r. poz. 1002, z 2025 r. poz. 1676, z 2026 r. poz. 982).*
+*Dodany pkt 16 w ust. 1 w art. 100aa wejdzie w życie z dn. określonym w komunikacie, o którym mowa w art. 21 ustawy z dnia 14 października 2021 r. o zmianie ustawy o transporcie drogowym oraz niektórych innych ustaw*
 
   - 16) **<branżowe centrum umiejętności w rozumieniu art. 4 pkt 30a ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe ‒ w zakresie danych, o których mowa w art. 100aa ust. 4 pkt 15 ‒ w stosunku do osób, o których mowa w art. 100aa ust. 1 pkt 4 i 4a.>**
 - 2. Dane, o których mowa w art. 100aa ust. 2 oraz ust. 7a pkt 4, są uzupełniane automatycznie przez system teleinformatyczny obsługujący ewidencję.
 
-*Dodany pkt 16 w ust. 1 w art. 100aa wejdzie w życie z dn. określonym w komunikacie, o którym mowa w art. 21 ustawy z dnia 14 października 2021 r. o zmianie ustawy o transporcie drogowym oraz niektórych innych ustaw (Dz. U. poz. 1997, z 2022 r. poz. 1002, z 2025 r. poz. 1676, z 2026 r. poz. 982).*
+*Zmiana: nota nieodczytana*
 
 - 2a. ~~[Dane, o których mowa w art. 100aa ust. 4 pkt 7–12 i 14–22, ust. 5 pkt 13, 14, 16 i 18–24, ust. 6 pkt 5, ust. 7 pkt 4 i 5 oraz ust. 7a pkt 5, mogą zawierać dodatkowo dane uzupełniane automatycznie przez system teleinformatyczny obsługujący ewidencję.]~~
 - 2a. **<Dane, o których mowa w art. 100aa ust. 4 pkt 7–12a i 14–22, ust. 5 pkt 13, 14, 16 i 18–24, ust. 6 pkt 5, ust. 7 pkt 4 i 5 oraz ust. 7a pkt 5, mogą zawierać dodatkowo dane uzupełniane automatycznie przez system teleinformatyczny obsługujący ewidencję.>**
@@ -4558,7 +4566,7 @@ zakresie prowadzenia stacji kontroli pojazdów, określone w ustawie z dnia
 - 3a. Odpowiednie organy Policji, Straży Granicznej albo Krajowej Administracji Skarbowej zawiadomią właściwego dyrektora izby administracji skarbowej o fakcie zatrzymania dowodu rejestracyjnego w przypadku powzięcia uzasadnionego przypuszczenia, o którym mowa w ust. 1 pkt 4, w sytuacji gdy dotyczy to spełnienia przez pojazd wymagań technicznych określonych w przepisach ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług.
 - 4. W przypadku określonym w ust. 1 pkt 1 dowód rejestracyjny (pozwolenie czasowe) zatrzyma również jednostka upoważniona do przeprowadzania badań technicznych. Przepisy ust. 1b i 2 stosuje się odpowiednio.
 - 5. Zatrzymany dokument pojazdu zarejestrowanego za granicą, z wyjątkiem przypadków określonych w ust. 1a pkt 4 i 6, pozostawia się w jednostce Policji, Straży Granicznej albo Krajowej Administracji Skarbowej przez okres 7 dni. Po upływie tego terminu dokument przekazywany jest przedstawicielstwu państwa, w którym pojazd jest zarejestrowany.
-- 5a. Zatrzymany dokument pojazdu, o którym mowa w art. 73 ust. 3, jest przesyłany niezwłocznie organowi, który go wydał. Zwrot zatrzymanego dokumentu następuje niezwłocznie po ustaniu przyczyny uzasadniającej jego zatrzymanie.
+- 5a. Zatrzymany dokument pojazdu, o którym mowa w art. 73 ust. 3 i 3b, jest przesyłany niezwłocznie organowi, który go wydał. Zwrot zatrzymanego dokumentu następuje niezwłocznie po ustaniu przyczyny uzasadniającej jego zatrzymanie.
 - 6. Po ustaniu przyczyny uzasadniającej zatrzymanie dowodu rejestracyjnego (pozwolenia czasowego) i przekazaniu informacji o ustaniu tej przyczyny oraz okazaniu pokwitowania, o którym mowa w art. 38 ust. 1 pkt 4b lit. b, przez posiadacza zatrzymanego dowodu rejestracyjnego (pozwolenia czasowego) organowi, który zatrzymał dowód rejestracyjny (pozwolenie czasowe), lub organowi, który go wydał, organ ten przekazuje do centralnej ewidencji pojazdów informację o zwrocie zatrzymanego dowodu rejestracyjnego (pozwolenia czasowego).
 - 6a. Zwrotu zatrzymanego dowodu rejestracyjnego (pozwolenia czasowego) w przypadkach, o których mowa w ust. 1 pkt 1 i 2 oraz ust. 4, może dokonać również jednostka upoważniona do przeprowadzania badań technicznych po przeprowadzeniu badania technicznego odpowiadającego przyczynie zatrzymania, a w przypadku nieprawidłowo wyznaczonego terminu badania technicznego – po jego ponownym ustaleniu, przez przekazanie do centralnej ewidencji pojazdów informacji o zwrocie.
 - 7. W przypadku pojazdu zarejestrowanego za granicą uczestniczącego w ruchu na terytorium Rzeczypospolitej Polskiej, zwrot zatrzymanego dokumentu następuje niezwłocznie po ustaniu przyczyny uzasadniającej jego zatrzymanie, z zastrzeżeniem art. 133.
@@ -5054,7 +5062,6 @@ przekraczającą 12 t.
 1) kategoria O1: przyczepy o maksymalnej masie całkowitej nieprzekraczającej 750 kg;
 2) kategoria O2: przyczepy o maksymalnej masie całkowitej przekraczającej 750 kg, ale nieprzekraczającej 3,5 t;
 3) kategoria O3: przyczepy o maksymalnej masie całkowitej przekraczającej 3,5 t, ale nieprzekraczającej 10 t;
-4) kategoria O4: przyczepy o maksymalnej masie całkowitej przekraczającej 10 t.
 Zmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 211 z 21.08.2003, str. 24, Dz. Urz. UE L 236 z 23.09.2003,
 str. 33, Dz. Urz. UE L 106 z 24.04.2005, str. 17, Dz. Urz. UE L 363 z 20.12.2006, str. 81, Dz. Urz. UE L 311 z 21.11.2008, str.
 1, Dz. Urz. UE L 158 z 10.06.2013, str. 172 oraz Dz. Urz. UE L 329 z 10.12.2013, str. 15.
@@ -5075,6 +5082,7 @@ Urz. UE L 9 z 15.01.2015, str. 1, Dz. Urz. UE L 28 z 04.02.2015, str. 3, Dz. Urz
 L 308 z 25.11.2015, str. 11, Dz. Urz. UE L 175 z 07.07.2017, str. 1, Dz. Urz. UE L 175 z 07.07.2017, str. 708, Dz. Urz. UE L 192
 z 24.07.2017, str. 1, Dz. Urz. UE L 349 z 29.12.2017, str. 1, Dz. Urz. UE L 301 z 27.11.2018, str. 1, Dz. Urz. UE L 58 z 26.02.2019,
 str. 1, Dz. Urz. UE L 95 z 04.04.2019, str. 1 oraz Dz. Urz. UE L 44 z 18.02.2020, str. 43.
+4) kategoria O4: przyczepy o maksymalnej masie całkowitej przekraczającej 10 t.
 4. Kategoria L: pojazdy dwukołowe lub trójkołowe, niektóre pojazdy czterokołowe, w tym:
 1) kategoria L1e – motorowery dwukołowe;
 2) kategoria L2e – motorowery trójkołowe;

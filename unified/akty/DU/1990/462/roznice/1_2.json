@@ -1,0 +1,1371 @@
+{
+  "schemat": 1,
+  "id": "DU/1990/462",
+  "tytul": "Ustawa z dnia 12 października 1990 r. o Straży Granicznej.",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T20:05:37+00:00",
+    "do": "2026-12-09T11:11:31+00:00",
+    "sha256": "047de2b39f476d1f7b790463b90fbdd5cb92f073c49ad54ddebd734889c7b13f"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-23T10:27:45+00:00",
+    "do": "2026-12-23T10:27:50+00:00",
+    "sha256": "bc6ca949819a767bddc16ecb29a270e107ec0d445e8e46c93b14a6bc8695eec4"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 19,
+    "usunieto": 0,
+    "zmieniono": 22
+  },
+  "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_1/ust_3",
+      "cytat": "art. 1 ust. 3",
+      "przed": "Straż Graniczna w zakresie określonym w ust. 2 i 2a współdziała z właściwymi organami i instytucjami Unii Europejskiej oraz innych państw, a także organizacjami międzynarodowymi, w tym z Międzynarodową Organizacją Policji Kryminalnej – Interpol.",
+      "po": "Straż Graniczna w zakresie określonym w ust. 2 i 2a współdziała z właściwymi organami i instytucjami Unii Europejskiej oraz innych państw, a także organizacjami międzynarodowymi, w tym z Międzynarodową Organizacją Policji Kryminalnej – Interpol. Współdziałanie obejmuje także przeprowadzanie szkoleń na zasadach wzajemnie ustalonych.",
+      "slowa": [
+        [
+          "=",
+          "Straż Graniczna w zakresie określonym w ust. 2 i 2a współdziała z właściwymi organami i instytucjami Unii Europejskiej oraz innych państw, a także organizacjami międzynarodowymi, w tym z Międzynarodową Organizacją Policji Kryminalnej – Interpol."
+        ],
+        [
+          "+",
+          ""
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_3a/pkt_8",
+      "cytat": "art. 3a pkt 8",
+      "przed": "prowadzenie współpracy z organami i instytucjami Unii Europejskiej oraz organami i instytucjami innych państw właściwymi w sprawach określonych w art. 1 ust. 2 i 2a.",
+      "po": "prowadzenie współpracy z organami i instytucjami Unii Europejskiej oraz organami i instytucjami innych państw właściwymi w sprawach określonych w art. 1 ust. 2 i 2a;",
+      "slowa": [
+        [
+          "=",
+          "prowadzenie współpracy z organami i instytucjami Unii Europejskiej oraz organami i instytucjami innych państw właściwymi w sprawach określonych w art. 1 ust. 2 i "
+        ],
+        [
+          "-",
+          "2a."
+        ],
+        [
+          "+",
+          "2a."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/462#art_3a/pkt_9",
+      "cytat": "art. 3a pkt 9",
+      "przed": null,
+      "po": "pełnienie funkcji krajowego punktu kontaktowego do spraw komunikacji z Europejską Agencją Straży Granicznej i Przybrzeżnej, zwaną dalej „Agencją Frontex”, o którym mowa w art. 13 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/1896 z dnia 13 listopada 2019 r. w sprawie Europejskiej Straży Granicznej i Przybrzeżnej oraz uchylenia rozporządzeń (UE) nr 1052/2013 i (UE) 2016/1624 (Dz. Urz. UE L 295 z 14.11.2019, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem (UE) 2019/1896”;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/462#art_3a/pkt_10",
+      "cytat": "art. 3a pkt 10",
+      "przed": null,
+      "po": "pełnienie funkcji krajowego ośrodka koordynacji, o którym mowa w art. 21 ust. 1 rozporządzenia (UE) 2019/1896;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/462#art_3a/pkt_11",
+      "cytat": "art. 3a pkt 11",
+      "przed": null,
+      "po": "gromadzenie, przetwarzanie oraz przekazywanie do Agencji Frontex informacji na potrzeby przeprowadzania oceny narażenia, o której mowa w art. 32 rozporządzenia (UE) 2019/1896, a także koordynowanie tego procesu;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/462#art_3a/pkt_12",
+      "cytat": "art. 3a pkt 12",
+      "przed": null,
+      "po": "pełnienie funkcji centralnego organu krajowego, o którym mowa w art. 3 ust. 1 decyzji wykonawczej Komisji (UE) 2020/1567 z dnia 26 października 2020 r. w sprawie wsparcia finansowego na rzecz rozwoju stałej służby Europejskiej Straży Granicznej i Przybrzeżnej (Dz. Urz. UE L 358 z 28.10.2020, str. 59);",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/462#art_3a/pkt_13",
+      "cytat": "art. 3a pkt 13",
+      "przed": null,
+      "po": "pełnienie funkcji członka zarządu Agencji Frontex oraz wyznaczanie swojego zastępcy na czas nieobecności na podstawie art. 101 ust. 1 rozporządzenia (UE) 2019/1896.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_5b/pkt_3/lit_b",
+      "cytat": "art. 5b pkt 3 lit. b",
+      "przed": "oddelegowaniem do pełnienia służby lub wykonywaniem zadań poza granicami kraju na okres przekraczający 14 dni, z wyłączeniem oddelegowania do pełnienia służby poza granicami państwa w kontyngencie Straży Granicznej, o którym mowa w art. 147c pkt 3a,",
+      "po": "delegowaniem do pełnienia służby poza granicami państwa na okres przekraczający 30 dni lub wykonywaniem zadań poza granicami państwa przez okres przekraczający 30 dni, z wyłączeniem delegowania lub wykonywania zadań poza granicami państwa:",
+      "slowa": [
+        [
+          "-",
+          "oddelegowaniem do pełnienia służby lub wykonywaniem zadań poza granicami kraju na okres przekraczający 14 dni, z wyłączeniem oddelegowania"
+        ],
+        [
+          "+",
+          "oddelegowaniem"
+        ],
+        [
+          "=",
+          " do pełnienia służby poza granicami państwa "
+        ],
+        [
+          "-",
+          "w"
+        ],
+        [
+          "+",
+          "poza"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "kontyngencie"
+        ],
+        [
+          "+",
+          "granicami"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Straży"
+        ],
+        [
+          "+",
+          "kraju"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Granicznej,"
+        ],
+        [
+          "+",
+          "na"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "o"
+        ],
+        [
+          "+",
+          "okres"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "którym"
+        ],
+        [
+          "+",
+          "przekraczający"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "mowa"
+        ],
+        [
+          "+",
+          "14"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "w"
+        ],
+        [
+          "+",
+          "dni,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "art."
+        ],
+        [
+          "+",
+          "z"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "147c"
+        ],
+        [
+          "+",
+          "wyłączeniem"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "pkt"
+        ],
+        [
+          "+",
+          "oddelegowania"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "3a,"
+        ],
+        [
+          "+",
+          "do pełnienia służby poza granicami państwa w kontyngencie Straży Granicznej, o którym mowa w"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/462#art_5b/pkt_3/lit_b/tiret_1",
+      "cytat": "art. 5b pkt 3 lit. b tiret 1",
+      "przed": null,
+      "po": "do pełnienia służby poza granicami państwa w kontyngencie Straży Granicznej, o którym mowa w art. 147c pkt 3a,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/462#art_5b/pkt_3/lit_b/tiret_2",
+      "cytat": "art. 5b pkt 3 lit. b tiret 2",
+      "przed": null,
+      "po": "do stałej służby Europejskiej Straży Granicznej i Przybrzeżnej, o której mowa w art. 147o ust. 1,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/462#art_5b/pkt_3/lit_b/tiret_3",
+      "cytat": "art. 5b pkt 3 lit. b tiret 3",
+      "przed": null,
+      "po": "związanego z obsługą sprzętu technicznego udostępnianego Agencji Frontex, o której mowa w art. 147p ust. 2,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/462#art_5b/pkt_3/lit_b/tiret_4",
+      "cytat": "art. 5b pkt 3 lit. b tiret 4",
+      "przed": null,
+      "po": "do wykonywania obowiązków służbowych na terytorium innego państwa członkowskiego Unii Europejskiej, o których mowa w art. 147s,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_10a/ust_11",
+      "cytat": "art. 10a ust. 11",
+      "przed": "Komendant Główny Straży Granicznej jest administratorem danych osobowych przetwarzanych przez Straż Graniczną w celu realizacji ustawowych zadań.",
+      "po": "Komendant Główny Straży Granicznej jest administratorem danych osobowych przetwarzanych przez Straż Graniczną w celu realizacji ustawowych zadań oraz danych osobowych, o których mowa w art. 89 ust. 1 rozporządzenia (UE) 2019/1896.",
+      "slowa": [
+        [
+          "=",
+          "Komendant Główny Straży Granicznej jest administratorem danych osobowych przetwarzanych przez Straż Graniczną w celu realizacji ustawowych "
+        ],
+        [
+          "-",
+          "zadań."
+        ],
+        [
+          "+",
+          "zadań."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_20a/ust_2/pkt_4",
+      "cytat": "art. 20a ust. 2 pkt 4",
+      "przed": "współpracę z Europejską Agencją Straży Granicznej i Przybrzeżnej (Frontex) w zakresie wykonywania wspólnych operacji, w szczególności poza granicami Rzeczypospolitej Polskiej;",
+      "po": "współpracę z Agencją Frontex w zakresie wykonywania wspólnych operacji, w szczególności poza granicami Rzeczypospolitej Polskiej;",
+      "slowa": [
+        [
+          "=",
+          "współpracę z "
+        ],
+        [
+          "-",
+          "Europejską "
+        ],
+        [
+          "=",
+          "Agencją "
+        ],
+        [
+          "-",
+          "Straży Granicznej i Przybrzeżnej (Frontex)"
+        ],
+        [
+          "+",
+          "Agencją"
+        ],
+        [
+          "=",
+          " w zakresie wykonywania wspólnych operacji, w szczególności poza granicami Rzeczypospolitej Polskiej;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_40/ust_2/pkt_1",
+      "cytat": "art. 40 ust. 2 pkt 1",
+      "przed": "na terytorium innego państwa członkowskiego Unii Europejskiej w ramach wykonywania zadań określonych w przepisach prawa Unii Europejskiej lub umowach międzynarodowych wiążących Rzeczpospolitą Polską;",
+      "po": "na terytorium innego państwa członkowskiego Unii Europejskiej lub państwa, które w pełni stosuje dorobek Schengen, w ramach wykonywania zadań określonych w przepisach prawa Unii Europejskiej lub umowach międzynarodowych wiążących Rzeczpospolitą Polską;",
+      "slowa": [
+        [
+          "=",
+          "na terytorium innego państwa członkowskiego Unii Europejskiej"
+        ],
+        [
+          "+",
+          " w ramach wykonywania zadań określonych w przepisach prawa"
+        ],
+        [
+          "=",
+          " w ramach wykonywania zadań określonych w przepisach prawa Unii Europejskiej lub umowach międzynarodowych wiążących Rzeczpospolitą Polską;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_40/ust_2/pkt_2",
+      "cytat": "art. 40 ust. 2 pkt 2",
+      "przed": "na terytorium państw nienależących do Unii Europejskiej w ramach wykonywania zadań określonych w umowach międzynarodowych wiążących Rzeczpospolitą Polską, za jego pisemną zgodą.",
+      "po": "na terytorium państw nienależących do Unii Europejskiej w ramach wykonywania zadań określonych w umowach międzynarodowych wiążących Rzeczpospolitą Polską lub wynikających z udziału Straży Granicznej w programach lub projektach realizowanych z wykorzystaniem środków finansowych pochodzących z budżetu Unii Europejskiej lub innych źródeł zagranicznych, za jego pisemną zgodą.",
+      "slowa": [
+        [
+          "=",
+          "na terytorium państw nienależących do Unii Europejskiej w ramach wykonywania zadań określonych w umowach międzynarodowych wiążących Rzeczpospolitą "
+        ],
+        [
+          "-",
+          "Polską,"
+        ],
+        [
+          "+",
+          "Polską, za jego pisemną zgodą."
+        ],
+        [
+          "=",
+          " za jego pisemną zgodą."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_40/ust_4/pkt_1/lit_b",
+      "cytat": "art. 40 ust. 4 pkt 1 lit. b",
+      "przed": "na terytorium innych państw członkowskich Unii Europejskiej w ramach wykonywania zadań, o których mowa w ust. 2 pkt 1, w przypadku gdy zadania te wykonują funkcjonariusze pełniący służbę w Komendzie Głównej Straży Granicznej, funkcjonariusze więcej niż jednego oddziału Straży Granicznej lub gdy Komendant Główny Straży Granicznej tak zdecyduje,",
+      "po": "na terytorium innych państw członkowskich Unii Europejskiej lub państw, które w pełni stosują dorobek Schengen, w ramach wykonywania zadań, o których mowa w ust. 2 pkt 1, w przypadku gdy zadania te wykonują funkcjonariusze pełniący służbę w Komendzie Głównej Straży Granicznej, funkcjonariusze więcej niż jednego oddziału Straży Granicznej lub gdy Komendant Główny Straży Granicznej tak zdecyduje,",
+      "slowa": [
+        [
+          "=",
+          "na terytorium innych państw członkowskich Unii Europejskiej"
+        ],
+        [
+          "+",
+          " w ramach wykonywania zadań, o których mowa w"
+        ],
+        [
+          "=",
+          " w ramach wykonywania zadań, o których mowa w ust. 2 pkt 1, w przypadku gdy zadania te wykonują funkcjonariusze pełniący służbę w Komendzie Głównej Straży Granicznej, funkcjonariusze więcej niż jednego oddziału Straży Granicznej lub gdy Komendant Główny Straży Granicznej tak zdecyduje,"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/462#art_40/ust_4a",
+      "cytat": "art. 40 ust. 4a",
+      "przed": null,
+      "po": "Do delegowania funkcjonariusza w ramach działań przeprowadzanych, inicjowanych, koordynowanych lub wspieranych przez Agencję Frontex, zgodnie z rozporządzeniem (UE) 2019/1896, stosuje się wysokość stawek diet dziennych określonych w przepisach Unii Europejskiej, odpowiadających pełnej wysokości diet dziennych przewidzianych w przypadku podróży służbowych urzędników i innych pracowników Unii Europejskiej w państwach członkowskich Unii Europejskiej, w przypadku zapewnienia ich finansowania przez Agencję Frontex.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/462#art_40/ust_4b",
+      "cytat": "art. 40 ust. 4b",
+      "przed": null,
+      "po": "Funkcjonariuszowi, który w związku z delegowaniem odbywającym się na zasadach, o których mowa w ust. 4a, pełni służbę poza granicami Rzeczypospolitej Polskiej, przysługuje świadczenie finansowe w celu zapewnienia wspólnego wyjazdu za granicę z małżonkiem oraz dziećmi: własnymi, małżonka, przysposobionymi oraz wziętymi na utrzymanie i wychowanie w ramach rodzin zastępczych, rodzinnych domów dziecka – w wieku do 18 lat bądź będącymi w wieku określonym odrębnymi przepisami, dotyczącymi zasiłków rodzinnych i pielęgnacyjnych – w wysokości określonej przepisami Unii Europejskiej, w przypadku zapewnienia finansowania tego świadczenia przez Agencję Frontex.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_75b/ust_2",
+      "cytat": "art. 75b ust. 2",
+      "przed": "W sprawach bezpieczeństwa i higieny służby stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 207 § 2 pkt 7, art. 209¹ § 4, art. 228 § 1 i 2, art. 229 § 1–1², 4a i 8 w zakresie niedotyczącym wskazówek metodycznych w sprawie przeprowadzania badań profilaktycznych pracowników oraz dokumentowania i kontroli badań okresowych i kontrolnych, art. 230–232, art. 234 § 1–3¹, art. 235–235², art. 237–237², art. 237⁷ § 1 pkt 1 i § 2–4, art. 237⁸ § 1, art. 237¹¹ § 4 oraz art. 23711a § 4.",
+      "po": "W sprawach bezpieczeństwa i higieny służby stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 207 § 2 pkt 7, art. 209¹ § 4, art. 228 § 1 i 2, art. 229 § 1–1², 4a i 8 w zakresie niedotyczącym wskazówek metodycznych w sprawie przeprowadzania badań profilaktycznych pracowników oraz dokumentowania i kontroli badań okresowych i kontrolnych, art. 230–232, art. 234 § 1–3¹, art. 235–235², art. 237–237², art. 237⁷ § 1 pkt 1 i § 2–4, art. 237⁸ § 1, art. 237¹¹ § 4 oraz art. 237¹¹ᵃ § 4.",
+      "slowa": [
+        [
+          "=",
+          "W sprawach bezpieczeństwa i higieny służby stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 207 § 2 pkt 7, art. 209¹ § 4, art. 228 § 1 i 2, art. 229 § 1–1², 4a i 8 w zakresie niedotyczącym wskazówek metodycznych w sprawie przeprowadzania badań profilaktycznych pracowników oraz dokumentowania i kontroli badań okresowych i kontrolnych, art. 230–232, art. 234 § 1–3¹, art. 235–235², art. 237–237², art. 237⁷ § 1 pkt 1 i § 2–4, art. 237⁸ § 1, art. 237¹¹ § 4 oraz art. "
+        ],
+        [
+          "-",
+          "23711a"
+        ],
+        [
+          "+",
+          "23711a"
+        ],
+        [
+          "=",
+          " § 4."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_89d/ust_1",
+      "cytat": "art. 89d ust. 1",
+      "przed": "Funkcjonariuszowi, który wyjeżdża za granicę wspólnie z małżonkiem przeniesionym do pełnienia służby albo pracy w przedstawicielstwie dyplomatycznym, misji dyplomatycznej, urzędzie konsularnym, organach i instytucjach Unii Europejskiej lub instytucie polskim, właściwy przełożony, o którym mowa w art. 36 ust. 1, udziela, na wniosek tego funkcjonariusza, urlopu bezpłatnego na czas trwania tej służby albo pracy.",
+      "po": "Funkcjonariuszowi, który wyjeżdża za granicę wspólnie z małżonkiem przeniesionym do pełnienia służby albo pracy w przedstawicielstwie dyplomatycznym, misji dyplomatycznej, urzędzie konsularnym, organach i instytucjach Unii Europejskiej lub instytucie polskim albo zatrudnionym w Agencji Frontex w charakterze personelu statutowego stałej służby Europejskiej Straży Granicznej i Przybrzeżnej, właściwy przełożony, o którym mowa w art. 36 ust. 1, udziela, na wniosek tego funkcjonariusza, urlopu bezpłatnego na czas trwania tej służby albo pracy.",
+      "slowa": [
+        [
+          "=",
+          "Funkcjonariuszowi, który wyjeżdża za granicę wspólnie z małżonkiem przeniesionym do pełnienia służby albo pracy w przedstawicielstwie dyplomatycznym, misji dyplomatycznej, urzędzie konsularnym, organach i instytucjach Unii Europejskiej lub instytucie "
+        ],
+        [
+          "-",
+          "polskim,"
+        ],
+        [
+          "+",
+          "polskim, właściwy przełożony, o którym mowa w art. 36 ust. 1, udziela, na wniosek tego funkcjonariusza, urlopu"
+        ],
+        [
+          "=",
+          " właściwy przełożony, o którym mowa w art. 36 ust. 1, udziela, na wniosek tego funkcjonariusza, urlopu bezpłatnego na czas trwania tej służby albo pracy."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_117a/ust_3",
+      "cytat": "art. 117a ust. 3",
+      "przed": "Do zagranicznych podróży służbowych odbywanych przez funkcjonariuszy w ramach działań przeprowadzanych przez Europejską Agencję Zarządzania Współpracą Operacyjną na Zewnętrznych Granicach Państw Członkowskich Unii Europejskiej, zwaną dalej „Agencją Frontex”, zgodnie z rozporządzeniem Rady (WE) nr 2007/2004 z dnia 26 października 2004 r. ustanawiającym Europejską Agencję Zarządzania Współpracą Operacyjną na Zewnętrznych Granicach Państw Członkowskich Unii Europejskiej (Dz. Urz. UE L 349 z 25.11.2004, str. 1, z późn. zm.), zwanym dalej „rozporządzeniem nr 2007/2004”, stosuje się wysokość stawek diet dziennych określonych w przepisach Unii Europejskiej, odpowiadających pełnej wysokości diet dziennych przewidzianych w przypadku podróży służbowych urzędników i innych pracowników Wspólnot Europejskich w państwach członkowskich, w przypadku zapewnienia ich finansowania przez Agencję Frontex.",
+      "po": "Do zagranicznych podróży służbowych odbywanych przez funkcjonariuszy w ramach działań przeprowadzanych, inicjowanych, koordynowanych lub wspieranych przez Agencję Frontex, zgodnie z rozporządzeniem (UE) 2019/1896, stosuje się wysokość stawek diet dziennych określonych w przepisach Unii Europejskiej, odpowiadających pełnej wysokości diet dziennych przewidzianych w przypadku podróży służbowych urzędników i innych pracowników Unii Europejskiej w państwach członkowskich Unii Europejskiej, w przypadku zapewnienia ich finansowania przez Agencję Frontex.",
+      "slowa": [
+        [
+          "=",
+          "Do zagranicznych podróży służbowych odbywanych przez funkcjonariuszy w ramach działań "
+        ],
+        [
+          "-",
+          "przeprowadzanych"
+        ],
+        [
+          "+",
+          "przeprowadzanych przez Europejską Agencję Zarządzania"
+        ],
+        [
+          "=",
+          " przez "
+        ],
+        [
+          "-",
+          "Europejską "
+        ],
+        [
+          "=",
+          "Agencję "
+        ],
+        [
+          "-",
+          "Zarządzania Współpracą Operacyjną na Zewnętrznych Granicach Państw Członkowskich Unii Europejskiej, zwaną dalej „Agencją Frontex”,"
+        ],
+        [
+          "+",
+          "na"
+        ],
+        [
+          "=",
+          " zgodnie z rozporządzeniem "
+        ],
+        [
+          "-",
+          "Rady"
+        ],
+        [
+          "+",
+          "Członkowskich"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "(WE) nr 2007/2004 z dnia 26 października 2004 r. ustanawiającym Europejską Agencję Zarządzania Współpracą Operacyjną na Zewnętrznych Granicach Państw Członkowskich Unii Europejskiej (Dz. Urz. UE L 349 z 25.11.2004, str. 1, z późn. zm.), zwanym dalej „rozporządzeniem nr 2007/2004”,"
+        ],
+        [
+          "+",
+          "Unii"
+        ],
+        [
+          "=",
+          " stosuje się wysokość stawek diet dziennych określonych w przepisach Unii Europejskiej, odpowiadających pełnej wysokości diet dziennych przewidzianych w przypadku podróży służbowych urzędników i innych pracowników "
+        ],
+        [
+          "-",
+          "Wspólnot"
+        ],
+        [
+          "+",
+          "Zewnętrznych"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Europejskich"
+        ],
+        [
+          "+",
+          "Granicach"
+        ],
+        [
+          "=",
+          " w państwach "
+        ],
+        [
+          "-",
+          "członkowskich,"
+        ],
+        [
+          "+",
+          "Unii Europejskiej (Dz."
+        ],
+        [
+          "=",
+          " w przypadku zapewnienia ich finansowania przez Agencję Frontex."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_125a/ust_3",
+      "cytat": "art. 125a ust. 3",
+      "przed": "Funkcjonariusz – kobieta, niepóźniej niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 1821a § 4 Kodeksu pracy, przysługującego ojcu dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 125 ust. 1.",
+      "po": "Funkcjonariusz – kobieta, niepóźniej niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹ᵃ § 4 Kodeksu pracy, przysługującego ojcu dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 125 ust. 1.",
+      "slowa": [
+        [
+          "=",
+          "Funkcjonariusz – kobieta, niepóźniej niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. "
+        ],
+        [
+          "-",
+          "1821a"
+        ],
+        [
+          "+",
+          "1821a"
+        ],
+        [
+          "=",
+          " § 4 Kodeksu pracy, przysługującego ojcu dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 125 ust. 1."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_125a/ust_4",
+      "cytat": "art. 125a ust. 4",
+      "przed": "Funkcjonariusz, niepóźniej niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 1821a § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 125 ust. 1.",
+      "po": "Funkcjonariusz, niepóźniej niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹ᵃ § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 125 ust. 1.",
+      "slowa": [
+        [
+          "=",
+          "Funkcjonariusz, niepóźniej niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. "
+        ],
+        [
+          "-",
+          "1821a"
+        ],
+        [
+          "+",
+          "1821a"
+        ],
+        [
+          "=",
+          " § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 125 ust. 1."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_125a/ust_5",
+      "cytat": "art. 125a ust. 5",
+      "przed": "W przypadku złożenia wniosku, o którym mowa w ust. 3, funkcjonariusz – kobieta może dzielić się z ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 1821a § 4 Kodeksu pracy. Przepis stosuje się odpowiednio do wniosku, o którym mowa w ust. 4.",
+      "po": "W przypadku złożenia wniosku, o którym mowa w ust. 3, funkcjonariusz – kobieta może dzielić się z ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182¹ᵃ § 4 Kodeksu pracy. Przepis stosuje się odpowiednio do wniosku, o którym mowa w ust. 4.",
+      "slowa": [
+        [
+          "=",
+          "W przypadku złożenia wniosku, o którym mowa w ust. 3, funkcjonariusz – kobieta może dzielić się z ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. "
+        ],
+        [
+          "-",
+          "1821a"
+        ],
+        [
+          "+",
+          "1821a"
+        ],
+        [
+          "=",
+          " § 4 Kodeksu pracy. Przepis stosuje się odpowiednio do wniosku, o którym mowa w ust. 4."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_125a/ust_6",
+      "cytat": "art. 125a ust. 6",
+      "przed": "Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej funkcjonariuszowi – ojcu dziecka, o której mowa w art. 1821a § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 125 ust. 1.",
+      "po": "Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej funkcjonariuszowi – ojcu dziecka, o której mowa w art. 182¹ᵃ § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 125 ust. 1.",
+      "slowa": [
+        [
+          "=",
+          "Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej funkcjonariuszowi – ojcu dziecka, o której mowa w art. "
+        ],
+        [
+          "-",
+          "1821a"
+        ],
+        [
+          "+",
+          "1821a"
+        ],
+        [
+          "=",
+          " § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 125 ust. 1."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_147o/ust_1",
+      "cytat": "art. 147o ust. 1",
+      "przed": "Funkcjonariusze wchodzący w skład krajowej rezerwy ekspertów mogą zostać delegowani do europejskich zespołów straży granicznej w rozumieniu rozporządzenia nr 2007/2004 w celu udziału:",
+      "po": "Komendant Główny Straży Granicznej organizuje i utrzymuje krajową rezerwę ekspertów, składającą się z funkcjonariuszy oraz pracowników Straży Granicznej, którzy mogą zostać delegowani do stałej służby Europejskiej Straży Granicznej i Przybrzeżnej w celu udziału w: – na zasadach określonych w rozporządzeniu (UE) 2019/1896.",
+      "slowa": [
+        [
+          "-",
+          "Funkcjonariusze"
+        ],
+        [
+          "+",
+          "Funkcjonariusze"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "wchodzący"
+        ],
+        [
+          "+",
+          "wchodzący"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "w"
+        ],
+        [
+          "+",
+          "w"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "skład"
+        ],
+        [
+          "+",
+          "skład"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "krajowej"
+        ],
+        [
+          "+",
+          "krajowej"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "rezerwy"
+        ],
+        [
+          "+",
+          "rezerwy"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "ekspertów"
+        ],
+        [
+          "+",
+          "ekspertów mogą zostać delegowani do europejskich zespołów straży granicznej w rozumieniu rozporządzenia nr"
+        ],
+        [
+          "=",
+          " mogą zostać delegowani do "
+        ],
+        [
+          "-",
+          "europejskich"
+        ],
+        [
+          "+",
+          ""
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "zespołów"
+        ],
+        [
+          "+",
+          ""
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "straży"
+        ],
+        [
+          "+",
+          ""
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "granicznej"
+        ],
+        [
+          "+",
+          ""
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "w"
+        ],
+        [
+          "+",
+          ""
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "rozumieniu"
+        ],
+        [
+          "+",
+          ""
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "rozporządzenia nr 2007/2004"
+        ],
+        [
+          "+",
+          ""
+        ],
+        [
+          "=",
+          " w celu "
+        ],
+        [
+          "-",
+          "udziału:"
+        ],
+        [
+          "+",
+          ""
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_147o/ust_1/pkt_1",
+      "cytat": "art. 147o ust. 1 pkt 1",
+      "przed": "w szybkich interwencjach realizowanych przez zespoły szybkiej interwencji na granicy utworzone i działające zgodnie z rozporządzeniem (WE) nr 863/2007 Parlamentu Europejskiego i Rady z dnia 11 lipca 2007 r. ustanawiającym mechanizm tworzenia zespołów szybkiej interwencji na granicy oraz zmieniającym rozporządzenie Rady (WE) nr 2007/2004 w odniesieniu do tego mechanizmu i określającym uprawnienia i zadania zaproszonych funkcjonariuszy (Dz. Urz. UE L 199 z 31.07.2007, str. 30, z późn. zm.), zwanym dalej „rozporządzeniem nr 863/2007”;",
+      "po": "projektach pilotażowych, wspólnych operacjach i szybkich interwencjach na granicy,",
+      "slowa": [
+        [
+          "-",
+          "w"
+        ],
+        [
+          "+",
+          "w szybkich interwencjach realizowanych przez"
+        ],
+        [
+          "=",
+          " szybkich interwencjach "
+        ],
+        [
+          "-",
+          "realizowanych przez zespoły szybkiej interwencji "
+        ],
+        [
+          "=",
+          "na "
+        ],
+        [
+          "-",
+          "granicy utworzone i działające zgodnie z rozporządzeniem (WE) nr 863/2007 Parlamentu Europejskiego i Rady z dnia 11 lipca 2007 r. ustanawiającym mechanizm tworzenia zespołów szybkiej interwencji na granicy oraz zmieniającym rozporządzenie Rady (WE) nr 2007/2004 w odniesieniu do tego mechanizmu i określającym uprawnienia i zadania zaproszonych funkcjonariuszy (Dz. Urz. UE L 199 z 31.07.2007, str. 30, z późn. zm.), zwanym dalej „rozporządzeniem nr 863/2007”;"
+        ],
+        [
+          "+",
+          "na"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_147o/ust_1/pkt_2",
+      "cytat": "art. 147o ust. 1 pkt 2",
+      "przed": "we wspólnych operacjach i projektach pilotażowych przeprowadzanych zgodnie z rozporządzeniem nr 2007/2004.",
+      "po": "operacjach i interwencjach powrotowych lub innych działaniach operacyjnych związanych z wykonywaniem zadań związanych z powrotami,",
+      "slowa": [
+        [
+          "-",
+          "we wspólnych "
+        ],
+        [
+          "=",
+          "operacjach i "
+        ],
+        [
+          "-",
+          "projektach"
+        ],
+        [
+          "+",
+          "operacjach"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "pilotażowych"
+        ],
+        [
+          "+",
+          "i"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "przeprowadzanych"
+        ],
+        [
+          "+",
+          "projektach"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "zgodnie"
+        ],
+        [
+          "+",
+          "pilotażowych przeprowadzanych zgodnie z"
+        ],
+        [
+          "=",
+          " z "
+        ],
+        [
+          "-",
+          "rozporządzeniem"
+        ],
+        [
+          "+",
+          "nr"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "nr"
+        ],
+        [
+          "+",
+          "2007/2004."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "2007/2004."
+        ],
+        [
+          "+",
+          ""
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/462#art_147o/ust_1/pkt_3",
+      "cytat": "art. 147o ust. 1 pkt 3",
+      "przed": null,
+      "po": "innych działaniach w państwach członkowskich Unii Europejskiej, w szczególności w zespołach wspierających zarządzanie migracjami, w tym na obszarach hotspotów, lub w państwach trzecich",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_147o/ust_3",
+      "cytat": "art. 147o ust. 3",
+      "przed": "Komendant Główny Straży Granicznej deleguje lub odmawia delegowania funkcjonariusza do europejskich zespołów straży granicznej, na zasadach określonych odpowiednio w rozporządzeniu nr 863/2007 albo rozporządzeniu nr 2007/2004.",
+      "po": "Komendant Główny Straży Granicznej deleguje albo odmawia delegowania funkcjonariusza lub pracownika Straży Granicznej do stałej służby Europejskiej Straży Granicznej i Przybrzeżnej.",
+      "slowa": [
+        [
+          "=",
+          "Komendant Główny Straży Granicznej deleguje "
+        ],
+        [
+          "-",
+          "lub"
+        ],
+        [
+          "+",
+          "lub"
+        ],
+        [
+          "=",
+          " odmawia delegowania funkcjonariusza "
+        ],
+        [
+          "+",
+          "do europejskich zespołów straży "
+        ],
+        [
+          "=",
+          "do "
+        ],
+        [
+          "-",
+          "europejskich"
+        ],
+        [
+          "+",
+          "na"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "zespołów"
+        ],
+        [
+          "+",
+          "zasadach"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "straży"
+        ],
+        [
+          "+",
+          "określonych"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "granicznej,"
+        ],
+        [
+          "+",
+          "odpowiednio"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "na"
+        ],
+        [
+          "+",
+          "w"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "zasadach"
+        ],
+        [
+          "+",
+          "rozporządzeniu"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "określonych odpowiednio w rozporządzeniu nr 863/2007 albo rozporządzeniu nr 2007/2004."
+        ],
+        [
+          "+",
+          "nr"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/462#art_147o/ust_4",
+      "cytat": "art. 147o ust. 4",
+      "przed": null,
+      "po": "Do funkcjonariusza, o którym mowa w ust. 3, nie stosuje się przepisów art. 40 ust. 2 pkt 2 w zakresie uzyskania pisemnej zgody oraz art. 40 ust. 3 i 3a.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/462#art_147o/ust_5",
+      "cytat": "art. 147o ust. 5",
+      "przed": null,
+      "po": "Komendant Główny Straży Granicznej opiniuje plany operacyjne organizowanych lub koordynowanych przez Agencję Frontex działań poza terytorium Rzeczypospolitej Polskiej na podstawie art. 38 ust. 2 rozporządzenia (UE) 2019/1896.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_147p/ust_1",
+      "cytat": "art. 147p ust. 1",
+      "przed": "Komendant Główny Straży Granicznej może udostępnić Agencji Frontex sprzęt techniczny będący w zarządzie Straży Granicznej w celu włączenia do centralnego rejestru dostępnego wyposażenia technicznego oraz wykorzystania w trakcie wspólnych działań koordynowanych przez Agencję Frontex, zgodnie z rozporządzeniem nr 2007/2004, w tym poza granicami państwa.",
+      "po": "Komendant Główny Straży Granicznej wnosi wkład do rezerwy wyposażenia technicznego oraz udostępnia Agencji Frontex sprzęt techniczny będący w zarządzie Straży Granicznej w celu wykorzystania w trakcie działań organizowanych i koordynowanych przez Agencję Frontex, na zasadach określonych w art. 64 rozporządzenia (UE) 2019/1896, w tym poza terytorium Rzeczypospolitej Polskiej.",
+      "slowa": [
+        [
+          "=",
+          "Komendant Główny Straży Granicznej "
+        ],
+        [
+          "-",
+          "może"
+        ],
+        [
+          "+",
+          "może"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "udostępnić"
+        ],
+        [
+          "+",
+          "udostępnić Agencji Frontex sprzęt techniczny będący w"
+        ],
+        [
+          "=",
+          " Agencji Frontex sprzęt techniczny będący w zarządzie Straży Granicznej w celu "
+        ],
+        [
+          "-",
+          "włączenia do centralnego rejestru dostępnego wyposażenia technicznego oraz "
+        ],
+        [
+          "=",
+          "wykorzystania w trakcie "
+        ],
+        [
+          "-",
+          "wspólnych"
+        ],
+        [
+          "+",
+          "w"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "działań"
+        ],
+        [
+          "+",
+          "trakcie wspólnych"
+        ],
+        [
+          "=",
+          " koordynowanych przez Agencję Frontex, "
+        ],
+        [
+          "-",
+          "zgodnie"
+        ],
+        [
+          "+",
+          "Frontex,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "z"
+        ],
+        [
+          "+",
+          "zgodnie"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "rozporządzeniem"
+        ],
+        [
+          "+",
+          "z"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "nr"
+        ],
+        [
+          "+",
+          "rozporządzeniem"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "2007/2004,"
+        ],
+        [
+          "+",
+          "nr 2007/2004, w tym poza"
+        ],
+        [
+          "=",
+          " w tym poza "
+        ],
+        [
+          "-",
+          "granicami"
+        ],
+        [
+          "+",
+          ""
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "państwa."
+        ],
+        [
+          "+",
+          ""
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/462#art_147pa",
+      "cytat": "art. 147pa",
+      "przed": null,
+      "po": "Komendant Główny Straży Granicznej deleguje albo odmawia delegowania funkcjonariusza lub pracownika Straży Granicznej jako eksperta krajowego lub urzędnika łącznikowego do Agencji Frontex.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/462#art_147pb",
+      "cytat": "art. 147pb",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/462#art_147pb/ust_1",
+      "cytat": "art. 147pb ust. 1",
+      "przed": null,
+      "po": "Pracownik Straży Granicznej, o którym mowa w art. 147o ust. 1 oraz art. 147pa, w okresie delegowania zachowuje wynagrodzenie przysługujące mu na zajmowanym stanowisku służbowym oraz należności i świadczenia wynikające ze stosunku pracy. Przepisy art. 40 ust. 4a i 4b oraz przepisy wydane na podstawie art. 40 ust. 5 stosuje się odpowiednio.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/462#art_147pb/ust_2",
+      "cytat": "art. 147pb ust. 2",
+      "przed": null,
+      "po": "Wynagrodzenie oraz należności i świadczenia, o których mowa w ust. 1, wypłaca jednostka organizacyjna Straży Granicznej zatrudniająca pracownika Straży Granicznej.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_147r/ust_1",
+      "cytat": "art. 147r ust. 1",
+      "przed": "W czasie delegowania funkcjonariusze i pracownicy wykonują polecenia właściwych przełożonych przyjmującego państwa członkowskiego Unii Europejskiej.",
+      "po": "W czasie delegowania funkcjonariusze i pracownicy wykonują polecenia właściwych przełożonych przyjmującego państwa członkowskiego Unii Europejskiej albo państwa trzeciego.",
+      "slowa": [
+        [
+          "=",
+          "W czasie delegowania funkcjonariusze i pracownicy wykonują polecenia właściwych przełożonych przyjmującego państwa członkowskiego Unii "
+        ],
+        [
+          "-",
+          "Europejskiej."
+        ],
+        [
+          "+",
+          "Europejskiej."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/462#art_147r/ust_2a",
+      "cytat": "art. 147r ust. 2a",
+      "przed": null,
+      "po": "Do delegowanych pracowników Straży Granicznej przepisy art. 147h ust. 2 i art. 147j ust. 2–2f stosuje się odpowiednio.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/462#art_147r/ust_3",
+      "cytat": "art. 147r ust. 3",
+      "przed": "Delegowanie pracownika do wykonywania zajęć poza siedzibą urzędu, w którym wykonuje on pracę, następuje na podstawie odrębnych przepisów.",
+      "po": "(uchylony)",
+      "slowa": [
+        [
+          "-",
+          "Delegowanie pracownika do wykonywania zajęć poza siedzibą urzędu, w którym wykonuje on pracę, następuje na podstawie odrębnych przepisów."
+        ],
+        [
+          "+",
+          "Delegowanie"
+        ]
+      ]
+    }
+  ]
+}

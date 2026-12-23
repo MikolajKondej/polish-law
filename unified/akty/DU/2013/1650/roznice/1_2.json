@@ -1,0 +1,1526 @@
+{
+  "schemat": 1,
+  "id": "DU/2013/1650",
+  "tytul": "Ustawa z dnia 12 grudnia 2013 r. o cudzoziemcach",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T22:57:20+00:00",
+    "do": "2026-12-05T22:57:27+00:00",
+    "sha256": "c9988fed9e9fb4576423ccfcb1f168f697178be92412ae37d011095c1b455c5a"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-23T10:32:09+00:00",
+    "do": "2026-12-23T10:32:15+00:00",
+    "sha256": "7bcca8be713843a39f13c5765b671051515d89b64ca2fbe967d1b44b34f1f3d0"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 98,
+    "usunieto": 87,
+    "zmieniono": 1
+  },
+  "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2013/1650#art_1",
+      "cytat": "art. 1",
+      "przed": "Ustawa określa zasady i warunki wjazdu cudzoziemców na terytorium Rzeczypospolitej Polskiej, ich przejazdu przez to terytorium, pobytu na nim i wyjazdu z niego, tryb postępowania oraz organy właściwe w tych sprawach. 11) dyrektywy Parlamentu Europejskiego i Rady 2009/52/WE z dnia 18 czerwca 2009 r. przewidującej minimalne normy w odniesieniu do kar i środków stosowanych wobec pracodawców zatrudniających nielegalnie przebywających obywateli krajów trzecich (Dz. Urz. UE L 168 z 30.06.2009, str. 24, z późn. zm.); 12) dyrektywy Parlamentu Europejskiego i Rady 2011/36/UE z dnia 5 kwietnia 2011 r. w sprawie zapobiegania handlowi ludźmi i zwalczania tego procederu oraz ochrony ofiar, zastępującej decyzję ramową Rady 2002/629/WSiSW (Dz. Urz. UE L 101 z 15.04.2011, str. 1, z późn. zm.); 13) dyrektywy Parlamentu Europejskiego i Rady 2011/51/UE z dnia 11 maja 2011 r. zmieniającej dyrektywę Rady 2003/109/WE w celu rozszerzenia jej zakresu na osoby objęte ochroną międzynarodową (Tekst mający znaczenie dla EOG) (Dz. Urz. UE L 132 z 19.05.2011, str. 1); 14) dyrektywy Parlamentu Europejskiego i Rady 2011/95/UE z dnia 13 grudnia 2011 r. w sprawie norm dotyczących kwalifikowania obywateli państw trzecich lub bezpaństwowców jako beneficjentów ochrony międzynarodowej, jednolitego statusu uchodźców lub osób kwalifikujących się do otrzymania ochrony uzupełniającej oraz zakresu udzielanej ochrony (Dz. Urz. UE L 337 z 20.12.2011, str. 9); 15) dyrektywy Parlamentu Europejskiego i Rady 2011/98/UE z dnia 13 grudnia 2011 r. w sprawie procedury jednego wniosku o jedno zezwolenie dla obywateli państw trzecich na pobyt i pracę na terytorium państwa członkowskiego oraz w sprawie wspólnego zbioru praw dla pracowników z państw trzecich przebywających legalnie w państwie członkowskim (Dz. Urz. UE L 343 z 23.12.2011, str. 1, z późn. zm.); 16) dyrektywy Parlamentu Europejskiego i Rady 2014/36/UE z dnia 26 lutego 2014 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w celu zatrudnienia w charakterze pracownika sezonowego (Dz. Urz. UE L 94 z 28.03.2014, str. 375); 17) dyrektywy Parlamentu Europejskiego i Rady 2014/66/UE z dnia 15 maja 2014 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w ramach przeniesienia wewnątrz przedsiębiorstwa (Dz. Urz. UE L 157 z 27.05.2014, str. 1); 18) dyrektywy Parlamentu Europejskiego i Rady (UE) 2016/801 z dnia 11 maja 2016 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w celu prowadzenia badań naukowych, odbycia studiów, szkoleń, udziału w wolontariacie, programach wymiany młodzieży szkolnej lub projektach edukacyjnych oraz podjęcia pracy w charakterze au pair (wersja przekształcona) (Dz. Urz. UE L 132 z 21.05.2016, str. 21); 19) dyrektywy Parlamentu Europejskiego i Rady (UE) 2021/1883 z dnia 20 października 2021 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w celu zatrudnienia w zawodzie wymagającym wysokich kwalifikacji oraz uchylenia dyrektywy Rady 2009/50/WE (Dz. Urz. UE L 382 z 28.10.2021, str. 1). Niniejsza ustawa w zakresie swojej regulacji służy stosowaniu:",
+      "po": "Ustawa określa zasady i warunki wjazdu cudzoziemców na terytorium Rzeczypospolitej Polskiej, ich przejazdu przez to terytorium, pobytu na nim i wyjazdu z niego, tryb postępowania oraz organy właściwe w tych sprawach. pracodawców zatrudniających nielegalnie przebywających obywateli krajów trzecich (Dz. Urz. UE L 168 z 30.06.2009, str. 24, z późn. zm.); 12) dyrektywy Parlamentu Europejskiego i Rady 2011/36/UE z dnia 5 kwietnia 2011 r. w sprawie zapobiegania handlowi ludźmi i zwalczania tego procederu oraz ochrony ofiar, zastępującej decyzję ramową Rady 2002/629/WSiSW (Dz. Urz. UE L 101 z 15.04.2011, str. 1, z późn. zm.); 13) dyrektywy Parlamentu Europejskiego i Rady 2011/51/UE z dnia 11 maja 2011 r. zmieniającej dyrektywę Rady 2003/109/WE w celu rozszerzenia jej zakresu na osoby objęte ochroną międzynarodową (Tekst mający znaczenie dla EOG) (Dz. Urz. UE L 132 z 19.05.2011, str. 1); 14) dyrektywy Parlamentu Europejskiego i Rady 2011/95/UE z dnia 13 grudnia 2011 r. w sprawie norm dotyczących kwalifikowania obywateli państw trzecich lub bezpaństwowców jako beneficjentów ochrony międzynarodowej, jednolitego statusu uchodźców lub osób kwalifikujących się do otrzymania ochrony uzupełniającej oraz zakresu udzielanej ochrony (Dz. Urz. UE L 337 z 20.12.2011, str. 9); 15) dyrektywy Parlamentu Europejskiego i Rady 2011/98/UE z dnia 13 grudnia 2011 r. w sprawie procedury jednego wniosku o jedno zezwolenie dla obywateli państw trzecich na pobyt i pracę na terytorium państwa członkowskiego oraz w sprawie wspólnego zbioru praw dla pracowników z państw trzecich przebywających legalnie w państwie członkowskim (Dz. Urz. UE L 343 z 23.12.2011, str. 1, z późn. zm.); 16) dyrektywy Parlamentu Europejskiego i Rady 2014/36/UE z dnia 26 lutego 2014 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w celu zatrudnienia w charakterze pracownika sezonowego (Dz. Urz. UE L 94 z 28.03.2014, str. 375); 17) dyrektywy Parlamentu Europejskiego i Rady 2014/66/UE z dnia 15 maja 2014 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w ramach przeniesienia wewnątrz przedsiębiorstwa (Dz. Urz. UE L 157 z 27.05.2014, str. 1); 18) dyrektywy Parlamentu Europejskiego i Rady (UE) 2016/801 z dnia 11 maja 2016 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w celu prowadzenia badań naukowych, odbycia studiów, szkoleń, udziału w wolontariacie, programach wymiany młodzieży szkolnej lub projektach edukacyjnych oraz podjęcia pracy w charakterze au pair (wersja przekształcona) (Dz. Urz. UE L 132 z 21.05.2016, str. 21); 19) dyrektywy Parlamentu Europejskiego i Rady (UE) 2021/1883 z dnia 20 października 2021 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w celu zatrudnienia w zawodzie wymagającym wysokich kwalifikacji oraz uchylenia dyrektywy Rady 2009/50/WE (Dz. Urz. UE L 382 z 28.10.2021, str. 1). Niniejsza ustawa w zakresie swojej regulacji służy stosowaniu:",
+      "slowa": [
+        [
+          "=",
+          "Ustawa określa zasady i warunki wjazdu cudzoziemców na terytorium Rzeczypospolitej Polskiej, ich przejazdu przez to terytorium, pobytu na nim i wyjazdu z niego, tryb postępowania oraz organy właściwe w tych sprawach."
+        ],
+        [
+          "-",
+          " 11) dyrektywy Parlamentu Europejskiego i Rady 2009/52/WE z dnia 18 czerwca 2009 r. przewidującej minimalne normy w odniesieniu do kar i środków stosowanych wobec"
+        ],
+        [
+          "=",
+          " pracodawców zatrudniających nielegalnie przebywających obywateli krajów trzecich (Dz. Urz. UE L 168 z 30.06.2009, str. 24, z późn. zm.); 12) dyrektywy Parlamentu Europejskiego i Rady 2011/36/UE z dnia 5 kwietnia 2011 r. w sprawie zapobiegania handlowi ludźmi i zwalczania tego procederu oraz ochrony ofiar, zastępującej decyzję ramową Rady 2002/629/WSiSW (Dz. Urz. UE L 101 z 15.04.2011, str. 1, z późn. zm.); 13) dyrektywy Parlamentu Europejskiego i Rady 2011/51/UE z dnia 11 maja 2011 r. zmieniającej dyrektywę Rady 2003/109/WE w celu rozszerzenia jej zakresu na osoby objęte ochroną międzynarodową (Tekst mający znaczenie dla EOG) (Dz. Urz. UE L 132 z 19.05.2011, str. 1); 14) dyrektywy Parlamentu Europejskiego i Rady 2011/95/UE z dnia 13 grudnia 2011 r. w sprawie norm dotyczących kwalifikowania obywateli państw trzecich lub bezpaństwowców jako beneficjentów ochrony międzynarodowej, jednolitego statusu uchodźców lub osób kwalifikujących się do otrzymania ochrony uzupełniającej oraz zakresu udzielanej ochrony (Dz. Urz. UE L 337 z 20.12.2011, str. 9); 15) dyrektywy Parlamentu Europejskiego i Rady 2011/98/UE z dnia 13 grudnia 2011 r. w sprawie procedury jednego wniosku o jedno zezwolenie dla obywateli państw trzecich na pobyt i pracę na terytorium państwa członkowskiego oraz w sprawie wspólnego zbioru praw dla pracowników z państw trzecich przebywających legalnie w państwie członkowskim (Dz. Urz. UE L 343 z 23.12.2011, str. 1, z późn. zm.); 16) dyrektywy Parlamentu Europejskiego i Rady 2014/36/UE z dnia 26 lutego 2014 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w celu zatrudnienia w charakterze pracownika sezonowego (Dz. Urz. UE L 94 z 28.03.2014, str. 375); 17) dyrektywy Parlamentu Europejskiego i Rady 2014/66/UE z dnia 15 maja 2014 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w ramach przeniesienia wewnątrz przedsiębiorstwa (Dz. Urz. UE L 157 z 27.05.2014, str. 1); 18) dyrektywy Parlamentu Europejskiego i Rady (UE) 2016/801 z dnia 11 maja 2016 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w celu prowadzenia badań naukowych, odbycia studiów, szkoleń, udziału w wolontariacie, programach wymiany młodzieży szkolnej lub projektach edukacyjnych oraz podjęcia pracy w charakterze au pair (wersja przekształcona) (Dz. Urz. UE L 132 z 21.05.2016, str. 21); 19) dyrektywy Parlamentu Europejskiego i Rady (UE) 2021/1883 z dnia 20 października 2021 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w celu zatrudnienia w zawodzie wymagającym wysokich kwalifikacji oraz uchylenia dyrektywy Rady 2009/50/WE (Dz. Urz. UE L 382 z 28.10.2021, str. 1). Niniejsza ustawa w zakresie swojej regulacji służy stosowaniu:"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_1/pkt_14",
+      "cytat": "art. 1 pkt 14",
+      "przed": null,
+      "po": "rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/1861 z dnia 28 listopada 2018 r. w sprawie utworzenia, funkcjonowania i użytkowania Systemu Informacyjnego Schengen (SIS) w dziedzinie odpraw granicznych, zmiany konwencji wykonawczej do układu z Schengen oraz",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_3/pkt_5aa",
+      "cytat": "art. 3 pkt 5aa",
+      "przed": null,
+      "po": "interwencja powrotowa – działania, o których mowa w art. 2 pkt 28 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/1896 z dnia 13 listopada 2019 r. w sprawie Europejskiej Straży Granicznej i Przybrzeżnej oraz uchylenia rozporządzeń (UE) nr 1052/2013 i (UE) 2016/1624 (Dz. Urz. UE L 295 z 14.11.2019, str. 1), zwanego dalej „rozporządzeniem (UE) 2019/1896”;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_3/pkt_10b",
+      "cytat": "art. 3 pkt 10b",
+      "przed": null,
+      "po": "operacja powrotowa – działania, o których mowa w art. 2 pkt 27 rozporządzenia (UE) 2019/1896;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#dz_VIA",
+      "cytat": "dz. VIA",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225a",
+      "cytat": "art. 225a",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225a/ust_1",
+      "cytat": "art. 225a ust. 1",
+      "przed": "Szef Urzędu prowadzi w systemie teleinformatycznym MOS, który umożliwia w szczególności złożenie wniosku o udzielenie zezwolenia na pobyt czasowy oraz załączników do tego wniosku, wniosku o udzielenie zezwolenia na pobyt stały lub wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE w postaci elektronicznej z wykorzystaniem usługi online.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#dz_VIA@wejdzie_w_zycie",
+      "cytat": "dz. VIA",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225a/ust_2",
+      "cytat": "art. 225a ust. 2",
+      "przed": "Szef Urzędu jest administratorem danych w MOS, w tym administratorem danych osobowych w rozumieniu art. 4 pkt 7 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. Urz. UE L 119 z 04.05.2016, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem\nnr 2016/679”.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225a@wejdzie_w_zycie",
+      "cytat": "art. 225a",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225a/ust_3",
+      "cytat": "art. 225a ust. 3",
+      "przed": "Szef Urzędu jako administrator danych w MOS w szczególności:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225a/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 225a ust. 1",
+      "przed": null,
+      "po": "Szef Urzędu prowadzi w systemie teleinformatycznym MOS, który umożliwia w szczególności złożenie wniosku o udzielenie zezwolenia na pobyt czasowy oraz załączników do tego wniosku, wniosku o udzielenie zezwolenia na pobyt stały lub wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE w postaci elektronicznej z wykorzystaniem usługi online.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225a/ust_3/pkt_1",
+      "cytat": "art. 225a ust. 3 pkt 1",
+      "przed": "odpowiada za funkcjonowanie, utrzymanie i rozwój MOS;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225a/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 225a ust. 2",
+      "przed": null,
+      "po": "Szef Urzędu jest administratorem danych w MOS, w tym administratorem danych osobowych w rozumieniu art. 4 pkt 7 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. Urz. UE L 119 z 04.05.2016, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem\nnr 2016/679”.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225a/ust_3/pkt_2",
+      "cytat": "art. 225a ust. 3 pkt 2",
+      "przed": "zapewnia ochronę przed nieuprawnionym dostępem do MOS;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225a/ust_3@wejdzie_w_zycie",
+      "cytat": "art. 225a ust. 3",
+      "przed": null,
+      "po": "Szef Urzędu jako administrator danych w MOS w szczególności:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225a/ust_3/pkt_3",
+      "cytat": "art. 225a ust. 3 pkt 3",
+      "przed": "zapewnia integralność danych zgromadzonych w MOS;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225a/ust_3/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 225a ust. 3 pkt 1",
+      "przed": null,
+      "po": "odpowiada za funkcjonowanie, utrzymanie i rozwój MOS;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225a/ust_3/pkt_4",
+      "cytat": "art. 225a ust. 3 pkt 4",
+      "przed": "przeciwdziała uszkodzeniom systemu teleinformatycznego, w którym jest prowadzony MOS;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225a/ust_3/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 225a ust. 3 pkt 2",
+      "przed": null,
+      "po": "zapewnia ochronę przed nieuprawnionym dostępem do MOS;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225a/ust_3/pkt_5",
+      "cytat": "art. 225a ust. 3 pkt 5",
+      "przed": "określa zasady bezpieczeństwa przetwarzania danych, w tym danych osobowych;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225a/ust_3/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 225a ust. 3 pkt 3",
+      "przed": null,
+      "po": "zapewnia integralność danych zgromadzonych w MOS;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225a/ust_3/pkt_6",
+      "cytat": "art. 225a ust. 3 pkt 6",
+      "przed": "zapewnia rozliczalność działań dokonywanych w MOS.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225a/ust_3/pkt_4@wejdzie_w_zycie",
+      "cytat": "art. 225a ust. 3 pkt 4",
+      "przed": null,
+      "po": "przeciwdziała uszkodzeniom systemu teleinformatycznego, w którym jest prowadzony MOS;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225a/ust_4",
+      "cytat": "art. 225a ust. 4",
+      "przed": "Szef Urzędu wydaje upoważnienia do przetwarzania danych osobowych w MOS dla osób realizujących w jego imieniu zadania w zakresie, o którym mowa w ust. 3, określając zakres przetwarzania danych dla każdej z tych osób.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225a/ust_3/pkt_5@wejdzie_w_zycie",
+      "cytat": "art. 225a ust. 3 pkt 5",
+      "przed": null,
+      "po": "określa zasady bezpieczeństwa przetwarzania danych, w tym danych osobowych;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225b",
+      "cytat": "art. 225b",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225a/ust_3/pkt_6@wejdzie_w_zycie",
+      "cytat": "art. 225a ust. 3 pkt 6",
+      "przed": null,
+      "po": "zapewnia rozliczalność działań dokonywanych w MOS.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225b/ust_1",
+      "cytat": "art. 225b ust. 1",
+      "przed": "Indywidualne konto w MOS może założyć:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225a/ust_4@wejdzie_w_zycie",
+      "cytat": "art. 225a ust. 4",
+      "przed": null,
+      "po": "Szef Urzędu wydaje upoważnienia do przetwarzania danych osobowych w MOS dla osób realizujących w jego imieniu zadania w zakresie, o którym mowa w ust. 3, określając zakres przetwarzania danych dla każdej z tych osób.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225b/ust_1/pkt_1",
+      "cytat": "art. 225b ust. 1 pkt 1",
+      "przed": "cudzoziemiec;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225b@wejdzie_w_zycie",
+      "cytat": "art. 225b",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225b/ust_1/pkt_2",
+      "cytat": "art. 225b ust. 1 pkt 2",
+      "przed": "rodzic małoletniego cudzoziemca – dla tego małoletniego cudzoziemca;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225b/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 225b ust. 1",
+      "przed": null,
+      "po": "Indywidualne konto w MOS może założyć:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225b/ust_1/pkt_3",
+      "cytat": "art. 225b ust. 1 pkt 3",
+      "przed": "opiekun cudzoziemca – dla tego cudzoziemca;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225b/ust_1/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 225b ust. 1 pkt 1",
+      "przed": null,
+      "po": "cudzoziemiec;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225b/ust_1/pkt_4",
+      "cytat": "art. 225b ust. 1 pkt 4",
+      "przed": "kurator małoletniego cudzoziemca bez opieki – dla tego małoletniego cudzoziemca bez opieki.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225b/ust_1/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 225b ust. 1 pkt 2",
+      "przed": null,
+      "po": "rodzic małoletniego cudzoziemca – dla tego małoletniego cudzoziemca;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225b/ust_2",
+      "cytat": "art. 225b ust. 2",
+      "przed": "Założenie indywidualnego konta w MOS i dostęp do konta wymaga uwierzytelnienia w sposób określony w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225b/ust_1/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 225b ust. 1 pkt 3",
+      "przed": null,
+      "po": "opiekun cudzoziemca – dla tego cudzoziemca;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225b/ust_3",
+      "cytat": "art. 225b ust. 3",
+      "przed": "Zakładając indywidualne konto w MOS, osoby, o których mowa w ust. 1, podają swoje następujące dane:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225b/ust_1/pkt_4@wejdzie_w_zycie",
+      "cytat": "art. 225b ust. 1 pkt 4",
+      "przed": null,
+      "po": "kurator małoletniego cudzoziemca bez opieki – dla tego małoletniego cudzoziemca bez opieki.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225b/ust_3/pkt_1",
+      "cytat": "art. 225b ust. 3 pkt 1",
+      "przed": "identyfikator;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225b/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 225b ust. 2",
+      "przed": null,
+      "po": "Założenie indywidualnego konta w MOS i dostęp do konta wymaga uwierzytelnienia w sposób określony w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225b/ust_3/pkt_2",
+      "cytat": "art. 225b ust. 3 pkt 2",
+      "przed": "imię (imiona) i nazwisko;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225b/ust_3@wejdzie_w_zycie",
+      "cytat": "art. 225b ust. 3",
+      "przed": null,
+      "po": "Zakładając indywidualne konto w MOS, osoby, o których mowa w ust. 1, podają swoje następujące dane:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225b/ust_3/pkt_3",
+      "cytat": "art. 225b ust. 3 pkt 3",
+      "przed": "datę urodzenia;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225b/ust_3/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 225b ust. 3 pkt 1",
+      "przed": null,
+      "po": "identyfikator;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225b/ust_3/pkt_4",
+      "cytat": "art. 225b ust. 3 pkt 4",
+      "przed": "płeć;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225b/ust_3/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 225b ust. 3 pkt 2",
+      "przed": null,
+      "po": "imię (imiona) i nazwisko;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225b/ust_3/pkt_5",
+      "cytat": "art. 225b ust. 3 pkt 5",
+      "przed": "obywatelstwo (obywatelstwa);",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225b/ust_3/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 225b ust. 3 pkt 3",
+      "przed": null,
+      "po": "datę urodzenia;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225b/ust_3/pkt_6",
+      "cytat": "art. 225b ust. 3 pkt 6",
+      "przed": "numer ewidencyjny Powszechnego Elektronicznego Systemu Ewidencji Ludności (PESEL);",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225b/ust_3/pkt_4@wejdzie_w_zycie",
+      "cytat": "art. 225b ust. 3 pkt 4",
+      "przed": null,
+      "po": "płeć;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225b/ust_3/pkt_7",
+      "cytat": "art. 225b ust. 3 pkt 7",
+      "przed": "adres poczty elektronicznej.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225b/ust_3/pkt_5@wejdzie_w_zycie",
+      "cytat": "art. 225b ust. 3 pkt 5",
+      "przed": null,
+      "po": "obywatelstwo (obywatelstwa);",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225b/ust_4",
+      "cytat": "art. 225b ust. 4",
+      "przed": "Wojewoda zapewnia cudzoziemcowi pomoc przy zakładaniu konta.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225b/ust_3/pkt_6@wejdzie_w_zycie",
+      "cytat": "art. 225b ust. 3 pkt 6",
+      "przed": null,
+      "po": "numer ewidencyjny Powszechnego Elektronicznego Systemu Ewidencji Ludności (PESEL);",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225c",
+      "cytat": "art. 225c",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225b/ust_3/pkt_7@wejdzie_w_zycie",
+      "cytat": "art. 225b ust. 3 pkt 7",
+      "przed": null,
+      "po": "adres poczty elektronicznej.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225c/ust_1",
+      "cytat": "art. 225c ust. 1",
+      "przed": "W przypadku nieprawidłowego działania systemu teleinformatycznego, o którym mowa w art. 225a ust. 1, powodującego brak możliwości złożenia wniosków, o których mowa w art. 225a ust. 1, w terminie określonym odpowiednio w art. 105 ust. 1, art. 202 ust. 1 lub art. 218a ust. 1 wniosek składa się najpóźniej w 3. dniu roboczym następującym po dniu, w którym usunięto nieprawidłowości. W takim przypadku wniosek uznaje się za złożony w pierwszym dniu nieprawidłowego działania systemu teleinformatycznego, o którym mowa w art. 225a ust. 1.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225b/ust_4@wejdzie_w_zycie",
+      "cytat": "art. 225b ust. 4",
+      "przed": null,
+      "po": "Wojewoda zapewnia cudzoziemcowi pomoc przy zakładaniu konta.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225c/ust_2",
+      "cytat": "art. 225c ust. 2",
+      "przed": "Szef Urzędu niezwłocznie informuje o usunięciu nieprawidłowości, o których mowa w ust. 1, na stronie internetowej urzędu obsługującego Szefa Urzędu.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225c@wejdzie_w_zycie",
+      "cytat": "art. 225c",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225d",
+      "cytat": "art. 225d",
+      "przed": "W MOS przetwarza się do celów:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225c/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 225c ust. 1",
+      "przed": null,
+      "po": "W przypadku nieprawidłowego działania systemu teleinformatycznego, o którym mowa w art. 225a ust. 1, powodującego brak możliwości złożenia wniosków, o których mowa w art. 225a ust. 1, w terminie określonym odpowiednio w art. 105 ust. 1, art. 202 ust. 1 lub art. 218a ust. 1 wniosek składa się najpóźniej w 3. dniu roboczym następującym po dniu, w którym usunięto nieprawidłowości. W takim przypadku wniosek uznaje się za złożony w pierwszym dniu nieprawidłowego działania systemu teleinformatycznego, o którym mowa w art. 225a ust. 1.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225d/pkt_1",
+      "cytat": "art. 225d pkt 1",
+      "przed": "identyfikacji i uwierzytelniania posiadacza indywidualnego konta w MOS – dane, o których mowa w art. 225b ust. 3, oraz dane użyte do uwierzytelnienia, o którym mowa w art. 225b ust. 2;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225c/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 225c ust. 2",
+      "przed": null,
+      "po": "Szef Urzędu niezwłocznie informuje o usunięciu nieprawidłowości, o których mowa w ust. 1, na stronie internetowej urzędu obsługującego Szefa Urzędu.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225d/pkt_2",
+      "cytat": "art. 225d pkt 2",
+      "przed": "złożenia wniosku o udzielenie zezwolenia na pobyt czasowy:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225d@wejdzie_w_zycie",
+      "cytat": "art. 225d",
+      "przed": null,
+      "po": "W MOS przetwarza się do celów:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225d/pkt_2/lit_a",
+      "cytat": "art. 225d pkt 2 lit. a",
+      "przed": "dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–14, 17, 17a, 19, 20–23, 27 i 28,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225d/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 225d pkt 1",
+      "przed": null,
+      "po": "identyfikacji i uwierzytelniania posiadacza indywidualnego konta w MOS – dane, o których mowa w art. 225b ust. 3, oraz dane użyte do uwierzytelnienia, o którym mowa w art. 225b ust. 2;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225d/pkt_2/lit_b",
+      "cytat": "art. 225d pkt 2 lit. b",
+      "przed": "dane i informacje, o których mowa w art. 106 ust. 1 pkt 2–11, ust. 2 i 4– 7;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225d/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 225d pkt 2",
+      "przed": null,
+      "po": "złożenia wniosku o udzielenie zezwolenia na pobyt czasowy:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225d/pkt_3",
+      "cytat": "art. 225d pkt 3",
+      "przed": "złożenia wniosku o udzielenie zezwolenia na pobyt stały:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225d/pkt_2/lit_a@wejdzie_w_zycie",
+      "cytat": "art. 225d pkt 2 lit. a",
+      "przed": null,
+      "po": "dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–14, 17, 17a, 19, 20–23, 27 i 28,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225d/pkt_3/lit_a",
+      "cytat": "art. 225d pkt 3 lit. a",
+      "przed": "dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–15, 17, 17a, 19, 20–23, 27 i 28,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225d/pkt_2/lit_b@wejdzie_w_zycie",
+      "cytat": "art. 225d pkt 2 lit. b",
+      "przed": null,
+      "po": "dane i informacje, o których mowa w art. 106 ust. 1 pkt 2–11, ust. 2 i 4– 7;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225d/pkt_3/lit_b",
+      "cytat": "art. 225d pkt 3 lit. b",
+      "przed": "dane oraz informacje dotyczące małżonków cudzoziemców, o których mowa w art. 13 pkt 1–4, 7, 11 i 19,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225d/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 225d pkt 3",
+      "przed": null,
+      "po": "złożenia wniosku o udzielenie zezwolenia na pobyt stały:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225d/pkt_3/lit_c",
+      "cytat": "art. 225d pkt 3 lit. c",
+      "przed": "dane i informacje, o których mowa w art. 203 ust. 1 pkt 3–7;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225d/pkt_3/lit_a@wejdzie_w_zycie",
+      "cytat": "art. 225d pkt 3 lit. a",
+      "przed": null,
+      "po": "dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–15, 17, 17a, 19, 20–23, 27 i 28,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225d/pkt_4",
+      "cytat": "art. 225d pkt 4",
+      "przed": "złożenia wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225d/pkt_3/lit_b@wejdzie_w_zycie",
+      "cytat": "art. 225d pkt 3 lit. b",
+      "przed": null,
+      "po": "dane oraz informacje dotyczące małżonków cudzoziemców, o których mowa w art. 13 pkt 1–4, 7, 11 i 19,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225d/pkt_4/lit_a",
+      "cytat": "art. 225d pkt 4 lit. a",
+      "przed": "dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–15, 17, 17a, 19, 20–23, 27 i 28,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225d/pkt_3/lit_c@wejdzie_w_zycie",
+      "cytat": "art. 225d pkt 3 lit. c",
+      "przed": null,
+      "po": "dane i informacje, o których mowa w art. 203 ust. 1 pkt 3–7;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225d/pkt_4/lit_b",
+      "cytat": "art. 225d pkt 4 lit. b",
+      "przed": "dane i informacje, o których mowa w art. 219 ust. 1 pkt 2–10.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225d/pkt_4@wejdzie_w_zycie",
+      "cytat": "art. 225d pkt 4",
+      "przed": null,
+      "po": "złożenia wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225e",
+      "cytat": "art. 225e",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225d/pkt_4/lit_a@wejdzie_w_zycie",
+      "cytat": "art. 225d pkt 4 lit. a",
+      "przed": null,
+      "po": "dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–15, 17, 17a, 19, 20–23, 27 i 28,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225e/ust_1",
+      "cytat": "art. 225e ust. 1",
+      "przed": "Szef Urzędu prowadzi Bazę Wstępną MOS w systemie teleinformatycznym, o którym mowa w art. 449 ust. 1.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225d/pkt_4/lit_b@wejdzie_w_zycie",
+      "cytat": "art. 225d pkt 4 lit. b",
+      "przed": null,
+      "po": "dane i informacje, o których mowa w art. 219 ust. 1 pkt 2–10.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225e/ust_2",
+      "cytat": "art. 225e ust. 2",
+      "przed": "Po podpisaniu i wysłaniu wniosku o udzielenie zezwolenia na pobyt czasowy, wniosku o udzielenie zezwolenia na pobyt stały lub wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE przez cudzoziemca albo osobę, która w imieniu cudzoziemca złożyła wniosek odpowiednio na podstawie art. 105 ust. 2, art. 202 ust. 2 lub art. 218a ust. 2, wniosek jest przekazywany do Bazy Wstępnej MOS w celu sprawdzenia przez wojewodę, czy dane zawarte we wniosku są poprawne i czy wniosek nie zawiera braków formalnych.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225e@wejdzie_w_zycie",
+      "cytat": "art. 225e",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225e/ust_3",
+      "cytat": "art. 225e ust. 3",
+      "przed": "Szef Urzędu i wojewodowie są, w rozumieniu art. 26 ust. 1 rozporządzenia nr 2016/679, współadministratorami danych w Bazie Wstępnej MOS, w tym współadministratorami danych osobowych przetwarzanych w celu złożenia wniosku o udzielenie zezwolenia na pobyt czasowy oraz załączników do tego wniosku, wniosku o udzielenie zezwolenia na pobyt stały lub wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE w postaci elektronicznej z wykorzystaniem usługi online.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225e/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 225e ust. 1",
+      "przed": null,
+      "po": "Szef Urzędu prowadzi Bazę Wstępną MOS w systemie teleinformatycznym, o którym mowa w art. 449 ust. 1.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225e/ust_4",
+      "cytat": "art. 225e ust. 4",
+      "przed": "Szef Urzędu odpowiada za funkcjonowanie, utrzymanie i rozwój Bazy Wstępnej MOS oraz podejmuje działania mające na celu:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225e/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 225e ust. 2",
+      "przed": null,
+      "po": "Po podpisaniu i wysłaniu wniosku o udzielenie zezwolenia na pobyt czasowy, wniosku o udzielenie zezwolenia na pobyt stały lub wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE przez cudzoziemca albo osobę, która w imieniu cudzoziemca złożyła wniosek odpowiednio na podstawie art. 105 ust. 2, art. 202 ust. 2 lub art. 218a ust. 2, wniosek jest przekazywany do Bazy Wstępnej MOS w celu sprawdzenia przez wojewodę, czy dane zawarte we wniosku są poprawne i czy wniosek nie zawiera braków formalnych.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225e/ust_4/pkt_1",
+      "cytat": "art. 225e ust. 4 pkt 1",
+      "przed": "zapewnienie ochrony przed nieuprawnionym dostępem do Bazy Wstępnej MOS;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225e/ust_3@wejdzie_w_zycie",
+      "cytat": "art. 225e ust. 3",
+      "przed": null,
+      "po": "Szef Urzędu i wojewodowie są, w rozumieniu art. 26 ust. 1 rozporządzenia nr 2016/679, współadministratorami danych w Bazie Wstępnej MOS, w tym współadministratorami danych osobowych przetwarzanych w celu złożenia wniosku o udzielenie zezwolenia na pobyt czasowy oraz załączników do tego wniosku, wniosku o udzielenie zezwolenia na pobyt stały lub wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE w postaci elektronicznej z wykorzystaniem usługi online.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225e/ust_4/pkt_2",
+      "cytat": "art. 225e ust. 4 pkt 2",
+      "przed": "zapewnienie integralności danych zgromadzonych w Bazie Wstępnej MOS;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225e/ust_4@wejdzie_w_zycie",
+      "cytat": "art. 225e ust. 4",
+      "przed": null,
+      "po": "Szef Urzędu odpowiada za funkcjonowanie, utrzymanie i rozwój Bazy Wstępnej MOS oraz podejmuje działania mające na celu:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225e/ust_4/pkt_3",
+      "cytat": "art. 225e ust. 4 pkt 3",
+      "przed": "zapewnienie dostępności do Bazy Wstępnej MOS dla podmiotów przetwarzających dane w tej Bazie;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225e/ust_4/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 225e ust. 4 pkt 1",
+      "przed": null,
+      "po": "zapewnienie ochrony przed nieuprawnionym dostępem do Bazy Wstępnej MOS;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225e/ust_4/pkt_4",
+      "cytat": "art. 225e ust. 4 pkt 4",
+      "przed": "przeciwdziałanie uszkodzeniom systemu teleinformatycznego, w którym jest prowadzona Baza Wstępna MOS;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225e/ust_4/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 225e ust. 4 pkt 2",
+      "przed": null,
+      "po": "zapewnienie integralności danych zgromadzonych w Bazie Wstępnej MOS;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225e/ust_4/pkt_5",
+      "cytat": "art. 225e ust. 4 pkt 5",
+      "przed": "określenie zasad bezpieczeństwa przetwarzania danych, w tym danych osobowych;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225e/ust_4/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 225e ust. 4 pkt 3",
+      "przed": null,
+      "po": "zapewnienie dostępności do Bazy Wstępnej MOS dla podmiotów przetwarzających dane w tej Bazie;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225e/ust_4/pkt_6",
+      "cytat": "art. 225e ust. 4 pkt 6",
+      "przed": "określenie zasad zgłaszania naruszenia danych osobowych;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225e/ust_4/pkt_4@wejdzie_w_zycie",
+      "cytat": "art. 225e ust. 4 pkt 4",
+      "przed": null,
+      "po": "przeciwdziałanie uszkodzeniom systemu teleinformatycznego, w którym jest prowadzona Baza Wstępna MOS;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225e/ust_4/pkt_7",
+      "cytat": "art. 225e ust. 4 pkt 7",
+      "przed": "zapewnienie rozliczalności działań dokonywanych w Bazie Wstępnej MOS;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225e/ust_4/pkt_5@wejdzie_w_zycie",
+      "cytat": "art. 225e ust. 4 pkt 5",
+      "przed": null,
+      "po": "określenie zasad bezpieczeństwa przetwarzania danych, w tym danych osobowych;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225e/ust_4/pkt_8",
+      "cytat": "art. 225e ust. 4 pkt 8",
+      "przed": "zapewnienie poprawności danych przetwarzanych w Bazie Wstępnej MOS.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225e/ust_4/pkt_6@wejdzie_w_zycie",
+      "cytat": "art. 225e ust. 4 pkt 6",
+      "przed": null,
+      "po": "określenie zasad zgłaszania naruszenia danych osobowych;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225e/ust_5",
+      "cytat": "art. 225e ust. 5",
+      "przed": "Wojewodowie podejmują, w zakresie swojej właściwości, działania, o których mowa w ust. 4 pkt 1, 2, 4, 6 i 8.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225e/ust_4/pkt_7@wejdzie_w_zycie",
+      "cytat": "art. 225e ust. 4 pkt 7",
+      "przed": null,
+      "po": "zapewnienie rozliczalności działań dokonywanych w Bazie Wstępnej MOS;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225e/ust_6",
+      "cytat": "art. 225e ust. 6",
+      "przed": "Szef Urzędu wydaje upoważnienia do przetwarzania danych osobowych w Bazie Wstępnej MOS dla osób realizujących w jego imieniu zadania w zakresie niezbędnym do realizacji działań, o których mowa w ust. 4, określając zakres przetwarzania danych dla każdej z tych osób.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225e/ust_4/pkt_8@wejdzie_w_zycie",
+      "cytat": "art. 225e ust. 4 pkt 8",
+      "przed": null,
+      "po": "zapewnienie poprawności danych przetwarzanych w Bazie Wstępnej MOS.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225e/ust_7",
+      "cytat": "art. 225e ust. 7",
+      "przed": "Wojewoda wydaje upoważnienia do przetwarzania danych osobowych w Bazie Wstępnej MOS dla osób realizujących w jego imieniu zadania w zakresie niezbędnym do realizacji działań, o których mowa w ust. 4 pkt 1, 2, 4, 6 i 8, i w zakresie obsługi wniosku o udzielenie zezwolenia na pobyt czasowy oraz załączników do tego wniosku, wniosku o udzielenie zezwolenia na pobyt stały lub wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE w postaci elektronicznej z wykorzystaniem usługi online, określając zakres przetwarzania danych dla każdej z tych osób.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225e/ust_5@wejdzie_w_zycie",
+      "cytat": "art. 225e ust. 5",
+      "przed": null,
+      "po": "Wojewodowie podejmują, w zakresie swojej właściwości, działania, o których mowa w ust. 4 pkt 1, 2, 4, 6 i 8.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225f",
+      "cytat": "art. 225f",
+      "przed": "W Bazie Wstępnej MOS przetwarza się w przypadku:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225e/ust_6@wejdzie_w_zycie",
+      "cytat": "art. 225e ust. 6",
+      "przed": null,
+      "po": "Szef Urzędu wydaje upoważnienia do przetwarzania danych osobowych w Bazie Wstępnej MOS dla osób realizujących w jego imieniu zadania w zakresie niezbędnym do realizacji działań, o których mowa w ust. 4, określając zakres przetwarzania danych dla każdej z tych osób.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225f/pkt_1",
+      "cytat": "art. 225f pkt 1",
+      "przed": "złożenia wniosku o udzielenie zezwolenia na pobyt czasowy:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225e/ust_7@wejdzie_w_zycie",
+      "cytat": "art. 225e ust. 7",
+      "przed": null,
+      "po": "Wojewoda wydaje upoważnienia do przetwarzania danych osobowych w Bazie Wstępnej MOS dla osób realizujących w jego imieniu zadania w zakresie niezbędnym do realizacji działań, o których mowa w ust. 4 pkt 1, 2, 4, 6 i 8, i w zakresie obsługi wniosku o udzielenie zezwolenia na pobyt czasowy oraz załączników do tego wniosku, wniosku o udzielenie zezwolenia na pobyt stały lub wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE w postaci elektronicznej z wykorzystaniem usługi online, określając zakres przetwarzania danych dla każdej z tych osób.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225f/pkt_1/lit_a",
+      "cytat": "art. 225f pkt 1 lit. a",
+      "przed": "dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–14, 17, 17a, 19–23, 27 i 28,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225f@wejdzie_w_zycie",
+      "cytat": "art. 225f",
+      "przed": null,
+      "po": "W Bazie Wstępnej MOS przetwarza się w przypadku:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225f/pkt_1/lit_b",
+      "cytat": "art. 225f pkt 1 lit. b",
+      "przed": "dane i informacje, o których mowa w art. 106 ust. 1 pkt 2–11, ust. 2 i 4– 7,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225f/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 225f pkt 1",
+      "przed": null,
+      "po": "złożenia wniosku o udzielenie zezwolenia na pobyt czasowy:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225f/pkt_1/lit_c",
+      "cytat": "art. 225f pkt 1 lit. c",
+      "przed": "dane i informacje wynikające z dokumentów, o których mowa w art. 106d ust. 2,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225f/pkt_1/lit_a@wejdzie_w_zycie",
+      "cytat": "art. 225f pkt 1 lit. a",
+      "przed": null,
+      "po": "dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–14, 17, 17a, 19–23, 27 i 28,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225f/pkt_1/lit_d",
+      "cytat": "art. 225f pkt 1 lit. d",
+      "przed": "metadane podpisów zaufanych, podpisów osobistych lub kwalifikowanych podpisów elektronicznych użytych do podpisania wniosku o udzielenie zezwolenia oraz do podpisania załączników, o których mowa w art. 106 ust. 2 i 4–7;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225f/pkt_1/lit_b@wejdzie_w_zycie",
+      "cytat": "art. 225f pkt 1 lit. b",
+      "przed": null,
+      "po": "dane i informacje, o których mowa w art. 106 ust. 1 pkt 2–11, ust. 2 i 4– 7,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225f/pkt_2",
+      "cytat": "art. 225f pkt 2",
+      "przed": "złożenia wniosku o udzielenie zezwolenia na pobyt stały:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225f/pkt_1/lit_c@wejdzie_w_zycie",
+      "cytat": "art. 225f pkt 1 lit. c",
+      "przed": null,
+      "po": "dane i informacje wynikające z dokumentów, o których mowa w art. 106d ust. 2,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225f/pkt_2/lit_a",
+      "cytat": "art. 225f pkt 2 lit. a",
+      "przed": "dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–15, 17, 17a, 19, 20–23, 27 i 28,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225f/pkt_1/lit_d@wejdzie_w_zycie",
+      "cytat": "art. 225f pkt 1 lit. d",
+      "przed": null,
+      "po": "metadane podpisów zaufanych, podpisów osobistych lub kwalifikowanych podpisów elektronicznych użytych do podpisania wniosku o udzielenie zezwolenia oraz do podpisania załączników, o których mowa w art. 106 ust. 2 i 4–7;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225f/pkt_2/lit_b",
+      "cytat": "art. 225f pkt 2 lit. b",
+      "przed": "dane oraz informacje dotyczące małżonków cudzoziemców, o których mowa w art. 13 pkt 1–4, 7, 11 i 19,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225f/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 225f pkt 2",
+      "przed": null,
+      "po": "złożenia wniosku o udzielenie zezwolenia na pobyt stały:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225f/pkt_2/lit_c",
+      "cytat": "art. 225f pkt 2 lit. c",
+      "przed": "dane i informacje, o których mowa w art. 203 ust. 1 pkt 3–7,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225f/pkt_2/lit_a@wejdzie_w_zycie",
+      "cytat": "art. 225f pkt 2 lit. a",
+      "przed": null,
+      "po": "dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–15, 17, 17a, 19, 20–23, 27 i 28,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225f/pkt_2/lit_d",
+      "cytat": "art. 225f pkt 2 lit. d",
+      "przed": "dane i informacje wynikające z dokumentów, o których mowa w art. 203d ust. 2,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225f/pkt_2/lit_b@wejdzie_w_zycie",
+      "cytat": "art. 225f pkt 2 lit. b",
+      "przed": null,
+      "po": "dane oraz informacje dotyczące małżonków cudzoziemców, o których mowa w art. 13 pkt 1–4, 7, 11 i 19,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225f/pkt_2/lit_e",
+      "cytat": "art. 225f pkt 2 lit. e",
+      "przed": "metadane podpisów zaufanych, podpisów osobistych lub kwalifikowanych podpisów elektronicznych użytych do podpisania wniosku o udzielenie zezwolenia;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225f/pkt_2/lit_c@wejdzie_w_zycie",
+      "cytat": "art. 225f pkt 2 lit. c",
+      "przed": null,
+      "po": "dane i informacje, o których mowa w art. 203 ust. 1 pkt 3–7,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225f/pkt_3",
+      "cytat": "art. 225f pkt 3",
+      "przed": "złożenia wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225f/pkt_2/lit_d@wejdzie_w_zycie",
+      "cytat": "art. 225f pkt 2 lit. d",
+      "przed": null,
+      "po": "dane i informacje wynikające z dokumentów, o których mowa w art. 203d ust. 2,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225f/pkt_3/lit_a",
+      "cytat": "art. 225f pkt 3 lit. a",
+      "przed": "dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–15, 17, 17a, 19, 20–23, 27 i 28,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225f/pkt_2/lit_e@wejdzie_w_zycie",
+      "cytat": "art. 225f pkt 2 lit. e",
+      "przed": null,
+      "po": "metadane podpisów zaufanych, podpisów osobistych lub kwalifikowanych podpisów elektronicznych użytych do podpisania wniosku o udzielenie zezwolenia;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225f/pkt_3/lit_b",
+      "cytat": "art. 225f pkt 3 lit. b",
+      "przed": "dane i informacje, o których mowa w art. 219 ust. 1 pkt 2–10,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225f/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 225f pkt 3",
+      "przed": null,
+      "po": "złożenia wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225f/pkt_3/lit_c",
+      "cytat": "art. 225f pkt 3 lit. c",
+      "przed": "dane i informacje wynikające z dokumentów, o których mowa w art. 219d ust. 2,",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225f/pkt_3/lit_a@wejdzie_w_zycie",
+      "cytat": "art. 225f pkt 3 lit. a",
+      "przed": null,
+      "po": "dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–15, 17, 17a, 19, 20–23, 27 i 28,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225f/pkt_3/lit_d",
+      "cytat": "art. 225f pkt 3 lit. d",
+      "przed": "metadane podpisów zaufanych, podpisów osobistych lub kwalifikowanych podpisów elektronicznych użytych do podpisania wniosku o udzielenie zezwolenia.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225f/pkt_3/lit_b@wejdzie_w_zycie",
+      "cytat": "art. 225f pkt 3 lit. b",
+      "przed": null,
+      "po": "dane i informacje, o których mowa w art. 219 ust. 1 pkt 2–10,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225g",
+      "cytat": "art. 225g",
+      "przed": "",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225f/pkt_3/lit_c@wejdzie_w_zycie",
+      "cytat": "art. 225f pkt 3 lit. c",
+      "przed": null,
+      "po": "dane i informacje wynikające z dokumentów, o których mowa w art. 219d ust. 2,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225g/ust_1",
+      "cytat": "art. 225g ust. 1",
+      "przed": "Dane i informacje, o których mowa w art. 225d pkt 1, przechowuje się w MOS przez okres 12 lat od dnia przeprowadzenia przez posiadacza indywidualnego konta w MOS ostatniej operacji teleinformatycznej w MOS. Po upływie tego okresu indywidualne konto w MOS jest usuwane automatycznie.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225f/pkt_3/lit_d@wejdzie_w_zycie",
+      "cytat": "art. 225f pkt 3 lit. d",
+      "przed": null,
+      "po": "metadane podpisów zaufanych, podpisów osobistych lub kwalifikowanych podpisów elektronicznych użytych do podpisania wniosku o udzielenie zezwolenia.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225g/ust_2",
+      "cytat": "art. 225g ust. 2",
+      "przed": "Dane i informacje, o których mowa w art. 225d pkt 2–4 i art. 225f, przechowuje się w MOS i Bazie Wstępnej MOS: – po czym są one przekazywane odpowiednio do rejestru, o którym mowa w art. 428 ust. 1 pkt 2 lit. d, e lub f.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225g@wejdzie_w_zycie",
+      "cytat": "art. 225g",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225g/ust_2/pkt_1",
+      "cytat": "art. 225g ust. 2 pkt 1",
+      "przed": "do dnia wydania zaświadczenia potwierdzającego złożenie wniosku o udzielenie zezwolenia na pobyt czasowy, zezwolenia na pobyt stały lub zezwolenia na pobyt rezydenta długoterminowego UE lub",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225g/ust_1@wejdzie_w_zycie",
+      "cytat": "art. 225g ust. 1",
+      "przed": null,
+      "po": "Dane i informacje, o których mowa w art. 225d pkt 1, przechowuje się w MOS przez okres 12 lat od dnia przeprowadzenia przez posiadacza indywidualnego konta w MOS ostatniej operacji teleinformatycznej w MOS. Po upływie tego okresu indywidualne konto w MOS jest usuwane automatycznie.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225g/ust_2/pkt_2",
+      "cytat": "art. 225g ust. 2 pkt 2",
+      "przed": "do czasu pozostawienia wniosku o udzielenie zezwolenia na pobyt czasowy, zezwolenia na pobyt stały lub zezwolenia na pobyt rezydenta długoterminowego UE bez rozpoznania, lub",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225g/ust_2@wejdzie_w_zycie",
+      "cytat": "art. 225g ust. 2",
+      "przed": null,
+      "po": "Dane i informacje, o których mowa w art. 225d pkt 2–4 i art. 225f, przechowuje się w MOS i Bazie Wstępnej MOS: – po czym są one przekazywane odpowiednio do rejestru, o którym mowa w art. 428 ust. 1 pkt 2 lit. d, e lub f.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225g/ust_2/pkt_3",
+      "cytat": "art. 225g ust. 2 pkt 3",
+      "przed": "do dnia wydania postanowienia o odmowie wszczęcia postępowania w sprawie udzielenia zezwolenia na pobyt czasowy, zezwolenia na pobyt stały lub zezwolenia na pobyt rezydenta długoterminowego UE, lub",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225g/ust_2/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 225g ust. 2 pkt 1",
+      "przed": null,
+      "po": "do dnia wydania zaświadczenia potwierdzającego złożenie wniosku o udzielenie zezwolenia na pobyt czasowy, zezwolenia na pobyt stały lub zezwolenia na pobyt rezydenta długoterminowego UE lub",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225g/ust_2/pkt_4",
+      "cytat": "art. 225g ust. 2 pkt 4",
+      "przed": "do dnia wydania postanowienia o zwrocie wniosku o udzielenie zezwolenia na pobyt czasowy, zezwolenia na pobyt stały lub zezwolenia na pobyt rezydenta długoterminowego UE",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225g/ust_2/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 225g ust. 2 pkt 2",
+      "przed": null,
+      "po": "do czasu pozostawienia wniosku o udzielenie zezwolenia na pobyt czasowy, zezwolenia na pobyt stały lub zezwolenia na pobyt rezydenta długoterminowego UE bez rozpoznania, lub",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225h",
+      "cytat": "art. 225h",
+      "przed": "W przypadku nieopatrzenia wniosku o udzielenie zezwolenia na pobyt czasowy, wniosku o udzielenie zezwolenia na pobyt stały lub wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE kwalifikowanym podpisem elektronicznym, podpisem osobistym lub podpisem zaufanym przez cudzoziemca albo osobę, która w imieniu cudzoziemca składa wniosek, dane i informacje, o których mowa w art. 225d pkt 2–4, usuwa się z MOS po upływie 45 dni od dnia przeprowadzenia ostatniej operacji teleinformatycznej na wniosku w MOS.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225g/ust_2/pkt_3@wejdzie_w_zycie",
+      "cytat": "art. 225g ust. 2 pkt 3",
+      "przed": null,
+      "po": "do dnia wydania postanowienia o odmowie wszczęcia postępowania w sprawie udzielenia zezwolenia na pobyt czasowy, zezwolenia na pobyt stały lub zezwolenia na pobyt rezydenta długoterminowego UE, lub",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225i",
+      "cytat": "art. 225i",
+      "przed": "Dane osobowe przetwarzane w MOS i Bazie Wstępnej MOS podlegają zabezpieczeniom zapobiegającym nadużyciom lub niezgodnemu z prawem dostępowi lub przekazywaniu, polegającym co najmniej na:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225g/ust_2/pkt_4@wejdzie_w_zycie",
+      "cytat": "art. 225g ust. 2 pkt 4",
+      "przed": null,
+      "po": "do dnia wydania postanowienia o zwrocie wniosku o udzielenie zezwolenia na pobyt czasowy, zezwolenia na pobyt stały lub zezwolenia na pobyt rezydenta długoterminowego UE",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225i/pkt_1",
+      "cytat": "art. 225i pkt 1",
+      "przed": "dopuszczeniu do przetwarzania danych osobowych wyłącznie osób posiadających pisemne upoważnienie wydane przez administratora danych – w przypadku MOS albo współadministratora danych – w przypadku Bazy Wstępnej MOS;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225h@wejdzie_w_zycie",
+      "cytat": "art. 225h",
+      "przed": null,
+      "po": "W przypadku nieopatrzenia wniosku o udzielenie zezwolenia na pobyt czasowy, wniosku o udzielenie zezwolenia na pobyt stały lub wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE kwalifikowanym podpisem elektronicznym, podpisem osobistym lub podpisem zaufanym przez cudzoziemca albo osobę, która w imieniu cudzoziemca składa wniosek, dane i informacje, o których mowa w art. 225d pkt 2–4, usuwa się z MOS po upływie 45 dni od dnia przeprowadzenia ostatniej operacji teleinformatycznej na wniosku w MOS.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/2013/1650#art_225i/pkt_2",
+      "cytat": "art. 225i pkt 2",
+      "przed": "pisemnym zobowiązaniu się osób upoważnionych do przetwarzania danych osobowych do zachowania ich w poufności.>",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225i@wejdzie_w_zycie",
+      "cytat": "art. 225i",
+      "przed": null,
+      "po": "Dane osobowe przetwarzane w MOS i Bazie Wstępnej MOS podlegają zabezpieczeniom zapobiegającym nadużyciom lub niezgodnemu z prawem dostępowi lub przekazywaniu, polegającym co najmniej na:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225i/pkt_1@wejdzie_w_zycie",
+      "cytat": "art. 225i pkt 1",
+      "przed": null,
+      "po": "dopuszczeniu do przetwarzania danych osobowych wyłącznie osób posiadających pisemne upoważnienie wydane przez administratora danych – w przypadku MOS albo współadministratora danych – w przypadku Bazy Wstępnej MOS;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_225i/pkt_2@wejdzie_w_zycie",
+      "cytat": "art. 225i pkt 2",
+      "przed": null,
+      "po": "pisemnym zobowiązaniu się osób upoważnionych do przetwarzania danych osobowych do zachowania ich w poufności.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_329b",
+      "cytat": "art. 329b",
+      "przed": null,
+      "po": "",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_329b/ust_1",
+      "cytat": "art. 329b ust. 1",
+      "przed": null,
+      "po": "Komendant Główny Straży Granicznej może wystąpić z wnioskiem do Europejskiej Agencji Straży Granicznej i Przybrzeżnej, zwanej dalej „Agencją Frontex”, o koordynację lub organizację operacji powrotowej lub innego działania operacyjnego związanego z wykonywaniem zadań związanych z powrotami, zgodnie z rozporządzeniem (UE) 2019/1896.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_329b/ust_2",
+      "cytat": "art. 329b ust. 2",
+      "przed": null,
+      "po": "Komendant Główny Straży Granicznej wyraża zgodę na przeprowadzenie na terytorium Rzeczypospolitej Polskiej z inicjatywy Agencji Frontex działań, o których mowa w ust. 1.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_329b/ust_3",
+      "cytat": "art. 329b ust. 3",
+      "przed": null,
+      "po": "Komendant Główny Straży Granicznej może wystąpić z wnioskiem do Agencji Frontex o zapewnienie Rzeczypospolitej Polskiej odpowiedniej pomocy technicznej i operacyjnej w postaci interwencji powrotowej, zgodnie z rozporządzeniem (UE) 2019/1896.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_329b/ust_4",
+      "cytat": "art. 329b ust. 4",
+      "przed": null,
+      "po": "Komendant Główny Straży Granicznej wyraża zgodę na udzielenie Rzeczypospolitej Polskiej z inicjatywy Agencji Frontex odpowiedniej pomocy technicznej i operacyjnej w postaci interwencji powrotowej.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_329b/ust_5",
+      "cytat": "art. 329b ust. 5",
+      "przed": null,
+      "po": "Funkcjonariusze straży granicznych i inny personel państw członkowskich Unii Europejskiej oraz personel statutowy stałej służby Europejskiej Straży Granicznej i Przybrzeżnej, będący członkami zespołów składających się z personelu realizującego zadania w dziedzinie powrotów, o których mowa w rozporządzeniu (UE) 2019/1896, wykonują zadania w ramach operacji powrotowych i interwencji powrotowych lub innych działań operacyjnych związanych z powrotami na terytorium Rzeczypospolitej Polskiej na zasadach określonych w rozporządzeniu (UE) 2019/1896, w tym dotyczących użycia środków przymusu bezpośredniego, broni i amunicji.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_329b/ust_6",
+      "cytat": "art. 329b ust. 6",
+      "przed": null,
+      "po": "Upoważnienia do użycia środków przymusu bezpośredniego, broni i amunicji, o których mowa w art. 82 ust. 8 rozporządzenia (UE) 2019/1896, udziela Komendant Główny Straży Granicznej po uzyskaniu zgody ministra właściwego do spraw wewnętrznych.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2013/1650#art_329b/ust_7",
+      "cytat": "art. 329b ust. 7",
+      "przed": null,
+      "po": "Komendant Główny Straży Granicznej uzgadnia plany operacyjne oraz plany powrotowe organizowanych lub koordynowanych przez Agencję Frontex na terytorium Rzeczypospolitej Polskiej operacji powrotowych oraz interwencji powrotowych lub innych działań operacyjnych związanych z wykonywaniem zadań związanych z powrotami.",
+      "slowa": null
+    }
+  ]
+}

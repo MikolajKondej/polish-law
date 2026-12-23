@@ -3,7 +3,7 @@ id: "DU/1999/549"
 adres: "Dz.U. 1999 nr 53 poz. 549"
 tytul: "Ustawa z dnia 21 maja 1999 r. o broni i amunicji."
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 485, z 2025 r. poz. 1795, z 2026 r. poz. 187."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 485, z 2025 r. poz. 1795, z 2026 r. poz. 187, 1646."
 ---
 
 # Ustawa z dnia 21 maja 1999 r. o broni i amunicji.
@@ -23,6 +23,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 485, z 2025 r. poz
 - 2a) broni i amunicji stanowiących uzbrojenie funkcjonariuszy straży granicznych państw członkowskich Unii Europejskiej przebywających na terytorium Rzeczypospolitej Polskiej w związku z wykonywaniem, za zgodą właściwych organów Rzeczypospolitej Polskiej, zadań określonych w przepisach prawa Unii Europejskiej;
 - 2b) broni i amunicji stanowiących uzbrojenie zagranicznych funkcjonariuszy biorących udział we wspólnej operacji, o której mowa w art. 2 pkt 1 ustawy z dnia 7 lutego 2014 r. o udziale zagranicznych funkcjonariuszy lub pracowników we wspólnych operacjach lub wspólnych działaniach ratowniczych na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2018 r. poz. 1802);
 - 2c) broni i amunicji lub ich istotnych części gromadzonych przez Rządową Agencję Rezerw Strategicznych w celu tworzenia, utrzymywania lub udostępnienia rezerw strategicznych lub których zakup, magazynowanie, dystrybucja, wydawanie lub inne zadania zostały powierzone tej Agencji zgodnie z art. 29 lub art. 32 ustawy z dnia 17 grudnia 2020 r. o rezerwach strategicznych (Dz. U. z 2023 r. poz. 294);
+- 2d) broni i amunicji stanowiących uzbrojenie personelu statutowego stałej służby Europejskiej Straży Granicznej i Przybrzeżnej przebywającego na terytorium Rzeczypospolitej Polskiej na podstawie przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/1896 z dnia 13 listopada 2019 r. w sprawie Europejskiej Straży Granicznej i Przybrzeżnej oraz uchylenia rozporządzeń (UE) nr 1052/2013 i (UE) 2016/1624 (Dz. Urz. UE L 295 z 14.11.2019, str. 1);
 - 3) obrotu z zagranicą bronią i amunicją, technologiami i usługami mającymi znaczenie dla obronności, bezpieczeństwa lub ważnych interesów Państwa oraz wytwarzania, przewozu przez terytorium Rzeczypospolitej Polskiej, przywozu z zagranicy i wywozu za granicę broni i amunicji w celach przemysłowych lub handlowych, a także obrotu nimi na podstawie odrębnych przepisów;
 - 4) przemieszczania amunicji przez przedsiębiorców oraz przedsiębiorców zagranicznych, w rozumieniu ustawy z dnia 21 czerwca 2002 r. o materiałach wybuchowych przeznaczonych do użytku cywilnego (Dz. U. z 2022 r. poz. 2378).
 

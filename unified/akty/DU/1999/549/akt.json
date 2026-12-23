@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "1999-05-21",
   "data_wejscia_w_zycie": "2000-03-20",
-  "data_ostatniej_zmiany": "2026-12-08T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 485, z 2025 r. poz. 1795, z 2026 r. poz. 187.",
+  "data_ostatniej_zmiany": "2026-12-22T14:59:35",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 485, z 2025 r. poz. 1795, z 2026 r. poz. 187, 1646.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D19990549Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1999/549/text/U/D19990549Lj.pdf",
-    "sha256": "6e057609e1e18696d2d4059d524dee2e706fe8a8e4810d6f317204a8f3c9ea37",
-    "strony": 46,
-    "jednostek": 610
+    "sha256": "068ebc8c4a87bff59d1e1bdefcf0bce3996c4441320984a376c6f6c2995cc8b9",
+    "strony": 47,
+    "jednostek": 611
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -38,7 +38,7 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 485, z 2025 r. poz. 1795, z 2026 r. poz. 187.",
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 485, z 2025 r. poz. 1795, z 2026 r. poz. 187, 1646.",
     "Nowe brzmienie pkt 1 w ust. w art. 15c wejdzie w życie z dn. 19.05.2028 r. (Dz. U. z 2026 r. poz. 187)."
   ]
 }

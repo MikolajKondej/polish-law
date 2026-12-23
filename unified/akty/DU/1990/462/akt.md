@@ -3,7 +3,7 @@ id: "DU/1990/462"
 adres: "Dz.U. 1990 nr 78 poz. 462"
 tytul: "Ustawa z dnia 12 października 1990 r. o Straży Granicznej."
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 367, 646, 815, 821, 864, 1123, 1281."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 367, 646, 815, 821, 864, 1123, 1281, 1646."
 ---
 
 # Ustawa z dnia 12 października 1990 r. o Straży Granicznej.
@@ -61,7 +61,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 367, 646, 815, 821
   - 14) wykonywanie zadań określonych w innych ustawach.
 - 2a. Straż Graniczna prowadzi postępowania w sprawach rozpoznawania, zapobiegania i wykrywania przestępstw określonych w art. 228, 229 i 231 Kodeksu karnego, popełnionych przez funkcjonariuszy Straży Granicznej w związku z wykonywaniem czynności służbowych.
 - 2b. Straż Graniczna realizuje zadania wynikające z przepisów prawa Unii Europejskiej oraz umów i porozumień międzynarodowych na zasadach i w zakresie w nich określonych.
-- 3. Straż Graniczna w zakresie określonym w ust. 2 i 2a współdziała z właściwymi organami i instytucjami Unii Europejskiej oraz innych państw, a także organizacjami międzynarodowymi, w tym z Międzynarodową Organizacją Policji Kryminalnej – Interpol.
+- 3. Straż Graniczna w zakresie określonym w ust. 2 i 2a współdziała z właściwymi organami i instytucjami Unii Europejskiej oraz innych państw, a także organizacjami międzynarodowymi, w tym z Międzynarodową Organizacją Policji Kryminalnej – Interpol. Współdziałanie obejmuje także przeprowadzanie szkoleń na zasadach wzajemnie ustalonych.
 - 3a. Straż Graniczna realizuje zadania Krajowej Jednostki do spraw Informacji o Pasażerach, określone w ustawie z dnia 9 maja 2018 r. o przetwarzaniu danych dotyczących przelotu pasażera (Dz. U. z 2022 r. poz. 1441 oraz z 2025 r. poz. 1179).
 - 3b. Straż Graniczna realizuje zadania Krajowej Jednostki ds. EES oraz Centralnego Organu Technicznego Krajowego Systemu Informatycznego EES, określone w ustawie z dnia 18 października 2024 r. o udziale Rzeczypospolitej Polskiej w Systemie Wjazdu/Wyjazdu (Dz. U. poz. 1688 oraz z 2025 r. poz. 1794).
 - 4. Straż Graniczna współpracuje z Szefem Krajowego Centrum Informacji Kryminalnych w zakresie niezbędnym do realizacji jego zadań ustawowych.
@@ -103,7 +103,12 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 367, 646, 815, 821
 - 5) sprawowanie nadzoru nad terenowymi organami Straży Granicznej oraz nad ośrodkami szkolenia Straży Granicznej i ośrodkami Straży Granicznej;
 - 6) udział w przygotowaniu projektu budżetu państwa w zakresie dotyczącym Straży Granicznej, zgodnie z odrębnymi przepisami;
 - 7) współdziałanie w zakresie realizowanych zadań z właściwymi organami państwowymi, jednostkami samorządu terytorialnego i organizacjami społecznymi;
-- 8) prowadzenie współpracy z organami i instytucjami Unii Europejskiej oraz organami i instytucjami innych państw właściwymi w sprawach określonych w art. 1 ust. 2 i 2a.
+- 8) prowadzenie współpracy z organami i instytucjami Unii Europejskiej oraz organami i instytucjami innych państw właściwymi w sprawach określonych w art. 1 ust. 2 i 2a;
+- 9) pełnienie funkcji krajowego punktu kontaktowego do spraw komunikacji z Europejską Agencją Straży Granicznej i Przybrzeżnej, zwaną dalej „Agencją Frontex”, o którym mowa w art. 13 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/1896 z dnia 13 listopada 2019 r. w sprawie Europejskiej Straży Granicznej i Przybrzeżnej oraz uchylenia rozporządzeń (UE) nr 1052/2013 i (UE) 2016/1624 (Dz. Urz. UE L 295 z 14.11.2019, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem (UE) 2019/1896”;
+- 10) pełnienie funkcji krajowego ośrodka koordynacji, o którym mowa w art. 21 ust. 1 rozporządzenia (UE) 2019/1896;
+- 11) gromadzenie, przetwarzanie oraz przekazywanie do Agencji Frontex informacji na potrzeby przeprowadzania oceny narażenia, o której mowa w art. 32 rozporządzenia (UE) 2019/1896, a także koordynowanie tego procesu;
+- 12) pełnienie funkcji centralnego organu krajowego, o którym mowa w art. 3 ust. 1 decyzji wykonawczej Komisji (UE) 2020/1567 z dnia 26 października 2020 r. w sprawie wsparcia finansowego na rzecz rozwoju stałej służby Europejskiej Straży Granicznej i Przybrzeżnej (Dz. Urz. UE L 358 z 28.10.2020, str. 59);
+- 13) pełnienie funkcji członka zarządu Agencji Frontex oraz wyznaczanie swojego zastępcy na czas nieobecności na podstawie art. 101 ust. 1 rozporządzenia (UE) 2019/1896.
 
 **Art. 3b.** Funkcjonariusze Straży Granicznej oraz osoby powoływane na stanowiska, o których mowa w art. 3 ust. 2 i 3, art. 3c ust. 2 i 5 oraz art. 5 ust. 2 i 5, a także mianowane na stanowiska dyrektora i zastępcy dyrektora komórki organizacyjnej oraz naczelnika, mogą zostać poddani weryfikacji, o której mowa w art. 11a ust. 3 pkt 2 ustawy z dnia 21 czerwca 1996 r. o szczególnych formach sprawowania nadzoru przez ministra właściwego do spraw wewnętrznych. Weryfikacja, o której mowa w zdaniu pierwszym, może być prowadzona także wobec funkcjonariuszy Straży Granicznej oraz osób zajmujących te stanowiska.
 
@@ -160,7 +165,11 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 367, 646, 815, 821
 - 2) zapewniać warunki niezbędne do sprawnej realizacji zadań przez inspektorów Biura Nadzoru Wewnętrznego, w szczególności przez zapewnienie swobodnego wstępu na teren jednostki organizacyjnej Straży Granicznej, niezwłocznego przedstawiania żądanych informacji i dokumentów, terminowego udzielania ustnych i pisemnych wyjaśnień, a także udostępnianie niezbędnych urządzeń technicznych i zapewnienie dostępu do Internetu oraz, w miarę możliwości, oddzielnego pomieszczenia z odpowiednim wyposażeniem;
 - 3) przekazywać dane funkcjonariuszy Straży Granicznej objętych weryfikacją, o której mowa w art. 11a ust. 3 pkt 2 ustawy z dnia 21 czerwca 1996 r. o szczególnych formach sprawowania nadzoru przez ministra właściwego do spraw wewnętrznych, najpóźniej w terminie 14 dni przed planowanym:
   - a) powołaniem na stanowiska komendantów i ich zastępców, dyrektorów i zastępców dyrektorów komórek organizacyjnych oraz naczelników,
-  - b) oddelegowaniem do pełnienia służby lub wykonywaniem zadań poza granicami kraju na okres przekraczający 14 dni, z wyłączeniem oddelegowania do pełnienia służby poza granicami państwa w kontyngencie Straży Granicznej, o którym mowa w art. 147c pkt 3a,
+  - b) delegowaniem do pełnienia służby poza granicami państwa na okres przekraczający 30 dni lub wykonywaniem zadań poza granicami państwa przez okres przekraczający 30 dni, z wyłączeniem delegowania lub wykonywania zadań poza granicami państwa:
+    - – do pełnienia służby poza granicami państwa w kontyngencie Straży Granicznej, o którym mowa w art. 147c pkt 3a,
+    - – do stałej służby Europejskiej Straży Granicznej i Przybrzeżnej, o której mowa w art. 147o ust. 1,
+    - – związanego z obsługą sprzętu technicznego udostępnianego Agencji Frontex, o której mowa w art. 147p ust. 2,
+    - – do wykonywania obowiązków służbowych na terytorium innego państwa członkowskiego Unii Europejskiej, o których mowa w art. 147s,
   - c) wystąpieniem o mianowanie na stopnie generała brygady Straży Granicznej (kontradmirała Straży Granicznej) oraz generała dywizji Straży Granicznej (wiceadmirała Straży Granicznej),
   - d) wystąpieniem o przedterminowe mianowanie w korpusie oficerów w Straży Granicznej,
   - e) wystąpieniem o wyróżnienie, na wniosek ministra właściwego do spraw wewnętrznych, orderami i odznaczeniami, o których mowa w ustawie z dnia 16 października 1992 r. o orderach i odznaczeniach (Dz. U. z 2023 r. poz. 2053),
@@ -459,7 +468,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 367, 646, 815, 821
   - 2) posiadają zabezpieczenia techniczne i organizacyjne uniemożliwiające wykorzystanie danych niezgodnie z celem ich uzyskania;
   - 3) jest to uzasadnione specyfiką lub zakresem wykonywanych zadań albo prowadzonej działalności.
 - 10. Przetwarzanie informacji, w tym danych osobowych, przez Straż Graniczną może mieć charakter niejawny, odbywać się bez zgody i wiedzy osoby, której dotyczą, oraz z wykorzystaniem środków technicznych.
-- 11. Komendant Główny Straży Granicznej jest administratorem danych osobowych przetwarzanych przez Straż Graniczną w celu realizacji ustawowych zadań.
+- 11. Komendant Główny Straży Granicznej jest administratorem danych osobowych przetwarzanych przez Straż Graniczną w celu realizacji ustawowych zadań oraz danych osobowych, o których mowa w art. 89 ust. 1 rozporządzenia (UE) 2019/1896.
 - 12. Komendant Główny Straży Granicznej może upoważnić do przetwarzania danych osobowych, o których mowa w ust. 11, komendantów oddziałów Straży Granicznej, komendantów placówek i dywizjonów Straży Granicznej, Rektora-Komendanta WSSG, Komendanta BSWSG, komendantów ośrodków szkolenia Straży Granicznej, komendantów ośrodków Straży Granicznej oraz kierowników komórek organizacyjnych Komendy Głównej Straży Granicznej.
 - 13. Komendant Główny Straży Granicznej może upoważnić osoby, o których mowa w ust. 12, do udzielania i cofania, w jego imieniu, upoważnień do przetwarzania danych osobowych, o których mowa w ust. 11, podległym im pracownikom i funkcjonariuszom Straży Granicznej.
 - 14. Wyłączenia wynikające z przepisów o ochronie danych osobowych nie naruszają prawa osoby do ubiegania się o informacje jej dotyczące, w formie podania o zaświadczenie, jeżeli osoba wykaże interes prawny w urzędowym potwierdzeniu określonych faktów lub stanu prawnego.
@@ -950,7 +959,7 @@ i pododdziałami Sił Zbrojnych”.
   - 1) współpracę z innymi podmiotami realizującymi zadania w zakresie zapewnienia bezpieczeństwa i porządku publicznego oraz bezpieczeństwa państwa;
   - 2) udział w działaniach związanych z reagowaniem w przypadku wystąpienia sytuacji kryzysowych, w tym zdarzeń o charakterze terrorystycznym;
   - 3) wykonywanie działań na rzecz innych organów, instytucji i służb w celu ochrony porządku publicznego, ratowania życia lub zdrowia, zapobiegania i likwidacji skutków zagrożeń dla mienia w znacznych rozmiarach i środowiska naturalnego, prowadzenia akcji ratowniczych w czasie pożarów, klęsk żywiołowych lub likwidacji miejscowych zagrożeń, a także ćwiczeń lub szkoleń organizowanych w tym celu;
-  - 4) współpracę z Europejską Agencją Straży Granicznej i Przybrzeżnej (Frontex) w zakresie wykonywania wspólnych operacji, w szczególności poza granicami Rzeczypospolitej Polskiej;
+  - 4) współpracę z Agencją Frontex w zakresie wykonywania wspólnych operacji, w szczególności poza granicami Rzeczypospolitej Polskiej;
   - 5) współpracę z właściwymi władzami lotniczymi oraz innymi organami, służbami lub instytucjami państwowymi realizującymi zadania w zakresie lotnictwa;
   - 6) udział w pracach Komisji Badania Wypadków Lotniczych Lotnictwa Państwowego;
   - 7) prowadzenie badań incydentów lotniczych Lotnictwa Straży Granicznej, od badania których odstąpiła Komisja Badania Wypadków Lotniczych Lotnictwa Państwowego.
@@ -1649,8 +1658,8 @@ a także przestrzegać zasad etyki funkcjonariusza Straży Granicznej.”.
 
 - 1. Funkcjonariusz może być przeniesiony do pełnienia służby albo delegowany do czasowego pełnienia służby w innej jednostce organizacyjnej Straży Granicznej lub innej miejscowości z urzędu lub na własną prośbę.
 - 2. Funkcjonariusz może być delegowany do czasowego pełnienia służby:
-  - 1) na terytorium innego państwa członkowskiego Unii Europejskiej w ramach wykonywania zadań określonych w przepisach prawa Unii Europejskiej lub umowach międzynarodowych wiążących Rzeczpospolitą Polską;
-  - 2) na terytorium państw nienależących do Unii Europejskiej w ramach wykonywania zadań określonych w umowach międzynarodowych wiążących Rzeczpospolitą Polską, za jego pisemną zgodą.
+  - 1) na terytorium innego państwa członkowskiego Unii Europejskiej lub państwa, które w pełni stosuje dorobek Schengen, w ramach wykonywania zadań określonych w przepisach prawa Unii Europejskiej lub umowach międzynarodowych wiążących Rzeczpospolitą Polską;
+  - 2) na terytorium państw nienależących do Unii Europejskiej w ramach wykonywania zadań określonych w umowach międzynarodowych wiążących Rzeczpospolitą Polską lub wynikających z udziału Straży Granicznej w programach lub projektach realizowanych z wykorzystaniem środków finansowych pochodzących z budżetu Unii Europejskiej lub innych źródeł zagranicznych, za jego pisemną zgodą.
 - 3. Delegowanie, o którym mowa w ust. 1 i ust. 2 pkt 1, jeżeli następuje z urzędu nie może przekraczać łącznie 6 miesięcy w okresie 2 lat, chyba że funkcjonariusz wyraża zgodę na dłuższe delegowanie w tym okresie.
 - 3a. Okres 2 lat, o którym mowa w ust. 3, liczy się od dnia, w którym rozpoczęło się pierwsze delegowanie.
 - 3b. W okresie 2 lat od dnia przeniesienia z urzędu do pełnienia służby w innej jednostce organizacyjnej Straży Granicznej lub innej miejscowości, funkcjonariusz może być, po raz kolejny, przeniesiony do pełnienia służby w innej jednostce organizacyjnej Straży Granicznej lub innej miejscowości, tylko za jego pisemną zgodą.
@@ -1658,12 +1667,14 @@ a także przestrzegać zasad etyki funkcjonariusza Straży Granicznej.”.
 - 4. Do przenoszenia lub delegowania funkcjonariusza właściwi są:
   - 1) Komendant Główny Straży Granicznej:
     - a) na terytorium Rzeczypospolitej Polskiej,
-    - b) na terytorium innych państw członkowskich Unii Europejskiej w ramach wykonywania zadań, o których mowa w ust. 2 pkt 1, w przypadku gdy zadania te wykonują funkcjonariusze pełniący służbę w Komendzie Głównej Straży Granicznej, funkcjonariusze więcej niż jednego oddziału Straży Granicznej lub gdy Komendant Główny Straży Granicznej tak zdecyduje,
+    - b) na terytorium innych państw członkowskich Unii Europejskiej lub państw, które w pełni stosują dorobek Schengen, w ramach wykonywania zadań, o których mowa w ust. 2 pkt 1, w przypadku gdy zadania te wykonują funkcjonariusze pełniący służbę w Komendzie Głównej Straży Granicznej, funkcjonariusze więcej niż jednego oddziału Straży Granicznej lub gdy Komendant Główny Straży Granicznej tak zdecyduje,
     - c) na terytorium państw nienależących do Unii Europejskiej w ramach wykonywania zadań, o których mowa w ust. 2 pkt 2;
   - 2) komendant oddziału Straży Granicznej:
     - a) w ramach terytorialnego zasięgu działania oddziału Straży Granicznej,
     - b) na terytorium innych państw członkowskich Unii Europejskiej w ramach wykonywania zadań, o których mowa w ust. 2 pkt 1, w przypadku gdy zadania te wykonują podlegli mu funkcjonariusze;
   - 3) Komendant BSWSG na terytorium Rzeczypospolitej Polskiej w odniesieniu do podległych mu funkcjonariuszy BSWSG.
+- 4a. Do delegowania funkcjonariusza w ramach działań przeprowadzanych, inicjowanych, koordynowanych lub wspieranych przez Agencję Frontex, zgodnie z rozporządzeniem (UE) 2019/1896, stosuje się wysokość stawek diet dziennych określonych w przepisach Unii Europejskiej, odpowiadających pełnej wysokości diet dziennych przewidzianych w przypadku podróży służbowych urzędników i innych pracowników Unii Europejskiej w państwach członkowskich Unii Europejskiej, w przypadku zapewnienia ich finansowania przez Agencję Frontex.
+- 4b. Funkcjonariuszowi, który w związku z delegowaniem odbywającym się na zasadach, o których mowa w ust. 4a, pełni służbę poza granicami Rzeczypospolitej Polskiej, przysługuje świadczenie finansowe w celu zapewnienia wspólnego wyjazdu za granicę z małżonkiem oraz dziećmi: własnymi, małżonka, przysposobionymi oraz wziętymi na utrzymanie i wychowanie w ramach rodzin zastępczych, rodzinnych domów dziecka – w wieku do 18 lat bądź będącymi w wieku określonym odrębnymi przepisami, dotyczącymi zasiłków rodzinnych i pielęgnacyjnych – w wysokości określonej przepisami Unii Europejskiej, w przypadku zapewnienia finansowania tego świadczenia przez Agencję Frontex.
 - 5. Minister właściwy do spraw wewnętrznych określi, w drodze rozporządzenia, należności i świadczenia przysługujące funkcjonariuszom delegowanym do pełnienia służby poza granicami państwa, uwzględniając:
   - 1) charakter lub zakres zadań wykonywanych przez funkcjonariusza;
   - 2) rodzaje, warunki przyznawania oraz wysokość dodatkowych świadczeń związanych z delegowaniem;
@@ -2193,7 +2204,7 @@ zaopatrzeniowym”.
 **Art. 75b.**
 
 - 1. Funkcjonariuszowi, w celu ochrony jego życia i zdrowia, zapewnia się bezpieczne i higieniczne warunki służby.
-- 2. W sprawach bezpieczeństwa i higieny służby stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 207 § 2 pkt 7, art. 209¹ § 4, art. 228 § 1 i 2, art. 229 § 1–1², 4a i 8 w zakresie niedotyczącym wskazówek metodycznych w sprawie przeprowadzania badań profilaktycznych pracowników oraz dokumentowania i kontroli badań okresowych i kontrolnych, art. 230–232, art. 234 § 1–3¹, art. 235–235², art. 237–237², art. 237⁷ § 1 pkt 1 i § 2–4, art. 237⁸ § 1, art. 237¹¹ § 4 oraz art. 23711a § 4.
+- 2. W sprawach bezpieczeństwa i higieny służby stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 207 § 2 pkt 7, art. 209¹ § 4, art. 228 § 1 i 2, art. 229 § 1–1², 4a i 8 w zakresie niedotyczącym wskazówek metodycznych w sprawie przeprowadzania badań profilaktycznych pracowników oraz dokumentowania i kontroli badań okresowych i kontrolnych, art. 230–232, art. 234 § 1–3¹, art. 235–235², art. 237–237², art. 237⁷ § 1 pkt 1 i § 2–4, art. 237⁸ § 1, art. 237¹¹ § 4 oraz art. 237¹¹ᵃ § 4.
 - 3. Przepisów art. 209², art. 209³ i art. 210 § 1–5 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy nie stosuje się do wykonywanych przez funkcjonariusza zadań określonych w:
   - 1) art. 1 ust. 2 pkt 1, 2, 4–5b, 5d, 7, 10, 12–13a oraz ust. 2a;
   - 2) art. 1 ust. 2 pkt 14 i ust. 3, jeżeli charakter tych działań ma związek z zadaniami określonymi w pkt 1.
@@ -2409,7 +2420,7 @@ zaopatrzeniowym”.
 
 **Art. 89d.**
 
-- 1. Funkcjonariuszowi, który wyjeżdża za granicę wspólnie z małżonkiem przeniesionym do pełnienia służby albo pracy w przedstawicielstwie dyplomatycznym, misji dyplomatycznej, urzędzie konsularnym, organach i instytucjach Unii Europejskiej lub instytucie polskim, właściwy przełożony, o którym mowa w art. 36 ust. 1, udziela, na wniosek tego funkcjonariusza, urlopu bezpłatnego na czas trwania tej służby albo pracy.
+- 1. Funkcjonariuszowi, który wyjeżdża za granicę wspólnie z małżonkiem przeniesionym do pełnienia służby albo pracy w przedstawicielstwie dyplomatycznym, misji dyplomatycznej, urzędzie konsularnym, organach i instytucjach Unii Europejskiej lub instytucie polskim albo zatrudnionym w Agencji Frontex w charakterze personelu statutowego stałej służby Europejskiej Straży Granicznej i Przybrzeżnej, właściwy przełożony, o którym mowa w art. 36 ust. 1, udziela, na wniosek tego funkcjonariusza, urlopu bezpłatnego na czas trwania tej służby albo pracy.
 - 2. Funkcjonariusz jest obowiązany zgłosić się do służby w terminie jednego miesiąca od dnia powrotu z zagranicy po zakończeniu służby lub pracy za granicą przez jego małżonka. Funkcjonariusz ten obejmuje stanowisko służbowe zajmowane przed urlopem lub inne stanowisko równorzędne.
 
 **Art. 89e.** Urlopów, o których mowa w art. 89a ust. 1, art. 89c ust. 1 i art. 89d ust. 1, udziela się w drodze rozkazu personalnego.
@@ -2909,7 +2920,7 @@ fałszywego oświadczenia.”; klauzula ta zastępuje pouczenie przez organ o od
 
 - 1. W zakresie odbywania przez funkcjonariuszy zagranicznych podróży służbowych stosuje się odpowiednio przepisy w sprawie wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce budżetowej z tytułu podróży służbowej poza granicami kraju wydane na podstawie art. 77⁵ § 2 Kodeksu pracy.
 - 2. W przypadku zagranicznych podróży służbowych odbywanych przez funkcjonariuszy w ramach programów i projektów realizowanych przez Straż Graniczną z wykorzystaniem środków finansowych pochodzących z budżetu Unii Europejskiej lub innych źródeł zagranicznych niepodlegających zwrotowi stosuje się odpowiednio rozwiązania obowiązujące dla tych programów i projektów.
-- 3. Do zagranicznych podróży służbowych odbywanych przez funkcjonariuszy w ramach działań przeprowadzanych przez Europejską Agencję Zarządzania Współpracą Operacyjną na Zewnętrznych Granicach Państw Członkowskich Unii Europejskiej, zwaną dalej „Agencją Frontex”, zgodnie z rozporządzeniem Rady (WE) nr 2007/2004 z dnia 26 października 2004 r. ustanawiającym Europejską Agencję Zarządzania Współpracą Operacyjną na Zewnętrznych Granicach Państw Członkowskich Unii Europejskiej (Dz. Urz. UE L 349 z 25.11.2004, str. 1, z późn. zm.), zwanym dalej „rozporządzeniem nr 2007/2004”, stosuje się wysokość stawek diet dziennych określonych w przepisach Unii Europejskiej, odpowiadających pełnej wysokości diet dziennych przewidzianych w przypadku podróży służbowych urzędników i innych pracowników Wspólnot Europejskich w państwach członkowskich, w przypadku zapewnienia ich finansowania przez Agencję Frontex.
+- 3. Do zagranicznych podróży służbowych odbywanych przez funkcjonariuszy w ramach działań przeprowadzanych, inicjowanych, koordynowanych lub wspieranych przez Agencję Frontex, zgodnie z rozporządzeniem (UE) 2019/1896, stosuje się wysokość stawek diet dziennych określonych w przepisach Unii Europejskiej, odpowiadających pełnej wysokości diet dziennych przewidzianych w przypadku podróży służbowych urzędników i innych pracowników Unii Europejskiej w państwach członkowskich Unii Europejskiej, w przypadku zapewnienia ich finansowania przez Agencję Frontex.
 - 4. Przepisy ust. 2 i 3 stosuje się odpowiednio do pracowników Straży Granicznej, jeżeli odbywają zagraniczne podróże służbowe określone w tych przepisach.
 
 **Art. 117b.**
@@ -3043,10 +3054,10 @@ fałszywego oświadczenia.”; klauzula ta zastępuje pouczenie przez organ o od
 
 - 1. Miesięczne uposażenie funkcjonariusza za okres ustalony przepisami Kodeksu pracy jako okres urlopu macierzyńskiego, okres urlopu na warunkach urlopu macierzyńskiego, okres uzupełniającego urlopu macierzyńskiego oraz okres urlopu ojcowskiego wynosi 100 % uposażenia, o którym mowa w art. 125 ust. 1.
 - 2. Miesięczne uposażenie funkcjonariusza za okres ustalony przepisami Kodeksu pracy jako okres urlopu rodzicielskiego wynosi 70 % miesięcznego uposażenia, o którym mowa w art. 125 ust. 1.
-- 3. Funkcjonariusz – kobieta, niepóźniej niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 1821a § 4 Kodeksu pracy, przysługującego ojcu dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 125 ust. 1.
-- 4. Funkcjonariusz, niepóźniej niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 1821a § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 125 ust. 1.
-- 5. W przypadku złożenia wniosku, o którym mowa w ust. 3, funkcjonariusz – kobieta może dzielić się z ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 1821a § 4 Kodeksu pracy. Przepis stosuje się odpowiednio do wniosku, o którym mowa w ust. 4.
-- 6. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej funkcjonariuszowi – ojcu dziecka, o której mowa w art. 1821a § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 125 ust. 1.
+- 3. Funkcjonariusz – kobieta, niepóźniej niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹ᵃ § 4 Kodeksu pracy, przysługującego ojcu dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 125 ust. 1.
+- 4. Funkcjonariusz, niepóźniej niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹ᵃ § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 125 ust. 1.
+- 5. W przypadku złożenia wniosku, o którym mowa w ust. 3, funkcjonariusz – kobieta może dzielić się z ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182¹ᵃ § 4 Kodeksu pracy. Przepis stosuje się odpowiednio do wniosku, o którym mowa w ust. 4.
+- 6. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej funkcjonariuszowi – ojcu dziecka, o której mowa w art. 182¹ᵃ § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 125 ust. 1.
 - 7. W przypadku niewykorzystania przez funkcjonariusza ani jednego dnia urlopu rodzicielskiego w pierwszym roku życia dziecka uposażenie za okres urlopu rodzicielskiego przysługuje w wysokości 70 % miesięcznego uposażenia, o którym mowa w art. 125 ust. 1.
 - 8. W przypadku niewykorzystania ani jednego dnia urlopu rodzicielskiego w pierwszym roku życia dziecka, funkcjonariuszowi przysługuje jednorazowe wyrównanie pobranego uposażenia za okres urlopu macierzyńskiego do wysokości 100 % miesięcznego uposażenia, o którym mowa w art. 125 ust. 1.
 - 9. Jednorazowe wyrównanie uposażenia, o którym mowa w ust. 8, następuje na wniosek funkcjonariusza.
@@ -3925,26 +3936,38 @@ fałszywego oświadczenia.”; klauzula ta zastępuje pouczenie przez organ o od
 
 **Art. 147n.** Wydatki związane z utworzeniem kontyngentów i ich użyciem poza granicami państwa finansowane są z budżetu państwa, w części, której dysponentem jest minister właściwy do spraw wewnętrznych.
 
-## Rozdział 14b **Udział Straży Granicznej we wspólnych działaniach koordynowanych przez Europejską Agencję Zarządzania Współpracą Operacyjną na Zewnętrznych Granicach Państw Członkowskich Unii Europejskiej**
+## Rozdział 14b **Udział Straży Granicznej w działaniach Agencji Frontex**
 
 **Art. 147o.**
 
-- 1. Funkcjonariusze wchodzący w skład krajowej rezerwy ekspertów mogą zostać delegowani do europejskich zespołów straży granicznej w rozumieniu rozporządzenia nr 2007/2004 w celu udziału:
-  - 1) w szybkich interwencjach realizowanych przez zespoły szybkiej interwencji na granicy utworzone i działające zgodnie z rozporządzeniem (WE) nr 863/2007 Parlamentu Europejskiego i Rady z dnia 11 lipca 2007 r. ustanawiającym mechanizm tworzenia zespołów szybkiej interwencji na granicy oraz zmieniającym rozporządzenie Rady (WE) nr 2007/2004 w odniesieniu do tego mechanizmu i określającym uprawnienia i zadania zaproszonych funkcjonariuszy (Dz. Urz. UE L 199 z 31.07.2007, str. 30, z późn. zm.), zwanym dalej „rozporządzeniem nr 863/2007”;
-  - 2) we wspólnych operacjach i projektach pilotażowych przeprowadzanych zgodnie z rozporządzeniem nr 2007/2004.
+- 1. Komendant Główny Straży Granicznej organizuje i utrzymuje krajową rezerwę ekspertów, składającą się z funkcjonariuszy oraz pracowników Straży Granicznej, którzy mogą zostać delegowani do stałej służby Europejskiej Straży Granicznej i Przybrzeżnej w celu udziału w:
+  – na zasadach określonych w rozporządzeniu (UE) 2019/1896.
+  - 1) projektach pilotażowych, wspólnych operacjach i szybkich interwencjach na granicy,
+  - 2) operacjach i interwencjach powrotowych lub innych działaniach operacyjnych związanych z wykonywaniem zadań związanych z powrotami,
+  - 3) innych działaniach w państwach członkowskich Unii Europejskiej, w szczególności w zespołach wspierających zarządzanie migracjami, w tym na obszarach hotspotów, lub w państwach trzecich
 - 2. Komendant Główny Straży Granicznej określa, w drodze decyzji, skład krajowej rezerwy ekspertów, o której mowa w ust. 1.
-- 3. Komendant Główny Straży Granicznej deleguje lub odmawia delegowania funkcjonariusza do europejskich zespołów straży granicznej, na zasadach określonych odpowiednio w rozporządzeniu nr 863/2007 albo rozporządzeniu nr 2007/2004.
+- 3. Komendant Główny Straży Granicznej deleguje albo odmawia delegowania funkcjonariusza lub pracownika Straży Granicznej do stałej służby Europejskiej Straży Granicznej i Przybrzeżnej.
+- 4. Do funkcjonariusza, o którym mowa w ust. 3, nie stosuje się przepisów art. 40 ust. 2 pkt 2 w zakresie uzyskania pisemnej zgody oraz art. 40 ust. 3 i 3a.
+- 5. Komendant Główny Straży Granicznej opiniuje plany operacyjne organizowanych lub koordynowanych przez Agencję Frontex działań poza terytorium Rzeczypospolitej Polskiej na podstawie art. 38 ust. 2 rozporządzenia (UE) 2019/1896.
 
 **Art. 147p.**
 
-- 1. Komendant Główny Straży Granicznej może udostępnić Agencji Frontex sprzęt techniczny będący w zarządzie Straży Granicznej w celu włączenia do centralnego rejestru dostępnego wyposażenia technicznego oraz wykorzystania w trakcie wspólnych działań koordynowanych przez Agencję Frontex, zgodnie z rozporządzeniem nr 2007/2004, w tym poza granicami państwa.
+- 1. Komendant Główny Straży Granicznej wnosi wkład do rezerwy wyposażenia technicznego oraz udostępnia Agencji Frontex sprzęt techniczny będący w zarządzie Straży Granicznej w celu wykorzystania w trakcie działań organizowanych i koordynowanych przez Agencję Frontex, na zasadach określonych w art. 64 rozporządzenia (UE) 2019/1896, w tym poza terytorium Rzeczypospolitej Polskiej.
 - 2. Komendant Główny Straży Granicznej może delegować funkcjonariuszy lub pracowników do obsługi sprzętu, o którym mowa w ust. 1.
+
+**Art. 147pa.** Komendant Główny Straży Granicznej deleguje albo odmawia delegowania funkcjonariusza lub pracownika Straży Granicznej jako eksperta krajowego lub urzędnika łącznikowego do Agencji Frontex.
+
+**Art. 147pb.**
+
+- 1. Pracownik Straży Granicznej, o którym mowa w art. 147o ust. 1 oraz art. 147pa, w okresie delegowania zachowuje wynagrodzenie przysługujące mu na zajmowanym stanowisku służbowym oraz należności i świadczenia wynikające ze stosunku pracy. Przepisy art. 40 ust. 4a i 4b oraz przepisy wydane na podstawie art. 40 ust. 5 stosuje się odpowiednio.
+- 2. Wynagrodzenie oraz należności i świadczenia, o których mowa w ust. 1, wypłaca jednostka organizacyjna Straży Granicznej zatrudniająca pracownika Straży Granicznej.
 
 **Art. 147r.**
 
-- 1. W czasie delegowania funkcjonariusze i pracownicy wykonują polecenia właściwych przełożonych przyjmującego państwa członkowskiego Unii Europejskiej.
+- 1. W czasie delegowania funkcjonariusze i pracownicy wykonują polecenia właściwych przełożonych przyjmującego państwa członkowskiego Unii Europejskiej albo państwa trzeciego.
 - 2. Do delegowanych funkcjonariuszy przepisy art. 147h i art. 147j ust. 2 stosuje się odpowiednio.
-- 3. Delegowanie pracownika do wykonywania zajęć poza siedzibą urzędu, w którym wykonuje on pracę, następuje na podstawie odrębnych przepisów.
+- 2a. Do delegowanych pracowników Straży Granicznej przepisy art. 147h ust. 2 i art. 147j ust. 2–2f stosuje się odpowiednio.
+- 3. (uchylony)
 
 ## Rozdział 14c **Udział Straży Granicznej we współpracy transgranicznej państw członkowskich Unii Europejskiej**
 

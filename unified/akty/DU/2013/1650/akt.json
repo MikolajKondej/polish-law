@@ -8,21 +8,21 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2013-12-12",
   "data_wejscia_w_zycie": "2014-05-01",
-  "data_ostatniej_zmiany": "2026-08-12T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1079, 1794, z 2026 r. poz. 203.",
+  "data_ostatniej_zmiany": "2026-12-15T00:00:00",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1079, 1794, z 2026 r. poz. 203, 1646.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20131650Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2013/1650/text/U/D20131650Lj.pdf",
-    "sha256": "c9988fed9e9fb4576423ccfcb1f168f697178be92412ae37d011095c1b455c5a",
-    "strony": 495,
-    "jednostek": 5810
+    "sha256": "7bcca8be713843a39f13c5765b671051515d89b64ca2fbe967d1b44b34f1f3d0",
+    "strony": 496,
+    "jednostek": 5821
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
     {
       "numer": 1,
-      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia: 1) dyrektywy Rady 2001/40/WE z dnia 28 maja 2001 r. w sprawie wzajemnego uznawania decyzji o wydalaniu obywateli państw trzecich (Dz. Urz. WE L 149 z 02.06.2001, str. 34; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 19, t. 4, str. 107); 2) dyrektywy Rady 2001/51/WE z dnia 28 czerwca 2001 r. uzupełniającej postanowienia art. 26 Konwencji Wykonawczej do Układu z Schengen z dnia 14 czerwca 1985 r. (Dz. Urz. WE L 187 z 10.07.2001, str. 45; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 19, t. 4, str. 160); 3) dyrektywy Rady 2003/86/WE z dnia 22 września 2003 r. w sprawie prawa do łączenia rodzin (Dz. Urz. UE L 251 z 03.10.2003, str. 12, z późn. zm.); 4) dyrektywy Rady 2003/110/UE z dnia 25 listopada 2003 r. w sprawie pomocy w przypadkach tranzytu do celów deportacji drogą powietrzną (Dz. Urz. UE L 321 z 06.12.2003, str. 26, z późn. zm.); 5) dyrektywy Rady 2003/109/WE z dnia 25 listopada 2003 r. dotyczącej statusu obywateli państw trzecich będących rezydentami długoterminowymi (Dz. Urz. UE L 16 z 23.01.2004, str. 44, z późn. zm.); 6) dyrektywy Rady 2004/81/WE z dnia 29 kwietnia 2004 r. w sprawie dokumentu pobytowego wydawanego obywatelom państw trzecich, którzy są ofiarami handlu ludźmi lub wcześniej byli przedmiotem działań ułatwiających nielegalną imigrację, którzy współpracują z właściwymi organami (Dz. Urz. UE L 261 z 06.08.2004, str. 19, z późn. zm.); 7) (uchylony) 8) (uchylony) 9) dyrektywy Parlamentu Europejskiego i Rady 2008/115/WE z dnia 16 grudnia 2008 r. w sprawie wspólnych norm i procedur stosowanych przez państwa członkowskie w odniesieniu do powrotów nielegalnie przebywających obywateli państw trzecich (Dz. Urz. UE L 348 z 24.12.2008, str. 98); 10) (uchylony)"
+      "tekst": "Niniejsza ustawa dokonuje w zakresie swojej regulacji wdrożenia: 1) dyrektywy Rady 2001/40/WE z dnia 28 maja 2001 r. w sprawie wzajemnego uznawania decyzji o wydalaniu obywateli państw trzecich (Dz. Urz. WE L 149 z 02.06.2001, str. 34; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 19, t. 4, str. 107); 2) dyrektywy Rady 2001/51/WE z dnia 28 czerwca 2001 r. uzupełniającej postanowienia art. 26 Konwencji Wykonawczej do Układu z Schengen z dnia 14 czerwca 1985 r. (Dz. Urz. WE L 187 z 10.07.2001, str. 45; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 19, t. 4, str. 160); 3) dyrektywy Rady 2003/86/WE z dnia 22 września 2003 r. w sprawie prawa do łączenia rodzin (Dz. Urz. UE L 251 z 03.10.2003, str. 12, z późn. zm.); 4) dyrektywy Rady 2003/110/UE z dnia 25 listopada 2003 r. w sprawie pomocy w przypadkach tranzytu do celów deportacji drogą powietrzną (Dz. Urz. UE L 321 z 06.12.2003, str. 26, z późn. zm.); 5) dyrektywy Rady 2003/109/WE z dnia 25 listopada 2003 r. dotyczącej statusu obywateli państw trzecich będących rezydentami długoterminowymi (Dz. Urz. UE L 16 z 23.01.2004, str. 44, z późn. zm.); 6) dyrektywy Rady 2004/81/WE z dnia 29 kwietnia 2004 r. w sprawie dokumentu pobytowego wydawanego obywatelom państw trzecich, którzy są ofiarami handlu ludźmi lub wcześniej byli przedmiotem działań ułatwiających nielegalną imigrację, którzy współpracują z właściwymi organami (Dz. Urz. UE L 261 z 06.08.2004, str. 19, z późn. zm.); 7) (uchylony) 8) (uchylony) 9) dyrektywy Parlamentu Europejskiego i Rady 2008/115/WE z dnia 16 grudnia 2008 r. w sprawie wspólnych norm i procedur stosowanych przez państwa członkowskie w odniesieniu do powrotów nielegalnie przebywających obywateli państw trzecich (Dz. Urz. UE L 348 z 24.12.2008, str. 98); 10) (uchylony) 11) dyrektywy Parlamentu Europejskiego i Rady 2009/52/WE z dnia 18 czerwca 2009 r. przewidującej minimalne normy w odniesieniu do kar i środków stosowanych wobec"
     },
     {
       "numer": 3,
@@ -118,11 +118,11 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1079, 1794, z 2026 r. poz. 203.",
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1079, 1794, z 2026 r. poz. 203, 1646.",
     "Dodany pkt 2a w art. 3 wejdzie w życie z dniem określonym w komunikacie, o którym mowa w art. 17 ustawy z dn. 21.11.2025 r. o zmianie ustawy",
     "(Dz. U. poz. 1794).",
-    "Dodany pkt 5d w art. 3 wejdzie w życie z dniem określonym w komunikacie, o którym mowa w art. 17 ustawy z dn. 21.11.2025 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw (Dz. U. poz. 1794).",
-    "Dodany ust. 4 w art. 7 wejdzie w życie z dniem określonym w komunikacie, o",
+    "Dodany pkt 5d w art. 3 wejdzie w życie z dniem określonym w komunikacie, o którym mowa w art. 17 ustawy z dn. 21.11.2025 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw (Dz. U. poz.",
+    "Dodany ust. 4 w art. 7 wejdzie w życie z dniem",
     "Nowe brzmienie pkt 11, 17 i 18 oraz dodane pkt 17a i 17b w art. 13 wejdą w życie z dniem określonym w komunikacie, o którym mowa w art. 17 ustawy z dn. 21.11.2025 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw (Dz. U. poz. 1794).",
     "Zmiany w pkt 18a, 18b i 18d w art. 13 wejdą w życie z dniem określonym w komunikacie, o którym mowa w art. 17 ustawy z dn. 21.11.2025 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw (Dz. U. poz. 1794).",
     "Nowe brzmienie pkt 19 i dodany pkt 19a w art. 13 wejdą w życie z dniem określonym w komunikacie, o którym mowa w art. 17 ustawy z",

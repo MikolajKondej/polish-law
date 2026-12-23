@@ -3,7 +3,7 @@ id: "DU/2013/1650"
 adres: "Dz.U. 2013 poz. 1650"
 tytul: "Ustawa z dnia 12 grudnia 2013 r. o cudzoziemcach"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1079, 1794, z 2026 r. poz. 203."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1079, 1794, z 2026 r. poz. 203, 1646."
 ---
 
 # Ustawa z dnia 12 grudnia 2013 r. o cudzoziemcach
@@ -12,7 +12,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1079, 1794, z 2026
 
 ## Dział I **Przepisy ogólne**
 
-**Art. 1.** Ustawa określa zasady i warunki wjazdu cudzoziemców na terytorium Rzeczypospolitej Polskiej, ich przejazdu przez to terytorium, pobytu na nim i wyjazdu z niego, tryb postępowania oraz organy właściwe w tych sprawach. 11) dyrektywy Parlamentu Europejskiego i Rady 2009/52/WE z dnia 18 czerwca 2009 r. przewidującej minimalne normy w odniesieniu do kar i środków stosowanych wobec pracodawców zatrudniających nielegalnie przebywających obywateli krajów trzecich (Dz. Urz. UE L 168 z 30.06.2009, str. 24, z późn. zm.); 12) dyrektywy Parlamentu Europejskiego i Rady 2011/36/UE z dnia 5 kwietnia 2011 r. w sprawie zapobiegania handlowi ludźmi i zwalczania tego procederu oraz ochrony ofiar, zastępującej decyzję ramową Rady 2002/629/WSiSW (Dz. Urz. UE L 101 z 15.04.2011, str. 1, z późn. zm.); 13) dyrektywy Parlamentu Europejskiego i Rady 2011/51/UE z dnia 11 maja 2011 r. zmieniającej dyrektywę Rady 2003/109/WE w celu rozszerzenia jej zakresu na osoby objęte ochroną międzynarodową (Tekst mający znaczenie dla EOG) (Dz. Urz. UE L 132 z 19.05.2011, str. 1); 14) dyrektywy Parlamentu Europejskiego i Rady 2011/95/UE z dnia 13 grudnia 2011 r. w sprawie norm dotyczących kwalifikowania obywateli państw trzecich lub bezpaństwowców jako beneficjentów ochrony międzynarodowej, jednolitego statusu uchodźców lub osób kwalifikujących się do otrzymania ochrony uzupełniającej oraz zakresu udzielanej ochrony (Dz. Urz. UE L 337 z 20.12.2011, str. 9); 15) dyrektywy Parlamentu Europejskiego i Rady 2011/98/UE z dnia 13 grudnia 2011 r. w sprawie procedury jednego wniosku o jedno zezwolenie dla obywateli państw trzecich na pobyt i pracę na terytorium państwa członkowskiego oraz w sprawie wspólnego zbioru praw dla pracowników z państw trzecich przebywających legalnie w państwie członkowskim (Dz. Urz. UE L 343 z 23.12.2011, str. 1, z późn. zm.); 16) dyrektywy Parlamentu Europejskiego i Rady 2014/36/UE z dnia 26 lutego 2014 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w celu zatrudnienia w charakterze pracownika sezonowego (Dz. Urz. UE L 94 z 28.03.2014, str. 375); 17) dyrektywy Parlamentu Europejskiego i Rady 2014/66/UE z dnia 15 maja 2014 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w ramach przeniesienia wewnątrz przedsiębiorstwa (Dz. Urz. UE L 157 z 27.05.2014, str. 1); 18) dyrektywy Parlamentu Europejskiego i Rady (UE) 2016/801 z dnia 11 maja 2016 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w celu prowadzenia badań naukowych, odbycia studiów, szkoleń, udziału w wolontariacie, programach wymiany młodzieży szkolnej lub projektach edukacyjnych oraz podjęcia pracy w charakterze au pair (wersja przekształcona) (Dz. Urz. UE L 132 z 21.05.2016, str. 21); 19) dyrektywy Parlamentu Europejskiego i Rady (UE) 2021/1883 z dnia 20 października 2021 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w celu zatrudnienia w zawodzie wymagającym wysokich kwalifikacji oraz uchylenia dyrektywy Rady 2009/50/WE (Dz. Urz. UE L 382 z 28.10.2021, str. 1). Niniejsza ustawa w zakresie swojej regulacji służy stosowaniu:
+**Art. 1.** Ustawa określa zasady i warunki wjazdu cudzoziemców na terytorium Rzeczypospolitej Polskiej, ich przejazdu przez to terytorium, pobytu na nim i wyjazdu z niego, tryb postępowania oraz organy właściwe w tych sprawach. pracodawców zatrudniających nielegalnie przebywających obywateli krajów trzecich (Dz. Urz. UE L 168 z 30.06.2009, str. 24, z późn. zm.); 12) dyrektywy Parlamentu Europejskiego i Rady 2011/36/UE z dnia 5 kwietnia 2011 r. w sprawie zapobiegania handlowi ludźmi i zwalczania tego procederu oraz ochrony ofiar, zastępującej decyzję ramową Rady 2002/629/WSiSW (Dz. Urz. UE L 101 z 15.04.2011, str. 1, z późn. zm.); 13) dyrektywy Parlamentu Europejskiego i Rady 2011/51/UE z dnia 11 maja 2011 r. zmieniającej dyrektywę Rady 2003/109/WE w celu rozszerzenia jej zakresu na osoby objęte ochroną międzynarodową (Tekst mający znaczenie dla EOG) (Dz. Urz. UE L 132 z 19.05.2011, str. 1); 14) dyrektywy Parlamentu Europejskiego i Rady 2011/95/UE z dnia 13 grudnia 2011 r. w sprawie norm dotyczących kwalifikowania obywateli państw trzecich lub bezpaństwowców jako beneficjentów ochrony międzynarodowej, jednolitego statusu uchodźców lub osób kwalifikujących się do otrzymania ochrony uzupełniającej oraz zakresu udzielanej ochrony (Dz. Urz. UE L 337 z 20.12.2011, str. 9); 15) dyrektywy Parlamentu Europejskiego i Rady 2011/98/UE z dnia 13 grudnia 2011 r. w sprawie procedury jednego wniosku o jedno zezwolenie dla obywateli państw trzecich na pobyt i pracę na terytorium państwa członkowskiego oraz w sprawie wspólnego zbioru praw dla pracowników z państw trzecich przebywających legalnie w państwie członkowskim (Dz. Urz. UE L 343 z 23.12.2011, str. 1, z późn. zm.); 16) dyrektywy Parlamentu Europejskiego i Rady 2014/36/UE z dnia 26 lutego 2014 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w celu zatrudnienia w charakterze pracownika sezonowego (Dz. Urz. UE L 94 z 28.03.2014, str. 375); 17) dyrektywy Parlamentu Europejskiego i Rady 2014/66/UE z dnia 15 maja 2014 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w ramach przeniesienia wewnątrz przedsiębiorstwa (Dz. Urz. UE L 157 z 27.05.2014, str. 1); 18) dyrektywy Parlamentu Europejskiego i Rady (UE) 2016/801 z dnia 11 maja 2016 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w celu prowadzenia badań naukowych, odbycia studiów, szkoleń, udziału w wolontariacie, programach wymiany młodzieży szkolnej lub projektach edukacyjnych oraz podjęcia pracy w charakterze au pair (wersja przekształcona) (Dz. Urz. UE L 132 z 21.05.2016, str. 21); 19) dyrektywy Parlamentu Europejskiego i Rady (UE) 2021/1883 z dnia 20 października 2021 r. w sprawie warunków wjazdu i pobytu obywateli państw trzecich w celu zatrudnienia w zawodzie wymagającym wysokich kwalifikacji oraz uchylenia dyrektywy Rady 2009/50/WE (Dz. Urz. UE L 382 z 28.10.2021, str. 1). Niniejsza ustawa w zakresie swojej regulacji służy stosowaniu:
 
 - 1) rozporządzenia Rady (WE) nr 1683/95 z dnia 29 maja 1995 r. ustanawiającego jednolity formularz wizowy (Dz. Urz. UE L 164 z 14.07.1995, str. 1, Dz. Urz. UE L 53 z 23.02.2002, str. 7, Dz. Urz. UE L 236 z 23.09.2003, str. 33, Dz. Urz. UE L 363 z 20.12.2006, str. 1, Dz. Urz. UE L 235 z 02.09.2008, str. 1, Dz. Urz. UE L 158 z 10.06.2013, str. 1, Dz. Urz. UE L 182 z 29.06.2013, str. 1, Dz. Urz. UE L 198 z 28.07.2017, str. 24 oraz Dz. Urz. UE L 2023/2685 z 07.12.2023);
 - 2) rozporządzenia Rady (WE) nr 1030/2002 z dnia 13 czerwca 2002 r. ustanawiającego jednolity wzór dokumentów pobytowych dla obywateli państw trzecich (Dz. Urz. UE L 157 z 15.06.2002, str. 1, Dz. Urz. UE L 115 z 29.04.2008, str. 1 oraz Dz. Urz. UE L 286 z 01.11.2017, str. 9 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 19, t. 6, str. 3, z późn. zm.);
@@ -27,6 +27,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1079, 1794, z 2026
 - 11) rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/1953 z dnia 26 października 2016 r. w sprawie ustanowienia europejskiego dokumentu podróży do celów powrotu nielegalnie przebywających obywateli państw trzecich oraz uchylającego zalecenie Rady z dnia 30 listopada 1994 r. (Dz. Urz. UE L 311 z 17.11.2016, str. 13);
 - 12) rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/1806 z dnia 14 listopada 2018 r. wymieniającego państwa trzecie, których obywatele muszą posiadać wizy podczas przekraczania granic zewnętrznych, oraz te, których obywatele są zwolnieni z tego wymogu (tekst jednolity) (Dz. Urz. UE L 303 z 28.11.2018, str. 39, Dz. Urz. UE L 103l z 12.04.2019, str. 1, Dz. Urz. UE L 32 z 03.02.2023, str. 1 oraz Dz. Urz. UE L 110 z 25.04.2023, str. 1);
 - 13) rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/1860 z dnia 28 listopada 2018 r. w sprawie użytkowania Systemu Informacyjnego Schengen do celów powrotu nielegalnie przebywających obywateli państw trzecich (Dz. Urz. UE L 312 z 07.12.2018, str. 1, Dz. Urz. UE L 248 z 13.07.2021, str. 11 oraz Dz. Urz. UE L 249 z 14.07.2021, str. 15);
+- 14) rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/1861 z dnia 28 listopada 2018 r. w sprawie utworzenia, funkcjonowania i użytkowania Systemu Informacyjnego Schengen (SIS) w dziedzinie odpraw granicznych, zmiany konwencji wykonawczej do układu z Schengen oraz
 
 **Art. 2.** Ustawy nie stosuje się do:
 
@@ -50,12 +51,13 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1079, 1794, z 2026
 - 5a) grupa przedsiębiorstw – co najmniej dwie osoby prawne lub jednostki organizacyjne niebędące osobami prawnymi, którym ustawa przyznaje zdolność prawną, prowadzące działalność gospodarczą, które:
   - a) są powiązane ze sobą w sposób odpowiadający relacji spółki dominującej i spółki zależnej w rozumieniu art. 4 § 1 pkt 4 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96) lub
   - b) pozostają z inną osobą prawną lub jednostką organizacyjną niebędącą osobą prawną, której ustawa przyznaje zdolność prawną, w takich stosunkach prawnych, że wynika z nich podstawa do wywierania przez tę osobę prawną lub jednostkę organizacyjną decydującego wpływu na ich działalność, z użyciem tożsamych wzorców i prawideł zarządzania;
+- 5aa) interwencja powrotowa – działania, o których mowa w art. 2 pkt 28 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/1896 z dnia 13 listopada 2019 r. w sprawie Europejskiej Straży Granicznej i Przybrzeżnej oraz uchylenia rozporządzeń (UE) nr 1052/2013 i (UE) 2016/1624 (Dz. Urz. UE L 295 z 14.11.2019, str. 1), zwanego dalej „rozporządzeniem (UE) 2019/1896”;
 - 5b) jednostka przyjmująca – osobę prawną lub jednostkę organizacyjną niebędącą osobą prawną, której ustawa przyznaje zdolność prawną, do której jest przenoszony pracownik wewnątrz przedsiębiorstwa, i która:
   - a) jest w szczególności oddziałem lub przedstawicielstwem pracodawcy macierzystego będącego przedsiębiorcą zagranicznym lub
   - b) należy do tej samej grupy przedsiębiorstw co pracodawca macierzysty;
 - 5c) jednostka naukowa – podmiot, o którym mowa w art. 7 ust. 1 pkt 1, 2 i 4–8 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm.);
 
-*Dodany pkt 5d w art. 3 wejdzie w życie z dniem określonym w komunikacie, o którym mowa w art. 17 ustawy z dn. 21.11.2025 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw (Dz. U. poz. 1794).*
+*Dodany pkt 5d w art. 3 wejdzie w życie z dniem określonym w komunikacie, o którym mowa w art. 17 ustawy z dn. 21.11.2025 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw (Dz. U. poz.*
 
 - 5d) **<kraj pochodzenia – państwo, którego cudzoziemiec jest obywatelem, a w przypadku cudzoziemca, którego obywatelstwa nie da się ustalić lub który nie posiada obywatelstwa żadnego państwa – państwo, w którym stale zamieszkuje;>**
 - 6) kwalifikacje uzyskane w wyniku ukończenia studiów wyższych – kwalifikacje uzyskane w wyniku ukończenia z wynikiem pozytywnym, poświadczonego dyplomem, świadectwem lub innym dokumentem wydanym przez właściwy organ programu studiów wyższych, czyli cyklu zajęć prowadzonych przez instytucję edukacyjną uznaną za instytucję szkolnictwa wyższego przez państwo, w którym ma ona siedzibę, pod warunkiem że czas trwania studiów niezbędny do ich uzyskania wynosi co najmniej 3 lata;
@@ -82,6 +84,7 @@ UE” lub z adnotacją „Były posiadacz Niebieskiej Karty UE”, przez okres n
 - 9) ochrona czasowa – ochronę w rozumieniu art. 106 ust. 1 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej;
 - 10) ochrona uzupełniająca – ochronę w rozumieniu art. 15 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej;
 - 10a) organizator stażu – osobę prawną lub jednostkę organizacyjną niebędącą osobą prawną, której ustawa przyznaje zdolność prawną, w której odbywa się staż, mającą siedzibę na terytorium Rzeczypospolitej Polskiej;
+- 10b) operacja powrotowa – działania, o których mowa w art. 2 pkt 27 rozporządzenia (UE) 2019/1896;
 - 11) państwa obszaru Schengen – państwa, które w pełni stosują dorobek Schengen;
 - 11a) pierwsza karta pobytu – kartę pobytu wydaną cudzoziemcowi bezpośrednio po udzieleniu zezwolenia na pobyt czasowy, zezwolenia na pobyt stały, zezwolenia na pobyt rezydenta długoterminowego Unii Europejskiej, zgody na pobyt ze względów humanitarnych albo po uzyskaniu statusu uchodźcy lub ochrony uzupełniającej;
 - 12) powrót – powrót cudzoziemca do kraju jego pochodzenia, państwa tranzytu lub innego państwa trzeciego, do którego zdecydował się powrócić i przez które został przyjęty;
@@ -138,7 +141,7 @@ długoterminowego UE”,
   - 3) podjęcia innych działań przeciwko podmiotowi powierzającemu pracę cudzoziemcowi, w szczególności zawiadomienia właściwych organów.
 - 3. Obowiązek pouczenia, o którym mowa w ust. 1, uważa się za spełniony także wówczas, gdy organ wyśle cudzoziemcowi pouczenie pisemne utrwalone w postaci elektronicznej na wskazany przez cudzoziemca adres poczty elektronicznej lub wskaże cudzoziemcowi adres strony internetowej, na której znajduje się pouczenie pisemne utrwalone w postaci elektronicznej, a cudzoziemiec wyrazi pisemną zgodę na to, aby zostać pouczonym w jednej z takich form. Oświadczenie cudzoziemca o wyrażeniu zgody może zostać złożone jednocześnie z wnioskiem o wydanie cudzoziemcowi wizy, o przedłużenie okresu ważności wydanej wizy lub okresu pobytu objętego tą wizą, o udzielenie zezwolenia na pobyt czasowy, zezwolenia na pobyt stały lub zezwolenia na pobyt rezydenta długoterminowego UE.
 
-*Dodany ust. 4 w art. 7 wejdzie w życie z dniem określonym w komunikacie, o*
+*Dodany ust. 4 w art. 7 wejdzie w życie z dniem*
 
 - 4. **<W przypadku postępowania w sprawie udzielenia cudzoziemcowi zezwolenia na pobyt czasowy, zezwolenia na pobyt stały lub zezwolenia na pobyt rezydenta długoterminowego UE, wszczynanego na podstawie wniosku złożonego za pośrednictwem Modułu Obsługi Spraw, o którym mowa w art. 225a ust. 1, zwanego dalej „MOS”, obowiązek pouczenia, o którym mowa w ust. 1, uważa się za spełniony także przez zamieszczenie pouczenia utrwalonego w postaci elektronicznej w MOS. Cudzoziemiec zapoznaje się z tym pouczeniem składając wniosek o udzielenie zezwolenia na pobyt czasowy, zezwolenia na pobyt stały lub zezwolenia na pobyt rezydenta długoterminowego UE, a fakt zapoznania się z tym pouczeniem potwierdza za pośrednictwem MOS.>**
 
@@ -4533,112 +4536,114 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
 
 **Art. 225.** Szef Urzędu w przypadku przejęcia przez Rzeczpospolitą Polską odpowiedzialności za ochronę międzynarodową zwraca się do właściwego organu innego państwa członkowskiego Unii Europejskiej, które wydało zezwolenie na pobyt rezydenta długoterminowego UE z adnotacją o przyznanej ochronie międzynarodowej, z wnioskiem o zmianę tej adnotacji.
 
+*Zmiana: nota nieodczytana*
+
 ## Dział VIA **<Moduł Obsługi Spraw**
 
 **Art. 225a.**
 
-- 1. Szef Urzędu prowadzi w systemie teleinformatycznym MOS, który umożliwia w szczególności złożenie wniosku o udzielenie zezwolenia na pobyt czasowy oraz załączników do tego wniosku, wniosku o udzielenie zezwolenia na pobyt stały lub wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE w postaci elektronicznej z wykorzystaniem usługi online.
-- 2. Szef Urzędu jest administratorem danych w MOS, w tym administratorem danych osobowych w rozumieniu art. 4 pkt 7 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. Urz. UE L 119 z 04.05.2016, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem
-nr 2016/679”.
-- 3. Szef Urzędu jako administrator danych w MOS w szczególności:
-  - 1) odpowiada za funkcjonowanie, utrzymanie i rozwój MOS;
-  - 2) zapewnia ochronę przed nieuprawnionym dostępem do MOS;
-  - 3) zapewnia integralność danych zgromadzonych w MOS;
-  - 4) przeciwdziała uszkodzeniom systemu teleinformatycznego, w którym jest prowadzony MOS;
-  - 5) określa zasady bezpieczeństwa przetwarzania danych, w tym danych osobowych;
-  - 6) zapewnia rozliczalność działań dokonywanych w MOS.
-- 4. Szef Urzędu wydaje upoważnienia do przetwarzania danych osobowych w MOS dla osób realizujących w jego imieniu zadania w zakresie, o którym mowa w ust. 3, określając zakres przetwarzania danych dla każdej z tych osób.
+- 1. **Szef Urzędu prowadzi w systemie teleinformatycznym MOS, który umożliwia w szczególności złożenie wniosku o udzielenie zezwolenia na pobyt czasowy oraz załączników do tego wniosku, wniosku o udzielenie zezwolenia na pobyt stały lub wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE w postaci elektronicznej z wykorzystaniem usługi online.**
+- 2. **Szef Urzędu jest administratorem danych w MOS, w tym administratorem danych osobowych w rozumieniu art. 4 pkt 7 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. Urz. UE L 119 z 04.05.2016, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem
+nr 2016/679”.**
+- 3. **Szef Urzędu jako administrator danych w MOS w szczególności:**
+  - 1) **odpowiada za funkcjonowanie, utrzymanie i rozwój MOS;**
+  - 2) **zapewnia ochronę przed nieuprawnionym dostępem do MOS;**
+  - 3) **zapewnia integralność danych zgromadzonych w MOS;**
+  - 4) **przeciwdziała uszkodzeniom systemu teleinformatycznego, w którym jest prowadzony MOS;**
+  - 5) **określa zasady bezpieczeństwa przetwarzania danych, w tym danych osobowych;**
+  - 6) **zapewnia rozliczalność działań dokonywanych w MOS.**
+- 4. **Szef Urzędu wydaje upoważnienia do przetwarzania danych osobowych w MOS dla osób realizujących w jego imieniu zadania w zakresie, o którym mowa w ust. 3, określając zakres przetwarzania danych dla każdej z tych osób.**
 
 **Art. 225b.**
 
-- 1. Indywidualne konto w MOS może założyć:
-  - 1) cudzoziemiec;
-  - 2) rodzic małoletniego cudzoziemca – dla tego małoletniego cudzoziemca;
-  - 3) opiekun cudzoziemca – dla tego cudzoziemca;
-  - 4) kurator małoletniego cudzoziemca bez opieki – dla tego małoletniego cudzoziemca bez opieki.
-- 2. Założenie indywidualnego konta w MOS i dostęp do konta wymaga uwierzytelnienia w sposób określony w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.
-- 3. Zakładając indywidualne konto w MOS, osoby, o których mowa w ust. 1, podają swoje następujące dane:
-  - 1) identyfikator;
-  - 2) imię (imiona) i nazwisko;
-  - 3) datę urodzenia;
-  - 4) płeć;
-  - 5) obywatelstwo (obywatelstwa);
-  - 6) numer ewidencyjny Powszechnego Elektronicznego Systemu Ewidencji Ludności (PESEL);
-  - 7) adres poczty elektronicznej.
-- 4. Wojewoda zapewnia cudzoziemcowi pomoc przy zakładaniu konta.
+- 1. **Indywidualne konto w MOS może założyć:**
+  - 1) **cudzoziemiec;**
+  - 2) **rodzic małoletniego cudzoziemca – dla tego małoletniego cudzoziemca;**
+  - 3) **opiekun cudzoziemca – dla tego cudzoziemca;**
+  - 4) **kurator małoletniego cudzoziemca bez opieki – dla tego małoletniego cudzoziemca bez opieki.**
+- 2. **Założenie indywidualnego konta w MOS i dostęp do konta wymaga uwierzytelnienia w sposób określony w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.**
+- 3. **Zakładając indywidualne konto w MOS, osoby, o których mowa w ust. 1, podają swoje następujące dane:**
+  - 1) **identyfikator;**
+  - 2) **imię (imiona) i nazwisko;**
+  - 3) **datę urodzenia;**
+  - 4) **płeć;**
+  - 5) **obywatelstwo (obywatelstwa);**
+  - 6) **numer ewidencyjny Powszechnego Elektronicznego Systemu Ewidencji Ludności (PESEL);**
+  - 7) **adres poczty elektronicznej.**
+- 4. **Wojewoda zapewnia cudzoziemcowi pomoc przy zakładaniu konta.**
 
 **Art. 225c.**
 
-- 1. W przypadku nieprawidłowego działania systemu teleinformatycznego, o którym mowa w art. 225a ust. 1, powodującego brak możliwości złożenia wniosków, o których mowa w art. 225a ust. 1, w terminie określonym odpowiednio w art. 105 ust. 1, art. 202 ust. 1 lub art. 218a ust. 1 wniosek składa się najpóźniej w 3. dniu roboczym następującym po dniu, w którym usunięto nieprawidłowości. W takim przypadku wniosek uznaje się za złożony w pierwszym dniu nieprawidłowego działania systemu teleinformatycznego, o którym mowa w art. 225a ust. 1.
-- 2. Szef Urzędu niezwłocznie informuje o usunięciu nieprawidłowości, o których mowa w ust. 1, na stronie internetowej urzędu obsługującego Szefa Urzędu.
+- 1. **W przypadku nieprawidłowego działania systemu teleinformatycznego, o którym mowa w art. 225a ust. 1, powodującego brak możliwości złożenia wniosków, o których mowa w art. 225a ust. 1, w terminie określonym odpowiednio w art. 105 ust. 1, art. 202 ust. 1 lub art. 218a ust. 1 wniosek składa się najpóźniej w 3. dniu roboczym następującym po dniu, w którym usunięto nieprawidłowości. W takim przypadku wniosek uznaje się za złożony w pierwszym dniu nieprawidłowego działania systemu teleinformatycznego, o którym mowa w art. 225a ust. 1.**
+- 2. **Szef Urzędu niezwłocznie informuje o usunięciu nieprawidłowości, o których mowa w ust. 1, na stronie internetowej urzędu obsługującego Szefa Urzędu.**
 
-**Art. 225d.** W MOS przetwarza się do celów:
+**Art. 225d.** **W MOS przetwarza się do celów:**
 
-- 1) identyfikacji i uwierzytelniania posiadacza indywidualnego konta w MOS – dane, o których mowa w art. 225b ust. 3, oraz dane użyte do uwierzytelnienia, o którym mowa w art. 225b ust. 2;
-- 2) złożenia wniosku o udzielenie zezwolenia na pobyt czasowy:
-  - a) dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–14, 17, 17a, 19, 20–23, 27 i 28,
-  - b) dane i informacje, o których mowa w art. 106 ust. 1 pkt 2–11, ust. 2 i 4– 7;
-- 3) złożenia wniosku o udzielenie zezwolenia na pobyt stały:
-  - a) dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–15, 17, 17a, 19, 20–23, 27 i 28,
-  - b) dane oraz informacje dotyczące małżonków cudzoziemców, o których mowa w art. 13 pkt 1–4, 7, 11 i 19,
-  - c) dane i informacje, o których mowa w art. 203 ust. 1 pkt 3–7;
-- 4) złożenia wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE:
-  - a) dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–15, 17, 17a, 19, 20–23, 27 i 28,
-  - b) dane i informacje, o których mowa w art. 219 ust. 1 pkt 2–10.
+- 1) **identyfikacji i uwierzytelniania posiadacza indywidualnego konta w MOS – dane, o których mowa w art. 225b ust. 3, oraz dane użyte do uwierzytelnienia, o którym mowa w art. 225b ust. 2;**
+- 2) **złożenia wniosku o udzielenie zezwolenia na pobyt czasowy:**
+  - a) **dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–14, 17, 17a, 19, 20–23, 27 i 28,**
+  - b) **dane i informacje, o których mowa w art. 106 ust. 1 pkt 2–11, ust. 2 i 4– 7;**
+- 3) **złożenia wniosku o udzielenie zezwolenia na pobyt stały:**
+  - a) **dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–15, 17, 17a, 19, 20–23, 27 i 28,**
+  - b) **dane oraz informacje dotyczące małżonków cudzoziemców, o których mowa w art. 13 pkt 1–4, 7, 11 i 19,**
+  - c) **dane i informacje, o których mowa w art. 203 ust. 1 pkt 3–7;**
+- 4) **złożenia wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE:**
+  - a) **dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–15, 17, 17a, 19, 20–23, 27 i 28,**
+  - b) **dane i informacje, o których mowa w art. 219 ust. 1 pkt 2–10.**
 
 **Art. 225e.**
 
-- 1. Szef Urzędu prowadzi Bazę Wstępną MOS w systemie teleinformatycznym, o którym mowa w art. 449 ust. 1.
-- 2. Po podpisaniu i wysłaniu wniosku o udzielenie zezwolenia na pobyt czasowy, wniosku o udzielenie zezwolenia na pobyt stały lub wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE przez cudzoziemca albo osobę, która w imieniu cudzoziemca złożyła wniosek odpowiednio na podstawie art. 105 ust. 2, art. 202 ust. 2 lub art. 218a ust. 2, wniosek jest przekazywany do Bazy Wstępnej MOS w celu sprawdzenia przez wojewodę, czy dane zawarte we wniosku są poprawne i czy wniosek nie zawiera braków formalnych.
-- 3. Szef Urzędu i wojewodowie są, w rozumieniu art. 26 ust. 1 rozporządzenia nr 2016/679, współadministratorami danych w Bazie Wstępnej MOS, w tym współadministratorami danych osobowych przetwarzanych w celu złożenia wniosku o udzielenie zezwolenia na pobyt czasowy oraz załączników do tego wniosku, wniosku o udzielenie zezwolenia na pobyt stały lub wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE w postaci elektronicznej z wykorzystaniem usługi online.
-- 4. Szef Urzędu odpowiada za funkcjonowanie, utrzymanie i rozwój Bazy Wstępnej MOS oraz podejmuje działania mające na celu:
-  - 1) zapewnienie ochrony przed nieuprawnionym dostępem do Bazy Wstępnej MOS;
-  - 2) zapewnienie integralności danych zgromadzonych w Bazie Wstępnej MOS;
-  - 3) zapewnienie dostępności do Bazy Wstępnej MOS dla podmiotów przetwarzających dane w tej Bazie;
-  - 4) przeciwdziałanie uszkodzeniom systemu teleinformatycznego, w którym jest prowadzona Baza Wstępna MOS;
-  - 5) określenie zasad bezpieczeństwa przetwarzania danych, w tym danych osobowych;
-  - 6) określenie zasad zgłaszania naruszenia danych osobowych;
-  - 7) zapewnienie rozliczalności działań dokonywanych w Bazie Wstępnej MOS;
-  - 8) zapewnienie poprawności danych przetwarzanych w Bazie Wstępnej MOS.
-- 5. Wojewodowie podejmują, w zakresie swojej właściwości, działania, o których mowa w ust. 4 pkt 1, 2, 4, 6 i 8.
-- 6. Szef Urzędu wydaje upoważnienia do przetwarzania danych osobowych w Bazie Wstępnej MOS dla osób realizujących w jego imieniu zadania w zakresie niezbędnym do realizacji działań, o których mowa w ust. 4, określając zakres przetwarzania danych dla każdej z tych osób.
-- 7. Wojewoda wydaje upoważnienia do przetwarzania danych osobowych w Bazie Wstępnej MOS dla osób realizujących w jego imieniu zadania w zakresie niezbędnym do realizacji działań, o których mowa w ust. 4 pkt 1, 2, 4, 6 i 8, i w zakresie obsługi wniosku o udzielenie zezwolenia na pobyt czasowy oraz załączników do tego wniosku, wniosku o udzielenie zezwolenia na pobyt stały lub wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE w postaci elektronicznej z wykorzystaniem usługi online, określając zakres przetwarzania danych dla każdej z tych osób.
+- 1. **Szef Urzędu prowadzi Bazę Wstępną MOS w systemie teleinformatycznym, o którym mowa w art. 449 ust. 1.**
+- 2. **Po podpisaniu i wysłaniu wniosku o udzielenie zezwolenia na pobyt czasowy, wniosku o udzielenie zezwolenia na pobyt stały lub wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE przez cudzoziemca albo osobę, która w imieniu cudzoziemca złożyła wniosek odpowiednio na podstawie art. 105 ust. 2, art. 202 ust. 2 lub art. 218a ust. 2, wniosek jest przekazywany do Bazy Wstępnej MOS w celu sprawdzenia przez wojewodę, czy dane zawarte we wniosku są poprawne i czy wniosek nie zawiera braków formalnych.**
+- 3. **Szef Urzędu i wojewodowie są, w rozumieniu art. 26 ust. 1 rozporządzenia nr 2016/679, współadministratorami danych w Bazie Wstępnej MOS, w tym współadministratorami danych osobowych przetwarzanych w celu złożenia wniosku o udzielenie zezwolenia na pobyt czasowy oraz załączników do tego wniosku, wniosku o udzielenie zezwolenia na pobyt stały lub wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE w postaci elektronicznej z wykorzystaniem usługi online.**
+- 4. **Szef Urzędu odpowiada za funkcjonowanie, utrzymanie i rozwój Bazy Wstępnej MOS oraz podejmuje działania mające na celu:**
+  - 1) **zapewnienie ochrony przed nieuprawnionym dostępem do Bazy Wstępnej MOS;**
+  - 2) **zapewnienie integralności danych zgromadzonych w Bazie Wstępnej MOS;**
+  - 3) **zapewnienie dostępności do Bazy Wstępnej MOS dla podmiotów przetwarzających dane w tej Bazie;**
+  - 4) **przeciwdziałanie uszkodzeniom systemu teleinformatycznego, w którym jest prowadzona Baza Wstępna MOS;**
+  - 5) **określenie zasad bezpieczeństwa przetwarzania danych, w tym danych osobowych;**
+  - 6) **określenie zasad zgłaszania naruszenia danych osobowych;**
+  - 7) **zapewnienie rozliczalności działań dokonywanych w Bazie Wstępnej MOS;**
+  - 8) **zapewnienie poprawności danych przetwarzanych w Bazie Wstępnej MOS.**
+- 5. **Wojewodowie podejmują, w zakresie swojej właściwości, działania, o których mowa w ust. 4 pkt 1, 2, 4, 6 i 8.**
+- 6. **Szef Urzędu wydaje upoważnienia do przetwarzania danych osobowych w Bazie Wstępnej MOS dla osób realizujących w jego imieniu zadania w zakresie niezbędnym do realizacji działań, o których mowa w ust. 4, określając zakres przetwarzania danych dla każdej z tych osób.**
+- 7. **Wojewoda wydaje upoważnienia do przetwarzania danych osobowych w Bazie Wstępnej MOS dla osób realizujących w jego imieniu zadania w zakresie niezbędnym do realizacji działań, o których mowa w ust. 4 pkt 1, 2, 4, 6 i 8, i w zakresie obsługi wniosku o udzielenie zezwolenia na pobyt czasowy oraz załączników do tego wniosku, wniosku o udzielenie zezwolenia na pobyt stały lub wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE w postaci elektronicznej z wykorzystaniem usługi online, określając zakres przetwarzania danych dla każdej z tych osób.**
 
-**Art. 225f.** W Bazie Wstępnej MOS przetwarza się w przypadku:
+**Art. 225f.** **W Bazie Wstępnej MOS przetwarza się w przypadku:**
 
-- 1) złożenia wniosku o udzielenie zezwolenia na pobyt czasowy:
-  - a) dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–14, 17, 17a, 19–23, 27 i 28,
-  - b) dane i informacje, o których mowa w art. 106 ust. 1 pkt 2–11, ust. 2 i 4– 7,
-  - c) dane i informacje wynikające z dokumentów, o których mowa w art. 106d ust. 2,
-  - d) metadane podpisów zaufanych, podpisów osobistych lub kwalifikowanych podpisów elektronicznych użytych do podpisania wniosku o udzielenie zezwolenia oraz do podpisania załączników, o których mowa w art. 106 ust. 2 i 4–7;
-- 2) złożenia wniosku o udzielenie zezwolenia na pobyt stały:
-  - a) dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–15, 17, 17a, 19, 20–23, 27 i 28,
-  - b) dane oraz informacje dotyczące małżonków cudzoziemców, o których mowa w art. 13 pkt 1–4, 7, 11 i 19,
-  - c) dane i informacje, o których mowa w art. 203 ust. 1 pkt 3–7,
-  - d) dane i informacje wynikające z dokumentów, o których mowa w art. 203d ust. 2,
-  - e) metadane podpisów zaufanych, podpisów osobistych lub kwalifikowanych podpisów elektronicznych użytych do podpisania wniosku o udzielenie zezwolenia;
-- 3) złożenia wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE:
-  - a) dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–15, 17, 17a, 19, 20–23, 27 i 28,
-  - b) dane i informacje, o których mowa w art. 219 ust. 1 pkt 2–10,
-  - c) dane i informacje wynikające z dokumentów, o których mowa w art. 219d ust. 2,
-  - d) metadane podpisów zaufanych, podpisów osobistych lub kwalifikowanych podpisów elektronicznych użytych do podpisania wniosku o udzielenie zezwolenia.
+- 1) **złożenia wniosku o udzielenie zezwolenia na pobyt czasowy:**
+  - a) **dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–14, 17, 17a, 19–23, 27 i 28,**
+  - b) **dane i informacje, o których mowa w art. 106 ust. 1 pkt 2–11, ust. 2 i 4– 7,**
+  - c) **dane i informacje wynikające z dokumentów, o których mowa w art. 106d ust. 2,**
+  - d) **metadane podpisów zaufanych, podpisów osobistych lub kwalifikowanych podpisów elektronicznych użytych do podpisania wniosku o udzielenie zezwolenia oraz do podpisania załączników, o których mowa w art. 106 ust. 2 i 4–7;**
+- 2) **złożenia wniosku o udzielenie zezwolenia na pobyt stały:**
+  - a) **dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–15, 17, 17a, 19, 20–23, 27 i 28,**
+  - b) **dane oraz informacje dotyczące małżonków cudzoziemców, o których mowa w art. 13 pkt 1–4, 7, 11 i 19,**
+  - c) **dane i informacje, o których mowa w art. 203 ust. 1 pkt 3–7,**
+  - d) **dane i informacje wynikające z dokumentów, o których mowa w art. 203d ust. 2,**
+  - e) **metadane podpisów zaufanych, podpisów osobistych lub kwalifikowanych podpisów elektronicznych użytych do podpisania wniosku o udzielenie zezwolenia;**
+- 3) **złożenia wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE:**
+  - a) **dane cudzoziemców lub informacje, o których mowa w art. 13 pkt 1–9, 11–15, 17, 17a, 19, 20–23, 27 i 28,**
+  - b) **dane i informacje, o których mowa w art. 219 ust. 1 pkt 2–10,**
+  - c) **dane i informacje wynikające z dokumentów, o których mowa w art. 219d ust. 2,**
+  - d) **metadane podpisów zaufanych, podpisów osobistych lub kwalifikowanych podpisów elektronicznych użytych do podpisania wniosku o udzielenie zezwolenia.**
 
 **Art. 225g.**
 
-- 1. Dane i informacje, o których mowa w art. 225d pkt 1, przechowuje się w MOS przez okres 12 lat od dnia przeprowadzenia przez posiadacza indywidualnego konta w MOS ostatniej operacji teleinformatycznej w MOS. Po upływie tego okresu indywidualne konto w MOS jest usuwane automatycznie.
-- 2. Dane i informacje, o których mowa w art. 225d pkt 2–4 i art. 225f, przechowuje się w MOS i Bazie Wstępnej MOS:
-  – po czym są one przekazywane odpowiednio do rejestru, o którym mowa w art. 428 ust. 1 pkt 2 lit. d, e lub f.
-  - 1) do dnia wydania zaświadczenia potwierdzającego złożenie wniosku o udzielenie zezwolenia na pobyt czasowy, zezwolenia na pobyt stały lub zezwolenia na pobyt rezydenta długoterminowego UE lub
-  - 2) do czasu pozostawienia wniosku o udzielenie zezwolenia na pobyt czasowy, zezwolenia na pobyt stały lub zezwolenia na pobyt rezydenta długoterminowego UE bez rozpoznania, lub
-  - 3) do dnia wydania postanowienia o odmowie wszczęcia postępowania w sprawie udzielenia zezwolenia na pobyt czasowy, zezwolenia na pobyt stały lub zezwolenia na pobyt rezydenta długoterminowego UE, lub
-  - 4) do dnia wydania postanowienia o zwrocie wniosku o udzielenie zezwolenia na pobyt czasowy, zezwolenia na pobyt stały lub zezwolenia na pobyt rezydenta długoterminowego UE
+- 1. **Dane i informacje, o których mowa w art. 225d pkt 1, przechowuje się w MOS przez okres 12 lat od dnia przeprowadzenia przez posiadacza indywidualnego konta w MOS ostatniej operacji teleinformatycznej w MOS. Po upływie tego okresu indywidualne konto w MOS jest usuwane automatycznie.**
+- 2. **Dane i informacje, o których mowa w art. 225d pkt 2–4 i art. 225f, przechowuje się w MOS i Bazie Wstępnej MOS:**
+  **– po czym są one przekazywane odpowiednio do rejestru, o którym mowa w art. 428 ust. 1 pkt 2 lit. d, e lub f.**
+  - 1) **do dnia wydania zaświadczenia potwierdzającego złożenie wniosku o udzielenie zezwolenia na pobyt czasowy, zezwolenia na pobyt stały lub zezwolenia na pobyt rezydenta długoterminowego UE lub**
+  - 2) **do czasu pozostawienia wniosku o udzielenie zezwolenia na pobyt czasowy, zezwolenia na pobyt stały lub zezwolenia na pobyt rezydenta długoterminowego UE bez rozpoznania, lub**
+  - 3) **do dnia wydania postanowienia o odmowie wszczęcia postępowania w sprawie udzielenia zezwolenia na pobyt czasowy, zezwolenia na pobyt stały lub zezwolenia na pobyt rezydenta długoterminowego UE, lub**
+  - 4) **do dnia wydania postanowienia o zwrocie wniosku o udzielenie zezwolenia na pobyt czasowy, zezwolenia na pobyt stały lub zezwolenia na pobyt rezydenta długoterminowego UE**
 
-**Art. 225h.** W przypadku nieopatrzenia wniosku o udzielenie zezwolenia na pobyt czasowy, wniosku o udzielenie zezwolenia na pobyt stały lub wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE kwalifikowanym podpisem elektronicznym, podpisem osobistym lub podpisem zaufanym przez cudzoziemca albo osobę, która w imieniu cudzoziemca składa wniosek, dane i informacje, o których mowa w art. 225d pkt 2–4, usuwa się z MOS po upływie 45 dni od dnia przeprowadzenia ostatniej operacji teleinformatycznej na wniosku w MOS.
+**Art. 225h.** **W przypadku nieopatrzenia wniosku o udzielenie zezwolenia na pobyt czasowy, wniosku o udzielenie zezwolenia na pobyt stały lub wniosku o udzielenie zezwolenia na pobyt rezydenta długoterminowego UE kwalifikowanym podpisem elektronicznym, podpisem osobistym lub podpisem zaufanym przez cudzoziemca albo osobę, która w imieniu cudzoziemca składa wniosek, dane i informacje, o których mowa w art. 225d pkt 2–4, usuwa się z MOS po upływie 45 dni od dnia przeprowadzenia ostatniej operacji teleinformatycznej na wniosku w MOS.**
 
-**Art. 225i.** Dane osobowe przetwarzane w MOS i Bazie Wstępnej MOS podlegają zabezpieczeniom zapobiegającym nadużyciom lub niezgodnemu z prawem dostępowi lub przekazywaniu, polegającym co najmniej na:
+**Art. 225i.** **Dane osobowe przetwarzane w MOS i Bazie Wstępnej MOS podlegają zabezpieczeniom zapobiegającym nadużyciom lub niezgodnemu z prawem dostępowi lub przekazywaniu, polegającym co najmniej na:**
 
-- 1) dopuszczeniu do przetwarzania danych osobowych wyłącznie osób posiadających pisemne upoważnienie wydane przez administratora danych – w przypadku MOS albo współadministratora danych – w przypadku Bazy Wstępnej MOS;
-- 2) pisemnym zobowiązaniu się osób upoważnionych do przetwarzania danych osobowych do zachowania ich w poufności.>
+- 1) **dopuszczeniu do przetwarzania danych osobowych wyłącznie osób posiadających pisemne upoważnienie wydane przez administratora danych – w przypadku MOS albo współadministratora danych – w przypadku Bazy Wstępnej MOS;**
+- 2) **pisemnym zobowiązaniu się osób upoważnionych do przetwarzania danych osobowych do zachowania ich w poufności.>**
 
 ## Dział VII **Dokumenty wydawane cudzoziemcom**
 
@@ -5741,6 +5746,16 @@ tolerowany”, chyba że dokument ten został już unieważniony – z dniem jeg
 
 - 1. Minister właściwy do spraw wewnętrznych, na wniosek Komendanta Głównego Policji, Szefa Agencji Bezpieczeństwa Wewnętrznego albo Szefa Służby Kontrwywiadu Wojskowego, wydaje decyzję o zobowiązaniu cudzoziemca do powrotu dotyczącą cudzoziemca, co do którego istnieje obawa, że może prowadzić działalność terrorystyczną lub szpiegowską, albo podejrzewanego o popełnienie jednego z tych przestępstw.
 - 2. Decyzja, o której mowa w ust. 1, podlega natychmiastowemu przymusowemu wykonaniu.
+
+**Art. 329b.**
+
+- 1. Komendant Główny Straży Granicznej może wystąpić z wnioskiem do Europejskiej Agencji Straży Granicznej i Przybrzeżnej, zwanej dalej „Agencją Frontex”, o koordynację lub organizację operacji powrotowej lub innego działania operacyjnego związanego z wykonywaniem zadań związanych z powrotami, zgodnie z rozporządzeniem (UE) 2019/1896.
+- 2. Komendant Główny Straży Granicznej wyraża zgodę na przeprowadzenie na terytorium Rzeczypospolitej Polskiej z inicjatywy Agencji Frontex działań, o których mowa w ust. 1.
+- 3. Komendant Główny Straży Granicznej może wystąpić z wnioskiem do Agencji Frontex o zapewnienie Rzeczypospolitej Polskiej odpowiedniej pomocy technicznej i operacyjnej w postaci interwencji powrotowej, zgodnie z rozporządzeniem (UE) 2019/1896.
+- 4. Komendant Główny Straży Granicznej wyraża zgodę na udzielenie Rzeczypospolitej Polskiej z inicjatywy Agencji Frontex odpowiedniej pomocy technicznej i operacyjnej w postaci interwencji powrotowej.
+- 5. Funkcjonariusze straży granicznych i inny personel państw członkowskich Unii Europejskiej oraz personel statutowy stałej służby Europejskiej Straży Granicznej i Przybrzeżnej, będący członkami zespołów składających się z personelu realizującego zadania w dziedzinie powrotów, o których mowa w rozporządzeniu (UE) 2019/1896, wykonują zadania w ramach operacji powrotowych i interwencji powrotowych lub innych działań operacyjnych związanych z powrotami na terytorium Rzeczypospolitej Polskiej na zasadach określonych w rozporządzeniu (UE) 2019/1896, w tym dotyczących użycia środków przymusu bezpośredniego, broni i amunicji.
+- 6. Upoważnienia do użycia środków przymusu bezpośredniego, broni i amunicji, o których mowa w art. 82 ust. 8 rozporządzenia (UE) 2019/1896, udziela Komendant Główny Straży Granicznej po uzyskaniu zgody ministra właściwego do spraw wewnętrznych.
+- 7. Komendant Główny Straży Granicznej uzgadnia plany operacyjne oraz plany powrotowe organizowanych lub koordynowanych przez Agencję Frontex na terytorium Rzeczypospolitej Polskiej operacji powrotowych oraz interwencji powrotowych lub innych działań operacyjnych związanych z wykonywaniem zadań związanych z powrotami.
 
 **Art. 330.**
 

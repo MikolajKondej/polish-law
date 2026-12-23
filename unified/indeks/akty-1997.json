@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-22T10:46:23+00:00",
+  "wygenerowano": "2026-12-23T10:35:25+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -300,14 +300,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1997,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1251, z 2025 r. poz. 820, 1006, 1676, 1734, 1843, 1872, z 2026 r. poz. 180, 875, 982, 1073, 1466.",
-      "jednostek": 4101,
-      "sha256": "b4a9076ff755bc9b76abf91d116d2520550c5035f90dcd7ff6a41373e636d150",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1251, z 2025 r. poz. 820, 1006, 1676, 1734, 1843, 1872, z 2026 r. poz. 180, 875, 982, 1073, 1466, 1646.",
+      "jednostek": 4108,
+      "sha256": "73af8c11c127f86538a522ec45df5f928635440bccebe15cd89903341bc90f8e",
       "katalog": "akty/DU/1997/602",
       "md": "akty/DU/1997/602/akt.md",
       "json": "akty/DU/1997/602/akt.json",
       "jednostki": "akty/DU/1997/602/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1997/604",

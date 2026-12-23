@@ -1,0 +1,552 @@
+{
+  "schemat": 1,
+  "id": "DU/1997/602",
+  "tytul": "Ustawa z dnia 20 czerwca 1997 r. - Prawo o ruchu drogowym.",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T20:39:17+00:00",
+    "do": "2026-12-09T11:53:53+00:00",
+    "sha256": "b4a9076ff755bc9b76abf91d116d2520550c5035f90dcd7ff6a41373e636d150"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-23T10:29:43+00:00",
+    "do": "2026-12-23T10:29:50+00:00",
+    "sha256": "73af8c11c127f86538a522ec45df5f928635440bccebe15cd89903341bc90f8e"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 7,
+    "usunieto": 0,
+    "zmieniono": 19
+  },
+  "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/602#art_2/pkt_37",
+      "cytat": "art. 2 pkt 37",
+      "przed": "pojazd używany do celów specjalnych – pojazd samochodowy lub ciągnik rolniczy przystosowany w sposób szczególny do przewozu osób lub ładunków, używany przez Siły Zbrojne Rzeczypospolitej Polskiej, Policję, Agencję Bezpieczeństwa Wewnętrznego, Agencję Wywiadu, Służbę Kontrwywiadu Wojskowego, Służbę Wywiadu Wojskowego, Centralne Biuro Antykorupcyjne, Służbę Ochrony Państwa, Straż Graniczną, Służbę Celno-Skarbową, jednostki ochrony przeciwpożarowej, podmioty uprawnione do wykonywania ratownictwa wodnego, podmioty uprawnione do wykonywania ratownictwa górskiego, Morską Służbę Poszukiwania i Ratownictwa, Inspekcję Transportu Drogowego i Służbę Więzienną;",
+      "po": "pojazd używany do celów specjalnych – pojazd samochodowy lub ciągnik rolniczy przystosowany w sposób szczególny do przewozu osób lub ładunków, używany przez Siły Zbrojne Rzeczypospolitej Polskiej, Policję, Agencję Bezpieczeństwa Wewnętrznego, Agencję Wywiadu, Służbę Kontrwywiadu Wojskowego, Służbę Wywiadu Wojskowego, Centralne Biuro Antykorupcyjne, Służbę Ochrony Państwa, Straż Graniczną, Europejską Agencję Straży Granicznej i Przybrzeżnej, Służbę Celno-Skarbową, jednostki ochrony przeciwpożarowej, podmioty uprawnione do wykonywania ratownictwa wodnego, podmioty uprawnione do wykonywania ratownictwa górskiego, Morską Służbę Poszukiwania i Ratownictwa, Inspekcję Transportu Drogowego i Służbę Więzienną;",
+      "slowa": [
+        [
+          "=",
+          "pojazd używany do celów specjalnych – pojazd samochodowy lub ciągnik rolniczy przystosowany w sposób szczególny do przewozu osób lub ładunków, używany przez Siły Zbrojne Rzeczypospolitej Polskiej, Policję, Agencję Bezpieczeństwa Wewnętrznego, Agencję Wywiadu, Służbę Kontrwywiadu Wojskowego, Służbę Wywiadu Wojskowego, Centralne Biuro Antykorupcyjne, Służbę Ochrony Państwa, Straż Graniczną, "
+        ],
+        [
+          "+",
+          "Służbę Celno-Skarbową, jednostki ochrony przeciwpożarowej, podmioty "
+        ],
+        [
+          "=",
+          "Służbę Celno-Skarbową, jednostki ochrony przeciwpożarowej, podmioty uprawnione do wykonywania ratownictwa wodnego, podmioty uprawnione do wykonywania ratownictwa górskiego, Morską Służbę Poszukiwania i Ratownictwa, Inspekcję Transportu Drogowego i Służbę Więzienną;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/602#art_39/ust_2/pkt_10",
+      "cytat": "art. 39 ust. 2 pkt 10",
+      "przed": "dziecka w wieku poniżej 3 lat przewożonego pojazdem kategorii M2 i M3;",
+      "po": "dziecka w wieku poniżej 3 lat przewożonego pojazdem kategorii M2 i M 3;",
+      "slowa": [
+        [
+          "=",
+          "dziecka w wieku poniżej 3 lat przewożonego pojazdem kategorii M2 i "
+        ],
+        [
+          "-",
+          "M3;"
+        ],
+        [
+          "+",
+          "M3;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/602#art_45/ust_2/pkt_5",
+      "cytat": "art. 45 ust. 2 pkt 5",
+      "przed": "przewożenia dziecka w wieku poniżej 3 lat w pojeździe kategorii M1, N1, N2 i N3, o których mowa w załączniku nr 2 do ustawy, niewyposażonym w pasy bezpieczeństwa i fotelik bezpieczeństwa dla dziecka lub w pasy bezpieczeństwa i inne urządzenie przytrzymujące dla dzieci;",
+      "po": "przewożenia dziecka w wieku poniżej 3 lat w pojeździe kategorii M1, N 1, N2 i N3, o których mowa w załączniku nr 2 do ustawy, niewyposażonym w pasy bezpieczeństwa i fotelik bezpieczeństwa dla dziecka lub w pasy bezpieczeństwa i inne urządzenie przytrzymujące dla dzieci;",
+      "slowa": [
+        [
+          "=",
+          "przewożenia dziecka w wieku poniżej 3 lat w pojeździe kategorii M1, "
+        ],
+        [
+          "-",
+          "N1,"
+        ],
+        [
+          "+",
+          "N1, N2"
+        ],
+        [
+          "=",
+          " N2 i N3, o których mowa w załączniku nr 2 do ustawy, niewyposażonym w pasy bezpieczeństwa i fotelik bezpieczeństwa dla dziecka lub w pasy bezpieczeństwa i inne urządzenie przytrzymujące dla dzieci;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/602#art_53/ust_1/pkt_10h",
+      "cytat": "art. 53 ust. 1 pkt 10h",
+      "przed": null,
+      "po": "Europejskiej Agencji Straży Granicznej i Przybrzeżnej, zwanej dalej „Agencją\nFrontex”;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/602#art_63/ust_4",
+      "cytat": "art. 63 ust. 4",
+      "przed": "Przepisów ust. 1–3 nie stosuje się do przewozu pojazdami Sił Zbrojnych Rzeczypospolitej Polskiej, Policji, Straży Granicznej, Służby Więziennej oraz jednostek ochrony przeciwpożarowej.",
+      "po": "Przepisów ust. 1–3 nie stosuje się do przewozu pojazdami Sił Zbrojnych Rzeczypospolitej Polskiej, Policji, Straży Granicznej, Agencji Frontex, Służby Więziennej oraz jednostek ochrony przeciwpożarowej.",
+      "slowa": [
+        [
+          "=",
+          "Przepisów ust. 1–3 nie stosuje się do przewozu pojazdami Sił Zbrojnych Rzeczypospolitej Polskiej, Policji, Straży Granicznej, "
+        ],
+        [
+          "+",
+          "Służby Więziennej "
+        ],
+        [
+          "=",
+          "Służby Więziennej oraz jednostek ochrony przeciwpożarowej."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/602#art_63/ust_7",
+      "cytat": "art. 63 ust. 7",
+      "przed": "Minister właściwy do spraw wewnętrznych i Minister Sprawiedliwości określą, w drodze rozporządzenia, warunki przewozu osób pojazdami Policji, Straży Granicznej, Służby Więziennej oraz jednostek ochrony przeciwpożarowej, mając na uwadze bezpieczeństwo przewożonych osób.",
+      "po": "Minister właściwy do spraw wewnętrznych i Minister Sprawiedliwości określą, w drodze rozporządzenia, warunki przewozu osób pojazdami Policji, Straży Granicznej, Agencji Frontex, Służby Więziennej oraz jednostek ochrony przeciwpożarowej, mając na uwadze bezpieczeństwo przewożonych osób.",
+      "slowa": [
+        [
+          "=",
+          "Minister właściwy do spraw wewnętrznych i Minister Sprawiedliwości określą, w drodze rozporządzenia, warunki przewozu osób pojazdami Policji, Straży Granicznej, "
+        ],
+        [
+          "+",
+          "Służby Więziennej "
+        ],
+        [
+          "=",
+          "Służby Więziennej oraz jednostek ochrony przeciwpożarowej, mając na uwadze bezpieczeństwo przewożonych osób."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/602#art_66/ust_1b/pkt_1",
+      "cytat": "art. 66 ust. 1b pkt 1",
+      "przed": "specjalnego lub używanego do celów specjalnych Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Krajowej Administracji Skarbowej wykorzystywanego przez Służbę Celno-Skarbową, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Służby Więziennej, Sił Zbrojnych Rzeczypospolitej Polskiej, Służby Ochrony Państwa i jednostek ochrony przeciwpożarowej;",
+      "po": "specjalnego lub używanego do celów specjalnych Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Krajowej Administracji Skarbowej wykorzystywanego przez Służbę Celno-Skarbową, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Agencji Frontex, Służby Więziennej, Sił Zbrojnych Rzeczypospolitej Polskiej, Służby Ochrony Państwa i jednostek ochrony przeciwpożarowej;",
+      "slowa": [
+        [
+          "=",
+          "specjalnego lub używanego do celów specjalnych Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Krajowej Administracji Skarbowej wykorzystywanego przez Służbę Celno-Skarbową, Centralnego Biura Antykorupcyjnego, Straży Granicznej, "
+        ],
+        [
+          "+",
+          "Służby Więziennej, "
+        ],
+        [
+          "=",
+          "Służby Więziennej, Sił Zbrojnych Rzeczypospolitej Polskiej, Służby Ochrony Państwa i jednostek ochrony przeciwpożarowej;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/602#art_66/ust_7a",
+      "cytat": "art. 66 ust. 7a",
+      "przed": null,
+      "po": "Minister właściwy do spraw wewnętrznych, w porozumieniu z ministrem właściwym do spraw transportu, określi, w drodze rozporządzenia, warunki techniczne pojazdów specjalnych i używanych do celów specjalnych, należących do mienia Agencji Frontex i wykorzystywanych do wykonywania jej zadań statutowych.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/602#art_66/ust_8",
+      "cytat": "art. 66 ust. 8",
+      "przed": "W rozporządzeniach, o których mowa w ust. 5–7, należy uwzględnić w szczególności:",
+      "po": "W rozporządzeniach, o których mowa w ust. 5–7a, należy uwzględnić w szczególności:",
+      "slowa": [
+        [
+          "=",
+          "W rozporządzeniach, o których mowa w ust. "
+        ],
+        [
+          "-",
+          "5–7,"
+        ],
+        [
+          "+",
+          "5–7,"
+        ],
+        [
+          "=",
+          " należy uwzględnić w szczególności:"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/602#art_66a/ust_2",
+      "cytat": "art. 66a ust. 2",
+      "przed": "Starosta właściwy w sprawach rejestracji pojazdu wydaje decyzję o nadaniu cech identyfikacyjnych w przypadku pojazdu:",
+      "po": "Starosta właściwy w sprawach rejestracji pojazdu albo organy, o których mowa w art. 73 ust. 3 i 3b, wydają decyzję o nadaniu cech identyfikacyjnych w przypadku pojazdu:",
+      "slowa": [
+        [
+          "=",
+          "Starosta właściwy w sprawach rejestracji pojazdu "
+        ],
+        [
+          "-",
+          "wydaje"
+        ],
+        [
+          "+",
+          "wydaje decyzję o nadaniu cech identyfikacyjnych w przypadku pojazdu:"
+        ],
+        [
+          "=",
+          " decyzję o nadaniu cech identyfikacyjnych w przypadku pojazdu:"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/602#art_66a/ust_4",
+      "cytat": "art. 66a ust. 4",
+      "przed": "Umieszczone cechy identyfikacyjne starosta wpisuje w dowodzie rejestracyjnym i w karcie pojazdu, jeżeli była wydana.",
+      "po": "Umieszczone cechy identyfikacyjne starosta albo organy, o których mowa w art. 73 ust. 3 i 3b, wpisują w dowodzie rejestracyjnym.",
+      "slowa": [
+        [
+          "=",
+          "Umieszczone cechy identyfikacyjne starosta "
+        ],
+        [
+          "-",
+          "wpisuje"
+        ],
+        [
+          "+",
+          "wpisuje w dowodzie rejestracyjnym i w karcie pojazdu, jeżeli była wydana."
+        ],
+        [
+          "=",
+          " w dowodzie "
+        ],
+        [
+          "-",
+          "rejestracyjnym i w karcie pojazdu, jeżeli była wydana."
+        ],
+        [
+          "+",
+          ""
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/602#art_66a/ust_4a",
+      "cytat": "art. 66a ust. 4a",
+      "przed": null,
+      "po": "Organy, o których mowa w art. 73 ust. 3 i 3b, wydają decyzję o wyrażeniu zgody na wykonanie i umieszczenie tabliczki znamionowej zastępczej w przypadku:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/602#art_66a/ust_4a/pkt_1",
+      "cytat": "art. 66a ust. 4a pkt 1",
+      "przed": null,
+      "po": "utraty aktualności treści tabliczki znamionowej w zakresie określenia cech identyfikacyjnych pojazdu;",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/602#art_66a/ust_4a/pkt_2",
+      "cytat": "art. 66a ust. 4a pkt 2",
+      "przed": null,
+      "po": "braku, utraty lub zniszczenia tabliczki znamionowej pojazdu.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/602#art_72/ust_2/pkt_3",
+      "cytat": "art. 72 ust. 2 pkt 3",
+      "przed": "pojazdu zakupionego od Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Krajowej Administracji Skarbowej lub Sił Zbrojnych Rzeczypospolitej Polskiej – w zakresie ust. 1 pkt 5;",
+      "po": "pojazdu zakupionego od Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Agencji Frontex, Krajowej Administracji Skarbowej lub Sił Zbrojnych Rzeczypospolitej Polskiej – w zakresie ust. 1 pkt 5;",
+      "slowa": [
+        [
+          "=",
+          "pojazdu zakupionego od Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, "
+        ],
+        [
+          "+",
+          "Krajowej Administracji "
+        ],
+        [
+          "=",
+          "Krajowej Administracji Skarbowej lub Sił Zbrojnych Rzeczypospolitej Polskiej – w zakresie ust. 1 pkt 5;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/602#art_73/ust_3b",
+      "cytat": "art. 73 ust. 3b",
+      "przed": null,
+      "po": "Rejestracji pojazdów należących do mienia Agencji Frontex i wykorzystywanych do wykonywania jej zadań statutowych dokonuje Agencja Frontex. Agencja Frontex wydaje dowód rejestracyjny i zalegalizowane tablice (tablicę) rejestracyjne, chyba że dla danego pojazdu tablice (tablica) rejestracyjne nie są wymagane, a numer rejestracyjny umieszcza się bezpośrednio na pojeździe.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1997/602#art_76/ust_2b",
+      "cytat": "art. 76 ust. 2b",
+      "przed": null,
+      "po": "Minister właściwy do spraw wewnętrznych w porozumieniu z ministrem właściwym do spraw transportu oraz ministrem właściwym do spraw informatyzacji, po zasięgnięciu opinii Szefa Agencji Bezpieczeństwa Wewnętrznego, określi, w drodze rozporządzenia, sposób i tryb rejestracji oraz wzór dowodu rejestracyjnego i wzory tablic rejestracyjnych pojazdów Agencji Frontex, o których mowa w art. 73 ust. 3b.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/602#art_76/ust_5/pkt_4",
+      "cytat": "art. 76 ust. 5 pkt 4",
+      "przed": "sposób wykorzystania pojazdów, o których mowa w ust. 2–3, przy wykonywaniu zadań określonych w przepisach dotyczących Służby Ochrony Państwa, Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej i Krajowej Administracji Skarbowej.",
+      "po": "sposób wykorzystania pojazdów, o których mowa w ust. 2–3, przy wykonywaniu zadań określonych w przepisach dotyczących Służby Ochrony Państwa, Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Agencji Frontex i Krajowej Administracji Skarbowej.",
+      "slowa": [
+        [
+          "=",
+          "sposób wykorzystania pojazdów, o których mowa w ust. 2–3, przy wykonywaniu zadań określonych w przepisach dotyczących Służby Ochrony Państwa, Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży "
+        ],
+        [
+          "-",
+          "Granicznej"
+        ],
+        [
+          "+",
+          "Granicznej i Krajowej"
+        ],
+        [
+          "=",
+          " i Krajowej Administracji Skarbowej."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/602#art_80a/ust_3",
+      "cytat": "art. 80a ust. 3",
+      "przed": "W ewidencji wyodrębnia się zbiór danych i informacji o pojazdach, o których mowa w art. 73 ust. 3, poprzez jego umieszczenie w odrębnym środowisku informatycznym, spełniającym wymogi w zakresie bezpieczeństwa teleinformatycznego, o których mowa w ustawie z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2024 r. poz. 632).",
+      "po": "W ewidencji wyodrębnia się zbiór danych i informacji o pojazdach, o których mowa w art. 73 ust. 3 i 3b, poprzez jego umieszczenie w odrębnym środowisku informatycznym, spełniającym wymogi w zakresie bezpieczeństwa teleinformatycznego, o których mowa w ustawie z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2024 r. poz. 632).",
+      "slowa": [
+        [
+          "=",
+          "W ewidencji wyodrębnia się zbiór danych i informacji o pojazdach, o których mowa w art. 73 ust. "
+        ],
+        [
+          "-",
+          "3,"
+        ],
+        [
+          "+",
+          "3, poprzez jego"
+        ],
+        [
+          "=",
+          " poprzez jego umieszczenie w odrębnym środowisku informatycznym, spełniającym wymogi w zakresie bezpieczeństwa teleinformatycznego, o których mowa w ustawie z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2024 r. poz. 632)."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/602#art_80ba/ust_1/pkt_6",
+      "cytat": "art. 80ba ust. 1 pkt 6",
+      "przed": "przez stacje kontroli pojazdów – z wyłączeniem pojazdów, o których mowa w art. 73 ust. 3 – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 10, 15 i 21, oraz w przypadku przeprowadzania badania technicznego lub dokonania odczytu drogomierza pojazdu niezarejestrowanego – także pkt 1 i 13;",
+      "po": "przez stacje kontroli pojazdów – z wyłączeniem pojazdów, o których mowa w art. 73 ust. 3 i 3b – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 10, 15 i 21, oraz w przypadku przeprowadzania badania technicznego lub dokonania odczytu drogomierza pojazdu niezarejestrowanego – także pkt 1 i 13;",
+      "slowa": [
+        [
+          "=",
+          "przez stacje kontroli pojazdów – z wyłączeniem pojazdów, o których mowa w art. 73 ust. 3"
+        ],
+        [
+          "+",
+          " – w"
+        ],
+        [
+          "=",
+          " – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 10, 15 i 21, oraz w przypadku przeprowadzania badania technicznego lub dokonania odczytu drogomierza pojazdu niezarejestrowanego – także pkt 1 i 13;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/602#art_80ba/ust_1/pkt_9",
+      "cytat": "art. 80ba ust. 1 pkt 9",
+      "przed": "przez stację demontażu lub punkty zbierania pojazdów – z wyłączeniem pojazdów, o których mowa w art. 73 ust. 3 – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 16;",
+      "po": "przez stację demontażu lub punkty zbierania pojazdów – z wyłączeniem pojazdów, o których mowa w art. 73 ust. 3 i 3b – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 16;",
+      "slowa": [
+        [
+          "=",
+          "przez stację demontażu lub punkty zbierania pojazdów – z wyłączeniem pojazdów, o których mowa w art. 73 ust. 3 "
+        ],
+        [
+          "+",
+          "– w "
+        ],
+        [
+          "=",
+          "– w zakresie danych, o których mowa w art. 80b ust. 1 pkt 16;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/602#art_80c/ust_2",
+      "cytat": "art. 80c ust. 2",
+      "przed": "Dane o pojazdach, o których mowa w art. 73 ust. 3, udostępnia się wyłącznie podmiotom określonym w ust. 1 pkt 1–10 i 16 oraz w ust. 2a.",
+      "po": "Dane o pojazdach, o których mowa w art. 73 ust. 3 i 3b, udostępnia się wyłącznie podmiotom określonym w ust. 1 pkt 1–10 i 16 oraz w ust. 2a.",
+      "slowa": [
+        [
+          "=",
+          "Dane o pojazdach, o których mowa w art. 73 ust. "
+        ],
+        [
+          "-",
+          "3,"
+        ],
+        [
+          "+",
+          "3, udostępnia się"
+        ],
+        [
+          "=",
+          " udostępnia się wyłącznie podmiotom określonym w ust. 1 pkt 1–10 i 16 oraz w ust. 2a."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/602#art_83a/ust_7",
+      "cytat": "art. 83a ust. 7",
+      "przed": "Starosta może wyrazić zgodę na umieszczanie nadanych cech identyfikacyjnych pojazdu przez stację kontroli pojazdów.",
+      "po": "Starosta albo organy, o których mowa w art. 73 ust. 3 i 3b, mogą wyrazić zgodę na umieszczanie nadanych cech identyfikacyjnych pojazdu przez stację kontroli pojazdów.",
+      "slowa": [
+        [
+          "=",
+          "Starosta "
+        ],
+        [
+          "-",
+          "może"
+        ],
+        [
+          "+",
+          "może wyrazić zgodę na umieszczanie nadanych cech identyfikacyjnych pojazdu przez stację kontroli pojazdów."
+        ],
+        [
+          "=",
+          " wyrazić zgodę na umieszczanie nadanych cech identyfikacyjnych pojazdu przez stację kontroli pojazdów."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/602#art_86/ust_1",
+      "cytat": "art. 86 ust. 1",
+      "przed": "Do pojazdów Sił Zbrojnych Rzeczypospolitej Polskiej, Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Służby Ochrony Państwa, Straży Granicznej i Krajowej Administracji Skarbowej wykorzystywanych przez Służbę Celno-Skarbową, których dotyczą warunki i tryb rejestracji określone w art. 73 ust. 3 oraz w art. 76 ust. 4 pkt 1, oraz pojazdów należących do obcych sił zbrojnych przebywających na terytorium Rzeczypospolitej Polskiej na podstawie umów międzynarodowych, o których mowa w art. 73 ust. 2b, a także do pojazdów Państwowej Straży Pożarnej mają zastosowanie przepisy art. 83 ust. 1, z wyłączeniem wymogu posiadania zezwolenia starosty, o którym mowa w art. 83 ust. 1 pkt 1 lit. b.",
+      "po": "Do pojazdów Sił Zbrojnych Rzeczypospolitej Polskiej, Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Służby Ochrony Państwa, Straży Granicznej i Krajowej Administracji Skarbowej wykorzystywanych przez Służbę Celno-Skarbową, których dotyczą warunki i tryb rejestracji określone w art. 73 ust. 3 oraz w art. 76 ust. 4 pkt 1, pojazdów Agencji Frontex, o których mowa w art. 73 ust. 3b, oraz pojazdów należących do obcych sił zbrojnych przebywających na terytorium Rzeczypospolitej Polskiej na podstawie umów międzynarodowych, o których mowa w art. 73 ust. 2b, a także do pojazdów Państwowej Straży Pożarnej, mają zastosowanie przepisy art. 83 ust. 1.",
+      "slowa": [
+        [
+          "=",
+          "Do pojazdów Sił Zbrojnych Rzeczypospolitej Polskiej, Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Służby Ochrony Państwa, Straży Granicznej i Krajowej Administracji Skarbowej wykorzystywanych przez Służbę Celno-Skarbową, których dotyczą warunki i tryb rejestracji określone w art. 73 ust. 3 oraz w art. 76 ust. 4 pkt 1, "
+        ],
+        [
+          "+",
+          "oraz pojazdów należących do obcych sił zbrojnych przebywających na terytorium Rzeczypospolitej "
+        ],
+        [
+          "=",
+          "oraz pojazdów należących do obcych sił zbrojnych przebywających na terytorium Rzeczypospolitej Polskiej na podstawie umów międzynarodowych, o których mowa w art. 73 ust. 2b, a także do pojazdów Państwowej Straży "
+        ],
+        [
+          "-",
+          "Pożarnej"
+        ],
+        [
+          "+",
+          "posiadania"
+        ],
+        [
+          "=",
+          " mają zastosowanie przepisy art. 83 ust. "
+        ],
+        [
+          "-",
+          "1, z wyłączeniem wymogu posiadania zezwolenia starosty, o którym mowa w art. 83 ust. 1 pkt 1 lit. b."
+        ],
+        [
+          "+",
+          "art."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/602#art_132/ust_5a",
+      "cytat": "art. 132 ust. 5a",
+      "przed": "Zatrzymany dokument pojazdu, o którym mowa w art. 73 ust. 3, jest przesyłany niezwłocznie organowi, który go wydał. Zwrot zatrzymanego dokumentu następuje niezwłocznie po ustaniu przyczyny uzasadniającej jego zatrzymanie.",
+      "po": "Zatrzymany dokument pojazdu, o którym mowa w art. 73 ust. 3 i 3b, jest przesyłany niezwłocznie organowi, który go wydał. Zwrot zatrzymanego dokumentu następuje niezwłocznie po ustaniu przyczyny uzasadniającej jego zatrzymanie.",
+      "slowa": [
+        [
+          "=",
+          "Zatrzymany dokument pojazdu, o którym mowa w art. 73 ust. "
+        ],
+        [
+          "-",
+          "3,"
+        ],
+        [
+          "+",
+          "3, jest przesyłany"
+        ],
+        [
+          "=",
+          " jest przesyłany niezwłocznie organowi, który go wydał. Zwrot zatrzymanego dokumentu następuje niezwłocznie po ustaniu przyczyny uzasadniającej jego zatrzymanie."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/602#zal_2",
+      "cytat": "zał. 2",
+      "przed": "KATEGORIE POJAZDÓW OKREŚLONE W DYREKTYWIE 2002/24/WE PARLAMENTU EUROPEJSKIEGO I\nRADY Z DNIA 18 MARCA 2002 R. W SPRAWIE HOMOLOGACJI TYPU DWU- LUB TRZYKOŁOWYCH\nPOJAZDÓW MECHANICZNYCH I UCHYLAJĄCEJ DYREKTYWĘ RADY 92/61/EWG (DZ. URZ. WE L 124 Z\n09.05.2002, STR. 1, Z PÓŹN. ZM. – DZ. URZ. UE POLSKIE WYDANIE SPECJALNE, ROZDZ. 13, T. 29, STR. 399,\nZ PÓŹN. ZM.), DYREKTYWIE 2003/37/WE PARLAMENTU EUROPEJSKIEGO I RADY\nZ DNIA 26 MAJA 2003 R. W SPRAWIE HOMOLOGACJI TYPU CIĄGNIKÓW ROLNICZYCH LUB LEŚNYCH, ICH\nPRZYCZEP I WYMIENNYCH HOLOWANYCH MASZYN, ŁĄCZNIE Z ICH UKŁADAMI, CZĘŚCIAMI I\nODDZIELNYMI ZESPOŁAMI TECHNICZNYMI ORAZ UCHYLAJĄCEJ DYREKTYWĘ 74/150/EWG (DZ. URZ. UE\nL 171 Z 09.07.2003, STR. 1, Z PÓŹN. ZM. – DZ. URZ. UE POLSKIE WYDANIE SPECJALNE, ROZDZ. 13, T. 31,\nSTR. 311) ORAZ DYREKTYWIE 2007/46/WE PARLAMENTU EUROPEJSKIEGO I RADY Z DNIA 5 WRZEŚNIA\n2007 R. USTANAWIAJĄCEJ RAMY DLA HOMOLOGACJI POJAZDÓW SILNIKOWYCH I ICH PRZYCZEP ORAZ\nUKŁADÓW, CZĘŚCI I ODDZIELNYCH ZESPOŁÓW TECHNICZNYCH PRZEZNACZONYCH DO TYCH\nPOJAZDÓW („DYREKTYWA RAMOWA”) (DZ. URZ. UE L 263 Z 09.10.2007, STR. 1, Z PÓŹN. ZM.)\n1. Kategoria M: pojazdy samochodowe przeznaczone do przewozu osób mające co najmniej cztery koła, w tym:\n1) kategoria M1: pojazdy do przewozu osób, mające nie więcej niż osiem miejsc oprócz siedzenia kierowcy;\n2) kategoria M2: pojazdy zaprojektowane i wykonane do przewozu osób, mające więcej niż osiem miejsc oprócz siedzenia\nkierowcy i mające maksymalną masę całkowitą nieprzekraczającą 5 t;\n3) kategoria M3: pojazdy zaprojektowane i wykonane do przewozu osób, mające więcej niż osiem miejsc oprócz siedzenia\nkierowcy i mające maksymalną masę całkowitą przekraczającą 5 t.\n2. Kategoria N: pojazdy samochodowe mające co najmniej cztery koła i zaprojektowane i wykonane do przewozu ładunków,\nw tym:\n1) kategoria N1: pojazdy zaprojektowane i wykonane do przewozu ładunków i mające maksymalną masę całkowitą\nnieprzekraczającą 3,5 t;\n2) kategoria N2: pojazdy zaprojektowane i wykonane do przewozu ładunków i mające maksymalną masę całkowitą\nprzekraczającą 3,5 t, ale nieprzekraczającą 12 t;\n3) kategoria N3: pojazdy zaprojektowane i wykonane do przewozu ładunków i mające maksymalną masę całkowitą\nprzekraczającą 12 t.\n3. Kategoria O: przyczepy, w tym:\n1) kategoria O1: przyczepy o maksymalnej masie całkowitej nieprzekraczającej 750 kg;\n2) kategoria O2: przyczepy o maksymalnej masie całkowitej przekraczającej 750 kg, ale nieprzekraczającej 3,5 t;\n3) kategoria O3: przyczepy o maksymalnej masie całkowitej przekraczającej 3,5 t, ale nieprzekraczającej 10 t;\n4) kategoria O4: przyczepy o maksymalnej masie całkowitej przekraczającej 10 t.\nZmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 211 z 21.08.2003, str. 24, Dz. Urz. UE L 236 z 23.09.2003,\nstr. 33, Dz. Urz. UE L 106 z 24.04.2005, str. 17, Dz. Urz. UE L 363 z 20.12.2006, str. 81, Dz. Urz. UE L 311 z 21.11.2008, str.\n1, Dz. Urz. UE L 158 z 10.06.2013, str. 172 oraz Dz. Urz. UE L 329 z 10.12.2013, str. 15.\nZmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 168 z 01.05.2004, str. 35, Dz. Urz. UE L 55 z 01.03.2005,\nstr. 35, Dz. Urz. UE L 273 z 19.10.2005, str. 17, Dz. Urz. UE L 363 z 20.12.2006, str. 81, Dz. Urz. UE L 311 z 21.11.2008, str.\n1, Dz. Urz. UE L 91 z 10.04.2010, str. 1, Dz. Urz. UE L 238 z 09.09.2010, str. 7, Dz. Urz. UE L 158 z 10.06.2013, str. 172 oraz\nDz. Urz. UE L 82 z 20.03.2014, str. 20.\nZmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 292 z 31.10.2008, str. 1, Dz. Urz. UE L 35 z 04.02.2009,\nstr. 1, Dz. Urz. UE L 35 z 04.02.2009, str. 32, Dz. Urz. UE L 118 z 13.05.2009, str. 13, Dz. Urz. UE L 188 z 18.07.2009, str. 1,\nDz. Urz. UE L 200 z 31.07.2009, str. 1, Dz. Urz. UE L 320 z 05.12.2009, str. 36, Dz. Urz. UE L 339 z 22.12.2009, str. 60, Dz.\nUrz. UE L 72 z 20.03.2010, str. 17, Dz. Urz. UE L 110 z 01.05.2010, str. 1, Dz. Urz. UE L 53 z 26.02.2011, str. 4, Dz. Urz. UE\nL 167 z 25.06.2011, str. 1, Dz. Urz. UE L 185 z 15.07.2011, str. 30, Dz. Urz. UE L 185 z 15.07.2011, str. 76, Dz. Urz. UE L 28\nz 31.01.2012, str. 24, Dz. Urz. UE L 126 z 15.05.2012, str. 15, Dz. Urz. UE L 353 z 21.12.2012, str. 1, Dz. Urz. UE L 353 z\n21.12.2012, str. 31, Dz. Urz. UE L 47 z 20.02.2013, str. 51, Dz. Urz. UE L 55 z 27.02.2013, str. 9, Dz. Urz. UE L 65 z 08.03.2013,\nstr. 1, Dz. Urz. UE L 158 z 10.06.2013, str. 172, Dz. Urz. UE L 43 z 13.02.2014, str. 12, Dz. Urz. UE L 47 z 18.02.2014, str. 1,\nDz. Urz. UE L 69 z 08.03.2014, str. 3, Dz. Urz. UE L 158 z 27.05.2014, str. 131, Dz. Urz. UE L 315 z 01.11.2014, str. 3, Dz.\nUrz. UE L 9 z 15.01.2015, str. 1, Dz. Urz. UE L 28 z 04.02.2015, str. 3, Dz. Urz. UE L 123 z 19.05.2015, str. 77, Dz. Urz. UE\nL 308 z 25.11.2015, str. 11, Dz. Urz. UE L 175 z 07.07.2017, str. 1, Dz. Urz. UE L 175 z 07.07.2017, str. 708, Dz. Urz. UE L 192\nz 24.07.2017, str. 1, Dz. Urz. UE L 349 z 29.12.2017, str. 1, Dz. Urz. UE L 301 z 27.11.2018, str. 1, Dz. Urz. UE L 58 z 26.02.2019,\nstr. 1, Dz. Urz. UE L 95 z 04.04.2019, str. 1 oraz Dz. Urz. UE L 44 z 18.02.2020, str. 43.\n4. Kategoria L: pojazdy dwukołowe lub trójkołowe, niektóre pojazdy czterokołowe, w tym:\n1) kategoria L1e – motorowery dwukołowe;\n2) kategoria L2e – motorowery trójkołowe;\n3) kategoria L3e – motocykle dwukołowe bez bocznego wózka;\n4) kategoria L4e – motocykle dwukołowe z bocznym wózkiem;\n5) kategoria L5e – motocykle trójkołowe;\n6) kategoria L6e – czterokołowce lekkie;\n7) kategoria L7e – czterokołowce.\nDo kategorii L nie mogą być zaliczone pojazdy:\na) których maksymalna prędkość konstrukcyjna nie przekracza 6 km/h,\nb) przeznaczone do kierowania przez osobę pieszą,\nc) ciągniki i maszyny używane do celów rolniczych lub podobnych,\nd) rowery i wózki rowerowe.\n5. Kategoria T: ciągniki rolnicze, w tym:\n1) kategoria T1: ciągniki kołowe o maksymalnej prędkości konstrukcyjnej nieprzekraczającej 40 km/h, mające oś położoną\nnajbliżej kierowcy, o minimalnym rozstawie kół nie mniejszym niż 1150 mm, masę własną, w stanie gotowości do jazdy,\nprzekraczającą 600 kg i prześwit nie większy niż 1000 mm. W przypadku ciągników ze zmianą pozycji\nkierowcy (zmiana położenia siedzenia i koła kierownicy), osią położoną najbliżej kierowcy musi być oś z zamontowanymi\noponami o największej średnicy;\n2) kategoria T2: ciągniki kołowe o maksymalnej prędkości konstrukcyjnej nieprzekraczającej 40 km/h, mające minimalny rozstaw\nkół mniejszy niż 1150 mm, masę własną, w stanie gotowości do jazdy, przekraczającą 600 kg i prześwit nie większy niż 600\nmm. W przypadku gdy wysokość środka ciężkości ciągnika (mierzona względem podłoża) podzielona przez minimalny\nrozstaw kół każdej osi przekracza 0,90, maksymalna prędkość konstrukcyjna jest ograniczona do 30 km/h;\n3) kategoria T3: ciągniki kołowe o maksymalnej prędkości konstrukcyjnej nieprzekraczającej 40 km/h i masie własnej, w stanie\ngotowości do jazdy, nieprzekraczającej 600 kg;\n4) kategoria T4: ciągniki kołowe specjalnej konstrukcji o maksymalnej prędkości konstrukcyjnej nieprzekraczającej 40 km/h, w\nramach której ze względu na prześwit i szerokość wyróżnia się kategorie T4.1, T4.2, oraz T4.3;\n5) kategoria T5: ciągniki kołowe o maksymalnej prędkości konstrukcyjnej przekraczającej 40 km/h.\n6. Kategoria C: ciągniki gąsienicowe, w tym ciągniki kategorii C1, C2, C3, C4, C5\n– według kryteriów podziału jak dla kategorii T. W ramach kategorii C4 wyróżnia się kategorie C4.1, C4.2, oraz C4.3\nwedług podziału jak dla kategorii T4.1, T4.2, oraz T4.3.\n7. Kategoria R: przyczepy rolnicze, w tym:\n1) kategoria R1: przyczepy o maksymalnej masie całkowitej nieprzekraczającej 1,5 t;\n2) kategoria R2: przyczepy o maksymalnej masie całkowitej przekraczającej 1,5 t, ale nieprzekraczającej 3,5 t;\n3) kategoria R3: przyczepy o maksymalnej masie całkowitej przekraczającej 3,5 t, ale nieprzekraczającej 21 t;\n4) kategoria R4: przyczepy o maksymalnej masie całkowitej przekraczającej 21 t.\nKażda kategoria przyczep oznaczona jest także indeksem „a” lub „b”, zależnie od jej konstrukcyjnej prędkości:\n– „a” dla przyczep o maksymalnej prędkości konstrukcyjnej mniejszej lub równej 40 km/h,\n– „b” dla przyczep o maksymalnej prędkości konstrukcyjnej większej niż 40 km/h.\n–kategorie pojazdów według wymagań homologacyjnych określają przepisy rozporządzenia 2018/858, rozporządzenia 168/2013\noraz rozporządzenia 167/2013.",
+      "po": "KATEGORIE POJAZDÓW OKREŚLONE W DYREKTYWIE 2002/24/WE PARLAMENTU EUROPEJSKIEGO I\nRADY Z DNIA 18 MARCA 2002 R. W SPRAWIE HOMOLOGACJI TYPU DWU- LUB TRZYKOŁOWYCH\nPOJAZDÓW MECHANICZNYCH I UCHYLAJĄCEJ DYREKTYWĘ RADY 92/61/EWG (DZ. URZ. WE L 124 Z\n09.05.2002, STR. 1, Z PÓŹN. ZM. – DZ. URZ. UE POLSKIE WYDANIE SPECJALNE, ROZDZ. 13, T. 29, STR. 399,\nZ PÓŹN. ZM.), DYREKTYWIE 2003/37/WE PARLAMENTU EUROPEJSKIEGO I RADY\nZ DNIA 26 MAJA 2003 R. W SPRAWIE HOMOLOGACJI TYPU CIĄGNIKÓW ROLNICZYCH LUB LEŚNYCH, ICH\nPRZYCZEP I WYMIENNYCH HOLOWANYCH MASZYN, ŁĄCZNIE Z ICH UKŁADAMI, CZĘŚCIAMI I\nODDZIELNYMI ZESPOŁAMI TECHNICZNYMI ORAZ UCHYLAJĄCEJ DYREKTYWĘ 74/150/EWG (DZ. URZ. UE\nL 171 Z 09.07.2003, STR. 1, Z PÓŹN. ZM. – DZ. URZ. UE POLSKIE WYDANIE SPECJALNE, ROZDZ. 13, T. 31,\nSTR. 311) ORAZ DYREKTYWIE 2007/46/WE PARLAMENTU EUROPEJSKIEGO I RADY Z DNIA 5 WRZEŚNIA\n2007 R. USTANAWIAJĄCEJ RAMY DLA HOMOLOGACJI POJAZDÓW SILNIKOWYCH I ICH PRZYCZEP ORAZ\nUKŁADÓW, CZĘŚCI I ODDZIELNYCH ZESPOŁÓW TECHNICZNYCH PRZEZNACZONYCH DO TYCH\nPOJAZDÓW („DYREKTYWA RAMOWA”) (DZ. URZ. UE L 263 Z 09.10.2007, STR. 1, Z PÓŹN. ZM.)\n1. Kategoria M: pojazdy samochodowe przeznaczone do przewozu osób mające co najmniej cztery koła, w tym:\n1) kategoria M1: pojazdy do przewozu osób, mające nie więcej niż osiem miejsc oprócz siedzenia kierowcy;\n2) kategoria M2: pojazdy zaprojektowane i wykonane do przewozu osób, mające więcej niż osiem miejsc oprócz siedzenia\nkierowcy i mające maksymalną masę całkowitą nieprzekraczającą 5 t;\n3) kategoria M3: pojazdy zaprojektowane i wykonane do przewozu osób, mające więcej niż osiem miejsc oprócz siedzenia\nkierowcy i mające maksymalną masę całkowitą przekraczającą 5 t.\n2. Kategoria N: pojazdy samochodowe mające co najmniej cztery koła i zaprojektowane i wykonane do przewozu ładunków,\nw tym:\n1) kategoria N1: pojazdy zaprojektowane i wykonane do przewozu ładunków i mające maksymalną masę całkowitą\nnieprzekraczającą 3,5 t;\n2) kategoria N2: pojazdy zaprojektowane i wykonane do przewozu ładunków i mające maksymalną masę całkowitą\nprzekraczającą 3,5 t, ale nieprzekraczającą 12 t;\n3) kategoria N3: pojazdy zaprojektowane i wykonane do przewozu ładunków i mające maksymalną masę całkowitą\nprzekraczającą 12 t.\n3. Kategoria O: przyczepy, w tym:\n1) kategoria O1: przyczepy o maksymalnej masie całkowitej nieprzekraczającej 750 kg;\n2) kategoria O2: przyczepy o maksymalnej masie całkowitej przekraczającej 750 kg, ale nieprzekraczającej 3,5 t;\n3) kategoria O3: przyczepy o maksymalnej masie całkowitej przekraczającej 3,5 t, ale nieprzekraczającej 10 t;\nZmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 211 z 21.08.2003, str. 24, Dz. Urz. UE L 236 z 23.09.2003,\nstr. 33, Dz. Urz. UE L 106 z 24.04.2005, str. 17, Dz. Urz. UE L 363 z 20.12.2006, str. 81, Dz. Urz. UE L 311 z 21.11.2008, str.\n1, Dz. Urz. UE L 158 z 10.06.2013, str. 172 oraz Dz. Urz. UE L 329 z 10.12.2013, str. 15.\nZmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 168 z 01.05.2004, str. 35, Dz. Urz. UE L 55 z 01.03.2005,\nstr. 35, Dz. Urz. UE L 273 z 19.10.2005, str. 17, Dz. Urz. UE L 363 z 20.12.2006, str. 81, Dz. Urz. UE L 311 z 21.11.2008, str.\n1, Dz. Urz. UE L 91 z 10.04.2010, str. 1, Dz. Urz. UE L 238 z 09.09.2010, str. 7, Dz. Urz. UE L 158 z 10.06.2013, str. 172 oraz\nDz. Urz. UE L 82 z 20.03.2014, str. 20.\nZmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 292 z 31.10.2008, str. 1, Dz. Urz. UE L 35 z 04.02.2009,\nstr. 1, Dz. Urz. UE L 35 z 04.02.2009, str. 32, Dz. Urz. UE L 118 z 13.05.2009, str. 13, Dz. Urz. UE L 188 z 18.07.2009, str. 1,\nDz. Urz. UE L 200 z 31.07.2009, str. 1, Dz. Urz. UE L 320 z 05.12.2009, str. 36, Dz. Urz. UE L 339 z 22.12.2009, str. 60, Dz.\nUrz. UE L 72 z 20.03.2010, str. 17, Dz. Urz. UE L 110 z 01.05.2010, str. 1, Dz. Urz. UE L 53 z 26.02.2011, str. 4, Dz. Urz. UE\nL 167 z 25.06.2011, str. 1, Dz. Urz. UE L 185 z 15.07.2011, str. 30, Dz. Urz. UE L 185 z 15.07.2011, str. 76, Dz. Urz. UE L 28\nz 31.01.2012, str. 24, Dz. Urz. UE L 126 z 15.05.2012, str. 15, Dz. Urz. UE L 353 z 21.12.2012, str. 1, Dz. Urz. UE L 353 z\n21.12.2012, str. 31, Dz. Urz. UE L 47 z 20.02.2013, str. 51, Dz. Urz. UE L 55 z 27.02.2013, str. 9, Dz. Urz. UE L 65 z 08.03.2013,\nstr. 1, Dz. Urz. UE L 158 z 10.06.2013, str. 172, Dz. Urz. UE L 43 z 13.02.2014, str. 12, Dz. Urz. UE L 47 z 18.02.2014, str. 1,\nDz. Urz. UE L 69 z 08.03.2014, str. 3, Dz. Urz. UE L 158 z 27.05.2014, str. 131, Dz. Urz. UE L 315 z 01.11.2014, str. 3, Dz.\nUrz. UE L 9 z 15.01.2015, str. 1, Dz. Urz. UE L 28 z 04.02.2015, str. 3, Dz. Urz. UE L 123 z 19.05.2015, str. 77, Dz. Urz. UE\nL 308 z 25.11.2015, str. 11, Dz. Urz. UE L 175 z 07.07.2017, str. 1, Dz. Urz. UE L 175 z 07.07.2017, str. 708, Dz. Urz. UE L 192\nz 24.07.2017, str. 1, Dz. Urz. UE L 349 z 29.12.2017, str. 1, Dz. Urz. UE L 301 z 27.11.2018, str. 1, Dz. Urz. UE L 58 z 26.02.2019,\nstr. 1, Dz. Urz. UE L 95 z 04.04.2019, str. 1 oraz Dz. Urz. UE L 44 z 18.02.2020, str. 43.\n4) kategoria O4: przyczepy o maksymalnej masie całkowitej przekraczającej 10 t.\n4. Kategoria L: pojazdy dwukołowe lub trójkołowe, niektóre pojazdy czterokołowe, w tym:\n1) kategoria L1e – motorowery dwukołowe;\n2) kategoria L2e – motorowery trójkołowe;\n3) kategoria L3e – motocykle dwukołowe bez bocznego wózka;\n4) kategoria L4e – motocykle dwukołowe z bocznym wózkiem;\n5) kategoria L5e – motocykle trójkołowe;\n6) kategoria L6e – czterokołowce lekkie;\n7) kategoria L7e – czterokołowce.\nDo kategorii L nie mogą być zaliczone pojazdy:\na) których maksymalna prędkość konstrukcyjna nie przekracza 6 km/h,\nb) przeznaczone do kierowania przez osobę pieszą,\nc) ciągniki i maszyny używane do celów rolniczych lub podobnych,\nd) rowery i wózki rowerowe.\n5. Kategoria T: ciągniki rolnicze, w tym:\n1) kategoria T1: ciągniki kołowe o maksymalnej prędkości konstrukcyjnej nieprzekraczającej 40 km/h, mające oś położoną\nnajbliżej kierowcy, o minimalnym rozstawie kół nie mniejszym niż 1150 mm, masę własną, w stanie gotowości do jazdy,\nprzekraczającą 600 kg i prześwit nie większy niż 1000 mm. W przypadku ciągników ze zmianą pozycji\nkierowcy (zmiana położenia siedzenia i koła kierownicy), osią położoną najbliżej kierowcy musi być oś z zamontowanymi\noponami o największej średnicy;\n2) kategoria T2: ciągniki kołowe o maksymalnej prędkości konstrukcyjnej nieprzekraczającej 40 km/h, mające minimalny rozstaw\nkół mniejszy niż 1150 mm, masę własną, w stanie gotowości do jazdy, przekraczającą 600 kg i prześwit nie większy niż 600\nmm. W przypadku gdy wysokość środka ciężkości ciągnika (mierzona względem podłoża) podzielona przez minimalny\nrozstaw kół każdej osi przekracza 0,90, maksymalna prędkość konstrukcyjna jest ograniczona do 30 km/h;\n3) kategoria T3: ciągniki kołowe o maksymalnej prędkości konstrukcyjnej nieprzekraczającej 40 km/h i masie własnej, w stanie\ngotowości do jazdy, nieprzekraczającej 600 kg;\n4) kategoria T4: ciągniki kołowe specjalnej konstrukcji o maksymalnej prędkości konstrukcyjnej nieprzekraczającej 40 km/h, w\nramach której ze względu na prześwit i szerokość wyróżnia się kategorie T4.1, T4.2, oraz T4.3;\n5) kategoria T5: ciągniki kołowe o maksymalnej prędkości konstrukcyjnej przekraczającej 40 km/h.\n6. Kategoria C: ciągniki gąsienicowe, w tym ciągniki kategorii C1, C2, C3, C4, C5\n– według kryteriów podziału jak dla kategorii T. W ramach kategorii C4 wyróżnia się kategorie C4.1, C4.2, oraz C4.3\nwedług podziału jak dla kategorii T4.1, T4.2, oraz T4.3.\n7. Kategoria R: przyczepy rolnicze, w tym:\n1) kategoria R1: przyczepy o maksymalnej masie całkowitej nieprzekraczającej 1,5 t;\n2) kategoria R2: przyczepy o maksymalnej masie całkowitej przekraczającej 1,5 t, ale nieprzekraczającej 3,5 t;\n3) kategoria R3: przyczepy o maksymalnej masie całkowitej przekraczającej 3,5 t, ale nieprzekraczającej 21 t;\n4) kategoria R4: przyczepy o maksymalnej masie całkowitej przekraczającej 21 t.\nKażda kategoria przyczep oznaczona jest także indeksem „a” lub „b”, zależnie od jej konstrukcyjnej prędkości:\n– „a” dla przyczep o maksymalnej prędkości konstrukcyjnej mniejszej lub równej 40 km/h,\n– „b” dla przyczep o maksymalnej prędkości konstrukcyjnej większej niż 40 km/h.\n–kategorie pojazdów według wymagań homologacyjnych określają przepisy rozporządzenia 2018/858, rozporządzenia 168/2013\noraz rozporządzenia 167/2013.",
+      "slowa": [
+        [
+          "=",
+          "KATEGORIE POJAZDÓW OKREŚLONE W DYREKTYWIE 2002/24/WE PARLAMENTU EUROPEJSKIEGO I\nRADY Z DNIA 18 MARCA 2002 R. W SPRAWIE HOMOLOGACJI TYPU DWU- LUB TRZYKOŁOWYCH\nPOJAZDÓW MECHANICZNYCH I UCHYLAJĄCEJ DYREKTYWĘ RADY 92/61/EWG (DZ. URZ. WE L 124 Z\n09.05.2002, STR. 1, Z PÓŹN. ZM. – DZ. URZ. UE POLSKIE WYDANIE SPECJALNE, ROZDZ. 13, T. 29, STR. 399,\nZ PÓŹN. ZM.), DYREKTYWIE 2003/37/WE PARLAMENTU EUROPEJSKIEGO I RADY\nZ DNIA 26 MAJA 2003 R. W SPRAWIE HOMOLOGACJI TYPU CIĄGNIKÓW ROLNICZYCH LUB LEŚNYCH, ICH\nPRZYCZEP I WYMIENNYCH HOLOWANYCH MASZYN, ŁĄCZNIE Z ICH UKŁADAMI, CZĘŚCIAMI I\nODDZIELNYMI ZESPOŁAMI TECHNICZNYMI ORAZ UCHYLAJĄCEJ DYREKTYWĘ 74/150/EWG (DZ. URZ. UE\nL 171 Z 09.07.2003, STR. 1, Z PÓŹN. ZM. – DZ. URZ. UE POLSKIE WYDANIE SPECJALNE, ROZDZ. 13, T. 31,\nSTR. 311) ORAZ DYREKTYWIE 2007/46/WE PARLAMENTU EUROPEJSKIEGO I RADY Z DNIA 5 WRZEŚNIA\n2007 R. USTANAWIAJĄCEJ RAMY DLA HOMOLOGACJI POJAZDÓW SILNIKOWYCH I ICH PRZYCZEP ORAZ\nUKŁADÓW, CZĘŚCI I ODDZIELNYCH ZESPOŁÓW TECHNICZNYCH PRZEZNACZONYCH DO TYCH\nPOJAZDÓW („DYREKTYWA RAMOWA”) (DZ. URZ. UE L 263 Z 09.10.2007, STR. 1, Z PÓŹN. ZM.)\n1. Kategoria M: pojazdy samochodowe przeznaczone do przewozu osób mające co najmniej cztery koła, w tym:\n1) kategoria M1: pojazdy do przewozu osób, mające nie więcej niż osiem miejsc oprócz siedzenia kierowcy;\n2) kategoria M2: pojazdy zaprojektowane i wykonane do przewozu osób, mające więcej niż osiem miejsc oprócz siedzenia\nkierowcy i mające maksymalną masę całkowitą nieprzekraczającą 5 t;\n3) kategoria M3: pojazdy zaprojektowane i wykonane do przewozu osób, mające więcej niż osiem miejsc oprócz siedzenia\nkierowcy i mające maksymalną masę całkowitą przekraczającą 5 t.\n2. Kategoria N: pojazdy samochodowe mające co najmniej cztery koła i zaprojektowane i wykonane do przewozu ładunków,\nw tym:\n1) kategoria N1: pojazdy zaprojektowane i wykonane do przewozu ładunków i mające maksymalną masę całkowitą\nnieprzekraczającą 3,5 t;\n2) kategoria N2: pojazdy zaprojektowane i wykonane do przewozu ładunków i mające maksymalną masę całkowitą\nprzekraczającą 3,5 t, ale nieprzekraczającą 12 t;\n3) kategoria N3: pojazdy zaprojektowane i wykonane do przewozu ładunków i mające maksymalną masę całkowitą\nprzekraczającą 12 t.\n3. Kategoria O: przyczepy, w tym:\n1) kategoria O1: przyczepy o maksymalnej masie całkowitej nieprzekraczającej 750 kg;\n2) kategoria O2: przyczepy o maksymalnej masie całkowitej przekraczającej 750 kg, ale nieprzekraczającej 3,5 t;\n3) kategoria O3: przyczepy o maksymalnej masie całkowitej przekraczającej 3,5 t, ale nieprzekraczającej 10 t;"
+        ],
+        [
+          "-",
+          "\n4) kategoria O4: przyczepy o maksymalnej masie całkowitej przekraczającej 10 t."
+        ],
+        [
+          "=",
+          "\nZmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 211 z 21.08.2003, str. 24, Dz. Urz. UE L 236 z 23.09.2003,\nstr. 33, Dz. Urz. UE L 106 z 24.04.2005, str. 17, Dz. Urz. UE L 363 z 20.12.2006, str. 81, Dz. Urz. UE L 311 z 21.11.2008, str.\n1, Dz. Urz. UE L 158 z 10.06.2013, str. 172 oraz Dz. Urz. UE L 329 z 10.12.2013, str. 15.\nZmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 168 z 01.05.2004, str. 35, Dz. Urz. UE L 55 z 01.03.2005,\nstr. 35, Dz. Urz. UE L 273 z 19.10.2005, str. 17, Dz. Urz. UE L 363 z 20.12.2006, str. 81, Dz. Urz. UE L 311 z 21.11.2008, str.\n1, Dz. Urz. UE L 91 z 10.04.2010, str. 1, Dz. Urz. UE L 238 z 09.09.2010, str. 7, Dz. Urz. UE L 158 z 10.06.2013, str. 172 oraz\nDz. Urz. UE L 82 z 20.03.2014, str. 20.\nZmiany wymienionej dyrektywy zostały ogłoszone w Dz. Urz. UE L 292 z 31.10.2008, str. 1, Dz. Urz. UE L 35 z 04.02.2009,\nstr. 1, Dz. Urz. UE L 35 z 04.02.2009, str. 32, Dz. Urz. UE L 118 z 13.05.2009, str. 13, Dz. Urz. UE L 188 z 18.07.2009, str. 1,\nDz. Urz. UE L 200 z 31.07.2009, str. 1, Dz. Urz. UE L 320 z 05.12.2009, str. 36, Dz. Urz. UE L 339 z 22.12.2009, str. 60, Dz.\nUrz. UE L 72 z 20.03.2010, str. 17, Dz. Urz. UE L 110 z 01.05.2010, str. 1, Dz. Urz. UE L 53 z 26.02.2011, str. 4, Dz. Urz. UE\nL 167 z 25.06.2011, str. 1, Dz. Urz. UE L 185 z 15.07.2011, str. 30, Dz. Urz. UE L 185 z 15.07.2011, str. 76, Dz. Urz. UE L 28\nz 31.01.2012, str. 24, Dz. Urz. UE L 126 z 15.05.2012, str. 15, Dz. Urz. UE L 353 z 21.12.2012, str. 1, Dz. Urz. UE L 353 z\n21.12.2012, str. 31, Dz. Urz. UE L 47 z 20.02.2013, str. 51, Dz. Urz. UE L 55 z 27.02.2013, str. 9, Dz. Urz. UE L 65 z 08.03.2013,\nstr. 1, Dz. Urz. UE L 158 z 10.06.2013, str. 172, Dz. Urz. UE L 43 z 13.02.2014, str. 12, Dz. Urz. UE L 47 z 18.02.2014, str. 1,\nDz. Urz. UE L 69 z 08.03.2014, str. 3, Dz. Urz. UE L 158 z 27.05.2014, str. 131, Dz. Urz. UE L 315 z 01.11.2014, str. 3, Dz.\nUrz. UE L 9 z 15.01.2015, str. 1, Dz. Urz. UE L 28 z 04.02.2015, str. 3, Dz. Urz. UE L 123 z 19.05.2015, str. 77, Dz. Urz. UE\nL 308 z 25.11.2015, str. 11, Dz. Urz. UE L 175 z 07.07.2017, str. 1, Dz. Urz. UE L 175 z 07.07.2017, str. 708, Dz. Urz. UE L 192\nz 24.07.2017, str. 1, Dz. Urz. UE L 349 z 29.12.2017, str. 1, Dz. Urz. UE L 301 z 27.11.2018, str. 1, Dz. Urz. UE L 58 z 26.02.2019,\nstr. 1, Dz. Urz. UE L 95 z 04.04.2019, str. 1 oraz Dz. Urz. UE L 44 z 18.02.2020, str. 43.\n"
+        ],
+        [
+          "+",
+          "1 oraz Dz. Urz. UE L 44 z 18.02.2020, str. 43.\n"
+        ],
+        [
+          "=",
+          "4. Kategoria L: pojazdy dwukołowe lub trójkołowe, niektóre pojazdy czterokołowe, w tym:\n1) kategoria L1e – motorowery dwukołowe;\n2) kategoria L2e – motorowery trójkołowe;\n3) kategoria L3e – motocykle dwukołowe bez bocznego wózka;\n4) kategoria L4e – motocykle dwukołowe z bocznym wózkiem;\n5) kategoria L5e – motocykle trójkołowe;\n6) kategoria L6e – czterokołowce lekkie;\n7) kategoria L7e – czterokołowce.\nDo kategorii L nie mogą być zaliczone pojazdy:\na) których maksymalna prędkość konstrukcyjna nie przekracza 6 km/h,\nb) przeznaczone do kierowania przez osobę pieszą,\nc) ciągniki i maszyny używane do celów rolniczych lub podobnych,\nd) rowery i wózki rowerowe.\n5. Kategoria T: ciągniki rolnicze, w tym:\n1) kategoria T1: ciągniki kołowe o maksymalnej prędkości konstrukcyjnej nieprzekraczającej 40 km/h, mające oś położoną\nnajbliżej kierowcy, o minimalnym rozstawie kół nie mniejszym niż 1150 mm, masę własną, w stanie gotowości do jazdy,\nprzekraczającą 600 kg i prześwit nie większy niż 1000 mm. W przypadku ciągników ze zmianą pozycji\nkierowcy (zmiana położenia siedzenia i koła kierownicy), osią położoną najbliżej kierowcy musi być oś z zamontowanymi\noponami o największej średnicy;\n2) kategoria T2: ciągniki kołowe o maksymalnej prędkości konstrukcyjnej nieprzekraczającej 40 km/h, mające minimalny rozstaw\nkół mniejszy niż 1150 mm, masę własną, w stanie gotowości do jazdy, przekraczającą 600 kg i prześwit nie większy niż 600\nmm. W przypadku gdy wysokość środka ciężkości ciągnika (mierzona względem podłoża) podzielona przez minimalny\nrozstaw kół każdej osi przekracza 0,90, maksymalna prędkość konstrukcyjna jest ograniczona do 30 km/h;\n3) kategoria T3: ciągniki kołowe o maksymalnej prędkości konstrukcyjnej nieprzekraczającej 40 km/h i masie własnej, w stanie\ngotowości do jazdy, nieprzekraczającej 600 kg;\n4) kategoria T4: ciągniki kołowe specjalnej konstrukcji o maksymalnej prędkości konstrukcyjnej nieprzekraczającej 40 km/h, w\nramach której ze względu na prześwit i szerokość wyróżnia się kategorie T4.1, T4.2, oraz T4.3;\n5) kategoria T5: ciągniki kołowe o maksymalnej prędkości konstrukcyjnej przekraczającej 40 km/h.\n6. Kategoria C: ciągniki gąsienicowe, w tym ciągniki kategorii C1, C2, C3, C4, C5\n– według kryteriów podziału jak dla kategorii T. W ramach kategorii C4 wyróżnia się kategorie C4.1, C4.2, oraz C4.3\nwedług podziału jak dla kategorii T4.1, T4.2, oraz T4.3.\n7. Kategoria R: przyczepy rolnicze, w tym:\n1) kategoria R1: przyczepy o maksymalnej masie całkowitej nieprzekraczającej 1,5 t;\n2) kategoria R2: przyczepy o maksymalnej masie całkowitej przekraczającej 1,5 t, ale nieprzekraczającej 3,5 t;\n3) kategoria R3: przyczepy o maksymalnej masie całkowitej przekraczającej 3,5 t, ale nieprzekraczającej 21 t;\n4) kategoria R4: przyczepy o maksymalnej masie całkowitej przekraczającej 21 t.\nKażda kategoria przyczep oznaczona jest także indeksem „a” lub „b”, zależnie od jej konstrukcyjnej prędkości:\n– „a” dla przyczep o maksymalnej prędkości konstrukcyjnej mniejszej lub równej 40 km/h,\n– „b” dla przyczep o maksymalnej prędkości konstrukcyjnej większej niż 40 km/h.\n–kategorie pojazdów według wymagań homologacyjnych określają przepisy rozporządzenia 2018/858, rozporządzenia 168/2013\noraz rozporządzenia 167/2013."
+        ]
+      ]
+    }
+  ]
+}
