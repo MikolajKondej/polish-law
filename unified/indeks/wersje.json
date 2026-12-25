@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-24T10:44:11+00:00",
+  "wygenerowano": "2026-12-25T10:51:36+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": {
     "DU/2025/621": [
@@ -4050,7 +4050,7 @@
         "wersja": 1,
         "aktualna": true,
         "od": "2026-12-05T23:19:09+00:00",
-        "do": "2026-12-24T10:41:59+00:00",
+        "do": "2026-12-25T10:49:24+00:00",
         "sha256": "f6fd431336dcdc32559a65999668793507594472b1524a7a34849666919a24c8",
         "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2016/64/text/U/D20160064Lj.pdf",
         "data_zmiany_w_zrodle": "2026-12-01T00:00:00",
@@ -8943,7 +8943,7 @@
         "wersja": 2,
         "aktualna": true,
         "od": "2026-12-22T10:30:22+00:00",
-        "do": "2026-12-24T10:41:30+00:00",
+        "do": "2026-12-25T10:48:56+00:00",
         "sha256": "36187fe78696f22da995c2f6cef0310949e483d36d6784af696ebef1e1f36a53",
         "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2004/535/text/U/D20040535Lj.pdf",
         "data_zmiany_w_zrodle": "2026-12-21T12:54:04",
