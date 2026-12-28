@@ -944,8 +944,7 @@ zakłóceń na rynku naftowym”.
   - 1) dane gospodarstwo domowe jest dotknięte ubóstwem energetycznym – w takim przypadku do wniosku dołącza się:
     - a) oświadczenie o spełnianiu warunków określonych w art. 5gb złożone pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń, o następującej treści: „Świadomy odpowiedzialności karnej za złożenie
 fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia
-6 czerwca 1997 r. – Kodeks karny oświadczam, że spełniam warunki okreś-
-lone w art. 5gb ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne.”; klauzula ta zastępuje pouczenie o odpowiedzialności karnej za składanie fałszywych oświadczeń,
+6 czerwca 1997 r. – Kodeks karny oświadczam, że spełniam warunki określone w art. 5gb ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne.”; klauzula ta zastępuje pouczenie o odpowiedzialności karnej za składanie fałszywych oświadczeń,
     - b) zaświadczenie o wysokości dochodu za poprzedni rok kalendarzowy, wydane na podstawie art. 306i ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa,
     - c) faktury potwierdzające wysokość wydatków na cele energetyczne za poprzedni rok kalendarzowy, z wyjątkiem faktur dotyczących energii elektrycznej w przypadku, gdy w okresie od początku poprzedniego roku kalendarzowego do dnia składania wniosku odbiorca energii elektrycznej w gospodarstwie domowym miał dostarczaną energię od tego samego sprzedawcy energii elektrycznej,
     - d) kopię świadectwa charakterystyki energetycznej, o którym mowa w przepisach ustawy z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków (Dz. U. z 2024 r. poz. 101), dla lokalu lub budynku będącego miejscem zamieszkania wnioskodawcy;

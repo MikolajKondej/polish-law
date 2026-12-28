@@ -9,7 +9,7 @@
   "data_ogloszenia": "2000-03-16",
   "data_wejscia_w_zycie": "2000-06-01",
   "data_ostatniej_zmiany": "2024-03-15T09:49:37",
-  "stan_na": null,
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 1365.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20000440Lj.pdf",
@@ -25,5 +25,7 @@
       "tekst": "Ustawa została ogłoszona w dniu 17 maja 2000 r."
     }
   ],
-  "noty_na_marginesie": []
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 1365."
+  ]
 }

@@ -3,7 +3,7 @@ id: "DU/1964/296"
 adres: "Dz.U. 1964 nr 43 poz. 296"
 tytul: "Ustawa z dnia 17 listopada 1964 r. - Kodeks postępowania cywilnego."
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 468, 473, 830, 1003, 1046, 1296."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 468, 473, 830, 1003, 1046, 1296, 1608."
 ---
 
 # Ustawa z dnia 17 listopada 1964 r. - Kodeks postępowania cywilnego.
@@ -3397,7 +3397,19 @@ wykonam z całą sumiennością i bezstronnością”.
 
 - § 1. Sąd oddala odwołanie, jeżeli nie ma podstaw do jego uwzględnienia.
 - § 2. W przypadku uwzględnienia odwołania sąd zmienia w całości lub w części zaskarżoną decyzję organu rentowego lub zaskarżone orzeczenie wojewódzkiego zespołu do spraw orzekania o niepełnosprawności lub decyzję tego zespołu i orzeka co do istoty sprawy.
-- § 2¹. Jeżeli decyzja nakładająca na ubezpieczonego zobowiązanie, ustalająca wymiar tego zobowiązania lub obniżająca świadczenie, została wydana z rażącym naruszeniem przepisów o postępowaniu przed organem rentowym, sąd uchyla tę decyzję i przekazuje sprawę do ponownego rozpoznania organowi rentowemu.
+
+*Zmiana od 3.01.2027 r. (Dz. U. 2026 poz. 1608): nowe brzmienie § 2[1] oraz dodane § 2[2] i 2[3] w art. 477[14]*
+
+- § 2¹. ~~[Jeżeli decyzja nakładająca na ubezpieczonego zobowiązanie, ustalająca wymiar tego zobowiązania lub obniżająca świadczenie, została wydana z rażącym naruszeniem przepisów o postępowaniu przed organem rentowym, sąd uchyla tę decyzję i przekazuje sprawę do ponownego rozpoznania organowi rentowemu.]~~
+- § 2¹. **<Jeżeli zaskarżona decyzja organu rentowego, inna niż rozstrzygająca o prawie do świadczenia po raz pierwszy, została wydana z rażącym naruszeniem przepisów o postępowaniu przed organem rentowym, sąd może uchylić tę decyzję i przekazać sprawę do ponownego rozpoznania organowi rentowemu. Przekazując sprawę do ponownego rozpoznania, sąd wskazuje okoliczności, jakie organ rentowy jest obowiązany wziąć pod uwagę przy ponownym rozpoznaniu sprawy.>**
+
+*Zmiana od 3.01.2027 r. (Dz. U. 2026 poz. 1608): nowe brzmienie § 2[1] oraz dodane § 2[2] i 2[3] w art. 477[14]*
+
+- § 2². **<Jeżeli zaskarżona decyzja organu rentowego nie rozstrzyga co do istoty sprawy w całości lub w części, a jednocześnie kończy postępowanie w sprawie, sąd może uchylić tę decyzję i przekazać sprawę do ponownego rozpoznania organowi rentowemu.**
+
+*Zmiana od 3.01.2027 r. (Dz. U. 2026 poz. 1608): nowe brzmienie § 2[1] oraz dodane § 2[2] i 2[3] w art. 477[14]*
+
+- § 2³. **Jeżeli w sprawie zachodzą przesłanki do umorzenia postępowania przed organem rentowym, sąd może uchylić zaskarżoną decyzję i umorzyć postępowanie przed organem rentowym oraz umorzyć postępowanie.>**
 - § 3. Jeżeli odwołanie wniesiono w związku z niewydaniem decyzji przez organ rentowy lub niewydaniem orzeczenia przez wojewódzki zespół do spraw orzekania o niepełnosprawności lub decyzji przez ten zespół, sąd w razie uwzględnienia odwołania zobowiązuje organ lub zespół do wydania decyzji lub orzeczenia w określonym terminie, zawiadamiając o tym organ nadrzędny, albo orzeka co do istoty sprawy. Jednocześnie sąd stwierdza, czy niewydanie decyzji przez organ rentowy nastąpiło z rażącym naruszeniem prawa.
 
 *Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 26): nowe brzmienie § 4 w art. 477[14]*
@@ -4604,7 +4616,8 @@ nr 1896/2006”.
 
 **Art. 552.**
 
-- § 1. Jeżeli według wniosku ubezwłasnowolnienie ma być orzeczone z powodu choroby psychicznej lub niedorozwoju umysłowego, sąd przed zarządzeniem doręczenia wniosku zażąda, w wyznaczonym terminie, przedstawienia świadectwa lekarskiego wydanego przez lekarza psychiatrę o stanie psychicznym osoby, której dotyczy wniosek o ubezwłasnowolnienie, lub opinii psychologa o stopniu niepełnosprawności umysłowej tej osoby. Jeżeli ubezwłasnowolnienie ma nastąpić z powodu pijaństwa, sąd żąda także przedstawienia zaświadczenia poradni przeciwalkoholowej, a jeżeli ubezwłasnowolnienie ma nastąpić z powodu narkomanii – zaświadczenia z poradni leczenia uzależnień.
+- § 1. Jeżeli według wniosku ubezwłasnowolnienie ma być orzeczone z powodu choroby psychicznej lub niedorozwoju umysłowego, sąd przed zarządzeniem doręczenia wniosku zażąda, w wyznaczonym terminie, przedstawienia świadectwa lekarskiego wydanego przez lekarza psychiatrę o stanie psychicznym osoby, której dotyczy wniosek o ubezwłasnowolnienie, lub opinii psychologa o stopniu niepełnosprawności umysłowej tej osoby. Jeżeli ubezwłasnowolnienie ma nastąpić z powodu pijaństwa, sąd żąda także przedstawienia zaświadczenia poradni przeciwalkoholowej, a jeżeli ubezwłasnowolnienie ma nastąpić z powodu narkomanii
+  - – zaświadczenia z poradni leczenia uzależnień.
 - § 2. Sąd odrzuca wniosek o ubezwłasnowolnienie, jeżeli treść wniosku lub dołączone do wniosku dokumenty nie uprawdopodobniają istnienia choroby psychicznej, niedorozwoju umysłowego lub występowania innego rodzaju zaburzeń psychicznych osoby, której dotyczy wniosek o ubezwłasnowolnienie albo w razie niezłożenia żądanego świadectwa, opinii lub zaświadczenia, chyba że złożenie takich dokumentów nie jest możliwe.
 
 **Art. 553.**
@@ -6034,7 +6047,7 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
 
 **Art. 729.** Bieg przedawnienia przerwany przez pierwotne wszczęcie sprawy rozpoczyna się na nowo od daty uprawomocnienia się postanowienia stwierdzającego niemożliwość odtworzenia akt lub odmawiającego podjęcia dalszego postępowania.
 
-## Część DRUGA **POSTĘPOWANIE ZABEZPIECZAJĄCE** (oznaczenie oraz tytuł księgi pierwszej – uchylone)
+## Część DRUGA **POSTĘPOWANIE ZABEZPIECZAJĄCE**
 
 ### Tytuł I **Przepisy ogólne**
 

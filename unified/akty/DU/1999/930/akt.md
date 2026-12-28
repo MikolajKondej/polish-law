@@ -526,8 +526,7 @@ akcyzy”, „nabycie wewnątrzwspólnotowe”, „numer referencyjny”, „pł
 papierosów elektronicznych”, „procedura zawieszenia poboru akcyzy”, „przedpłata
 akcyzy”, „saszetki nikotynowe”, „skład podatkowy”, „susz tytoniowy”, „System”,
 „terytorium kraju”, „terytorium państwa członkowskiego”, „urządzenia do
-waporyzacji”, „uszkodzone znaki akcyzy”, „wyroby akcyzowe”, „wyroby nowator-
-skie”, „wyroby tytoniowe”, „zestawy części do urządzeń do waporyzacji”, „znaki
+waporyzacji”, „uszkodzone znaki akcyzy”, „wyroby akcyzowe”, „wyroby nowatorskie”, „wyroby tytoniowe”, „zestawy części do urządzeń do waporyzacji”, „znaki
 akcyzy” i „zniszczone znaki akcyzy” mają znaczenie nadane im w ustawie z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2025 r. poz. 126, 222 i 340).
 - § 30e. Użyte w rozdziale 6 kodeksu określenia: „koncentrat”, „urobek rudy
 miedzi” oraz „wydobycie miedzi oraz srebra” mają znaczenia nadane im w ustawie z dnia 2 marca 2012 r. o podatku od wydobycia niektórych kopalin (Dz. U. z 2022 r. poz. 1539).

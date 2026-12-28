@@ -1,0 +1,952 @@
+{
+  "schemat": 1,
+  "id": "DU/1990/461",
+  "tytul": "Ustawa z dnia 12 października 1990 r. o ochronie granicy państwowej.",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T20:04:27+00:00",
+    "do": "2026-12-23T10:26:17+00:00",
+    "sha256": "6a6711452b1a7d7b22730ebb461d413f061b06173ba50babe9dacaeb976391f3"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-28T10:22:12+00:00",
+    "do": "2026-12-28T10:22:16+00:00",
+    "sha256": "76221d4d7a12dc4b045f4395f4bede96b94e9199f3794f9924d9727e75d1e6ea"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 9,
+    "usunieto": 3,
+    "zmieniono": 7
+  },
+  "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/461#art_9/ust_2/pkt_1",
+      "cytat": "art. 9 ust. 2 pkt 1",
+      "przed": "„Granica państwa” – na granicy państwowej stanowiącej granicę wewnętrzną w rozumieniu przepisów rozporządzenia (WE) nr 562/2006 Parlamentu Europejskiego i Rady z dnia 15 marca 2006 r. ustanawiającego wspólnotowy kodeks zasad regulujących przepływ osób przez granice (kodeks graniczny Schengen) (Dz. Urz. UE L 105 z 13.04.2006, str. 1, z późn. zm.), zwanego dalej „kodeksem granicznym Schengen”;",
+      "po": "„Granica państwa” – na granicy państwowej stanowiącej granicę wewnętrzną w rozumieniu przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/399 z dnia 9 marca 2016 r. w sprawie unijnego kodeksu zasad regulujących przepływ osób przez granice (kodeks graniczny Schengen) (Dz. Urz. UE L 77 z 23.03.2016, str. 1, z późn. zm.), zwanego dalej „kodeksem granicznym\nSchengen”;",
+      "slowa": [
+        [
+          "=",
+          "„Granica państwa” – na granicy państwowej stanowiącej granicę wewnętrzną w rozumieniu przepisów rozporządzenia "
+        ],
+        [
+          "-",
+          "(WE) nr 562/2006 "
+        ],
+        [
+          "=",
+          "Parlamentu Europejskiego i Rady "
+        ],
+        [
+          "+",
+          "Europejskiego i "
+        ],
+        [
+          "=",
+          "z dnia "
+        ],
+        [
+          "-",
+          "15"
+        ],
+        [
+          "+",
+          "dnia"
+        ],
+        [
+          "=",
+          " marca "
+        ],
+        [
+          "-",
+          "2006"
+        ],
+        [
+          "+",
+          "marca"
+        ],
+        [
+          "=",
+          " r. "
+        ],
+        [
+          "-",
+          "ustanawiającego"
+        ],
+        [
+          "+",
+          "r."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "wspólnotowy"
+        ],
+        [
+          "+",
+          "ustanawiającego"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "kodeks"
+        ],
+        [
+          "+",
+          "wspólnotowy kodeks"
+        ],
+        [
+          "=",
+          " zasad regulujących przepływ osób przez granice (kodeks graniczny Schengen) (Dz. Urz. UE L "
+        ],
+        [
+          "-",
+          "105"
+        ],
+        [
+          "+",
+          "105"
+        ],
+        [
+          "=",
+          " z "
+        ],
+        [
+          "-",
+          "13.04.2006,"
+        ],
+        [
+          "+",
+          "13.04.2006,"
+        ],
+        [
+          "=",
+          " str. 1, z późn. zm.), zwanego dalej „kodeksem granicznym"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Schengen”;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/461#art_16b/ust_12/pkt_5/lit_e@traci_moc",
+      "cytat": "art. 16b ust. 12 pkt 5 lit. e",
+      "przed": null,
+      "po": "[wysokości przyznanej pomocy de minimis oraz pomocy de minimis w rolnictwie lub rybołówstwie, jaką płatnik lub rolnik otrzymał w okresie wskazanym odpowiednio w art. 37 ust. 1 pkt 1 albo ust. 2 pkt 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500),]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1990/461#art_16b/ust_12/pkt_5/lit_e",
+      "cytat": "art. 16b ust. 12 pkt 5 lit. e",
+      "przed": "wysokości przyznanej pomocy de minimis oraz pomocy de minimis w rolnictwie lub rybołówstwie, jaką płatnik lub rolnik otrzymał w okresie wskazanym odpowiednio w art. 37 ust. 1 pkt 1 albo ust. 2 pkt 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500),",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/461#art_17c",
+      "cytat": "art. 17c",
+      "przed": "Minister właściwy do spraw wewnętrznych, na wniosek Komendanta Głównego Straży Granicznej, w przypadkach określonych w rozporządzeniu (WE) nr 863/2007 Parlamentu Europejskiego i Rady z dnia 11 lipca 2007 r. ustanawiającym mechanizm tworzenia zespołów szybkiej interwencji na granicy oraz zmieniającym rozporządzenie Rady (WE) nr 2007/2004 w odniesieniu do tego mechanizmu i określającym uprawnienia i zadania zaproszonych funkcjonariuszy (Dz. Urz. UE L 199 z 31.07.2007, str. 30, z późn. zm.), zwanym dalej „rozporządzeniem nr 863/2007”, może wystąpić do Europejskiej Agencji Zarządzania Współpracą Operacyjną na Zewnętrznych Granicach Państw Członkowskich Unii Europejskiej o oddelegowanie na czas określony na terytorium Rzeczypospolitej Polskiej europejskich zespołów straży granicznej w rozumieniu przepisów rozporządzenia Rady (WE) nr 2007/2004 z dnia 26 października 2004 r. ustanawiającego Europejską Agencję Zarządzania Współpracą Operacyjną na Zewnętrznych Granicach Państw Członkowskich Unii Europejskiej (Dz. Urz. UE L 349 z 25.11.2004, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem nr 2007/2004”, do udziału w szybkiej interwencji.",
+      "po": "Minister właściwy do spraw wewnętrznych, na wniosek Komendanta Głównego Straży Granicznej, w przypadkach określonych w rozporządzeniu Parlamentu Europejskiego i Rady (UE) 2019/1896 z dnia 13 listopada 2019 r. w sprawie Europejskiej Straży Granicznej i Przybrzeżnej oraz uchylenia rozporządzeń (UE) nr 1052/2013 i (UE) 2016/1624 (Dz. Urz. UE L 295 z 14.11.2019, str. 1), zwanym dalej „rozporządzeniem (UE) 2019/1896”, może wystąpić do:",
+      "slowa": [
+        [
+          "=",
+          "Minister właściwy do spraw wewnętrznych, na wniosek Komendanta Głównego Straży Granicznej, w przypadkach określonych w rozporządzeniu "
+        ],
+        [
+          "-",
+          "(WE) nr 863/2007 "
+        ],
+        [
+          "=",
+          "Parlamentu Europejskiego i Rady "
+        ],
+        [
+          "+",
+          "Europejskiego i "
+        ],
+        [
+          "=",
+          "z dnia "
+        ],
+        [
+          "-",
+          "11"
+        ],
+        [
+          "+",
+          "dnia"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "lipca"
+        ],
+        [
+          "+",
+          "11"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "2007"
+        ],
+        [
+          "+",
+          "lipca"
+        ],
+        [
+          "=",
+          " r. "
+        ],
+        [
+          "-",
+          "ustanawiającym"
+        ],
+        [
+          "+",
+          "r."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "mechanizm"
+        ],
+        [
+          "+",
+          "ustanawiającym"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "tworzenia"
+        ],
+        [
+          "+",
+          "mechanizm"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "zespołów"
+        ],
+        [
+          "+",
+          "tworzenia"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "szybkiej"
+        ],
+        [
+          "+",
+          "zespołów"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "interwencji"
+        ],
+        [
+          "+",
+          "szybkiej"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "na granicy"
+        ],
+        [
+          "+",
+          "interwencji"
+        ],
+        [
+          "=",
+          " oraz "
+        ],
+        [
+          "-",
+          "zmieniającym"
+        ],
+        [
+          "+",
+          "granicy"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "rozporządzenie"
+        ],
+        [
+          "+",
+          "oraz"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Rady (WE)"
+        ],
+        [
+          "+",
+          "zmieniającym"
+        ],
+        [
+          "=",
+          " nr "
+        ],
+        [
+          "-",
+          "2007/2004 w odniesieniu do tego mechanizmu"
+        ],
+        [
+          "+",
+          "Rady"
+        ],
+        [
+          "=",
+          " i "
+        ],
+        [
+          "-",
+          "określającym"
+        ],
+        [
+          "+",
+          "nr"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "uprawnienia i zadania zaproszonych funkcjonariuszy"
+        ],
+        [
+          "+",
+          "2007/2004"
+        ],
+        [
+          "=",
+          " (Dz. Urz. UE L "
+        ],
+        [
+          "-",
+          "199"
+        ],
+        [
+          "+",
+          "mechanizmu"
+        ],
+        [
+          "=",
+          " z "
+        ],
+        [
+          "-",
+          "31.07.2007,"
+        ],
+        [
+          "+",
+          "określającym"
+        ],
+        [
+          "=",
+          " str. "
+        ],
+        [
+          "-",
+          "30, z późn. zm.),"
+        ],
+        [
+          "+",
+          "i"
+        ],
+        [
+          "=",
+          " zwanym dalej „rozporządzeniem "
+        ],
+        [
+          "-",
+          "nr"
+        ],
+        [
+          "+",
+          "(Dz."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "863/2007”,"
+        ],
+        [
+          "+",
+          "Urz."
+        ],
+        [
+          "=",
+          " może wystąpić "
+        ],
+        [
+          "-",
+          "do Europejskiej Agencji Zarządzania Współpracą Operacyjną na Zewnętrznych Granicach Państw Członkowskich Unii Europejskiej o oddelegowanie na czas określony na terytorium Rzeczypospolitej Polskiej europejskich zespołów straży granicznej w rozumieniu przepisów rozporządzenia Rady (WE) nr 2007/2004 z dnia 26 października 2004 r. ustanawiającego Europejską Agencję Zarządzania Współpracą Operacyjną na Zewnętrznych Granicach Państw Członkowskich Unii Europejskiej (Dz. Urz. UE L 349 z 25.11.2004, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem nr 2007/2004”, do udziału w szybkiej interwencji."
+        ],
+        [
+          "+",
+          "199"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/461#art_17c/pkt_1",
+      "cytat": "art. 17c pkt 1",
+      "przed": null,
+      "po": "Europejskiej Agencji Straży Granicznej i Przybrzeżnej, zwanej dalej „Agencją\nFrontex”, o uruchomienie na terytorium Rzeczypospolitej Polskiej szybkiej interwencji na granicy państwowej, realizowanej przez zespoły Europejskiej Straży Granicznej i Przybrzeżnej, w sposób określony w art. 39 rozporządzenia (UE) 2019/1896, albo o zakończenie tej interwencji, zgodnie z art. 46 ust. 2 tego rozporządzenia, lub",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/461#art_17c/pkt_2",
+      "cytat": "art. 17c pkt 2",
+      "przed": null,
+      "po": "Komisji Europejskiej, zgodnie z art. 40 rozporządzenia (UE) 2019/1896, o zapewnienie wzmocnienia technicznego i operacyjnego ze strony zespołów wspierających zarządzanie migracjami na obszarze hotspotu w rozumieniu art. 2 pkt 23 tego rozporządzenia.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1990/461#art_17d/pkt_1",
+      "cytat": "art. 17d pkt 1",
+      "przed": "szybkich interwencji, realizowanych przez zespoły szybkiej interwencji na granicy, zgodnie z przepisami krajowymi odnoszącymi się do funkcjonariuszy Straży Granicznej, w zakresie określonym w rozporządzeniu nr 863/2007;",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/461#art_17ca",
+      "cytat": "art. 17ca",
+      "przed": null,
+      "po": "Komendant Główny Straży Granicznej może wystąpić do Agencji Frontex z wnioskiem o uruchomienie albo o zakończenie na terytorium Rzeczypospolitej Polskiej wspólnych operacji lub projektów pilotażowych.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1990/461#art_17d/pkt_2",
+      "cytat": "art. 17d pkt 2",
+      "przed": "wspólnych operacji lub projektów pilotażowych zgodnie z przepisami krajowymi odnoszącymi się do funkcjonariuszy Straży Granicznej, w zakresie określonym w rozporządzeniu nr 2007/2004.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/461#art_17d",
+      "cytat": "art. 17d",
+      "przed": "Funkcjonariusze straży granicznych państw członkowskich Unii Europejskiej wchodzący w skład europejskich zespołów straży granicznej na granicy państwowej stanowiącej granicę zewnętrzną w rozumieniu przepisów kodeksu granicznego Schengen wykonują zadania w ramach:",
+      "po": "",
+      "slowa": [
+        [
+          "-",
+          "Funkcjonariusze straży granicznych państw członkowskich Unii Europejskiej wchodzący w skład europejskich zespołów straży granicznej na granicy państwowej stanowiącej granicę zewnętrzną w rozumieniu przepisów kodeksu granicznego Schengen wykonują zadania w ramach:"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/461#art_17d/ust_1",
+      "cytat": "art. 17d ust. 1",
+      "przed": null,
+      "po": "Funkcjonariusze straży granicznych i inni członkowie personelu państw członkowskich Unii Europejskiej oraz personel statutowy stałej służby Europejskiej Straży Granicznej i Przybrzeżnej wykonują zadania na granicy państwowej stanowiącej granicę zewnętrzną w rozumieniu przepisów kodeksu granicznego Schengen w ramach: – na zasadach określonych w rozporządzeniu (UE) 2019/1896, w tym dotyczących użycia środków przymusu bezpośredniego, broni i amunicji.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/461#art_17d/ust_1/pkt_1",
+      "cytat": "art. 17d ust. 1 pkt 1",
+      "przed": null,
+      "po": "projektów pilotażowych, wspólnych operacji i szybkich interwencji na granicy,",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/461#art_17d/ust_1/pkt_2",
+      "cytat": "art. 17d ust. 1 pkt 2",
+      "przed": null,
+      "po": "zespołów wspierających zarządzanie migracjami",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/461#art_17d/ust_2",
+      "cytat": "art. 17d ust. 2",
+      "przed": null,
+      "po": "Upoważnienia do użycia środków przymusu bezpośredniego, broni i amunicji, o których mowa w art. 82 ust. 8 rozporządzenia (UE) 2019/1896, udziela Komendant Główny Straży Granicznej po uzyskaniu zgody ministra właściwego do spraw wewnętrznych.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/461#art_17e/ust_1",
+      "cytat": "art. 17e ust. 1",
+      "przed": "Komendant Główny Straży Granicznej w zakresie dotyczącym szybkich interwencji, wspólnych operacji lub projektów pilotażowych wykonuje zadania krajowego punktu kontaktowego właściwego w sprawach komunikacji z Europejską Agencją Zarządzania Współpracą Operacyjną na Zewnętrznych Granicach Państw Członkowskich Unii Europejskiej oraz uzgadnia plany operacyjne.",
+      "po": "Komendant Główny Straży Granicznej uzgadnia plan operacyjny, o którym mowa w art. 42 ust. 4 lit. b rozporządzenia (UE) 2019/1896, plany operacyjne wspólnych operacji, szybkich interwencji na granicy i projektów pilotażowych oraz pakiet wzmocnienia technicznego i operacyjnego podczas działań na obszarze hotspotu w rozumieniu art. 2 pkt 23 tego rozporządzenia.",
+      "slowa": [
+        [
+          "=",
+          "Komendant Główny Straży Granicznej "
+        ],
+        [
+          "+",
+          "w zakresie dotyczącym szybkich interwencji, wspólnych "
+        ],
+        [
+          "=",
+          "w "
+        ],
+        [
+          "-",
+          "zakresie"
+        ],
+        [
+          "+",
+          "lub"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "dotyczącym"
+        ],
+        [
+          "+",
+          "projektów pilotażowych wykonuje zadania krajowego punktu kontaktowego właściwego w sprawach komunikacji z"
+        ],
+        [
+          "=",
+          " szybkich "
+        ],
+        [
+          "-",
+          "interwencji,"
+        ],
+        [
+          "+",
+          "Agencją"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "wspólnych"
+        ],
+        [
+          "+",
+          "Zarządzania"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "operacji"
+        ],
+        [
+          "+",
+          "Współpracą"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "lub"
+        ],
+        [
+          "+",
+          "Operacyjną"
+        ],
+        [
+          "=",
+          " projektów pilotażowych "
+        ],
+        [
+          "-",
+          "wykonuje"
+        ],
+        [
+          "+",
+          "Granicach"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "zadania"
+        ],
+        [
+          "+",
+          "Państw"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "krajowego"
+        ],
+        [
+          "+",
+          "Członkowskich"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "punktu"
+        ],
+        [
+          "+",
+          "Unii"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "kontaktowego"
+        ],
+        [
+          "+",
+          "Europejskiej"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "właściwego"
+        ],
+        [
+          "+",
+          "oraz uzgadnia plany operacyjne."
+        ],
+        [
+          "=",
+          " w "
+        ],
+        [
+          "-",
+          "sprawach"
+        ],
+        [
+          "+",
+          ""
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "komunikacji"
+        ],
+        [
+          "+",
+          ""
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "z"
+        ],
+        [
+          "+",
+          ""
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Europejską"
+        ],
+        [
+          "+",
+          ""
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Agencją"
+        ],
+        [
+          "+",
+          ""
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Zarządzania"
+        ],
+        [
+          "+",
+          ""
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Współpracą Operacyjną na Zewnętrznych Granicach Państw Członkowskich Unii Europejskiej oraz uzgadnia plany operacyjne."
+        ],
+        [
+          "+",
+          ""
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/461#art_17e/ust_2",
+      "cytat": "art. 17e ust. 2",
+      "przed": "Komendant Główny Straży Granicznej może zgłaszać Agencji, o której mowa w ust. 1, propozycje wspólnych operacji lub projektów pilotażowych oraz występować o ich zakończenie, a także udzielać zgody na udział obserwatorów z państw trzecich w działaniach Agencji określonych w rozporządzeniu nr 2007/2004.",
+      "po": "Komendant Główny Straży Granicznej udziela zgody na udział obserwatorów w działaniach organizowanych i koordynowanych przez Agencję Frontex, w przypadkach i na zasadach określonych w art. 78 rozporządzenia (UE) 2019/1896.",
+      "slowa": [
+        [
+          "=",
+          "Komendant Główny Straży Granicznej "
+        ],
+        [
+          "-",
+          "może zgłaszać Agencji, o której mowa w ust. 1, propozycje wspólnych operacji lub projektów pilotażowych oraz występować o ich zakończenie, a także udzielać"
+        ],
+        [
+          "+",
+          "może"
+        ],
+        [
+          "=",
+          " zgody na udział obserwatorów "
+        ],
+        [
+          "-",
+          "z państw trzecich "
+        ],
+        [
+          "=",
+          "w działaniach "
+        ],
+        [
+          "-",
+          "Agencji"
+        ],
+        [
+          "+",
+          "ust. 1, propozycje wspólnych operacji lub projektów pilotażowych oraz występować o"
+        ],
+        [
+          "=",
+          " określonych w "
+        ],
+        [
+          "-",
+          "rozporządzeniu"
+        ],
+        [
+          "+",
+          "a"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "nr"
+        ],
+        [
+          "+",
+          "także"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "2007/2004."
+        ],
+        [
+          "+",
+          "udzielać zgody na"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1990/461#art_17e/ust_3",
+      "cytat": "art. 17e ust. 3",
+      "przed": null,
+      "po": "Komendant Główny Straży Granicznej współdziała z Agencją Frontex w sprawach delegowania przez Agencję Frontex urzędnika łącznikowego na terytorium Rzeczypospolitej Polskiej, zgodnie z art. 31 ust. 2 rozporządzenia (UE) 2019/1896.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/461#art_17f",
+      "cytat": "art. 17f",
+      "przed": "Do funkcjonariuszy straży granicznych państw członkowskich Unii Europejskiej wykonujących na terytorium Rzeczypospolitej Polskiej, za zgodą właściwych organów Rzeczypospolitej Polskiej, zadania określone w przepisach prawa Unii Europejskiej, w zakresie transportowania, przewozu oraz przesyłania broni i amunicji, stosuje się przepisy obowiązujące funkcjonariuszy Straży Granicznej.",
+      "po": "Do funkcjonariuszy straży granicznych państw członkowskich Unii Europejskiej oraz personelu statutowego stałej służby Europejskiej Straży Granicznej i Przybrzeżnej wykonujących na terytorium Rzeczypospolitej Polskiej, za zgodą właściwych organów Rzeczypospolitej Polskiej, o ile jest wymagana, zadania określone w przepisach prawa Unii Europejskiej w zakresie transportowania, przewozu oraz przesyłania broni i amunicji stosuje się przepisy prawa powszechnie obowiązującego dotyczące funkcjonariuszy Straży Granicznej.",
+      "slowa": [
+        [
+          "=",
+          "Do funkcjonariuszy straży granicznych państw członkowskich Unii Europejskiej"
+        ],
+        [
+          "+",
+          " wykonujących na terytorium Rzeczypospolitej Polskiej, za zgodą właściwych organów Rzeczypospolitej"
+        ],
+        [
+          "=",
+          " wykonujących na terytorium Rzeczypospolitej Polskiej, za zgodą właściwych organów Rzeczypospolitej Polskiej, "
+        ],
+        [
+          "+",
+          "przewozu oraz przesyłania broni "
+        ],
+        [
+          "=",
+          "zadania określone w przepisach prawa Unii "
+        ],
+        [
+          "-",
+          "Europejskiej,"
+        ],
+        [
+          "+",
+          "funkcjonariuszy"
+        ],
+        [
+          "=",
+          " w zakresie transportowania, przewozu oraz przesyłania broni i "
+        ],
+        [
+          "-",
+          "amunicji,"
+        ],
+        [
+          "+",
+          ""
+        ],
+        [
+          "=",
+          " stosuje się przepisy "
+        ],
+        [
+          "-",
+          "obowiązujące"
+        ],
+        [
+          "+",
+          ""
+        ],
+        [
+          "=",
+          " funkcjonariuszy Straży Granicznej."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1990/461#art_17g",
+      "cytat": "art. 17g",
+      "przed": "Komendant Główny Straży Granicznej wykonuje zadania Krajowego Ośrodka Koordynacji do Spraw Eurosur na zasadach określonych w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 1052/2013 z dnia 22 października 2013 r. ustanawiającym europejski system nadzorowania granic (EUROSUR) (Dz. Urz. UE L 295 z 06.11.2013, str. 11).",
+      "po": "(uchylony)",
+      "slowa": [
+        [
+          "-",
+          "Komendant Główny Straży Granicznej wykonuje zadania Krajowego Ośrodka Koordynacji do Spraw Eurosur na zasadach określonych w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 1052/2013 z dnia 22 października 2013 r. ustanawiającym europejski system nadzorowania granic (EUROSUR) (Dz. Urz. UE L 295 z 06.11.2013, str. 11)."
+        ],
+        [
+          "+",
+          "Komendant"
+        ]
+      ]
+    }
+  ]
+}

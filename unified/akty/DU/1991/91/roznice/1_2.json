@@ -11,14 +11,14 @@
   "do": {
     "wersja": 2,
     "od": "2026-12-15T23:28:02+00:00",
-    "do": "2026-12-15T23:28:06+00:00",
+    "do": "2026-12-28T10:25:18+00:00",
     "sha256": "78d2dd903a1baf0126decc433d1cb64fdd8e8312f4d50099e5690e328e11dec7"
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "podsumowanie": {
     "dodano": 19,
     "usunieto": 26,
-    "zmieniono": 1
+    "zmieniono": 2
   },
   "zmiany": [
     {
@@ -249,6 +249,31 @@
       "przed": "<Krajowa Rada Notarialna zapewnia Szefowi Krajowej Administracji Skarbowej dostęp do listy, o której mowa w § 1, za pośrednictwem systemu teleinformatycznego w celu automatycznej weryfikacji notariuszy, zastępców notarialnych oraz notariuszy emerytowanych, jeżeli zostali wyznaczeni do zastępstwa notariusza.>",
       "po": null,
       "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1991/91#art_92/par_11",
+      "cytat": "art. 92 § 11",
+      "przed": "Jeżeli akt notarialny zawiera w swej treści dane stanowiące podstawę wpisu do rejestru przedsiębiorców Krajowego Rejestru Sądowego albo podlega złożeniu do akt rejestrowych podmiotu wpisanego do rejestru przedsiębiorców Krajowego Rejestru Sądowego, notariusz poucza strony aktu o sposobie i trybie składania wnios-ku w postępowaniu rejestrowym oraz o obowiązku podania we wniosku numeru wypisu albo wyciągu w Centralnym Repozytorium Elektronicznych Wypisów Aktów Notarialnych.",
+      "po": "Jeżeli akt notarialny zawiera w swej treści dane stanowiące podstawę wpisu do rejestru przedsiębiorców Krajowego Rejestru Sądowego albo podlega złożeniu do akt rejestrowych podmiotu wpisanego do rejestru przedsiębiorców Krajowego Rejestru Sądowego, notariusz poucza strony aktu o sposobie i trybie składania wniosku w postępowaniu rejestrowym oraz o obowiązku podania we wniosku numeru wypisu albo wyciągu w Centralnym Repozytorium Elektronicznych Wypisów Aktów Notarialnych.",
+      "slowa": [
+        [
+          "=",
+          "Jeżeli akt notarialny zawiera w swej treści dane stanowiące podstawę wpisu do rejestru przedsiębiorców Krajowego Rejestru Sądowego albo podlega złożeniu do akt rejestrowych podmiotu wpisanego do rejestru przedsiębiorców Krajowego Rejestru Sądowego, notariusz poucza strony aktu o sposobie i trybie składania "
+        ],
+        [
+          "-",
+          "wnios-ku"
+        ],
+        [
+          "+",
+          "wnios-ku"
+        ],
+        [
+          "=",
+          " w postępowaniu rejestrowym oraz o obowiązku podania we wniosku numeru wypisu albo wyciągu w Centralnym Repozytorium Elektronicznych Wypisów Aktów Notarialnych."
+        ]
+      ]
     },
     {
       "rodzaj": "dodano",

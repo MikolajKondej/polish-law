@@ -11,14 +11,14 @@
   "do": {
     "wersja": 2,
     "od": "2026-12-23T10:29:43+00:00",
-    "do": "2026-12-23T10:29:50+00:00",
+    "do": "2026-12-28T10:54:29+00:00",
     "sha256": "73af8c11c127f86538a522ec45df5f928635440bccebe15cd89903341bc90f8e"
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "podsumowanie": {
     "dodano": 7,
     "usunieto": 0,
-    "zmieniono": 19
+    "zmieniono": 21
   },
   "zmiany": [
     {
@@ -455,6 +455,31 @@
     },
     {
       "rodzaj": "zmieniono",
+      "id": "DU/1997/602#art_84/ust_2b/pkt_4",
+      "cytat": "art. 84 ust. 2b pkt 4",
+      "przed": "średnie wykształcenie techniczne lub wykształcenie średnie branżowe, o specjalności innej niż samochodowa i udokumentowane 2 lata praktyki w stacji kontroli pojazdów lub w zakładzie (warsztacie) naprawy pojazdów na stanowis-ku kontroli lub naprawy pojazdów.",
+      "po": "średnie wykształcenie techniczne lub wykształcenie średnie branżowe, o specjalności innej niż samochodowa i udokumentowane 2 lata praktyki w stacji kontroli pojazdów lub w zakładzie (warsztacie) naprawy pojazdów na stanowisku kontroli lub naprawy pojazdów.",
+      "slowa": [
+        [
+          "=",
+          "średnie wykształcenie techniczne lub wykształcenie średnie branżowe, o specjalności innej niż samochodowa i udokumentowane 2 lata praktyki w stacji kontroli pojazdów lub w zakładzie (warsztacie) naprawy pojazdów na "
+        ],
+        [
+          "-",
+          "stanowis-ku"
+        ],
+        [
+          "+",
+          "stanowis-ku"
+        ],
+        [
+          "=",
+          " kontroli lub naprawy pojazdów."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
       "id": "DU/1997/602#art_86/ust_1",
       "cytat": "art. 86 ust. 1",
       "przed": "Do pojazdów Sił Zbrojnych Rzeczypospolitej Polskiej, Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Służby Ochrony Państwa, Straży Granicznej i Krajowej Administracji Skarbowej wykorzystywanych przez Służbę Celno-Skarbową, których dotyczą warunki i tryb rejestracji określone w art. 73 ust. 3 oraz w art. 76 ust. 4 pkt 1, oraz pojazdów należących do obcych sił zbrojnych przebywających na terytorium Rzeczypospolitej Polskiej na podstawie umów międzynarodowych, o których mowa w art. 73 ust. 2b, a także do pojazdów Państwowej Straży Pożarnej mają zastosowanie przepisy art. 83 ust. 1, z wyłączeniem wymogu posiadania zezwolenia starosty, o którym mowa w art. 83 ust. 1 pkt 1 lit. b.",
@@ -491,6 +516,31 @@
         [
           "+",
           "art."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/602#art_129g/ust_2/pkt_1",
+      "cytat": "art. 129g ust. 2 pkt 1",
+      "przed": "rejestruje obrazy naruszeń przepisów ruchu drogowego i przetwarza do celów określonych w niniejszej ustawie obraz pojazdu, którym naruszono przepisy ruchu drogowego, oraz wizerunek kierującego pojazdem, jeżeli został on za-rejestrowany oraz dane obejmujące:",
+      "po": "rejestruje obrazy naruszeń przepisów ruchu drogowego i przetwarza do celów określonych w niniejszej ustawie obraz pojazdu, którym naruszono przepisy ruchu drogowego, oraz wizerunek kierującego pojazdem, jeżeli został on zarejestrowany oraz dane obejmujące:",
+      "slowa": [
+        [
+          "=",
+          "rejestruje obrazy naruszeń przepisów ruchu drogowego i przetwarza do celów określonych w niniejszej ustawie obraz pojazdu, którym naruszono przepisy ruchu drogowego, oraz wizerunek kierującego pojazdem, jeżeli został on "
+        ],
+        [
+          "-",
+          "za-rejestrowany"
+        ],
+        [
+          "+",
+          "za-rejestrowany"
+        ],
+        [
+          "=",
+          " oraz dane obejmujące:"
         ]
       ]
     },

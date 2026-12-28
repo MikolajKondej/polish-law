@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-27T10:33:29+00:00",
+  "wygenerowano": "2026-12-28T11:24:39+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -131,7 +131,7 @@
       "w_mocy": "IN_FORCE",
       "rok": 1982,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 2151, z 2026 r. poz. 875.",
-      "jednostek": 757,
+      "jednostek": 774,
       "sha256": "1fb404a94b3fb2839d70cd6271e19eb7e23a9bb4f5fead74941c6652b1402675",
       "katalog": "akty/DU/1982/230",
       "md": "akty/DU/1982/230/akt.md",

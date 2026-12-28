@@ -851,7 +851,7 @@ poczet kapitału rezerwowego (wielkość ujemna)”.
 
 **Art. 44c.**
 
-- 1. Łączenie metodą łączenia udziałów polega na sumowaniu poszczególnych pozycji odpowiednich aktywów i pasywów oraz przychodów i kosztów połączonych spółek, według stanu na dzień połączenia, po uprzednim do-prowadzeniu ich wartości do jednolitych metod wyceny i dokonaniu wyłączeń, o których mowa w ust. 2 i 3.
+- 1. Łączenie metodą łączenia udziałów polega na sumowaniu poszczególnych pozycji odpowiednich aktywów i pasywów oraz przychodów i kosztów połączonych spółek, według stanu na dzień połączenia, po uprzednim doprowadzeniu ich wartości do jednolitych metod wyceny i dokonaniu wyłączeń, o których mowa w ust. 2 i 3.
 - 2. Wyłączeniu podlega wartość kapitału zakładowego spółki, której majątek został przeniesiony na inną spółkę, lub spółek, które w wyniku połączenia zostały wykreślone z rejestru. Po dokonaniu tego wyłączenia odpowiednie pozycje kapitału własnego spółki, na którą przechodzi majątek połączonych spółek lub nowo powstałej spółki koryguje się o różnicę pomiędzy sumą aktywów i pasywów.
 - 2a. W przypadku prostej spółki akcyjnej przepis ust. 2 stosuje się odpowiednio.
 - 3. Wyłączeniu podlegają również:

@@ -9,7 +9,7 @@
   "data_ogloszenia": "1951-01-18",
   "data_wejscia_w_zycie": "1951-01-19",
   "data_ostatniej_zmiany": "2025-03-19T11:24:10",
-  "stan_na": null,
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 296.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D19510028Lj.pdf",
@@ -25,5 +25,7 @@
       "tekst": "Ustawa została ogłoszona w dniu 19 stycznia 1951 r."
     }
   ],
-  "noty_na_marginesie": []
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 296."
+  ]
 }

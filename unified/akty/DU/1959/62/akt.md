@@ -232,7 +232,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1590."
 
 **Art. 20.**
 
-- 1. Minister właściwy do spraw zdrowia w porozumieniu z ministrem właściwym do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa, ministrem właściwym do spraw gospodarki wodnej, ministrem właściwym do spraw klimatu oraz z ministrem właściwym do spraw środowiska określi, w drodze rozporządzenia, wymagania, jakie muszą spełniać cmentarze, groby i inne miejsca grzebania zwłok, z uwzględnieniem wymagań techniczno-budowlanych:
+- 1. Minister właściwy do spraw zdrowia w porozumieniu z ministrem właściwym do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa, ministrem właściwym do spraw gospodarki wodnej, ministrem właściwym do spraw klimatu oraz z ministrem właściwym do spraw środowiska określi, w drodze rozporządzenia, wymagania, jakie muszą spełniać cmentarze, groby i inne miejsca grzebania zwłok, z uwzględnieniem wymagań techniczno--budowlanych:
   - 1) warunki, jakie musi spełniać usytuowanie terenu cmentarza;
   - 2) sposób ustalania powierzchni cmentarza;
   - 3) rodzaj powierzchni grzebalnych i wymagania, jakim musi odpowiadać ich zagospodarowanie;

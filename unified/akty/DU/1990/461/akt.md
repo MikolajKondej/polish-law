@@ -3,7 +3,7 @@ id: "DU/1990/461"
 adres: "Dz.U. 1990 nr 78 poz. 461"
 tytul: "Ustawa z dnia 12 października 1990 r. o ochronie granicy państwowej."
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 919."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 919, 1605, 1646."
 ---
 
 # Ustawa z dnia 12 października 1990 r. o ochronie granicy państwowej.
@@ -49,7 +49,8 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 919."
 
 - 1. Pasem drogi granicznej jest obszar o szerokości 15 metrów, licząc w głąb kraju od linii granicy państwowej lub od brzegu wód granicznych albo brzegu morskiego.
 - 2. W pasie drogi granicznej umieszcza się w dobrze widocznych miejscach tablice z napisem:
-  - 1) „Granica państwa” – na granicy państwowej stanowiącej granicę wewnętrzną w rozumieniu przepisów rozporządzenia (WE) nr 562/2006 Parlamentu Europejskiego i Rady z dnia 15 marca 2006 r. ustanawiającego wspólnotowy kodeks zasad regulujących przepływ osób przez granice (kodeks graniczny Schengen) (Dz. Urz. UE L 105 z 13.04.2006, str. 1, z późn. zm.), zwanego dalej „kodeksem granicznym Schengen”;
+  - 1) „Granica państwa” – na granicy państwowej stanowiącej granicę wewnętrzną w rozumieniu przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/399 z dnia 9 marca 2016 r. w sprawie unijnego kodeksu zasad regulujących przepływ osób przez granice (kodeks graniczny Schengen) (Dz. Urz. UE L 77 z 23.03.2016, str. 1, z późn. zm.), zwanego dalej „kodeksem granicznym
+Schengen”;
   - 2) „Granica państwa przekraczanie zabronione” – na granicy państwowej stanowiącej granicę zewnętrzną w rozumieniu przepisów kodeksu granicznego Schengen.
 - 3. Jeżeli wynika to bezpośrednio z potrzeb związanych z ochroną granicy państwowej lub kontrolą ruchu granicznego, wojewoda, na wniosek lub po zasięgnięciu opinii właściwego miejscowo komendanta oddziału Straży Granicznej, może wprowadzić zakaz przebywania na niektórych odcinkach pasa drogi granicznej na:
   - 1) granicy państwowej stanowiącej granicę zewnętrzną w rozumieniu przepisów kodeksu granicznego Schengen;
@@ -200,7 +201,10 @@ nadgraniczna”.
     - b) uzyskaniu spadku przychodów, o którym mowa w ust. 4 pkt 1 albo 2,
     - c) spełnieniu warunku, o którym mowa w ust. 5 pkt 1 albo 2,
     - d) spełnieniu warunku, o którym mowa w ust. 6, w zakresie podlegania ubezpieczeniu osób, za które przysługuje rekompensata,
-    - e) wysokości przyznanej pomocy de minimis oraz pomocy de minimis w rolnictwie lub rybołówstwie, jaką płatnik lub rolnik otrzymał w okresie wskazanym odpowiednio w art. 37 ust. 1 pkt 1 albo ust. 2 pkt 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500),
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): przepis uchylający lit. e w pkt 5 w ust. 12 w art. 16b*
+
+    - e) ~~[wysokości przyznanej pomocy de minimis oraz pomocy de minimis w rolnictwie lub rybołówstwie, jaką płatnik lub rolnik otrzymał w okresie wskazanym odpowiednio w art. 37 ust. 1 pkt 1 albo ust. 2 pkt 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500),]~~
     - f) spełnieniu warunku, o którym mowa w ust. 6 pkt 2 lit. a, w zakresie wykonywania przez ubezpieczonego umowy będącej podstawą zgłoszenia do ubezpieczenia na terenie gminy, w której położone jest przejście graniczne, na którym czasowo zawieszono ruch – w przypadku płatnika składek,
     - g) wysokości średniego miesięcznego przychodu płatnika składek lub rolnika, uzyskanego z prowadzonej działalności, o której mowa w ust. 1, na obszarze gminy, w której położone jest przejście graniczne, na którym czasowo zawieszono ruch, w okresie wybranych 3 z 6 miesięcy kalendarzowych bezpośrednio poprzedzających zawieszenie tego ruchu – w przypadku wniosku o rekompensatę w wysokości, o której mowa w ust. 6 pkt 1.
 - 13. Oświadczenia, o których mowa w ust. 12 pkt 5 lit. a–g, są składane pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń. Składający oświadczenie jest obowiązany do zawarcia w nich klauzuli następującej treści: „Jestem
@@ -258,21 +262,31 @@ nadgraniczna”.
 
 **Art. 17b.** (uchylony)
 
-**Art. 17c.** Minister właściwy do spraw wewnętrznych, na wniosek Komendanta Głównego Straży Granicznej, w przypadkach określonych w rozporządzeniu (WE) nr 863/2007 Parlamentu Europejskiego i Rady z dnia 11 lipca 2007 r. ustanawiającym mechanizm tworzenia zespołów szybkiej interwencji na granicy oraz zmieniającym rozporządzenie Rady (WE) nr 2007/2004 w odniesieniu do tego mechanizmu i określającym uprawnienia i zadania zaproszonych funkcjonariuszy (Dz. Urz. UE L 199 z 31.07.2007, str. 30, z późn. zm.), zwanym dalej „rozporządzeniem nr 863/2007”, może wystąpić do Europejskiej Agencji Zarządzania Współpracą Operacyjną na Zewnętrznych Granicach Państw Członkowskich Unii Europejskiej o oddelegowanie na czas określony na terytorium Rzeczypospolitej Polskiej europejskich zespołów straży granicznej w rozumieniu przepisów rozporządzenia Rady (WE) nr 2007/2004 z dnia 26 października 2004 r. ustanawiającego Europejską Agencję Zarządzania Współpracą Operacyjną na Zewnętrznych Granicach Państw Członkowskich Unii Europejskiej (Dz. Urz. UE L 349 z 25.11.2004, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem nr 2007/2004”, do udziału w szybkiej interwencji.
+**Art. 17c.** Minister właściwy do spraw wewnętrznych, na wniosek Komendanta Głównego Straży Granicznej, w przypadkach określonych w rozporządzeniu Parlamentu Europejskiego i Rady (UE) 2019/1896 z dnia 13 listopada 2019 r. w sprawie Europejskiej Straży Granicznej i Przybrzeżnej oraz uchylenia rozporządzeń (UE) nr 1052/2013 i (UE) 2016/1624 (Dz. Urz. UE L 295 z 14.11.2019, str. 1), zwanym dalej „rozporządzeniem (UE) 2019/1896”, może wystąpić do:
 
-**Art. 17d.** Funkcjonariusze straży granicznych państw członkowskich Unii Europejskiej wchodzący w skład europejskich zespołów straży granicznej na granicy państwowej stanowiącej granicę zewnętrzną w rozumieniu przepisów kodeksu granicznego Schengen wykonują zadania w ramach:
+- 1) Europejskiej Agencji Straży Granicznej i Przybrzeżnej, zwanej dalej „Agencją
+Frontex”, o uruchomienie na terytorium Rzeczypospolitej Polskiej szybkiej interwencji na granicy państwowej, realizowanej przez zespoły Europejskiej Straży Granicznej i Przybrzeżnej, w sposób określony w art. 39 rozporządzenia (UE) 2019/1896, albo o zakończenie tej interwencji, zgodnie z art. 46 ust. 2 tego rozporządzenia, lub
+- 2) Komisji Europejskiej, zgodnie z art. 40 rozporządzenia (UE) 2019/1896, o zapewnienie wzmocnienia technicznego i operacyjnego ze strony zespołów wspierających zarządzanie migracjami na obszarze hotspotu w rozumieniu art. 2 pkt 23 tego rozporządzenia.
 
-- 1) szybkich interwencji, realizowanych przez zespoły szybkiej interwencji na granicy, zgodnie z przepisami krajowymi odnoszącymi się do funkcjonariuszy Straży Granicznej, w zakresie określonym w rozporządzeniu nr 863/2007;
-- 2) wspólnych operacji lub projektów pilotażowych zgodnie z przepisami krajowymi odnoszącymi się do funkcjonariuszy Straży Granicznej, w zakresie określonym w rozporządzeniu nr 2007/2004.
+**Art. 17ca.** Komendant Główny Straży Granicznej może wystąpić do Agencji Frontex z wnioskiem o uruchomienie albo o zakończenie na terytorium Rzeczypospolitej Polskiej wspólnych operacji lub projektów pilotażowych.
+
+**Art. 17d.**
+
+- 1. Funkcjonariusze straży granicznych i inni członkowie personelu państw członkowskich Unii Europejskiej oraz personel statutowy stałej służby Europejskiej Straży Granicznej i Przybrzeżnej wykonują zadania na granicy państwowej stanowiącej granicę zewnętrzną w rozumieniu przepisów kodeksu granicznego Schengen w ramach:
+  – na zasadach określonych w rozporządzeniu (UE) 2019/1896, w tym dotyczących użycia środków przymusu bezpośredniego, broni i amunicji.
+  - 1) projektów pilotażowych, wspólnych operacji i szybkich interwencji na granicy,
+  - 2) zespołów wspierających zarządzanie migracjami
+- 2. Upoważnienia do użycia środków przymusu bezpośredniego, broni i amunicji, o których mowa w art. 82 ust. 8 rozporządzenia (UE) 2019/1896, udziela Komendant Główny Straży Granicznej po uzyskaniu zgody ministra właściwego do spraw wewnętrznych.
 
 **Art. 17e.**
 
-- 1. Komendant Główny Straży Granicznej w zakresie dotyczącym szybkich interwencji, wspólnych operacji lub projektów pilotażowych wykonuje zadania krajowego punktu kontaktowego właściwego w sprawach komunikacji z Europejską Agencją Zarządzania Współpracą Operacyjną na Zewnętrznych Granicach Państw Członkowskich Unii Europejskiej oraz uzgadnia plany operacyjne.
-- 2. Komendant Główny Straży Granicznej może zgłaszać Agencji, o której mowa w ust. 1, propozycje wspólnych operacji lub projektów pilotażowych oraz występować o ich zakończenie, a także udzielać zgody na udział obserwatorów z państw trzecich w działaniach Agencji określonych w rozporządzeniu nr 2007/2004.
+- 1. Komendant Główny Straży Granicznej uzgadnia plan operacyjny, o którym mowa w art. 42 ust. 4 lit. b rozporządzenia (UE) 2019/1896, plany operacyjne wspólnych operacji, szybkich interwencji na granicy i projektów pilotażowych oraz pakiet wzmocnienia technicznego i operacyjnego podczas działań na obszarze hotspotu w rozumieniu art. 2 pkt 23 tego rozporządzenia.
+- 2. Komendant Główny Straży Granicznej udziela zgody na udział obserwatorów w działaniach organizowanych i koordynowanych przez Agencję Frontex, w przypadkach i na zasadach określonych w art. 78 rozporządzenia (UE) 2019/1896.
+- 3. Komendant Główny Straży Granicznej współdziała z Agencją Frontex w sprawach delegowania przez Agencję Frontex urzędnika łącznikowego na terytorium Rzeczypospolitej Polskiej, zgodnie z art. 31 ust. 2 rozporządzenia (UE) 2019/1896.
 
-**Art. 17f.** Do funkcjonariuszy straży granicznych państw członkowskich Unii Europejskiej wykonujących na terytorium Rzeczypospolitej Polskiej, za zgodą właściwych organów Rzeczypospolitej Polskiej, zadania określone w przepisach prawa Unii Europejskiej, w zakresie transportowania, przewozu oraz przesyłania broni i amunicji, stosuje się przepisy obowiązujące funkcjonariuszy Straży Granicznej.
+**Art. 17f.** Do funkcjonariuszy straży granicznych państw członkowskich Unii Europejskiej oraz personelu statutowego stałej służby Europejskiej Straży Granicznej i Przybrzeżnej wykonujących na terytorium Rzeczypospolitej Polskiej, za zgodą właściwych organów Rzeczypospolitej Polskiej, o ile jest wymagana, zadania określone w przepisach prawa Unii Europejskiej w zakresie transportowania, przewozu oraz przesyłania broni i amunicji stosuje się przepisy prawa powszechnie obowiązującego dotyczące funkcjonariuszy Straży Granicznej.
 
-**Art. 17g.** Komendant Główny Straży Granicznej wykonuje zadania Krajowego Ośrodka Koordynacji do Spraw Eurosur na zasadach określonych w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 1052/2013 z dnia 22 października 2013 r. ustanawiającym europejski system nadzorowania granic (EUROSUR) (Dz. Urz. UE L 295 z 06.11.2013, str. 11).
+**Art. 17g.** (uchylony)
 
 **Art. 18.** Warunki przekraczania granicy państwowej oraz wykonywania lotów w przestrzeni powietrznej Rzeczypospolitej Polskiej przez własne i obce cywilne statki powietrzne określają przepisy ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2025 r. poz. 1431 i 1668 oraz z 2026 r. poz. 176 i 607) oraz umowy międzynarodowe, którymi Rzeczpospolita Polska jest związana.
 

@@ -46,7 +46,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 592, 779, 846, 107
   - 3) 6 tygodni – w przypadku pozostałego drobiu rzeźnego,
   - 4) 2 miesiące – w przypadku pozostałych zwierząt
 - 3. Działami specjalnymi produkcji rolnej są: uprawy w szklarniach i ogrzewanych tunelach foliowych, uprawy grzybów i ich grzybni, uprawy roślin „in
-vitro”, fermowa hodowla i chów drobiu rzeźnego i nieśnego, wylęgarnie drobiu, hodo- wla i chów zwierząt futerkowych i laboratoryjnych, hodowla dżdżownic, hodowla entomofagów, hodowla jedwabników, prowadzenie pasiek oraz hodowla i chów innych zwierząt poza gospodarstwem rolnym.
+vitro”, fermowa hodowla i chów drobiu rzeźnego i nieśnego, wylęgarnie drobiu, hodowla i chów zwierząt futerkowych i laboratoryjnych, hodowla dżdżownic, hodowla entomofagów, hodowla jedwabników, prowadzenie pasiek oraz hodowla i chów innych zwierząt poza gospodarstwem rolnym.
 - 3a. Nie stanowią działów specjalnych produkcji rolnej uprawy, hodowla i chów zwierząt w rozmiarach nieprzekraczających wielkości określonych w załączniku nr 2 do ustawy, zwanym „załącznikiem nr 2”.
 - 4. Ilekroć w ustawie jest mowa o gospodarstwie rolnym, oznacza to gospodarstwo rolne w rozumieniu przepisów ustawy o podatku rolnym.
 - 5. (uchylony)
@@ -1182,7 +1182,7 @@ vitro”, fermowa hodowla i chów drobiu rzeźnego i nieśnego, wylęgarnie drob
 - 14. Zwolnienie, o którym mowa w ust. 1 pkt 19, ma zastosowanie do pracowników, których miejsce zamieszkania jest położone poza miejscowością, w której znajduje się zakład pracy, a podatnik nie korzysta z kosztów uzyskania przychodów określonych w art. 22 ust. 2 pkt 3 i 4.
 - 15. Zwolnienie, o którym mowa w ust. 1 pkt 20, nie ma zastosowania do wynagrodzenia:
   - 1) pracownika odbywającego podróż służbową poza granicami Rzeczypospolitej Polskiej;
-  - 2) pracownika w związku z jego pobytem poza granicami Rzeczypospolitej Polskiej w celu udziału w konflikcie zbrojnym lub dla wzmocnienia sił państwa albo państw sojuszniczych, misji pokojowej, akcji zapobieżenia aktom terroryz-mu lub ich skutkom, a także w związku z pełnieniem funkcji obserwatora w misjach pokojowych organizacji międzynarodowych i sił wielonarodowych, o ile otrzymuje świadczenia zwolnione od podatku na podstawie ust. 1 pkt 83 lub 83a;
+  - 2) pracownika w związku z jego pobytem poza granicami Rzeczypospolitej Polskiej w celu udziału w konflikcie zbrojnym lub dla wzmocnienia sił państwa albo państw sojuszniczych, misji pokojowej, akcji zapobieżenia aktom terroryzmu lub ich skutkom, a także w związku z pełnieniem funkcji obserwatora w misjach pokojowych organizacji międzynarodowych i sił wielonarodowych, o ile otrzymuje świadczenia zwolnione od podatku na podstawie ust. 1 pkt 83 lub 83a;
   - 3) uzyskiwanego przez członka służby zagranicznej.
   - 4) (uchylony)
 - 15a. Uzyskany w roku podatkowym przychód powyżej limitów, o których mowa w ust. 1 pkt 71a, podatnik może opodatkować ryczałtem od przychodów ewidencjonowanych na zasadach określonych w ustawie o zryczałtowanym podatku dochodowym.

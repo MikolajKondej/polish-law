@@ -924,8 +924,7 @@ przypadkach, importera;
 z wyrobu, w podziale na marki i rodzaje, wraz z ich ilościami;
   - 3) dane toksykologiczne dotyczące składników i substancji wydzielanych
 w wyrobie, w tym po podgrzaniu, ze szczególnym odniesieniem do wpływu ich
-wdychania na zdrowie konsumentów, uwzględniając w szczególności ich właś-
-ciwości uzależniające;
+wdychania na zdrowie konsumentów, uwzględniając w szczególności ich właściwości uzależniające;
   - 4) informacje na temat dawki nikotyny i jej absorpcji podczas spożywania wyrobu
 w normalnych lub racjonalnie przewidywalnych warunkach;
   - 5) opis komponentów wyrobu, w tym, w stosownych przypadkach, mechanizmu
@@ -941,8 +940,7 @@ warunkach;
 oświadczenie o spełnieniu kryteriów, zgodnie z zaleceniem 2003/361/WE.
 - 6. Zgłoszenie podlega opłacie w wysokości przeciętnego miesięcznego
 wynagrodzenia w sektorze przedsiębiorstw bez wypłat nagród z zysku za ubiegły rok
-ogłaszanego, w drodze obwieszczenia, przez Prezesa Głównego Urzędu Statystycz-
-nego, 50 % tej opłaty – w przypadku średnich przedsiębiorstw w rozumieniu zalecenia
+ogłaszanego, w drodze obwieszczenia, przez Prezesa Głównego Urzędu Statystycznego, 50 % tej opłaty – w przypadku średnich przedsiębiorstw w rozumieniu zalecenia
 2003/361/WE albo 30 % tej opłaty – w przypadku mikroprzedsiębiorstw i małych
 przedsiębiorstw w rozumieniu zalecenia 2003/361/WE. Opłata stanowi dochód
 budżetu państwa. Opłatę wnosi producent lub importer na rachunek bankowy
@@ -1019,16 +1017,13 @@ napełnianie bez wycieków.
 - 2. Normy techniczne mechanizmu ponownego napełniania papierosów
 elektronicznych, które mogą być wykorzystywane do spożycia pary zawierającej
 nikotynę, i pojemników zapasowych z płynem zawierającym nikotynę określa decyzja
-wykonawcza Komisji (UE) 2016/586 z dnia 14 kwietnia 2016 r. w sprawie norm tech-
-nicznych mechanizmu ponownego napełniania papierosów elektronicznych (Dz. Urz.
+wykonawcza Komisji (UE) 2016/586 z dnia 14 kwietnia 2016 r. w sprawie norm technicznych mechanizmu ponownego napełniania papierosów elektronicznych (Dz. Urz.
 UE L 101 z 16.04.2016, str. 15). Decyzję tę stosuje się odpowiednio do określenia
 norm technicznych mechanizmu ponownego napełniania papierosów elektronicznych,
-które mogą być wykorzystywane do spożycia pary niezawierającej nikotyny, i pojem-
-ników zapasowych z płynem niezawierającym nikotyny.
+które mogą być wykorzystywane do spożycia pary niezawierającej nikotyny, i pojemników zapasowych z płynem niezawierającym nikotyny.
 - 3. Na opakowaniu jednostkowym i opakowaniu zbiorczym papierosów
 elektronicznych i pojemników zapasowych powinien być zamieszczony wykaz
-wszystkich składników wyrobu w porządku malejącym według masy, zawartość niko-
-tyny w wyrobie i jej ilość w przyjmowanej dawce, numer serii i ostrzeżenia dotyczące
+wszystkich składników wyrobu w porządku malejącym według masy, zawartość nikotyny w wyrobie i jej ilość w przyjmowanej dawce, numer serii i ostrzeżenia dotyczące
 ochrony przed dziećmi oraz powinna być dołączona do opakowania jednostkowego
 papierosów elektronicznych i pojemników zapasowych ulotka z instrukcją w języku
 polskim.

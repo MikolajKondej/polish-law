@@ -45,8 +45,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1783, z 2026 r. po
 **Art. 5.**
 
 - 1. Izba architektów zrzesza osoby, które:
-  - 1) posiadają uprawnienia budowlane w specjalności architektonicznej, o której mowa w art. 14 ust. 1 pkt 1 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418, 1080 i 1535), zwanej dalej „ustawą – Prawo budow-
-lane”;
+  - 1) posiadają uprawnienia budowlane w specjalności architektonicznej, o której mowa w art. 14 ust. 1 pkt 1 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418, 1080 i 1535), zwanej dalej „ustawą – Prawo budowlane”;
   - 2) posiadają uprawnienia budowlane w specjalności architektonicznej do projektowania bez ograniczeń lub uprawnienia w zakresie odpowiadającym zakresowi tej specjalności uzyskane przed dniem wejścia w życie ustawy – Prawo budowlane;
   - 3) są obywatelami państw członkowskich, którzy nabyli kwalifikacje zawodowe do wykonywania działalności w budownictwie, równoznacznej wykonywaniu samodzielnych funkcji technicznych w budownictwie na terytorium Rzeczypospolitej Polskiej w dziedzinie architektury, odpowiadające wymaganiom określonym w pkt 1 i 2 oraz posiadają odpowiednią decyzję o uznaniu kwalifikacji zawodowych.
 - 2. Izba inżynierów budownictwa zrzesza osoby, które:

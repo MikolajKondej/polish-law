@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-27T10:33:29+00:00",
+  "wygenerowano": "2026-12-28T11:24:39+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -11,7 +11,7 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1951,
-      "stan_na": null,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 296.",
       "jednostek": 23,
       "sha256": "53fa02cf10dff4c9a38c477cff0e94db2f15952e88fdf615aca2dfbdc629f6e4",
       "katalog": "akty/DU/1951/28",

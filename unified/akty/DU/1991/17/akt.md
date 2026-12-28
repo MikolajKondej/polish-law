@@ -130,7 +130,7 @@ stan_na: "Opracowano na podstawie: tj. Dz.U. z 1996 r. Nr 143, poz. 661, z 1997 
 
 - 1. Postępowanie o zwrot majątku prowadzi się przed Społeczną Komisją Rewindykacyjną, zwaną dalej "Komisją", działającą przy Ministrze Pracy i Polityki Socjalnej.
 - 2. Komisja składa się z osób wyznaczonych przez Ministra Pracy i Polityki Socjalnej w porozumieniu z innymi ministrami sprawującymi nadzór nad organizacjami społecznymi.
-- 3. Minister Pracy i Polityki Socjalnej określi, w drodze rozporządzenia, szczegóło-wy zakres działania, skład osobowy, tryb powoływania oraz organizację Komisji.
+- 3. Minister Pracy i Polityki Socjalnej określi, w drodze rozporządzenia, szczegółowy zakres działania, skład osobowy, tryb powoływania oraz organizację Komisji.
 - 4. Wydatki związane z działalnością Komisji są pokrywane z budżetu państwa, w części budżetowej organu powołującego Komisję.
 
 **Art. 6.**
@@ -164,8 +164,8 @@ stan_na: "Opracowano na podstawie: tj. Dz.U. z 1996 r. Nr 143, poz. 661, z 1997 
 **Art. 10.**
 
 - 1. Termin składania wniosków do Komisji upływa z dniem 31 grudnia 1991 r.
-- 2. Nie uwzględnia się upływu terminu, o którym mowa w ust. 1, jeżeli w wyniku postępowania wszczętego na podstawie wniosku złożonego w tym terminie oka-że się, że zobowiązany do zwrotu jest inny podmiot niż wskazany we wniosku i wnioskodawca zażąda zwrotu majątku od tego podmiotu.
-- 3. Nie uwzględnia się upływu terminu, o którym mowa w ust. 1, jeżeli w wyniku postępowania wszczętego na podstawie wniosku złożonego w tym terminie oka-że się, że wnioskodawca uprawniony jest do zwrotu także innych składników majątkowych niż wskazane we wniosku i zażąda zwrotu tych składników.
+- 2. Nie uwzględnia się upływu terminu, o którym mowa w ust. 1, jeżeli w wyniku postępowania wszczętego na podstawie wniosku złożonego w tym terminie okaże się, że zobowiązany do zwrotu jest inny podmiot niż wskazany we wniosku i wnioskodawca zażąda zwrotu majątku od tego podmiotu.
+- 3. Nie uwzględnia się upływu terminu, o którym mowa w ust. 1, jeżeli w wyniku postępowania wszczętego na podstawie wniosku złożonego w tym terminie okaże się, że wnioskodawca uprawniony jest do zwrotu także innych składników majątkowych niż wskazane we wniosku i zażąda zwrotu tych składników.
 
 **Art. 10¹.** W przypadku zobowiązań Skarbu Państwa ustalonych w orzeczeniach Komisji, które uprawomocnią się po dniu 31 grudnia 1999 r., kompensowanie zobowiązań nastąpi w formie gotówkowej, także przez złożenie przedmiotu świadczenia do depozytu sądowego w okolicznościach określonych w art. 3⁹.
 

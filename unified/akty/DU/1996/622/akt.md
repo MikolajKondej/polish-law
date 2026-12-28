@@ -688,7 +688,7 @@ podstawie art. 9d ust. 2 tej ustawy.”.
   - 1) posiadania wyposażenia umożliwiającego odbieranie odpadów komunalnych od właścicieli nieruchomości oraz zapewnienia jego odpowiedniego stanu technicznego;
   - 2) utrzymania odpowiedniego stanu sanitarnego pojazdów i urządzeń do odbierania odpadów komunalnych od właścicieli nieruchomości;
   - 3) spełnienia wymagań technicznych dotyczących wyposażenia pojazdów do odbierania odpadów komunalnych od właścicieli nieruchomości;
-  - 4) zapewnienia odpowiedniego usytuowania i wyposażenia bazy magazynowotransportowej.
+  - 4) zapewnienia odpowiedniego usytuowania i wyposażenia bazy magazynowo-transportowej.
 - 2. Minister właściwy do spraw klimatu w porozumieniu z ministrem właściwym do spraw gospodarki określi, w drodze rozporządzenia, szczegółowe wymagania, o których mowa w ust. 1, kierując się koniecznością ujednolicenia wymagań dotyczących odbierania odpadów komunalnych od właścicieli nieruchomości i zagospodarowania tych odpadów.
 
 **Art. 9e.**

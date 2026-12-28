@@ -9,7 +9,7 @@
   "data_ogloszenia": "2001-06-07",
   "data_wejscia_w_zycie": "2001-08-07",
   "data_ostatniej_zmiany": "2024-09-05T10:33:08",
-  "stan_na": null,
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1187.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20010726Lj.pdf",
@@ -25,5 +25,7 @@
       "tekst": "Ustawa została ogłoszona w dniu 7 lipca 2001 r."
     }
   ],
-  "noty_na_marginesie": []
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1187."
+  ]
 }

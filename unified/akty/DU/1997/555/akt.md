@@ -5160,7 +5160,7 @@ wykonania orzeczenia”, w którym oskarżony posiada legalne stałe miejsce pob
 wykonania orzeczenia”, w którym sprawca posiada mienie lub osiąga dochody, a w razie niemożności jego ustalenia, państwa, w którym ma stałe lub czasowe miejsce pobytu.
 - § 2. Wystąpienie, o którym mowa w § 1, sąd każdorazowo kieruje wyłącznie do jednego państwa wykonania orzeczenia, z zastrzeżeniem § 3 i 4.
 - § 3. Jeżeli wystąpienie dotyczy określonych składników mienia, może ono nastąpić do więcej niż jednego państwa wykonania orzeczenia, jeżeli istnieje prawdopodobieństwo, że:
-  - 1) określone składniki mienia znajdują się w więcej niż jednym państwie wy-konania orzeczenia lub w jednym z wielu państw wykonania orzeczenia lub
+  - 1) określone składniki mienia znajdują się w więcej niż jednym państwie wykonania orzeczenia lub w jednym z wielu państw wykonania orzeczenia lub
   - 2) postępowanie wykonawcze będzie prowadzone w więcej niż jednym państwie wykonania orzeczenia.
 - § 4. Jeżeli wystąpienie dotyczy kwoty pieniężnej, może być skierowane do więcej niż jednego państwa wykonania orzeczenia, jeżeli mienie, co do którego może nastąpić przepadek, nie zostało zabezpieczone na podstawie postanowienia, o którym mowa w art. 589g § 1, lub gdy jego wartość nie jest wystarczająca do wyegzekwowania kwoty pieniężnej, co do której orzeczono przepadek, lub gdy przemawia za tym dobro postępowania.
 - § 5. Do poświadczonego za zgodność z oryginałem odpisu orzeczenia, o którym mowa w § 1, dołącza się zaświadczenie zawierające wszystkie istotne informacje umożliwiające jego prawidłowe wykonanie.
@@ -5233,7 +5233,7 @@ wykonania orzeczenia”, w którym sprawca posiada mienie lub osiąga dochody, a
 **Art. 611fy.**
 
 - § 1. Sąd może zawiesić postępowanie w przedmiocie wykonania orzeczenia, o którym mowa w art. 611fu § 1, jeżeli:
-  - 1) wystąpienie, dotyczące kwoty pieniężnej, nastąpiło do więcej niż jednego państwa członkowskiego, a istnieje prawdopodobieństwo, że wskutek wy-konania orzeczenia w kilku państwach członkowskich przepadkowi ulegnie kwota wyższa niż określona w orzeczeniu;
+  - 1) wystąpienie, dotyczące kwoty pieniężnej, nastąpiło do więcej niż jednego państwa członkowskiego, a istnieje prawdopodobieństwo, że wskutek wykonania orzeczenia w kilku państwach członkowskich przepadkowi ulegnie kwota wyższa niż określona w orzeczeniu;
   - 2) wykonanie orzeczenia mogłoby utrudnić toczące się postępowanie karne;
   - 3) mienie może podlegać przepadkowi w toczącym się w Polsce postępowaniu;
   - 4) uzna za niezbędne przetłumaczenie orzeczenia na język polski.

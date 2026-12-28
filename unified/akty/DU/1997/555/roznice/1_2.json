@@ -11,14 +11,14 @@
   "do": {
     "wersja": 2,
     "od": "2026-12-10T18:34:00+00:00",
-    "do": "2026-12-10T18:34:06+00:00",
+    "do": "2026-12-28T10:52:10+00:00",
     "sha256": "186f29b29f3f8e199fc5f25f8e2aeee9f266b772aaf38ff1ea0f2bf2d17b8f41"
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "podsumowanie": {
     "dodano": 1,
     "usunieto": 0,
-    "zmieniono": 22
+    "zmieniono": 24
   },
   "zmiany": [
     {
@@ -840,6 +840,56 @@
         [
           "=",
           " i adresu poczty elektronicznej;"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_611fn/par_3/pkt_1",
+      "cytat": "art. 611fn § 3 pkt 1",
+      "przed": "określone składniki mienia znajdują się w więcej niż jednym państwie wy-konania orzeczenia lub w jednym z wielu państw wykonania orzeczenia lub",
+      "po": "określone składniki mienia znajdują się w więcej niż jednym państwie wykonania orzeczenia lub w jednym z wielu państw wykonania orzeczenia lub",
+      "slowa": [
+        [
+          "=",
+          "określone składniki mienia znajdują się w więcej niż jednym państwie "
+        ],
+        [
+          "-",
+          "wy-konania"
+        ],
+        [
+          "+",
+          "wy-konania"
+        ],
+        [
+          "=",
+          " orzeczenia lub w jednym z wielu państw wykonania orzeczenia lub"
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/555#art_611fy/par_1/pkt_1",
+      "cytat": "art. 611fy § 1 pkt 1",
+      "przed": "wystąpienie, dotyczące kwoty pieniężnej, nastąpiło do więcej niż jednego państwa członkowskiego, a istnieje prawdopodobieństwo, że wskutek wy-konania orzeczenia w kilku państwach członkowskich przepadkowi ulegnie kwota wyższa niż określona w orzeczeniu;",
+      "po": "wystąpienie, dotyczące kwoty pieniężnej, nastąpiło do więcej niż jednego państwa członkowskiego, a istnieje prawdopodobieństwo, że wskutek wykonania orzeczenia w kilku państwach członkowskich przepadkowi ulegnie kwota wyższa niż określona w orzeczeniu;",
+      "slowa": [
+        [
+          "=",
+          "wystąpienie, dotyczące kwoty pieniężnej, nastąpiło do więcej niż jednego państwa członkowskiego, a istnieje prawdopodobieństwo, że wskutek "
+        ],
+        [
+          "-",
+          "wy-konania"
+        ],
+        [
+          "+",
+          "wy-konania"
+        ],
+        [
+          "=",
+          " orzeczenia w kilku państwach członkowskich przepadkowi ulegnie kwota wyższa niż określona w orzeczeniu;"
         ]
       ]
     }

@@ -1,0 +1,103 @@
+{
+  "schemat": 1,
+  "id": "DU/1964/296",
+  "tytul": "Ustawa z dnia 17 listopada 1964 r. - Kodeks postępowania cywilnego.",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T19:49:08+00:00",
+    "do": "2026-12-09T10:54:04+00:00",
+    "sha256": "3bc54bfc43ff51a3517b6d7dfb93ca49e8dcd7c62f98492108e591ae3824a02d"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-28T10:09:28+00:00",
+    "do": "2026-12-28T10:09:35+00:00",
+    "sha256": "d7e908edaaaf7d2d7806b0196bb2233f92d81768563bc766de96c338ac70ce35"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 5,
+    "usunieto": 1,
+    "zmieniono": 2
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1964/296#art_477-14/par_2-1@traci_moc",
+      "cytat": "art. 477¹⁴ § 2¹",
+      "przed": null,
+      "po": "[Jeżeli decyzja nakładająca na ubezpieczonego zobowiązanie, ustalająca wymiar tego zobowiązania lub obniżająca świadczenie, została wydana z rażącym naruszeniem przepisów o postępowaniu przed organem rentowym, sąd uchyla tę decyzję i przekazuje sprawę do ponownego rozpoznania organowi rentowemu.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1964/296#art_477-14/par_2-1",
+      "cytat": "art. 477¹⁴ § 2¹",
+      "przed": "Jeżeli decyzja nakładająca na ubezpieczonego zobowiązanie, ustalająca wymiar tego zobowiązania lub obniżająca świadczenie, została wydana z rażącym naruszeniem przepisów o postępowaniu przed organem rentowym, sąd uchyla tę decyzję i przekazuje sprawę do ponownego rozpoznania organowi rentowemu.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1964/296#art_477-14/par_2-1~nowe@wejdzie_w_zycie",
+      "cytat": "art. 477¹⁴ § 2¹",
+      "przed": null,
+      "po": "<Jeżeli zaskarżona decyzja organu rentowego, inna niż rozstrzygająca o prawie do świadczenia po raz pierwszy, została wydana z rażącym naruszeniem przepisów o postępowaniu przed organem rentowym, sąd może uchylić tę decyzję i przekazać sprawę do ponownego rozpoznania organowi rentowemu. Przekazując sprawę do ponownego rozpoznania, sąd wskazuje okoliczności, jakie organ rentowy jest obowiązany wziąć pod uwagę przy ponownym rozpoznaniu sprawy.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1964/296#art_477-14/par_2-2@wejdzie_w_zycie",
+      "cytat": "art. 477¹⁴ § 2²",
+      "przed": null,
+      "po": "<Jeżeli zaskarżona decyzja organu rentowego nie rozstrzyga co do istoty sprawy w całości lub w części, a jednocześnie kończy postępowanie w sprawie, sąd może uchylić tę decyzję i przekazać sprawę do ponownego rozpoznania organowi rentowemu.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1964/296#art_477-14/par_2-3@wejdzie_w_zycie",
+      "cytat": "art. 477¹⁴ § 2³",
+      "przed": null,
+      "po": "Jeżeli w sprawie zachodzą przesłanki do umorzenia postępowania przed organem rentowym, sąd może uchylić zaskarżoną decyzję i umorzyć postępowanie przed organem rentowym oraz umorzyć postępowanie.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1964/296#art_552/par_1",
+      "cytat": "art. 552 § 1",
+      "przed": "Jeżeli według wniosku ubezwłasnowolnienie ma być orzeczone z powodu choroby psychicznej lub niedorozwoju umysłowego, sąd przed zarządzeniem doręczenia wniosku zażąda, w wyznaczonym terminie, przedstawienia świadectwa lekarskiego wydanego przez lekarza psychiatrę o stanie psychicznym osoby, której dotyczy wniosek o ubezwłasnowolnienie, lub opinii psychologa o stopniu niepełnosprawności umysłowej tej osoby. Jeżeli ubezwłasnowolnienie ma nastąpić z powodu pijaństwa, sąd żąda także przedstawienia zaświadczenia poradni przeciwalkoholowej, a jeżeli ubezwłasnowolnienie ma nastąpić z powodu narkomanii – zaświadczenia z poradni leczenia uzależnień.",
+      "po": "Jeżeli według wniosku ubezwłasnowolnienie ma być orzeczone z powodu choroby psychicznej lub niedorozwoju umysłowego, sąd przed zarządzeniem doręczenia wniosku zażąda, w wyznaczonym terminie, przedstawienia świadectwa lekarskiego wydanego przez lekarza psychiatrę o stanie psychicznym osoby, której dotyczy wniosek o ubezwłasnowolnienie, lub opinii psychologa o stopniu niepełnosprawności umysłowej tej osoby. Jeżeli ubezwłasnowolnienie ma nastąpić z powodu pijaństwa, sąd żąda także przedstawienia zaświadczenia poradni przeciwalkoholowej, a jeżeli ubezwłasnowolnienie ma nastąpić z powodu narkomanii",
+      "slowa": [
+        [
+          "=",
+          "Jeżeli według wniosku ubezwłasnowolnienie ma być orzeczone z powodu choroby psychicznej lub niedorozwoju umysłowego, sąd przed zarządzeniem doręczenia wniosku zażąda, w wyznaczonym terminie, przedstawienia świadectwa lekarskiego wydanego przez lekarza psychiatrę o stanie psychicznym osoby, której dotyczy wniosek o ubezwłasnowolnienie, lub opinii psychologa o stopniu niepełnosprawności umysłowej tej osoby. Jeżeli ubezwłasnowolnienie ma nastąpić z powodu pijaństwa, sąd żąda także przedstawienia zaświadczenia poradni przeciwalkoholowej, a jeżeli ubezwłasnowolnienie ma nastąpić z powodu narkomanii"
+        ],
+        [
+          "-",
+          " – zaświadczenia z poradni leczenia uzależnień."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1964/296#art_552/par_1/tiret_1",
+      "cytat": "art. 552 § 1 tiret 1",
+      "przed": null,
+      "po": "zaświadczenia z poradni leczenia uzależnień.",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1964/296#cz_DRUGA",
+      "cytat": "cz. DRUGA",
+      "przed": "(oznaczenie oraz tytuł księgi pierwszej – uchylone)",
+      "po": "",
+      "slowa": [
+        [
+          "-",
+          "(oznaczenie oraz tytuł księgi pierwszej – uchylone)"
+        ]
+      ]
+    }
+  ]
+}

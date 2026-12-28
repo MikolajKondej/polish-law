@@ -3,6 +3,7 @@ id: "DU/2001/726"
 adres: "Dz.U. 2001 nr 70 poz. 726"
 tytul: "Ustawa z dnia 7 czerwca 2001 r. o ustanowieniu Medalu za Zasługi dla Policji oraz Medalu imienia podkomisarza Policji Andrzeja Struja"
 status: "akt posiada tekst jednolity"
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1187."
 ---
 
 # Ustawa z dnia 7 czerwca 2001 r. o ustanowieniu Medalu za Zasługi dla Policji oraz Medalu imienia podkomisarza Policji Andrzeja Struja
@@ -18,11 +19,11 @@ status: "akt posiada tekst jednolity"
 
 **Art. 2.** Medal za Zasługi dla Policji może być nadany:
 
-- 1) obywatelowi polskiemu zamieszkałemu w kraju, w tym pracownikowi Policji, który:
+- 1) obywatelowi polskiemu zamieszkałemu w kraju, w tym policjantowi i pracownikowi Policji, który:
   - a) inicjował lub organizował działania mające na celu zapobieganie popełnianiu przestępstw lub wykroczeń oraz zjawiskom kryminogennym, a także współdziałał w tym zakresie z organami państwowymi, samorządu terytorialnego lub organizacjami społecznymi,
   - b) swoim postępowaniem, nienaganną pracą lub służbą podnosił sprawność działań Policji,
   - c) swoją działalnością przyczynił się do rozwoju współpracy Policji z policjami innych państw;
-- 2) cudzoziemcowi lub obywatelowi polskiemu zamieszkałemu poza granicami kraju, który: Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1187. policjantowi i
+- 2) cudzoziemcowi lub obywatelowi polskiemu zamieszkałemu poza granicami kraju, który:
   - a) przyczynił się do rozwoju Policji lub podejmował działania skutkujące podniesieniem sprawności jej działania lub poziomu jej wyposażenia technicznego,
   - b) wykazał się osiągnięciami w dziedzinie współdziałania policji innych państw z Policją,
   - c) działał na rzecz Policji lub wspierał jej działania na forum międzynarodowym.
@@ -67,7 +68,7 @@ status: "akt posiada tekst jednolity"
 
 **Art. 8.**
 
-- 1. Minister właściwy do spraw wewnętrznych, z własnej inicjatywy albo na wniosek Komendanta Głównego Policji, może pozbawić Medalu, o którym mowa w art. 1 pkt 1 i 2, osobę wyróżnioną, jeżeli została ona skazana wyrokiem za przestępstwo popełnione umyślnie, za które wymierzono karę pozbawienia wolności, ograniczenia wolności albo grzywny.
+- 1. Minister właściwy do spraw wewnętrznych, z własnej inicjatywy albo na wniosek Komendanta Głównego Policji, może pozbawić Medalu, o którym mowa w art. 1 pkt 1 i 2, osobę wyróżnioną, jeżeli została ona skazana prawomocnym wyrokiem za przestępstwo popełnione umyślnie, za które wymierzono karę pozbawienia wolności, ograniczenia wolności albo grzywny.
 - 2. Osoba, o której mowa w ust. 1, może zostać pozbawiona Medalu, o którym mowa w art. 1 pkt 1:
   - 1) wszystkich stopni – w przypadku skazania za popełnienie zbrodni lub występku;
   - 2) najwyższego posiadanego stopnia – w przypadku popełnienia występku, za który została wymierzona tylko kara grzywny.
@@ -83,7 +84,7 @@ status: "akt posiada tekst jednolity"
   - 5) wskazanie dokumentu tożsamości;
   - 6) określenie wnioskodawcy i daty złożenia wniosku o nadanie Medalu, o którym mowa w art. 1 pkt 1 i 2;
   - 7) numer i datę decyzji o nadaniu Medalu, o którym mowa w art. 1 pkt 1 i 2, a w przypadku pozbawienia tego Medalu – także decyzji o pozbawieniu.
-- 3. Do ewidencji dołącza się wnioski, o których mowa w art. 5 ust. 1 i art. 8 ust. 1. prawomocnym
+- 3. Do ewidencji dołącza się wnioski, o których mowa w art. 5 ust. 1 i art. 8 ust. 1.
 
 **Art. 9a.** W przypadku zagubienia lub zniszczenia odznaki Medalu, o którym mowa w art. 1 pkt 1 i 2, albo legitymacji, na wniosek osoby wyróżnionej, wydaje się ich wtórniki.
 
@@ -96,12 +97,11 @@ status: "akt posiada tekst jednolity"
 
 **Art. 11.** Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia.
 
-## Załącznik nr 1 Brązowa
-odwrotna strona
-baretka
-baretka baretka
-WZÓR
+## Załącznik nr 1 WZÓR ODZNAKI „MEDALU ZA ZASŁUGI DLA POLICJI”
+Złota Srebrna Brązowa
+odwrotna strona odwrotna strona odwrotna strona
+baretka baretka baretka
+
+## Załącznik nr 2 WZÓR
 MEDAL IMIENIA PODKOMISARZA POLICJI ANDRZEJA STRUJA
 Awers Rewers
-
-## Załącznik nr 2

@@ -429,7 +429,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 2151, z 2026 r. po
 **Art. 17.**
 
 - 1. Przedsiębiorca niebędący pracodawcą organizujący pracę wykonywaną przez osoby fizyczne na innej podstawie niż stosunek pracy albo osoby fizyczne prowadzące na własny rachunek działalność gospodarczą może przeprowadzać kontrolę trzeźwości tych osób oraz kontrolę na obecność w ich organizmach środków działających podobnie do alkoholu.
-- 2. W przypadkach, o których mowa w ust. 1, stosuje się odpowiednio art. 221c– 221f ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2023 r. poz. 1465) oraz przepisy wydane na podstawie art. 221g tej ustawy.
+- 2. W przypadkach, o których mowa w ust. 1, stosuje się odpowiednio art. 22¹ᶜ– 22¹ᶠ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2023 r. poz. 1465) oraz przepisy wydane na podstawie art. 22¹ᵍ tej ustawy.
 - 3. W przypadku braku odrębnych przepisów do kontroli trzeźwości oraz kontroli na obecność środków działających podobnie do alkoholu u osób pozostających w stosunku służby przepisy, o których mowa w ust. 2, stosuje się odpowiednio.
 
 **Art. 18.**
@@ -509,11 +509,38 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 2151, z 2026 r. po
 - 5. Opłata za zezwolenia, o których mowa w ust. 4, jest wnoszona na rachunek gminy przed wydaniem zezwolenia w wysokości określonej w art. 11¹ ust. 2 i 5.
 - 6. Minister właściwy do spraw gospodarki określi wzory wniosków o wydanie zezwoleń, o których mowa w ust. 1 i 4, w formie dokumentów elektronicznych w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.
 
-**Art. 181a.** Wydawanie zezwoleń na podstawie art. 18 oraz art. 18¹ należy do zadań własnych gminy. Art. 18². Dochody z opłat za zezwolenia wydane na podstawie art. 18 i art. 18¹ oraz dochody z opłat określonych w art. 11¹ będą wykorzystywane na realizację:
+**Art. 18¹ᵃ.** Wydawanie zezwoleń na podstawie art. 18 oraz art. 18¹ należy do zadań własnych gminy.
 
+**Art. 18².** Dochody z opłat za zezwolenia wydane na podstawie art. 18 i art. 18¹ oraz dochody z opłat określonych w art. 11¹ będą wykorzystywane na realizację:
+
+  – i nie mogą być przeznaczone na inne cele.
 - 1) gminnych programów profilaktyki i rozwiązywania problemów alkoholowych oraz przeciwdziałania narkomanii, o których mowa w art. 4¹ ust. 2,
-- 2) zadań realizowanych przez placówkę wsparcia dziennego, w której mowa w art. 9 pkt 2 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej, w ramach gminnego programu profilaktyki i rozwiązywania problemów alkoholowych oraz przeciwdziałania narkomanii, o którym mowa w art. 4¹ ust. 2 – i nie mogą być przeznaczone na inne cele. Art. 18³. Do kontroli działalności gospodarczej przedsiębiorcy, o której mowa w art. 9, art. 18 i art. 18¹, stosuje się przepisy rozdziału 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2023 r. poz. 221, 641, 803 i 1414). Art. 18⁴. 1. Na wniosek przedsiębiorcy, którego zezwolenie wygasło z przyczyn wymienionych w art. 18 ust. 12, organ zezwalający może wydać zezwolenie z określeniem terminu na wyprzedaż posiadanych, zinwentaryzowanych zapasów napojów alkoholowych. Termin określony w zezwoleniu na wyprzedaż nie może być dłuższy niż 6 miesięcy od dnia wygaśnięcia zezwolenia. 1a. Do postępowania w sprawie wydania zezwolenia, o którym mowa w ust. 1, stosuje się przepisy działu II rozdziału 14 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego. 1b. Do postępowania w sprawie wydania zezwolenia, o którym mowa w ust. 1, nie stosuje się przepisów działu II rozdziału 8a ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego. 2. Opłata za wydanie zezwolenia na wyprzedaż posiadanych, zinwentaryzowanych zapasów napojów alkoholowych, wnoszona na rachunek gminy, wynosi: 1) 1,4% wartości sprzedaży zinwentaryzowanych napojów zawierających do 4,5% alkoholu oraz piwa; 2) 1,4% wartości sprzedaży zinwentaryzowanych napojów zawierających powyżej 4,5% do 18% alkoholu (z wyjątkiem piwa);
-- 3) 2,7% wartości sprzedaży zinwentaryzowanych napojów zawierających powyżej 18% alkoholu. 3. Przedsiębiorca, który otrzymał zezwolenie na wyprzedaż posiadanych, zinwentaryzowanych zapasów napojów alkoholowych, może wystąpić z wnioskiem o wydanie nowego zezwolenia na sprzedaż napojów alkoholowych nie wcześniej niż po upływie 12 miesięcy od dnia upływu terminu ważności zezwolenia, o którym mowa w ust. 1. 4. Minister właściwy do spraw gospodarki określi wzór wniosku, o którym mowa w ust. 1, w formie dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne. Art. 18⁵. (uchylony) Art. 18⁶. Do działalności drobnego producenta wina z upraw własnych w rozumieniu art. 2 pkt 24 ustawy z dnia 2 grudnia 2021 r. o wyrobach winiarskich, będących rolnikami wyrabiającymi mniej niż 100 hektolitrów wina w roku winiarskim wyłącznie z winogron pochodzących z własnych upraw winorośli, w zakresie sprzedaży wyprodukowanych przez siebie win przeznaczonych do spożycia w miejscu lub poza miejscem sprzedaży stosuje się odpowiednio przepisy niniejszego rozdziału o działalności przedsiębiorcy. Art. 19. 1. Rada Ministrów, ze względu na bezpieczeństwo i porządek publiczny, w drodze rozporządzenia, może wprowadzać na czas określony na obszarze całego kraju albo jego części całkowity lub częściowy zakaz sprzedaży i podawania napojów alkoholowych. 2. W sytuacjach wymagających niezwłocznego działania Rada Ministrów może wprowadzić zakaz, o którym mowa w ust. 1, w innym trybie. Art. 20. (uchylony)
+- 2) zadań realizowanych przez placówkę wsparcia dziennego, w której mowa w art. 9 pkt 2 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej, w ramach gminnego programu profilaktyki i rozwiązywania problemów alkoholowych oraz przeciwdziałania narkomanii, o którym mowa w art. 4¹ ust. 2
+
+**Art. 18³.** Do kontroli działalności gospodarczej przedsiębiorcy, o której mowa w art. 9, art. 18 i art. 18¹, stosuje się przepisy rozdziału 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2023 r. poz. 221, 641, 803 i 1414).
+
+**Art. 18⁴.**
+
+- 1. Na wniosek przedsiębiorcy, którego zezwolenie wygasło z przyczyn wymienionych w art. 18 ust. 12, organ zezwalający może wydać zezwolenie z określeniem terminu na wyprzedaż posiadanych, zinwentaryzowanych zapasów napojów alkoholowych. Termin określony w zezwoleniu na wyprzedaż nie może być dłuższy niż 6 miesięcy od dnia wygaśnięcia zezwolenia.
+- 1a. Do postępowania w sprawie wydania zezwolenia, o którym mowa w ust. 1, stosuje się przepisy działu II rozdziału 14 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.
+- 1b. Do postępowania w sprawie wydania zezwolenia, o którym mowa w ust. 1, nie stosuje się przepisów działu II rozdziału 8a ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.
+- 2. Opłata za wydanie zezwolenia na wyprzedaż posiadanych, zinwentaryzowanych zapasów napojów alkoholowych, wnoszona na rachunek gminy, wynosi:
+  - 1) 1,4% wartości sprzedaży zinwentaryzowanych napojów zawierających do 4,5% alkoholu oraz piwa;
+  - 2) 1,4% wartości sprzedaży zinwentaryzowanych napojów zawierających powyżej 4,5% do 18% alkoholu (z wyjątkiem piwa);
+  - 3) 2,7% wartości sprzedaży zinwentaryzowanych napojów zawierających powyżej 18% alkoholu.
+- 3. Przedsiębiorca, który otrzymał zezwolenie na wyprzedaż posiadanych, zinwentaryzowanych zapasów napojów alkoholowych, może wystąpić z wnioskiem o wydanie nowego zezwolenia na sprzedaż napojów alkoholowych nie wcześniej niż po upływie 12 miesięcy od dnia upływu terminu ważności zezwolenia, o którym mowa w ust. 1.
+- 4. Minister właściwy do spraw gospodarki określi wzór wniosku, o którym mowa w ust. 1, w formie dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.
+
+**Art. 18⁵.** (uchylony)
+
+**Art. 18⁶.** Do działalności drobnego producenta wina z upraw własnych w rozumieniu art. 2 pkt 24 ustawy z dnia 2 grudnia 2021 r. o wyrobach winiarskich, będących rolnikami wyrabiającymi mniej niż 100 hektolitrów wina w roku winiarskim wyłącznie z winogron pochodzących z własnych upraw winorośli, w zakresie sprzedaży wyprodukowanych przez siebie win przeznaczonych do spożycia w miejscu lub poza miejscem sprzedaży stosuje się odpowiednio przepisy niniejszego rozdziału o działalności przedsiębiorcy.
+
+**Art. 19.**
+
+- 1. Rada Ministrów, ze względu na bezpieczeństwo i porządek publiczny, w drodze rozporządzenia, może wprowadzać na czas określony na obszarze całego kraju albo jego części całkowity lub częściowy zakaz sprzedaży i podawania napojów alkoholowych.
+- 2. W sytuacjach wymagających niezwłocznego działania Rada Ministrów może wprowadzić zakaz, o którym mowa w ust. 1, w innym trybie.
+
+**Art. 20.** (uchylony)
 
 ## Rozdział 2 **Postępowanie w stosunku do osób nadużywających alkoholu**
 

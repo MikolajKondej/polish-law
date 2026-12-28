@@ -819,7 +819,7 @@ Urzędu Patentowego”.
 - 4) stosowanego lub zawartego w urządzeniach znajdujących się na środkach transportu lądowego i zarejestrowanych w innych państwach statkach morskich lub powietrznych, które czasowo znajdują się na obszarze Rzeczypospolitej Polskiej;
 - 5) przez import części zamiennych i akcesoriów, w których wzór jest stosowany lub zawarty w celu napraw statków, o których mowa w pkt 4;
 - 6) wykonywania napraw statków, o których mowa w pkt 4;
-- 7) przez wykonanie na indywidualne zamówienie naprawy związanej z od-tworzeniem części składowej wytworu złożonego, w celu przywrócenia mu pierwotnego wyglądu.
+- 7) przez wykonanie na indywidualne zamówienie naprawy związanej z odtworzeniem części składowej wytworu złożonego, w celu przywrócenia mu pierwotnego wyglądu.
 
 **Art. 116.** (uchylony)
 
@@ -2102,8 +2102,7 @@ Patentowego” o uznaniu jego ochrony.
 
 **Art. 267.**
 
-- 1. Prezes Urzędu Patentowego organizuje nabór na aplikację przez umieszczenie ogłoszenia w miejscu powszechnie dostępnym w siedzibie Urzędu Patentowego, a także przez opublikowanie go w „Wiadomościach Urzędu Patento-
-wego”.
+- 1. Prezes Urzędu Patentowego organizuje nabór na aplikację przez umieszczenie ogłoszenia w miejscu powszechnie dostępnym w siedzibie Urzędu Patentowego, a także przez opublikowanie go w „Wiadomościach Urzędu Patentowego”.
 - 2. Prezes Urzędu Patentowego przeprowadza postępowanie kwalifikacyjne. Kandydaci powinni posiadać wyższe wykształcenie i spełniać wymagania, o których mowa w art. 266 ust. 2 i 3.
 - 3. Aplikacja trwa 3 lata, z tym że w przypadkach uzasadnionych posiadaniem przez aplikanta eksperckiego wiedzy i co najmniej rocznego doświadczenia w sprawach z zakresu własności przemysłowej, na wniosek aplikanta eksperckiego, aplikacja może być skrócona. Aplikacja nie może trwać krócej niż 6 miesięcy.
 - 4. Stosunek pracy z aplikantem eksperckim nawiązuje Prezes Urzędu Patentowego na podstawie umowy o pracę na czas określony.

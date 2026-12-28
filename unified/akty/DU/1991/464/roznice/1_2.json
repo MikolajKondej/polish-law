@@ -1,0 +1,265 @@
+{
+  "schemat": 1,
+  "id": "DU/1991/464",
+  "tytul": "Ustawa z dnia 19 października 1991 r. o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T20:12:55+00:00",
+    "do": "2026-12-18T09:51:40+00:00",
+    "sha256": "d621131fbd082034da519291d33608faf1dc5fee249f72b368fdf3fa3d38393a"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-28T10:29:49+00:00",
+    "do": "2026-12-28T10:29:53+00:00",
+    "sha256": "db67e0ca363b8b6c9a252bcbfa082e4724b1cbd9f9b1c03793d500d92701077d"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 7,
+    "usunieto": 5,
+    "zmieniono": 4
+  },
+  "zmiany": [
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/464#art_24/ust_13/pkt_1@traci_moc",
+      "cytat": "art. 24 ust. 13 pkt 1",
+      "przed": null,
+      "po": "[oświadczenia albo zaświadczenia dotyczące pomocy de minimis lub pomocy de minimis w rolnictwie lub rybołówstwie, o których mowa w art. 37 ust. 1 pkt 1 oraz ust. 2 pkt 1 i 2 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468), oraz]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/464#art_24/ust_13/pkt_1",
+      "cytat": "art. 24 ust. 13 pkt 1",
+      "przed": "oświadczenia albo zaświadczenia dotyczące pomocy de minimis lub pomocy de minimis w rolnictwie lub rybołówstwie, o których mowa w art. 37 ust. 1 pkt 1 oraz ust. 2 pkt 1 i 2 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468), oraz",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1991/464#art_24/ust_13/pkt_2",
+      "cytat": "art. 24 ust. 13 pkt 2",
+      "przed": "informacje określone w przepisach wydanych na podstawie art. 37 ust. 2a ustawy wymienionej w pkt 1.",
+      "po": "informacje określone w przepisach wydanych na podstawie art. 37 ust. 2a [ustawy wymienionej w pkt 1] <ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500 i 1605)> .",
+      "slowa": [
+        [
+          "=",
+          "informacje określone w przepisach wydanych na podstawie art. 37 ust. 2a "
+        ],
+        [
+          "-",
+          "ustawy"
+        ],
+        [
+          "+",
+          "ustawy"
+        ],
+        [
+          "=",
+          " wymienionej w pkt "
+        ],
+        [
+          "-",
+          "1."
+        ],
+        [
+          "+",
+          "1."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/464#art_28a/ust_1a/pkt_2@traci_moc",
+      "cytat": "art. 28a ust. 1a pkt 2",
+      "przed": null,
+      "po": "[zarządzających specjalną strefą ekonomiczną w rozumieniu art. 2 ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604), zwaną dalej „specjalną strefą ekonomiczną”.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/464#art_28a/ust_1a/pkt_2",
+      "cytat": "art. 28a ust. 1a pkt 2",
+      "przed": "zarządzających specjalną strefą ekonomiczną w rozumieniu art. 2 ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604), zwaną dalej „specjalną strefą ekonomiczną”.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/464#art_28a/ust_1a/pkt_2~nowe@wejdzie_w_zycie",
+      "cytat": "art. 28a ust. 1a pkt 2",
+      "przed": null,
+      "po": "<zarządzających obszarami w rozumieniu art. 2 pkt 4 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469 oraz z 2026 r. poz. 1542), zwanych dalej „zarządzającymi obszarami”.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/464#art_29/ust_1/pkt_4",
+      "cytat": "art. 29 ust. 1 pkt 4",
+      "przed": "zarządzającemu specjalną strefą ekonomiczną w odniesieniu do nieruchomości:",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/464#art_29/ust_1/pkt_4@traci_moc",
+      "cytat": "art. 29 ust. 1 pkt 4",
+      "przed": null,
+      "po": "[zarządzającemu specjalną strefą ekonomiczną w odniesieniu do nieruchomości:",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/464#art_29/ust_1/pkt_4/lit_a",
+      "cytat": "art. 29 ust. 1 pkt 4 lit. a",
+      "przed": "położonych w granicach zarządzanej przez niego specjalnej strefy ekonomicznej lub",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/464#art_29/ust_1/pkt_4/lit_a@traci_moc",
+      "cytat": "art. 29 ust. 1 pkt 4 lit. a",
+      "przed": null,
+      "po": "położonych w granicach zarządzanej przez niego specjalnej strefy ekonomicznej lub",
+      "slowa": null
+    },
+    {
+      "rodzaj": "usunieto",
+      "id": "DU/1991/464#art_29/ust_1/pkt_4/lit_b",
+      "cytat": "art. 29 ust. 1 pkt 4 lit. b",
+      "przed": "przeznaczonych w miejscowym planie zagospodarowania przestrzennego na cele przemysłowe, usługowe lub przemysłowo-usługowe i położonych na obszarach, na których, zgodnie z przepisami wydanymi na podstawie art. 5 ust. 3 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469), wykonuje on zadania określone w tej ustawie, z wyłączeniem nieruchomości, o których mowa w lit. a, położonych w granicach niezarządzanej przez niego specjalnej strefy ekonomicznej.",
+      "po": null,
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/464#art_29/ust_1/pkt_4/lit_b@traci_moc",
+      "cytat": "art. 29 ust. 1 pkt 4 lit. b",
+      "przed": null,
+      "po": "przeznaczonych w miejscowym planie zagospodarowania przestrzennego na cele przemysłowe, usługowe lub przemysłowo-usługowe i położonych na obszarach, na których, zgodnie z przepisami wydanymi na podstawie art. 5 ust. 3 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469), wykonuje on zadania określone w tej ustawie, z wyłączeniem nieruchomości, o których mowa w lit. a, położonych w granicach niezarządzanej przez niego specjalnej strefy ekonomicznej.]",
+      "slowa": null
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1991/464#art_29/ust_1/pkt_4~nowe@wejdzie_w_zycie",
+      "cytat": "art. 29 ust. 1 pkt 4",
+      "przed": null,
+      "po": "<zarządzającemu obszarem w odniesieniu do nieruchomości przeznaczonych w miejscowym planie zagospodarowania przestrzennego na cele przemysłowe, usługowe lub przemysłowo-usługowe i położonych na obszarach, na których, zgodnie z przepisami wydanymi na podstawie art. 5 ust. 3 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji, wykonuje on zadania określone w tej ustawie.>",
+      "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1991/464#art_29d/ust_1",
+      "cytat": "art. 29d ust. 1",
+      "przed": "Za zgodą ministra właściwego do spraw rozwoju wsi nieruchomości wchodzące w skład Zasobu, przeznaczone w miejscowym planie zagospodarowania przestrzennego na cele przemysłowo-usługowe, Krajowy Ośrodek może nieodpłatnie, w drodze umowy, przekazać na własność zarządzającemu specjalną strefą ekonomiczną na cele związane ze wspieraniem rozwoju nowych inwestycji. Koszty związane z przygotowaniem nieruchomości do przekazania ponosi zarządzający specjalną strefą ekonomiczną.",
+      "po": "Za zgodą ministra właściwego do spraw rozwoju wsi nieruchomości wchodzące w skład Zasobu, przeznaczone w miejscowym planie zagospodarowania przestrzennego na cele przemysłowo-usługowe, Krajowy Ośrodek może nieodpłatnie, w drodze umowy, przekazać na własność [zarządzającemu specjalną strefą ekonomiczną] <zarządzającemu obszarem> na cele związane ze wspieraniem rozwoju nowych inwestycji. Koszty związane z przygotowaniem nieruchomości do przekazania ponosi zarządzający specjalną strefą ekonomiczną.",
+      "slowa": [
+        [
+          "=",
+          "Za zgodą ministra właściwego do spraw rozwoju wsi nieruchomości wchodzące w skład Zasobu, przeznaczone w miejscowym planie zagospodarowania przestrzennego na cele przemysłowo-usługowe, Krajowy Ośrodek może nieodpłatnie, w drodze umowy, przekazać na własność "
+        ],
+        [
+          "-",
+          "zarządzającemu"
+        ],
+        [
+          "+",
+          "zarządzającemu"
+        ],
+        [
+          "=",
+          " specjalną strefą "
+        ],
+        [
+          "-",
+          "ekonomiczną"
+        ],
+        [
+          "+",
+          "ekonomiczną na cele"
+        ],
+        [
+          "=",
+          " na cele związane ze wspieraniem rozwoju nowych inwestycji. Koszty związane z przygotowaniem nieruchomości do przekazania ponosi zarządzający specjalną strefą ekonomiczną."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1991/464#art_29d/ust_2",
+      "cytat": "art. 29d ust. 2",
+      "przed": "Wyrażenie zgody, o której mowa w ust. 1, następuje na wniosek zarządzającego specjalną strefą ekonomiczną złożony do ministra właściwego do spraw rozwoju wsi za pośrednictwem Dyrektora Generalnego Krajowego Ośrodka.",
+      "po": "Wyrażenie zgody, o której mowa w ust. 1, następuje na wniosek [zarządzającego specjalną strefą ekonomiczną] <zarządzającego obszarem> złożony do ministra właściwego do spraw rozwoju wsi za pośrednictwem Dyrektora Generalnego Krajowego Ośrodka.",
+      "slowa": [
+        [
+          "=",
+          "Wyrażenie zgody, o której mowa w ust. 1, następuje na wniosek "
+        ],
+        [
+          "-",
+          "zarządzającego"
+        ],
+        [
+          "+",
+          "zarządzającego"
+        ],
+        [
+          "=",
+          " specjalną strefą "
+        ],
+        [
+          "-",
+          "ekonomiczną"
+        ],
+        [
+          "+",
+          "ekonomiczną złożony do"
+        ],
+        [
+          "=",
+          " złożony do ministra właściwego do spraw rozwoju wsi za pośrednictwem Dyrektora Generalnego Krajowego Ośrodka."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1991/464#art_29d/ust_4",
+      "cytat": "art. 29d ust. 4",
+      "przed": "Dyrektor Generalny Krajowego Ośrodka wydaje opinię w sprawie możliwości przekazania nieruchomości wchodzących w skład Zasobu na własność zarządzającemu specjalną strefą ekonomiczną oraz przekazuje ją wraz z wnioskiem, o którym mowa w ust. 2, oraz zgodą ministra właściwego do spraw gospodarki, o której mowa w ust. 3, ministrowi właściwemu do spraw rozwoju wsi.",
+      "po": "Dyrektor Generalny Krajowego Ośrodka wydaje opinię w sprawie możliwości przekazania nieruchomości wchodzących w skład Zasobu na własność [zarządzającemu specjalną strefą ekonomiczną] <zarządzającemu obszarem> oraz przekazuje ją wraz z wnioskiem, o którym mowa w ust. 2, oraz zgodą ministra właściwego do spraw gospodarki, o której mowa w ust. 3, ministrowi właściwemu do spraw rozwoju wsi.",
+      "slowa": [
+        [
+          "=",
+          "Dyrektor Generalny Krajowego Ośrodka wydaje opinię w sprawie możliwości przekazania nieruchomości wchodzących w skład Zasobu na własność "
+        ],
+        [
+          "-",
+          "zarządzającemu"
+        ],
+        [
+          "+",
+          "zarządzającemu"
+        ],
+        [
+          "=",
+          " specjalną strefą "
+        ],
+        [
+          "-",
+          "ekonomiczną"
+        ],
+        [
+          "+",
+          "ekonomiczną oraz przekazuje"
+        ],
+        [
+          "=",
+          " oraz przekazuje ją wraz z wnioskiem, o którym mowa w ust. 2, oraz zgodą ministra właściwego do spraw gospodarki, o której mowa w ust. 3, ministrowi właściwemu do spraw rozwoju wsi."
+        ]
+      ]
+    }
+  ]
+}

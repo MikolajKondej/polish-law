@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-27T10:33:29+00:00",
+  "wygenerowano": "2026-12-28T11:24:39+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -28,14 +28,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1990,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 919.",
-      "jednostek": 319,
-      "sha256": "6a6711452b1a7d7b22730ebb461d413f061b06173ba50babe9dacaeb976391f3",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 919, 1605, 1646.",
+      "jednostek": 325,
+      "sha256": "76221d4d7a12dc4b045f4395f4bede96b94e9199f3794f9924d9727e75d1e6ea",
       "katalog": "akty/DU/1990/461",
       "md": "akty/DU/1990/461/akt.md",
       "json": "akty/DU/1990/461/akt.json",
       "jednostki": "akty/DU/1990/461/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1990/462",

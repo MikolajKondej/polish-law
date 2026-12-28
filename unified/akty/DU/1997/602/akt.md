@@ -3416,7 +3416,7 @@ zakresie prowadzenia stacji kontroli pojazdów, określone w ustawie z dnia
   - 1) wyższe wykształcenie w obszarze nauk technicznych o specjalności samochodowej i udokumentowane 6 miesięcy praktyki w stacji kontroli pojazdów lub w zakładzie (warsztacie) naprawy pojazdów na stanowisku kontroli lub naprawy pojazdów albo
   - 2) średnie wykształcenie techniczne lub wykształcenie średnie branżowe, o specjalności samochodowej i udokumentowany rok praktyki w stacji kontroli pojazdów lub w zakładzie (warsztacie) naprawy pojazdów na stanowisku kontroli lub naprawy pojazdów, albo
   - 3) wyższe wykształcenie w obszarze nauk technicznych o specjalności innej niż samochodowa i udokumentowany rok praktyki w stacji kontroli pojazdów lub w zakładzie (warsztacie) naprawy pojazdów na stanowisku kontroli lub naprawy pojazdów, albo
-  - 4) średnie wykształcenie techniczne lub wykształcenie średnie branżowe, o specjalności innej niż samochodowa i udokumentowane 2 lata praktyki w stacji kontroli pojazdów lub w zakładzie (warsztacie) naprawy pojazdów na stanowis-ku kontroli lub naprawy pojazdów.
+  - 4) średnie wykształcenie techniczne lub wykształcenie średnie branżowe, o specjalności innej niż samochodowa i udokumentowane 2 lata praktyki w stacji kontroli pojazdów lub w zakładzie (warsztacie) naprawy pojazdów na stanowisku kontroli lub naprawy pojazdów.
 - 2c. Z obowiązku odbycia szkolenia, o którym mowa w ust. 2, jest zwolniona osoba ubiegająca się o wydanie uprawnienia do wykonywania badań technicznych, która ukończyła studia wyższe na kierunku studiów w obszarze nauk technicznych obejmującym wiedzę i umiejętności w zakresie diagnostyki samochodowej.
 - 2d. Zwolnienie, o którym mowa w ust. 2c, następuje na podstawie dołączonych do wniosku dokumentów poświadczających ukończenie studiów wyższych.
 - 2e. Do okresu praktyki, o którym mowa w ust. 2b pkt 1 i 3, wlicza się praktykę objętą programem studiów, pod warunkiem że praktyka jest odbywana na podstawie umowy zawartej między uczelnią a stacją kontroli pojazdów lub podmiotem, o którym mowa w art. 86 ust. 1.
@@ -4375,7 +4375,7 @@ zakresie prowadzenia stacji kontroli pojazdów, określone w ustawie z dnia
 
 - 1. Ujawnianie za pomocą stacjonarnych urządzeń rejestrujących zainstalowanych w pasie drogowym dróg publicznych następujących naruszeń przepisów ruchu drogowego: a) przekraczania dopuszczalnej prędkości, b) niestosowania się do sygnałów świetlnych – należy do Inspekcji Transportu Drogowego.
 - 2. Wykonując zadania, o których mowa w ust. 1, Inspekcja Transportu Drogowego:
-  - 1) rejestruje obrazy naruszeń przepisów ruchu drogowego i przetwarza do celów określonych w niniejszej ustawie obraz pojazdu, którym naruszono przepisy ruchu drogowego, oraz wizerunek kierującego pojazdem, jeżeli został on za-rejestrowany oraz dane obejmujące:
+  - 1) rejestruje obrazy naruszeń przepisów ruchu drogowego i przetwarza do celów określonych w niniejszej ustawie obraz pojazdu, którym naruszono przepisy ruchu drogowego, oraz wizerunek kierującego pojazdem, jeżeli został on zarejestrowany oraz dane obejmujące:
     - a) numer rejestracyjny pojazdu, którym naruszono przepisy,
     - b) datę, czas oraz określenie miejsca popełnienia naruszenia,
     - c) rodzaj naruszenia,

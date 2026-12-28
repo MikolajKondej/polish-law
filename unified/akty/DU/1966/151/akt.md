@@ -1963,8 +1963,7 @@ spadku”.
     - a) uznaje zajętą wierzytelność zobowiązanego,
     - b) przekaże organowi egzekucyjnemu z zajętej wierzytelności kwoty na pokrycie należności lub z jakiego powodu odmawia tego przekazania,
     - c)
-      o zajętą wierzytelność;
-      - – i w jakim sądzie lub przed jakim organem toczy się albo toczyła się sprawa
+      - – i w jakim sądzie lub przed jakim organem toczy się albo toczyła się sprawa o zajętą wierzytelność;
   - 2) zawiadamia zobowiązanego, że nie wolno mu zajętej kwoty odebrać ani też rozporządzać nią lub ustanowionym dla niej zabezpieczeniem;
   - 3) doręcza zobowiązanemu odpis tytułu wykonawczego, o ile nie został wcześniej doręczony, a także odpis wniosku, o którym mowa w art. 90 § 1.
 

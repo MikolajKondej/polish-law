@@ -11,7 +11,7 @@
   "do": {
     "wersja": 2,
     "od": "2026-12-15T23:26:49+00:00",
-    "do": "2026-12-15T23:26:56+00:00",
+    "do": "2026-12-28T10:02:12+00:00",
     "sha256": "665da7cf7a55628c207c7ffef661e668769a3ec83ae3d3adb2c20ca14fbc6aee"
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",

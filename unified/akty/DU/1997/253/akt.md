@@ -119,7 +119,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 47."
 **Art. 17.**
 
 - 1. Kościół może tworzyć własne organizacje kościelne w celu realizacji zadań wynikających z jego misji.
-- 2. Organizacje, o których mowa w ust. 1, mają na celu w szczególności działalność na rzecz formacji religijnej, kultu publicznego, nauki mariawickiej, działalność charytatywno-opiekuńczą oraz kształtowanie postaw religijnoetycznych dzieci i młodzieży.
+- 2. Organizacje, o których mowa w ust. 1, mają na celu w szczególności działalność na rzecz formacji religijnej, kultu publicznego, nauki mariawickiej, działalność charytatywno-opiekuńczą oraz kształtowanie postaw religijno-etycznych dzieci i młodzieży.
 - 3. Władze kościelne czuwają nad zgodnością działania organizacji z ich celami religijnymi i etycznymi.
 - 4. Do organizacji, o których mowa w ust. 1, nie stosuje się prawa o stowarzyszeniach.
 - 5. Organizacje, o których mowa w ust. 1, mogą uzyskiwać osobowość prawną w trybie określonym w art. 4.

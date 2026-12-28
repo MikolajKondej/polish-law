@@ -11,16 +11,41 @@
   "do": {
     "wersja": 2,
     "od": "2026-12-15T23:31:41+00:00",
-    "do": "2026-12-15T23:31:47+00:00",
+    "do": "2026-12-28T10:57:17+00:00",
     "sha256": "4b871b1f86909d6c7da5f2d8d4c9d6ca16ae34247aaa59fbe4d2feee83a72436"
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "podsumowanie": {
     "dodano": 2,
     "usunieto": 1,
-    "zmieniono": 1
+    "zmieniono": 3
   },
   "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/741#art_6/pkt_6",
+      "cytat": "art. 6 pkt 6",
+      "przed": "budowa i utrzymywanie pomieszczeń dla urzędów organów władzy, administracji, sądów i prokuratur, uczelni publicznych, federacji podmiotów systemu szkolnictwa wyższego i nauki, o których mowa w art. 165 ust. 1 pkt 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm.), szkół publicznych, państwowych lub samorządowych instytucji kultury w rozumieniu przepisów o organizowaniu i prowadzeniu działalności kulturalnej, a także publicznych: obiektów ochrony zdrowia, przedszkoli, domów opieki społecznej, placówek opiekuńczowychowawczych, obiektów sportowych;",
+      "po": "budowa i utrzymywanie pomieszczeń dla urzędów organów władzy, administracji, sądów i prokuratur, uczelni publicznych, federacji podmiotów systemu szkolnictwa wyższego i nauki, o których mowa w art. 165 ust. 1 pkt 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm.), szkół publicznych, państwowych lub samorządowych instytucji kultury w rozumieniu przepisów o organizowaniu i prowadzeniu działalności kulturalnej, a także publicznych: obiektów ochrony zdrowia, przedszkoli, domów opieki społecznej, placówek opiekuńczo-wychowawczych, obiektów sportowych;",
+      "slowa": [
+        [
+          "=",
+          "budowa i utrzymywanie pomieszczeń dla urzędów organów władzy, administracji, sądów i prokuratur, uczelni publicznych, federacji podmiotów systemu szkolnictwa wyższego i nauki, o których mowa w art. 165 ust. 1 pkt 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm.), szkół publicznych, państwowych lub samorządowych instytucji kultury w rozumieniu przepisów o organizowaniu i prowadzeniu działalności kulturalnej, a także publicznych: obiektów ochrony zdrowia, przedszkoli, domów opieki społecznej, placówek "
+        ],
+        [
+          "-",
+          "opiekuńczowychowawczych,"
+        ],
+        [
+          "+",
+          "opiekuńczowychowawczych,"
+        ],
+        [
+          "=",
+          " obiektów sportowych;"
+        ]
+      ]
+    },
     {
       "rodzaj": "dodano",
       "id": "DU/1997/741#art_37/ust_2/pkt_8@traci_moc",
@@ -44,6 +69,31 @@
       "przed": null,
       "po": "<jest zbywana na rzecz zarządzającego obszarem w rozumieniu art. 2 pkt 4 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469 oraz z 2026 r. poz. 1542) oraz jest położona na obszarze zarządzanym przez tego zarządzającego, a także jest przeznaczona na cele produkcyjne, usługowe lub produkcyjno-usługowe, zgodnie z obowiązującym miejscowym planem zagospodarowania przestrzennego;>",
       "slowa": null
+    },
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1997/741#art_122a",
+      "cytat": "art. 122a",
+      "przed": "Jeżeli cel publiczny został zrealizowany, a postępowanie wywłaszczeniowe nie zostało zakończone wydaniem ostatecznej decyzji o wywłaszczeniu, starosta, wykonujący zadanie z zakresu administracji rządowej, w drodze decyzji orzeka o nabyciu praw na rzecz Skarbu Państwa albo właściwej jednostki samorządu terytorialnego za odszkodowaniem. Starosta wykonujący zadanie z zakresu administracji rządowej przed wszczęciem postępowania wyznacza dwu-miesięczny termin do zawarcia umowy. Po bezskutecznym upływie dwumiesięcznego terminu do zawarcia umowy odszkodowanie ustala się według przepisów rozdziału 5.",
+      "po": "Jeżeli cel publiczny został zrealizowany, a postępowanie wywłaszczeniowe nie zostało zakończone wydaniem ostatecznej decyzji o wywłaszczeniu, starosta, wykonujący zadanie z zakresu administracji rządowej, w drodze decyzji orzeka o nabyciu praw na rzecz Skarbu Państwa albo właściwej jednostki samorządu terytorialnego za odszkodowaniem. Starosta wykonujący zadanie z zakresu administracji rządowej przed wszczęciem postępowania wyznacza dwumiesięczny termin do zawarcia umowy. Po bezskutecznym upływie dwumiesięcznego terminu do zawarcia umowy odszkodowanie ustala się według przepisów rozdziału 5.",
+      "slowa": [
+        [
+          "=",
+          "Jeżeli cel publiczny został zrealizowany, a postępowanie wywłaszczeniowe nie zostało zakończone wydaniem ostatecznej decyzji o wywłaszczeniu, starosta, wykonujący zadanie z zakresu administracji rządowej, w drodze decyzji orzeka o nabyciu praw na rzecz Skarbu Państwa albo właściwej jednostki samorządu terytorialnego za odszkodowaniem. Starosta wykonujący zadanie z zakresu administracji rządowej przed wszczęciem postępowania wyznacza "
+        ],
+        [
+          "-",
+          "dwu-miesięczny"
+        ],
+        [
+          "+",
+          "dwu-miesięczny"
+        ],
+        [
+          "=",
+          " termin do zawarcia umowy. Po bezskutecznym upływie dwumiesięcznego terminu do zawarcia umowy odszkodowanie ustala się według przepisów rozdziału 5."
+        ]
+      ]
     },
     {
       "rodzaj": "zmieniono",

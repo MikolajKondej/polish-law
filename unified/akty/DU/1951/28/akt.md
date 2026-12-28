@@ -3,6 +3,7 @@ id: "DU/1951/28"
 adres: "Dz.U. 1951 nr 4 poz. 28"
 tytul: "Ustawa z dnia 18 stycznia 1951 r. o dniach wolnych od pracy."
 status: "akt posiada tekst jednolity"
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 296."
 ---
 
 # Ustawa z dnia 18 stycznia 1951 r. o dniach wolnych od pracy.
@@ -30,7 +31,7 @@ status: "akt posiada tekst jednolity"
 
 **Art. 1a.**
 
-- 1. W przypadku ogłoszenia stanu zagrożenia epidemicznego lub stanu epidemii, dniem wolnym od pracy jest także dzień określony przez Prezesa Rady Ministrów, w drodze rozporządzenia. Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 296.
+- 1. W przypadku ogłoszenia stanu zagrożenia epidemicznego lub stanu epidemii, dniem wolnym od pracy jest także dzień określony przez Prezesa Rady Ministrów, w drodze rozporządzenia.
 - 2. Wydając rozporządzenie, o którym mowa w ust. 1, Prezes Rady Ministrów uwzględnia zapewnienie bezpieczeństwa zdrowotnego na terytorium Rzeczypospolitej Polskiej.
 
 **Art. 2.** Tracą moc wszystkie przepisy, regulujące sprawę dni wolnych od pracy odmiennie od przepisów niniejszej ustawy.

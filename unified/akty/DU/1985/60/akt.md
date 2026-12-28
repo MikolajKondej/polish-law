@@ -1445,7 +1445,7 @@ oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności 
   - 2) ustaniu stosunku pracy nawiązanego albo wygaśnięciu umowy o dzieło, umowy zlecenia albo innej umowy o podobnym charakterze zawartych z osobami zatrudnionymi odpowiednio u dostawcy EETS, w podmiocie pobierającym opłaty na obszarze EETS albo w urzędzie obsługującym ministra właściwego do spraw transportu.
 
 **Art. 16zi.** Minister właściwy do spraw transportu ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor
-Polski”, wykaz aktów wykonawczych wydanych przez Komisję Europejską na pod- stawie dyrektywy 2019/520.
+Polski”, wykaz aktów wykonawczych wydanych przez Komisję Europejską na podstawie dyrektywy 2019/520.
 
 ## Rozdział 2 **Administracja drogowa**
 
@@ -2137,7 +2137,7 @@ Polski”, wykaz aktów wykonawczych wydanych przez Komisję Europejską na pod-
   - 3) budowy lub przebudowy drogi, jeżeli roboty budowlane obejmują wyłącznie obiekty lub urządzenia wyposażenia technicznego drogi, w szczególności: przejścia dla pieszych, przejazdy dla rowerzystów, zatoki przystankowe, perony przystankowe, stanowiska postojowe lub urządzenia do oświetlenia drogi, lub
   - 4) budowy lub przebudowy drogi o długości do 1000 metrów, jeżeli są spełnione łącznie następujące warunki:
     - a) projektowany kanał technologiczny nie miałby kontynuacji po żadnej ze stron,
-    - b) w ciągu 3 lat nie jest planowana budowa lub przebudowa drogi umożliwiająca kontynuację projektowanego kanału technologicznego zgodnie z uchwałą budżetową jednostki samorządu terytorialnego, wielo-letnią prognozą finansową jednostki samorządu terytorialnego, programem wieloletnim wydanym na podstawie art. 136 ust. 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych lub planami, o których mowa w art. 20 pkt 1 lub 2, lub
+    - b) w ciągu 3 lat nie jest planowana budowa lub przebudowa drogi umożliwiająca kontynuację projektowanego kanału technologicznego zgodnie z uchwałą budżetową jednostki samorządu terytorialnego, wieloletnią prognozą finansową jednostki samorządu terytorialnego, programem wieloletnim wydanym na podstawie art. 136 ust. 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych lub planami, o których mowa w art. 20 pkt 1 lub 2, lub
   - 5) budowy lub przebudowy istniejącego drogowego obiektu inżynierskiego, w którym usytuowanie kanału technologicznego nie jest możliwe ze względu na rodzaj lub bezpieczeństwo konstrukcji, o ile zostało to potwierdzone oświadczeniem inwestora dołączonym do dokumentacji organowi administracji architektoniczno-budowlanej.
 - 6c. Minister właściwy do spraw informatyzacji, na wniosek zarządcy drogi w drodze decyzji, zwalnia zarządcę drogi z obowiązku budowy kanału technologicznego, jeżeli:
   - 1) w pobliżu pasa drogowego istnieje już:

@@ -192,8 +192,10 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 816."
 ## Załącznik nr 2 ORZEŁ LOTNICTWA WOJSKOWEGO
 
 ## Załącznik nr 3 ORZEŁ MARYNARKI WOJENNEJ
-ORZEŁ WOJSK SPECJALNYCH
-ORZEŁ WOJSK OBRONY TERYTORIALNEJ
+
+## Załącznik nr 3a ORZEŁ WOJSK SPECJALNYCH
+
+## Załącznik nr 3b ORZEŁ WOJSK OBRONY TERYTORIALNEJ
 
 ## Załącznik nr 4 SZTANDAR JEDNOSTKI WOJSKOWEJ
 strona główna
@@ -205,16 +207,19 @@ zdefiniowano zakładki., na podstawie art. 1 pkt 5 tej ustawy.
 
 ## Załącznik nr 5 SZTANDAR JEDNOSTKI WOJSKOWEJ
 strona odwrotna
-SZTANDAR JEDNOSTKI WOJSKOWEJ
+
+## Załącznik nr 5a SZTANDAR JEDNOSTKI WOJSKOWEJ
 strona główna
 
 ## Załącznik nr 6 GŁOWICA SZTANDARU JEDNOSTKI WOJSKOWEJ
-GŁOWICA SZTANDARU JEDNOSTKI WOJSKOWEJ
+
+## Załącznik nr 6a GŁOWICA SZTANDARU JEDNOSTKI WOJSKOWEJ
 
 ## Załącznik nr 7 BANDERA WOJENNA
 strona główna 1:2,1
 strona odwrotna
-PROPORZEC MARYNARKI WOJENNEJ
+
+## Załącznik nr 8 PROPORZEC MARYNARKI WOJENNEJ
 strona główna
 5:6
 strona odwrotna
@@ -223,28 +228,35 @@ zdefiniowano zakładki., na podstawie art. 1 pkt 6 tej ustawy.
 
 ## Załącznik nr 9 ZNAK DOWÓDCY OKRĘTU
 1:25
-SZACHOWNICA LOTNICZA
+
+## Załącznik nr 10 SZACHOWNICA LOTNICZA
 poziom
 
 ## Załącznik nr 10a SZACHOWNICA LOTNICZA W WERSJI O NISKIEJ WIDZIALNOŚCI
 poziom
 Załącznik nr 10a dodany przez załącznik nr 3 do ustawy, o której mowa w odnośniku Błąd! Nie zdefiniowano zakładki.,
 na podstawie art. 1 pkt 7 tej ustawy.
-FLAGA LOTNISK (LĄDOWISK) WOJSKOWYCH
+
+## Załącznik nr 11 FLAGA LOTNISK (LĄDOWISK) WOJSKOWYCH
 strona główna 5:8
 strona odwrotna
-FLAGA WOJSK LĄDOWYCH
+
+## Załącznik nr 12 FLAGA WOJSK LĄDOWYCH
 strona główna 1:2,1
 strona odwrotna
-FLAGA SIŁ POWIETRZNYCH
+
+## Załącznik nr 13 FLAGA SIŁ POWIETRZNYCH
 strona główna 1:2,1
 strona odwrotna
-FLAGA MARYNARKI WOJENNEJ
+
+## Załącznik nr 14 FLAGA MARYNARKI WOJENNEJ
 strona główna 1:2,1
 strona odwrotna
-FLAGA WOJSK SPECJALNYCH
+
+## Załącznik nr 15 FLAGA WOJSK SPECJALNYCH
 strona główna 1:2,1
 strona odwrotna
-FLAGA WOJSK OBRONY TERYTORIALNEJ
+
+## Załącznik nr 16 FLAGA WOJSK OBRONY TERYTORIALNEJ
 strona główna 1:2,1
 strona odwrotna

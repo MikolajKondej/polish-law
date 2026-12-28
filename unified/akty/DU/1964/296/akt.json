@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "1964-11-17",
   "data_wejscia_w_zycie": "1965-01-01",
-  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 468, 473, 830, 1003, 1046, 1296.",
+  "data_ostatniej_zmiany": "2026-12-09T10:09:48",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 468, 473, 830, 1003, 1046, 1296, 1608.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D19640296Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/1964/296/text/U/D19640296Lj.pdf",
-    "sha256": "3bc54bfc43ff51a3517b6d7dfb93ca49e8dcd7c62f98492108e591ae3824a02d",
-    "strony": 571,
-    "jednostek": 6507
+    "sha256": "d7e908edaaaf7d2d7806b0196bb2233f92d81768563bc766de96c338ac70ce35",
+    "strony": 572,
+    "jednostek": 6511
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -150,10 +150,11 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 468, 473, 830, 1003, 1046, 1296.",
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 468, 473, 830, 1003, 1046, 1296, 1608.",
     "§ 2 w art. 125[1] wejdzie w życie z dn. 1.03.2027 r.",
     "Nowe brzmienie § 2[1] w art. 477[9] wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26).",
     "Nowe brzmienie § 3[1] w art. 477[9] wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26).",
+    "Nowe brzmienie § 2[1] oraz dodane § 2[2] i 2[3] w art. 477[14] wejdą w życie z dn. 3.01.2027 r. (Dz. U. z 2026 r. poz. 1608).",
     "Nowe brzmienie § 4 w art. 477[14] wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26)."
   ]
 }

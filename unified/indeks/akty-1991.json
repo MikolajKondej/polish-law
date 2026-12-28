@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-27T10:33:29+00:00",
+  "wygenerowano": "2026-12-28T11:24:39+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -215,14 +215,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1991,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 425, z 2025 r. poz. 1863, z 2026 r. poz. 1157.",
-      "jednostek": 533,
-      "sha256": "d231661ecc7fd0f5ed59a6bc4fd3ab6c1adf9fce09163c0f02e8d726ad35e669",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 425, z 2025 r. poz. 1863, z 2026 r. poz. 1157, 1632.",
+      "jednostek": 546,
+      "sha256": "fbdbec4bafb8479142b0d9fd8d3f5536a7bd795e7397103a85a68b8062d3569b",
       "katalog": "akty/DU/1991/335",
       "md": "akty/DU/1991/335/akt.md",
       "json": "akty/DU/1991/335/akt.json",
       "jednostki": "akty/DU/1991/335/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1991/350",
@@ -317,14 +317,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1991,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 826, z 2026 r. poz. 318, 815.",
-      "jednostek": 674,
-      "sha256": "d621131fbd082034da519291d33608faf1dc5fee249f72b368fdf3fa3d38393a",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 826, z 2026 r. poz. 318, 815, 1542, 1605.",
+      "jednostek": 676,
+      "sha256": "db67e0ca363b8b6c9a252bcbfa082e4724b1cbd9f9b1c03793d500d92701077d",
       "katalog": "akty/DU/1991/464",
       "md": "akty/DU/1991/464/akt.md",
       "json": "akty/DU/1991/464/akt.json",
       "jednostki": "akty/DU/1991/464/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1991/493",

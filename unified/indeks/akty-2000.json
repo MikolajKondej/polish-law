@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-27T10:33:29+00:00",
+  "wygenerowano": "2026-12-28T11:24:39+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -181,7 +181,7 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2000,
-      "stan_na": null,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2021 r. poz. 1365.",
       "jednostek": 14,
       "sha256": "1a4183e7aad2e5b2f72f5445a85a560152c4b016c8ae5e7f2fa16e495bb33172",
       "katalog": "akty/DU/2000/440",

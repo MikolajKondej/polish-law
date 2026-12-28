@@ -2415,7 +2415,7 @@ sukcesyjnym”.
 **Art. 207¹.**
 
 - § 1. Pracodawca jest obowiązany przekazywać pracownikom informacje o:
-  - 1) zagrożeniach dla zdrowia i życia występujących w zakładzie pracy, na po-szczególnych stanowiskach pracy i przy wykonywanych pracach, w tym o zasadach postępowania w przypadku awarii i innych sytuacji zagrażających zdrowiu i życiu pracowników;
+  - 1) zagrożeniach dla zdrowia i życia występujących w zakładzie pracy, na poszczególnych stanowiskach pracy i przy wykonywanych pracach, w tym o zasadach postępowania w przypadku awarii i innych sytuacji zagrażających zdrowiu i życiu pracowników;
   - 2) działaniach ochronnych i zapobiegawczych podjętych w celu wyeliminowania lub ograniczenia zagrożeń, o których mowa w pkt 1;
   - 3) pracownikach wyznaczonych do:
     - a) udzielania pierwszej pomocy,

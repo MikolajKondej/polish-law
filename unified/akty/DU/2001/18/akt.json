@@ -16,7 +16,7 @@
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/18/text/U/D20010018Lj.pdf",
     "sha256": "f2941a1ea53d59e3f55633ed0a10dc60cbecddaa30817708735be77b71e2bed4",
     "strony": 325,
-    "jednostek": 3799
+    "jednostek": 3805
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -59,12 +59,6 @@
   ],
   "noty_na_marginesie": [
     "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1, 1097.",
-    "/325",
-    "Załącznik nr 1",
-    "Załącznik nr 2",
-    "Załącznik nr 3",
-    "Załącznik nr 4",
-    "Załącznik nr 5",
-    "Załącznik nr 6"
+    "/325"
   ]
 }

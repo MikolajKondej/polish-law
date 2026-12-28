@@ -3,7 +3,7 @@ id: "DU/1991/335"
 adres: "Dz.U. 1991 nr 77 poz. 335"
 tytul: "Ustawa z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 425, z 2025 r. poz. 1863, z 2026 r. poz. 1157."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 425, z 2025 r. poz. 1863, z 2026 r. poz. 1157, 1632."
 ---
 
 # Ustawa z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska
@@ -171,7 +171,11 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 425, z 2025 r. poz
 
 **Art. 5.**
 
-- 1. Wojewódzki inspektor ochrony środowiska kieruje działalnością Inspekcji Ochrony Środowiska na obszarze województwa.
+- 1. Wojewódzki inspektor ochrony środowiska kieruje działalnością Inspekcji Ochrony Środowiska na obszarze województwa, a w sprawach, o których mowa w art. 2 ust. 1 pkt 6 i 7 – także na obszarach morskich Rzeczypospolitej Polskiej w rozumieniu art. 2 ust. 1 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. z 2026 r. poz. 1305).
+- 1a. W sprawach, o których mowa w art. 2 ust. 1 pkt 6 i 7, terytorialny zakres działania na obszarach morskich Rzeczypospolitej Polskiej w rozumieniu art. 2 ust. 1 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej:
+  - 1) Pomorskiego Wojewódzkiego Inspektora Ochrony Środowiska – obejmuje morskie wody wewnętrzne, morze terytorialne, strefę przyległą, wyłączną strefę ekonomiczną, morskie porty i przystanie oraz pas nadbrzeżny od wschodniej granicy państwa do linii wyznaczonej na obszarach morskich przebiegiem południka 16°41'56,70'' długości geograficznej wschodniej, a następnie granicą województwa pomorskiego i zachodniopomorskiego;
+  - 2) Zachodniopomorskiego Wojewódzkiego Inspektora Ochrony Środowiska – obejmuje morskie wody wewnętrzne, morze terytorialne, strefę przyległą, wyłączną strefę ekonomiczną, morskie porty i przystanie oraz pas nadbrzeżny od linii wyznaczonej na obszarach morskich przebiegiem południka 16°41'56,70'' długości geograficznej wschodniej, a następnie granicą województwa pomorskiego i zachodniopomorskiego, do zachodniej granicy państwa.
+- 1b. W odniesieniu do zadań realizowanych na obszarach należących do terytorialnego zakresu działania obu organów, o których mowa w ust. 1a, właściwy jest wojewódzki inspektor ochrony środowiska, na którego obszarze właściwości znajduje się obszarowo większa część realizowanego zadania.
 - 2. Wojewódzkiego inspektora ochrony środowiska powołuje i odwołuje wojewoda, za zgodą Głównego Inspektora Ochrony Środowiska.
 - 3. Stanowisko wojewódzkiego inspektora ochrony środowiska może zajmować osoba, która:
   - 1) jest obywatelem polskim;
@@ -186,6 +190,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 425, z 2025 r. poz
   - 3) (uchylony)
   - 4) dokonuje na obszarze województwa analiz i ocen przestrzegania przepisów, o których mowa w art. 2 ust. 1;
   - 5) przedkłada Głównemu Inspektorowi Ochrony Środowiska informacje o realizacji zadań Inspekcji Ochrony Środowiska na obszarze województwa za dany rok w terminie do 15 lutego roku następnego oraz na żądanie, w każdym czasie.
+- 4a. Przepis ust. 4 stosuje się odpowiednio w sprawach, o których mowa w art. 2 ust. 1 pkt 6 i 7, na obszarach morskich Rzeczypospolitej Polskiej w rozumieniu art. 2 ust. 1 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej.
 - 5. Wojewódzki inspektor ochrony środowiska wykonuje zadania przy pomocy wojewódzkiego inspektoratu ochrony środowiska.
 - 6. Zastępców wojewódzkiego inspektora ochrony środowiska, w liczbie do dwóch, powołuje i odwołuje wojewoda, na wniosek wojewódzkiego inspektora ochrony środowiska.
 - 7. Stanowisko zastępcy wojewódzkiego inspektora ochrony środowiska może zajmować osoba, która spełnia warunki określone w ust. 3.
@@ -358,6 +363,16 @@ ryzyku” i „zakładami o dużym ryzyku”;
 - 3. Organy wymienione w ust. 1 nie mogą odmówić udzielenia pomocy wojewódzkiemu inspektorowi ochrony środowiska.
 - 4. Na wniosek wojewódzkiego inspektora ochrony środowiska, w przypadku uzasadnionego podejrzenia popełnienia przestępstwa polegającego na udaremnianiu lub utrudnianiu wstępu na kontrolowany teren, do kontrolowanego obiektu lub do środka transportu, Policja obowiązana jest umożliwić inspektorom ten wstęp, w tym przy wykorzystaniu środka przymusu bezpośredniego, o którym mowa w art. 12 ust. 1 pkt 19 ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej (Dz. U. z 2023 r. poz. 202, 547, 1053, 1088, 1489 i
   - 1963) .
+
+**Art. 10aa.**
+
+- 1. Wojewódzki inspektor ochrony środowiska może zwrócić się do właściwego miejscowo dyrektora urzędu morskiego o udzielenie mu – na obszarach morskich Rzeczypospolitej Polskiej w rozumieniu art. 2 ust. 1 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej – niezbędnej pomocy w zakresie przeprowadzenia czynności kontrolnych w sprawach, o których mowa w art. 2 ust. 1 pkt 6 i 7.
+- 2. Pomoc, o której mowa w ust. 1, jest udzielana w terminie i zakresie uzgodnionych przez organ Inspekcji Ochrony Środowiska i właściwego miejscowo dyrektora urzędu morskiego.
+- 3. Pomoc, o której mowa w ust. 1, obejmuje zapewnienie:
+  - 1) możliwości udziału przedstawicieli organów Inspekcji Ochrony Środowiska w rejsach realizowanych przez organy administracji morskiej, jeżeli okaże się to konieczne do przeprowadzenia czynności kontrolnych w sprawach, o których mowa w art. 2 ust. 1 pkt 6 i 7, na obszarach morskich Rzeczypospolitej Polskiej w rozumieniu art. 2 ust. 1 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej;
+  - 2) dostępu do dokumentacji będącej w posiadaniu dyrektora urzędu morskiego, niezbędnej do przeprowadzenia czynności kontrolnych w sprawach, o których mowa w art. 2 ust. 1 pkt 6 i 7, na obszarach morskich Rzeczypospolitej Polskiej w rozumieniu art. 2 ust. 1 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej;
+  - 3) bezpieczeństwa inspektorowi.
+- 4. Pomoc, o której mowa w ust. 1, ma charakter nieodpłatny.
 
 **Art. 10b.**
 

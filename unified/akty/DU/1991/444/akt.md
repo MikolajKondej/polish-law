@@ -766,7 +766,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 663."
   - 2) Straży Ochrony Przyrody – w zakresie przestrzegania przepisów o ochronie przyrody;
   - 3) Państwowej Straży Rybackiej – w zakresie kontroli legalności dokonywania połowu.
 
-**Art. 48.** Uprawnienia strażnika leśnego w zakresie zwalczania szkodnictwa leśnego, o których mowa w art. 47 ust. 2 pkt 1–8 i 10 oraz w ust. 8, przysługują nadleśniczemu, zastępcy nadleśniczego oraz inżynierowi nadzoru, leśniczemu i pod-leśniczemu.
+**Art. 48.** Uprawnienia strażnika leśnego w zakresie zwalczania szkodnictwa leśnego, o których mowa w art. 47 ust. 2 pkt 1–8 i 10 oraz w ust. 8, przysługują nadleśniczemu, zastępcy nadleśniczego oraz inżynierowi nadzoru, leśniczemu i podleśniczemu.
 
 **Art. 48a.** Dyrektor Generalny Lasów Państwowych, dyrektorzy regionalnych dyrekcji Lasów Państwowych, nadleśniczowie oraz Główny Inspektor Straży Leśnej współpracują z Szefem Krajowego Centrum Informacji Kryminalnych w zakresie niezbędnym do realizacji jego zadań ustawowych.
 
