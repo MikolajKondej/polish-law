@@ -3,7 +3,7 @@ id: "DU/2017/623"
 adres: "Dz.U. 2017 poz. 623"
 tytul: "Ustawa z dnia 10 lutego 2017 r. o Krajowym Ośrodku Wsparcia Rolnictwa"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 294."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 294, z 2026 r. poz. 1686."
 ---
 
 # Ustawa z dnia 10 lutego 2017 r. o Krajowym Ośrodku Wsparcia Rolnictwa
@@ -140,7 +140,11 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 294."
   - 24) realizacja działań rozwojowych i inwestycyjnych w zakresie innowacyjności w sektorze rolno-spożywczym;
   - 25) prowadzenie rejestrów, o których mowa w art. 3 ust. 1 i 2 ustawy z dnia 2 marca 2001 r. o wyrobie alkoholu etylowego oraz wytwarzaniu wyrobów tytoniowych (Dz. U. z 2024 r. poz. 262);
   - 26) prowadzenie rejestru, o którym mowa w art. 3 ust. 1 ustawy z dnia 18 października 2006 r. o wyrobie napojów spirytusowych (Dz. U. z 2023 r. poz. 1584);
-  - 27) wykonywanie zadań, o których mowa w przepisach ustawy z dnia 9 maja 2023 r. o Funduszu Ochrony Rolnictwa (Dz. U. poz. 1130 oraz z 2024 r. poz. 1964).
+  - 27) wykonywanie zadań, o których mowa w przepisach ustawy z dnia 9 maja 2023 r. o Funduszu Ochrony Rolnictwa (Dz. U. poz. 1130 oraz z 2024 r. poz. 1964);
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1686): dodany pkt 28 ust. 2 w art. 9*
+
+  - 28) **<wykonanie oględzin oraz szacowanie szkód, o których mowa w art. 126 ust. 1 pkt 6–25 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2026 r. poz. 1315, 1556 i 1686), a także ustalanie wysokości odszkodowania i jego wypłaty za te szkody.>**
 - 3. Krajowy Ośrodek wykonuje również zadania inne niż wymienione w ust. 2, w szczególności zadania delegowane, jeżeli odrębne przepisy tak stanowią.
 - 4. Dyrektor Generalny składa ministrowi właściwemu do spraw rozwoju wsi roczne sprawozdanie z działalności Krajowego Ośrodka do dnia 15 maja każdego roku.
 - 5. Dane gromadzone przez Krajowy Ośrodek są udostępniane Głównemu Urzędowi Statystycznemu zgodnie ze szczegółowym zakresem, w formie, postaci i terminach określonych w programie badań statystycznych statystyki publicznej, ustalonym na podstawie art. 18 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799).

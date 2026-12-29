@@ -3,7 +3,7 @@ id: "DU/1996/3"
 adres: "Dz.U. 1996 nr 1 poz. 3"
 tytul: "Ustawa z dnia 14 grudnia 1995 r. o izbach rolniczych."
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 183."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 183, z 2026 r. poz. 1686."
 ---
 
 # Ustawa z dnia 14 grudnia 1995 r. o izbach rolniczych.
@@ -58,7 +58,11 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 183."
   - 16) promowanie eksportu produktów rolnych;
   - 17) rozwijanie współpracy z zagranicznymi organizacjami producentów rolnych;
   - 18) współpraca z administracją publiczną w zakresie ochrony środowiska, zdrowia i wiejskiego dziedzictwa kulturowego;
-  - 19) przedstawianie opinii na temat oszacowania szkód, jeżeli został złożony wniosek, o którym mowa w art. 46d ust. 5 ustawy z dnia 13 października 1995 r. – Prawo łowieckie (Dz. U. z 2020 r. poz. 1683 i 2320 oraz z 2021 r. poz. 1718 i 2112).
+  - 19) przedstawianie opinii na temat oszacowania szkód, jeżeli został złożony wniosek, o którym mowa w art. 46d ust. 5 ustawy z dnia 13 października 1995 r. – Prawo łowieckie (Dz. U. z 2020 r. poz. 1683 i 2320 oraz z 2021 r. poz. 1718 i 2112);
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1686): dodany pkt 20 w ust. 1 w art. 5*
+
+  - 20) **<udział w dokonywaniu oględzin i potwierdzaniu wyrządzanych szkód, o których mowa w art. 126 ust. 1 pkt 6–25 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2026 r. poz. 1315, 1556 i 1686), w przypadku, gdy wystąpiły w uprawach na gruntach rolnych lub na gruntach pod stawami rybnymi.>**
 - 2. Izby mogą wykonywać zadania zlecone z zakresu administracji rządowej, przekazane ustawami lub na podstawie porozumień z właściwymi organami administracji rządowej.
 - 3. Izby mogą realizować zadania przekazane w drodze porozumienia przez organy samorządu terytorialnego z zakresu zadań własnych jednostek samorządu terytorialnego.
 - 4. Zadania, o których mowa w ust. 2 i 3, są wykonywane przez izby po zapewnieniu koniecznych środków finansowych przez administrację rządową lub samorządową.

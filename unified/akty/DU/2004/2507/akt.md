@@ -3,7 +3,7 @@ id: "DU/2004/2507"
 adres: "Dz.U. 2004 nr 251 poz. 2507"
 tytul: "Ustawa z dnia 22 października 2004 r. o jednostkach doradztwa rolniczego"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 76."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 76, z 2026 r. poz. 1686."
 ---
 
 # Ustawa z dnia 22 października 2004 r. o jednostkach doradztwa rolniczego
@@ -73,7 +73,11 @@ wojewódzkimi”.
   - 10) współdziałają w realizacji zadań wynikających z programów rolno-środowiskowych oraz programów działań mających na celu ograniczenie odpływu azotu ze źródeł rolniczych;
   - 11) prowadzą analizy przemian w zakresie poziomu i jakości produkcji rolniczej i funkcjonowania gospodarstw rolnych oraz upowszechniają wyniki tych analiz w pracy doradczej;
   - 12) biorą udział w szacowaniu szkód łowieckich, a także ustalaniu wysokości odszkodowania za te szkody zgodnie z przepisami ustawy z dnia 13 października 1995 r. – Prawo łowieckie (Dz. U. z 2023 r. poz. 1082);
-  - 13) dokonują oceny i akceptacji planów restrukturyzacji, o których mowa w ustawie z dnia 9 listopada 2018 r. o restrukturyzacji zadłużenia podmiotów prowadzących gospodarstwa rolne (Dz. U. z 2019 r. poz. 33).
+  - 13) dokonują oceny i akceptacji planów restrukturyzacji, o których mowa w ustawie z dnia 9 listopada 2018 r. o restrukturyzacji zadłużenia podmiotów prowadzących gospodarstwa rolne (Dz. U. z 2019 r. poz. 33);
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1686): dodany pkt 14 w ust. 2 w art. 4*
+
+  - 14) **<biorą udział w dokonywaniu oględzin i potwierdzaniu wyrządzanych szkód, o których mowa w art. 126 ust. 1 pkt 6–25 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2026 r. poz. 1315, 1556 i 1686), w przypadku, gdy wystąpiły w uprawach na gruntach rolnych lub na gruntach pod stawami rybnymi.>**
 - 3. Jednostki doradztwa rolniczego realizują zadania z zakresu doradztwa rolniczego, o których mowa w ust. 1 i 2, nieodpłatnie.
 - 4. W ramach doradztwa rolniczego jednostki doradztwa rolniczego mogą odpłatnie wykonywać usługi, w szczególności w zakresie:
   - 1) prowadzenia:

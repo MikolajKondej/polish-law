@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-28T11:54:45+00:00",
+  "wygenerowano": "2026-12-29T11:23:16+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -317,14 +317,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2017,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 294.",
-      "jednostek": 211,
-      "sha256": "5bd9f4cf86986090f78dd9345893d80fe91ba7117eac8cc9a107bb31890a474e",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 294, z 2026 r. poz. 1686.",
+      "jednostek": 212,
+      "sha256": "c75589f254438d73e747874b6e6cb2731c746485bc2eb9c983327416a5fd3b48",
       "katalog": "akty/DU/2017/623",
       "md": "akty/DU/2017/623/akt.md",
       "json": "akty/DU/2017/623/akt.json",
       "jednostki": "akty/DU/2017/623/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2017/648",

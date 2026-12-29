@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2017-02-10",
   "data_wejscia_w_zycie": "2017-09-01",
-  "data_ostatniej_zmiany": "2025-03-14T13:56:23",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 294.",
+  "data_ostatniej_zmiany": "2026-12-28T13:14:08",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 294, z 2026 r. poz. 1686.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20170623Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2017/623/text/U/D20170623Lj.pdf",
-    "sha256": "5bd9f4cf86986090f78dd9345893d80fe91ba7117eac8cc9a107bb31890a474e",
+    "sha256": "c75589f254438d73e747874b6e6cb2731c746485bc2eb9c983327416a5fd3b48",
     "strony": 15,
-    "jednostek": 211
+    "jednostek": 212
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -26,6 +26,7 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 294."
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 294, z 2026 r. poz. 1686.",
+    "Dodany pkt 28 ust. 2 w art. 9 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1686)."
   ]
 }

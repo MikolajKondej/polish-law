@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-28T11:54:45+00:00",
+  "wygenerowano": "2026-12-29T11:23:16+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -2952,14 +2952,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2017,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 294.",
-      "jednostek": 211,
-      "sha256": "5bd9f4cf86986090f78dd9345893d80fe91ba7117eac8cc9a107bb31890a474e",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 294, z 2026 r. poz. 1686.",
+      "jednostek": 212,
+      "sha256": "c75589f254438d73e747874b6e6cb2731c746485bc2eb9c983327416a5fd3b48",
       "katalog": "akty/DU/2017/623",
       "md": "akty/DU/2017/623/akt.md",
       "json": "akty/DU/2017/623/akt.json",
       "jednostki": "akty/DU/2017/623/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2017/648",
@@ -8120,14 +8120,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2004,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 76.",
-      "jednostek": 247,
-      "sha256": "8876c155766f996df710f6306c3d1b5170804656ea752f537044468b6ca3ef62",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 76, z 2026 r. poz. 1686.",
+      "jednostek": 248,
+      "sha256": "f65190a7379a339101edf3551de4bccd4802448209286d8906db1b835a6c6635",
       "katalog": "akty/DU/2004/2507",
       "md": "akty/DU/2004/2507/akt.md",
       "json": "akty/DU/2004/2507/akt.json",
       "jednostki": "akty/DU/2004/2507/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2004/2702",
@@ -8307,14 +8307,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2004,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1315.",
-      "jednostek": 2273,
-      "sha256": "a24cfdd81697f6b1e3c4d7de5c6c941ef134f4939437365bdeb88b111fdb0cd6",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1315, 1556, 1686.",
+      "jednostek": 2296,
+      "sha256": "00a2aec0d290a2c3b753f367165e9b64f475da14070fca10b0da14cfe9606d39",
       "katalog": "akty/DU/2004/880",
       "md": "akty/DU/2004/880/akt.md",
       "json": "akty/DU/2004/880/akt.json",
       "jednostki": "akty/DU/2004/880/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/2004/881",
@@ -11452,14 +11452,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1996,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 183.",
-      "jednostek": 367,
-      "sha256": "32c69fd6b30c6aa67de6eaae32d51f56d91071580b9ca65b1b27f53f25dadf35",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 183, z 2026 r. poz. 1686.",
+      "jednostek": 368,
+      "sha256": "5a2bbcfaddf9cd3c5a215dcf55fc46f62aff93f809acfb4ed1e107e5e95d2a53",
       "katalog": "akty/DU/1996/3",
       "md": "akty/DU/1996/3/akt.md",
       "json": "akty/DU/1996/3/akt.json",
       "jednostki": "akty/DU/1996/3/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1996/32",
@@ -12098,14 +12098,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1994,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 146.",
-      "jednostek": 281,
-      "sha256": "315d284a7f9fe18ea9db626ad768b2fe7c89096e26e14bc39245c37b3a8a5e3b",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 146, 1668.",
+      "jednostek": 308,
+      "sha256": "d362ec3d16fd167fd791872f80b39e35d048e088b0b7312cf89a05c6f440e071",
       "katalog": "akty/DU/1994/398",
       "md": "akty/DU/1994/398/akt.md",
       "json": "akty/DU/1994/398/akt.json",
       "jednostki": "akty/DU/1994/398/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1994/414",

@@ -1,0 +1,54 @@
+{
+  "schemat": 1,
+  "id": "DU/2017/623",
+  "tytul": "Ustawa z dnia 10 lutego 2017 r. o Krajowym Ośrodku Wsparcia Rolnictwa",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T23:33:21+00:00",
+    "do": "2026-12-05T23:33:25+00:00",
+    "sha256": "5bd9f4cf86986090f78dd9345893d80fe91ba7117eac8cc9a107bb31890a474e"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-29T11:21:33+00:00",
+    "do": "2026-12-29T11:21:37+00:00",
+    "sha256": "c75589f254438d73e747874b6e6cb2731c746485bc2eb9c983327416a5fd3b48"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 1,
+    "usunieto": 0,
+    "zmieniono": 1
+  },
+  "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/2017/623#art_9/ust_2/pkt_27",
+      "cytat": "art. 9 ust. 2 pkt 27",
+      "przed": "wykonywanie zadań, o których mowa w przepisach ustawy z dnia 9 maja 2023 r. o Funduszu Ochrony Rolnictwa (Dz. U. poz. 1130 oraz z 2024 r. poz. 1964).",
+      "po": "wykonywanie zadań, o których mowa w przepisach ustawy z dnia 9 maja 2023 r. o Funduszu Ochrony Rolnictwa (Dz. U. poz. 1130 oraz z 2024 r. poz. 1964);",
+      "slowa": [
+        [
+          "=",
+          "wykonywanie zadań, o których mowa w przepisach ustawy z dnia 9 maja 2023 r. o Funduszu Ochrony Rolnictwa (Dz. U. poz. 1130 oraz z 2024 r. poz. "
+        ],
+        [
+          "-",
+          "1964)."
+        ],
+        [
+          "+",
+          "1964)."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/2017/623#art_9/ust_2/pkt_28@wejdzie_w_zycie",
+      "cytat": "art. 9 ust. 2 pkt 28",
+      "przed": null,
+      "po": "<wykonanie oględzin oraz szacowanie szkód, o których mowa w art. 126 ust. 1 pkt 6–25 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2026 r. poz. 1315, 1556 i 1686), a także ustalanie wysokości odszkodowania i jego wypłaty za te szkody.>",
+      "slowa": null
+    }
+  ]
+}

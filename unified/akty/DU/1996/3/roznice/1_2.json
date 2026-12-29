@@ -1,0 +1,54 @@
+{
+  "schemat": 1,
+  "id": "DU/1996/3",
+  "tytul": "Ustawa z dnia 14 grudnia 1995 r. o izbach rolniczych.",
+  "od": {
+    "wersja": 1,
+    "od": "2026-12-05T20:24:53+00:00",
+    "do": "2026-12-28T10:41:23+00:00",
+    "sha256": "32c69fd6b30c6aa67de6eaae32d51f56d91071580b9ca65b1b27f53f25dadf35"
+  },
+  "do": {
+    "wersja": 2,
+    "od": "2026-12-29T11:20:04+00:00",
+    "do": "2026-12-29T11:20:08+00:00",
+    "sha256": "5a2bbcfaddf9cd3c5a215dcf55fc46f62aff93f809acfb4ed1e107e5e95d2a53"
+  },
+  "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
+  "podsumowanie": {
+    "dodano": 1,
+    "usunieto": 0,
+    "zmieniono": 1
+  },
+  "zmiany": [
+    {
+      "rodzaj": "zmieniono",
+      "id": "DU/1996/3#art_5/ust_1/pkt_19",
+      "cytat": "art. 5 ust. 1 pkt 19",
+      "przed": "przedstawianie opinii na temat oszacowania szkód, jeżeli został złożony wniosek, o którym mowa w art. 46d ust. 5 ustawy z dnia 13 października 1995 r. – Prawo łowieckie (Dz. U. z 2020 r. poz. 1683 i 2320 oraz z 2021 r. poz. 1718 i 2112).",
+      "po": "przedstawianie opinii na temat oszacowania szkód, jeżeli został złożony wniosek, o którym mowa w art. 46d ust. 5 ustawy z dnia 13 października 1995 r. – Prawo łowieckie (Dz. U. z 2020 r. poz. 1683 i 2320 oraz z 2021 r. poz. 1718 i 2112);",
+      "slowa": [
+        [
+          "=",
+          "przedstawianie opinii na temat oszacowania szkód, jeżeli został złożony wniosek, o którym mowa w art. 46d ust. 5 ustawy z dnia 13 października 1995 r. – Prawo łowieckie (Dz. U. z 2020 r. poz. 1683 i 2320 oraz z 2021 r. poz. 1718 i "
+        ],
+        [
+          "-",
+          "2112)."
+        ],
+        [
+          "+",
+          "2112)."
+        ]
+      ]
+    },
+    {
+      "rodzaj": "dodano",
+      "id": "DU/1996/3#art_5/ust_1/pkt_20@wejdzie_w_zycie",
+      "cytat": "art. 5 ust. 1 pkt 20",
+      "przed": null,
+      "po": "<udział w dokonywaniu oględzin i potwierdzaniu wyrządzanych szkód, o których mowa w art. 126 ust. 1 pkt 6–25 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2026 r. poz. 1315, 1556 i 1686), w przypadku, gdy wystąpiły w uprawach na gruntach rolnych lub na gruntach pod stawami rybnymi.>",
+      "slowa": null
+    }
+  ]
+}

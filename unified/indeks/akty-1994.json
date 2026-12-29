@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-28T11:54:45+00:00",
+  "wygenerowano": "2026-12-29T11:23:16+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -130,14 +130,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 1994,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 146.",
-      "jednostek": 281,
-      "sha256": "315d284a7f9fe18ea9db626ad768b2fe7c89096e26e14bc39245c37b3a8a5e3b",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 146, 1668.",
+      "jednostek": 308,
+      "sha256": "d362ec3d16fd167fd791872f80b39e35d048e088b0b7312cf89a05c6f440e071",
       "katalog": "akty/DU/1994/398",
       "md": "akty/DU/1994/398/akt.md",
       "json": "akty/DU/1994/398/akt.json",
       "jednostki": "akty/DU/1994/398/jednostki.jsonl",
-      "wersji": 1
+      "wersji": 2
     },
     {
       "id": "DU/1994/414",

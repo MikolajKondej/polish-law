@@ -3,7 +3,7 @@ id: "DU/1994/398"
 adres: "Dz.U. 1994 nr 86 poz. 398"
 tytul: "Ustawa z dnia 7 lipca 1994 r. o ubezpieczeniach gwarantowanych przez Skarb Państwa"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 146."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 146, 1668."
 ---
 
 # Ustawa z dnia 7 lipca 1994 r. o ubezpieczeniach gwarantowanych przez Skarb Państwa
@@ -16,7 +16,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 146."
 
 - 1. Ustawa określa zasady ubezpieczeń gwarantowanych, w wypadku których wypłata odszkodowań jest zapewniona w drodze przekazywania zakładowi ubezpieczeń przez Skarb Państwa niezbędnych na ten cel środków.
 - 2. Ubezpieczenie udzielane przez podmiot, o którym mowa w art. 5 ust. 1, na podstawie ustawy, zwane dalej „ubezpieczeniem gwarantowanym”, dotyczy:
-  - 1) instrumentów finansujących, rozumianych jako umowa lub inna czynność służąca finansowaniu, w całości albo części, kontraktów eksportowych, umów lub inwestycji, o których mowa w pkt 2–5, albo służąca finansowaniu podmiotu, o którym mowa w art. 6 ust. 1 pkt 1 lit. a, pkt 2 lub pkt 5 lit. a, w szczególności:
+  - 1) instrumentów finansujących rozumianych jako umowa lub inna czynność służąca finansowaniu albo refinansowaniu, w całości albo części, kontraktów eksportowych, umów lub inwestycji, o których mowa w pkt 2–5a, albo służąca finansowaniu albo refinansowaniu podmiotu, o którym mowa w art. 6 ust. 1 pkt 1 lit. a, pkt 2, 3 lub pkt 5 lit. a, w szczególności:
     - a) kredytu bankowego,
     - b) pożyczki,
     - c) limitu kredytowego na wystawianie gwarancji lub akredytyw,
@@ -26,8 +26,11 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 146."
   - 2) kontraktów eksportowych;
   - 3) inwestycji bezpośrednich za granicą lub inwestycji podejmowanych w celu realizacji kontraktów eksportowych;
   - 4) umów przedsiębiorców zależnych;
-  - 5) umów lub inwestycji realizowanych na terytorium Rzeczypospolitej Polskiej, umożliwiających rozpoczynanie, kontynuowanie lub rozwijanie działalności gospodarczej wnoszącej istotny wkład w łagodzenie zmian klimatu, o której mowa w art. 10 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2020/852 z dnia 18 czerwca 2020 r. w sprawie ustanowienia ram ułatwiających zrównoważone inwestycje, zmieniającego rozporządzenie (UE) 2019/2088 (Dz. Urz. UE L 198 z 22.06.2020, str. 13, z późn. zm.), zwanego dalej „rozporządzeniem 2020/852”;
-  - 6) ryzyk pokrywanych ubezpieczeniami, o których mowa w dziale II w grupach 3– 7 i 9–16 załącznika do ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (Dz. U. z 2025 r. poz. 1526), o ile ryzyka te nie wystąpiły na terytorium Rzeczypospolitej Polskiej – w przypadkach, o których mowa w przepisach wydanych na podstawie art. 2 ust. 10.
+  - 5) umów lub inwestycji realizowanych na terytorium Rzeczypospolitej Polskiej, umożliwiających rozpoczynanie, kontynuowanie lub rozwijanie działalności gospodarczej:
+    - a) wnoszącej istotny wkład w łagodzenie zmian klimatu, o której mowa w art. 10 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2020/852 z dnia 18 czerwca 2020 r. w sprawie ustanowienia ram ułatwiających zrównoważone inwestycje, zmieniającego rozporządzenie (UE) 2019/2088 (Dz. Urz. UE L 198 z 22.06.2020, str. 13, z późn. zm.), zwanego dalej „rozporządzeniem 2020/852”, lub
+    - b) zgodnej z celami i wymiarami unii energetycznej, o której mowa w art. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/1999 z dnia 11 grudnia 2018 r. w sprawie zarządzania unią energetyczną i działaniami w dziedzinie klimatu, zmiany rozporządzeń Parlamentu Europejskiego i Rady (WE) nr 663/2009 i (WE) nr 715/2009, dyrektyw Parlamentu Europejskiego i Rady 94/22/WE, 98/70/WE, 2009/31/WE, 2009/73/WE, 2010/31/UE, 2012/27/UE i 2013/30/UE, dyrektyw Rady 2009/119/WE i (EU) 2015/652 oraz uchylenia rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 525/2013 (Dz. Urz. UE L 328 z 21.12.2018, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem 2018/1999”, określanymi szczegółowo w zintegrowanym krajowym planie w dziedzinie energii i klimatu, o którym mowa w art. 3 rozporządzenia 2018/1999, oraz w jego aktualizacjach, o których mowa w art. 14 rozporządzenia 2018/1999;
+  - 5a) umów lub inwestycji, których realizacja jest uzasadniona interesem bezpieczeństwa i obronności Rzeczypospolitej Polskiej lub gospodarczym interesem Rzeczypospolitej Polskiej;
+  - 6) ryzyk pokrywanych ubezpieczeniami, o których mowa w dziale II w grupach 3–7 i 9–16 załącznika do ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (Dz. U. z 2025 r. poz. 1526 oraz z 2026 r. poz. 176, 644 i 846) – w przypadkach, o których mowa w przepisach wydanych na podstawie art. 2 ust. 10.
 - 2a. W przypadku gdy ubezpieczający lub ubezpieczony, któremu zostało udzielone ubezpieczenie gwarantowane dotyczące ryzyka nierynkowego, nabywa towary lub usługi od kontrahenta zagranicznego, ochroną ubezpieczeniową w ramach tego ubezpieczenia gwarantowanego mogą zostać objęte również szkody poniesione odpowiednio przez ubezpieczającego lub ubezpieczonego w wyniku niewykonania lub nienależytego wykonania umowy przez tego kontrahenta.
 - 3. Ubezpieczenie gwarantowane może być realizowane w formie:
   - 1) ubezpieczenia bezpośredniego;
@@ -38,17 +41,25 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 146."
 
 **Art. 2.**
 
-- 1. Celem ubezpieczeń gwarantowanych jest umożliwienie polskim przedsiębiorcom udziału w międzynarodowym obrocie handlowym oraz wzrostu ich aktywności na arenie międzynarodowej oraz ochrona podmiotów prywatnych i publicznych na wypadek strat poniesionych w związku z działaniami służącymi transformacji energetycznej Rzeczypospolitej Polskiej w zakresie realizacji celów Porozumienia paryskiego do Ramowej konwencji Narodów Zjednoczonych w sprawie zmian klimatu, sporządzonej w Nowym Jorku dnia 9 maja 1992 r., przyjętego w Paryżu dnia 12 grudnia 2015 r. (Dz. U. z 2017 r. poz. 36 i 37).
+- 1. Celem ubezpieczeń gwarantowanych jest umożliwienie polskim przedsiębiorcom udziału w międzynarodowym obrocie handlowym oraz wzrostu ich aktywności na arenie międzynarodowej oraz ochrona podmiotów prywatnych i publicznych na wypadek strat poniesionych w związku z działaniami:
+  - 1) wnoszącymi istotny wkład w łagodzenie zmian klimatu w rozumieniu art. 10 rozporządzenia 2020/852;
+  - 2) podejmowanymi na rzecz wymiarów unii energetycznej, o których mowa w art. 1 ust. 2 rozporządzenia 2018/1999:
+    - a) wzmacniania bezpieczeństwa energetycznego państwa lub
+    - b) tworzenia wewnątrzunijnego rynku energii, lub
+    - c) wdrażania efektywności energetycznej, lub
+    - d) obniżania emisyjności gospodarki, lub
+    - e) wspierania badań naukowych, innowacji i konkurencyjności w obszarach, o których mowa w lit. a–d;
+  - 3) uzasadnionymi interesem bezpieczeństwa i obronności Rzeczypospolitej Polskiej lub gospodarczym interesem Rzeczypospolitej Polskiej.
 - 1a. Celem ubezpieczeń gwarantowanych jest, w przypadku ubezpieczenia:
-  - 1) instrumentów finansujących – ochrona jednostek finansujących na wypadek strat poniesionych w związku z finansowaniem, w całości albo części, kontraktu eksportowego, umowy lub inwestycji, o których mowa w art. 1 ust. 2 pkt 2–5, lub podmiotów, o których mowa w art. 6 ust. 1 pkt 1 lit. a, pkt 2 lub pkt 5 lit. a;
+  - 1) instrumentów finansujących – ochrona jednostek finansujących na wypadek strat poniesionych w związku z finansowaniem albo refinansowaniem, w całości albo części, kontraktu eksportowego, umowy lub inwestycji, o których mowa w art. 1 ust. 2 pkt 2–5a, lub podmiotów, o których mowa w art. 6 ust. 1 pkt 1 lit. a, pkt 2, 3 lub pkt 5 lit. a;
   - 2) kontraktów eksportowych – ochrona krajowych przedsiębiorców na wypadek strat poniesionych, w związku z realizacją kontraktu eksportowego, przed wysyłką towarów bądź realizacją usług (ryzyko produkcji) oraz po wysyłce towarów bądź realizacji usług (ryzyko kredytu);
   - 3) inwestycji bezpośrednich za granicą lub inwestycji podejmowanych w celu realizacji kontraktów eksportowych – ochrona krajowych przedsiębiorców na wypadek strat poniesionych w związku z realizacją inwestycji bezpośredniej za granicą lub inwestycji podejmowanej w celu realizacji kontraktu eksportowego, a także przedsiębiorców zależnych na wypadek strat poniesionych w związku z realizacją inwestycji za granicą, podejmowanej w celu sprzedaży za granicą towarów i usług;
   - 4) umów przedsiębiorców zależnych – ochrona przedsiębiorców zależnych na wypadek strat poniesionych w związku ze sprzedażą za granicą towarów i usług, które stanowiły towary lub usługi krajowe;
-  - 5) umów lub inwestycji realizowanych na terytorium Rzeczypospolitej Polskiej, umożliwiających rozpoczynanie, kontynuowanie lub rozwijanie działalności gospodarczej wnoszącej istotny wkład w łagodzenie zmian klimatu, o której mowa w art. 10 rozporządzenia 2020/852 – ochrona podmiotów prywatnych i publicznych na wypadek strat poniesionych w związku z realizacją takiej umowy lub inwestycji;
-  - 6) ryzyk pokrywanych ubezpieczeniami, o których mowa w dziale II w grupach 3– 7 i 9–16 załącznika do ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej – ochrona zakładów ubezpieczeń i agencji kredytów eksportowych, udzielających ochrony ubezpieczeniowej na wypadek strat poniesionych w związku z ubezpieczaniem ryzyk poza terytorium Rzeczypospolitej Polskiej.
-- 2. Celem gwarancji ubezpieczeniowej jest umożliwienie krajowym przedsiębiorcom oraz przedsiębiorcom zależnym zawarcia lub realizacji kontraktów eksportowych, umów lub inwestycji, o których mowa w art. 1 ust. 2 pkt 2–5.
+  - 5) umów lub inwestycji, o których mowa w art. 1 ust. 2 pkt 5 i 5a – ochrona podmiotów prywatnych i publicznych na wypadek strat poniesionych w związku z realizacją takiej umowy lub inwestycji;
+  - 6) ryzyk pokrywanych ubezpieczeniami, o których mowa w dziale II w grupach 3– 7 i 9–16 załącznika do ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej – ochrona zakładów ubezpieczeń i agencji kredytów eksportowych, udzielających ochrony ubezpieczeniowej na wypadek strat poniesionych w związku z ubezpieczaniem tych ryzyk.
+- 2. Celem gwarancji ubezpieczeniowej jest umożliwienie przedsiębiorcom krajowym, przedsiębiorcom zależnym oraz przedsiębiorcom zagranicznym w zakresie działalności gospodarczej prowadzonej w ramach oddziału mającego siedzibę na terytorium Rzeczypospolitej Polskiej zawarcia lub realizacji kontraktów eksportowych, umów lub inwestycji, o których mowa w art. 1 ust. 2 pkt 2–5a.
 - 3. Ochrona ubezpieczeniowa z tytułu ubezpieczeń gwarantowanych, o których mowa w ust. 1, nie obejmuje utraconych korzyści ani innych szkód pośrednich poniesionych przez ubezpieczającego, chyba że w umowie ubezpieczenia gwarantowanego postanowiono inaczej.
-- 4. Ubezpieczenie instrumentów, o których mowa w art. 1 ust. 2 pkt 1, obejmuje szkody poniesione przez jednostkę finansującą w związku z finansowaniem kontraktów eksportowych, umów lub inwestycji, o których mowa w art. 1 ust. 2 pkt 2–5, lub finansowaniem podmiotu, o którym mowa w art. 6 ust. 1 pkt 1 lit. a, pkt 2 lub pkt 5 lit. a, jeżeli szkody te są następstwem zdarzeń określonych jako:
+- 4. Ubezpieczenie instrumentów, o których mowa w art. 1 ust. 2 pkt 1, obejmuje szkody poniesione przez jednostkę finansującą w związku z finansowaniem albo refinansowaniem kontraktów eksportowych, umów lub inwestycji, o których mowa w art. 1 ust. 2 pkt 2–5a, lub finansowaniem podmiotu, o którym mowa w art. 6 ust. 1 pkt 1 lit. a, pkt 2, 3 lub pkt 5 lit. a, jeżeli szkody te są następstwem zdarzeń określonych jako:
   - 1) ryzyko handlowe;
   - 2) ryzyko polityczne;
   - 3) ryzyko nierynkowe.
@@ -63,11 +74,11 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 146."
   - 1) ryzyko handlowe;
   - 2) ryzyko polityczne;
   - 3) ryzyko nierynkowe.
-- 8a. Ubezpieczenie umów lub inwestycji realizowanych na terytorium Rzeczypospolitej Polskiej, umożliwiających rozpoczynanie, kontynuowanie lub rozwijanie działalności gospodarczej wnoszącej istotny wkład w łagodzenie zmian klimatu, o której mowa w art. 10 rozporządzenia 2020/852, obejmuje szkody poniesione przez ubezpieczającego lub ubezpieczonego:
+- 8a. Ubezpieczenie umów lub inwestycji, o których mowa w art. 1 ust. 2 pkt 5 i 5a, obejmuje szkody poniesione przez ubezpieczającego lub ubezpieczonego:
   – pod warunkiem że szkody te są następstwem zdarzeń określonych jako ryzyko handlowe, polityczne lub nierynkowe.
   - 1) w wyniku niewykonania lub nienależytego wykonania umowy przez kontrahenta albo
   - 2) w wyniku realizacji inwestycji
-- 8b. W ramach ubezpieczeń gwarantowanych, o których mowa w art. 1 ust. 2 pkt 6, podmiot, o którym mowa w art. 5 ust. 1, zgodnie z art. 1 ust. 4 przejmuje ryzyko cedowane przez zakład ubezpieczeń albo agencję kredytów eksportowych, wynikające z zawartych przez te podmioty umów ubezpieczenia, pod warunkiem że szkody są następstwem zdarzeń określonych jako ryzyko nadzwyczajne, zgodnie z przepisami wydanymi na podstawie ust. 10, w zakresie, w jakim zaistniały w toku wykonywania działalności gospodarczej przez przedsiębiorców krajowych, oddziały przedsiębiorców zagranicznych mające siedzibę na terytorium Rzeczypospolitej Polskiej lub przedsiębiorców zależnych, również w przypadku gdy podmiot w ramach tej działalności korzysta z instrumentów, o których mowa w art. 1 ust. 2 pkt 1.
+- 8b. W ramach ubezpieczeń gwarantowanych, o których mowa w art. 1 ust. 2 pkt 6, podmiot, o którym mowa w art. 5 ust. 1, zgodnie z art. 1 ust. 4 przejmuje ryzyko cedowane przez zakład ubezpieczeń lub agencję kredytów eksportowych, wynikające z zawartych przez te podmioty umów ubezpieczenia, pod warunkiem że szkody są następstwem zdarzeń określonych jako ryzyko nadzwyczajne, zgodnie z przepisami wydanymi na podstawie ust. 10, w zakresie, w jakim zaistniały w toku wykonywania działalności gospodarczej przez przedsiębiorców krajowych, przedsiębiorców zależnych lub przedsiębiorców zagranicznych w zakresie działalności gospodarczej prowadzonej w ramach oddziału mającego siedzibę na terytorium Rzeczypospolitej Polskiej, również w przypadku gdy podmiot w ramach tej działalności korzysta z instrumentów, o których mowa w art. 1 ust. 2 pkt 1.
 - 8c. Przepisów ust. 4–8a nie stosuje się do ubezpieczenia gwarantowanego realizowanego w formie udzielenia gwarancji ubezpieczeniowej.
 - 9. Minister właściwy do spraw gospodarki określi, w drodze rozporządzenia, definicje ryzyka handlowego, politycznego i nierynkowego, mając na uwadze konieczność uwzględnienia rodzaju i zakresu ryzyka w umowach objętych ubezpieczeniem gwarantowanym.
 - 10. W sytuacjach uzasadnionych ważnym interesem gospodarczym Rada Ministrów może określić, w drodze rozporządzenia, zakres ryzyka według rodzajów ubezpieczeń, o których mowa w dziale II w grupach 3–7 i 9–16 załącznika do ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej, oraz definicje zdarzeń wchodzących w zakres ryzyka nadzwyczajnego, o którym mowa w ust. 8b, a także przyczynę i okres przejmowania tego ryzyka, uwzględniając jego rodzaj.
@@ -96,45 +107,45 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 146."
 
 **Art. 5a.** Ustawa budżetowa określa limit, którego nie mogą przekroczyć łączne zobowiązania Korporacji z tytułu ubezpieczeń gwarantowanych, a także przewidywane na dany rok wypłaty ze środków budżetu państwa z tytułu pożyczek udzielonych Korporacji z budżetu państwa, stosownie do art. 13 ust. 1.
 
+**Art. 5b.** Korporacja może obejmować akcje lub nabywać udziały w zagranicznych agencjach kredytów eksportowych, zagranicznych finansowych instytucjach rozwojowych i innych zagranicznych podmiotach o zakresie działalności odpowiadającym zadaniom powierzonym Korporacji ustawą, o ile jest to uzasadnione gospodarczym interesem Rzeczypospolitej Polskiej, oraz zbywać te akcje lub udziały.
+
 **Art. 6.**
 
 - 1. Z ubezpieczenia gwarantowanego jako ubezpieczający, ubezpieczony albo zleceniodawca lub beneficjent gwarancji ubezpieczeniowej, z uwzględnieniem art. 5a, mogą korzystać:
   - 1) przedsiębiorcy mający miejsce zamieszkania albo siedzibę na terytorium Rzeczypospolitej Polskiej, którzy dokonują:
-    - a) eksportu krajowych produktów i usług, z uwzględnieniem ust. 2,
+    - a) eksportu krajowych produktów i usług, z uwzględnieniem ust. 3 pkt 1 i 2,
     - b) inwestycji bezpośrednich za granicą, w tym za pośrednictwem przedsiębiorców zależnych mających siedzibę za granicą;
-  - 2) oddziały przedsiębiorców zagranicznych mające siedzibę na terytorium Rzeczypospolitej Polskiej, które dokonują eksportu krajowych towarów i usług, z uwzględnieniem ust. 2;
-  - 3) podmioty prywatne lub publiczne:
-    – które mają być realizowane na terytorium Rzeczypospolitej Polskiej i umożliwiają rozpoczynanie, kontynuowanie lub rozwijanie działalności gospodarczej wnoszącej istotny wkład w łagodzenie zmian klimatu, o której mowa w art. 10 rozporządzenia 2020/852;
-    - a) zawierające umowy lub
-    - b) dokonujące inwestycji
+  - 2) przedsiębiorcy zagraniczni w zakresie działalności gospodarczej prowadzonej w ramach oddziału mającego siedzibę na terytorium Rzeczypospolitej Polskiej, który dokonuje eksportu krajowych towarów i usług, z uwzględnieniem ust. 3 pkt 1 i 2;
+  - 3) podmioty prywatne lub publiczne zawierające umowy lub dokonujące inwestycji, o których mowa w art. 1 ust. 2 pkt 5 i 5a;
   - 4) podmioty udzielające instrumentów finansujących;
   - 5) przedsiębiorcy zależni:
-    - a) w zakresie, w jakim ubezpieczenie gwarantowane będzie dotyczyć towarów i usług, które stanowiły towary lub usługi krajowe, z uwzględnieniem ust. 2,
+    - a) w zakresie, w jakim ubezpieczenie gwarantowane będzie dotyczyć towarów i usług, które stanowiły towary lub usługi krajowe, z uwzględnieniem ust. 3 pkt 1 i 2,
     - b) dokonujący inwestycji bezpośrednich za granicą;
-  - 6) członkowie konsorcjum, w skład którego wchodzi przedsiębiorca krajowy lub jego przedsiębiorca zależny, lub oddział przedsiębiorcy zagranicznego mający siedzibę na terytorium Rzeczypospolitej Polskiej, jeżeli w ramach tego konsorcjum ma miejsce:
-    - a) eksport krajowych produktów i usług, z uwzględnieniem ust. 2, lub
-    - b) sprzedaż przez przedsiębiorcę zależnego za granicą towarów i usług, które stanowiły towary lub usługi krajowe, z uwzględnieniem ust. 2, lub
+  - 6) członkowie konsorcjum, w skład którego wchodzi przedsiębiorca krajowy, jego przedsiębiorca zależny lub przedsiębiorca zagraniczny w zakresie działalności gospodarczej prowadzonej w ramach oddziału mającego siedzibę na terytorium Rzeczypospolitej Polskiej, jeżeli w ramach tego konsorcjum ma miejsce:
+    - a) eksport krajowych produktów i usług, z uwzględnieniem ust. 3 pkt 1 i 2, lub
+    - b) sprzedaż przez przedsiębiorcę zależnego za granicą towarów i usług, które stanowiły towary lub usługi krajowe, z uwzględnieniem ust. 3 pkt 1 i 2, lub
     - c) inwestycja bezpośrednia za granicą;
   - 7) zakłady ubezpieczeń – w przypadku ubezpieczenia gwarantowanego w formie ubezpieczenia pośredniego (reasekuracji);
   - 8) agencje kredytów eksportowych – w przypadku udziału w ubezpieczeniu udzielonym przez agencję kredytów eksportowych.
-- 2. Ubezpieczenie gwarantowane może zostać udzielone mimo niespełnienia wymogu krajowych produktów i usług, w przypadku gdy:
-  - 1) kontrakt został zawarty na okres kredytu poniżej dwóch lat;
-  - 2) jest ono uzasadnione interesem Rzeczypospolitej Polskiej;
+- 2. Z ubezpieczenia gwarantowanego jako zleceniodawca lub beneficjent gwarancji ubezpieczeniowej może korzystać również przedsiębiorca mający miejsce zamieszkania albo siedzibę poza terytorium Rzeczypospolitej Polskiej, jeżeli przedsiębiorcą zależnym tego przedsiębiorcy jest przedsiębiorca mający miejsce zamieszkania albo siedzibę na terytorium Rzeczypospolitej Polskiej, umowa lub inwestycja jest realizowana przez zleceniodawcę lub beneficjenta gwarancji ubezpieczeniowej poza granicami Rzeczypospolitej Polskiej, a udział przedsiębiorcy zależnego w całości tej umowy lub inwestycji wynosi co najmniej 50 % jej wartości.
+- 3. Ubezpieczenie gwarantowane może zostać udzielone mimo niespełnienia wymogu krajowych produktów i usług, w przypadku gdy:
+  - 1) kontrakt eksportowy został zawarty na okres kredytu poniżej dwóch lat;
+  - 2) jest realizowane w formie udziału w ubezpieczeniu udzielonym przez agencję kredytów eksportowych;
   - 3) dotyczy umów lub inwestycji, o których mowa w art. 1 ust. 2 pkt 5;
-  - 4) dotyczy ryzyk pokrywanych ubezpieczeniami, o których mowa w art. 1 ust. 2 pkt 6.
-- 3. Na potrzeby niniejszej ustawy interes Rzeczypospolitej Polskiej oznacza wymierną korzyść dla Rzeczypospolitej Polskiej wynikającą z konieczności zrównoważonego rozwoju społeczno-gospodarczego, wzrostu lub utrzymania zatrudnienia, zwiększenia konkurencyjności lub innowacyjności gospodarki polskiej.
-- 4. Oceny spełnienia warunku, o którym mowa w ust. 2 pkt 2, dokonuje Komitet.
+  - 4) jest uzasadnione interesem bezpieczeństwa i obronności Rzeczypospolitej Polskiej lub gospodarczym interesem Rzeczypospolitej Polskiej;
+  - 5) dotyczy ryzyk pokrywanych ubezpieczeniami, o których mowa w art. 1 ust. 2 pkt 6.
+- 4. Na potrzeby niniejszej ustawy:
+  - 1) interes bezpieczeństwa i obronności Rzeczypospolitej Polskiej oznacza interes bezpieczeństwa i obronności w rozumieniu art. 2 pkt 9 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2025 r. poz. 825, z późn. zm.);
+  - 2) gospodarczy interes Rzeczypospolitej Polskiej oznacza wymierną korzyść dla Rzeczypospolitej Polskiej wynikającą z konieczności zrównoważonego rozwoju społeczno-gospodarczego, wzrostu lub utrzymania zatrudnienia, zwiększenia konkurencyjności lub innowacyjności gospodarki polskiej, w tym z potrzeby wzrostu wymiany handlowej Rzeczypospolitej Polskiej z innymi państwami.
+- 5. Komitet Polityki Ubezpieczeń Gwarantowanych przez Skarb Państwa, o którym mowa w art. 7 ust. 1, może określić w formie uchwały wiążącej Korporację szczegółowe kryteria brane pod uwagę przy ocenie zaistnienia interesu bezpieczeństwa i obronności Rzeczypospolitej Polskiej oraz przesłanek określonych w ust. 4 pkt 2.
 
-**Art. 6a.**
-
-- 1. Produkt lub usługę, eksportowane w ramach kontraktu eksportowego, uznaje się za krajowe, jeżeli udział składników pochodzenia zagranicznego, w zależności od rodzaju eksportowanych produktów i usług lub okresu kredytu, w przychodzie netto z realizacji kontraktu eksportowego wynosi maksymalnie od 50 % do 90 %.
-- 2. W przypadku reasekuracji, udział składników pochodzenia zagranicznego w przychodzie netto z realizacji kontraktu eksportowego oblicza się w stosunku do części kontraktu eksportowego realizowanej przez krajowego przedsiębiorcę.
+**Art. 6a.** Produkt lub usługę, eksportowane w ramach kontraktu eksportowego, uznaje się za krajowe, jeżeli udział składników pochodzenia zagranicznego w przychodzie netto z realizacji kontraktu eksportowego wynosi maksymalnie 85 %.
 
 **Art. 6b.**
 
 - 1. Ustalenie pochodzenia produktu lub usługi, eksportowanych w ramach kontraktu eksportowego, następuje na podstawie dowodów przedstawionych przez ubezpieczającego lub przedsiębiorcę, który zawarł z Korporacją umowę, o której mowa w art. 6f ust. 1.
 - 2. Udział składników pochodzenia zagranicznego w przychodzie netto z realizacji kontraktu eksportowego ustala się w odniesieniu do ogółu produktów lub usług, eksportowanych w ramach kontraktu eksportowego.
-- 3. Pochodzenie produktu lub usługi może być wykazane przez udowodnienie minimalnego procentowego udziału składników pochodzenia krajowego, liczonego jako różnica 100 % i wyrażonego w procentach maksymalnego udziału składników pochodzenia zagranicznego, o którym mowa w przepisach wydanych na podstawie art. 6e. Minimalny procentowy udział składników pochodzenia krajowego może być wykazany przez udowodnienie pochodzenia krajowego jedynie wybranych składników.
+- 3. Pochodzenie produktu lub usługi może być wykazane przez udowodnienie minimalnego procentowego udziału składników pochodzenia krajowego. Minimalny procentowy udział składników pochodzenia krajowego może być wykazany przez udowodnienie pochodzenia krajowego jedynie wybranych składników.
 
 **Art. 6c.**
 
@@ -154,17 +165,21 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 146."
 - 2. W przypadku wystąpienia w trakcie realizacji kontraktu eksportowego okoliczności skutkujących utratą przez eksportowane produkt lub usługę statusu krajowego, które są niezależne od przedsiębiorcy, pochodzenie produktu lub usługi, eksportowanych w ramach kontraktu eksportowego, ustala się, na wniosek ubezpieczającego, zgodnie z ust. 1.
 - 3. Okoliczności, o których mowa w ust. 2, obejmują w szczególności zmianę kursów walutowych, cen podstawowych surowców, półfabrykatów i usług wykorzystywanych w trakcie realizacji kontraktu eksportowego.
 
-**Art. 6e.** Minister właściwy do spraw gospodarki w porozumieniu z ministrem właściwym do spraw finansów publicznych określa, w drodze rozporządzenia:
+**Art. 6e.**
 
-- 1) maksymalny procentowy udział składników pochodzenia zagranicznego w przychodzie netto z realizacji kontraktu eksportowego, uwzględniając rodzaj eksportowanych produktów i usług lub okres kredytu, oraz
-- 2) rodzaje dowodów, na podstawie których ustala się pochodzenie produktu lub usługi, uwzględniając możliwość ustalenia na ich podstawie udziału procentowego składników pochodzenia krajowego lub składników pochodzenia zagranicznego w przychodzie netto z realizacji kontraktu eksportowego.
+- 1. Pochodzenie produktu lub usługi, eksportowanych w ramach kontraktu eksportowego, ustala się w oparciu o kalkulację składników pochodzenia krajowego lub zagranicznego na podstawie:
+  - 1) faktur lub innych dokumentów dotyczących sprzedaży przedmiotu kontraktu eksportowego;
+  - 2) dokumentów dotyczących wartości składników pochodzenia zagranicznego, w tym faktur lub innych dokumentów dotyczących kosztów wytworzenia lub ceny nabycia tych składników, wydruków analitycznych z kont systemu finansowo-księgowego, innych dokumentów oraz informacji dotyczących poniesionych kosztów wytworzenia lub ceny nabycia produktu lub usługi, o których mowa w art. 6c ust. 1;
+  - 3) dokumentów dotyczących wartości wybranych przez przedsiębiorcę składników pochodzenia krajowego, w tym faktur lub innych dokumentów dotyczących kosztów wytworzenia lub ceny nabycia tych składników, wydruków analitycznych z kont systemu finansowo-księgowego, innych dokumentów i informacji dotyczących poniesionych kosztów wytworzenia lub ceny nabycia produktu lub usługi, o których mowa w art. 6c ust. 2;
+  - 4) dokumentów dotyczących wartości marży z realizacji kontraktu eksportowego, o której mowa w art. 6c ust. 3.
+- 2. W przypadku gdy przedsiębiorca nie ponosi kosztów wytworzenia lub ceny nabycia, o których mowa w art. 6c ust. 1, składa oświadczenie w tym zakresie.
 
 **Art. 6f.**
 
-- 1. Jeżeli uprawnionym z tytułu ubezpieczenia gwarantowanego jest jednostka finansująca, Korporacja może zawrzeć z przedsiębiorcą krajowym lub z przedsiębiorcą zależnym, w związku z działalnością którego ta jednostka finansująca ma uzyskać ubezpieczenie gwarantowane, umowę określającą co najmniej:
+- 1. Jeżeli uprawnionym z tytułu ubezpieczenia gwarantowanego jest jednostka finansująca, Korporacja może zawrzeć z przedsiębiorcą krajowym, przedsiębiorcą zależnym lub przedsiębiorcą zagranicznym w zakresie działalności gospodarczej prowadzonej w ramach oddziału mającego siedzibę na terytorium Rzeczypospolitej Polskiej, w związku z działalnością którego ta jednostka finansująca ma uzyskać ubezpieczenie gwarantowane, umowę określającą co najmniej:
   - 1) maksymalny procentowy udział składników pochodzenia zagranicznego w przychodzie netto, umożliwiający uznanie towaru lub usługi za krajowe, a także określenie sposobu udokumentowania tego udziału, umożliwiającego uznanie towaru lub usługi za krajowe;
-  - 2) obowiązek udzielania przez przedsiębiorcę krajowego lub przedsiębiorcę zależnego informacji, związanych z realizacją kontraktu eksportowego lub umowy przedsiębiorcy zależnego;
-  - 3) obowiązek dochowania innych wymogów dotyczących przedsiębiorcy krajowego lub przedsiębiorcy zależnego, wynikających z obowiązujących przepisów prawa polskiego, prawa Unii Europejskiej i prawa międzynarodowego oraz zobowiązań wynikających z członkostwa Rzeczypospolitej Polskiej w Organizacji Współpracy Gospodarczej i Rozwoju i członkostwa Korporacji w Unii Berneńskiej;
+  - 2) obowiązek udzielania przez tego przedsiębiorcę informacji związanych z realizacją kontraktu eksportowego lub umowy przedsiębiorcy zależnego;
+  - 3) obowiązek dochowania innych wymogów dotyczących tego przedsiębiorcy, wynikających z obowiązujących przepisów prawa polskiego, prawa Unii Europejskiej i prawa międzynarodowego oraz zobowiązań wynikających z członkostwa Rzeczypospolitej Polskiej w Organizacji Współpracy Gospodarczej i Rozwoju i członkostwa Korporacji w Unii Berneńskiej;
   - 4) postanowienia o odpowiedzialności cywilnej w stosunku do Korporacji z tytułu:
     - a) popełnienia, przy zawieraniu kontraktu eksportowego lub umowy przedsiębiorcy zależnego, przestępstwa przekupstwa lub innego przestępstwa o podobnym charakterze,
     - b) naruszenia wymogów, o których mowa w pkt 1–3.
@@ -175,34 +190,35 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 146."
 
 - 1. Tworzy się Komitet Polityki Ubezpieczeń Gwarantowanych przez Skarb Państwa, zwany dalej „Komitetem”.
 - 2. Do zadań Komitetu należy:
-  - 1) określanie szczegółowych zasad działalności Korporacji w zakresie ubezpieczeń gwarantowanych, z uwzględnieniem standardów obowiązujących w państwach członkowskich Unii Europejskiej;
-  - 2) określanie zasad ustalania stawek ubezpieczeniowych oraz wynagrodzeń z tytułu udzielonych gwarancji ubezpieczeniowych;
-  - 3) określanie szczegółowych kryteriów branych przez Komitet pod uwagę przy ocenie zaistnienia interesu Rzeczypospolitej Polskiej, o którym mowa w art. 6 ust. 3;
+  - 1) (uchylony)
+  - 2) (uchylony)
+  - 3) (uchylony)
   - 4) opiniowanie wniosków o ubezpieczenie gwarantowane oraz zleceń udzielenia gwarancji ubezpieczeniowej w ramach limitu, o którym mowa w art. 5a;
   - 5) ustalanie zakresu uprawnień Korporacji do podejmowania decyzji dotyczących zawierania umów ubezpieczenia gwarantowanego;
   - 6) klasyfikowanie krajów w zależności od stopnia ryzyka;
-  - 7) ocena zaistnienia interesu Rzeczypospolitej Polskiej, o którym mowa w art. 6 ust. 3, w odniesieniu do ubezpieczenia gwarantowanego, o którym mowa w art. 6 ust. 2 pkt 2;
-  - 8) rozpatrywanie rocznych sprawozdań Korporacji z jej działalności, obejmujących:
-    - a) stan zobowiązań z tytułu zawartych umów ubezpieczenia gwarantowanego i umów kredytowych oraz stopień wykorzystania limitu, o którym mowa w art. 5a,
-    - b) przychody ze składek, wynagrodzenia z tytułu udzielonych gwarancji ubezpieczeniowych, wypłacone odszkodowania i kwoty gwarancji ubezpieczeniowych oraz uzyskane kwoty regresów,
-    - c) przewidywane zobowiązania z tytułu umów ubezpieczeń gwarantowanych na poszczególne lata;
-  - 9) rozpatrywanie propozycji zmian w działalności Korporacji i przedstawianie ich ministrowi właściwemu do spraw gospodarki.
+  - 7) ocena zaistnienia interesu bezpieczeństwa i obronności Rzeczypospolitej Polskiej lub gospodarczego interesu Rzeczypospolitej Polskiej;
+  - 7a) wyrażanie zgody na obejmowanie, nabywanie i zbywanie przez Korporację akcji lub udziałów, o których mowa w art. 5b;
+  - 8) rozpatrywanie rocznych sprawozdań Korporacji z jej działalności;
+  - 9) rozpatrywanie propozycji zmian w działalności Korporacji w zakresie ubezpieczeń gwarantowanych, w tym zmian dotyczących określanych przez Korporację szczegółowych warunków i trybu udzielania ubezpieczeń gwarantowanych, zasad ustalania stawek ubezpieczeniowych oraz wynagrodzeń z tytułu udzielanych gwarancji ubezpieczeniowych, z uwzględnieniem standardów obowiązujących w państwach członkowskich Unii Europejskiej.
 - 3. Komitet przedstawia Radzie Ministrów roczne sprawozdanie ze swojej działalności w terminie do dnia 31 maja następnego roku.
 
-**Art. 7a.** W skład Komitetu wchodzą, powołani przez Prezesa Rady Ministrów, po jednym przedstawicielu:
+**Art. 7a.**
 
+- 1. W skład Komitetu wchodzi po jednym powołanym przez Prezesa Rady Ministrów przedstawicielu:
   – w randze sekretarza albo podsekretarza stanu.
-- 1) ministra właściwego do spraw aktywów państwowych,
-- 2) ministra właściwego do spraw finansów publicznych,
-- 3) ministra właściwego do spraw gospodarki,
-- 4) ministra właściwego do spraw klimatu,
-- 5) ministra właściwego do spraw rynków rolnych,
-- 6) ministra właściwego do spraw zagranicznych
+  - 1) ministra właściwego do spraw aktywów państwowych,
+  - 2) ministra właściwego do spraw energii,
+  - 3) ministra właściwego do spraw finansów publicznych,
+  - 4) ministra właściwego do spraw gospodarki,
+  - 5) ministra właściwego do spraw klimatu,
+  - 6) ministra właściwego do spraw obrony narodowej,
+  - 7) ministra właściwego do spraw zagranicznych
+- 2. W przypadku ustania albo braku powołania przedstawiciela, o którym mowa w ust. 1, do czasu powołania w pracach Komitetu na prawach członka Komitetu uczestniczy minister, o którym mowa w ust. 1 pkt 1–7.
 
 **Art. 7b.**
 
-- 1. Przewodniczącym Komitetu jest przedstawiciel ministra właściwego do spraw gospodarki.
-- 2. Sekretariat Komitetu prowadzony jest przez urząd obsługujący ministra właściwego do spraw gospodarki.
+- 1. Przewodniczącym Komitetu jest przedstawiciel ministra właściwego do spraw gospodarki, a wiceprzewodniczącym Komitetu – przedstawiciel ministra właściwego do spraw finansów publicznych. Przepis art. 7a ust. 2 stosuje się odpowiednio.
+- 2. Sekretariat Komitetu jest prowadzony przez urząd obsługujący ministra właściwego do spraw gospodarki.
 - 3. Rada Ministrów określi, w drodze rozporządzenia, szczegółowy tryb działania i organizację Komitetu.
 
 **Art. 7c.** Komitet podejmuje decyzje w formie uchwał wiążących Korporację.
@@ -227,6 +243,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 146."
   - 7) środki przekazane przez ministra właściwego do spraw finansów publicznych, określone w art. 19;
   - 8) środki przekazane przez ministra właściwego do spraw członkostwa Rzeczypospolitej Polskiej w Unii Europejskiej, określone w art. 20 ust. 1;
   - 9) składki zwrotne;
+  - 9a) środki ze zbycia przez Korporację akcji lub udziałów, o których mowa w art. 5b, oraz inne uzyskane przez Korporację przychody wynikające z posiadania tych akcji lub udziałów;
   - 10) dodatnie różnice kursowe;
   - 11) pozostałe wpływy.
 - 2a. Z rachunku, o którym mowa w ust. 1, są pokrywane:
@@ -241,19 +258,20 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 146."
   - 9) spłaty pożyczek otrzymanych zgodnie z art. 13 ust. 1;
   - 10) środki przekazane do budżetu państwa;
   - 11) wynagrodzenie i wynagrodzenie dodatkowe za prowadzenie ubezpieczeń gwarantowanych, o których mowa w art. 14 ust. 1;
+  - 11a) środki na objęcie lub nabycie przez Korporację akcji lub udziałów, o których mowa w art. 5b, oraz inne wydatki Korporacji wynikające z posiadania tych akcji lub udziałów;
   - 12) ujemne różnice kursowe;
   - 13) opłaty bankowe;
   - 14) pozostałe wydatki.
 - 3. Środki zgromadzone na wyodrębnionym rachunku bankowym nie stanowią przychodu Korporacji w rozumieniu przepisów o podatku dochodowym od osób prawnych.
 - 4. Korporacja za zgodą ministra właściwego do spraw gospodarki może dokonywać lokaty wolnych środków; środki uzyskane z dochodów od tych lokat wpływają na rachunek, o którym mowa w ust. 1.
 - 5. Nadwyżka środków na rachunku, o którym mowa w ust. 1, na wniosek ministra właściwego do spraw gospodarki jest przekazywana do budżetu państwa.
-- 6. W przypadku ogłoszenia upadłości Korporacji, środki pieniężne zgromadzone na rachunku, o którym mowa w ust. 1, nie wchodzą do masy upadłościowej. Środki te minister właściwy do spraw gospodarki przeznacza na zaspokojenie zawartych przez Korporację umów ubezpieczeń gwarantowanych, nadwyżkę zaś przekazuje do budżetu państwa.
+- 6. W przypadku ogłoszenia upadłości Korporacji środki pieniężne zgromadzone na rachunku, o którym mowa w ust. 1, oraz inny majątek Korporacji nabyty w związku z udzielonymi ubezpieczeniami gwarantowanymi nie wchodzą do masy upadłościowej, przy czym majątek ten minister właściwy do spraw gospodarki przeznacza na zaspokojenie zawartych przez Korporację umów ubezpieczeń gwarantowanych, a nadwyżkę przekazuje do budżetu państwa.
 - 7. Czynności, o których mowa w ust. 5 i 6, dokonywane są po zasięgnięciu opinii ministra właściwego do spraw finansów publicznych.
 
 **Art. 11.**
 
 - 1. W razie powstania szkody objętej ubezpieczeniem, ubezpieczający zobowiązany jest bez nieuzasadnionej zwłoki udzielić Korporacji wszelkich wiadomości oraz przedstawia dokumenty i inne dowody niezbędne do ustalenia okoliczności powstania szkody i jej rozmiarów.
-- 2. W razie wątpliwości, czy powstała szkoda jest następstwem ryzyka określonego w art. 2–4, ciężar udowodnienia tego faktu spoczywa na ubezpieczającym.
+- 2. W razie wątpliwości, czy powstała szkoda jest następstwem ryzyka określonego w przepisach wydanych na podstawie art. 2 ust. 9 lub 10, ciężar udowodnienia tego faktu spoczywa na ubezpieczającym.
 
 **Art. 12.**
 
@@ -268,7 +286,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 146."
 
 **Art. 13.**
 
-- 1. Pokrycie dokonywanych przez Korporację wydatków z rachunku, o którym mowa w art. 10 ust. 1, jest gwarantowane przez Skarb Państwa poprzez udzielanie pożyczek ze środków budżetu państwa.
+- 1. Pokrycie dokonywanych przez Korporację wydatków z rachunku, o którym mowa w art. 10 ust. 1, z wyłączeniem wydatków, o których mowa w art. 10 ust. 2a pkt 11a, jest gwarantowane przez Skarb Państwa przez udzielanie pożyczek ze środków budżetu państwa.
 - 2. Minister właściwy do spraw finansów publicznych w porozumieniu z ministrem właściwym do spraw gospodarki może w szczególnie uzasadnionych wypadkach umorzyć pożyczki, o których mowa w ust. 1.
 - 3. Rada Ministrów może określić, w drodze rozporządzenia, warunki i tryb udzielania i umarzania pożyczek, o których mowa w ust. 1, mając na względzie zapewnienie w odpowiednim czasie środków na pokrycie wydatków, o których mowa w ust. 1, oraz stan i prognozowane zasilenia rachunku, o którym mowa w art. 10 ust. 1.
 
@@ -286,7 +304,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 146."
   - 1) przeprowadzanie kontroli w Korporacji;
   - 2) występowanie do Korporacji z żądaniem przekazania w wyznaczonym terminie pisemnych informacji i wyjaśnień, w tym dotyczących poszczególnych umów ubezpieczenia;
   - 3) żądanie usunięcia w wyznaczonym terminie stwierdzonych nieprawidłowości.
-- 3. Kontrolę przeprowadzają co najmniej raz w roku pracownicy urzędu obsługującego ministra właściwego do spraw gospodarki, zwani dalej „kontrolerami”, na podstawie upoważnienia ministra właściwego do spraw gospodarki do przeprowadzenia kontroli oraz po okazaniu legitymacji służbowej upoważniającej do przeprowadzenia kontroli.
+- 3. Kontrolę przeprowadzają co najmniej raz na dwa lata pracownicy urzędu obsługującego ministra właściwego do spraw gospodarki, zwani dalej „kontrolerami”, na podstawie upoważnienia ministra właściwego do spraw gospodarki do przeprowadzenia kontroli oraz po okazaniu legitymacji służbowej upoważniającej do przeprowadzenia kontroli.
 - 4. Upoważnienie, o którym mowa w ust. 3, zawiera:
   - 1) wskazanie podstawy prawnej do przeprowadzenia kontroli;
   - 2) datę i miejsce wystawienia;
@@ -325,10 +343,20 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 146."
 
 **Art. 16.**
 
-- 1. Korporacja przedstawia okresowe sprawozdania o stanie rachunku, o którym mowa w art. 10 ust. 1, zawartych umowach ubezpieczenia gwarantowanego i dokonanych z tego tytułu wypłatach:
-  - 1) kwartalne – ministrowi właściwemu do spraw finansów publicznych oraz ministrowi właściwemu do spraw gospodarki;
-  - 2) roczne – Radzie Ministrów, po uzyskaniu opinii ministra właściwego do spraw finansów publicznych i ministra właściwego do spraw gospodarki.
-- 2. Zakres, formę i terminy składania sprawozdań oraz kontrolowanie ich prawidłowości określa, w drodze zarządzenia, minister właściwy do spraw gospodarki w porozumieniu z ministrem właściwym do spraw finansów publicznych.
+- 1. Korporacja przedstawia okresowe sprawozdania o stanie rachunku, o którym mowa w art. 10 ust. 1, oraz dodatkowe sprawozdania obejmujące w szczególności informacje o zawartych umowach ubezpieczenia gwarantowanego i dokonanych z tego tytułu wypłatach:
+  - 1) półroczne – ministrowi właściwemu do spraw finansów publicznych oraz ministrowi właściwemu do spraw gospodarki;
+  - 2) roczne – Radzie Ministrów po otrzymaniu opinii biegłego rewidenta, a następnie opinii ministra właściwego do spraw finansów publicznych i ministra właściwego do spraw gospodarki.
+- 2. Do badania przez biegłego rewidenta sprawozdań, o których mowa w ust. 1 pkt 2, stosuje się odpowiednio przepisy rozdziału 7 ustawy z dnia 29 września 1994 r. o rachunkowości.
+- 3. Zakres, formę i terminy składania sprawozdań określa, w drodze zarządzenia, minister właściwy do spraw gospodarki w porozumieniu z ministrem właściwym do spraw finansów publicznych.
+
+**Art. 16a.** Korporacja, do dnia 30 czerwca następnego roku, przedstawia Komitetowi roczne sprawozdania Korporacji z jej działalności, które obejmują:
+
+- 1) stan zobowiązań z tytułu zawartych umów ubezpieczenia gwarantowanego oraz stopień wykorzystania limitu, o którym mowa w art. 5a;
+- 2) przychody ze składek, wynagrodzenia z tytułu udzielonych gwarancji ubezpieczeniowych, wypłacone odszkodowania i kwoty gwarancji ubezpieczeniowych oraz uzyskane kwoty regresów;
+- 3) wykonanie ustalonych przez Komitet uprawnień do podejmowania decyzji dotyczących zawierania umów ubezpieczenia gwarantowanego;
+- 4) przewidywane zobowiązania z tytułu umów ubezpieczeń gwarantowanych na poszczególne lata;
+- 5) poziom stawek ubezpieczeniowych oraz wynagrodzeń z tytułu udzielonych gwarancji ubezpieczeniowych stosowanych przez Korporację;
+- 6) wartość nabytych albo objętych akcji lub udziałów, o których mowa w art. 5b, oraz informację o wykonywaniu z nich praw.
 
 ## Rozdział 3 **Przepisy przejściowe i końcowe**
 

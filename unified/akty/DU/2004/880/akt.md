@@ -3,7 +3,7 @@ id: "DU/2004/880"
 adres: "Dz.U. 2004 nr 92 poz. 880"
 tytul: "Ustawa z dnia 16 kwietnia 2004 r. o ochronie przyrody"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1315."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1315, 1556, 1686."
 ---
 
 # Ustawa z dnia 16 kwietnia 2004 r. o ochronie przyrody
@@ -396,7 +396,8 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1315."
   - 4) mieszkańców gmin położonych w granicach parku narodowego i gmin graniczących z parkiem narodowym;
   - 5) osób udających się do wyznaczonych w parku narodowym plaż;
   - 6) osób udających się do miejsc kultu religijnego;
-  - 7) członków rodziny wielodzietnej w rozumieniu ustawy z dnia 5 grudnia 2014 r. o Karcie Dużej Rodziny (Dz. U. z 2024 r. poz. 1512) posiadających ważną Kartę Dużej Rodziny.
+  - 7) członków rodziny wielodzietnej w rozumieniu ustawy z dnia 5 grudnia 2014 r. o Karcie Dużej Rodziny (Dz. U. z 2024 r. poz. 1512) posiadających ważną Kartę Dużej Rodziny;
+  - 8) asystentów osobistych, o których mowa w ustawie z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami (Dz. U. poz. 1556), towarzyszących osobom, na rzecz których świadczą asystencję osobistą.
 - 8. Opłatę za wstęp do parku narodowego lub na niektóre jego obszary w wysokości 50 % stawki opłaty ustalonej przez dyrektora parku narodowego pobiera się od:
   - 1) uczniów szkół i studentów;
   - 1a) dzieci i młodzieży, niedłużej niż do ukończenia 18. roku życia, w okresie pobierania nauki języka polskiego, historii, geografii, kultury polskiej lub innych przedmiotów nauczanych w języku polskim w:
@@ -1777,7 +1778,7 @@ oświadczenia”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności k
 **Art. 83f.**
 
 - 1. Przepisów art. 83 ust. 1 nie stosuje się do:
-  - 1) krzewu albo krzewów rosnących w skupisku, o powierzchni do 25 m²;
+  - 1) krzewu albo krzewów rosnących w skupisku, o powierzchni do 25 m ²;
   - 2) krzewów na terenach pokrytych roślinnością pełniącą funkcje ozdobne, urządzoną pod względem rozmieszczenia i doboru gatunków posadzonych roślin, z wyłączeniem krzewów w pasie drogowym drogi publicznej, na terenie nieruchomości lub jej części wpisanej do rejestru zabytków oraz na terenach zieleni;
   - 3) drzew, których obwód pnia na wysokości 5 cm nie przekracza:
     - a) 80 cm – w przypadku topoli, wierzb, klonu jesionolistnego oraz klonu srebrzystego,
@@ -2491,7 +2492,9 @@ oświadczenia”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności k
 - 9) ochroną życia i zdrowia ludzi;
 - 10) zapobieganiem skutkom klęski żywiołowej lub ich usuwaniem.
 
-## Rozdział 10 **Skutki prawne objęcia ochroną**
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1686): nowe brzmienie tyt. rozdz. 10 i dodane pkt 6-25 w ust. 1 w art. 126*
+
+## Rozdział 10 **[Skutki prawne objęcia ochroną] < Odpowiedzialność za szkody wyrządzone przez niektóre zwierzęta >**
 
 **Art. 126.**
 
@@ -2499,11 +2502,38 @@ oświadczenia”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności k
   - 1) żubry – w uprawach, płodach rolnych lub w gospodarstwie leśnym;
   - 2) wilki – w pogłowiu zwierząt gospodarskich;
   - 3) rysie – w pogłowiu zwierząt gospodarskich;
-  - 4) niedźwiedzie – w pasiekach, w pogłowiu zwierząt gospodarskich oraz w uprawach rolnych;
-  - 5) bobry – w gospodarstwie rolnym, leśnym lub rybackim.
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1686): nowe brzmienie tyt. rozdz. 10 i dodane pkt 6-25 w ust. 1 w art. 126*
+
+  - 12) ~~4) niedźwiedzie – w pasiekach, w pogłowiu zwierząt gospodarskich oraz w uprawach rolnych; 5) bobry – w gospodarstwie rolnym, leśnym lub rybackim; <6) kormorany – w stawach przeznaczonych do chowu i hodowli ryb – w odniesieniu do akwakultury – oraz w powierzchniowych wodach płynących – w odniesieniu do obwodów rybackich; 7) żurawie – w uprawach na gruntach ornych i płodach rolnych; 8) gęsi gęgawy – w uprawach na gruntach ornych i płodach rolnych; 9) gęsi zbożowe – w uprawach na gruntach ornych i płodach rolnych; 10) gęsi krótkodziobe – w uprawach na gruntach ornych i płodach rolnych; 11) gęsi białoczelne – w uprawach na gruntach ornych i płodach rolnych;~~
+  - 12) **gęsi tundrowe – w uprawach na gruntach ornych i płodach rolnych;**
+  - 13) gęsi małe – w uprawach na gruntach ornych i płodach rolnych;
+  - 14) łabędzie nieme – w uprawach na gruntach ornych i płodach rolnych;
+  - 15) łabędzie czarnodziobe – w uprawach na gruntach ornych i płodach rolnych;
+  - 16) łabędzie krzykliwe – w uprawach na gruntach ornych i płodach rolnych;
+  - 17) kruki – w uprawach na gruntach ornych i płodach rolnych;
+  - 18) gawrony – w uprawach na gruntach ornych i płodach rolnych;
+  - 19) wrony siwe – w uprawach na gruntach ornych i płodach rolnych;
+  - 20) kawki – w uprawach na gruntach ornych i płodach rolnych;
+  - 21) sroki – w uprawach na gruntach ornych i płodach rolnych;
+  - 22) sójki – w uprawach na gruntach ornych i płodach rolnych;
+  - 23) orzechówki – w uprawach na gruntach ornych i płodach rolnych;
+  - 24) czaple siwe – w stawach przeznaczonych do chowu i hodowli ryb – w odniesieniu do akwakultury – oraz w powierzchniowych wodach płynących – w odniesieniu do obwodów rybackich;
+  - 25) czaple białe – w stawach przeznaczonych do chowu i hodowli ryb – w odniesieniu do akwakultury – oraz w powierzchniowych wodach płynących – w odniesieniu do obwodów rybackich.>
 - 2. Odpowiedzialność, o której mowa w ust. 1, nie obejmuje utraconych korzyści.
-- 3. Oględzin i szacowania szkód, o których mowa w ust. 1, a także ustalania wysokości odszkodowania i jego wypłaty, dokonuje regionalny dyrektor ochrony środowiska, a na obszarze parku narodowego dyrektor tego parku.
-- 4. Właściciele lub użytkownicy gospodarstw rolnych i leśnych mogą współdziałać z regionalnym dyrektorem ochrony środowiska, a na obszarze parku narodowego – z dyrektorem tego parku, w zakresie sposobów zabezpieczania upraw i płodów rolnych, lasów oraz zwierząt gospodarskich przed szkodami powodowanymi przez zwierzęta, o których mowa w ust. 1.
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1686): nowe brzmienie ust. 3 i dodany ust. 3a w art. 126*
+
+- 3. ~~[Oględzin i szacowania szkód, o których mowa w ust. 1, a także ustalania wysokości odszkodowania i jego wypłaty, dokonuje regionalny dyrektor ochrony środowiska, a na obszarze parku narodowego dyrektor tego parku.]~~
+- 3. **<Oględzin i szacowania szkód, o których mowa w ust. 1 pkt 1–5, a także ustalania wysokości odszkodowania i jego wypłaty, dokonuje regionalny dyrektor ochrony środowiska, a na obszarze parku narodowego dyrektor tego parku.>**
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1686): nowe brzmienie ust. 3 i dodany ust. 3a w art. 126*
+
+- 3a. **<Oględzin i szacowania szkód, o których mowa w ust. 1 pkt 6–25, a także ustalania wysokości odszkodowania i jego wypłaty, dokonuje dyrektor oddziału terenowego Krajowego Ośrodka Wsparcia Rolnictwa ze środków pozostających w dyspozycji Krajowego Ośrodka Wsparcia Rolnictwa.>**
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1686): zmiana w ust. 4 w art. 126*
+
+- 4. Właściciele lub użytkownicy gospodarstw rolnych i leśnych mogą współdziałać z regionalnym dyrektorem ochrony środowiska, a na obszarze parku narodowego – z dyrektorem tego parku, w zakresie sposobów zabezpieczania upraw i płodów rolnych, lasów oraz zwierząt gospodarskich przed szkodami ~~[powodowanymi przez zwierzęta, o których mowa w ust. 1]~~ **<, za których szacowanie jest odpowiedzialny odpowiednio regionalny dyrektor ochrony środowiska albo dyrektor parku narodowego>**.
 - 5. Współdziałanie, o którym mowa w ust. 4, może obejmować budowę urządzeń lub wykonanie zabiegów zapobiegających szkodom, finansowane z budżetu właściwego miejscowo dyrektora parku narodowego lub regionalnego dyrektora ochrony środowiska, w ramach zawartych umów cywilnoprawnych.
 - 6. Odszkodowanie nie przysługuje:
   - 1) osobom, którym przydzielono grunty stanowiące własność Skarbu Państwa;
@@ -2514,12 +2544,37 @@ oświadczenia”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności k
     - a) powstałe w mieniu Skarbu Państwa, z wyłączeniem mienia oddanego do gospodarczego korzystania na podstawie Kodeksu cywilnego,
     - b) nieprzekraczające w ciągu roku wartości 100 kg żyta w przeliczeniu na jeden hektar uprawy,
     - c) w uprawach rolnych założonych z naruszeniem powszechnie stosowanych wymogów agrotechnicznych,
-    - d) wyrządzone przez wilki, niedźwiedzie lub rysie w pogłowiu zwierząt gospodarskich pozostawionych, w okresie od zachodu do wschodu słońca, bez bezpośredniej opieki.
-- 7. Szkody wyrządzone przez zwierzęta łowne, występujące w parkach narodowych, strefach ochronnych zwierząt łownych oraz w rezerwatach przyrody szacuje się oraz dokonuje wypłaty odszkodowań według zasad określonych w rozdziale 9 ustawy z dnia 13 października 1995 r. – Prawo łowieckie.
-- 8. Szacowanie szkód wyrządzonych przez zwierzęta łowne w strefie ochronnej zwierząt łownych należy do zadań Służby Parku Narodowego, a w rezerwatach przyrody – do sprawującego nadzór nad rezerwatem.
-- 9. Odszkodowania za szkody spowodowane przez zwierzęta łowne w parku narodowym oraz strefie ochronnej zwierząt łownych są pokrywane ze środków parku narodowego, a za szkody spowodowane w rezerwatach przyrody – ze środków regionalnej dyrekcji ochrony środowiska.
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1686): nowe brzmienie lit. d w pkt 3 w ust. 6 oraz ust. 7-9 w art. 126*
+
+    - d) ~~[wyrządzone przez wilki, niedźwiedzie lub rysie w pogłowiu zwierząt gospodarskich pozostawionych, w okresie od zachodu do wschodu słońca, bez bezpośredniej opieki.]~~
+    - d) **<wyrządzone przez wilki, niedźwiedzie lub rysie w pogłowiu zwierząt gospodarskich pozostawionych, w okresie od zachodu do wschodu słońca, bez nadzoru lub właściwego zastosowania zabezpieczeń, o których mowa w ust. 4.>**
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1686): nowe brzmienie lit. d w pkt 3 w ust. 6 oraz ust. 7-9 w art. 126*
+
+- 7. ~~[Szkody wyrządzone przez zwierzęta łowne, występujące w parkach narodowych, strefach ochronnych zwierząt łownych oraz w rezerwatach przyrody szacuje się oraz dokonuje wypłaty odszkodowań według zasad określonych w rozdziale 9 ustawy z dnia 13 października 1995 r. – Prawo łowieckie.]~~
+- 7. **<Szkody wyrządzone przez zwierzęta łowne, z wyłączeniem szkód wyrządzonych przez gatunki zwierząt łownych wymienione w ust. 1, występujące w parkach narodowych, strefach ochronnych zwierząt łownych oraz w rezerwatach przyrody szacuje się oraz dokonuje wypłaty odszkodowań według zasad określonych w rozdziale 9 ustawy z dnia 13 października 1995 r.**
+  - – **Prawo łowieckie.>**
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1686): nowe brzmienie lit. d w pkt 3 w ust. 6 oraz ust. 7-9 w art. 126*
+
+- 8. ~~[Szacowanie szkód wyrządzonych przez zwierzęta łowne w strefie ochronnej zwierząt łownych należy do zadań Służby Parku Narodowego, a w rezerwatach przyrody – do sprawującego nadzór nad rezerwatem.]~~
+- 8. **<Szacowanie szkód wyrządzonych przez zwierzęta łowne, z wyłączeniem szkód wyrządzonych przez gatunki zwierząt łownych wymienionych w ust. 1, w strefie ochronnej zwierząt łownych należy do zadań Służby Parku Narodowego, a w rezerwatach przyrody – do sprawującego nadzór nad rezerwatem.>**
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1686): nowe brzmienie lit. d w pkt 3 w ust. 6 oraz ust. 7-9 w art. 126*
+
+- 9. ~~[Odszkodowania za szkody spowodowane przez zwierzęta łowne w parku narodowym oraz strefie ochronnej zwierząt łownych są pokrywane ze środków parku narodowego, a za szkody spowodowane w rezerwatach przyrody – ze środków regionalnej dyrekcji ochrony środowiska.]~~
+- 9. **<Odszkodowania za szkody spowodowane przez zwierzęta łowne, z wyłączeniem szkód wyrządzonych przez gatunki zwierząt łownych wymienionych w ust. 1, w parku narodowym oraz strefie ochronnej zwierząt łownych są pokrywane ze środków parku narodowego, a za szkody spowodowane w rezerwatach przyrody – ze środków regionalnej dyrekcji ochrony środowiska.>**
 - 10. W sprawach spornych dotyczących wysokości odszkodowań za szkody wyrządzone przez zwierzęta, o których mowa w ust. 1, orzekają sądy powszechne.
-- 11. Minister właściwy do spraw środowiska w porozumieniu z ministrem właściwym do spraw rolnictwa i ministrem właściwym do spraw rybołówstwa określi, w drodze rozporządzenia, tryb postępowania przy szacowaniu szkód oraz sposób wypłaty odszkodowań za szkody, o których mowa w ust. 1, a także wzory dokumentów dotyczących szacowania szkód i wyliczania odszkodowań oraz terminy zgłoszenia i szacowania szkody, kierując się potrzebą dokonywania oceny rzeczywistej szkody oraz przyjęcia wysokości wyceny szkody według cen rynkowych.
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1686): nowe brzmienie ust. 11 i dodany ust. 11a w art. 126*
+
+- 11. ~~[Minister właściwy do spraw środowiska w porozumieniu z ministrem właściwym do spraw rolnictwa i ministrem właściwym do spraw rybołówstwa określi, w drodze rozporządzenia, tryb postępowania przy szacowaniu szkód oraz sposób wypłaty odszkodowań za szkody, o których mowa w ust. 1, a także wzory dokumentów dotyczących szacowania szkód i wyliczania odszkodowań oraz terminy zgłoszenia i szacowania szkody, kierując się potrzebą dokonywania oceny rzeczywistej szkody oraz przyjęcia wysokości wyceny szkody według cen rynkowych.]~~
+- 11. **<Minister właściwy do spraw środowiska w porozumieniu z ministrem właściwym do spraw rolnictwa i ministrem właściwym do spraw rybołówstwa określi, w drodze rozporządzenia, tryb postępowania przy szacowaniu szkód, za których szacowanie jest odpowiedzialny regionalny dyrektor ochrony środowiska albo dyrektor parku narodowego, oraz sposób wypłaty odszkodowań za te szkody, a także wzory dokumentów dotyczących szacowania tych szkód i wyliczania za nie odszkodowań oraz terminy zgłoszenia i szacowania tych szkód, kierując się potrzebą dokonywania oceny rzeczywistej szkody oraz przyjęcia wysokości wyceny szkody według cen rynkowych.>**
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1686): nowe brzmienie ust. 11 i dodany ust. 11a w art. 126*
+
+- 11a. **<Minister właściwy do spraw rolnictwa w porozumieniu z ministrem właściwym do spraw środowiska i ministrem właściwym do spraw rybołówstwa określi, w drodze rozporządzenia, tryb postępowania przy szacowaniu szkód, za których szacowanie jest odpowiedzialny dyrektor oddziału terenowego Krajowego Ośrodka Wsparcia Rolnictwa, oraz sposób wypłaty odszkodowań za te szkody, a także wzory dokumentów dotyczących szacowania tych szkód i wyliczania za nie odszkodowań oraz terminy zgłoszenia i szacowania tych szkód, kierując się potrzebą dokonywania oceny szkody rzeczywistej oraz przyjęcia wysokości wyceny szkody według cen rynkowych.>**
 - 12. Rada Ministrów może określić, w drodze rozporządzenia, inne niż wymienione w ust. 1 gatunki zwierząt chronionych wyrządzających szkody, za które odpowiada Skarb Państwa, kierując się potrzebą utrzymania ochrony gatunkowej zwierząt zagrożonych wyginięciem i wyrządzających szkody w gospodarce człowieka.
 
 ## Rozdział 11 **Przepisy karne**
