@@ -35,8 +35,8 @@ jobs:
     env:
       POLISH_LAW_TOOLKIT_DATABASE_URL: postgresql+psycopg://postgres:probe@127.0.0.1:5432/sejm
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Biblioteka
