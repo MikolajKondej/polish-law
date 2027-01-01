@@ -415,7 +415,7 @@ karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje poucz
 **Art. 40.**
 
 - 1. Komornik ma prawo – za uprzednim powiadomieniem prezesa właściwego sądu rejonowego – do usprawiedliwionej nieobecności w związku z udokumentowanym wykonywaniem obowiązków w ramach organów samorządu komorniczego w maksymalnym wymiarze 10 dni w roku.
-- 2. Prezes właściwego sądu rejonowego wyraża zgodę na dodatkową nieobecność komornika w związku z udokumentowanym wykonywaniem obowiązków w Krajowej Radzie Komorniczej, komisji dyscyplinarnej, komisji lub zespołach właś- ciwych w sprawach egzaminu wstępnego na aplikację, zwanego dalej „egzaminem
+- 2. Prezes właściwego sądu rejonowego wyraża zgodę na dodatkową nieobecność komornika w związku z udokumentowanym wykonywaniem obowiązków w Krajowej Radzie Komorniczej, komisji dyscyplinarnej, komisji lub zespołach właściwych w sprawach egzaminu wstępnego na aplikację, zwanego dalej „egzaminem
 wstępnym”, i egzaminu komorniczego, obowiązków komornika wizytatora lub przewodniczącego rady izby komorniczej.
 
 **Art. 41.**

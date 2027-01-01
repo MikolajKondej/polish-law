@@ -9,7 +9,7 @@
   "data_ogloszenia": "2018-06-15",
   "data_wejscia_w_zycie": "2018-08-25",
   "data_ostatniej_zmiany": "2024-03-14T21:18:16",
-  "stan_na": null,
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 865.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20181546Lj.pdf",
@@ -25,5 +25,7 @@
       "tekst": "Ustawa została ogłoszona w dniu 10 sierpnia 2018 r."
     }
   ],
-  "noty_na_marginesie": []
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 865."
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-31T08:12:49+00:00",
+  "wygenerowano": "2027-01-01T15:44:03+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -52,7 +52,7 @@
       "md": "akty/DU/2013/1291/akt.md",
       "json": "akty/DU/2013/1291/akt.json",
       "jednostki": "akty/DU/2013/1291/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2013/1304",
@@ -103,7 +103,7 @@
       "md": "akty/DU/2013/1650/akt.md",
       "json": "akty/DU/2013/1650/akt.json",
       "jednostki": "akty/DU/2013/1650/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2013/21",
@@ -113,14 +113,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2013,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1328, 1605.",
-      "jednostek": 2851,
-      "sha256": "78a146ead34dd1e6d2d6e4d12b8e37271fff349e5b577516e7fd738041617c35",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1328, 1605, 1754.",
+      "jednostek": 2878,
+      "sha256": "f1f1b245bfe9640333dcbd2afd8dec29c3c7c7464369a47668a388f7331207ad",
       "katalog": "akty/DU/2013/21",
       "md": "akty/DU/2013/21/akt.md",
       "json": "akty/DU/2013/21/akt.json",
       "jednostki": "akty/DU/2013/21/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2013/403",
@@ -181,9 +181,9 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2013,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 619.",
-      "jednostek": 867,
-      "sha256": "ac1aeff7c4eb77e538e4abfa612280c6750baa7ce08a8d326c8bdbaac1ac2987",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 619, 1605, 1754.",
+      "jednostek": 887,
+      "sha256": "941ab40fa41c982b3b347bc512abd4f3bbef63af6d1faad3edf4c29f2ec97722",
       "katalog": "akty/DU/2013/888",
       "md": "akty/DU/2013/888/akt.md",
       "json": "akty/DU/2013/888/akt.json",

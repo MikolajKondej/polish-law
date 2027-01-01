@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-31T08:12:49+00:00",
+  "wygenerowano": "2027-01-01T15:44:03+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -154,7 +154,7 @@
       "md": "akty/DU/2015/1322/akt.md",
       "json": "akty/DU/2015/1322/akt.json",
       "jednostki": "akty/DU/2015/1322/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2015/1348",
@@ -266,9 +266,9 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2015,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 573, z 2026 r. poz. 176.",
-      "jednostek": 788,
-      "sha256": "eaad1104cf357697f60c8766109a7cc03bb2678b09b6166047a50203a7f6ebef",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 573, z 2026 r. poz. 176, 1605, 1754.",
+      "jednostek": 801,
+      "sha256": "1fff6f755ca879b7d0864a2bbfbcce507ad97fb3fa583ccecc0e104dac8740d0",
       "katalog": "akty/DU/2015/1688",
       "md": "akty/DU/2015/1688/akt.md",
       "json": "akty/DU/2015/1688/akt.json",
@@ -596,7 +596,7 @@
       "md": "akty/DU/2015/978/akt.md",
       "json": "akty/DU/2015/978/akt.json",
       "jednostki": "akty/DU/2015/978/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     }
   ]
 }

@@ -8,7 +8,7 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2011-08-18",
   "data_wejscia_w_zycie": "2012-01-25",
-  "data_ostatniej_zmiany": "2026-11-17T00:00:00",
+  "data_ostatniej_zmiany": "2026-12-11T00:00:00",
   "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 529.",
   "tekst": {
     "rodzaj": "ujednolicony",
@@ -16,7 +16,7 @@
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1368/text/U/D20111368Lj.pdf",
     "sha256": "991fdc83879b9300387f14717feea42bec748b5aed44960ddb19c262020e5e85",
     "strony": 149,
-    "jednostek": 1544
+    "jednostek": 1545
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [

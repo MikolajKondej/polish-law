@@ -8,7 +8,7 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2018-03-01",
   "data_wejscia_w_zycie": "2018-07-13",
-  "data_ostatniej_zmiany": "2026-10-08T13:23:07",
+  "data_ostatniej_zmiany": "2026-12-29T00:00:00",
   "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 644, 1669, z 2026 r. poz. 875, 1206.",
   "tekst": {
     "rodzaj": "ujednolicony",
@@ -16,7 +16,7 @@
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2018/723/text/U/D20180723Lj.pdf",
     "sha256": "01e3d1bea1da770f8c32526322c09e49d50845ad4d3ca0899ce6f006392ce683",
     "strony": 135,
-    "jednostek": 1550
+    "jednostek": 1551
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [

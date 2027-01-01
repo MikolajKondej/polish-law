@@ -541,7 +541,7 @@ farmaceuty” oraz rodzaje zabezpieczenia przed przerobieniem, podrobieniem lub 
 **Art. 45.**
 
 - 1. Szkolenie specjalizacyjne realizują uczelnie, które prowadzą studia na kierunku farmacja, po uzyskaniu akredytacji, zwane dalej „jednostkami
-szkolącymi”, udzielonej przez dyrektora Centrum Medycznego Kształcenia Po- dyplomowego, zwanego dalej „CMKP”.
+szkolącymi”, udzielonej przez dyrektora Centrum Medycznego Kształcenia Podyplomowego, zwanego dalej „CMKP”.
 - 2. Akredytacja może zostać udzielona uczelni, która:
   - 1) powołała kierownika, zwanego dalej „kierownikiem jednostki szkolącej”;
   - 2) powołała zespół do spraw kształcenia podyplomowego;

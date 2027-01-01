@@ -481,8 +481,7 @@ zasadami godności i uczciwości.”. Składający ślubowanie może dodać na k
 - 4. Do radcy zatrudnionego na podstawie umowy o pracę stosuje się odpowiednio przepisy dotyczące radcy mianowanego, z wyłączeniem przepisów art. 73–75 i rozdziału 9.
 
 **Art. 56.** Przed nawiązaniem stosunku pracy radca składa wobec Prezesa Prokuratorii Generalnej ślubowanie według następującej roty: „Ślubuję uroczyście
-służyć wiernie Rzeczypospolitej Polskiej, stać na straży Jej praw i interesów, obo-
-wiązki swoje wypełniać sumiennie, zachować w tajemnicy informacje mi
+służyć wiernie Rzeczypospolitej Polskiej, stać na straży Jej praw i interesów, obowiązki swoje wypełniać sumiennie, zachować w tajemnicy informacje mi
 powierzone, a w postępowaniu kierować się zasadami godności i uczciwości.”. Składający ślubowanie może dodać na końcu zwrot: „Tak mi dopomóż Bóg.”.
 
 **Art. 57.** Radca wypełnia obowiązki wynikające ze ślubowania, w szczególności przez:

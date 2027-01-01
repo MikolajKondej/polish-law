@@ -9,7 +9,7 @@
   "data_ogloszenia": "2016-12-15",
   "data_wejscia_w_zycie": "2017-01-01",
   "data_ostatniej_zmiany": "2024-03-14T21:31:28",
-  "stan_na": null,
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 829.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20162176Lj.pdf",
@@ -25,5 +25,7 @@
       "tekst": "Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2019 r. poz. 1622, 1649, 2020 i 2473 oraz z 2020 r. poz. 284, 374, 568 i 695."
     }
   ],
-  "noty_na_marginesie": []
+  "noty_na_marginesie": [
+    "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 829."
+  ]
 }

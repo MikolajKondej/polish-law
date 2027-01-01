@@ -1267,7 +1267,7 @@ trzecimi niebędącymi stronami umów międzynarodowych”;
 **Art. 126.**
 
 - 1. Zamawiający przed wyborem najkorzystniejszej oferty wzywa wykonawcę, którego oferta została najwyżej oceniona, do złożenia w wyznaczonym terminie, niekrótszym niż 10 dni, aktualnych na dzień złożenia podmiotowych środków dowodowych.
-- 2. Jeżeli jest to niezbędne do zapewnienia odpowiedniego przebiegu postępowania o udzielenie zamówienia, zamawiający może na każdym etapie postępowania, w tym na etapie składania wniosków o dopuszczenie do udziału w po-stępowaniu lub niezwłocznie po ich złożeniu, wezwać wykonawców do złożenia wszystkich lub niektórych podmiotowych środków dowodowych aktualnych na dzień ich złożenia.
+- 2. Jeżeli jest to niezbędne do zapewnienia odpowiedniego przebiegu postępowania o udzielenie zamówienia, zamawiający może na każdym etapie postępowania, w tym na etapie składania wniosków o dopuszczenie do udziału w postępowaniu lub niezwłocznie po ich złożeniu, wezwać wykonawców do złożenia wszystkich lub niektórych podmiotowych środków dowodowych aktualnych na dzień ich złożenia.
 - 3. Jeżeli zachodzą uzasadnione podstawy do uznania, że złożone uprzednio podmiotowe środki dowodowe nie są już aktualne, zamawiający może w każdym czasie wezwać wykonawcę lub wykonawców do złożenia wszystkich lub niektórych podmiotowych środków dowodowych aktualnych na dzień ich złożenia.
 
 **Art. 127.**
@@ -3679,7 +3679,7 @@ trzecimi niebędącymi stronami umów międzynarodowych”;
 **Art. 430.**
 
 - 1. W przypadku gdy zamawiający określił wymagania w zakresie podwykonawstwa dotyczące stosowania procedury, o której mowa w art. 409 ust. 1 pkt 3, albo nałożył na wykonawców obowiązek, o którym mowa w art. 409 ust. 1 pkt 4, za podwykonawcę nie uznaje się:
-  - 1) podmiotu, na który wykonawca może wywierać, bezpośrednio lub pośrednio, dominujący wpływ, podmiotu, który może wywierać dominujący wpływ na wykonawcę, podmiotu, który jako wykonawca podlega dominującemu wpływo-wi innego podmiotu w wyniku stosunku własności, udziału finansowego lub zasad określających jego działanie, w związku z:
+  - 1) podmiotu, na który wykonawca może wywierać, bezpośrednio lub pośrednio, dominujący wpływ, podmiotu, który może wywierać dominujący wpływ na wykonawcę, podmiotu, który jako wykonawca podlega dominującemu wpływowi innego podmiotu w wyniku stosunku własności, udziału finansowego lub zasad określających jego działanie, w związku z:
     - a) posiadaniem ponad połowy udziałów lub akcji podmiotu pozostającego pod dominującym wpływem lub
     - b) posiadaniem ponad połowy głosów wynikających z udziałów lub akcji tego podmiotu, lub
     - c) prawem do powoływania ponad połowy składu organu zarządzającego lub nadzorczego tego podmiotu;
@@ -3942,7 +3942,7 @@ trzecimi niebędącymi stronami umów międzynarodowych”;
 **Art. 457.**
 
 - 1. Umowa podlega unieważnieniu, jeżeli zamawiający:
-  - 1) z naruszeniem ustawy udzielił zamówienia, zawarł umowę ramową lub ustanowił dynamiczny system zakupów bez uprzedniego zamieszczenia w Biuletynie Zamówień Publicznych albo przekazania Urzędowi Publikacji Unii Europejskiej ogłoszenia wszczynającego postępowanie lub bez wymaganego ogłoszenia zmieniającego ogłoszenie wszczynające postępowanie, jeżeli zmiany miały znaczenie dla sporządzenia wniosków o dopuszczenie do udziału w po-stępowaniu albo ofert;
+  - 1) z naruszeniem ustawy udzielił zamówienia, zawarł umowę ramową lub ustanowił dynamiczny system zakupów bez uprzedniego zamieszczenia w Biuletynie Zamówień Publicznych albo przekazania Urzędowi Publikacji Unii Europejskiej ogłoszenia wszczynającego postępowanie lub bez wymaganego ogłoszenia zmieniającego ogłoszenie wszczynające postępowanie, jeżeli zmiany miały znaczenie dla sporządzenia wniosków o dopuszczenie do udziału w postępowaniu albo ofert;
   - 2) zawarł umowę z naruszeniem art. 264 lub art. 308 ust. 2 lub 3 lub art. 421 ust. 1 lub 2 albo art. 577, jeżeli uniemożliwiło to Krajowej Izbie Odwoławczej uwzględnienie odwołania przed zawarciem umowy;
   - 3) zawarł umowę przed upływem terminu, o którym mowa w art. 216 ust. 2;
   - 4) z naruszeniem art. 314 ust. 1 pkt 3, ust. 3 i 4, art. 315 lub art. 422 ust. 2 lub 3 udzielił zamówienia objętego umową ramową;

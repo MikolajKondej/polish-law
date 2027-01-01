@@ -980,7 +980,7 @@ Bóg”.
 
 **Art. 116.**
 
-- § 1. Kadencje rzeczników dyscyplinarnych sędziów sądów powszechnych, rzeczników dyscyplinarnych sędziów sądów wojskowych i ich zastępców, powołanych na podstawie przepisów ustawy zmienianej w art. 106 i usta-wy zmienianej w art. 108, w brzmieniu dotychczasowym, wygasają po upływie 30 dni od dnia wejścia w życie niniejszej ustawy.
+- § 1. Kadencje rzeczników dyscyplinarnych sędziów sądów powszechnych, rzeczników dyscyplinarnych sędziów sądów wojskowych i ich zastępców, powołanych na podstawie przepisów ustawy zmienianej w art. 106 i ustawy zmienianej w art. 108, w brzmieniu dotychczasowym, wygasają po upływie 30 dni od dnia wejścia w życie niniejszej ustawy.
 - § 2. Rzecznicy dyscyplinarni i ich zastępcy, o których mowa w § 1, pełnią obowiązki do czasu powołania rzeczników dyscyplinarnych i ich zastępców na podstawie przepisów ustawy zmienianej w art. 106 i ustawy zmienianej w art. 108, w brzmieniu nadanym niniejszą ustawą.
 
 **Art. 117.**

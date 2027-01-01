@@ -2625,7 +2625,7 @@ kształcenia zawodowego i ustawicznego”.
 - 22. Opiekunem stażu uczniowskiego może być osoba spełniająca warunek określony w art. 120 ust. 3a. Spełnienie tego warunku jest potwierdzane oświadczeniem opiekuna stażu uczniowskiego.
 - 23. Podmiot przyjmujący na staż uczniowski zapewnia uczniowi stanowisko pracy wyposażone w niezbędne urządzenia, sprzęt, narzędzia, materiały i dokumentację techniczną, uwzględniające wymagania bezpieczeństwa i higieny pracy, a także bezpieczne i higieniczne warunki odbywania stażu uczniowskiego na zasadach dotyczących pracowników określonych w odrębnych przepisach, w tym w zależności od rodzaju zagrożeń związanych z odbywaniem tego stażu – odpowiednie środki ochrony indywidualnej. Ponadto podmiot ten zapewnia w szczególności:
   - 1) pomieszczenia do przechowywania odzieży i obuwia roboczego oraz środków ochrony indywidualnej;
-  - 2) dostęp do urządzeń higieniczno-sanitarnych oraz pomieszczeń socjalnobytowych;
+  - 2) dostęp do urządzeń higieniczno-sanitarnych oraz pomieszczeń socjalno-bytowych;
   - 3) dietę na zasadach uzgodnionych z armatorem – w przypadku uczniów odbywającym staż uczniowski na statkach morskich i śródlądowych;
   - 4) świadczenia na zasadach określonych dla załóg statków – w przypadku uczniów odbywających staż uczniowski na statkach morskich i śródlądowych, wyokrętowanych ze statku za granicą wskutek wypadku lub choroby.
 - 24. Podmiot przyjmujący na staż uczniowski jest obowiązany wystawić na piśmie zaświadczenie o odbyciu stażu uczniowskiego, które określa w szczególności okres odbytego stażu uczniowskiego, rodzaj realizowanych zadań i umiejętności nabyte w czasie odbywania stażu uczniowskiego.

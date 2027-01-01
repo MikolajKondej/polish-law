@@ -683,7 +683,7 @@ postępowania cywilnego”, o postępowaniu w sprawach z zakresu regulacji energ
 
 **Art. 22.**
 
-- 1. Operator systemu dystrybucyjnego elektroenergetycznego oraz operator systemu dystrybucyjnego gazowego, do których sieci została przyłączona instalacja, o której mowa w art. 20 ust. 1, przekazują Dyrektorowi Generalnemu Kra- jowego Ośrodka Wsparcia Rolnictwa, zwanemu dalej „Dyrektorem Generalnym
+- 1. Operator systemu dystrybucyjnego elektroenergetycznego oraz operator systemu dystrybucyjnego gazowego, do których sieci została przyłączona instalacja, o której mowa w art. 20 ust. 1, przekazują Dyrektorowi Generalnemu Krajowego Ośrodka Wsparcia Rolnictwa, zwanemu dalej „Dyrektorem Generalnym
 KOWR”, sprawozdania półroczne zawierające informacje dotyczące odpowiednio:
   – w terminie do końca miesiąca następującego po upływie półrocza.
   - 1) ilości energii elektrycznej z biogazu rolniczego wprowadzonej do sieci dystrybucyjnej elektroenergetycznej należącej do operatora tej sieci przez poszczególnych wytwórców energii elektrycznej w mikroinstalacji,
@@ -1285,8 +1285,7 @@ GUS”, ogłoszonym w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor 
 
 **Art. 40.**
 
-- 1. Obowiązek zakupu energii elektrycznej, o którym mowa w art. 41 ust. 1, art. 42 ust. 1, art. 70c ust. 2 oraz art. 92 ust. 1, wykonuje wyznaczony przez Prezesa URE sprzedawca energii elektrycznej, zwany dalej „sprzedawcą zobo-
-wiązanym”, na podstawie umowy, o której mowa w art. 5 ustawy – Prawo energetyczne.
+- 1. Obowiązek zakupu energii elektrycznej, o którym mowa w art. 41 ust. 1, art. 42 ust. 1, art. 70c ust. 2 oraz art. 92 ust. 1, wykonuje wyznaczony przez Prezesa URE sprzedawca energii elektrycznej, zwany dalej „sprzedawcą zobowiązanym”, na podstawie umowy, o której mowa w art. 5 ustawy – Prawo energetyczne.
 - 1¹. W przypadku gdy umowa, o której mowa w art. 5 ustawy – Prawo energetyczne, stanowi podstawę realizacji obowiązku zakupu energii elektrycznej, o którym mowa w art. 41 ust. 1, art. 42 ust. 1, art. 70c ust. 2 lub art. 92 ust. 1, od wytwórcy energii elektrycznej z biogazu rolniczego, o którym mowa w art. 19 ust. 1, umowa ta zawiera jego numer identyfikacyjny, o którym mowa w art. 12 ust. 1 ustawy z dnia 18 grudnia 2003 r. o krajowym systemie ewidencji producentów, ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności.
 - 1a. Sprzedawca zobowiązany, o którym mowa w ust. 1, ma obowiązek dokonać rozliczenia, o którym mowa w art. 4 ust. 1–3 oraz w art. 38c ust. 3, chyba że rozliczenia dokonuje sprzedawca wybrany przez prosumenta energii odnawialnej, prosumenta zbiorowego energii odnawialnej lub prosumenta wirtualnego energii odnawialnej lub spółdzielnię energetyczną, na podstawie umowy kompleksowej lub umowy sprzedaży.
 - 1aa. Sprzedawcą wybranym, o którym mowa w ust. 1a, może być także sprzedawca zobowiązany.
@@ -2782,7 +2781,7 @@ odpowiednio dla biopłynów lub paliw z biomasy;
   - 4) potrzebę zapewnienia zrównoważonego gospodarowania zasobami wodnymi;
   - 5) cele gospodarcze i społeczne, w tym udział wykorzystywanych technologii do wytwarzania energii lub paliw z odnawialnych źródeł energii w tworzeniu nowych miejsc pracy;
   - 6) potrzebę efektywnego wykorzystania energii pierwotnej uzyskanej w wyniku jednoczesnego wytwarzania energii elektrycznej, ciepła, chłodu, lub paliw pochodzących ze źródeł odnawialnych.
-- 7. Przy określaniu maksymalnej ceny, o której mowa w ust. 5 pkt 4, minister właściwy do spraw klimatu bierze pod uwagę, że cena referencyjna w aukcji interwencyjnej przeprowadzanej w latach 2016–2018 dla wszystkich instalacji od-nawialnego źródła energii wykorzystujących wyłącznie biogaz rolniczy do wytwarzania energii elektrycznej, wynosi nie mniej niż 550 zł/MWh.
+- 7. Przy określaniu maksymalnej ceny, o której mowa w ust. 5 pkt 4, minister właściwy do spraw klimatu bierze pod uwagę, że cena referencyjna w aukcji interwencyjnej przeprowadzanej w latach 2016–2018 dla wszystkich instalacji odnawialnego źródła energii wykorzystujących wyłącznie biogaz rolniczy do wytwarzania energii elektrycznej, wynosi nie mniej niż 550 zł/MWh.
 - 8. W aukcji, o której mowa w ust. 4, mogą wziąć udział wytwórcy, którzy uzyskali potwierdzenie przyjęcia deklaracji, o którym mowa w art. 71 ust. 4, oraz wytwórcy, którzy uzyskali zaświadczenie o dopuszczeniu do aukcji, o którym mowa w art. 76 ust. 1.
 - 9. W przypadku gdy aukcję wygra wytwórca, który złożył deklarację o przystąpieniu do aukcji:
   – przepisów art. 41–69 nie stosuje się do energii elektrycznej wytworzonej w instalacji odnawialnego źródła energii, w której ma zostać wytworzona energia elektryczna objęta ofertą, od dnia, o którym mowa w informacji przekazanej Prezesowi URE na podstawie art. 83 ust. 1 pkt 2, a w przypadku wytwórców, którzy nie przekazali tej informacji, od dnia, o którym mowa w art. 79 ust. 3 pkt 8 lit. b.
@@ -4818,7 +4817,7 @@ ważności certyfikatu są kompletne i zgodne z prawdą.”; klauzula ta zastęp
   - 2) potwierdzającą zgodność planowanej inwestycji z ustaleniami planu obszarów przyspieszonego rozwoju OZE, w tym z przyjętymi środkami łagodzącymi;
   - 3) o dodatkowych środkach łagodzących przewidzianych przez inwestora.
 - 6. Po otrzymaniu zgłoszenia, o którym mowa w ust. 4, regionalny dyrektor ochrony środowiska niezwłocznie udostępnia informację o zgłoszeniu na stronie Biuletynu Informacji Publicznej wraz z podaniem miejsca, rodzaju oraz charakterystycznych elementów planowanej inwestycji.
-- 7. Do zgłoszenia, o którym mowa w ust. 4, stosuje się przepisy działu II rozdziału 8a ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, przy czym regionalny dyrektor ochrony środowiska może z urzędu, przed upływem terminu, o którym mowa w ust. 3, wydać zaświadczenie o milczącym załatwieniu sprawy, o którym mowa w art. 122f ust. 3 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego. Wydanie za-świadczenia wyłącza możliwość wniesienia sprzeciwu, o którym mowa w ust. 9, oraz uprawnia do wystąpienia z wnioskiem o wydanie decyzji o pozwoleniu na budowę albo dokonania zgłoszenia budowy lub wykonywania innych robót budowlanych dla inwestycji, o której mowa w ust. 1.
+- 7. Do zgłoszenia, o którym mowa w ust. 4, stosuje się przepisy działu II rozdziału 8a ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, przy czym regionalny dyrektor ochrony środowiska może z urzędu, przed upływem terminu, o którym mowa w ust. 3, wydać zaświadczenie o milczącym załatwieniu sprawy, o którym mowa w art. 122f ust. 3 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego. Wydanie zaświadczenia wyłącza możliwość wniesienia sprzeciwu, o którym mowa w ust. 9, oraz uprawnia do wystąpienia z wnioskiem o wydanie decyzji o pozwoleniu na budowę albo dokonania zgłoszenia budowy lub wykonywania innych robót budowlanych dla inwestycji, o której mowa w ust. 1.
 - 8. Regionalny dyrektor ochrony środowiska w terminach, o których mowa w ust. 3, może wzywać inwestora o przedstawienie dodatkowych, dostępnych informacji w celu dokonania oceny, czy inwestycja jest realizowana w sposób zgodny z planem obszarów przyspieszonego rozwoju OZE.
 - 9. Regionalny dyrektor ochrony środowiska, w drodze decyzji, wnosi sprzeciw w stosunku do zgłoszenia, o którym mowa w ust. 4, w przypadku:
   - 1) stwierdzenia, że planowana inwestycja jest niezgodna z postanowieniami planu obszarów przyspieszonego rozwoju OZE, na którym ma być realizowana;
@@ -5277,7 +5276,7 @@ mowa w pkt 1.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności k
 
 - 1. Za pierwsze półrocze 2016 r. odbiorca przemysłowy, przedsiębiorstwo energetyczne, odbiorca końcowy oraz towarowy dom maklerski lub dom maklerski, o których mowa w ust. 2, w zakresie określonym w ust. 7, są obowiązani:
   – do dnia 30 czerwca 2017 r.
-  - 1) uzyskać i przedstawić do umorzenia Prezesowi URE świadectwo pochodzenia lub świadectwo pochodzenia biogazu rolniczego wydane odpowiednio dla energii elektrycznej lub biogazu rolniczego, wytworzonych w instalacjach od-nawialnego źródła energii znajdujących się na terytorium Rzeczypospolitej Polskiej lub zlokalizowanych w wyłącznej strefie ekonomicznej lub
+  - 1) uzyskać i przedstawić do umorzenia Prezesowi URE świadectwo pochodzenia lub świadectwo pochodzenia biogazu rolniczego wydane odpowiednio dla energii elektrycznej lub biogazu rolniczego, wytworzonych w instalacjach odnawialnego źródła energii znajdujących się na terytorium Rzeczypospolitej Polskiej lub zlokalizowanych w wyłącznej strefie ekonomicznej lub
   - 2) uiścić opłatę zastępczą, obliczoną w sposób określony w ust. 6
 - 2. Obowiązek, o którym mowa w ust. 1, wykonują:
   - 1) odbiorca przemysłowy, o którym mowa w art. 188 ust. 3, który w roku kalendarzowym poprzedzającym rok realizacji obowiązku zużył nie mniej niż 100 GWh energii elektrycznej, a także złożył oświadczenie, o którym mowa w art. 199 ust. 1;

@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2013-06-13",
   "data_wejscia_w_zycie": "2014-01-01",
-  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 619.",
+  "data_ostatniej_zmiany": "2026-12-31T10:22:14",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 619, 1605, 1754.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20130888Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2013/888/text/U/D20130888Lj.pdf",
-    "sha256": "ac1aeff7c4eb77e538e4abfa612280c6750baa7ce08a8d326c8bdbaac1ac2987",
-    "strony": 88,
-    "jednostek": 867
+    "sha256": "941ab40fa41c982b3b347bc512abd4f3bbef63af6d1faad3edf4c29f2ec97722",
+    "strony": 90,
+    "jednostek": 887
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -62,9 +62,11 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 619.",
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 619, 1605, 1754.",
+    "Nowe brzmienie pkt 1 w ust. 1 w art. 7 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1605).",
+    "Zmiana w ust. 4 w art. 7 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1605).",
     "Przepis uchylający ust. 5 w art. 29 wejdzie w życie z dn. 18.02.2027 r. (Dz. U. 2026 r. poz. 176).",
     "Przepis uchylający ust. 7 w art. 40g wejdzie w życie z dn. 18.02.2027 r. (Dz. U. 2026 r. poz. 176).",
-    "/88"
+    "/90"
   ]
 }

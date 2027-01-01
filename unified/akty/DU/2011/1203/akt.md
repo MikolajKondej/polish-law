@@ -493,7 +493,7 @@ w zapewnianiu bezpieczeństwa państwa poza granicami Rzeczypospolitej Polskiej�
 
 **Art. 36.**
 
-- 1. Weteran poszkodowany ma prawo do dodatku weterana poszkodowanego od miesiąca złożenia wniosku do właściwego organu emerytalnorentowego.
+- 1. Weteran poszkodowany ma prawo do dodatku weterana poszkodowanego od miesiąca złożenia wniosku do właściwego organu emerytalno-rentowego.
 - 2. Do wniosku, o którym mowa w ust. 1, załącza się decyzję o przyznaniu statusu weterana poszkodowanego albo jej odpis.
 - 3. Wniosek zawiera:
   - 1) imię i nazwisko zainteresowanego;
@@ -520,7 +520,7 @@ w zapewnianiu bezpieczeństwa państwa poza granicami Rzeczypospolitej Polskiej�
   - 1) weterana poszkodowanego pobierającego emeryturę lub rentę inwalidzką, lub rentę rodzinną – właściwy organ emerytalno-rentowy wypłacający świadczenie,
   - 2) weterana poszkodowanego-żołnierza nieposiadającego prawa do emerytury lub renty inwalidzkiej, lub renty rodzinnej – dyrektor Wojskowego Biura Emerytalnego w Warszawie,
   - 3) weterana poszkodowanego-funkcjonariusza, weterana poszkodowanego-funkcjonariusza ABW i weterana poszkodowanego-funkcjonariusza AW nieposiadającego prawa do emerytury lub renty inwalidzkiej, lub renty rodzinnej – organ emerytalny określony przez ministra właściwego do spraw wewnętrznych na podstawie art. 32 ust. 2a ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin
-- 5b. W przypadku ustalenia prawa do emerytury lub renty inwalidzkiej, lub renty rodzinnej wraz z ustaleniem i wypłatą dodatku weterana poszkodowanego właściwy organ emerytalno-rentowy przesyła informację o tym fakcie do organów emerytalnorentowych, o których mowa w ust. 5a pkt 2 i 3. Informacja zawiera imię, nazwisko i numer PESEL weterana poszkodowanego, a w przypadku osób nieposiadających numeru PESEL – imię, nazwisko oraz serię i numer dokumentu potwierdzającego tożsamość.
+- 5b. W przypadku ustalenia prawa do emerytury lub renty inwalidzkiej, lub renty rodzinnej wraz z ustaleniem i wypłatą dodatku weterana poszkodowanego właściwy organ emerytalno-rentowy przesyła informację o tym fakcie do organów emerytalno-rentowych, o których mowa w ust. 5a pkt 2 i 3. Informacja zawiera imię, nazwisko i numer PESEL weterana poszkodowanego, a w przypadku osób nieposiadających numeru PESEL – imię, nazwisko oraz serię i numer dokumentu potwierdzającego tożsamość.
 - 5c. Obowiązek określony w ust. 5b spoczywa również na weteranie poszkodowanym.
 - 6. Dodatek weterana poszkodowanego podlega waloryzacji poprzez ponowne obliczenie jego wysokości od kwoty najniższej emerytury, przy zastosowaniu właściwej dla ustalonego procentu uszczerbku na zdrowiu, stawki procentowej podstawy wymiaru, określonej w ust. 5.
 - 7. Waloryzacji, o której mowa w ust. 6, dokonuje właściwy do wypłaty dodatku weterana poszkodowanego organ emerytalno-rentowy w terminach przewidzianych w ustawie z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych.

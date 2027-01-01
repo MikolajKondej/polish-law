@@ -641,8 +641,7 @@ skarbowa”, a ich przekazanie następuje w trybie przewidzianym dla dokumentów
 
 **Art. 36.**
 
-- 1. Raportująca instytucja finansowa przekazuje Szefowi Krajowej Administracji Skarbowej informację o rachunkach nieudokumentowanych za okres roku kalendarzowego, zwaną dalej „informacją o rachunkach nieudokumento-
-wanych”, w terminie do dnia 30 czerwca roku następnego:
+- 1. Raportująca instytucja finansowa przekazuje Szefowi Krajowej Administracji Skarbowej informację o rachunkach nieudokumentowanych za okres roku kalendarzowego, zwaną dalej „informacją o rachunkach nieudokumentowanych”, w terminie do dnia 30 czerwca roku następnego:
   - 1) utworzoną na podstawie wzoru dokumentu elektronicznego zamieszczonego w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych;
   - 2) za pomocą oprogramowania interfejsowego, o którym mowa w art. 3 pkt 11 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne, którego adres jest zamieszczony w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych.
 - 2. Informacja o rachunkach nieudokumentowanych zawiera:
@@ -2020,7 +2019,7 @@ skarbowa”, a ich przekazanie następuje w trybie przewidzianym dla dokumentów
 - 1. Informację o rachunkach raportowanych oraz informację o rachunkach nieudokumentowanych za rok 2016 raportująca instytucja finansowa, o której mowa w art. 24 ust. 1 pkt 44, przekazuje w terminie do dnia 31 sierpnia 2017 r.
 - 2. Obowiązek przekazania informacji o rachunkach raportowanych za lata 2016 i 2017 obejmuje rachunki posiadane przez osoby z państw uczestniczących, o których mowa w art. 24 ust. 1 pkt 25 lit. b i c, wpisanych na listę ogłaszaną w obwieszczeniu, o którym mowa w ust. 3.
 - 3. Minister właściwy do spraw finansów publicznych ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor
-Polski”, w terminie do dnia 30 czerwca 2017 r., listę państw uczestniczących, o któ- rych mowa w art. 24 ust. 1 pkt 25 lit. b i c, objętych obowiązkiem raportowania za lata 2016 i 2017.
+Polski”, w terminie do dnia 30 czerwca 2017 r., listę państw uczestniczących, o których mowa w art. 24 ust. 1 pkt 25 lit. b i c, objętych obowiązkiem raportowania za lata 2016 i 2017.
 
 **Art. 99a.**
 

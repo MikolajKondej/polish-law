@@ -14,8 +14,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1738, z 2026 r. po
 
 **Art. 1.** Ustawa określa:
 
-- 1) w art. 2–14 zasady stosowania dopłat do oprocentowania kredytów bankowych udzielanych podmiotom, o których mowa w art. 2 ust. 2, które znalazły się w trudnej sytuacji finansowej w związku z ponoszeniem negatywnych konsekwencji ekonomicznych wynikających z rozprzestrzeniania się zakażeń wirusem SARS-CoV-2, powodującym chorobę zakaźną, zwaną dalej „COVID-
--19”, oraz działania podejmowane w celu zapobiegania i przeciwdziałania im oraz ich zwalczania;
+- 1) w art. 2–14 zasady stosowania dopłat do oprocentowania kredytów bankowych udzielanych podmiotom, o których mowa w art. 2 ust. 2, które znalazły się w trudnej sytuacji finansowej w związku z ponoszeniem negatywnych konsekwencji ekonomicznych wynikających z rozprzestrzeniania się zakażeń wirusem SARS-CoV-2, powodującym chorobę zakaźną, zwaną dalej „COVID-19”, oraz działania podejmowane w celu zapobiegania i przeciwdziałania im oraz ich zwalczania;
 - 2) w art. 15–25 zasady prowadzenia uproszczonego postępowania o zatwierdzenie układu w związku z występowaniem COVID-19.
 
 **Art. 2.**

@@ -103,11 +103,11 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 623, z 2025 r. poz
   - 2) programem postępowania naprawczego, o którym mowa w art. 72a ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych;
   - 3) planem naprawczym, o którym mowa w art. 312 ust. 2 ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej, lub krótkoterminowym planem finansowym, o którym mowa w art. 313 ust. 2 tej ustawy.
 
+*Zmiana od 1.01.2027 r. (Dz. U. 2025 poz. 1658): nowe brzmienia tyt. rozdz. 7 i dodany art. 12a*
+
 ## Rozdział 7 **[Zmiana w przepisach obowiązujących, przepisy przejściowe i przepis końcowy] < Zmiana w przepisach, przepisy epizodyczne i przejściowe oraz przepis końcowy >**
 
 **Art. 12.** (pominięty)
-
-*Zmiana od 1.01.2027 r. (Dz. U. 2025 poz. 1658): nowe brzmienia tyt. rozdz. 7 i dodany art. 12a*
 
 **Art. 12a.** **<W 2027 r. stawka podatku, o której mowa w art. 7 pkt 2, wynosi 0,0329 %. >**
 

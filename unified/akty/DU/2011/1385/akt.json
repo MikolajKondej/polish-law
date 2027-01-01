@@ -8,13 +8,13 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2011-09-16",
   "data_wejscia_w_zycie": "2011-11-18",
-  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1429.",
+  "data_ostatniej_zmiany": "2026-12-22T08:16:13",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1429, 1605.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20111385Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2011/1385/text/U/D20111385Lj.pdf",
-    "sha256": "3b72349d385747993b44934f9c909db6437b6b147776fad722409c332763686c",
+    "sha256": "8f03ace22202459bad239a60cf8716b42b15e40fe68a96e8bd3d4960d0d81e53",
     "strony": 133,
     "jednostek": 1220
   },
@@ -74,13 +74,14 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1429.",
+    "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1429, 1605.",
     "Zmiana w ust. 1 w życie z dn. U. z 2026 r. poz.",
     "Zmiana w zdaniu drugim w ust. 3 w życie z dn. U. z 2026 r. poz.",
     "Nowe brzmienie wejdzie w życie z (Dz. U. z 2026 r.",
-    "ust. 1 w art. 5e wejdzie w życie z dn. 1.01.2028 r. poz. 1123).",
-    "ust. 3 w art. 5e dn. 1.01.2028 r.",
     "Nowe brzmienie wejdzie w życie z (Dz. U. z 2026 r. poz. 1123).",
-    "Dodane ust. 3 i 4 życie z dn. U. z 2026 r. poz."
+    "ust. 1 w art. 5e dn. 1.01.2028 r. poz. 1123).",
+    "ust. 3 w art. 5e dn. 1.01.2028 r.",
+    "Dodane ust. 3 i 4 życie z dn. U. z 2026 r. poz.",
+    "Zmiana w art. 9d dn. 1.01.2028 r. poz. 1605)."
   ]
 }

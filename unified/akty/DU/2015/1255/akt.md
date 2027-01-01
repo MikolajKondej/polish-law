@@ -363,7 +363,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 44."
 
 **Art. 20.**
 
-- 1. Dotacja, o której mowa w art. 19 ust. 1, jest przeznaczana w 91 % na wynagrodzenia z tytułu umów, o których mowa w art. 6, natomiast w przypadku powierzenia prowadzenia punktu organizacji pozarządowej – na rzecz wyłonionej organizacji pozarządowej, w 6 % – na pokrycie kosztów obsługi organizacyjnotechnicznej zadań, a w 3 % – na zadania z zakresu edukacji prawnej powierzone organizacji pozarządowej w trybie art. 11 ust. 7 zdanie drugie.
+- 1. Dotacja, o której mowa w art. 19 ust. 1, jest przeznaczana w 91 % na wynagrodzenia z tytułu umów, o których mowa w art. 6, natomiast w przypadku powierzenia prowadzenia punktu organizacji pozarządowej – na rzecz wyłonionej organizacji pozarządowej, w 6 % – na pokrycie kosztów obsługi organizacyjno-technicznej zadań, a w 3 % – na zadania z zakresu edukacji prawnej powierzone organizacji pozarządowej w trybie art. 11 ust. 7 zdanie drugie.
 - 2. Podstawę ustalenia wysokości dotacji stanowi kwota bazowa.
 - 3. Kwota dotacji stanowi dwunastokrotność iloczynu kwoty bazowej i mnożnika.
 - 4. Mnożnik oblicza się w ten sposób, że liczbę mieszkańców powiatu, przyjętą według stanu na dzień 31 grudnia roku poprzedzającego rok budżetowy o dwa lata, ustaloną przez Prezesa Głównego Urzędu Statystycznego, dzieli się przez 25 000, z tym że nie może on być mniejszy niż 2 i większy niż 35. Mnożnik wyrażony liczbą niecałkowitą zaokrągla się do liczby całkowitej w górę, jeżeli pierwsza cyfra po przecinku jest równa lub wyższa niż 5, albo w dół – jeżeli pierwsza cyfra po przecinku jest niższa niż 5.

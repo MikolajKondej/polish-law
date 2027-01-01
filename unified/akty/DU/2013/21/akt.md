@@ -3,7 +3,7 @@ id: "DU/2013/21"
 adres: "Dz.U. 2013 poz. 21"
 tytul: "Ustawa z dnia 14 grudnia 2012 r. o odpadach"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1328, 1605."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1328, 1605, 1754."
 ---
 
 # Ustawa z dnia 14 grudnia 2012 r. o odpadach
@@ -1187,7 +1187,7 @@ reprezentującymi”
     - e) przedsiębiorców, o których mowa w art. 3b ust. 1 i 2 tej ustawy,
     - f) przedsiębiorców prowadzących portowe urządzenia do odbioru odpadów oraz przedsiębiorców prowadzących inne równoważne systemy zbierania;
   - 2) z zakresu ustawy z dnia 20 stycznia 2005 r. o recyklingu pojazdów wycofanych z eksploatacji:
-    - a) wprowadzających pojazdy,
+    - a) wprowadzających pojazdy lub autoryzowanych przedstawicieli, o których mowa w art. 7a ust. 1 tej ustawy,
     - b) prowadzących punkty zbierania pojazdów,
     - c) prowadzących stacje demontażu,
     - d) prowadzących strzępiarki;
@@ -1199,7 +1199,7 @@ reprezentującymi”
     - e) prowadzących działalność w zakresie recyklingu,
     - f) prowadzących działalność w zakresie innych niż recykling procesów odzysku;
   - 4) z zakresu ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach:
-    - a) wprowadzających baterie lub akumulatory,
+    - a) wprowadzających baterie lub akumulatory lub autoryzowanych przedstawicieli, o których mowa w art. 28a ust. 1 i 2 tej ustawy,
     - b) prowadzących zakłady przetwarzania zużytych baterii lub zużytych akumulatorów,
     - c) podmiotów pośredniczących;
   - 5) z zakresu niniejszej ustawy:
@@ -1219,7 +1219,7 @@ reprezentującymi”
       - – produkty w opakowaniach,
     - d) prowadzących recykling odpadów opakowaniowych,
     - e) wprowadzających opakowania,
-    - f) wprowadzających produkty w opakowaniach,
+    - f) wprowadzających produkty w opakowaniach lub autoryzowanych przedstawicieli, o których mowa w art. 26a ust. 1 i 2 tej ustawy,
     - g) przedsiębiorców prowadzących jednostki handlu detalicznego lub hurtowego, w których są oferowane torby na zakupy z tworzywa sztucznego, objęte opłatą recyklingową, o której mowa w art. 40a ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi,
     - h) podmiotów reprezentujących;
   - 7) z zakresu ustawy z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach (Dz. U. z 2025 r. poz. 733 oraz z 2026 r. poz. 912):
@@ -1230,6 +1230,9 @@ reprezentującymi”
 - 4. Przepisów ust. 2 i 3 nie stosuje się do wprowadzającego sprzęt, który korzysta z uprawnienia określonego w art. 25 ust. 1 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
 - 5. Autoryzowany przedstawiciel, o którym mowa w art. 26 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym, jest obowiązany do zamieszczenia w rejestrze wykazu wprowadzających sprzęt, którzy przekazali mu informacje, o których mowa w art. 25 ust. 1 pkt 2 tej ustawy.
 - 5a. Autoryzowany przedstawiciel, o którym mowa w art. 8a ust. 1 ustawy z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej, jest obowiązany do zamieszczenia w rejestrze odpowiednio wykazu przedsiębiorców wprowadzających do obrotu produkty jednorazowego użytku z tworzyw sztucznych lub narzędzia połowowe zawierające tworzywa sztuczne, którzy przekazali mu dane, o których mowa w art. 8b ust. 1 pkt 2 tej ustawy.
+- 5b. Autoryzowany przedstawiciel, o którym mowa w art. 7a ust. 1 ustawy z dnia 20 stycznia 2005 r. o recyklingu pojazdów wycofanych z eksploatacji, jest obowiązany do zamieszczenia w rejestrze wykazu wprowadzających pojazdy, którzy przekazali mu informacje o liczbie pojazdów wprowadzonych na terytorium kraju w danym oraz w poprzednim roku kalendarzowym, o których mowa w art. 7b ust. 1 pkt 2 tej ustawy.
+- 5c. Autoryzowany przedstawiciel, o którym mowa w art. 28a ust. 1 ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach, jest obowiązany do zamieszczenia w rejestrze wykazu wprowadzających baterie lub akumulatory, którzy przekazali mu informacje o rodzaju i masie baterii lub akumulatorów wprowadzonych do obrotu w danym oraz w poprzednim roku kalendarzowym, o których mowa w art. 28b ust. 1 pkt 2 tej ustawy.
+- 5d. Autoryzowany przedstawiciel, o którym mowa w art. 26a ust. 1 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, jest obowiązany do zamieszczenia w rejestrze wykazu wprowadzających produkty w opakowaniach, którzy przekazali mu informacje o rodzaju i masie opakowań wprowadzonych do obrotu w danym oraz w poprzednim roku kalendarzowym, o których mowa w art. 26b ust. 1 pkt 2 tej ustawy.
 - 6. Organizacja samorządu gospodarczego, o której mowa w art. 25 ust. 1 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, składa wniosek o wpis do rejestru niezwłocznie po zawarciu porozumienia, o którym mowa w tym przepisie.
 
 **Art. 51.**
@@ -1252,7 +1255,13 @@ reprezentującymi”
 **Art. 52.**
 
 - 1. W przypadku podmiotów wpisywanych do rejestru na wniosek, rejestr zawiera następujące informacje:
-  - 1) imię i nazwisko lub nazwę podmiotu oraz adres zamieszkania lub siedziby, adres e-mail, a w przypadku wyznaczenia autoryzowanego przedstawiciela, o którym mowa odpowiednio w art. 26 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym albo art. 8a ust. 1 ustawy z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej – również kod pocztowy, miejscowość, nazwę ulicy, numer domu i lokalu, kraj, numer telefonu i faksu oraz osobę do kontaktu, a także imię i nazwisko lub nazwę oraz adres zamieszkania lub siedziby producenta, który wyznaczył tego autoryzowanego przedstawiciela;
+  - 1) imię i nazwisko lub nazwę podmiotu oraz adres zamieszkania lub siedziby, adres e-mail, a w przypadku wyznaczenia autoryzowanego przedstawiciela, o którym mowa w:
+    – również kod pocztowy, miejscowość, nazwę ulicy, numer domu i lokalu, kraj, numer telefonu i faksu oraz osobę do kontaktu, a także imię i nazwisko lub nazwę oraz adres zamieszkania lub siedziby podmiotu, który wyznaczył tego autoryzowanego przedstawiciela;
+    - a) art. 8a ust. 1 ustawy z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej,
+    - b) art. 7a ust. 1 ustawy z dnia 20 stycznia 2005 r. o recyklingu pojazdów wycofanych z eksploatacji,
+    - c) art. 28a ust. 1 i 2 ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach,
+    - d) art. 26a ust. 1 i 2 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi,
+    - e) art. 26 ust. 1 i 2 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym
   - 2) numer identyfikacji podatkowej (NIP) oraz europejski numer identyfikacji podatkowej, o ile został nadany;
   - 3) (uchylony)
   - 3a) numer PESEL – w przypadku podmiotów będących osobami fizycznymi nieobowiązanymi do posiadania numeru identyfikacji podatkowej (NIP);
@@ -1290,9 +1299,10 @@ reprezentującymi”
       - – rodzajach oferowanych produktów jednorazowego użytku z tworzyw sztucznych wymienionych w załączniku nr 6 do tej ustawy będących opakowaniami objętych opłatą, o której mowa w art. 3b ust. 1 tej ustawy,
       - – miejscu albo miejscach prowadzenia działalności;
   - 5) z zakresu ustawy z dnia 20 stycznia 2005 r. o recyklingu pojazdów wycofanych z eksploatacji w odniesieniu do:
-    - a) wprowadzającego pojazdy:
+    - a) wprowadzającego pojazdy lub autoryzowanego przedstawiciela, o którym mowa w art. 7a ust. 1 tej ustawy:
       - – informację o rodzaju prowadzonej działalności,
       - – informację o stacjach demontażu i punktach zbierania pojazdów działających w ramach sieci zbierania pojazdów wraz z datą, od której dana stacja lub punkt funkcjonuje w sieci, oraz datę, do której dane stacje lub punkty funkcjonowały w tej sieci, w przypadku zaprzestania ich funkcjonowania,
+      - – wykaz wprowadzających pojazdy, z którymi autoryzowany przedstawiciel, o którym mowa w art. 7a ust. 1 tej ustawy, zawarł umowę, o której mowa w art. 7a ust. 3 tej ustawy, zawierający ich imię i nazwisko lub nazwę oraz adres zamieszkania lub siedziby – w przypadku autoryzowanego przedstawiciela,
     - b) prowadzącego punkt zbierania pojazdów:
       - – adres punktu zbierania pojazdów,
       - – informację o decyzjach związanych z gospodarką odpadami,
@@ -1341,10 +1351,11 @@ reprezentującymi”
       - – wykaz autoryzowanych przedstawicieli z informacją o imieniu i nazwisku lub nazwie oraz adresie zamieszkania lub siedziby producentów sprzętu, którzy ich wyznaczyli, lub wykaz wprowadzających sprzęt, z którymi organizacja zawarła umowy, o których mowa w art. 11 ust. 3 tej ustawy, zawierający firmy przedsiębiorców oraz oznaczenia ich siedzib i numery rejestrowe,
       - – kopię zaświadczenia wydanego przez bank prowadzący rachunek organizacji odzysku sprzętu elektrycznego i elektronicznego o wpłacie kwoty równej wysokości kapitału zakładowego organizacji odzysku sprzętu elektrycznego i elektronicznego na pokrycie tego kapitału;
   - 7) z zakresu ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach w odniesieniu do:
-    - a) wprowadzającego baterie lub akumulatory:
+    - a) wprowadzającego baterie lub akumulatory lub autoryzowanego przedstawiciela, o którym mowa w art. 28a ust. 1 i 2 tej ustawy:
       - – informację o rodzaju wprowadzanych baterii i akumulatorów,
       - – informację o sposobie realizowania obowiązków wynikających z ustawy, a w przypadku realizacji obowiązków za pośrednictwem innego podmiotu – dane tego podmiotu,
       - – informację o marce wprowadzanych baterii i akumulatorów, o ile posiada on taką informację,
+      - – wykaz wprowadzających baterie lub akumulatory, z którymi autoryzowany przedstawiciel, o którym mowa w art. 28a ust. 1 i 2 tej ustawy, zawarł umowę, o której mowa w art. 28a ust. 4 tej ustawy, zawierający ich imię i nazwisko lub nazwę oraz adres zamieszkania lub siedziby – w przypadku autoryzowanego przedstawiciela,
     - b) prowadzącego zakład przetwarzania zużytych baterii lub zużytych akumulatorów:
       - – informację o rodzajach przetwarzanych baterii i akumulatorów oraz o prowadzonych procesach przetwarzania i recyklingu,
       - – informację o decyzjach związanych z gospodarką odpadami,
@@ -1367,11 +1378,12 @@ reprezentującymi”
       - – informację o masie poszczególnych rodzajów odpadów dopuszczonych do odzysku wraz z podaniem rocznej mocy przerobowej instalacji lub urządzenia służących do odzysku,
       - – informację o miejscu prowadzenia działalności w zakresie recyklingu,
       - – informację o wdrożonym systemie jakości, systemie zarządzania środowiskowego albo o ich braku,
-    - d) wprowadzających produkty w opakowaniach:
+    - d) wprowadzających produkty w opakowaniach lub autoryzowanych przedstawicieli, o których mowa w art. 26a ust. 1 i 2 tej ustawy:
       - – informację o sposobie wykonania obowiązku zapewnienia recyklingu odpadów opakowaniowych samodzielnie, za pośrednictwem organizacji odzysku opakowań lub organizacji samorządu gospodarczego, o której mowa w art. 25 ust. 1 tej ustawy,
       - – nazwę i numer rejestrowy organizacji odzysku opakowań, której zlecili wykonanie obowiązku zapewnienia recyklingu odpadów opakowaniowych,
       - – nazwę i numer rejestrowy organizacji samorządu gospodarczego, o której mowa w art. 25 ust. 1 tej ustawy – w przypadku wprowadzających produkty w opakowaniach wielomateriałowych lub wprowadzających środki niebezpieczne w opakowaniach, którzy przystąpili do porozumienia, o którym mowa w art. 25 tej ustawy,
       - – nazwę i numer rejestrowy podmiotu reprezentującego, któremu zlecili wykonanie obowiązku osiągnięcia poziomów selektywnego zbierania opakowań i odpadów opakowaniowych, o ile została zawarta umowa z podmiotem reprezentującym,
+      - – wykaz wprowadzających produkty w opakowaniach, z którymi autoryzowany przedstawiciel, o którym mowa w art. 26a ust. 1 i 2 tej ustawy, zawarł umowę, o której mowa w art. 26a ust. 4 tej ustawy, zawierający ich imię i nazwisko lub nazwę oraz adres zamieszkania lub siedziby – w przypadku autoryzowanego przedstawiciela,
     - e) wprowadzających opakowania oraz eksportujących produkty w opakowaniach i dokonujących wewnątrzwspólnotowej dostawy produktów w opakowaniach:
       - – informację o rodzaju prowadzonej działalności,
       - – informację o rodzaju wytwarzanych, przywożonych z zagranicy oraz wywożonych za granicę opakowań,
@@ -1444,6 +1456,9 @@ reprezentującymi”
   – oraz odpowiednio informacje, o których mowa w art. 52 ust. 1, stosownie do zakresu działalności.
   - 1) imię i nazwisko lub nazwę podmiotu oraz adres zamieszkania lub siedziby, adres e-mail, a w przypadku wyznaczenia autoryzowanego przedstawiciela, o którym mowa w art. 26 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym, również kod pocztowy, miejscowość, nazwę ulicy, numer domu i lokalu, kraj, numer telefonu i faksu oraz osobę do kontaktu, a także imię i nazwisko lub nazwę, adres zamieszkania lub siedziby producenta, który go wyznaczył, oraz wykaz wprowadzających sprzęt, którzy mogą korzystać z uprawnienia, o którym mowa w art. 25 ust. 1 tej ustawy,
   - 1a) imię i nazwisko lub nazwę podmiotu oraz adres zamieszkania lub siedziby, adres e-mail, a w przypadku wyznaczenia autoryzowanego przedstawiciela, o którym mowa w art. 8a ust. 1 ustawy z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej, również kod pocztowy, miejscowość, nazwę ulicy, numer domu i lokalu, kraj, numer telefonu i faksu oraz osobę do kontaktu, a także imię i nazwisko lub nazwę, adres zamieszkania lub siedziby producenta, który go wyznaczył, oraz wykaz przedsiębiorców wprowadzających do obrotu produkty jednorazowego użytku z tworzyw sztucznych lub przedsiębiorców wprowadzających do obrotu narzędzia połowowe zawierające tworzywa sztuczne, którzy mogą korzystać z uprawnienia, o którym mowa w art. 8b ust. 1 tej ustawy,
+  - 1b) imię i nazwisko lub nazwę podmiotu oraz adres zamieszkania lub siedziby, adres e-mail, a w przypadku wyznaczenia autoryzowanego przedstawiciela, o którym mowa w art. 7a ust. 1 ustawy z dnia 20 stycznia 2005 r. o recyklingu pojazdów wycofanych z eksploatacji, również kod pocztowy, miejscowość, nazwę ulicy, numer domu i lokalu, kraj, numer telefonu i faksu oraz osobę do kontaktu, a także imię i nazwisko lub nazwę, adres zamieszkania lub siedziby wprowadzającego pojazd, o którym mowa w art. 7a ust. 1 tej ustawy, który go wyznaczył, oraz wykaz wprowadzających pojazdy, którzy mogą korzystać z uprawnienia, o którym mowa w art. 7b ust. 1 tej ustawy,
+  - 1c) imię i nazwisko lub nazwę podmiotu oraz adres zamieszkania lub siedziby, adres e-mail, a w przypadku wyznaczenia autoryzowanego przedstawiciela, o którym mowa w art. 28a ust. 1 i 2 ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach, również kod pocztowy, miejscowość, nazwę ulicy, numer domu i lokalu, kraj, numer telefonu i faksu oraz osobę do kontaktu, a także imię i nazwisko lub nazwę, adres zamieszkania lub siedziby wprowadzającego baterie lub akumulatory, o którym mowa w art. 28a ust. 1 lub 2 tej ustawy, który go wyznaczył, oraz wykaz wprowadzających baterie lub akumulatory, którzy mogą korzystać z uprawnienia, o którym mowa w art. 28b ust. 1 tej ustawy,
+  - 1d) imię i nazwisko lub nazwę podmiotu oraz adres zamieszkania lub siedziby, adres e-mail, a w przypadku wyznaczenia autoryzowanego przedstawiciela, o którym mowa w art. 26a ust. 1 i 2 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, również kod pocztowy, miejscowość, nazwę ulicy, numer domu i lokalu, kraj, numer telefonu i faksu oraz osobę do kontaktu, a także imię i nazwisko lub nazwę, adres zamieszkania lub siedziby wprowadzającego produkty w opakowaniach, o którym mowa w art. 26a ust. 1 lub 2 tej ustawy, który go wyznaczył, oraz wykaz wprowadzających produkty w opakowaniach, którzy mogą korzystać z uprawnienia, o którym mowa w art. 26b ust. 1 tej ustawy,
   - 2) numer identyfikacji podatkowej (NIP), o ile posiada, a w przypadku wprowadzających baterie lub akumulatory – także europejski numer identyfikacji podatkowej, o ile został nadany,
   - 2a) imię i nazwisko oraz adres e-mail osoby uprawnionej do reprezentacji podmiotu,
   - 3) (uchylony)
@@ -1459,9 +1474,14 @@ reprezentującymi”
     - c) kopię umowy, o której mowa w art. 26 ust. 3 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym – w przypadku autoryzowanego przedstawiciela;
   - 3) w przypadku organizacji odzysku sprzętu elektrycznego i elektronicznego, o której mowa w ustawie z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym – kopię zaświadczenia wydanego przez bank prowadzący rachunek lub lokatę terminową organizacji odzysku sprzętu elektrycznego i elektronicznego o wpłacie kwoty równej wysokości kapitału zakładowego organizacji odzysku sprzętu elektrycznego i elektronicznego na pokrycie tego kapitału albo oświadczenie o wpłacie tej kwoty;
   - 4) w przypadku organizacji odzysku, o której mowa w ustawie z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej – kopię zaświadczenia wydanego przez bank prowadzący rachunek organizacji odzysku o wpłacie kwoty równej wysokości kapitału zakładowego organizacji odzysku na pokrycie tego kapitału albo oświadczenie o wpłacie tej kwoty;
-  - 5) w przypadku wprowadzających baterie lub akumulatory – informację potwierdzającą dobrowolny udział w systemie ekozarządzania i audytu (EMAS), o ile uczestniczą w systemie ekozarządzania i audytu (EMAS);
-  - 6) w przypadku wprowadzających pojazdy – umowy z przedsiębiorcami prowadzącymi stacje demontażu zawarte w postaci elektronicznej albo kopie tych umów zawartych w postaci papierowej;
-  - 7) w przypadku autoryzowanego przedstawiciela, o którym mowa w art. 8a ust. 1 ustawy z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej, kopię umowy, o której mowa w art. 8a ust. 2 tej ustawy.
+  - 5) w przypadku wprowadzających baterie lub akumulatory lub autoryzowanych przedstawicieli, o których mowa w art. 28a ust. 1 i 2 ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach:
+    - a) informację potwierdzającą dobrowolny udział w systemie ekozarządzania i audytu (EMAS), o ile uczestniczą w systemie ekozarządzania i audytu (EMAS),
+    - b) kopię umowy, o której mowa w art. 28a ust. 4 tej ustawy – w przypadku autoryzowanych przedstawicieli;
+  - 6) w przypadku wprowadzających pojazdy lub autoryzowanych przedstawicieli, o których mowa w art. 7a ust. 1 ustawy z dnia 20 stycznia 2005 r. o recyklingu pojazdów wycofanych z eksploatacji:
+    - a) umowy z przedsiębiorcami prowadzącymi stacje demontażu zawarte w postaci elektronicznej albo kopie tych umów zawartych w postaci papierowej,
+    - b) kopię umowy, o której mowa w art. 7a ust. 3 tej ustawy – w przypadku autoryzowanych przedstawicieli;
+  - 7) w przypadku autoryzowanego przedstawiciela, o którym mowa w art. 8a ust. 1 ustawy z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej, kopię umowy, o której mowa w art. 8a ust. 2 tej ustawy;
+  - 8) w przypadku autoryzowanego przedstawiciela, o którym mowa w art. 26a ust. 1 i 2 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi – kopię umowy, o której mowa w art. 26a ust. 4 tej ustawy.
 - 8. Oświadczenie, o którym mowa w ust. 7 pkt 1 lit. b, pkt 3 i 4, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego
 oświadczenia”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań.
 - 9. Marszałek województwa zamieszcza w rejestrze dokumenty, o których mowa w ust. 7, oraz udostępnia na żądanie właściwych organów dokumenty, o których mowa w ust. 7 pkt 6.
@@ -1491,10 +1511,10 @@ oświadczenia”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności k
 - 1. Wpis do rejestru dla:
   – podlega opłacie rejestrowej.
   - 1) wprowadzających sprzęt i autoryzowanych przedstawicieli,
-  - 2) wprowadzających baterie lub akumulatory,
-  - 3) wprowadzających pojazdy,
+  - 2) wprowadzających baterie lub akumulatory i autoryzowanych przedstawicieli,
+  - 3) wprowadzających pojazdy i autoryzowanych przedstawicieli,
   - 4) producentów, importerów i wewnątrzwspólnotowych nabywców opakowań,
-  - 5) wprowadzających do obrotu produkty w opakowaniach,
+  - 5) wprowadzających do obrotu produkty w opakowaniach i autoryzowanych przedstawicieli,
   - 6) wprowadzających do obrotu opony,
   - 7) wprowadzających do obrotu oleje smarowe,
   - 8) wprowadzających do obrotu produkty jednorazowego użytku z tworzyw sztucznych,
@@ -1532,6 +1552,9 @@ oświadczenia”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności k
 
 - 1. W przypadku trwałego zaprzestania wykonywania działalności wymagającej wpisu do rejestru, podmiot jest obowiązany, w terminie 14 dni od dnia trwałego zaprzestania wykonywania tej działalności, do złożenia marszałkowi województwa wniosku o wykreślenie z rejestru przy użyciu formularza elektronicznego o wykreślenie z rejestru za pośrednictwem indywidualnego konta w Bazie danych o produktach i opakowaniach oraz o gospodarce odpadami.
 - 1a. W przypadku wyznaczenia przez producenta sprzętu autoryzowanego przedstawiciela zgodnie z przepisami ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym i posiadania przez tego autoryzowanego przedstawiciela wpisu do rejestru, wprowadzający sprzęt wprowadzający do obrotu sprzęt pochodzący od tego producenta sprzętu może złożyć marszałkowi województwa wniosek o wykreślenie z rejestru.
+- 1b. W przypadku wyznaczenia przez wprowadzającego pojazd mającego miejsce zamieszkania albo siedzibę na terytorium państwa członkowskiego Unii Europejskiej innego niż Rzeczpospolita Polska, Konfederacji Szwajcarskiej lub na terytorium państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym autoryzowanego przedstawiciela, o którym mowa w art. 7a ust. 1 ustawy z dnia 20 stycznia 2005 r. o recyklingu pojazdów wycofanych z eksploatacji, i posiadania przez tego autoryzowanego przedstawiciela wpisu do rejestru, wprowadzający pojazd pochodzący od wprowadzającego pojazd mającego miejsce zamieszkania albo siedzibę na terytorium państwa członkowskiego Unii Europejskiej innego niż Rzeczpospolita Polska, Konfederacji Szwajcarskiej lub na terytorium państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, może złożyć marszałkowi województwa wniosek o wykreślenie z rejestru.
+- 1c. W przypadku wyznaczenia przez wprowadzającego baterie lub akumulatory mającego miejsce zamieszkania albo siedzibę na terytorium państwa członkowskiego Unii Europejskiej innego niż Rzeczpospolita Polska, Konfederacji Szwajcarskiej lub na terytorium państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym autoryzowanego przedstawiciela, o którym mowa w art. 28a ust. 1 ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach, i posiadania przez tego autoryzowanego przedstawiciela wpisu do rejestru, wprowadzający baterie lub akumulatory pochodzące od wprowadzającego mającego miejsce zamieszkania albo siedzibę na terytorium państwa członkowskiego Unii Europejskiej innego niż Rzeczpospolita Polska, Konfederacji Szwajcarskiej lub na terytorium państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, może złożyć marszałkowi województwa wniosek o wykreślenie z rejestru.
+- 1d. W przypadku wyznaczenia przez wprowadzającego produkty w opakowaniach mającego miejsce zamieszkania albo siedzibę na terytorium państwa członkowskiego Unii Europejskiej innego niż Rzeczpospolita Polska, Konfederacji Szwajcarskiej lub na terytorium państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym autoryzowanego przedstawiciela, o którym mowa w art. 26a ust. 1 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, i posiadania przez tego autoryzowanego przedstawiciela wpisu do rejestru, wprowadzający produkty w opakowaniach pochodzące od wprowadzającego mającego miejsce zamieszkania albo siedzibę na terytorium państwa członkowskiego Unii Europejskiej innego niż Rzeczpospolita Polska, Konfederacji Szwajcarskiej lub na terytorium państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, może złożyć marszałkowi województwa wniosek o wykreślenie z rejestru.
 - 2. Marszałek województwa wykreśla podmiot z rejestru, w drodze decyzji.
 - 3. Przepisy art. 53 ust. 1, 3 i 3a stosuje się odpowiednio.
 - 4. (uchylony)
@@ -1720,13 +1743,13 @@ odpadów”.
 
 - 1. Roczne sprawozdania o produktach, opakowaniach i o gospodarowaniu odpadami z nich powstającymi sporządzają:
   - 1) wprowadzający opakowania oraz eksportujący opakowania, o którym mowa w ustawie z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi;
-  - 2) wprowadzający produkty w opakowaniach, eksportujący i dokonujący wewnątrzwspólnotowej dostawy produktów w opakowaniach, o którym mowa w ustawie z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi;
+  - 2) wprowadzający produkty w opakowaniach, eksportujący, dokonujący wewnątrzwspólnotowej dostawy produktów w opakowaniach lub autoryzowany przedstawiciel, o których mowa w ustawie z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi;
   - 2a) przedsiębiorca prowadzący jednostkę handlu detalicznego lub hurtowego, w której są oferowane torby na zakupy z tworzywa sztucznego, objęte opłatą recyklingową, o której mowa w art. 40a ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi;
   - 2b) przedsiębiorcy, o których mowa w art. 3b ust. 1 i 2 ustawy z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej;
   - 3) przedsiębiorca wprowadzający do obrotu produkty, o których mowa w ustawie z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej, lub autoryzowany przedstawiciel, o którym mowa w art. 8a ust. 1 tej ustawy;
-  - 4) wprowadzający pojazdy, o którym mowa w ustawie z dnia 20 stycznia 2005 r. o recyklingu pojazdów wycofanych z eksploatacji;
+  - 4) wprowadzający pojazdy lub autoryzowany przedstawiciel, o których mowa w ustawie z dnia 20 stycznia 2005 r. o recyklingu pojazdów wycofanych z eksploatacji;
   - 5) wprowadzający sprzęt lub autoryzowany przedstawiciel;
-  - 6) wprowadzający baterie lub akumulatory, o którym mowa w ustawie z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach;
+  - 6) wprowadzający baterie lub akumulatory lub autoryzowany przedstawiciel, o których mowa w ustawie z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach;
   - 7) podmiot reprezentujący.
 - 2. Sprawozdanie, o którym mowa w ust. 1, zawiera co najmniej:
   - 1) dane identyfikujące podmiot:
@@ -1758,7 +1781,8 @@ odpadów”.
     - f) wysokości należnej opłaty produktowej, obliczonej oddzielnie, z podziałem na poszczególne rodzaje opakowań i dla wszystkich opakowań razem, w tym opakowań środków niebezpiecznych – w przypadku nieosiągnięcia wymaganego poziomu recyklingu, poziomu udziału wagowego tworzyw sztucznych pochodzących z recyklingu w opakowaniach na napoje będących butelkami jednorazowego użytku z tworzyw sztucznych o pojemności do trzech litrów, poziomu udziału wagowego tworzyw sztucznych pochodzących z recyklingu w wytworzonych opakowaniach na napoje będących butelkami jednorazowego użytku z tworzyw sztucznych o pojemności do trzech litrów, których głównym składnikiem jest politereftalan etylenu, oraz poziomu selektywnego zbierania odpadów opakowaniowych powstałych z opakowań na napoje będących butelkami jednorazowego użytku z tworzyw sztucznych o pojemności do trzech litrów,
     - fa) wysokości należnej opłaty produktowej, obliczonej oddzielnie, z podziałem na poszczególne rodzaje opakowań, o których mowa w załączniku nr 1a do ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi,
     - g) masie wywiezionych za granicę opakowań, według rodzajów materiałów, z jakich zostały wykonane, z podziałem na opakowania jednorazowego użytku oraz opakowania wielokrotnego użytku – w przypadku przedsiębiorcy, który eksportuje lub dokonuje wewnątrzwspólnotowej dostawy opakowań lub produktów w opakowaniach,
-    - h) przeprowadzonych publicznych kampaniach edukacyjnych wraz ze wskazaniem wysokości środków przeznaczonych na ten cel lub wysokości należnych środków, o których mowa w art. 19 ust. 4 pkt 2 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, oraz o wysokości środków, które powinny zostać przeznaczone na publiczne kampanie edukacyjne;
+    - h) przeprowadzonych publicznych kampaniach edukacyjnych wraz ze wskazaniem wysokości środków przeznaczonych na ten cel lub wysokości należnych środków, o których mowa w art. 19 ust. 4 pkt 2 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, oraz o wysokości środków, które powinny zostać przeznaczone na publiczne kampanie edukacyjne,
+    - i) wprowadzających produkty w opakowaniach, którzy korzystają z uprawnienia, o którym mowa w art. 26b ust. 1 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, zawarte w dołączonym wykazie, o którym mowa w art. 26b ust. 3 tej ustawy – w przypadku sprawozdania składanego przez autoryzowanego przedstawiciela;
   - 2a) w zakresie lekkich i pozostałych toreb na zakupy z tworzywa sztucznego objętych opłatą recyklingową, o której mowa w art. 40a ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi – informację o liczbie nabytych i wydanych lekkich i pozostałych toreb na zakupy z tworzywa sztucznego;
   - 2b) w zakresie funkcjonowania systemu kaucyjnego informacje o:
     - a) wysokości środków przeznaczonych na funkcjonowanie systemu kaucyjnego, w tym gospodarowanie opakowaniami i odpadami opakowaniowymi w ramach systemu kaucyjnego,
@@ -1789,7 +1813,8 @@ odpadów”.
   - 4) w zakresie pojazdów informacje o:
     - a) liczbie pojazdów wprowadzonych na terytorium kraju w ciągu roku,
     - b) liczbie dni, w których do zapewnienia sieci zbierania pojazdów brakowało kolejnych stacji demontażu lub punktów zbierania pojazdów,
-    - c) wysokości należnej opłaty za brak sieci zbierania pojazdów;
+    - c) wysokości należnej opłaty za brak sieci zbierania pojazdów,
+    - d) wprowadzających pojazdy, którzy korzystają z uprawnienia, o którym mowa w art. 7b ust. 1 ustawy z dnia 20 stycznia 2005 r. o recyklingu pojazdów wycofanych z eksploatacji, zawarte w dołączonym wykazie, o którym mowa w art. 7b ust. 3 tej ustawy – w przypadku sprawozdania składanego przez autoryzowanego przedstawiciela;
   - 5) w zakresie sprzętu oraz zużytego sprzętu w rozumieniu ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym:
     - a) informacje o:
       - – masie sprzętu wprowadzonego do obrotu, z podziałem na grupy sprzętu, z wyodrębnieniem paneli fotowoltaicznych, oraz na sprzęt przeznaczony dla gospodarstw domowych i na sprzęt inny niż przeznaczony dla gospodarstw domowych,
@@ -1819,7 +1844,8 @@ odpadów”.
     - d) w przypadku zużytych baterii przenośnych i zużytych akumulatorów przenośnych:
       - – informacje o osiągniętych poziomach zbierania zużytych baterii przenośnych i zużytych akumulatorów przenośnych,
       - – informacje o wysokości należnej opłaty produktowej – w przypadku nieosiągnięcia wymaganych poziomów zbierania zużytych baterii przenośnych i zużytych akumulatorów przenośnych,
-      - – wykaz punktów zbierania zużytych baterii przenośnych lub zużytych akumulatorów przenośnych prowadzonych przez zbierającego zużyte baterie lub zużyte akumulatory, z którym wprowadzający baterie lub akumulatory zawarł umowę, o której mowa w art. 32 ust. 1 ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach, oraz wykaz miejsc odbioru, z których zbierający zużyte baterie lub zużyte akumulatory odbiera zużyte baterie przenośne lub zużyte akumulatory przenośne.
+      - – wykaz punktów zbierania zużytych baterii przenośnych lub zużytych akumulatorów przenośnych prowadzonych przez zbierającego zużyte baterie lub zużyte akumulatory, z którym wprowadzający baterie lub akumulatory zawarł umowę, o której mowa w art. 32 ust. 1 ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach, oraz wykaz miejsc odbioru, z których zbierający zużyte baterie lub zużyte akumulatory odbiera zużyte baterie przenośne lub zużyte akumulatory przenośne,
+    - e) informacje o wprowadzających baterie lub akumulatory, którzy korzystają z uprawnienia, o którym mowa w art. 28b ust. 1 ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach, zawarte w dołączonym wykazie, o którym mowa w art. 28b ust. 3 tej ustawy – w przypadku sprawozdania składanego przez autoryzowanego przedstawiciela.
 - 3. Sprawozdanie, o którym mowa w ust. 1, w przypadku wprowadzającego sprzęt, o którym mowa w art. 2 ust. 3 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym, nie zawiera informacji, o których mowa w ust. 2 pkt 5 lit. a tiret drugie, trzecie i czwarte, oraz wykazu zakładów przetwarzania, o którym mowa w ust. 2 pkt 5 lit. b.
 - 4. Sprawozdanie, o którym mowa w ust. 1, w zakresie informacji, o których mowa w ust. 2 pkt 2 lit. ca, db, ec oraz fa, w przypadku wprowadzającego produkty w opakowaniach na napoje, który zawarł umowę z podmiotem reprezentującym, w zakresie tych informacji, jest sporządzane przez ten podmiot.
 
@@ -1831,7 +1857,9 @@ odpadów”.
   - 2) obowiązki wprowadzającego sprzęt określone w ustawie z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym,
   - 3) obowiązek określony w art. 17 ust. 1 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi
 - 1a. W przypadku autoryzowanego przedstawiciela sprawozdanie, o którym mowa w art. 73 ust. 1, sporządza organizacja odzysku sprzętu elektrycznego i elektronicznego, o której mowa w ustawie z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym; do sprawozdania dołącza się wykaz wprowadzających sprzęt, o którym mowa w art. 25 ust. 3 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym.
+- 1aa. W przypadku gdy autoryzowany przedstawiciel zlecił sporządzenie rocznego sprawozdania, o którym mowa w art. 73 ust. 1, organizacji odzysku opakowań, o której mowa w ustawie z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, do tego sprawozdania dołącza się wykaz wprowadzających produkty w opakowaniach, o którym mowa w art. 26b ust. 3 tej ustawy.
 - 1b. W przypadku gdy wprowadzający środki niebezpieczne w opakowaniach lub wprowadzający produkty w opakowaniach wielomateriałowych wykonuje obowiązki określone w art. 18 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi przez przystąpienie do porozumienia, o którym mowa w art. 25 ust. 1 tej ustawy, roczne sprawozdanie, o którym mowa w art. 73 ust. 1, w zakresie realizacji tych obowiązków sporządza organizacja samorządu gospodarczego reprezentująca tych wprowadzających.
+- 1c. W przypadku gdy autoryzowany przedstawiciel wykonuje obowiązki określone w art. 18 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi przez przystąpienie do porozumienia, o którym mowa w art. 25 ust. 1 tej ustawy, roczne sprawozdanie, o którym mowa w art. 73 ust. 1, w zakresie realizacji tych obowiązków sporządza organizacja samorządu gospodarczego. Do sprawozdania dołącza się wykaz wprowadzających produkty w opakowaniach, o którym mowa w art. 26b ust. 3 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
 - 2. Sprawozdanie, o którym mowa w ust. 1, zawiera informacje, o których mowa w art. 73 ust. 2 pkt 1, a także informacje określone w:
   - 1) art. 73 ust. 2 pkt 2 – w przypadku organizacji odzysku opakowań, o której mowa w ustawie z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi;
   - 2) art. 73 ust. 2 pkt 3 – w przypadku organizacji odzysku, o której mowa w ustawie z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej;
@@ -3483,58 +3511,33 @@ odpadów”.
 
 **Art. 253.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem przepisów:
 
-  1537.TO
 - 1) art. 207 pkt 17 w zakresie art. 402 ust. 2a i 2b w brzmieniu nadanym niniejszą ustawą oraz art. 209 pkt 7, które wchodzą w życie z dniem 1 stycznia 2014 r.;
 - 2) art. 178, art. 179, art. 194 ust. 1 pkt 5, art. 213 pkt 8, które wchodzą w życie po upływie 36 miesięcy od dnia wejścia w życie ustawy, z tym że wymienione przepisy stosuje się od daty utworzenia BDO ogłoszonej w komunikacie, o którym mowa w art. 238 ust. 2;
 - 3) art. 207 pkt 18, który wchodzi w życie z dniem 1 stycznia 2016 r.
 
 ## Załącznik nr 1 NIEWYCZERPUJĄCY WYKAZ PROCESÓW ODZYSKU
-R1	Wykorzystanie głównie jako paliwa lub innego środka wytwarzania energii(*)	
-R2	Odzysk/regeneracja rozpuszczalników	
-R3	Recykling lub odzysk substancji organicznych, które nie są stosowane jako rozpuszczalniki (w tym kompostowanie i inne biologiczne procesy przekształcania)(**)	
-R4	Recykling lub odzysk metali i związków metali(***)	
-R5	Recykling lub odzysk innych materiałów nieorganicznych(****)	
-R6	Regeneracja kwasów lub zasad	
-R7	Odzysk składników stosowanych do redukcji zanieczyszczeń	
-R8	Odzysk składników z katalizatorów	
-R9 R10 Obróbka na powierzchni ziemi przynosząca korzyści dla rolnictwa lub poprawę stanu środowiska R11 Wykorzystywanie odpadów uzyskanych w wyniku któregokolwiek z procesów wymienionych w pozycji R1–R10 R12 Wymiana odpadów w celu poddania ich któremukolwiek z procesów wymienionych w pozycji R1–R11(*****) R13 Magazynowanie odpadów poprzedzające którykolwiek z procesów wymienionych w pozycji R1–R12 (z wyjątkiem (*) Pozycja obejmuje również spalarnie odpadów przeznaczone do przetwarzania stałych odpadów komunalnych, pod warunkiem że ich efektywność energetyczna jest równa lub większa niż:	Powtórna rafinacja lub inne sposoby ponownego użycia olejów wstępnego magazynowania u wytwórcy odpadów)	
-–	0,60 dla działających instalacji, które otrzymały zezwolenie zgodnie ze stosownymi przepisami wspólnotowymi obowiązującymi przed dniem 1 stycznia 2009 r.,	
-– Efektywność energetyczna = (Ep – (Ef + Ei))/(0,97 × (Ew + Ef)), gdzie:	0,65 dla instalacji, które otrzymały zezwolenie po dniu 31 grudnia 2008 r., przy zastosowaniu następującego wzoru:	
-	Ep	– oznacza ilość energii produkowanej rocznie jako energia cieplna lub elektryczna; oblicza się ją, mnożąc ilość energii elektrycznej przez 2,6, a energii cieplnej wyprodukowanej w celach komercyjnych – przez 1,1 (GJ/rok),
-	Ef	– oznacza ilość energii wprowadzanej rocznie do systemu, pochodzącej ze spalania paliw biorących udział w wytwarzaniu pary (GJ/rok),
-	Ew	– oznaczarocznąilośćenergiizawartejwprzetwarzanychodpadach,obliczanejprzyzastosowaniudolnejwartościopałowej odpadów (GJ/rok),
-	Ei	– oznacza roczną ilość energii wprowadzanej z zewnątrz z wyłączeniem Ew i Ef (GJ/rok),
-	0,97	– jest współczynnikiem uwzględniającym straty energii przez popiół denny i promieniowanie.
-Wzór ten jest stosowany zgodnie z dokumentem referencyjnym dotyczącym najlepszych dostępnych technik dla termicznego
-przekształcania odpadów.
-Wynik uzyskany z wzoru na efektywność energetyczną mnoży się przez współczynnik korekcyjny związany z klimatem (CCF), jak
-pokazano poniżej:
-1) CCF dla działających instalacji, które otrzymały zezwolenie zgodnie z prawodawstwem unijnym obowiązującym przed dniem
-1 września 2015 r.:
-CCF = 1, jeżeli HDD ≥ 3350
-CCF = 1,25, jeżeli HDD ≤ 2150
-CCF = – (0,25/1 200) × HDD + 1,698, kiedy 2 150 < HDD < 3350;
-2) CCF dla instalacji, które otrzymały zezwolenie po dniu 31 sierpnia 2015 r., oraz dla instalacji, o których mowa w pkt 1, po dniu
-31 grudnia 2029 r.:
-CCF = 1, jeżeli HDD ≥ 3350
-CCF = 1,12, jeżeli HDD ≤ 2150
-CCF = – (0,12/1 200) × HDD + 1,335, kiedy 2150 < HDD < 3350
-(Uzyskaną wartość CCF zaokrągla się do trzech miejsc po przecinku).
-242
-1537.TO
-Za wartość HDD (stopniodni grzania) uznaje się średnią wartości rocznych HDD dla lokalizacji instalacji do termicznego
-przekształcania odpadów z 20 kolejnych lat przed rokiem, za który oblicza się CCF. Aby obliczyć wartość HDD, należy zastosować
-poniższą metodę ustanowioną przez Eurostat: HDD wynosi (18○C – Tm) × d, jeżeli Tm nie przekracza 15○C (wartość progowa dla
-ogrzewania), oraz zero, jeżeli Tm wynosi powyżej 15○C, przy czym Tm jest to średnia (Tmin + Tmax)/2 temperatura zewnętrzna
-z okresu d dni. Obliczenia należy wykonywać codziennie (d = 1), sumując wyniki do roku.
-(**)	W tym przygotowanie do ponownego użycia, zgazowanie i piroliza z wykorzystaniem tych składników jako odczynników chemicznych oraz odzysk materiałów organicznych polegający na pracach ziemnych.
-(***)	W tym przygotowanie do ponownego użycia.
-(****)	W tym przygotowanie do ponownego użycia, recykling nieorganicznych materiałów budowlanych, odzysk materiałów nieorganicznych polegający na pracach ziemnych i usuwanie substancji powodujących ryzyko z wydobytych mas gleby i ziemi prowadzące do ich odzysku.
-(*****)	Jeżeli nie istnieje inny właściwy kod R, może to obejmować procesy wstępne poprzedzające przetwarzanie wstępne odpadów,
+R1	Wykorzystanie głównie jako paliwa lub innego środka wytwarzania energii(*)		
+R2	Odzysk/regeneracja rozpuszczalników		
+R3	Recykling lub odzysk substancji organicznych, które nie są stosowane jako rozpuszczalniki (w tym kompostowanie i inne biologiczne procesy przekształcania)(**)		
+R4	Recykling lub odzysk metali i związków metali(***)		
+R5	Recykling lub odzysk innych materiałów nieorganicznych(****)		
+R6	Regeneracja kwasów lub zasad		
+R7	Odzysk składników stosowanych do redukcji zanieczyszczeń		
+R8	Odzysk składników z katalizatorów		
+R9 R10 Obróbka na powierzchni ziemi przynosząca korzyści dla rolnictwa lub poprawę stanu środowiska R11 Wykorzystywanie odpadów uzyskanych w wyniku któregokolwiek z procesów wymienionych w pozycji R1–R10 R12 Wymiana odpadów w celu poddania ich któremukolwiek z procesów wymienionych w pozycji R1–R11(*****) R13 Magazynowanie odpadów poprzedzające którykolwiek z procesów wymienionych w pozycji R1–R12 (z wyjątkiem (*) Pozycja obejmuje również spalarnie odpadów przeznaczone do przetwarzania stałych odpadów komunalnych, pod warunkiem że ich efektywność energetyczna jest równa lub większa niż:	Powtórna rafinacja lub inne sposoby ponownego użycia olejów wstępnego magazynowania u wytwórcy odpadów)		
+–	0,60 dla działających instalacji, które otrzymały zezwolenie zgodnie ze stosownymi przepisami wspólnotowymi obowiązującymi przed dniem 1 stycznia 2009 r.,		
+– Efektywność energetyczna = (Ep – (Ef + Ei))/(0,97 × (Ew + Ef)), gdzie:	0,65 dla instalacji, które otrzymały zezwolenie po dniu 31 grudnia 2008 r., przy zastosowaniu następującego wzoru:		
+	Ep		– oznacza ilość energii produkowanej rocznie jako energia cieplna lub elektryczna; oblicza się ją, mnożąc ilość energii elektrycznej przez 2,6, a energii cieplnej wyprodukowanej w celach komercyjnych – przez 1,1 (GJ/rok),
+	Ef		– oznacza ilość energii wprowadzanej rocznie do systemu, pochodzącej ze spalania paliw biorących udział w wytwarzaniu pary (GJ/rok),
+	Ew		– oznaczarocznąilośćenergiizawartejwprzetwarzanychodpadach,obliczanejprzyzastosowaniudolnejwartościopałowej odpadów (GJ/rok),
+	Ei		– oznacza roczną ilość energii wprowadzanej z zewnątrz z wyłączeniem Ew i Ef (GJ/rok),
+Wzór ten jest stosowany zgodnie z dokumentem referencyjnym dotyczącym najlepszych dostępnych technik dla termicznego przekształcania odpadów. Wynik uzyskany z wzoru na efektywność energetyczną mnoży się przez współczynnik korekcyjny związany z klimatem (CCF), jak pokazano poniżej: 1) CCF dla działających instalacji, które otrzymały zezwolenie zgodnie z prawodawstwem unijnym obowiązującym przed dniem 2) CCF dla instalacji, które otrzymały zezwolenie po dniu 31 sierpnia 2015 r., oraz dla instalacji, o których mowa w pkt 1, po dniu Za wartość HDD (stopniodni grzania) uznaje się średnią wartości rocznych HDD dla lokalizacji instalacji do termicznego przekształcania odpadów z 20 kolejnych lat przed rokiem, za który oblicza się CCF. Aby obliczyć wartość HDD, należy zastosować poniższą metodę ustanowioną przez Eurostat: HDD wynosi (18○C – Tm) × d, jeżeli Tm nie przekracza 15○C (wartość progowa dla ogrzewania), oraz zero, jeżeli Tm wynosi powyżej 15○C, przy czym Tm jest to średnia (Tmin + Tmax)/2 temperatura zewnętrzna z okresu d dni. Obliczenia należy wykonywać codziennie (d = 1), sumując wyniki do roku.	0,97 1 września 2015 r.: CCF = 1, jeżeli HDD ≥ 3350 CCF = 1,25, jeżeli HDD ≤ 2150 CCF = – (0,25/1 200) × HDD + 1,698, kiedy 2 150 < HDD < 3350; 31 grudnia 2029 r.: CCF = 1, jeżeli HDD ≥ 3350 CCF = 1,12, jeżeli HDD ≤ 2150 CCF = – (0,12/1 200) × HDD + 1,335, kiedy 2150 < HDD < 3350 (Uzyskaną wartość CCF zaokrągla się do trzech miejsc po przecinku).		– jest współczynnikiem uwzględniającym straty energii przez popiół denny i promieniowanie.
+(**)		W tym przygotowanie do ponownego użycia, zgazowanie i piroliza z wykorzystaniem tych składników jako odczynników chemicznych oraz odzysk materiałów organicznych polegający na pracach ziemnych.	
+(***)		W tym przygotowanie do ponownego użycia.	
+(****)		W tym przygotowanie do ponownego użycia, recykling nieorganicznych materiałów budowlanych, odzysk materiałów nieorganicznych polegający na pracach ziemnych i usuwanie substancji powodujących ryzyko z wydobytych mas gleby i ziemi prowadzące do ich odzysku.	
+(*****)		Jeżeli nie istnieje inny właściwy kod R, może to obejmować procesy wstępne poprzedzające przetwarzanie wstępne odpadów,	
 jak np. demontaż, sortowanie, kruszenie, zagęszczanie, granulację, suszenie, rozdrabnianie, kondycjonowanie, przepakowywanie,
 separację, tworzenie mieszanek lub mieszanie przed poddaniem któremukolwiek z procesów wymienionych w pozycji R1–R11.
-243
-1537.TO
 
 ## Załącznik nr 2 NIEWYCZERPUJĄCY WYKAZ PROCESÓW UNIESZKODLIWIANIA
 D1	Składowanie w gruncie lub na powierzchni ziemi (np. składowiska itp.)
@@ -3550,8 +3553,6 @@ D9 D10 Przekształcanie termiczne na lądzie D11 Przekształcanie termiczne na m
 (**) Jeżeli nie istnieje inny właściwy kod D, mogą tu być uwzględnione procesy wstępne poprzedzające unieszkodliwienie, w tym wstępna
 obróbka, jak np. sortowanie, kruszenie, zagęszczanie, granulacja, suszenie, rozdrabnianie, kondycjonowanie lub separacja przed
 poddaniem któremukolwiek spośród procesów wymienionych w pozycjach D1–D12.
-244
-1537.TO
 
 ## Załącznik nr 2a NIEWYCZERPUJĄCY WYKAZ KATEGORII ODPADÓW NIEPALNYCH
 1) odpady obojętne określone w przepisach wydanych na podstawie art. 118;
@@ -3575,12 +3576,8 @@ i odpadów oklein;
 16) odpadowy siarczan żelazowy;
 17) osady z dekarbonizacji wody;
 18) odpady z fizykochemicznej obróbki kamienia wapiennego – z przesiewu i przepału kamienia wapiennego.
-245
-1537.TO
 
 ## Załącznik nr 3 (uchylony)
-246
-1537.TO
 
 ## Załącznik nr 4 SKŁADNIKI, KTÓRE MOGĄ POWODOWAĆ, ŻE ODPADY SĄ ODPADAMI NIEBEZPIECZNYMI
 1) beryl, związki berylu,
@@ -3623,8 +3620,6 @@ i odpadów oklein;
 38) fenole, związki fenolowe,
 39) halogenowane rozpuszczalniki,
 40) rozpuszczalniki organiczne, z wyjątkiem rozpuszczalników halogenowanych,
-247
-1537.TO
 41) związki halogenoorganiczne, z wyjątkiem obojętnych materiałów spolimeryzowanych i innych substancji, o których
 mowa w niniejszym załączniku,
 42) aromatyczne, policykliczne i heterocykliczne związki organiczne,
@@ -3637,8 +3632,6 @@ załącznika,
 48) jakiekolwiek pochodne polichlorowanego dibenzofuranu,
 49) jakiekolwiek pochodne polichlorowanej dibenzo-p-dioksyny,
 50) węglowodory i ich związki z tlenem, azotem lub siarką nieuwzględnione w inny sposób w niniejszym załączniku.
-248
-1537.TO
 
 ## Załącznik nr 4a PRZYKŁADOWE INSTRUMENTY EKONOMICZNE I INNE ŚRODKI, KTÓRE MAJĄ ZACHĘCAĆ DO
 STOSOWANIA HIERARCHII SPOSOBÓW POSTĘPOWANIA Z ODPADAMI
@@ -3659,8 +3652,6 @@ STOSOWANIA HIERARCHII SPOSOBÓW POSTĘPOWANIA Z ODPADAMI
 15.	Wspieraniestałego dialogu iwspółpracy między wszystkimizainteresowanymistronamidotyczących gospodarowania
 odpadami oraz zachęcanie do zawierania dobrowolnych porozumień i do sporządzania przez przedsiębiorstwa sprawo-
 zdań dotyczących odpadów.
-249
-1537.TO
 
 ## Załącznik nr 5 PRZYKŁADY ŚRODKÓW SŁUŻĄCYCH ZAPOBIEGANIU POWSTAWANIU ODPADÓW
 Środki, które mogą mieć wpływ na warunki ramowe związane z wytwarzaniem odpadów
@@ -3702,8 +3693,6 @@ na temat ekologicznych zamówień publicznych, opublikowanym przez Komisję Euro
 16. Propagowanie ponownego użycia lub naprawy wyrzucanych produktów lub ich składników, w szczególności przez
 stosowanie środków edukacyjnych, ekonomicznych, logistycznych i innych, takich jak wspieranie lub tworzenie
 akredytowanych sieci napraw i ponownego użycia, zwłaszcza w regionach gęsto zaludnionych.
-250
-1537.TO
 
 ## Załącznik nr 5a WZÓR KARTY PRZEKAZANIA ODPADÓW
 ⁣1,6⁣(KARTA PRZEKAZANIA ODPADÓW) / (Numer karty Status karty Rok kalendarzowy DANE PRZEKAZUJĄCEGO ODPADY DANE TRANSPORTUJĄCEGO ODPADY DANE PRZEJMUJĄCEGO ODPADY Nazwa lub Imię i Nazwisko Nazwa lub Imię i Nazwisko Nazwa lub Imię i Nazwisko)
@@ -3713,8 +3702,6 @@ Prawo budowlane)	Wytwarzanie odpadów – w wyniku świadczenia usług (w rozumi
 odpadów	Dodatkowe informacje o miejscu wytwarzania
 ⁣1,2⁣MIEJSCE PROWADZENIA DZIAŁALNOŚCI	⁣1,2⁣Adres	⁣1,2⁣MIEJSCE PROWADZENIA DZIAŁALNOŚCI
 ⁣1,2⁣Numer miejsca prowadzenia działalności	⁣1,2⁣	⁣1,2⁣Numer miejsca prowadzenia działalności
-251
-1537.TO
 Nazwa miejsca prowadzenia działalności	⁣1,2⁣	⁣2,3⁣	działalności	Nazwa miejsca prowadzenia	⁣2,1⁣
 Adres miejsca prowadzenia działalności	⁣1,2⁣	działalności	Adres miejsca prowadzenia
 Numer rejestrowy	⁣1,2⁣	Numer rejestrowy3)	⁣1,2⁣	⁣1,2⁣Numer rejestrowy	
@@ -3730,18 +3717,14 @@ na odpady inne niż niebezpieczne	Zmiana statusu odpadów niebezpiecznych		Rodza
 ⁣1,9⁣INFORMACJE DOTYCZĄCE TRANSPORTU
 Rodzaj środka transportu	Numer rejestracyjny środka transportu/							
 ⁣1,2⁣Data rozpoczęcia transportu	⁣1,3⁣Godzina rozpoczęcia transportu	⁣1,2⁣Faktyczna data rozpoczęcia transportu	⁣1,2⁣Faktyczna godzina rozpoczęcia transportu
-252
-1537.TO
 ⁣1,6⁣INFORMACJE O PRZEJĘCIU ODPADÓW
 ⁣1,2⁣Masa przejętych odpadów [Mg]	⁣1,2⁣Data potwierdzenia przejęcia odpadów	⁣1,2⁣Godzina potwierdzenia przejęcia odpadów
 Uwagi	⁣1,5⁣
 ⁣1,6⁣INFORMACJE O KARCIE PRZEKAZANIA ODPADÓW
 	Zatwierdzenie karty przekazania odpadów	Potwierdzenie transportu odpadów		Potwierdzenie przejęcia odpadów	
 	Imię i nazwisko osoby zatwierdzającej kartę	Imię i nazwisko osoby potwierdzającej transport		Imię i nazwisko osoby potwierdzającej przejęcie odpadów	
-Data	Godzina	Data	Godzina10)	Data	Godzina
+Data	Godzina	Data	Godzina	Data	Godzina
 ⁣1,6⁣INFORMACJE DODATKOWE
-253
-1537.TO
 Objaśnienia:
 Nie dotyczy odbierającego odpady komunalne, który prowadzi działalność na podstawie wpisu do rejestru określonego
 w art. 9b ustawy z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach.
@@ -3768,8 +3751,6 @@ w rozumieniu ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, np. dr
 wodny śródlądowy, hydrauliczny, pneumatyczny, taśmociągowy, inny.
 Podać w formie: rrrr-mm-dd, gdzie rrrr- oznacza rok, mm- oznacza miesiąc, dd- oznacza dzień.
 Podać w formie: gg-mm, gdzie gg- oznacza godzinę, mm- oznacza minuty.
-254
-1537.TO
 
 ## Załącznik nr 5b WZÓR KARTY PRZEKAZANIA ODPADÓW KOMUNALNYCH – TRYB PRZEKAZANIA ODPADÓW
 ⁣1,6⁣KARTA PRZEKAZANIA ODPADÓW KOMUNALNYCH TRYB PRZEKAZANIA ODPADÓW
@@ -3786,8 +3767,6 @@ Numer karty		Status karty		Rok kalendarzowy
 ⁣1,2⁣NIP EUROPEJSKI	⁣1,2⁣NIP EUROPEJSKI	⁣1,2⁣NIP EUROPEJSKI
 ⁣1,6⁣INFORMACJE DOTYCZĄCE PRZEKAZYWANYCH ODPADÓW KOMUNALNYCH
 Nazwa gminy			Obszar gminy		
-255
-1537.TO
 ⁣1,2⁣Kod i rodzaj odpadów	⁣1,8⁣
 ⁣1,2⁣Masa odpadów [Mg]	⁣1,8⁣
 Kod ex	Zmiana statusu odpadów niebezpiecznych na odpady inne niż niebezpieczne			⁣1,2⁣Rodzaj odpadu ex Rodzaj odpadu	⁣1,4⁣
@@ -3800,8 +3779,6 @@ Zatwierdzenie karty przekazania odpadów komunalnych					Potwierdzenie transport
 Imię i nazwisko osoby zatwierdzającej kartę					Imię i nazwisko osoby potwierdzającej transport		⁣1,3⁣Imię i nazwisko osoby potwierdzającej przejęcie
 Data	Godzina		Data		Godzina		⁣1,2⁣Data	Godzina
 ⁣1,10⁣INFORMACJE DODATKOWE
-256
-1537.TO
 Objaśnienia:
 Dotyczy odbierającego odpady komunalne od właścicieli nieruchomości, który uzyskał wpis do rejestru określonego
 w art. 9b ustawy z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach, oraz posiadacza odpadów
@@ -3818,8 +3795,6 @@ w rozumieniu ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, np. dr
 powietrzny, wodny śródlądowy, hydrauliczny, pneumatyczny, taśmociągowy, inny.
 Podać w formie: rrrr-mm-dd, gdzie rrrr- oznacza rok, mm- oznacza miesiąc, dd- oznacza dzień.
 Podać w formie: gg-mm, gdzie gg- oznacza godzinę, mm- oznacza minuty.
-257
-1537.TO
 WZÓR KARTY PRZEKAZANIA ODPADÓW KOMUNALNYCH – TRYB ODBIORU ODPADÓW
 ⁣1,6⁣KARTA PRZEKAZANIA ODPADÓW KOMUNALNYCH TRYB ODBIORU ODPADÓW KOMUNALNYCH
 Numer karty		Status karty		Rok kalendarzowy	
@@ -3835,8 +3810,6 @@ Numer karty		Status karty		Rok kalendarzowy
 ⁣1,2⁣NIP EUROPEJSKI	⁣1,2⁣NIP EUROPEJSKI	⁣1,2⁣NIP EUROPEJSKI
 ⁣1,6⁣INFORMACJE DOTYCZĄCE ODBIERANYCH ODPADÓW KOMUNALNYCH
 Nazwa gminy			Obszar gminy		
-258
-1537.TO
 ⁣1,2⁣Kod i rodzaj odpadów	⁣1,6⁣
 ⁣1,2⁣Masa odpadów [Mg]	⁣1,6⁣
 Kod ex	Zmiana statusu odpadów niebezpiecznych na odpady inne niż niebezpieczne			Rodzaj odpadu ex Rodzaj odpadu	⁣1,3⁣
@@ -3849,8 +3822,6 @@ Data rozpoczęcia odbierania		Godzina rozpoczęcia odbierania		Data zakończenia
 Imię i nazwisko osoby zatwierdzającej kartę			Imię i nazwisko osoby potwierdzającej transport			Imię i nazwisko osoby potwierdzającej przejęcie	
 Data	Godzina		Data	Godzina	Data		Godzina
 ⁣1,8⁣INFORMACJE DODATKOWE
-259
-1537.TO
 Objaśnienia:
 Dotyczy odbierającego odpady komunalne od właścicieli nieruchomości, który uzyskał wpis do rejestru określonego
 w art. 9b ustawy z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach, oraz posiadacza odpadów
@@ -3867,8 +3838,6 @@ w rozumieniu ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, np. dr
 wodny śródlądowy, hydrauliczny, pneumatyczny, taśmociągowy, inny.
 Podać w formie: rrrr-mm-dd, gdzie rrrr- oznacza rok, mm- oznacza miesiąc, dd- oznacza dzień.
 Podać w formie: gg-mm, gdzie gg- oznacza godzinę, mm- oznacza minuty.
-260
-1537.TO
 
 ## Załącznik nr 5c WZÓR KARTY EWIDENCJI ODPADÓW
 		KARTA EWIDENCJI ODPADÓW			1),2)												⁣1,2⁣Nr karty	⁣1,2⁣	Rok	kalendarzowy		
@@ -3885,10 +3854,8 @@ Ulica	⁣1,8⁣	⁣1,3⁣Nr domu	⁣1,3⁣	⁣1,5⁣Nr lokalu	⁣1,3⁣Kod poczt
 Ulica										Nr domu					Nr lokalu						Kod pocztowy			
 	Działalność w zakresie:		10)		⁣1,3⁣W 	Zb 					Od 			Un 					Ok 			
 							⁣3,3⁣Masa odpadów wydobytych ze składowiska [Mg]11)					Gospodarowanie odpadami										
-data (dd-		Masa wytworzonych odpadów [Mg]11), 12)			Masa odebranych			Odpady przyjęte przez posiadacza odpadów			We własnym zakresie						Odpady przekazane				
-mmrrrr)	w związku z eksploatacją instalacji		⁣1,2⁣poza instalacją	odpadów komunalnych [Mg]	11), 13)	Masa [Mg]11)		Nr karty przekazania odpadu14)	Masa 11) [Mg]	15) R/D	Sposób gospodarowania		16)	Masa 11) [Mg]		Nr karty przekazania odpadu		sporządzającej	Imię i nazwisko osoby	
-261
-1537.TO
+data (dd-		Masa wytworzonych odpadów [Mg]11), 12)			Masa odebranych			Odpady przyjęte przez posiadacza odpadów		We własnym z		akresie					Odpady przekazane				
+mmrrrr)	w związku z eksploatacją instalacji		⁣1,2⁣poza instalacją	odpadów komunalnych [Mg]	11), 13)	Masa [Mg]11)		Nr karty przekazania 14) odpadu	Masa [Mg]11)	15) R/D	Sposób gospodarowania			Masa [Mg]		Nr karty przekazania odpadu		sporządzającej	Imię i nazwisko osoby	
 Objaśnienia:
 Nie dotyczy komunalnych osadów ściekowych stosowanych w celach, o których mowa w art. 96 ust. 1, prowadzącego
 zakład przetwarzania, o którym mowa w ustawie z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym
@@ -3925,8 +3892,6 @@ niebezpieczne.
 Nie dotyczy odpadów komunalnych.
 Wypełnia podmiot, który uzyskał wpis do rejestru określonego w art. 9b ustawy z dnia 13 września 1996 r. o utrzymaniu
 czystości i porządku w gminach.
-262
-1537.TO
 Podać numer karty przekazania odpadów, na podstawie której odpad został przyjęty. W przypadku przywozu odpadów
 na terytorium kraju należy wpisać – „Przywóz do RP”. W przypadku przyjmowania odpadów z innego miejsca
 prowadzenia działalności danego posiadacza odpadów, należy wskazać to miejsce, podając – nazwę województwa,
@@ -3946,8 +3911,6 @@ potrzeby zgodnie z przepisami wydanymi na podstawie art. 27 ust. 10, należy wpi
 przekazywania odpadów innemu posiadaczowi odpadów zwolnionemu z obowiązku prowadzenia ewidencji odpadów,
 należy wpisać – „Z”. W przypadku przekazywania do innego miejsca prowadzenia działalności danego posiadacza
 odpadów, należy wskazać to miejsce, podając – nazwę województwa, nazwę miejscowości, ulicę, nr domu i lokalu.
-263
-1537.TO
 
 ## Załącznik nr 5d WZÓR KARTY EWIDENCJI KOMUNALNYCH OSADÓW ŚCIEKOWYCH
 ⁣1,10⁣KARTA EWIDENCJI KOMUNALNYCH OSADÓW ŚCIEKOWYCH	⁣1,2⁣Nr karty	⁣1,2⁣	Rok	kalendarzowy	
@@ -3970,20 +3933,16 @@ Ulica						Nr domu				Nr lokalu					Kod pocztowy
 	Zawartość substancji organicznych [% s.m.]							Miedź							
 															
 	Zawartość azotu ogólnego [% s.m.]							Nikiel							
-264
-1537.TO
 ⁣7,1⁣	⁣1,5⁣w tym: azotu amonowego [% s.m.]	⁣1,3⁣		⁣1,5⁣
 ⁣1,5⁣Zawartość fosforu ogólnego [% s.m.]	⁣1,3⁣	Ołów	⁣1,5⁣
 ⁣1,5⁣Zawartość wapnia [% s.m.]	⁣1,3⁣	Cynk	⁣1,5⁣
-⁣1,5⁣Zawartość magnezu [% s.m.]	⁣1,3⁣	Rtęć	⁣1,5⁣
+⁣1,5⁣Zawartość magnezu [% s.m.]	⁣1,3⁣	R tęć	⁣1,5⁣
 	[liczba/kg s.m. osadu]	Łączna liczba żywych jaj pasożytów			⁣1,3⁣	Chrom	⁣1,5⁣
-	przeznaczonych do badań	Bakterie z rodzaju Salmonella w 100 g osadów			⁣1,3⁣ wyizolowano	⁣1,6⁣ nie wyizolowano
+	przeznaczonych do badań	Bakterie z rodzaju Salmonella w 100 g osadów			⁣1,3⁣ wyizolowano	 nie w	yizolowano				
 ⁣1,5⁣Postać komunalnych osadów ściekowych	⁣1,2⁣Płynna 	⁣1,4⁣Mazista 	⁣1,3⁣Ziemista 
 ⁣1,15⁣Stosowanie komunalnych osadów ściekowych
-⁣2,2⁣data (ddmm-rrrr)	Masa wytworzonych komunalnych osadów ściekowych	12)	komunalnych osadów ściekowych	Masa zastosowanych 13)	Cel zastosowania komunalnych osadów ściekowych	Imię i nazwisko lub nazwa władającego powierzchnią	Adres władającego powierzchnią ziemi15),16)		Nr karty Przekazania 17) odpadu	Data zastosowania komunalnych osadów	Miejsce stosowania komunalnych osadów	⁣2,1⁣Powierzchnia zastosowania komunalnych osadów ściekowych [ha]	⁣2,1⁣Grupa gleby19)
-[Mg]	[Mg s.m.]	[Mg]	[Mg s.m.]		ziemi				ściekowych	18) ściekowych
-265
-1537.TO
+⁣2,2⁣data (ddmm-rrrr)	Masa wytworzonych komunalnych osadów ściekowych	12)	komunalnych osadów ściekowych	Masa zastosowanych 13)	Cel zastosowania komunalnych osadów ściekowych	Imię i nazwisko lub nazwa władającego powierzchnią	Adres władającego powierzchnią ziemi15),16)		Nr karty Przekazania odpadu	Data zastosowania komunalnych osadów	Miejsce stosowania komunalnych osadów	⁣2,1⁣Powierzchnia zastosowania komunalnych osadów ściekowych [ha]	⁣2,1⁣Grupa gleby
+[Mg]	[Mg s.m.]	[Mg]	[Mg s.m.]		ziemi				ściekowych	ściekowych
 Objaśnienia:
 Dotyczy komunalnych osadów ściekowych stosowanych w celach, o których mowa w art. 96 ust. 1. W pozostałych
 przypadkach należy wypełnić kartę ewidencji odpadów. Kartę należy wypełniać osobno dla każdej oczyszczalni ścieków.
@@ -4018,8 +3977,6 @@ władającemu powierzchnią ziemi.
 Podać miejsce zastosowania komunalnych osadów ściekowych: nazwę województwa, powiatu, gminy, numer działki
 oraz nazwę i numer obrębu geodezyjnego.
 Wpisać: lekka, średnia, ciężka.
-266
-1537.TO
 
 ## Załącznik nr 5e WZÓR KARTY EWIDENCJI ZUŻYTEGO SPRZĘTU ELEKTRYCZNEGO I ELEKTRONICZNEGO
 ⁣1,9⁣KARTA EWIDENCJI ZUŻYTEGO SPRZĘTU ELEKTRYCZNEGO I ELEKTRONICZNEGO	⁣1,2⁣Nr karty	⁣1,2⁣	Rok	kalendarzowy	
@@ -4033,23 +3990,19 @@ Ulica	⁣1,4⁣	Nr domu	⁣1,6⁣Nr lokalu	⁣1,2⁣	⁣1,2⁣Kod pocztowy
 ⁣1,16⁣Miejsce prowadzenia działalności
 Województwo			Gmina		Miejscowość					Telefon służbowy				E-mail	
 Ulica					Nr domu					Nr lokalu				Kod pocztowy	
-267
-1537.TO
 ⁣1,4⁣Działalność w zakresie:	W 					Zb			Od 			Un 		
 ⁣1,18⁣Zbieranie
 ⁣3,1⁣data (dd-mmrrrr)	⁣1,11⁣Przyjęte	Przekazane					Przetwarzane we własnym
-⁣1,6⁣od innego zbierającego zużyty sprzęt	⁣1,5⁣od użytkownika sprzętu		do innego zakładu przetwarzania			zakresie	
-odpadu11)	Nr karty przekazania		12) Masa [Mg]			odpadu	Nr karty przekazania 11),13)		⁣1,2⁣Masa [Mg]	⁣1,2⁣Nr karty przekazania 14) odpadu	⁣1,2⁣Masa [Mg]	⁣1,2⁣Masa [Mg]
+⁣1,6⁣od innego zbierającego zużyty sprzęt	⁣1,5⁣od użytkownika sprzętu	d	o innego zakładu przetwarzania			zakresie	
+odpadu11)	Nr karty przekazania		12) Masa [Mg]			odpadu	Nr karty przekazania 11),13)		Masa [Mg]	12)	⁣1,2⁣Nr karty przekazania odpadu	⁣1,2⁣Masa [Mg]	⁣1,2⁣Masa [Mg]
 ⁣5,1⁣data (dd-mmrrrr)	⁣1,4⁣Wytwarzanie odpadów w wyniku przetworzenia zużytego sprzętu	⁣1,13⁣Gospodarowanie odpadami powstałymi w wyniku przetworzenia zużytego sprzętu
 ⁣4,1⁣Kod odpadu	⁣4,1⁣Rodzaj odpadu					We własnym zakresie	15)					odpadów		Odpady przekazane innemu posiadaczowi		⁣4,1⁣Imię i nazwisko osoby sporządzającej
-⁣3,1⁣Masa		⁣3,1⁣Masa [Mg]	⁣3,2⁣R/D	)	⁣3,2⁣Masa zużytego sprzętu przeznaczonego do ponownego użycia 12) [Mg]	⁣3,2⁣Masa części składowych pochodzących ze zużytego sprzętu przeznaczonych do ponownego użycia 18) [Mg]12),	⁣3,2⁣Data przekazania odpadów wytworzonych ze zużytego sprzętu		
+⁣3,1⁣Masa		⁣3,1⁣Masa [Mg]	⁣3,2⁣R/D	)	⁣3,2⁣Masa zużytego sprzętu przeznaczonego do ponownego użycia 12) [Mg]	⁣3,2⁣Masa części składowych pochodzących ze zużytego sprzętu przeznaczonych do ponownego użycia 12),18) [Mg]	⁣3,2⁣Data przekazania odpadów wytworzonych ze zużytego sprzętu		
 	7		
 wytworzonych odpadów [Mg]	1 g n i l k y c e R	Masa [Mg]12)	Nr karty przekazania odpadu
 			⁣1,2⁣		⁣1,2⁣		⁣1,2⁣	⁣1,2⁣	⁣1,2⁣	⁣1,2⁣	
 			⁣1,2⁣		⁣1,2⁣		⁣1,2⁣	⁣1,2⁣	⁣1,2⁣	⁣1,2⁣	
 			⁣1,2⁣		⁣1,2⁣		⁣1,2⁣	⁣1,2⁣	⁣1,2⁣	⁣1,2⁣	
-268
-1537.TO
 Objaśnienia:
 Dotyczy prowadzącego zakład przetwarzania, o którym mowa w ustawie z dnia 11 września 2015 r. o zużytym sprzęcie
 elektrycznym i elektronicznym, w zakresie odpadów powstałych w wyniku demontażu zużytego sprzętu elektrycznego
@@ -4085,8 +4038,6 @@ ponownego użycia i masą części składowych pochodzących ze zużytego sprzę
 Symbole R określają procesy odzysku zgodnie z załącznikiem nr 1 do ustawy. Symbole D określają procesy
 unieszkodliwiania odpadów zgodnie z załącznikiem nr 2 do ustawy.
 Zaznaczyć symbolem X, w przypadku gdy prowadzony proces jest recyklingiem w rozumieniu art. 3 ust. 1 pkt 23.
-269
-1537.TO
 Podać masę części składowych pochodzących ze zużytego sprzętu przeznaczonych do ponownego użycia, powstałych
 na skutek przetworzenia w zakładzie przetwarzania, o którym mowa w ustawie z dnia 11 września 2015 r. o zużytym
 sprzęcie elektrycznym i elektronicznym.
@@ -4101,12 +4052,10 @@ potrzeby zgodnie z przepisami wydanymi na podstawie art. 27 ust. 10, należy wpi
 przekazywania odpadów innemu posiadaczowi odpadów zwolnionemu z obowiązku prowadzenia ewidencji odpadów,
 należy wpisać – „Z”. W przypadku przekazywania do innego miejsca prowadzenia działalności danego posiadacza odpadów,
 należy wskazać to miejsce, podając – nazwę województwa, nazwę miejscowości, ulicę, nr domu i lokalu.
-270
-1537.TO
 
 ## Załącznik nr 5f WZÓR KARTY EWIDENCJI POJAZDÓW WYCOFANYCH Z EKSPLOATACJI
 ⁣1,20⁣KARTA EWIDENCJI POJAZDÓW WYCOFANYCH Z EKSPLOATACJI	⁣1,2⁣Nr karty		⁣1,2⁣	Rok	kalendarzowy		
-Kod odpadu	2)			⁣1,9⁣	⁣1,2⁣Rodzaj odpadu	⁣1,14⁣
+Kod odpadu	2)			⁣1,9⁣	⁣1,2⁣Rodzaj odpadu2)	⁣1,14⁣
 ⁣1,4⁣Rodzaj działalności								 Prowadzący stację demontażu								 Prowadzący punkt zbierania pojazdów									
 ⁣1,10⁣Prowadzący stację demontażu lub punkt zbierania pojazdów	⁣1,19⁣
 ⁣1,5⁣Nr rejestrowy	⁣1,12⁣	⁣1,4⁣NIP	⁣1,8⁣
@@ -4118,15 +4067,11 @@ Województwo							Gmina				Miejscowość						Telefon służbowy							E-mail
 Ulica											Nr domu						Nr lokalu								Kod pocztowy			
 ⁣1,29⁣Pojazdy wycofane z eksploatacji przyjęte przez stację demontażu lub punkt zbierania pojazdów
 ⁣3,3⁣data (dd-mm-rrrr)	⁣2,9⁣Pojazdy przyjęte do punktu zbierania pojazdów	⁣1,17⁣Przyjęte do stacji demontażu pojazdów od
-punktu zb		ierania pojazdów										bezpośrednio				
+		punktu zbierania pojazdów										bezpośrednio				
 ⁣1,3⁣Masa [Mg]9)	⁣1,2⁣Liczba[szt.]	⁣1,4⁣Nr karty przekazania 10) odpadu	odpadu	11)	Nr karty przekazania		⁣1,2⁣Masa [Mg]			Liczba [szt.]				Masa [Mg]		⁣1,3⁣Liczba [szt.]
-271
-1537.TO
 ⁣1,17⁣Przetwarzanie
-⁣2,1⁣data (ddmmrrrr)	⁣2,1⁣Kod odpadu	⁣2,1⁣Rodzaj odpadu	⁣2,1⁣Masa odpadów powstałych z demontażu pojazdów wycofanych z eksploatacji [Mg]	⁣2,1⁣Masa przeznaczonych do ponownego użycia przedmiotów wyposażenia i części [Mg]	⁣1,3⁣Masa odpadów poddanych na stacji demontażu [Mg]:	do [Mg]:		Masa odpadów przekazanych w kraju			⁣2,1⁣o d h c y n a u zj a ar k k e z w r p a i )9 n wei ó w d i al p d o d k o z a s s e ai Mn u	⁣2,1⁣)3 1 u d a p d o a i n a z a k e z r p y t r a k r N	⁣2,1⁣o ge n ni o d h c y n a z a k e z r p )9 w ó d a p d o a u s j a Mar k	⁣2,1⁣je c ą j a z d ą z r o p s y b o s o o k s i w z a n i ę i m I
-i w o g n i l k y c e r	i i g r e n e i w o k s y z d o	m o s e c o m r e pi g n ne z i c l kąi y ł i y g cwr e e r n z ż e i, n u u kk m s s y y y zz n d d n o o i	u g n il k y c er	ii g r e n e u k s y z d o	i w i g ó r s e e n c e o u r p k s g y n z d il k o y m c e e r i n ż i,e z n u kc h s ą c ł y y y zw nd ni o z	e c r ai p ę z rt s w a i n ei n b o r d z or	)3 1 u d a p d o a i n a z a k e z r p y t r a k r N
-272
-1537.TO
+⁣2,1⁣data (ddmmrrrr)	⁣2,1⁣Kod odpadu	⁣2,1⁣Rodzaj odpadu	⁣2,1⁣Masa odpadów powstałych z demontażu pojazdów wycofanych z eksploatacji [Mg]	⁣2,1⁣Masa przeznaczonych do ponownego użycia przedmiotów wyposażenia i części [Mg]	⁣1,3⁣Masa odpadów poddanych na stacji demontażu [Mg]:	do [Mg]:		Masa odpadów przekazanych w kraju			⁣2,1⁣o d h c y n a u zj a ar k k e z w r p a i )9 n wei ó w d i al p d o d k o z a s s e ai Mn u	⁣2,1⁣)3 1 u d a p d o a i n a z a k e z r p y t r a k r N	⁣2,1⁣o ge n n i o d h c y n a z a k e z r p )9 w ó d a p d o a u s j a Mar k	⁣2,1⁣je c ą j a z d ą z r o p s y b o s o o k s i w z a n i ę i m I
+i w o g n i l k y c e r	i i g r e n e i w o k s y z d o	m o s e c o m r e pi g n ne z i c l kąi y ł i y g c wr e e r n z ż e i, n u u kk m s s y y y zz ndd n o o i	u g n i l k y c e r	i i g r e n e u k s y z d o	i w i g ó r s e e n c e o u r p k s g y n z d il k o y m c e e r i n ż e i, z n u kc h s ą c ł y y y zw nd ni o z	e c r ai p ę z rt s w a i n ei n b o r d z or	)3 1 u d a p d o a i n a z a k e z r p y t r a k r N
 Objaśnienia:
 Dotyczy prowadzącego stację demontażu oraz prowadzącego punkt zbierania pojazdów, o których mowa w ustawie
 z dnia 20 stycznia 2005 r. o recyklingu pojazdów wycofanych z eksploatacji, w zakresie gospodarowania pojazdami,
@@ -4156,8 +4101,6 @@ Wypełnia prowadzący stację demontażu.
 Podać numer karty przekazania odpadów, na podstawie której odpad został przekazany innemu posiadaczowi odpadów
 w kraju. W przypadku przekazywania do innego miejsca prowadzenia działalności danego posiadacza odpadów, należy
 wskazać to miejsce, podając – nazwę województwa, nazwę miejscowości, ulicę, nr domu i lokalu.
-273
-1537.TO
 
 ## Załącznik nr 5g WZÓR KARTY EWIDENCJI ODPADÓW NIEBEZPIECZNYCH
 ⁣1,13⁣KARTA EWIDENCJI ODPADÓW NIEBEZPIECZNYCH	⁣1,3⁣Nr karty	⁣1,2⁣	⁣1,3⁣Rok kalendarzowy	
@@ -4171,8 +4114,6 @@ wskazać to miejsce, podając – nazwę województwa, nazwę miejscowości, uli
 	Podmiot prowadzi działalność jako							 sprzedawca odpadów							 pośrednik w obrocie odpadami						
 data	⁣2,3⁣Masa odpadów 8) [Mg]	⁣1,6⁣Posiadacz odpadów, który przekazuje odpad	⁣1,9⁣Posiadacz odpadów, który przejmuje odpad	⁣2,3⁣Imię i nazwisko osoby sporządzającej
 (ddmmrrrr)		Imię i nazwisko lub nazwa		Adres zamieszkania lub siedziby	Nr rejestrowy		⁣1,2⁣Imię i nazwisko lub nazwa	Adres	zamieszkania lub siedziby		Nr	rejestrowy		
-274
-1537.TO
 Objaśnienia:
 Kartę sporządzają sprzedawca odpadów i pośrednik w obrocie odpadami, niebędący posiadaczami odpadów.
 Zgodnie z katalogiem odpadów określonym w przepisach wydanych na podstawie art. 4 ust. 3.
@@ -4182,7 +4123,5 @@ O ile posiada.
 Podać adres zamieszkania lub siedziby sprzedawcy odpadów lub pośrednika w obrocie odpadami.
 Zaznaczyć symbolem X właściwy kwadrat.
 Podać masę odpadów niebezpiecznych co najmniej do czwartego miejsca po przecinku.
-275
-1537.TO
 
 ## Załącznik nr 6 (uchylony)

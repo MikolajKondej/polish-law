@@ -573,8 +573,7 @@ elektronicznych”, kredytodawcy i pośrednika kredytowego;
 fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca
 1997 r. – Kodeks karny oświadczam, że nie byłem skazany za przestępstwo
 skarbowe.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań;
-  - 2) zaświadczenie z Krajowego Rejestru Karnego o niekaralności za przestępstwa określone w ust. 4 dotyczące prokurenta lub jego oświadczenie następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświad-
-czenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks
+  - 2) zaświadczenie z Krajowego Rejestru Karnego o niekaralności za przestępstwa określone w ust. 4 dotyczące prokurenta lub jego oświadczenie następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks
 karny oświadczam, że nie byłem skazany za przestępstwa, o których mowa
 w art. 59a ust. 4 ustawy z dnia 12 maja 2011 r. o kredycie konsumenckim.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań;
   - 3) oświadczenie, że spółka zamierza prowadzić działalność gospodarczą w zakresie udzielania kredytów konsumenckich jako instytucja pożyczkowa.

@@ -151,8 +151,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 584."
     - c) potwierdzający kwalifikacje do wykonywania zawodu fizjoterapeuty, wydany w państwie innym niż państwo wskazane w lit. b, uznany w Rzeczypospolitej Polskiej za równoważny z dyplomem uzyskiwanym w Rzeczypospolitej Polskiej.
 - 2. Za wystarczające w zakresie spełnienia wymagania, o którym mowa w ust. 1 pkt 3, uznaje się przedstawienie odpowiednich dokumentów potwierdzających ukończenie studiów wyższych prowadzonych w języku polskim lub publicznej szkoły policealnej lub niepublicznej szkoły policealnej o uprawnieniach szkoły publicznej, kształcącej w języku polskim, albo:
   - 1) w przypadku osób, o których mowa w ust. 1 pkt 5 lit. a i b – złożenie oświadczenia następującej treści: „Oświadczam, że władam językiem polskim
-w mowie i piśmie w zakresie niezbędnym do wykonywania zawodu fizjotera-
-peuty.”, zawierającego klauzulę „Jestem świadomy odpowiedzialności karnej za
+w mowie i piśmie w zakresie niezbędnym do wykonywania zawodu fizjoterapeuty.”, zawierającego klauzulę „Jestem świadomy odpowiedzialności karnej za
 złożenie fałszywego oświadczenia.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań;
   - 2) w przypadku osób, o których mowa w ust. 1 pkt 5 lit. c – złożenie z wynikiem pozytywnym egzaminu z języka polskiego organizowanego przez Krajową Radę Fizjoterapeutów.
 - 3. Dyplomem potwierdzającym posiadanie kwalifikacji jest dyplom wydany osobie, która:

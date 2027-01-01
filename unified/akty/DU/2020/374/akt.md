@@ -1469,8 +1469,7 @@ fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowie
 
 - 1. Osobie:
   – przysługuje świadczenie postojowe.
-  - 1) prowadzącej pozarolniczą działalność gospodarczą na podstawie przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców lub innych przepisów szczególnych, zwanej dalej „osobą prowadzącą pozarolniczą działalność gos-
-podarczą”,
+  - 1) prowadzącej pozarolniczą działalność gospodarczą na podstawie przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców lub innych przepisów szczególnych, zwanej dalej „osobą prowadzącą pozarolniczą działalność gospodarczą”,
   - 2) wykonującej umowę agencyjną, umowę zlecenia, inną umowę o świadczenie usług, do której zgodnie z ustawą z dnia 23 kwietnia 1964 r. – Kodeks cywilny stosuje się przepisy dotyczące zlecenia albo umowę o dzieło, zwane dalej „umową cywilnoprawną”
 - 2. Świadczenie postojowe przysługuje osobom zamieszkującym na terytorium Rzeczypospolitej Polskiej, jeżeli są:
   - 1) obywatelami Rzeczypospolitej Polskiej lub

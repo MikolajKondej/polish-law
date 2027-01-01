@@ -892,7 +892,9 @@ oświadczenia.”. Klauzula ta zastępuje pouczenie o odpowiedzialności karnej 
 
 **Art. 62.** Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, sposób i tryb składania zgłoszenia do Rejestru, o którym mowa w art. 61, mając na uwadze konieczność zapewnienia bezpiecznego, sprawnego i wiarygodnego zgłoszenia.
 
-**Art. 63.** Informacje, o których mowa w art. 59 i art. 61 ust. 1a, są wprowadzane do Rejestru niezwłocznie po ich zgłoszeniu lub aktualizacji. Art 64. Informacje, o których mowa w art. 59 i art. 61 ust. 1a, dotyczące podmiotów, o których mowa w art. 58:
+**Art. 63.** Informacje, o których mowa w art. 59 i art. 61 ust. 1a, są wprowadzane do Rejestru niezwłocznie po ich zgłoszeniu lub aktualizacji.
+
+**Art. 64.** Informacje, o których mowa w art. 59 i art. 61 ust. 1a, dotyczące podmiotów, o których mowa w art. 58:
 
 - 1) pkt 1–5 i 7–13 – są przechowywane przez okres 10 lat, licząc od dnia, w którym dokonano wykreślenia informacji o tych podmiotach z Krajowego Rejestru Sądowego;
 - 2) pkt 6 – są przechowywane przez okres 10 lat, licząc od dnia, w którym ustał obowiązek zgłoszenia danych do Rejestru lub ich aktualizacji.
@@ -1506,8 +1508,7 @@ oświadczenia.”. Klauzula ta zastępuje pouczenie o odpowiedzialności karnej 
 - 3. W pozostałych przypadkach do wniosku załącza się dokumenty poświadczające informacje o uzasadnionych kosztach i wydatkach.
 - 4. Decyzję, o której mowa w ust. 1, Generalny Inspektor wydaje po uzyskaniu rekomendacji Komitetu.
 - 5. Przepisy ust. 1–4 stosuje się odpowiednio do wniosków dotyczących zezwolenia na wykorzystanie zamrożonych wartości majątkowych lub udostępnienie wartości majątkowych, złożonych na podstawie rozporządzenia Rady (WE) nr 881/2002 z dnia 27 maja 2002 r. wprowadzającego niektóre szczególne środki ograniczające skierowane przeciwko niektórym osobom i podmiotom związanym z organizacjami ISIL (Daisz) i Al-Kaida (Dz. Urz. UE L 139 z 29.05.2002, str. 9, z późn. zm.), zwanego dalej „rozporządzeniem
-881/2002”, rozporządzenia Rady (UE) nr 753/2011 z dnia 1 sierpnia 2011 r. w sprawie środków ograniczających skierowanych przeciwko niektórym osobom, grupom, przedsiębiorstwom i podmiotom w związku z sytuacją w Afganistanie (Dz. Urz. UE L 199 z 02.08.2011, str. 1, z późn. zm.), zwanego dalej „rozporządze-
-niem 753/2011”, rozporządzenia Rady (WE) nr 2580/2001 z dnia 27 grudnia 2001 r. w sprawie szczególnych środków restrykcyjnych skierowanych przeciwko niektórym osobom i podmiotom mających na celu zwalczanie terroryzmu (Dz. Urz. UE L 344 z 28.12.2001, str. 70, z późn. zm.), zwanego dalej „rozporządzeniem
+881/2002”, rozporządzenia Rady (UE) nr 753/2011 z dnia 1 sierpnia 2011 r. w sprawie środków ograniczających skierowanych przeciwko niektórym osobom, grupom, przedsiębiorstwom i podmiotom w związku z sytuacją w Afganistanie (Dz. Urz. UE L 199 z 02.08.2011, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem 753/2011”, rozporządzenia Rady (WE) nr 2580/2001 z dnia 27 grudnia 2001 r. w sprawie szczególnych środków restrykcyjnych skierowanych przeciwko niektórym osobom i podmiotom mających na celu zwalczanie terroryzmu (Dz. Urz. UE L 344 z 28.12.2001, str. 70, z późn. zm.), zwanego dalej „rozporządzeniem
 2580/2001”.
 
 **Art. 128.** Szczególnych środków ograniczających, o których mowa w art. 117 ust. 2 pkt 2, nie stosuje się do:

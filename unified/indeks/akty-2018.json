@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-31T08:12:49+00:00",
+  "wygenerowano": "2027-01-01T15:44:03+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -35,7 +35,7 @@
       "md": "akty/DU/2018/1089/akt.md",
       "json": "akty/DU/2018/1089/akt.json",
       "jednostki": "akty/DU/2018/1089/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2018/1130",
@@ -86,7 +86,7 @@
       "md": "akty/DU/2018/1162/akt.md",
       "json": "akty/DU/2018/1162/akt.json",
       "jednostki": "akty/DU/2018/1162/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2018/1293",
@@ -164,7 +164,7 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2018,
-      "stan_na": null,
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 865.",
       "jednostek": 26,
       "sha256": "b7954408d90389b9bd3f14dc9b0e5bc5ff33402416b6bcd46936d195b5fa8bc1",
       "katalog": "akty/DU/2018/1546",
@@ -334,9 +334,9 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2018,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1848, z 2026 r. poz. 986.",
-      "jednostek": 214,
-      "sha256": "b55c27d17d1d05e9eb7b3d651f56e86f58ee48c166cbfd8595a9d494d35e1462",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1848, z 2026 r. poz. 986, 1556.",
+      "jednostek": 229,
+      "sha256": "c7064b6626760e2f07a2246cd718d214dad0cd55796af3a4da85dd6e5ad33f60",
       "katalog": "akty/DU/2018/2192",
       "md": "akty/DU/2018/2192/akt.md",
       "json": "akty/DU/2018/2192/akt.json",
@@ -477,7 +477,7 @@
       "md": "akty/DU/2018/646/akt.md",
       "json": "akty/DU/2018/646/akt.json",
       "jednostki": "akty/DU/2018/646/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2018/647",
@@ -539,7 +539,7 @@
       "w_mocy": "IN_FORCE",
       "rok": 2018,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 644, 1669, z 2026 r. poz. 875, 1206.",
-      "jednostek": 1550,
+      "jednostek": 1551,
       "sha256": "01e3d1bea1da770f8c32526322c09e49d50845ad4d3ca0899ce6f006392ce683",
       "katalog": "akty/DU/2018/723",
       "md": "akty/DU/2018/723/akt.md",

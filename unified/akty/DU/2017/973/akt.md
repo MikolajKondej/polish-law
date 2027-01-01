@@ -3,6 +3,7 @@ id: "DU/2017/973"
 adres: "Dz.U. 2017 poz. 973"
 tytul: "Ustawa z dnia 7 kwietnia 2017 r. o ustanowieniu Krzyża Zachodniego"
 status: "akt posiada tekst jednolity"
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 510."
 ---
 
 # Ustawa z dnia 7 kwietnia 2017 r. o ustanowieniu Krzyża Zachodniego
@@ -21,22 +22,22 @@ status: "akt posiada tekst jednolity"
 
 **Art. 3.**
 
-- 1. Krzyż nadaje Prezydent Rzeczypospolitej Polskiej ministra właściwego do spraw zagranicznych. Dz. U. z 2022 r. poz. 510. na wniosek
+- 1. Krzyż nadaje Prezydent Rzeczypospolitej Polskiej na wniosek ministra właściwego do spraw zagranicznych.
 - 2. Minister właściwy do spraw zagranicznych przedstawia wnioski z własnej inicjatywy lub z inicjatywy związków i stowarzyszeń kombatanckich, organizacji społecznych, Szefa Urzędu do Spraw Kombatantów i Osób Represjonowanych oraz osób prywatnych, po uzyskaniu pozytywnej opinii Prezesa Instytutu Pamięci Narodowej – Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu.
 - 3. Prezydent Rzeczypospolitej Polskiej prowadzi wykaz wniosków, o których mowa w ust. 1.
 
-**Art. 4.** Odznaczona osoba otrzymuje odznakę nadanego i legitymację potwierdzającą nadanie Krzyża.
+**Art. 4.** Odznaczona osoba otrzymuje odznakę nadanego jej Krzyża i legitymację potwierdzającą nadanie Krzyża.
 
 **Art. 5.**
 
-- 1. Odznaką Krzyża jest wykonany w metalu krzyż równoramienny o wymiarach 40 x 40 mm, ośmiorożny o poszerzonych końcach ramion z obustronnie zaznaczoną krawędzią, srebrzony, oksydowany, na stronie licowej z pokrytym emalią karmazynową uskokiem między ramionami, z uszkiem i kółkiem do zawieszenia. Pośrodku ramion jest okrągła tarcza pokryta emalią karmazynową w srebrzystym obramowaniu, do którego przylegają od góry i od dołu wydzielone, wcięte pola z wypukłymi, polerowanymi datami „1939” u góry i „1989” u dołu. Na tarczę nałożony jest srebrzony wizerunek Orła Białego w koronie zamkniętej z krzyżem, według wzoru wprowadzonego dekretem Prezydenta Rzeczypospolitej Polskiej na Uchodźstwie z dnia 11 listopada 1956 r. Na ramionach widnieje majuskułowy, wypukły, polerowany napis: na ramieniu górnym „PRO”, na poprzecznych „AUXILIO” oraz „POLONIS”, a dolnym „DATO”. Strona odwrotna krzyża jest srebrzona i oksydowana.
-- 2. Krzyż zawieszony jest na wstążce z rypsu jedwabnego koloru białego o szerokości 40 mm, mającej pośrodku dwa karmazynowe prążki 3 mm każdy, w odległości 3 mm od siebie.
+- 1. Odznaką Krzyża jest wykonany w metalu krzyż równoramienny o wymiarach 40 x 40 mm, ośmiorożny o poszerzonych końcach ramion z obustronnie zaznaczoną krawędzią, srebrzony, oksydowany, na stronie licowej z pokrytym emalią karmazynową uskokiem między ramionami, z uszkiem i kółkiem do zawieszenia. Pośrodku ramion jest okrągła tarcza pokryta emalią karmazynową w srebrzystym obramowaniu, do którego przylegają od góry i od dołu wydzielone, wcięte pola z wypukłymi, polerowanymi datami „1939” u góry i „1989” u dołu. Na tarczę nałożony jest srebrzony wizerunek Orła Białego w koronie zamkniętej z krzyżem, według wzoru wprowadzonego dekretem Prezydenta Rzeczypospolitej Polskiej na Uchodźstwie z dnia 11 listopada 1956 r. Na ramionach widnieje majuskułowy, wypukły, polerowany napis: na ramieniu górnym „PRO”, na poprzecznych „AUXILIO” oraz „POLONIS”, a na ramieniu dolnym „DATO”. Strona odwrotna krzyża jest srebrzona i oksydowana.
+- 2. Krzyż zawieszony jest na wstążce z rypsu jedwabnego koloru białego o szerokości 40 mm, mającej pośrodku dwa karmazynowe prążki o szerokości 3 mm każdy, w odległości 3 mm od siebie.
 - 3. Wzór graficzny odznaki Krzyża określa załącznik do ustawy.
 
-**Art. 6.** Prezydent Rzeczypospolitej Polskiej określi, rozporządzenia:
+**Art. 6.** Prezydent Rzeczypospolitej Polskiej określi, w drodze rozporządzenia:
 
-  – biorąc pod uwagę konieczność ustalenia faktycznych przemawiających za nadaniem Krzyża oraz sprawność tego postępowania, a także konieczność zachowania kolejności wynikającej ze starszeństwa orderów i odznaczeń oraz uwzględniając święta i rocznice państwowe.
-- 1) szczegółowy tryb postępowania w sprawach o nadanie Krzyża z uwzględnieniem terminów przedkładania wniosków oraz wręczania odznak nadanego już Krzyża oraz tryb postępowania w przypadku zgubienia lub zniszczenia odznaki Krzyża lub legitymacji potwierdzającej nadanie Krzyża, jej Krzyża na ramieniu o szerokości w drodze
+  – biorąc pod uwagę konieczność ustalenia faktycznych okoliczności przemawiających za nadaniem Krzyża oraz sprawność tego postępowania, a także konieczność zachowania kolejności wynikającej ze starszeństwa przyznanych orderów i odznaczeń oraz uwzględniając święta i rocznice państwowe.
+- 1) szczegółowy tryb postępowania w sprawach o nadanie Krzyża z uwzględnieniem terminów przedkładania wniosków oraz wręczania odznak nadanego już Krzyża oraz tryb postępowania w przypadku zgubienia lub zniszczenia odznaki Krzyża lub legitymacji potwierdzającej nadanie Krzyża,
 - 2) wzory wniosku o nadanie Krzyża, wykazu przedstawianych wniosków, legitymacji potwierdzającej nadanie Krzyża oraz jej wtórnika,
 - 3) sposób i okoliczności noszenia Krzyża
 
@@ -44,4 +45,6 @@ status: "akt posiada tekst jednolity"
 
 **Art. 8.** (pominięty)
 
-**Art. 9.** Ustawa wchodzi w życie po upływie 6 miesięcy od dnia ogłoszenia, z wyjątkiem art. 8, który wchodzi w życie z dniem 4 lipca 2017 r. okoliczności przyznanych
+**Art. 9.** Ustawa wchodzi w życie po upływie 6 miesięcy od dnia ogłoszenia, z wyjątkiem art. 8, który wchodzi w życie z dniem 4 lipca 2017 r.
+
+## Załącznik **do ustawy z dnia 7 kwietnia 2017 r** awers 1:1 rewers 1:1

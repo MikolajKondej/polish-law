@@ -3,7 +3,7 @@ id: "DU/2013/888"
 adres: "Dz.U. 2013 poz. 888"
 tytul: "Ustawa z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 619."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 619, 1605, 1754."
 ---
 
 # Ustawa z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi
@@ -72,13 +72,20 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 619."
 **Art. 7.**
 
 - 1. Przepis art. 6 ust. 3 ma zastosowanie, jeżeli:
-  - 1) przedsiębiorca złoży marszałkowi województwa w terminie do dnia 15 marca każdego roku:
-    - a) zaświadczenia lub oświadczenie o pomocy de minimis w zakresie, o którym mowa w art. 37 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500),
-    - b) informacje, których zakres został określony w przepisach wydanych na podstawie art. 37 ust. 2a ustawy, o której mowa w lit. a;
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): nowe brzmienie pkt 1 w ust. 1 w art. 7*
+
+  - 1) ~~[przedsiębiorca złoży marszałkowi województwa w terminie do dnia 15 marca każdego roku:~~
+    - a) ~~zaświadczenia lub oświadczenie o pomocy de minimis w zakresie, o którym mowa w art. 37 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500),~~
+    - b) ~~informacje, których zakres został określony w przepisach wydanych na podstawie art. 37 ust. 2a ustawy, o której mowa w lit. a;]~~
+  - 1) **<przedsiębiorca złoży marszałkowi województwa w terminie do dnia 15 marca każdego roku informacje, których zakres został określony w przepisach wydanych na podstawie art. 37 ust. 2a ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500 i 1605);>**
   - 2) spełnione są dla przedsiębiorcy warunki dopuszczalności pomocy de minimis określone w obowiązujących przepisach prawa Unii Europejskiej w zakresie pomocy de minimis i pomocy de minimis w rolnictwie.
 - 2. Wartość pomocy de minimis odpowiada wartości zwolnienia z opłaty produktowej, obliczanej z zastosowaniem maksymalnej stawki opłaty produktowej dla opakowań, o której mowa w art. 35 ust. 1 lub 1a, oraz 2 % wartości netto opakowań, o których mowa w art. 19 ust. 4.
 - 3. (uchylony)
-- 4. Zaświadczenia lub oświadczenie, o których mowa w ust. 1 pkt 1 lit. a, oraz informacje, o których mowa w ust. 1 pkt 1 lit. b, przekazuje się za pośrednictwem Bazy danych o produktach i opakowaniach oraz o gospodarce odpadami, o której mowa w art. 79 ustawy z dnia 14 grudnia 2012 r. o odpadach, zwanej dalej „BDO”.
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): zmiana w ust. 4 w art. 7*
+
+- 4. ~~[Zaświadczenia lub oświadczenie, o których mowa w ust. 1 pkt 1 lit. a, oraz informacje, o których mowa w ust. 1 pkt 1 lit. b]~~ **<Informacje, o których mowa w ust. 1 pkt 1>**, przekazuje się za pośrednictwem Bazy danych o produktach i opakowaniach oraz o gospodarce odpadami, o której mowa w art. 79 ustawy z dnia 14 grudnia 2012 r. o odpadach, zwanej dalej „BDO”.
 
 **Art. 8.** Ilekroć w ustawie jest mowa o:
 
@@ -105,6 +112,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 619."
     - – eksportującego odpady opakowaniowe,
     - – dokonującego wewnątrzwspólnotowej dostawy odpadów opakowaniowych,
     - – będącego podmiotem reprezentującym,
+    - – będącego autoryzowanym przedstawicielem, o którym mowa w art. 26a ust. 1 i 2,
   - b) marszałka województwa właściwego ze względu na miejsce prowadzenia działalności w zakresie recyklingu odpadów opakowaniowych przez przedsiębiorcę prowadzącego recykling odpadów opakowaniowych,
   - ba) marszałka województwa właściwego ze względu na miejsce pobrania opłaty recyklingowej, o której mowa w art. 40a,
   - c) Marszałka Województwa Mazowieckiego – w przypadku gdy przedsiębiorca, o którym mowa w lit. a, nie posiada siedziby lub miejsca zamieszkania na terytorium kraju;
@@ -188,6 +196,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 619."
     - b) produkty w opakowaniach,
   - 4) wprowadzający opakowania,
   - 5) wprowadzający produkty w opakowaniach,
+  - 5a) będący autoryzowanym przedstawicielem,
   - 6) prowadzący jednostkę handlu detalicznego lub hurtowego, w której są oferowane torby na zakupy z tworzywa sztucznego, objęte opłatą recyklingową
 - 2. Przedsiębiorca:
   – podlega wpisowi do rejestru na wniosek, jeżeli zamierza wystawiać odpowiednio dokumenty DPR lub EDPR.
@@ -465,6 +474,26 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 619."
 - 5. Minister właściwy do spraw klimatu zamieszcza w Biuletynie Informacji Publicznej obsługującego go urzędu:
   - 1) porozumienia oraz informacje o ich rozwiązaniu, niezwłocznie po zawarciu albo rozwiązaniu porozumienia;
   - 2) informacje o osiągniętych celach w ramach porozumień – w terminie do dnia 30 kwietnia każdego roku.
+
+**Art. 26a.**
+
+- 1. Wprowadzający produkty w opakowaniach mający miejsce zamieszkania albo siedzibę na terytorium państwa członkowskiego Unii Europejskiej innego niż Rzeczpospolita Polska, Konfederacji Szwajcarskiej lub na terytorium państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym ma prawo do wyznaczenia autoryzowanego przedstawiciela odpowiedzialnego za wykonywanie na terytorium kraju obowiązków określonych ustawą dla wprowadzającego produkty w opakowaniach w odniesieniu do produktów pochodzących od tego wprowadzającego produkty w opakowaniach.
+- 2. Wprowadzający produkty w opakowaniach mający miejsce zamieszkania albo siedzibę na terytorium państwa innego niż Rzeczpospolita Polska, który sprzedaje te produkty na terytorium kraju za pomocą środków porozumiewania się na odległość bezpośrednio użytkownikowi końcowemu, jest obowiązany do wyznaczenia autoryzowanego przedstawiciela odpowiedzialnego za wykonywanie na terytorium kraju obowiązków określonych ustawą dla wprowadzającego produkty w opakowaniach w odniesieniu do wprowadzonych do obrotu produktów w opakowaniach pochodzących od tego wprowadzającego produkty w opakowaniach.
+- 3. Autoryzowanym przedstawicielem może być osoba fizyczna, jednostka organizacyjna nieposiadająca osobowości prawnej albo osoba prawna mające miejsce zamieszkania albo siedzibę na terytorium kraju, w tym organizacja odzysku opakowań.
+- 4. Autoryzowany przedstawiciel jest wyznaczany w drodze umowy zawartej w formie pisemnej pod rygorem nieważności.
+- 5. Autoryzowany przedstawiciel jest obowiązany przechowywać umowę, o której mowa w ust. 4, przez 5 lat, licząc od końca roku kalendarzowego, w którym umowa przestała obowiązywać.
+- 6. Do autoryzowanego przedstawiciela stosuje się przepisy ustawy dotyczące wprowadzającego produkty w opakowaniach.
+- 7. W przypadku wyznaczenia autoryzowanego przedstawiciela przez wprowadzającego produkty w opakowaniach wprowadzający ten działa wyłącznie za pośrednictwem autoryzowanego przedstawiciela.
+- 8. Autoryzowany przedstawiciel działa w imieniu i na rzecz wprowadzającego produkty w opakowaniach, ponosząc odpowiedzialność za wykonywanie obowiązków nałożonych ustawą na wprowadzającego produkty w opakowaniach.
+
+**Art. 26b.**
+
+- 1. Wprowadzający produkty w opakowaniach, który wprowadza do obrotu produkty w opakowaniach pochodzące od wprowadzającego produkty w opakowaniach mającego miejsce zamieszkania albo siedzibę na terytorium państwa innego niż Rzeczpospolita Polska, nie jest obowiązany do wykonywania obowiązków nałożonych na niego ustawą, o ile:
+  - 1) autoryzowany przedstawiciel wprowadzającego produkty w opakowaniach, o którym mowa w art. 26a ust. 1, jest wpisany do rejestru;
+  - 2) przekazał autoryzowanemu przedstawicielowi, o którym mowa w art. 26a ust. 1, wszelkie dane niezbędne do wykonywania przez niego obowiązków w odniesieniu do produktów w opakowaniach wprowadzonych do obrotu przez tego wprowadzającego produkty w opakowaniach, w szczególności informacje o rodzaju i masie opakowań wprowadzonych do obrotu w danym oraz w poprzednim roku kalendarzowym wraz z produktami pochodzącymi od wprowadzającego produkty w opakowaniach, o którym mowa w art. 26a ust. 1, który wyznaczył tego autoryzowanego przedstawiciela.
+- 2. W przypadku nieprzekazania autoryzowanemu przedstawicielowi, o którym mowa w art. 26a ust. 1, danych, o których mowa w ust. 1 pkt 2, wprowadzający produkty w opakowaniach, o którym mowa w ust. 1, jest obowiązany do wykonywania obowiązków nałożonych na niego ustawą w odniesieniu do rodzaju i masy opakowań, w jakich wprowadził do obrotu produkty w danym roku kalendarzowym, o których nie poinformował autoryzowanego przedstawiciela.
+- 3. Autoryzowany przedstawiciel, o którym mowa w art. 26a ust. 1, prowadzi wykaz wprowadzających produkty w opakowaniach, którzy korzystają z uprawnienia, o którym mowa w ust. 1.
+- 4. Wprowadzający produkty w opakowaniach, który korzysta z uprawnienia, o którym mowa w ust. 1, jest obowiązany do umieszczania na fakturach i innych dokumentach sporządzanych w związku z wprowadzaniem do obrotu produktów w opakowaniach pochodzących od wprowadzającego produkty w opakowaniach mającego miejsce zamieszkania albo siedzibę na terytorium państwa innego niż Rzeczpospolita Polska, który wyznaczył autoryzowanego przedstawiciela, o którym mowa w art. 26a ust. 1, numeru rejestrowego, o którym mowa w art. 54 ust. 1 ustawy z dnia 14 grudnia 2012 r. o odpadach, tego przedstawiciela.
 
 ## Rozdział 5 **Organizacja odzysku opakowań**
 
@@ -957,6 +986,7 @@ wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny.�
     - d) (uchylona)
   - 10a) wbrew przepisowi art. 23 ust. 8 nie składa w imieniu wprowadzającego produkty w opakowaniach, organizacji odzysku opakowań, organizacji samorządu gospodarczego, o której mowa w art. 25 ust. 1, lub wnioskodawcy określonego w art. 23 ust. 5, wniosku, o którym mowa w art. 23 ust. 4 lub 5;
   - 10b) wbrew przepisowi art. 24 ust. 7 nie składa w imieniu wprowadzającego produkty w opakowaniach, organizacji odzysku opakowań lub organizacji samorządu gospodarczego, o której mowa w art. 25 ust. 1, wniosku, o którym mowa w art. 24 ust. 2;
+  - 10ba) wbrew przepisowi art. 26a ust. 2 nie wyznacza autoryzowanego przedstawiciela;
   - 10c) wbrew przepisowi art. 40a ust. 1 nie pobiera opłaty recyklingowej od nabywającego torbę na zakupy z tworzywa sztucznego;
   - 10d) wbrew przepisowi art. 40g ust. 10 albo 12 nie zawiera w terminie umowy określającej warunki rozliczania pobranej i zwróconej kaucji oraz rozliczania i wymiany opakowań lub odpadów opakowaniowych;
   - 10e) wbrew przepisowi art. 40g ust. 11, 12 albo 14 nie przekazuje kopii umowy lub przekazuje ją po terminie;
@@ -999,7 +1029,7 @@ wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny.�
 
 **Art. 57.** Kary pieniężne wynoszą:
 
-- 1) w przypadkach, o których mowa w art. 56 ust. 1 pkt 1–4, 4b, 5–10 i 14–14b – od 10 000 zł do 500 000 zł;
+- 1) w przypadkach, o których mowa w art. 56 ust. 1 pkt 1–4, 4b, 5–10, 10ba i 14– 14b – od 10 000 zł do 500 000 zł;
 - 2) w przypadkach, o których mowa w art. 56 ust. 1 pkt 4a, 10d–10g, 10l–10q, 14c– 14f oraz 14h–14j – od 10 000 zł do 50 000 zł;
 - 3) w przypadkach, o których mowa w art. 56 ust. 1 pkt 10a, 10b, 10h–10k, 13 i 14g – od 10 000 zł do 1 000 000 zł;
 - 4) w przypadkach, o których mowa w art. 56 ust. 1 pkt 10c i 11–12a – od 500 zł do 20 000 zł;

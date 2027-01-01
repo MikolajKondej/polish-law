@@ -84,8 +84,7 @@ uzyskiwania zgody na odstępstwo, o której mowa w ust. 2.”;
 w ust. 1 i 2, kierują się potrzebą zapewnienia ochrony zdrowia ludzi lub
 zwierząt.”;
 - 4) w art. 12:
-  - a) w ust. 1 pkt 1 otrzymuje brzmienie: „1) projektowanie, sprawdzanie projektów architektoniczno-
--budowlanych i technicznych oraz sprawowanie nadzoru
+  - a) w ust. 1 pkt 1 otrzymuje brzmienie: „1) projektowanie, sprawdzanie projektów architektoniczno-budowlanych i technicznych oraz sprawowanie nadzoru
 autorskiego;”,
   - b) w ust. 3a wprowadzenie do wyliczenia otrzymuje brzmienie: „Właściwa izba samorządu zawodowego prowadzi postępowanie
 kwalifikacyjne na wniosek osoby ubiegającej się o uprawnienia
@@ -117,8 +116,7 @@ z uwzględnieniem specyfiki projektu budowlanego, oraz
 zapewnienie zgodności projektu technicznego z projektem
 zagospodarowania działki lub terenu oraz projektem
 architektoniczno-budowlanym;”,
-  - b) ust. 2 otrzymuje brzmienie: „2. Projektant zapewnia sprawdzenie projektu architektoniczno-
--budowlanego oraz technicznego pod względem zgodności z przepisami,
+  - b) ust. 2 otrzymuje brzmienie: „2. Projektant zapewnia sprawdzenie projektu architektoniczno-budowlanego oraz technicznego pod względem zgodności z przepisami,
 w tym techniczno-budowlanymi, przez osobę posiadającą uprawnienia
 budowlane do projektowania bez ograniczeń w odpowiedniej
 specjalności.”,
@@ -455,8 +453,7 @@ i kartograficznego.”;
 - 10) w art. 30:
   - a) uchyla się ust. 1 i 1a,
   - b) po ust. 1a dodaje się ust. 1b w brzmieniu: „1b. Zgłoszenia budowy lub wykonywania innych robót
-budowlanych dokonuje się organowi administracji architektoniczno-
--budowlanej.”,
+budowlanych dokonuje się organowi administracji architektoniczno-budowlanej.”,
   - c) ust. 2 otrzymuje brzmienie: „2. W zgłoszeniu należy określić rodzaj, zakres, miejsce i sposób
 wykonywania robót budowlanych oraz termin ich rozpoczęcia.”,
   - d) po ust. 2 dodaje się ust. 2a w brzmieniu: „2a. Do zgłoszenia należy dołączyć:
@@ -497,13 +494,11 @@ Organ administracji architektoniczno-budowlanej po otrzymaniu
 zgłoszenia dokonuje jego sprawdzenia w zakresie, o którym mowa
 w art. 35 ust. 1.
 5. Zgłoszenia należy dokonać przed terminem zamierzonego
-rozpoczęcia robót budowlanych. Organ administracji architektoniczno-
--budowlanej, w terminie 21 dni od dnia doręczenia zgłoszenia, może,
+rozpoczęcia robót budowlanych. Organ administracji architektoniczno-budowlanej, w terminie 21 dni od dnia doręczenia zgłoszenia, może,
 w drodze decyzji, wnieść sprzeciw. Do wykonywania robót
 budowlanych można przystąpić, jeżeli organ administracji
 architektoniczno-budowlanej nie wniósł sprzeciwu w tym terminie.”,
-  - h) ust. 5e otrzymuje brzmienie: „5e. W przypadku gdy organ administracji architektoniczno-
--budowlanej nie wniósł sprzeciwu, projekt zagospodarowania działki lub
+  - h) ust. 5e otrzymuje brzmienie: „5e. W przypadku gdy organ administracji architektoniczno-budowlanej nie wniósł sprzeciwu, projekt zagospodarowania działki lub
 terenu oraz projekt architektoniczno-budowlany dotyczący budowy,
 o której mowa w art. 29 ust. 1 pkt 1–4, oraz przebudowy, o której mowa
 w art. 29 ust. 3 pkt 1 lit. a, oraz instalowania, o którym mowa
@@ -529,8 +524,7 @@ przestrzennego, decyzji o warunkach zabudowy lub spowodować:”,
 uciążliwości dla terenów sąsiednich.”;
 - 11) w art. 30a wprowadzenie do wyliczenia otrzymuje brzmienie: „W przypadku zgłoszenia budowy, o której mowa w art. 29 ust. 1 pkt 1–3,
 przebudowy, o której mowa w art. 29 ust. 3 pkt 1 lit. a, oraz instalowania,
-o którym mowa w art. 29 ust. 3 pkt 3 lit. d, z wyłączeniem obiektów budow-
-lanych usytuowanych na terenach zamkniętych, ustalonych decyzją Ministra
+o którym mowa w art. 29 ust. 3 pkt 3 lit. d, z wyłączeniem obiektów budowlanych usytuowanych na terenach zamkniętych, ustalonych decyzją Ministra
 Obrony Narodowej, organ administracji architektoniczno-budowlanej
 zamieszcza, na okres nie krótszy niż 30 dni i nie dłuższy niż 60 dni,
 w Biuletynie
@@ -624,8 +618,7 @@ budowlanego budowy lub przebudowy urządzeń budowlanych oraz
 podziemnych sieci uzbrojenia terenu, jeżeli całość problematyki może
 być przedstawiona w projekcie zagospodarowania działki lub terenu.”,
   - d) po ust. 3b dodaje się ust. 3c i 3d w brzmieniu: „3c. Projekt techniczny musi być zgodny z projektem
-zagospodarowania działki lub terenu oraz projektem architektoniczno-
--budowlanym.
+zagospodarowania działki lub terenu oraz projektem architektoniczno-budowlanym.
 3d. Do projektu zagospodarowania działki lub terenu, projektu
 architektoniczno-budowlanego oraz projektu technicznego dołącza się:
 1) kopię decyzji o nadaniu projektantowi lub projektantowi
@@ -644,14 +637,12 @@ i zasadami wiedzy technicznej.”,
 architektoniczno-budowlany podlegają zatwierdzeniu w decyzji
 o pozwoleniu na budowę.
 4a. Zatwierdzeniu podlegają trzy egzemplarze projektu
-zagospodarowania działki lub terenu oraz projektu architektoniczno-
--budowlanego, z których jeden egzemplarz przeznaczony jest dla
+zagospodarowania działki lub terenu oraz projektu architektoniczno-budowlanego, z których jeden egzemplarz przeznaczony jest dla
 inwestora, jeden egzemplarz dla organu zatwierdzającego projekt oraz
 jeden egzemplarz dla właściwego organu nadzoru budowlanego.”,
   - f) w ust. 5 zdanie pierwsze otrzymuje brzmienie: „Inwestor, spełniający warunki do uzyskania decyzji o pozwoleniu na
 budowę, może żądać wydania odrębnej decyzji o zatwierdzeniu projektu
-zagospodarowania działki lub terenu lub projektu architektoniczno-
--budowlanego poprzedzającej wydanie decyzji o pozwoleniu na
+zagospodarowania działki lub terenu lub projektu architektoniczno-budowlanego poprzedzającej wydanie decyzji o pozwoleniu na
 budowę.”;
 - 16) w art. 35:
   - a) w ust. 1:
@@ -725,8 +716,7 @@ zgłoszenia.”,
 w ust. 1a, przepisy art. 30 stosuje się odpowiednio do zakresu zmiany
 wynikającej z odstąpienia.”,
   - c) ust. 5 otrzymuje brzmienie: „5. Istotne odstąpienie od zatwierdzonego projektu
-zagospodarowania działki lub terenu lub projektu architektoniczno-
--budowlanego lub innych warunków pozwolenia na budowę stanowi
+zagospodarowania działki lub terenu lub projektu architektoniczno-budowlanego lub innych warunków pozwolenia na budowę stanowi
 odstąpienie w zakresie:
 1) projektu zagospodarowania działki lub terenu, w przypadku
 zwiększenia obszaru oddziaływania obiektu poza działkę, na której
@@ -1079,8 +1069,7 @@ nadzoru budowlanego sprawdza:
 1) kompletność dokumentów legalizacyjnych, w tym kompletność
 projektu budowlanego;
 2) zgodność projektu zagospodarowania działki lub terenu
-z przepisami ustawy, w tym zgodność z przepisami techniczno-
--budowlanymi; jeżeli budowa została zakończona, sprawdza się
+z przepisami ustawy, w tym zgodność z przepisami techniczno-budowlanymi; jeżeli budowa została zakończona, sprawdza się
 zgodność z przepisami obowiązującymi w chwili zakończenia
 budowy.”,
   - b) po ust. 1 dodaje się ust. 1a i 1b w brzmieniu: „1a. W przypadku stwierdzenia nieprawidłowości w dokumentach
@@ -1221,8 +1210,7 @@ lub terenu, projekcie architektoniczno-budowlanym lub w przepisach.”;
 - 39) w art. 50a uchyla się pkt 1;
 - 40) w art. 51:
   - a) w ust. 1 pkt 3 otrzymuje brzmienie: „3) w przypadku istotnego odstąpienia od zatwierdzonego projektu
-zagospodarowania działki lub terenu, projektu architektoniczno-
--budowlanego lub innych warunków decyzji o pozwoleniu na
+zagospodarowania działki lub terenu, projektu architektoniczno-budowlanego lub innych warunków decyzji o pozwoleniu na
 budowę – nakłada, określając termin wykonania, obowiązek
 sporządzenia i przedstawienia projektu zagospodarowania działki
 lub terenu lub projektu architektoniczno-budowlanego zamiennego
@@ -1235,8 +1223,7 @@ zagospodarowania działki lub terenu oraz projektu
 architektoniczno-budowlanego stosuje się odpowiednio do zakresu tych
 zmian.”,
   - b) ust. 1a otrzymuje brzmienie: „1a. W przypadku istotnego odstąpienia od projektu
-zagospodarowania działki lub terenu lub projektu architektoniczno-
--budowlanego z naruszeniem art. 36a ust. 1a, przepisy ust. 1 pkt 3 oraz
+zagospodarowania działki lub terenu lub projektu architektoniczno-budowlanego z naruszeniem art. 36a ust. 1a, przepisy ust. 1 pkt 3 oraz
 ust. 4 i 5 stosuje się odpowiednio.”,
   - c) w ust. 6 skreśla się wyrazy „bądź przebudowa”,
   - d) w ust. 7 skreśla się wyrazy „albo w art. 49b”;
@@ -1582,8 +1569,7 @@ architektoniczno-budowlane oraz projekty techniczne wymagają
 uzgodnienia,
 2) podstawowe dane dotyczące warunków ochrony przeciwpożarowej
 obiektu budowlanego, które stanowią podstawę uzgodnienia projektu
-zagospodarowania działki lub terenu, projektu architektoniczno-
--budowlanego oraz projektu technicznego,
+zagospodarowania działki lub terenu, projektu architektoniczno-budowlanego oraz projektu technicznego,
 3) szczegółowy sposób dokonywania uzgodnień projektu
 zagospodarowania działki lub terenu, projektu
 architektoniczno-budowlanego, projektu technicznego oraz projektu
@@ -1615,8 +1601,7 @@ projektu zagospodarowania działki lub terenu, projektu
 architektoniczno-budowlanego, projektu technicznego oraz projektu
 urządzenia przeciwpożarowego.”,
   - d) w ust. 4 pkt 5 otrzymuje brzmienie: „5) datę wysłania zawiadomienia o uzgodnieniu projektu
-zagospodarowania działki lub terenu, projektu architektoniczno-
--budowlanego oraz projektu technicznego;”;
+zagospodarowania działki lub terenu, projektu architektoniczno-budowlanego oraz projektu technicznego;”;
 - 9) w art. 11m w ust. 1 pkt 1 otrzymuje brzmienie: „1) uzgadnianiem projektów zagospodarowania działki lub terenu lub
 projektów architektoniczno-budowlanych, projektów technicznych oraz
 projektów urządzeń przeciwpożarowych;”;
@@ -1831,8 +1816,7 @@ przyłącza wodociągowego lub przyłącza kanalizacyjnego do sieci
 wodociągowej albo kanalizacyjnej oraz za inne zezwolenia z tym
 związane.”;
 - 2) w art. 29:
-  - a) po ust. 3 dodaje się ust. 3a w brzmieniu: „3a. Karze pieniężnej podlega przedsiębiorstwo wodociągowo-
--kanalizacyjne, które nie wydaje warunków przyłączenia do sieci
+  - a) po ust. 3 dodaje się ust. 3a w brzmieniu: „3a. Karze pieniężnej podlega przedsiębiorstwo wodociągowo-kanalizacyjne, które nie wydaje warunków przyłączenia do sieci
 w terminach określonych w art. 19a ust. 1 lub 2.”,
   - b) w ust. 6 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu: „3) ust. 3a – wynosi 500 zł za każdy dzień zwłoki.”,
   - c) w ust. 8 zdanie pierwsze otrzymuje brzmienie: „Niezależnie od kary pieniężnej, o której mowa w ust. 1–3, nałożonej na
@@ -1888,13 +1872,11 @@ terenu.”.
 
 - 1) w art. 11d w ust. 1 w pkt 5 wyrazy „cztery egzemplarze projektu
 budowlanego” zastępuje się wyrazami „trzy egzemplarze projektu
-zagospodarowania działki lub terenu oraz projektu architektoniczno-
--budowlanego”;
+zagospodarowania działki lub terenu oraz projektu architektoniczno-budowlanego”;
 - 2) w art. 11f w ust. 1 w pkt 7 wyrazy „projektu budowlanego” zastępuje się wyrazami „projektu zagospodarowania działki lub terenu oraz projektu
 architektoniczno-budowlanego”;
 - 3) w art. 32a wyrazy „projektu budowlanego” zastępuje się wyrazami „projektu
-zagospodarowania działki lub terenu oraz projektu architektoniczno-
--budowlanego”.
+zagospodarowania działki lub terenu oraz projektu architektoniczno-budowlanego”.
 
 **Art. 11.** W ustawie z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2020 r. poz. 55) wprowadza się następujące zmiany:
 
@@ -2010,8 +1992,7 @@ sprzeciwu”.
 **Art. 15.** W ustawie z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U.z 2020 r. poz. 283, 284 i 322) wprowadza się następujące zmiany:
 
 - 1) użyte w art. 72 w ust. 1 w pkt 1, w ust. 2 w pkt 1a, ust. 2b oraz w art. 82 w ust. 1 w pkt 1 w lit. c, w różnym przypadku, wyrazy „projekt budowlany” zastępuje się użytymi w odpowiednim przypadku wyrazami „projekt
-zagospodarowania działki lub terenu lub projekt architektoniczno-
--budowlany”;
+zagospodarowania działki lub terenu lub projekt architektoniczno-budowlany”;
 - 2) w art. 76 w ust. 4 pkt 1 otrzymuje brzmienie: „1) art. 30 ust. 1b ustawy z dnia 7 lipca 1994 r. – Prawo budowlane –
 właściwy regionalny dyrektor ochrony środowiska może skierować
 wniosek o podjęcie przez organ nadzoru budowlanego działań z urzędu,
@@ -2019,8 +2000,7 @@ o których mowa w art. 50 ust. 1 tej ustawy;”.
 
 **Art. 16.** W ustawie z dnia 12 lutego 2009 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie lotnisk użytku publicznego (Dz. U. z 2018 r. poz. 1380) w art. 6 w ust. 1 w pkt 5 wyrazy „cztery egzemplarze projektu
 budowlanego” zastępuje się wyrazami „trzy egzemplarze projektu
-zagospodarowania działki lub terenu oraz projektu architektoniczno-
--budowlanego”.
+zagospodarowania działki lub terenu oraz projektu architektoniczno-budowlanego”.
 
 **Art. 17.** W ustawie z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych (Dz. U. z 2019 r. poz. 2410) w art. 36a w ust. 3 pkt 5 otrzymuje brzmienie: „5) został złożony:
 a) nie później niż na 30 dni przed dniem złożenia wniosku
@@ -2052,8 +2032,7 @@ terenie działki.”.
 o zatwierdzeniu projektu zagospodarowania działki lub terenu oraz
 projektu architektoniczno-budowlanego właściwy organ administracji
 architektoniczno-budowlanej sprawdza zgodność projektu
-zagospodarowania działki lub terenu oraz projektu architektoniczno-
--budowlanego z uchwałą, o której mowa w ust. 1;”.
+zagospodarowania działki lub terenu oraz projektu architektoniczno-budowlanego z uchwałą, o której mowa w ust. 1;”.
 
 **Art. 23.** W ustawie z dnia 22 lutego 2019 r. o przygotowaniu i realizacji strategicznych inwestycji w sektorze naftowym (Dz. U. poz. 630 i 284) w art. 18 w ust. 9 wprowadzenie do wyliczenia otrzymuje brzmienie: „Odstąpienie od zatwierdzonego projektu zagospodarowania działki lub
 terenu i projektu architektoniczno-budowlanego strategicznej inwestycji

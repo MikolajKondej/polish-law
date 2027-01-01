@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-31T08:12:49+00:00",
+  "wygenerowano": "2027-01-01T15:44:03+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -273,7 +273,7 @@
       "md": "akty/DU/2019/2019/akt.md",
       "json": "akty/DU/2019/2019/akt.json",
       "jednostki": "akty/DU/2019/2019/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2019/2197",
@@ -324,7 +324,7 @@
       "md": "akty/DU/2019/303/akt.md",
       "json": "akty/DU/2019/303/akt.json",
       "jednostki": "akty/DU/2019/303/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2019/33",
@@ -487,14 +487,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2019,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1554, z 2026 r. poz. 635, 1604.",
-      "jednostek": 157,
-      "sha256": "b25fffa7cbb83d77b36a59d6e57e2ec50fb656ab3a2f63578e192c7aecc132b2",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1554, z 2026 r. poz. 635, 1604, 1741.",
+      "jednostek": 229,
+      "sha256": "47aea87036ff746b6bf5b2c0f42ba7f7cac151c80ccc1753d82602e4ecefcff4",
       "katalog": "akty/DU/2019/823",
       "md": "akty/DU/2019/823/akt.md",
       "json": "akty/DU/2019/823/akt.json",
       "jednostki": "akty/DU/2019/823/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2019/848",

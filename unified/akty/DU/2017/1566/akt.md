@@ -1972,7 +1972,7 @@ wód morskich”;
 - 1. Projekt wstępnej oceny ryzyka powodziowego przygotowują Wody Polskie.
 - 2. Projekt wstępnej oceny ryzyka powodziowego od strony morza, w tym morskich wód wewnętrznych, przygotowuje minister właściwy do spraw gospodarki morskiej i przekazuje Wodom Polskim niepóźniej niż na 6 miesięcy przed terminem przygotowania wstępnej oceny ryzyka powodziowego. Projekt wstępnej oceny ryzyka powodziowego od strony morza, w tym morskich wód wewnętrznych, stanowi integralny element projektu wstępnej oceny ryzyka powodziowego, o której mowa w ust. 1.
 - 3. Wody Polskie przekazują projekt wstępnej oceny ryzyka powodziowego do zaopiniowania wojewodom oraz do uzgodnienia ministrowi właściwemu do spraw żeglugi śródlądowej w zakresie dotyczącym śródlądowych dróg wodnych.
-- 4. Organy, o których mowa w ust. 3, przedstawiają opinię i dokonują uzgodnienia w terminie 45 dni od dnia otrzymania projektu wstępnej oceny ryzyka powodziowego. Brak opinii we wskazanym terminie uznaje się za pozytywne za-opiniowanie projektu.
+- 4. Organy, o których mowa w ust. 3, przedstawiają opinię i dokonują uzgodnienia w terminie 45 dni od dnia otrzymania projektu wstępnej oceny ryzyka powodziowego. Brak opinii we wskazanym terminie uznaje się za pozytywne zaopiniowanie projektu.
 - 5. Wody Polskie uzgadniają z ministrem właściwym do spraw gospodarki morskiej sposób rozpatrzenia opinii do projektu wstępnej oceny ryzyka powodziowego od strony morza, w tym morskich wód wewnętrznych.
 - 6. Wody Polskie zawiadamiają organy opiniujące o sposobie rozpatrzenia opinii w terminie 45 dni od dnia ich otrzymania.
 - 7. Przygotowanie wstępnej oceny ryzyka powodziowego dla obszarów dorzeczy, których części znajdują się na terytorium innych państw członkowskich Unii Europejskiej, poprzedza się wymianą informacji niezbędnych dla opracowania tej oceny z właściwymi organami tych państw. Wymiana informacji następuje w trybie i w zakresie określonych w przepisach odrębnych.
@@ -4047,7 +4047,7 @@ Polski”.**
 
 **Art. 302.**
 
-- 1. Wody Polskie na podstawie pozwoleń wodnoprawnych, pozwoleń zintegrowanych, pomiarów dokonywanych przez podmioty obowiązane do ponoszenia opłat za usługi wodne oraz innych danych technicznych i techno-logicznych prowadzą aktualizowaną co roku ewidencję zawierającą informacje o:
+- 1. Wody Polskie na podstawie pozwoleń wodnoprawnych, pozwoleń zintegrowanych, pomiarów dokonywanych przez podmioty obowiązane do ponoszenia opłat za usługi wodne oraz innych danych technicznych i technologicznych prowadzą aktualizowaną co roku ewidencję zawierającą informacje o:
   - 1) ilości i jakości pobranych wód podziemnych i wód powierzchniowych;
   - 2) ilości, stanie i składzie ścieków wprowadzanych do wód lub do ziemi;
   - 3) ilości wód odprowadzanych do wód;
@@ -4085,8 +4085,7 @@ Polski”.**
 
 **Art. 306.**
 
-- 1. Należności za korzystanie ze śródlądowych dróg wodnych i ich odcinków oraz urządzeń wodnych stanowiących własność Skarbu Państwa, usytuowanych na śródlądowych wodach powierzchniowych, zwane dalej „należ-
-nościami”, ponosi się za:
+- 1. Należności za korzystanie ze śródlądowych dróg wodnych i ich odcinków oraz urządzeń wodnych stanowiących własność Skarbu Państwa, usytuowanych na śródlądowych wodach powierzchniowych, zwane dalej „należnościami”, ponosi się za:
   - 1) przewóz osób statkami pasażerskimi oraz wycieczkowymi;
   - 2) przewóz towarów statkami towarowymi;
   - 3) żeglugę pustych statków towarowych;
@@ -4483,7 +4482,7 @@ nościami”, ponosi się za:
 **Art. 331.**
 
 - 1. Źródłami danych dla systemu informacyjnego gospodarowania wodami są rejestry i zbiory danych prowadzone przez ministra właściwego do spraw gospodarki wodnej oraz Wody Polskie, a także:
-  - 1) w zakresie stacji wodowskazowych, stacji synoptycznych, stacji klimatologicznych oraz stacji opadowych – podstawowa sieć pomiarowoobserwacyjna, o której mowa w art. 378 ust. 2;
+  - 1) w zakresie stacji wodowskazowych, stacji synoptycznych, stacji klimatologicznych oraz stacji opadowych – podstawowa sieć pomiarowo-obserwacyjna, o której mowa w art. 378 ust. 2;
   - 2) w zakresie wyników oceny stanu ilościowego i chemicznego jednolitych części wód podziemnych – Inspekcja Ochrony Środowiska oraz państwowy monitoring środowiska;
   - 3) w zakresie warunków hydrogeologicznych, oceny wielkości zasobów wód podziemnych, stanu chemicznego oraz ilościowego wód podziemnych – państwowa służba geologiczna oraz sieć obserwacyjno-badawcza wód podziemnych, o której mowa w art. 381 ust. 2;
   - 4) w zakresie stanów wód i przepływów dla posterunków wodowskazowych – państwowa służba hydrologiczno-meteorologiczna i pomiary i obserwacje hydrologiczne, o których mowa w art. 376 pkt 1;
@@ -4965,7 +4964,7 @@ Radą”, jest organem opiniodawczo-doradczym ministra właściwego do spraw gos
 ### Rozdział 2 **Służby państwowe**
 
 **Art. 366.** Ilekroć w niniejszym rozdziale jest mowa o „służbach
-państwowych”, rozumie się przez to państwową służbę hydrologiczno- -meteorologiczną, państwową służbę do spraw bezpieczeństwa budowli piętrzących oraz państwową służbę geologiczną.
+państwowych”, rozumie się przez to państwową służbę hydrologiczno-meteorologiczną, państwową służbę do spraw bezpieczeństwa budowli piętrzących oraz państwową służbę geologiczną.
 
 **Art. 367.**
 

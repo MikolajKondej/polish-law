@@ -2321,8 +2321,7 @@ kodeksem celnym”, spełnia kryteria określone w art. 39 unijnego kodeksu celn
   - 3) informacje o dochodach, obrotach, rzeczach i prawach majątkowych
 - 2. Czynności, o których mowa w ust. 1, mogą być prowadzone w formie czynności operacyjno-rozpoznawczych, w tym umożliwiających uzyskiwanie informacji oraz utrwalanie śladów i dowodów w sposób niejawny.
 - 3. Czynności, o których mowa w ust. 1, przeprowadzają wyłącznie:
-  – zwani dalej „funkcjonariuszami wykonującymi czynności operacyjno-
--rozpoznawcze”.
+  – zwani dalej „funkcjonariuszami wykonującymi czynności operacyjno-rozpoznawcze”.
   - 1) funkcjonariusze pełniący służbę w wyodrębnionych komórkach organizacyjnych urzędu obsługującego ministra albo urzędu celno-skarbowego,
   - 2) funkcjonariusze, o których mowa w art. 2 ust. 2a, oddelegowani do wykonywania zadań służbowych w komórkach, o których mowa w pkt 1
 
@@ -3644,11 +3643,18 @@ przestrzegać zasad etyki zawodowej.”.
 
 - 1. Funkcjonariuszowi przysługuje świadczenie za długoletnią służbę w wysokości 5 % należnego uposażenia zasadniczego po osiągnięciu 15 lat służby.
 - 2. Świadczenie, o którym mowa w ust. 1, zwiększa się o kwotę 1 % należnego uposażenia zasadniczego za każdy kolejny rozpoczęty rok służby, niewięcej jednak niż do wysokości 15 % po 25 latach służby, i wypłaca się do dnia rozwiązania stosunku służbowego w związku ze zwolnieniem funkcjonariusza ze służby, z jego śmiercią lub zaginięciem.
-- 3. Do świadczenia, o którym mowa w ust. 1, stosuje się odpowiednio przepisy art. 227 oraz art. 240 ust. 3 i 4. Art 226b. 1. Funkcjonariuszowi przyznaje się świadczenie motywacyjne po osiągnięciu:
-  kierownik jednostki organizacyjnej wydaje niepóźniej niż w terminie 30 dni po osiągnięciu przez funkcjonariusza stażu służby, o którym mowa w ust. 1 pkt 1 lub 2.
+- 3. Do świadczenia, o którym mowa w ust. 1, stosuje się odpowiednio przepisy art. 227 oraz art. 240 ust. 3 i 4.
+
+**Art. 226b.**
+
+- 1. Funkcjonariuszowi przyznaje się świadczenie motywacyjne po osiągnięciu:
   - 1) 25 lat służby w Służbie Celno-Skarbowej, ale niewięcej niż 28 lat i 6 miesięcy – w wysokości 1500 zł miesięcznie albo
-  - 2) 28 lat i 6 miesięcy służby w Służbie Celno-Skarbowej – w wysokości 2500 zł miesięcznie. 2. Do stażu służby, o którym mowa w ust. 1, zalicza się okresy: 1) służby w Służbie Celno-Skarbowej i służby w Służbie Celnej; 2) służby w Policji, Służbie Kontrwywiadu Wojskowego, Służbie Wywiadu Wojskowego, Centralnym Biurze Antykorupcyjnym, Straży Granicznej, Straży Marszałkowskiej, Służbie Ochrony Państwa, Państwowej Straży Pożarnej, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu i Służbie Więziennej;
-  - 3) traktowane jako równorzędne ze służbą, o której mowa w pkt 1 i 2, wymienione w art. 13 ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin. 3. Decyzję o przyznaniu lub odmowie przyznania świadczenia motywacyjnego
+  - 2) 28 lat i 6 miesięcy służby w Służbie Celno-Skarbowej – w wysokości 2500 zł miesięcznie.
+- 2. Do stażu służby, o którym mowa w ust. 1, zalicza się okresy:
+  - 1) służby w Służbie Celno-Skarbowej i służby w Służbie Celnej;
+  - 2) służby w Policji, Służbie Kontrwywiadu Wojskowego, Służbie Wywiadu Wojskowego, Centralnym Biurze Antykorupcyjnym, Straży Granicznej, Straży Marszałkowskiej, Służbie Ochrony Państwa, Państwowej Straży Pożarnej, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu i Służbie Więziennej;
+  - 3) traktowane jako równorzędne ze służbą, o której mowa w pkt 1 i 2, wymienione w art. 13 ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin.
+- 3. Decyzję o przyznaniu lub odmowie przyznania świadczenia motywacyjnego kierownik jednostki organizacyjnej wydaje niepóźniej niż w terminie 30 dni po osiągnięciu przez funkcjonariusza stażu służby, o którym mowa w ust. 1 pkt 1 lub 2.
 - 4. Decyzję, o której mowa w ust. 3, w przypadku świadczenia motywacyjnego przyznawanego Szefowi Krajowej Administracji Skarbowej oraz Zastępcy Szefa Krajowej Administracji Skarbowej wydaje minister właściwy do spraw finansów publicznych.
 - 5. Przed wydaniem decyzji o przyznaniu świadczenia motywacyjnego funkcjonariusz podlega ocenie okresowej, o której mowa w art. 206, a w przypadku funkcjonariusza w służbie przygotowawczej opinii, o której mowa w art. 156, jeżeli od dnia sporządzenia ostatniej tej oceny okresowej lub tej opinii upłynęły co najmniej 3 miesiące. Przepisu nie stosuje się w przypadku świadczenia motywacyjnego przyznawanego Szefowi Krajowej Administracji Skarbowej oraz Zastępcy Szefa Krajowej Administracji Skarbowej.
 - 6. Świadczenia motywacyjnego nie przyznaje się funkcjonariuszowi:
@@ -3898,7 +3904,7 @@ przestrzegać zasad etyki zawodowej.”.
 
 **Art. 250.**
 
-- 1. Funkcjonariuszowi zwolnionemu ze służby w związku z przejściem na emeryturę, rentę z tytułu niezdolności do pracy lub orzeczeniem trwałej niezdolności do służby przysługuje jednorazowa odprawa w wysokości trzy-miesięcznego uposażenia. Odprawa ulega zwiększeniu o 20 % miesięcznego uposażenia za każdy pełny rok pełnienia służby ponad 5 lat nieprzerwanej służby, niewięcej niż do wysokości sześciomiesięcznego uposażenia.
+- 1. Funkcjonariuszowi zwolnionemu ze służby w związku z przejściem na emeryturę, rentę z tytułu niezdolności do pracy lub orzeczeniem trwałej niezdolności do służby przysługuje jednorazowa odprawa w wysokości trzymiesięcznego uposażenia. Odprawa ulega zwiększeniu o 20 % miesięcznego uposażenia za każdy pełny rok pełnienia służby ponad 5 lat nieprzerwanej służby, niewięcej niż do wysokości sześciomiesięcznego uposażenia.
 - 2. Do okresu służby, o którym mowa w ust. 1, wlicza się poprzednie zakończone okresy służby lub zatrudnienia oraz inne okresy, jeżeli na podstawie odrębnych przepisów podlegają one wliczeniu do okresu pracy, od którego zależą uprawnienia pracownicze.
 - 3. Odprawę, o której mowa w ust. 1, oblicza się jak ekwiwalent pieniężny za urlop wypoczynkowy, na zasadach określonych w przepisach wydanych na podstawie art. 173 Kodeksu pracy.
 - 4. Funkcjonariuszowi służby stałej, zwolnionemu ze służby w związku ze zniesieniem lub reorganizacją jednostki organizacyjnej KAS, przysługuje odprawa na zasadach i w wysokości określonych w ust. 1–3.

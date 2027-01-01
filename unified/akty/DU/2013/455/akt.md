@@ -255,7 +255,7 @@ uwagami”,
 **Art. 13.**
 
 - 1. Przy ministrze właściwym do spraw rolnictwa działa Komisja do spraw Środków Ochrony Roślin.
-- 2. Komisja do spraw Środków Ochrony Roślin jest organem opiniodawczodoradczym ministra właściwego do spraw rolnictwa.
+- 2. Komisja do spraw Środków Ochrony Roślin jest organem opiniodawczo-doradczym ministra właściwego do spraw rolnictwa.
 - 3. Do zadań Komisji do spraw Środków Ochrony Roślin należy opiniowanie, na wniosek ministra właściwego do spraw rolnictwa, spraw dotyczących substancji czynnych, sejfnerów, synergetyków i środków ochrony roślin, w szczególności wydawanie opinii w zakresie oceny lub uwag.
 - 4. Komisja do spraw Środków Ochrony Roślin składa się z ośmiu członków:
   - 1) jednego przedstawiciela ministra właściwego do spraw rolnictwa;
@@ -883,7 +883,7 @@ dopuszczalnym poziomem pozostałości”:
 
 **Art. 47.**
 
-- 1. Minister właściwy do spraw rolnictwa opracowuje krajowy plan działania na rzecz ograniczenia ryzyka związanego ze stosowaniem środków ochrony roślin, zwany dalej „krajowym planem działania”, uwzględniając w szczególności uwarunkowania krajowe w zakresie produkcji roślinnej oraz stosowania środków ochrony roślin, a także mając na względzie skutki ujętych w tym planie działań na zdrowie ludzi, ochronę środowiska oraz warunki społecznogospodarcze.
+- 1. Minister właściwy do spraw rolnictwa opracowuje krajowy plan działania na rzecz ograniczenia ryzyka związanego ze stosowaniem środków ochrony roślin, zwany dalej „krajowym planem działania”, uwzględniając w szczególności uwarunkowania krajowe w zakresie produkcji roślinnej oraz stosowania środków ochrony roślin, a także mając na względzie skutki ujętych w tym planie działań na zdrowie ludzi, ochronę środowiska oraz warunki społeczno-gospodarcze.
 - 2. Minister właściwy do spraw rolnictwa zapewnia udział społeczeństwa w opracowywaniu krajowego planu działania.
 - 3. Minister właściwy do spraw rolnictwa przy opracowywaniu krajowego planu działania zasięga opinii ministra właściwego do spraw zdrowia, ministra właściwego do spraw klimatu i ministra właściwego do spraw środowiska.
 - 4. Krajowy plan działania określa w szczególności:
@@ -1059,7 +1059,7 @@ stosowania środków ochrony roślin, określone w ustawie z dnia 8 marca
 **Art. 55.**
 
 - 1. Podmiot prowadzący produkcję roślin, zwany dalej „producentem
-roślin”, z zastosowaniem wymagań integrowanej produkcji roślin, może ubiegać się o poświadczenie jej stosowania przez podmiot prowadzący działalność w zakre- sie certyfikacji w integrowanej produkcji roślin, zwany dalej „podmiotem
+roślin”, z zastosowaniem wymagań integrowanej produkcji roślin, może ubiegać się o poświadczenie jej stosowania przez podmiot prowadzący działalność w zakresie certyfikacji w integrowanej produkcji roślin, zwany dalej „podmiotem
 certyfikującym”.
 - 2. Zamiar stosowania integrowanej produkcji roślin zainteresowany producent roślin zgłasza corocznie podmiotowi certyfikującemu, niepóźniej niż 14 dni przed siewem albo sadzeniem roślin, albo – w przypadku roślin wieloletnich do dnia 1 marca każdego roku.
 - 2a. Podmiot certyfikujący przyjmuje zgłoszenie, o którym mowa w ust. 2, również po upływie terminu, o którym mowa w tym przepisie, jeżeli nie wpłynie to na możliwość sprawdzenia spełnienia przez producenta roślin stosującego integrowaną produkcję roślin wymagań, o których mowa w art. 57 ust. 2, i przeprowadzenie kontroli, o której mowa w art. 56 ust. 1, jednak niepóźniej niż w dniu siewu albo sadzenia roślin, a w przypadku roślin wieloletnich – rozpoczęcia wegetacji roślin.

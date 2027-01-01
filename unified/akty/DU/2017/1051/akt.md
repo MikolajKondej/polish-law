@@ -452,7 +452,7 @@ status: "akt posiada tekst jednolity"
   - 2) obrażać dobre obyczaje;
   - 3) ujawnić okoliczności, które ze względu na ważny interes państwa powinny być zachowane w tajemnicy;
   - 4) naruszyć ważny interes prywatny.
-- 4. Panel rozpoznaje sprawę na posiedzeniu niejawnym, jeżeli osoba, której sprawa dotyczy, zrezygnuje z przysługują-cego jej uprawnienia do przeprowadzenia rozprawy.
+- 4. Panel rozpoznaje sprawę na posiedzeniu niejawnym, jeżeli osoba, której sprawa dotyczy, zrezygnuje z przysługującego jej uprawnienia do przeprowadzenia rozprawy.
 - 5. Decyzje Panelu zapadają zwykłą większością głosów.
 - 6. Prawo udziału w rozprawie Panelu przysługuje Dyrektorowi Agencji lub wyznaczonej przez niego osobie.
 - 7. Panel może orzec podanie treści decyzji do publicznej wiadomości w określony sposób, zgodnie z zasadami Światowego Kodeksu Antydopingowego, jeżeli uzna to za celowe ze względu na okoliczności sprawy.
@@ -475,7 +475,7 @@ status: "akt posiada tekst jednolity"
 
 **Art. 44.** Policja, Służba Celno-Skarbowa, Straż Graniczna, Żandarmeria Wojskowa oraz prokurator przekazują Agencji, z urzędu lub na jej wniosek, wszelkie informacje, którymi dysponują, jeżeli są one niezbędne do ustalenia odpowiedzialności dyscyplinarnej za doping w sporcie, o ile nie zachodzi potrzeba zabezpieczenia prawidłowego toku postępowania lub ochrony ważnego interesu państwa.
 
-**Art. 45.** Minister właściwy do spraw zdrowia współpracuje z Agencją w ramach informowania społeczeństwa o możli-wym ryzyku występowania w suplementach diety nielegalnych substancji zabronionych oraz ryzyku używania substancji zabronionych lub metod zabronionych, a także w ramach zapewniania prawidłowego oznakowania produktów leczniczych, w szczególności jeżeli zawierają one substancje zabronione.
+**Art. 45.** Minister właściwy do spraw zdrowia współpracuje z Agencją w ramach informowania społeczeństwa o możliwym ryzyku występowania w suplementach diety nielegalnych substancji zabronionych oraz ryzyku używania substancji zabronionych lub metod zabronionych, a także w ramach zapewniania prawidłowego oznakowania produktów leczniczych, w szczególności jeżeli zawierają one substancje zabronione.
 
 **Art. 46.** (uchylony)
 
@@ -726,8 +726,7 @@ status: "akt posiada tekst jednolity"
 
 **Art. 47x.**
 
-- 1. Przy Laboratorium może działać, w sposób niezależny i bezstronny, zgodnie ze standardami międzynaro- dowymi Światowej Agencji Antydopingowej, Jednostka do spraw Zarządzania Paszportem Zawodnika, zwana dalej „Jed-
-nostką”.
+- 1. Przy Laboratorium może działać, w sposób niezależny i bezstronny, zgodnie ze standardami międzynarodowymi Światowej Agencji Antydopingowej, Jednostka do spraw Zarządzania Paszportem Zawodnika, zwana dalej „Jednostką”.
 - 2. Paszport zawodnika obejmuje zbiór wyników analiz jego próbek fizjologicznych pobranych w wyniku kontroli antydopingowej.
 - 3. Zadaniem Jednostki jest monitorowanie i ocena paszportów zawodników w celu zaplanowania kontroli antydopingowej lub ustalenia stosowania przez zawodnika substancji zabronionej lub metody zabronionej.
 - 4. Jednostka dzieli się na:
@@ -761,8 +760,7 @@ nostką”.
 **Art. 52.**
 
 - 1. Znosi się Komisję do Zwalczania Dopingu w Sporcie oraz likwiduje się państwową jednostkę budżetową „biuro Komisji do Zwalczania Dopingu w Sporcie”.
-- 2. Czynności związane z likwidacją państwowej jednostki budżetowej „biuro Komisji do Zwalczania Dopingu w Spor-
-cie”, w szczególności inwentaryzacji składników majątkowych i niemajątkowych, zamknięcia rachunków bankowych i ksiąg rachunkowych oraz sporządzenia sprawozdań, dokonuje Dyrektor Agencji albo osoba pełniąca jego funkcję, w terminie 3 miesięcy od dnia wejścia w życie ustawy.
+- 2. Czynności związane z likwidacją państwowej jednostki budżetowej „biuro Komisji do Zwalczania Dopingu w Sporcie”, w szczególności inwentaryzacji składników majątkowych i niemajątkowych, zamknięcia rachunków bankowych i ksiąg rachunkowych oraz sporządzenia sprawozdań, dokonuje Dyrektor Agencji albo osoba pełniąca jego funkcję, w terminie 3 miesięcy od dnia wejścia w życie ustawy.
 - 3. Bilans zamknięcia państwowej jednostki budżetowej „biuro Komisji do Zwalczania Dopingu w Sporcie” staje się bilansem otwarcia Agencji.
 
 **Art. 53.**

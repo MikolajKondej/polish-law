@@ -3,7 +3,7 @@ id: "DU/2018/2192"
 adres: "Dz.U. 2018 poz. 2192"
 tytul: "Ustawa z dnia 23 października 2018 r. o Funduszu Solidarnościowym"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1848, z 2026 r. poz. 986."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1848, z 2026 r. poz. 986, 1556."
 ---
 
 # Ustawa z dnia 23 października 2018 r. o Funduszu Solidarnościowym
@@ -17,6 +17,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1848, z 2026 r. po
   - 2) finansowe emerytów i rencistów, o którym mowa w przepisach odrębnych.
 - 2. Fundusz może wspierać działania w zakresie zapewnienia dostępności osobom ze szczególnymi potrzebami lub jej poprawy, osobom ze szczególnymi potrzebami, o których mowa w ustawie z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami (Dz. U. z 2024 r. poz. 1411).
 - 2a. Fundusz może wspierać działania na rzecz rozwoju ekonomii społecznej, w szczególności działania w zakresie reintegracji społecznej i zawodowej podejmowane przez przedsiębiorstwo społeczne na rzecz swoich pracowników będących osobami zagrożonymi wykluczeniem społecznym w rozumieniu art. 2 pkt 6 ustawy z dnia 5 sierpnia 2022 r. o ekonomii społecznej (Dz. U. z 2024 r. poz. 113 i 1635).
+- 2b. Fundusz może wspierać działania Pełnomocnika Rządu do Spraw Osób Niepełnosprawnych, o których mowa w ustawie z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami (Dz. U. poz. 1556).
 - 3. Fundusz jest państwowym funduszem celowym, którego dysponentem jest minister właściwy do spraw zabezpieczenia społecznego.
 
 **Art. 2.** Ilekroć w ustawie jest mowa o osobie niepełnosprawnej – oznacza to osobę niepełnosprawną w rozumieniu przepisów ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2024 r. poz. 44, 858, 1089, 1165 i 1494).
@@ -73,6 +74,8 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1848, z 2026 r. po
 
 **Art. 6aa.** Środki Funduszu przeznacza się także na wsparcie udzielane w ramach programów, o których mowa w art. 31 ust. 1 ustawy z dnia 5 sierpnia 2022 r. o ekonomii społecznej, oraz na koszty ich obsługi, na zasadach określonych w tej ustawie.
 
+**Art. 6ab.** Środki Funduszu przeznacza się także na finansowanie zadań Pełnomocnika Rządu do Spraw Osób Niepełnosprawnych, o których mowa w art. 103 ust. 1 pkt 1 i 2 ustawy z dnia 22 października 2026 r. o asystencji osobistej osób z niepełnosprawnościami.
+
 **Art. 6b.**
 
 - 1. Środki Funduszu przeznacza się również na finansowanie:
@@ -103,7 +106,8 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1848, z 2026 r. po
   - 3) koszty obsługi zadań, o których mowa w art. 6 pkt 2 i 3, oraz programów, o których mowa w art. 7 ust. 1 i 5, w wysokości faktycznie poniesionej, nie więcej niż 2,5 % środków przekazanych na realizację tych zadań oraz programów;
   - 4) koszty obsługi wyodrębnionych rachunków bankowych Funduszu;
   - 5) odsetki za nieterminowe regulowanie zobowiązań pokrywanych z Funduszu;
-  - 6) koszty związane z dochodzeniem zwrotu i egzekucji środków Funduszu.
+  - 6) koszty związane z dochodzeniem zwrotu i egzekucji środków Funduszu;
+  - 7) koszty utworzenia i funkcjonowania rejestru, o którym mowa w art. 16a ust. 1.
 - 2. Minister właściwy do spraw zabezpieczenia społecznego, na wniosek właściwego naczelnika urzędu skarbowego, przekazuje na rachunek bankowy urzędu skarbowego środki z Funduszu niezbędne do realizacji zwrotu nadpłaty, w terminie 7 dni od dnia wpływu wniosku.
 
 **Art. 9.** (uchylony)
@@ -206,6 +210,22 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1848, z 2026 r. po
 
 - 1. W przypadku realizacji zadań w trybie naboru wniosków lub w trybie otwartego konkursu ofert minister właściwy do spraw zabezpieczenia społecznego, właściwy minister lub Narodowy Fundusz Zdrowia sprawuje nadzór i kontrolę nad ich realizacją oraz koordynuje ich wykonanie.
 - 2. W przypadku realizacji zadań w trybie naboru wniosków przez jednostki samorządu terytorialnego wojewoda sprawuje nadzór i kontrolę nad ich realizacją, koordynuje ich wykonanie oraz sporządza sprawozdania z ich realizacji, przekazując je ministrowi właściwemu do spraw zabezpieczenia społecznego lub właściwemu ministrowi.
+
+**Art. 16a.**
+
+- 1. Minister właściwy do spraw zabezpieczenia społecznego tworzy w systemie teleinformatycznym rejestr służący do prowadzenia wykazu osób korzystających z asystencji osobistej w ramach programów, o których mowa w art. 7 ust. 1 i 5.
+- 2. Rejestr zawiera:
+  - 1) imię i nazwisko osoby korzystającej z asystencji osobistej;
+  - 2) numer PESEL, a w przypadku gdy nie nadano numeru PESEL – numer i serię dokumentu potwierdzającego tożsamość osoby korzystającej z asystencji osobistej;
+  - 3) okres, na jaki przyznano asystencję osobistą;
+  - 4) nazwę podmiotu realizującego program;
+  - 5) numer identyfikacji podatkowej (NIP) lub REGON podmiotu realizującego program;
+  - 6) adres siedziby podmiotu realizującego program.
+
+**Art. 16b.**
+
+- 1. Podmioty realizujące programy, o których mowa w art. 7 ust. 1 i 5, w zakresie asystencji osobistej są obowiązane do zamieszczenia i aktualizowania w rejestrze, o którym mowa w art. 16a ust. 1, informacji, o których mowa w art. 16a ust. 2, za pośrednictwem systemu teleinformatycznego utworzonego przez ministra właściwego do spraw zabezpieczenia społecznego, po uwierzytelnieniu przy użyciu profilu zaufanego, profilu osobistego, innego środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej, o którym mowa w art. 21a ust. 1 pkt 2 lit. a ustawy z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej (Dz. U. z 2024 r. poz. 1725 oraz z 2026 r. poz. 252), adekwatnie do poziomu bezpieczeństwa środka identyfikacji elektronicznej wymaganego dla usług świadczonych w tym systemie, danych weryfikowanych za pomocą kwalifikowanego certyfikatu podpisu elektronicznego, jeżeli te dane pozwalają na identyfikację i uwierzytelnienie wymagane w celu realizacji usługi online, albo innych technologii uwierzytelniania, jeżeli zostaną udostępnione w tym systemie.
+- 2. Informacja, o której mowa w ust. 1, zamieszczana jest w terminie do 5 dni roboczych od dnia przyznania usług asystencji osobistej realizowanej w ramach programu, o którym mowa w art. 7 ust. 1 lub 5.
 
 **Art. 17.** Podmioty realizujące zadania wynikające z umów, o których mowa w art. 13 ust. 8 i 9 oraz art. 14 ust. 11, są obowiązane do posiadania wyodrębnionego rachunku bankowego dla środków Funduszu, prowadzenia wyodrębnionej ewidencji księgowej otrzymanych środków i dokonywanych z tych środków wydatków.
 

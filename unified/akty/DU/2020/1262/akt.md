@@ -103,8 +103,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 759."
   - 8) adres poczty elektronicznej przyporządkowany do wykonywanej działalności;
   - 9) numer telefonu przyporządkowany do wykonywanej działalności;
   - 10) imię i nazwisko osoby dokonującej rejestracji, upoważnionej do reprezentowania przedsiębiorcy turystycznego lub organizacji pożytku publicznego.
-- 3. Dane, o których mowa w ust. 2, podaje się pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpo-
-wiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie o odpowiedzialności karnej za składanie fałszywego oświadczenia.
+- 3. Dane, o których mowa w ust. 2, podaje się pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie o odpowiedzialności karnej za składanie fałszywego oświadczenia.
 - 4. Dokonanie rejestracji oznacza wyrażenie zgody na poddanie się czynnościom sprawdzającym, o których mowa w art. 11 ust. 1.
 - 5. Dokonanie rejestracji oznacza zobowiązanie do zamieszczenia informacji o możliwości dokonywania płatności za pomocą bonu za usługi hotelarskie lub imprezy turystyczne, o których mowa w art. 5 ust. 1, w szczególności w miejscu ich realizacji lub oferowania.
 - 6. Przedsiębiorca turystyczny lub organizacja pożytku publicznego realizujące usługi hotelarskie lub imprezy turystyczne, o których mowa w art. 5 ust. 1, na bieżąco aktualizują dane, o których mowa w ust. 2, na profilu informacyjnym w systemie teleinformatycznym, o którym mowa w art. 27.

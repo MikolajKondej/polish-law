@@ -368,7 +368,7 @@ lub instytucjami”, podejmowanych wobec:
     - b) dat, rodzaju i przebiegu czynności podejmowanych wobec małoletniego, jego rodzeństwa, rodzica albo opiekuna prawnego lub faktycznego, dokonanych w ich trakcie ustaleń, w tym dotyczących sytuacji osobistej, potrzeb, stanu zdrowia małoletniego, postawy jego rodzica albo opiekuna prawnego lub faktycznego, w zakresie ujawnionego albo podejrzewanego krzywdzenia małoletniego, oraz podejmowanych w ich następstwie działań;
   - 4) zespołów interdyscyplinarnych realizujących działania określone w gminnym programie przeciwdziałania przemocy domowej oraz ochrony osób doznających przemocy domowej w celu szczegółowego ustalenia:
     - a) czy w miejscu zamieszkania lub pobytu małoletniego lub z uwagi na małoletniego, jego rodzeństwo, rodzica albo opiekuna prawnego lub faktycznego podejmowano czynności interwencyjne lub czynności innego rodzaju, w tym wszczynano procedurę „Niebieskie Karty”, dat tych czynności, dokonanych w ich trakcie ustaleń, sposobu ich zakończenia oraz podejmowanych w ich następstwie działań,
-    - b) czy kierowano rodzeństwo małoletniego, jego rodzica albo opiekuna prawnego lub faktycznego do uczestnictwa w programie korekcyjnoedukacyjnym dla osób stosujących przemoc domową lub programie psychologiczno-terapeutycznym dla osób stosujących przemoc domową;
+    - b) czy kierowano rodzeństwo małoletniego, jego rodzica albo opiekuna prawnego lub faktycznego do uczestnictwa w programie korekcyjno-edukacyjnym dla osób stosujących przemoc domową lub programie psychologiczno-terapeutycznym dla osób stosujących przemoc domową;
   - 5) jednostek organizacyjnych wspierania rodziny i systemu pieczy zastępczej w celu szczegółowego ustalenia:
     - a) czy małoletni, jego rodzeństwo, rodzic albo opiekun prawny lub faktyczny byli objęci oddziaływaniami tych jednostek oraz rodzaju udzielanego wsparcia,
     - b) dat, rodzaju i przebiegu czynności podejmowanych wobec małoletniego, jego rodzeństwa, rodzica albo opiekuna prawnego lub faktycznego, dokonanych w ich trakcie ustaleń, w tym dotyczących sytuacji osobistej, potrzeb, stanu zdrowia małoletniego, postawy jego rodzica albo opiekuna prawnego lub faktycznego, w zakresie ujawnionego albo podejrzewanego krzywdzenia małoletniego, oraz podejmowanych w ich następstwie działań;
@@ -485,7 +485,7 @@ dostępu osobom nieuprawnionym”.
 
 **Art. 22s.**
 
-- 1. Przy Ministrze Sprawiedliwości działa Zespół do Spraw Ochrony Małoletnich, zwany dalej „Zespołem”, który jest jego organem opiniodawczodoradczym.
+- 1. Przy Ministrze Sprawiedliwości działa Zespół do Spraw Ochrony Małoletnich, zwany dalej „Zespołem”, który jest jego organem opiniodawczo-doradczym.
 - 2. Minister Sprawiedliwości powołuje i odwołuje Koordynatora Realizacji Działań na rzecz Ochrony Małoletnich przed Krzywdzeniem w randze sekretarza lub podsekretarza stanu w urzędzie obsługującym Ministra Sprawiedliwości oraz członków Zespołu.
 - 3. Kadencja Zespołu trwa cztery lata.
 - 4. Do zadań Zespołu należy w szczególności:

@@ -304,7 +304,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 192, 989."
 
 **Art. 23.**
 
-- 1. Uczestnictwo w PPK jest dobrowolne. Do osoby zatrudnionej stosuje się odpowiednio przepisy art. 183a § 1–5 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy. Określony w tych przepisach obowiązek równego traktowania dotyczy osoby zatrudnionej także bez względu na to, czy jest ona czy nie jest uczestnikiem PPK.
+- 1. Uczestnictwo w PPK jest dobrowolne. Do osoby zatrudnionej stosuje się odpowiednio przepisy art. 18³ᵃ § 1–5 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy. Określony w tych przepisach obowiązek równego traktowania dotyczy osoby zatrudnionej także bez względu na to, czy jest ona czy nie jest uczestnikiem PPK.
 - 2. Uczestnik PPK może zrezygnować z dokonywania wpłat do PPK na podstawie deklaracji złożonej podmiotowi zatrudniającemu w formie pisemnej. Deklaracja zawiera dane dotyczące podmiotu zatrudniającego i uczestnika PPK oraz oświadczenie uczestnika PPK o posiadaniu przez niego wiedzy o konsekwencjach jej złożenia. Rezygnacja z dokonywania wpłat do PPK nie wymaga zmiany umowy o prowadzenie PPK.
 - 3. O złożeniu deklaracji, o której mowa w ust. 2, podmiot zatrudniający niezwłocznie, niepóźniej niż w terminie 7 dni od dnia złożenia deklaracji, informuje wybraną instytucję finansową.
 - 4. Podmiot zatrudniający nie dokonuje wpłat za uczestnika PPK, który złożył deklarację, o której mowa w ust. 2, począwszy od miesiąca, w którym uczestnik PPK złożył deklarację, o której mowa w ust. 2. Wpłaty pobrane w tym miesiącu podlegają zwrotowi.

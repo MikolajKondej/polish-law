@@ -3,7 +3,7 @@ id: "DU/2015/1688"
 adres: "Dz.U. 2015 poz. 1688"
 tytul: "Ustawa z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 573, z 2026 r. poz. 176."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 573, z 2026 r. poz. 176, 1605, 1754."
 ---
 
 # Ustawa z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym
@@ -49,7 +49,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 573, z 2026 r. poz
   - a) wprowadzającego sprzęt, autoryzowanego przedstawiciela oraz organizacji odzysku sprzętu elektrycznego i elektronicznego – marszałka województwa właściwego ze względu na ich siedzibę,
   - b) zbierającego zużyty sprzęt, prowadzącego zakład przetwarzania, prowadzącego działalność w zakresie recyklingu, prowadzącego działalność w zakresie innych niż recykling procesów odzysku – marszałka województwa właściwego ze względu na miejsce wykonywania przez nich działalności;
 - 4) numerze rejestrowym – rozumie się przez to numer rejestrowy, o którym mowa w art. 54 ust. 1 ustawy z dnia 14 grudnia 2012 r. o odpadach;
-- 5) państwie członkowskim – rozumie się przez to państwo członkowskie Unii Europejskiej, państwo członkowskie Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronę umowy o Europejskim Obszarze Gospodarczym lub Konfederację Szwajcarską;
+- 5) państwie członkowskim – rozumie się przez to państwo członkowskie Unii Europejskiej, państwo członkowskie Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – stronę umowy o Europejskim Obszarze Gospodarczym lub Konfederację Szwajcarską;
 - 6) PCB – rozumie się przez to PCB w rozumieniu art. 3 ust. 1 pkt 17 ustawy z dnia 14 grudnia 2012 r. o odpadach;
 - 7) prowadzącym zakład przetwarzania – rozumie się przez to podmiot prowadzący zakład przetwarzania, który posiada decyzję w zakresie gospodarki odpadami zezwalającą na przetwarzanie zużytego sprzętu;
 - 8) przedsiębiorcy – rozumie się przez to przedsiębiorcę w rozumieniu ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236);
@@ -140,8 +140,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 573, z 2026 r. poz
 **Art. 14.**
 
 - 1. Wprowadzający sprzęt jest obowiązany do oznakowania sprzętu symbolem selektywnego zbierania, którego wzór jest określony w załączniku nr 2 do ustawy. Oznakowanie oznacza jednocześnie, że sprzęt został wprowadzony do obrotu po dniu 13 sierpnia 2005 r.
-- 2. Oznakowanie, o którym mowa w ust. 1, umieszcza się na sprzęcie w sposób wyraźny, czytelny i trwały, a jeżeli jest to uzasadnione wielkością lub funkcją sprzętu
-  - – na opakowaniu i dokumentach dołączonych do sprzętu.
+- 2. Oznakowanie, o którym mowa w ust. 1, umieszcza się na sprzęcie w sposób wyraźny, czytelny i trwały, a jeżeli jest to uzasadnione wielkością lub funkcją sprzętu – na opakowaniu i dokumentach dołączonych do sprzętu.
 
 **Art. 15.**
 
@@ -156,12 +155,19 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 573, z 2026 r. poz
 - 6. Obowiązek, o którym mowa w ust. 1, uznaje się za wykonany, jeżeli wprowadzający sprzęt posiada dokumentację potwierdzającą przeznaczenie środków, o których mowa w ust. 3, na publiczne kampanie edukacyjne.
 - 7. Wprowadzający sprzęt jest zwolniony z obowiązku, o którym mowa w ust. 1, jeżeli wysokość środków obliczonych w sposób określony w ust. 3 nie przekracza 100 zł w danym roku kalendarzowym.
 - 8. Zwolnienie, o którym mowa w ust. 7, ma zastosowanie, jeżeli:
-  - 1) wprowadzający sprzęt złoży marszałkowi województwa, w terminie do dnia 31 stycznia każdego roku:
-    - a) zaświadczenia lub oświadczenie o pomocy de minimis w zakresie, o którym mowa w art. 37 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2023 r. poz. 702),
-    - b) informacje, których zakres został określony w przepisach wydanych na podstawie art. 37 ust. 2a ustawy, o której mowa w lit. a;
+
+*Nowe brzmienie pkt 1 w ust. 8 i zmiana w ust. 10 w art. 15 wejd' w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1605).*
+
+  - 1) ~~[wprowadzający sprzęt złoży marszałkowi województwa, w terminie do dnia 31 stycznia każdego roku:~~
+    - a) ~~zaświadczenia lub oświadczenie o pomocy de minimis w zakresie, o którym mowa w art. 37 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2023 r. poz. 702),~~
+    - b) ~~informacje, których zakres został określony w przepisach wydanych na podstawie art. 37 ust. 2a ustawy, o której mowa w lit. a;]~~
+  - 1) **<wprowadzający sprzęt złoży marszałkowi województwa, w terminie do dnia 31 stycznia każdego roku, informacje, których zakres został określony w przepisach wydanych na podstawie art. 37 ust. 2a ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500 i 1605);>**
   - 2) w odniesieniu do wprowadzającego sprzęt są spełnione warunki dopuszczalności pomocy de minimis określone w obowiązujących przepisach prawa Unii Europejskiej w zakresie pomocy de minimis i pomocy de minimis w rolnictwie.
 - 9. Wartość pomocy de minimis odpowiada wysokości środków obliczonych zgodnie z ust. 3.
-- 10. Zaświadczenia, oświadczenie oraz informacje, o których mowa w ust. 8 pkt 1, przekazuje się za pośrednictwem Bazy danych o produktach i opakowaniach oraz o gospodarce odpadami, o której mowa w art. 79 ustawy z dnia 14 grudnia 2012 r. o odpadach, zwanej dalej „BDO”.
+
+*Nowe brzmienie pkt 1 w ust. 8 i zmiana w ust. 10 w art. 15 wejd' w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1605).*
+
+- 10. ~~[Zaświadczenia, oświadczenie oraz informacje]~~ <Informacje>, o których mowa w ust. 8 pkt 1, przekazuje się za pośrednictwem Bazy danych o produktach i opakowaniach oraz o gospodarce odpadami, o której mowa w art. 79 ustawy z dnia 14 grudnia 2012 r. o odpadach, zwanej dalej „BDO”.
 - 11. W przypadku gdy wprowadzający sprzęt, pomimo ciążącego na nim obowiązku, nie przeznaczył na publiczne kampanie edukacyjne lub nie wniósł środków, o których mowa w ust. 3 pkt 2, albo przeznaczył lub wniósł je w wysokości niższej od należnej, marszałek województwa określa, w drodze decyzji, wysokość zobowiązania z tytułu środków, o których mowa w ust. 3 pkt 2.
 - 12. Wysokość zobowiązania z tytułu środków, o których mowa w ust. 3 pkt 2, ulega obniżeniu o kwotę faktycznie przeznaczoną przez wprowadzającego sprzęt na publiczne kampanie edukacyjne, potwierdzoną przez dokumentację, o której mowa w ust. 6.
 - 13. Wpływy z tytułu środków, o których mowa w ust. 3 pkt 2, w wysokości 10 % stanowią dochód budżetu samorządu województwa z przeznaczeniem na koszty egzekucji należności z tytułu tych środków i obsługę administracyjną systemu tych środków.
@@ -185,16 +191,30 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 573, z 2026 r. poz
 **Art. 18.**
 
 - 1. Wprowadzający sprzęt, który wprowadza do obrotu sprzęt przeznaczony dla gospodarstw domowych, jest obowiązany do zorganizowania i sfinansowania odbierania od zbierających zużyty sprzęt oraz przetwarzania zużytego sprzętu pochodzącego z gospodarstw domowych.
-- 2. Jeżeli zużyty sprzęt powstał ze sprzętu przeznaczonego dla gospodarstw domowych wprowadzonego do obrotu:
-  - 1) do dnia 13 sierpnia 2005 r. – obowiązek, o którym mowa w ust. 1, dotyczy wprowadzającego sprzęt w stosunku do sprzętu należącego do tej samej grupy sprzętu co sprzęt przez niego wprowadzony do obrotu, proporcjonalnie do jego udziału w masie wprowadzonego do obrotu sprzętu należącego do tej grupy;
-  - 2) po dniu 13 sierpnia 2005 r. – obowiązek, o którym mowa w ust. 1, dotyczy wprowadzającego sprzęt w stosunku do sprzętu, który został przez niego wprowadzony do obrotu.
+- 2. Obowiązek, o którym mowa w ust. 1, dotyczy wprowadzającego sprzęt w stosunku do sprzętu, który został przez niego wprowadzony do obrotu, jeżeli zużyty sprzęt powstał:
+  - 1) ze sprzętu przeznaczonego dla gospodarstw domowych:
+    - a) wymienionego w załączniku nr 6 do ustawy, innego niż panele fotowoltaiczne, wprowadzonego do obrotu po dniu 13 sierpnia 2005 r.,
+    - b) innego niż wymieniony w załączniku nr 6 do ustawy i wprowadzonego do obrotu od dnia 1 stycznia 2018 r.;
+  - 2) z paneli fotowoltaicznych stanowiących sprzęt przeznaczony dla gospodarstw domowych i wprowadzonych do obrotu od dnia 1 stycznia 2016 r.
+- 3. Jeżeli zużyty sprzęt powstał ze sprzętu przeznaczonego dla gospodarstw domowych, innego niż wskazany w ust. 2, obowiązek, o którym mowa w ust. 1, dotyczy wprowadzającego sprzęt w stosunku do sprzętu należącego do tej samej grupy sprzętu co sprzęt przez niego wprowadzony do obrotu, proporcjonalnie do jego udziału w masie wprowadzonego do obrotu sprzętu należącego do tej grupy.
 
 **Art. 19.**
 
-- 1. Wprowadzający sprzęt, który wprowadza do obrotu sprzęt inny niż przeznaczony dla gospodarstw domowych, jest obowiązany do zorganizowania i sfinansowania zbierania oraz przetwarzania zużytego sprzętu pochodzącego od użytkowników innych niż gospodarstwa domowe, powstałego ze sprzętu, który został przez niego wprowadzony do obrotu po dniu 13 sierpnia 2005 r.
-- 2. Wprowadzający sprzęt, który wprowadza do obrotu sprzęt inny niż przeznaczony dla gospodarstw domowych, jest także obowiązany do zorganizowania i sfinansowania zbierania oraz przetwarzania zużytego sprzętu pochodzącego od użytkowników innych niż gospodarstwa domowe, który został przez niego wprowadzony do obrotu do dnia 13 sierpnia 2005 r., jeżeli sprzęt ten jest zastępowany przez niego sprzętem tego samego rodzaju lub spełniającym te same funkcje.
+- 1. Wprowadzający sprzęt, który wprowadza do obrotu sprzęt inny niż przeznaczony dla gospodarstw domowych, jest obowiązany do zorganizowania i sfinansowania zbierania oraz przetwarzania zużytego sprzętu pochodzącego od użytkowników innych niż gospodarstwa domowe i powstałego:
+  - 1) ze sprzętu wymienionego w załączniku nr 6 do ustawy, innego niż panele fotowoltaiczne, wprowadzonego do obrotu po dniu 13 sierpnia 2005 r.;
+  - 2) ze sprzętu innego niż wymieniony w załączniku nr 6 do ustawy i wprowadzonego do obrotu od dnia 1 stycznia 2018 r.;
+  - 3) z paneli fotowoltaicznych wprowadzonych do obrotu od dnia 1 stycznia 2016 r.
+- 2. Wprowadzający sprzęt, który wprowadza do obrotu sprzęt inny niż przeznaczony dla gospodarstw domowych, jest obowiązany do zorganizowania i sfinansowania zbierania oraz przetwarzania zużytego sprzętu pochodzącego od użytkowników innych niż gospodarstwa domowe i powstałego:
+  – w przypadku, w którym sprzęt ten jest zastępowany przez niego sprzętem tego samego rodzaju lub spełniającym te same funkcje.
+  - 1) ze sprzętu wymienionego w załączniku nr 6 do ustawy, innego niż panele fotowoltaiczne, wprowadzonego do obrotu do dnia 13 sierpnia 2005 r.,
+  - 2) ze sprzętu innego niż wymieniony w załączniku nr 6 do ustawy i wprowadzonego do obrotu przed dniem 1 stycznia 2018 r.,
+  - 3) z paneli fotowoltaicznych wprowadzonych do obrotu przed dniem 1 stycznia 2016 r.
 - 3. Zbieranie i przetwarzanie zużytego sprzętu, o którym mowa w ust. 2, może być również finansowane przez użytkownika sprzętu innego niż przeznaczony dla gospodarstw domowych, z którego powstał ten zużyty sprzęt, w zakresie określonym w umowie zawartej między wprowadzającym sprzęt i użytkownikiem tego sprzętu.
-- 4. Zbieranie i przetwarzanie zużytego sprzętu innego niż wskazany w ust. 2, który został wprowadzony do obrotu do dnia 13 sierpnia 2005 r., jest finansowane przez użytkownika sprzętu innego niż przeznaczony dla gospodarstw domowych, z którego powstał ten zużyty sprzęt.
+- 4. Zbieranie i przetwarzanie zużytego sprzętu innego niż przeznaczony dla gospodarstw domowych, powstałego:
+  – w przypadku, w którym sprzęt ten nie jest zastępowany sprzętem tego samego rodzaju lub spełniającym te same funkcje, jest finansowane przez użytkownika sprzętu innego niż przeznaczony dla gospodarstw domowych, z którego powstał ten zużyty sprzęt.
+  - 1) ze sprzętu wymienionego w załączniku nr 6 do ustawy, innego niż panele fotowoltaiczne, wprowadzonego do obrotu do dnia 13 sierpnia 2005 r.,
+  - 2) ze sprzętu innego niż wymieniony w załączniku nr 6 do ustawy i wprowadzonego do obrotu przed dniem 1 stycznia 2018 r.,
+  - 3) z paneli fotowoltaicznych wprowadzonych do obrotu przed dniem 1 stycznia 2016 r.
 
 **Art. 20.**
 
@@ -630,12 +650,19 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 573, z 2026 r. poz
   - 1) małogabarytowy sprzęt, którego żaden z zewnętrznych wymiarów nie przekracza 50 cm, o łącznej średniorocznej masie sprzętu nieprzekraczającej 100 kg,
   - 2) wielkogabarytowy sprzęt, którego którykolwiek z zewnętrznych wymiarów przekracza 50 cm, o łącznej średniorocznej masie sprzętu nieprzekraczającej 1000 kg
 - 2. Zwolnienie, o którym mowa w ust. 1, ma zastosowanie, jeżeli:
-  - 1) wprowadzający sprzęt złoży marszałkowi województwa, w terminie do dnia 15 marca każdego roku:
-    - a) zaświadczenia lub oświadczenie o pomocy de minimis w zakresie, o którym mowa w art. 37 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej,
-    - b) informacje, których zakres został określony w przepisach wydanych na podstawie art. 37 ust. 2a ustawy, o której mowa w lit. a;
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): nowe brzmienie pkt 1 w ust. 2 i zmiana w ust. 4 w art. 76*
+
+  - 1) ~~[wprowadzający sprzęt złoży marszałkowi województwa, w terminie do dnia 15 marca każdego roku:~~
+    - a) ~~zaświadczenia lub oświadczenie o pomocy de minimis w zakresie, o którym mowa w art. 37 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej,~~
+    - b) ~~informacje, których zakres został określony w przepisach wydanych na podstawie art. 37 ust. 2a ustawy, o której mowa w lit. a;]~~
+  - 1) **<wprowadzający sprzęt złoży marszałkowi województwa, w terminie do dnia 15 marca każdego roku, informacje, których zakres został określony w przepisach wydanych na podstawie art. 37 ust. 2a ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej;>**
   - 2) w odniesieniu do wprowadzającego sprzęt są spełnione warunki dopuszczalności pomocy de minimis określone w obowiązujących przepisach prawa Unii Europejskiej w zakresie pomocy de minimis i pomocy de minimis w rolnictwie.
 - 3. Wartość pomocy de minimis odpowiada wartości zwolnienia z opłaty produktowej za nieosiągnięcie wymaganego poziomu zbierania.
-- 4. Zaświadczenia, oświadczenie oraz informacje, o których mowa w ust. 2 pkt 1, przekazuje się za pośrednictwem BDO.
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): nowe brzmienie pkt 1 w ust. 2 i zmiana w ust. 4 w art. 76*
+
+- 4. ~~[Zaświadczenia, oświadczenie oraz informacje]~~ <Informacje>, o których mowa w ust. 2 pkt 1, przekazuje się za pośrednictwem BDO.
 
 **Art. 77.**
 
@@ -964,7 +991,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 573, z 2026 r. poz
 - 5. Główny Inspektor Ochrony Środowiska zamieszcza na swojej stronie internetowej hiperłącza do rejestrów prowadzonych w innych niż Rzeczpospolita Polska państwach członkowskich w celu ułatwienia rejestracji we wszystkich państwach członkowskich.
 - 6. Główny Inspektor Ochrony Środowiska dostosuje rejestr do wymogów, o których mowa w ust. 1, oraz w art. 116, w terminie 6 miesięcy od dnia wejścia w życie niniejszej ustawy.
 - 7. Minister właściwy do spraw środowiska określi, w drodze rozporządzenia, wzory wniosków o wpis do rejestru w odniesieniu do wprowadzającego sprzęt i autoryzowanego przedstawiciela oraz sposób ich przekazywania, kierując się potrzebą ujednolicenia formy wniosków oraz ułatwienia ich przekazywania.
-- 8. Przepisy wykonawcze wydane na podstawie ust. 7 obowiązują do czasu utworzenia rejestru, o którym mowa w art. 49 ustawy zmienianej w art. 108
+- 8. Przepisy wykonawcze wydane na podstawie ust. 7 obowiązują do czasu utworzenia rejestru, o którym mowa w art. 49 ustawy zmienianej w art. 108.
 
 **Art. 125.** Niewykonanie obowiązków wymienionych w art. 237 ust. 1 ustawy zmienianej w art. 108 za lata 2012–2014, podlega karze, o której mowa w art. 200 ustawy zmienianej w art. 108 w brzmieniu dotychczasowym.
 

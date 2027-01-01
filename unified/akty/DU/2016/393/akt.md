@@ -14,7 +14,7 @@ status: "akt posiada tekst jednolity"
 **Art. 1.** Ustawa określa:
 
 - 1) szczególne zadania organów administracji publicznej związane z organizacją wizyty Jego Świątobliwości Papieża Franciszka w Rzeczypospolitej Polskiej oraz Światowych Dni Młodzieży – Kraków 2016, zwanych dalej „Światowymi
-Dniami Młodzieży”, w szczególności w zakresie zapewnienia bezpieczeństwa i porządku publicznego oraz zabezpie- czenia medycznego;
+Dniami Młodzieży”, w szczególności w zakresie zapewnienia bezpieczeństwa i porządku publicznego oraz zabezpieczenia medycznego;
 - 2) zasady pokrywania kosztów realizacji zadań, o których mowa w pkt 1;
 - 3) zasady współpracy organów administracji publicznej, organizatora Światowych Dni Młodzieży i innych podmiotów, przy realizacji zadań, o których mowa w pkt 1.
 
@@ -75,7 +75,7 @@ Dniami Młodzieży”, w szczególności w zakresie zapewnienia bezpieczeństwa 
 **Art. 8.**
 
 - 1. W celu realizacji zadań, o których mowa w art. 5 ust. 1, Policja, na wniosek upoważnionego przedstawiciela organizatora Światowych Dni Młodzieży, może dokonywać sprawdzenia osoby zarejestrowanej jako wolontariusz współpracujący przy ich organizacji w zakresie możliwości stwarzania przez tę osobę zagrożenia dla bezpieczeństwa i porządku publicznego podczas Światowych Dni Młodzieży, z zastrzeżeniem, że sprawdzenia w zakresie stwarzania przez tę osobę zagrożenia o charakterze terrorystycznym, na żądanie Policji, dokonuje Agencja Bezpieczeństwa Wewnętrznego.
-- 2. Policja przedstawia upoważnionemu przedstawicielowi organizatora Światowych Dni Młodzieży, na jego wniosek, opinię o osobie zarejestrowanej jako wolontariusz współpracujący przy organizacji Światowych Dni Młodzieży, przygotowaną na podstawie informacji zgromadzonych w zbiorach danych prowadzonych przez Policję lub zbiorach danych dostęp-nych Policji oraz z uwzględnieniem opinii Agencji Bezpieczeństwa Wewnętrznego sporządzonej w związku ze sprawdze-niem tej osoby w zakresie stwarzania przez nią zagrożenia o charakterze terrorystycznym. Wniosek zawiera imię i nazwisko osoby, której dotyczyć ma opinia Policji, numer PESEL tej osoby, a w przypadku osoby nieposiadającej nadanego numeru PESEL – jej datę urodzenia oraz rodzaj, serię i numer dokumentu tożsamości tej osoby.
+- 2. Policja przedstawia upoważnionemu przedstawicielowi organizatora Światowych Dni Młodzieży, na jego wniosek, opinię o osobie zarejestrowanej jako wolontariusz współpracujący przy organizacji Światowych Dni Młodzieży, przygotowaną na podstawie informacji zgromadzonych w zbiorach danych prowadzonych przez Policję lub zbiorach danych dostępnych Policji oraz z uwzględnieniem opinii Agencji Bezpieczeństwa Wewnętrznego sporządzonej w związku ze sprawdzeniem tej osoby w zakresie stwarzania przez nią zagrożenia o charakterze terrorystycznym. Wniosek zawiera imię i nazwisko osoby, której dotyczyć ma opinia Policji, numer PESEL tej osoby, a w przypadku osoby nieposiadającej nadanego numeru PESEL – jej datę urodzenia oraz rodzaj, serię i numer dokumentu tożsamości tej osoby.
 - 3. Opinia, o której mowa w ust. 2, zawiera imię i nazwisko osoby, której dotyczy, rodzaj, serię i numer dokumentu tożsamości tej osoby oraz rekomendację albo brak rekomendacji Policji do dalszej współpracy z tą osobą jako wolontariuszem współpracującym przy organizacji Światowych Dni Młodzieży.
 - 4. Opinia, o której mowa w ust. 2, nie wymaga uzasadnienia oraz nie podlega zaskarżeniu.
 - 5. Opinia, o której mowa w ust. 2, zawierająca brak rekomendacji Policji do dalszej współpracy z osobą, której dotyczy, jako wolontariuszem współpracującym przy organizacji Światowych Dni Młodzieży jest przekazywana Agencji Bezpieczeństwa Wewnętrznego oraz do Biura Ochrony Rządu.
@@ -84,7 +84,7 @@ Dniami Młodzieży”, w szczególności w zakresie zapewnienia bezpieczeństwa 
 
 - 1. Funkcjonariuszom Policji, Państwowej Straży Pożarnej, Biura Ochrony Rządu, Służby Celnej, Agencji Bezpieczeństwa Wewnętrznego oraz Straży Granicznej, w tym pełniącym służbę na przejściach granicznych, którzy w okresie od dnia 1 lipca 2016 r. do dnia 2 sierpnia 2016 r., ze względu na realizację zadań bezpośrednio związanych z zapewnieniem bezpieczeństwa podczas Światowych Dni Młodzieży, pełnili służbę w czasie przekraczającym ustawowo określoną normę czasu służby, przysługuje w zamian za ten czas zryczałtowany ekwiwalent pieniężny, zwany dalej „ekwiwalentem”.
 - 2. Ekwiwalent jest wypłacany ze środków budżetu państwa w terminie do dnia 30 listopada 2016 r.
-- 3. Przedłużony czas służby może przekraczać 48 godzin tygodniowo, z zachowaniem prawa do nieprzerwanego wy-poczynku.
+- 3. Przedłużony czas służby może przekraczać 48 godzin tygodniowo, z zachowaniem prawa do nieprzerwanego wypoczynku.
 - 4. Do przedłużenia czasu służby funkcjonariuszy:
   - 1) Państwowej Straży Pożarnej nie stosuje się przepisów art. 10 ust. 1 pkt 12, art. 12 ust. 5 pkt 8, art. 13 ust. 6 pkt 17 i art. 35 ust. 10 ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej (Dz. U. z 2016 r. poz. 603 i 960 oraz z 2017 r. poz. 60);
   - 2) Służby Celnej nie stosuje się przepisów art. 112 ust. 3 i 9 ustawy z dnia 27 sierpnia 2009 r. o Służbie Celnej (Dz. U. z 2016 r. poz. 1799 i 1948);
@@ -97,7 +97,7 @@ Dniami Młodzieży”, w szczególności w zakresie zapewnienia bezpieczeństwa 
 **Art. 10.**
 
 - 1. Przy wykonywaniu zadań, o których mowa w art. 60 ust. 1 ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2016 r. poz. 1727, z późn. zm.), w okresie od dnia 18 lipca 2016 r. do dnia 2 sierpnia 2016 r. straży ochrony kolei przysługuje prawo do:
-  - 1) rejestrowania przy użyciu środków technicznych obrazu i dźwięku zdarzeń na obszarze kolejowym, w pociągach i in-nych pojazdach kolejowych, w przypadku gdy czynności te są niezbędne do utrwalenia dowodów popełnienia przestępstwa lub wykroczenia;
+  - 1) rejestrowania przy użyciu środków technicznych obrazu i dźwięku zdarzeń na obszarze kolejowym, w pociągach i innych pojazdach kolejowych, w przypadku gdy czynności te są niezbędne do utrwalenia dowodów popełnienia przestępstwa lub wykroczenia;
   - 2) przeglądania zawartości bagaży znajdujących się na obszarze kolejowym, w pociągach lub w innych pojazdach kolejowych, w razie istnienia uzasadnionego podejrzenia popełnienia przestępstwa lub wykroczenia.
 - 2. Do wykonywania przez funkcjonariuszy straży ochrony kolei czynności, o których mowa w ust. 1, stosuje się odpowiednio zasady określone w przepisach wydanych na podstawie art. 15 ust. 8 ustawy z dnia 6 kwietnia 1990 r. o Policji.
 - 3. Zarejestrowane obrazy lub dźwięk, o których mowa w ust. 1 pkt 1, niezawierające dowodów popełnienia przestępstwa lub wykroczenia podlegają zniszczeniu nie później niż po upływie 30 dni od dnia ich zarejestrowania. Z dokonanego zniszczenia sporządza się protokół.
@@ -106,8 +106,7 @@ Dniami Młodzieży”, w szczególności w zakresie zapewnienia bezpieczeństwa 
 
 **Art. 11.**
 
-- 1. Zadania w zakresie zabezpieczenia medycznego Światowych Dni Młodzieży, zwanego dalej „zabezpiecze-
-niem medycznym ŚDM”, wykonuje Wojewoda Małopolski.
+- 1. Zadania w zakresie zabezpieczenia medycznego Światowych Dni Młodzieży, zwanego dalej „zabezpieczeniem medycznym ŚDM”, wykonuje Wojewoda Małopolski.
 - 2. Zabezpieczenie medyczne ŚDM obejmuje:
   - 1) przygotowanie planu zabezpieczenia medycznego ŚDM, zwanego dalej „planem”, realizowanego w okresie od dnia 25 lipca 2016 r. do dnia 2 sierpnia 2016 r., zawierającego:
     - a) wskazanie obszaru objętego zabezpieczeniem medycznym ŚDM oraz charakterystykę potencjalnych zagrożeń życia lub zdrowia, w tym analizę ryzyka ich wystąpienia,
@@ -115,8 +114,7 @@ niem medycznym ŚDM”, wykonuje Wojewoda Małopolski.
       - – podstawowej opieki zdrowotnej, w tym nocnej i świątecznej opieki zdrowotnej,
       - – leczenia szpitalnego, w szczególności w izbach przyjęć i szpitalnych oddziałach ratunkowych,
     - c) wskazanie liczby lotniczych zespołów ratunkowych spełniających wymagania określone w art. 37 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym (Dz. U. z 2016 r. poz. 1868 i 2020 oraz z 2017 r. poz. 60) oraz liczby lotniczych zespołów poszukiwawczo-ratowniczych, o których mowa w art. 140b ust. 1 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2016 r. poz. 605, 904, 1361 i 1948 oraz z 2017 r. poz. 60),
-    - d) wykaz zespołów wyjazdowych z lekarzem i zespołów wyjazdowych bez lekarza, patroli pieszych, patroli rucho- mych, stałych punktów pomocy medycznej oraz namiotów szpitalnych, zwanych dalej „jednostkami zabezpiecze-
-nia medycznego ŚDM”, ze wskazaniem ich liczby, lokalizacji i obszaru działania, przy uwzględnieniu zagrożeń, o których mowa w lit. a,
+    - d) wykaz zespołów wyjazdowych z lekarzem i zespołów wyjazdowych bez lekarza, patroli pieszych, patroli ruchomych, stałych punktów pomocy medycznej oraz namiotów szpitalnych, zwanych dalej „jednostkami zabezpieczenia medycznego ŚDM”, ze wskazaniem ich liczby, lokalizacji i obszaru działania, przy uwzględnieniu zagrożeń, o których mowa w lit. a,
     - e) wykaz minimalnego wyposażenia jednostek zabezpieczenia medycznego ŚDM, z wyłączeniem zespołów wyjazdowych z lekarzem i zespołów wyjazdowych bez lekarza,
     - f) opis sposobu działania, zakresu udzielanej pomocy medycznej i zadań realizatorów zabezpieczenia medycznego ŚDM, o których mowa w art. 15 ust. 1 pkt 2 i 3,
     - g) opis sposobu współpracy jednostek zabezpieczenia medycznego ŚDM oraz lotniczych zespołów poszukiwawczo-ratowniczych i lotniczych zespołów ratunkowych z innymi służbami i podmiotami odpowiedzialnymi za bezpieczeństwo publiczne,
@@ -155,7 +153,7 @@ nia medycznego ŚDM”, ze wskazaniem ich liczby, lokalizacji i obszaru działan
   - 2) ratownikiem medycznym, lub
   - 3) pielęgniarką.
 - 7. Osoby udzielające pomocy medycznej w ramach zespołu wyjazdowego, patrolu pieszego i patrolu ruchomego mogą udzielać tej pomocy na całym obszarze objętym zabezpieczeniem medycznym ŚDM.
-- 8. Zespoły wyjazdowe, lotnicze zespoły ratunkowe, patrole piesze, patrole ruchome, stałe punkty pomocy medycznej i namioty szpitalne są wyposażone w środki łączności bezprzewodowej umożliwiające natychmiastową łączność z innymi osobami wykonującymi zadania związane z zabezpieczeniem medycznym ŚDM oraz zapewnieniem bezpieczeństwa i po-rządku publicznego.
+- 8. Zespoły wyjazdowe, lotnicze zespoły ratunkowe, patrole piesze, patrole ruchome, stałe punkty pomocy medycznej i namioty szpitalne są wyposażone w środki łączności bezprzewodowej umożliwiające natychmiastową łączność z innymi osobami wykonującymi zadania związane z zabezpieczeniem medycznym ŚDM oraz zapewnieniem bezpieczeństwa i porządku publicznego.
 - 9. Osoby z jednostek podległych Ministrowi Obrony Narodowej wyznaczone do wsparcia zabezpieczenia medycznego ŚDM mogą udzielać pomocy medycznej także osobom innym niż wymienione w art. 40 ust. 1 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2016 r. poz. 1638, 1948 i 2260). Realizacja zadań odbywa się na podstawie planu i nie wymaga zawarcia umowy, o której mowa w art. 15 ust. 1.
 - 10. Osobom, o których mowa w ust. 9, Minister Obrony Narodowej zapewni ubezpieczenie odpowiedzialności cywilnej za szkody będące następstwem czynności realizowanych w ramach pomocy medycznej, o których mowa w ust. 11, albo niezgodnego z prawem zaniechania udzielania tych świadczeń.
 - 11. Realizacja zadań zabezpieczenia medycznego ŚDM w zakresie czynności ratunkowych, leczenia, ewakuacji medycznej i transportu sanitarnego przez osoby, o których mowa w ust. 9, będzie się odbywać z wykorzystaniem pojazdów sanitarnych, statków powietrznych, etatowego i tabelarycznego sprzętu i wyposażenia medycznego, medycznych środków materiałowych oraz leków będących na wyposażeniu Sił Zbrojnych Rzeczypospolitej Polskiej.
@@ -216,7 +214,7 @@ nia medycznego ŚDM”, ze wskazaniem ich liczby, lokalizacji i obszaru działan
   - 2) art. 29 ust. 1 ustawy, o której mowa w pkt 1, w przypadku uzyskania dodatniego wyniku badania w kierunku biologicznych czynników chorobotwórczych
 - 2. Przepis ust. 1 nie narusza obowiązku dokonywania zgłoszeń, o których mowa w ust. 1, w sposób i terminie określonych w art. 27 i art. 29 ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi.
 - 3. Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia:
-  – mając na uwadze konieczność zapewnienia właściwego zabezpieczenia sanitarno-epidemiologicznego osób zamieszkują-cych lub przebywających na obszarze objętym zabezpieczeniem medycznym ŚDM.
+  – mając na uwadze konieczność zapewnienia właściwego zabezpieczenia sanitarno-epidemiologicznego osób zamieszkujących lub przebywających na obszarze objętym zabezpieczeniem medycznym ŚDM.
   - 1) wykaz zakażeń i chorób zakaźnych oraz biologicznych czynników chorobotwórczych, które podlegają zgłoszeniu w terminie, o którym mowa w ust. 1, oraz okoliczności uzasadniające to zgłoszenie,
   - 2) szczegółowy sposób dokonywania zgłoszeń, o których mowa w ust. 1
 
@@ -255,7 +253,7 @@ nia medycznego ŚDM”, ze wskazaniem ich liczby, lokalizacji i obszaru działan
 - 2. Służby odpowiedzialne za bezpieczeństwo publiczne, zarządzający lotniskami oraz przewoźnicy lotniczy przekazują Prezesowi Urzędu Lotnictwa Cywilnego informacje o wszelkich zagrożeniach, co do których istnieją uzasadnione podejrzenia, że mogą one w okresie od dnia 18 lipca 2016 r. do dnia 2 sierpnia 2016 r. skutkować aktami bezprawnej ingerencji w rozumieniu przepisów ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze, a na jego żądanie – także inne informacje dotyczące lotnictwa cywilnego związane w szczególności z obsługą ruchu na lotnisku.
 - 3. W okresie od dnia 17 lipca 2016 r. do dnia 3 sierpnia 2016 r. w zakresie operacji lotniczych obejmujących starty i lądowania w porze dziennej i nocnej na lotniskach użytku publicznego nie stosuje się ograniczeń wynikających z wymagań w zakresie ochrony środowiska przed hałasem.
 - 4. Koszty transportu lotniczego Jego Świątobliwości Papieża Franciszka z terytorium Rzeczypospolitej Polskiej na terytorium Republiki Włoskiej są pokrywane ze środków budżetu państwa z części będących w dyspozycji Szefa Kancelarii Prezydenta Rzeczypospolitej Polskiej, Szefa Kancelarii Sejmu, Szefa Kancelarii Senatu i Szefa Kancelarii Prezesa Rady Ministrów.
-- 5. Wysokość kosztów pokrywanych przez poszczególnych dysponentów, o których mowa w ust. 4, określa porozumie-nie zawarte pomiędzy tymi dysponentami.
+- 5. Wysokość kosztów pokrywanych przez poszczególnych dysponentów, o których mowa w ust. 4, określa porozumienie zawarte pomiędzy tymi dysponentami.
 
 ## Rozdział 5 **Szczególne zasady realizacji inwestycji związanych z organizacją Światowych Dni Młodzieży**
 
@@ -267,8 +265,8 @@ nia medycznego ŚDM”, ze wskazaniem ich liczby, lokalizacji i obszaru działan
 - 2. Udzielając zamówienia, o którym mowa w ust. 1, zamawiający:
   - 1) zamieszcza ogłoszenie o udzielanym zamówieniu na swojej stronie podmiotowej Biuletynu Informacji Publicznej;
   - 2) zapewnia przejrzystość postępowania i równe traktowanie podmiotów zainteresowanych wykonaniem zamówienia oraz uwzględnia okoliczności mogące mieć wpływ na jego udzielenie;
-  - 3) nie udostępnia informacji związanych z zamówieniem, o którym mowa w ust. 1, stanowiących tajemnicę przedsiębior-stwa w rozumieniu przepisów o zwalczaniu nieuczciwej konkurencji, jeżeli podmiot zainteresowany wykonaniem za-mówienia, nie później niż przed zawarciem umowy o wykonanie tego zamówienia, zastrzegł, że nie mogą być udostępniane;
-  - 4) zamieszcza niezwłocznie na swojej stronie podmiotowej Biuletynu Informacji Publicznej informacje o udzieleniu za-mówienia, podając nazwę (firmę) albo imię i nazwisko podmiotu, z którym zawarł umowę o wykonanie zamówienia, albo informację o nieudzieleniu tego zamówienia.
+  - 3) nie udostępnia informacji związanych z zamówieniem, o którym mowa w ust. 1, stanowiących tajemnicę przedsiębiorstwa w rozumieniu przepisów o zwalczaniu nieuczciwej konkurencji, jeżeli podmiot zainteresowany wykonaniem zamówienia, nie później niż przed zawarciem umowy o wykonanie tego zamówienia, zastrzegł, że nie mogą być udostępniane;
+  - 4) zamieszcza niezwłocznie na swojej stronie podmiotowej Biuletynu Informacji Publicznej informacje o udzieleniu zamówienia, podając nazwę (firmę) albo imię i nazwisko podmiotu, z którym zawarł umowę o wykonanie zamówienia, albo informację o nieudzieleniu tego zamówienia.
 - 3. Zamawiający może unieważnić postępowanie o udzielenie zamówienia publicznego dotyczące umowy na usługi, dostawy lub roboty budowlane związane z organizacją Światowych Dni Młodzieży, w przypadku gdy przebieg tego postępowania wskazuje, że niemożliwe będzie wykonanie zamówienia przed określonym w umowie terminem jego realizacji. Przepis art. 93 ust. 4 ustawy z dnia 29 stycznia 2004 r. – Prawo zamówień publicznych stosuje się.
 - 4. Jeżeli zamawiający dopuścił możliwość składania ofert częściowych, do unieważnienia w części postępowania o udzielenie zamówienia przepis ust. 3 stosuje się odpowiednio.
 
@@ -301,12 +299,12 @@ nia medycznego ŚDM”, ze wskazaniem ich liczby, lokalizacji i obszaru działan
 - 1. Minister Obrony Narodowej może, po zasięgnięciu opinii właściwego wojewody, udzielić wsparcia dla zapewnienia właściwej organizacji Światowych Dni Młodzieży w zakresie infrastruktury, logistyki, transportu, łączności, bezpieczeństwa i porządku publicznego oraz zabezpieczenia medycznego i sanitarnego.
 - 2. Wsparcie, o którym mowa w ust. 1, jest udzielane na wniosek upoważnionego przedstawiciela organizatora Światowych Dni Młodzieży.
 - 3. Wsparcie, o którym mowa w ust. 1, jest finansowane w ramach wydatków, o których mowa w art. 7 ust. 1 ustawy z dnia 25 maja 2001 r. o przebudowie i modernizacji technicznej oraz finansowaniu Sił Zbrojnych Rzeczypospolitej Polskiej (Dz. U. z 2015 r. poz. 1716 oraz z 2016 r. poz. 2260).
-- 4. Żandarmeria Wojskowa, udzielając wsparcia, o którym mowa w ust. 1, w zakresie zapewnienia bezpieczeństwa i po-rządku publicznego ma prawo do rejestrowania, przy użyciu środków technicznych, obrazu i dźwięku zdarzeń na terenie jednostek wojskowych i instytucji podległych lub nadzorowanych przez Ministra Obrony Narodowej, w przypadku gdy czynności te są niezbędne do utrwalenia dowodów popełnienia przestępstwa lub wykroczenia. Przepisy art. 10 ust. 2 i 3 stosuje się odpowiednio.
+- 4. Żandarmeria Wojskowa, udzielając wsparcia, o którym mowa w ust. 1, w zakresie zapewnienia bezpieczeństwa i porządku publicznego ma prawo do rejestrowania, przy użyciu środków technicznych, obrazu i dźwięku zdarzeń na terenie jednostek wojskowych i instytucji podległych lub nadzorowanych przez Ministra Obrony Narodowej, w przypadku gdy czynności te są niezbędne do utrwalenia dowodów popełnienia przestępstwa lub wykroczenia. Przepisy art. 10 ust. 2 i 3 stosuje się odpowiednio.
 
 **Art. 31.**
 
 - 1. Żołnierzom zawodowym, którzy w okresie od dnia 1 lipca 2016 r. do dnia 2 sierpnia 2016 r., ze względu na realizację zadań związanych ze wsparciem, o którym mowa w art. 30 ust. 1, pełnili służbę w czasie przekraczającym ustawowo określoną normę czasu służby, przysługuje w zamian za ten czas zryczałtowany ekwiwalent pieniężny.
-- 2. Przedłużony czas służby może przekraczać 48 godzin tygodniowo, z zachowaniem prawa do nieprzerwanego wy-poczynku.
+- 2. Przedłużony czas służby może przekraczać 48 godzin tygodniowo, z zachowaniem prawa do nieprzerwanego wypoczynku.
 - 3. Stawkę godzinową zryczałtowanego ekwiwalentu pieniężnego za każdą rozpoczętą godzinę służby, o której mowa w ust. 1, ustala się w wysokości 1/172 przeciętnego uposażenia żołnierzy zawodowych, określanego według przepisów odrębnych jako wielokrotność kwoty bazowej.
 - 4. Zryczałtowany ekwiwalent pieniężny przysługuje żołnierzowi niezależnie od zajmowanego stanowiska służbowego.
 
@@ -314,7 +312,7 @@ nia medycznego ŚDM”, ze wskazaniem ich liczby, lokalizacji i obszaru działan
 
   – związanych z organizacją Światowych Dni Młodzieży, właściwy wojewoda może, na zasadach określonych w przepisach o finansach publicznych, udzielić dotacji właściwej jednostce samorządu terytorialnego.
 - 1) art. 7 ust. 1 pkt 2 i 3 w zakresie zaopatrzenia w wodę, utrzymania czystości i porządku oraz urządzeń sanitarnych oraz pkt 4 i 14 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2016 r. poz. 446, 1579 i 1948),
-- 2) art. 4 ust. 1 pkt 6 w zakresie transportu zbiorowego i pkt 15 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiato-wym (Dz. U. z 2016 r. poz. 814, 1579 i 1948)
+- 2) art. 4 ust. 1 pkt 6 w zakresie transportu zbiorowego i pkt 15 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2016 r. poz. 814, 1579 i 1948)
 
 **Art. 33.**
 

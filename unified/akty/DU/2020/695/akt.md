@@ -200,9 +200,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 517."
   - 1) wykaz ofert, które wygrały daną aukcję, w tym:
     - a) wskazanie wytwórców, których oferty wygrały aukcję,
     - b) informację o:
-      grosza, sprzedanej w drodze aukcji energii elektrycznej wytworzonej z odnawialnych źródeł energii przez poszczególnych wytwórców, z uwzględnieniem podziału na kolejne następujące po sobie lata kalendarzowe, albo
+      z uwzględnieniem podziału na kolejne następujące po sobie lata kalendarzowe, albo
       - – cenie w złotych z dokładnością do jednego grosza za 1 MWh, po której energia elektryczna wytworzona z odnawialnych źródeł energii została sprzedana w drodze aukcji przez poszczególnych wytwórców, oraz cenie skorygowanej podanej w oświadczeniu, o którym mowa w art. 79 ust. 3 pkt 9 ustawy zmienianej w art. 54, wyrażonej w złotych z dokładnością do jednego grosza za 1 MWh,
-      - – ilości w MWh i wartości w złotych, z dokładnością do jednego
+      - – ilości w MWh i wartości w złotych, z dokładnością do jednego grosza, sprzedanej w drodze aukcji energii elektrycznej wytworzonej z odnawialnych źródeł energii przez poszczególnych wytwórców,
   - 2) wskazanie przyczyn unieważnienia aukcji.
 - 9. Gwarancja bankowa lub kaucja, o których mowa w art. 78 ust. 3 ustawy zmienianej w art. 54, podlega zwrotowi w terminie:
   - 1) 60 dni od dnia wypełnienia przez wytwórcę zobowiązania, o którym mowa w art. 79 ust. 3 pkt 8 ustawy zmienianej w art. 54, z uwzględnieniem przedłużenia terminu, o którym mowa w art. 79a ust. 1, ustawy zmienianej w art. 54;

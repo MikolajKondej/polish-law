@@ -859,8 +859,7 @@ rodzinnym i opiekuńczym”, wydaje kierownik urzędu stanu cywilnego wybrany pr
 - 3. Kierownik urzędu stanu cywilnego, który przyjął oświadczenie o powrocie do nazwiska noszonego przed zawarciem małżeństwa, przesyła protokół kierownikowi urzędu stanu cywilnego właściwemu do sporządzenia aktu małżeństwa w terminie jednego dnia roboczego od dnia sporządzenia tego protokołu, w celu dołączenia do aktu małżeństwa wzmianki dodatkowej o nazwisku rozwiedzionego małżonka.
 - 4. Konsul, który przyjął oświadczenie o powrocie do nazwiska noszonego przed zawarciem małżeństwa, przesyła niezwłocznie protokół kierownikowi urzędu stanu cywilnego właściwemu do sporządzenia aktu małżeństwa w celu dołączenia do aktu małżeństwa wzmianki dodatkowej o nazwisku rozwiedzionego małżonka.
 
-**Art. 91.** Minister właściwy do spraw wewnętrznych na podstawie informacji otrzymanych od właściwych przedstawicieli kościołów i innych związków wyznaniowych obwieszcza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Mo-
-nitor Polski” wykaz stanowisk, których zajmowanie upoważnia do przyjmowania oświadczeń o wstąpieniu w związek małżeński oraz sporządzania zaświadczeń stanowiących podstawę sporządzania aktu małżeństwa zawartego w sposób określony w art. 1 § 2 i 3 Kodeksu rodzinnego i opiekuńczego.
+**Art. 91.** Minister właściwy do spraw wewnętrznych na podstawie informacji otrzymanych od właściwych przedstawicieli kościołów i innych związków wyznaniowych obwieszcza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” wykaz stanowisk, których zajmowanie upoważnia do przyjmowania oświadczeń o wstąpieniu w związek małżeński oraz sporządzania zaświadczeń stanowiących podstawę sporządzania aktu małżeństwa zawartego w sposób określony w art. 1 § 2 i 3 Kodeksu rodzinnego i opiekuńczego.
 
 **Art. 92.**
 

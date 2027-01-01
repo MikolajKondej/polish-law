@@ -606,29 +606,26 @@ spadku”.
 - 2. **W przypadku powzięcia przez ministra właściwego do spraw gospodarki informacji o prawomocnym orzeczeniu o środku karnym albo środku zabezpieczającym w postaci zakazu prowadzenia określonej działalności gospodarczej, wydanym wobec zarządcy sukcesyjnego, o którym mowa w art. 5 ust. 2 pkt 18 i 19, minister właściwy do spraw gospodarki wzywa zarządcę sukcesyjnego ujawnionego we wpisie w CEIDG do dokonania zmiany wpisu w terminie 7 dni od dnia doręczenia wezwania.**
 - 3. **Jeżeli zarządca sukcesyjny ujawniony we wpisie w CEIDG mimo wezwania, o którym mowa w ust. 2, nie dokona zmiany wpisu, minister właściwy do spraw gospodarki może wykreślić, w drodze decyzji administracyjnej, zarządcę sukcesyjnego z wpisu w CEIDG.**
 
-*Zmiana: nota nieodczytana*
-
 **Art. 32b.**
 
-- 1. **Wykreślenie z wpisu w CEIDG przedstawiciela ustawowego, o którym mowa w art. 5 ust. 2 pkt 3, następuje niezwłocznie, nie później niż w terminie 7 dni od dnia przekazania informacji, o których mowa w art. 23 ust. 1 pkt 1 i 1a.**
-- 2. **Wykreślenie z wpisu w CEIDG przedstawiciela ustawowego, o którym mowa w art. 5 ust. 2 pkt 3, następuje niezwłocznie, nie później niż w terminie 7 dni od dnia otrzymania informacji o jego śmierci albo znalezieniu zwłok, a jeżeli przedstawiciel ustawowy nie posiadał numeru PESEL – po uzyskaniu wiarygodnej informacji o jego śmierci.**
-- 3. **W przypadku powzięcia przez ministra właściwego do spraw gospodarki informacji, że wpis w CEIDG w zakresie danych dotyczących przedstawiciela ustawowego, o którym mowa w art. 5 ust. 2 pkt 3, zawiera dane niezgodne z rzeczywistym stanem rzeczy, minister właściwy do spraw gospodarki, w drodze decyzji administracyjnej, usuwa dane przedstawiciela ustawowego małoletniego wskazanego we wpisie w CEIDG.**
-- 4. **W przypadku gdy wpis w CEIDG małoletniego nie zawiera informacji w zakresie przedstawiciela ustawowego, o którym mowa w art. 5 ust. 2 pkt 3, minister właściwy do spraw gospodarki, w drodze decyzji administracyjnej, uzupełnia wpis o dane przedstawiciela ustawowego.**
+- 1. Wykreślenie z wpisu w CEIDG przedstawiciela ustawowego, o którym mowa w art. 5 ust. 2 pkt 3, następuje niezwłocznie, nie później niż w terminie 7 dni od dnia przekazania informacji, o których mowa w art. 23 ust. 1 pkt 1 i 1a.
+- 2. Wykreślenie z wpisu w CEIDG przedstawiciela ustawowego, o którym mowa w art. 5 ust. 2 pkt 3, następuje niezwłocznie, nie później niż w terminie 7 dni od dnia otrzymania informacji o jego śmierci albo znalezieniu zwłok, a jeżeli przedstawiciel ustawowy nie posiadał numeru PESEL – po uzyskaniu wiarygodnej informacji o jego śmierci.
+- 3. W przypadku powzięcia przez ministra właściwego do spraw gospodarki informacji, że wpis w CEIDG w zakresie danych dotyczących przedstawiciela ustawowego, o którym mowa w art. 5 ust. 2 pkt 3, zawiera dane niezgodne z rzeczywistym stanem rzeczy, minister właściwy do spraw gospodarki, w drodze decyzji administracyjnej, usuwa dane przedstawiciela ustawowego małoletniego wskazanego we wpisie w CEIDG.
+- 4. W przypadku gdy wpis w CEIDG małoletniego nie zawiera informacji w zakresie przedstawiciela ustawowego, o którym mowa w art. 5 ust. 2 pkt 3, minister właściwy do spraw gospodarki, w drodze decyzji administracyjnej, uzupełnia wpis o dane przedstawiciela ustawowego.
 
-*Zmiana: nota nieodczytana*
-
-**Art. 33.** **Wykreślenie przedsiębiorcy z CEIDG nie oznacza usunięcia danych z CEIDG.**
-
-*Zmiana od 1.11.2028 r. (Dz. U. 2026 poz. 507): przepis uchylający ust. 3 w art. 34*
+**Art. 33.** Wykreślenie przedsiębiorcy z CEIDG nie oznacza usunięcia danych z CEIDG.
 
 **Art. 34.**
 
-- 1. **Minister właściwy do spraw gospodarki, w drodze postanowienia, z urzędu lub na wniosek przedsiębiorcy lub uprawnionego podmiotu, prostuje wpis w CEIDG, jeżeli:**
-  - 1) **zawiera oczywiste błędy lub**
-  - 2) **jest niezgodny z treścią wniosku przedsiębiorcy, lub**
-  - 3) **jest niezgodny ze stanem faktycznym wynikającym z innych rejestrów publicznych.**
-- 1a. **Minister właściwy do spraw gospodarki, w drodze postanowienia, może sprostować wpis w CEIDG w przypadku otrzymania od uprawnionego podmiotu informacji o niepoprawności danych, o których mowa w art. 5 ust. 2 pkt 18–24.**
-- 2. **Podmiot publiczny prowadzący rejestr publiczny informuje CEIDG o stwierdzonych niezgodnościach w zakresie danych i informacji zawartych w CEIDG z danymi i informacjami wynikającymi z jego rejestru publicznego.**
+- 1. Minister właściwy do spraw gospodarki, w drodze postanowienia, z urzędu lub na wniosek przedsiębiorcy lub uprawnionego podmiotu, prostuje wpis w CEIDG, jeżeli:
+  - 1) zawiera oczywiste błędy lub
+  - 2) jest niezgodny z treścią wniosku przedsiębiorcy, lub
+  - 3) jest niezgodny ze stanem faktycznym wynikającym z innych rejestrów publicznych.
+- 1a. Minister właściwy do spraw gospodarki, w drodze postanowienia, może sprostować wpis w CEIDG w przypadku otrzymania od uprawnionego podmiotu informacji o niepoprawności danych, o których mowa w art. 5 ust. 2 pkt 18–24.
+- 2. Podmiot publiczny prowadzący rejestr publiczny informuje CEIDG o stwierdzonych niezgodnościach w zakresie danych i informacji zawartych w CEIDG z danymi i informacjami wynikającymi z jego rejestru publicznego.
+
+*Zmiana od 1.11.2028 r. (Dz. U. 2026 poz. 507): przepis uchylający ust. 3 w art. 34*
+
 - 3. ~~[W przypadku gdy wpis do CEIDG jest niezgodny z treścią złożonego wniosku o wpis do CEIDG, przekształconego przez organ gminy w trybie art. 8 ust. 4, organ gminy niezwłocznie ponownie przekształca ten wniosek z wyjątkiem danych dopisanych z urzędu.]~~
 
 **Art. 35.** <1.> Minister właściwy do spraw gospodarki jest obowiązany do przekazania drogą elektroniczną, niepóźniej niż w dniu roboczym następującym po dniu otrzymania, informacji o wykreśleniu przedsiębiorcy z CEIDG oraz o sprostowaniu wpisu w CEIDG przedsiębiorcy, którego wpis dotyczy, właściwemu naczelnikowi urzędu skarbowego, do Głównego Urzędu Statystycznego, Zakładu Ubezpieczeń Społecznych, Kasy Rolniczego Ubezpieczenia Społecznego oraz organów, o których mowa w art. 44 ust. 3.
@@ -712,157 +709,159 @@ karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje poucz
 
 **Art. 42.** Przepisów art. 38–40 nie stosuje się w sprawach prowadzonych na podstawie przepisów ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm.) oraz ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131, 1423, 1820 i 1863).
 
+*Zmiana od 1.11.2028 r. (Dz. U. 2026 poz. 507): dodany rozdział 6a (art. 42a-42u)*
+
 ### Rozdział 6a **<Zasady składania wniosków i publikowania w CEIDG informacji o spółce cywilnej**
 
 **Art. 42a.**
 
-- 1. CEIDG publikuje informacje o spółce cywilnej, której wspólnikiem jest przedsiębiorca wpisany do CEIDG.
-- 2. Informacja o spółce cywilnej zawiera:
-  - 1) numer identyfikacji podatkowej (NIP) spółki cywilnej oraz informacje o jego unieważnieniu lub uchyleniu;
-  - 2) numer identyfikacyjny REGON spółki cywilnej;
-  - 3) nazwę spółki cywilnej;
-  - 4) dane dotyczące wspólników spółki cywilnej, w tym informację o wspólnikach uprawnionych do reprezentacji tej spółki;
-  - 5) datę rozpoczęcia działalności spółki cywilnej;
-  - 6) datę zawieszenia i datę wznowienia działalności spółki cywilnej;
-  - 7) informację o wykreśleniu z CEIDG informacji o spółce cywilnej lub ustaniu bytu prawnego spółki cywilnej;
-  - 8) adres siedziby spółki cywilnej; dane dotyczące adresu są zgodne z oznaczeniami kodowymi przyjętymi w rejestrze TERYT, o ile w danym przypadku jest to możliwe;
-  - 9) przedmiot wykonywanej na podstawie umowy spółki cywilnej działalności gospodarczej według Polskiej Klasyfikacji Działalności (PKD) na poziomie podklasy, w tym jeden przedmiot przeważającej działalności;
-  - 10) informację o przekształceniu spółki cywilnej w spółkę podlegającą wpisowi do Krajowego Rejestru Sądowego;
-  - 11) dane dotyczące zarządcy sukcesyjnego, o ile został powołany.
-- 3. Informacje, o których mowa w ust. 2 pkt 3–5 i 7–10, zawierają dane zgodne z aktualną umową lub uchwałą, o której mowa w art. 866 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071, 1172 i 1508 oraz z 2026 r. poz. 507), lub umową spółki cywilnej, o ile umowa, uchwała lub umowa spółki cywilnej takie dane zawierają.
-- 4. Jeżeli umowa spółki cywilnej, umowa lub uchwała, o której mowa w art. 866 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, nie zawierają informacji, o których mowa w ust. 2 pkt 3–5 i 7–10, we wniosku o publikację informacji o spółce cywilnej wskazuje się te informacje zgodnie z rzeczywistym stanem rzeczy.
-- 5. Informacje, o których mowa w ust. 2 pkt 4, dotyczące wspólników spółki cywilnej wpisanych do CEIDG oraz dane, o których mowa w ust. 2 pkt 11, obejmują dane zawarte we wpisie przedsiębiorcy w CEIDG.
-- 6. Informacje, o których mowa w ust. 2 pkt 4, dotyczące wspólników spółki cywilnej niepodlegających wpisowi do CEIDG obejmują:
-  - 1) imię i nazwisko wspólnika, a także numer identyfikacji podatkowej (NIP) lub numer identyfikacyjny REGON, o ile taki posiada – w przypadku gdy wspólnik spółki cywilnej jest osobą fizyczną;
-  - 2) firmę wspólnika, numer w Krajowym Rejestrze Sądowym, o ile taki posiada, a także numer identyfikacji podatkowej (NIP), o ile taki posiada – w przypadku gdy wspólnik spółki cywilnej jest osobą prawną lub inną jednostką organizacyjną nieposiadającą osobowości prawnej.
-- 7. Domniemywa się, że informacje o spółce cywilnej opublikowane w CEIDG są prawdziwe. Wspólnicy spółki cywilnej, o której informacje podlegają publikacji w CEIDG, ponoszą odpowiedzialność za szkodę wyrządzoną zgłoszeniem do CEIDG nieprawdziwych informacji, jeżeli informacje o spółce cywilnej podlegały obowiązkowi publikacji na ich wniosek, a także niezgłoszeniem do CEIDG w ustawowym terminie informacji podlegających obowiązkowi publikacji albo niezgłoszeniem zmian danych objętych informacją o spółce cywilnej, chyba że szkoda nastąpiła wskutek siły wyższej albo wyłącznie z winy poszkodowanego lub osoby trzeciej, za którą wspólnicy spółki cywilnej, o której informacja podlega publikacji w CEIDG, nie ponoszą odpowiedzialności.
+- 1. **CEIDG publikuje informacje o spółce cywilnej, której wspólnikiem jest przedsiębiorca wpisany do CEIDG.**
+- 2. **Informacja o spółce cywilnej zawiera:**
+  - 1) **numer identyfikacji podatkowej (NIP) spółki cywilnej oraz informacje o jego unieważnieniu lub uchyleniu;**
+  - 2) **numer identyfikacyjny REGON spółki cywilnej;**
+  - 3) **nazwę spółki cywilnej;**
+  - 4) **dane dotyczące wspólników spółki cywilnej, w tym informację o wspólnikach uprawnionych do reprezentacji tej spółki;**
+  - 5) **datę rozpoczęcia działalności spółki cywilnej;**
+  - 6) **datę zawieszenia i datę wznowienia działalności spółki cywilnej;**
+  - 7) **informację o wykreśleniu z CEIDG informacji o spółce cywilnej lub ustaniu bytu prawnego spółki cywilnej;**
+  - 8) **adres siedziby spółki cywilnej; dane dotyczące adresu są zgodne z oznaczeniami kodowymi przyjętymi w rejestrze TERYT, o ile w danym przypadku jest to możliwe;**
+  - 9) **przedmiot wykonywanej na podstawie umowy spółki cywilnej działalności gospodarczej według Polskiej Klasyfikacji Działalności (PKD) na poziomie podklasy, w tym jeden przedmiot przeważającej działalności;**
+  - 10) **informację o przekształceniu spółki cywilnej w spółkę podlegającą wpisowi do Krajowego Rejestru Sądowego;**
+  - 11) **dane dotyczące zarządcy sukcesyjnego, o ile został powołany.**
+- 3. **Informacje, o których mowa w ust. 2 pkt 3–5 i 7–10, zawierają dane zgodne z aktualną umową lub uchwałą, o której mowa w art. 866 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071, 1172 i 1508 oraz z 2026 r. poz. 507), lub umową spółki cywilnej, o ile umowa, uchwała lub umowa spółki cywilnej takie dane zawierają.**
+- 4. **Jeżeli umowa spółki cywilnej, umowa lub uchwała, o której mowa w art. 866 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, nie zawierają informacji, o których mowa w ust. 2 pkt 3–5 i 7–10, we wniosku o publikację informacji o spółce cywilnej wskazuje się te informacje zgodnie z rzeczywistym stanem rzeczy.**
+- 5. **Informacje, o których mowa w ust. 2 pkt 4, dotyczące wspólników spółki cywilnej wpisanych do CEIDG oraz dane, o których mowa w ust. 2 pkt 11, obejmują dane zawarte we wpisie przedsiębiorcy w CEIDG.**
+- 6. **Informacje, o których mowa w ust. 2 pkt 4, dotyczące wspólników spółki cywilnej niepodlegających wpisowi do CEIDG obejmują:**
+  - 1) **imię i nazwisko wspólnika, a także numer identyfikacji podatkowej (NIP) lub numer identyfikacyjny REGON, o ile taki posiada – w przypadku gdy wspólnik spółki cywilnej jest osobą fizyczną;**
+  - 2) **firmę wspólnika, numer w Krajowym Rejestrze Sądowym, o ile taki posiada, a także numer identyfikacji podatkowej (NIP), o ile taki posiada – w przypadku gdy wspólnik spółki cywilnej jest osobą prawną lub inną jednostką organizacyjną nieposiadającą osobowości prawnej.**
+- 7. **Domniemywa się, że informacje o spółce cywilnej opublikowane w CEIDG są prawdziwe. Wspólnicy spółki cywilnej, o której informacje podlegają publikacji w CEIDG, ponoszą odpowiedzialność za szkodę wyrządzoną zgłoszeniem do CEIDG nieprawdziwych informacji, jeżeli informacje o spółce cywilnej podlegały obowiązkowi publikacji na ich wniosek, a także niezgłoszeniem do CEIDG w ustawowym terminie informacji podlegających obowiązkowi publikacji albo niezgłoszeniem zmian danych objętych informacją o spółce cywilnej, chyba że szkoda nastąpiła wskutek siły wyższej albo wyłącznie z winy poszkodowanego lub osoby trzeciej, za którą wspólnicy spółki cywilnej, o której informacja podlega publikacji w CEIDG, nie ponoszą odpowiedzialności.**
 
 **Art. 42b.**
 
-- 1. Publikacja informacji o spółce cywilnej następuje na wniosek o publikację informacji o spółce cywilnej, chyba że przepis szczególny przewiduje publikację informacji z urzędu.
-- 2. Integralną częścią wniosku o publikację informacji o spółce cywilnej jest żądanie:
-  - 1) wpisu lub zmiany wpisu do krajowego rejestru urzędowego podmiotów gospodarki narodowej (REGON);
-  - 2) zgłoszenia identyfikacyjnego lub aktualizacyjnego, o którym mowa w przepisach o zasadach ewidencji i identyfikacji podatników i płatników;
-  - 3) zgłoszenia płatnika składek albo jego zmiany w rozumieniu przepisów o systemie ubezpieczeń społecznych albo zgłoszenia oświadczenia o kontynuowaniu ubezpieczenia społecznego rolników w rozumieniu przepisów o ubezpieczeniu społecznym rolników.
-- 3. Do wniosku o publikację informacji o spółce cywilnej można dołączyć:
-  - 1) w przypadku spółki cywilnej będącej płatnikiem składek:
-    - a) zgłoszenie do ubezpieczeń społecznych i do ubezpieczenia zdrowotnego albo do ubezpieczenia zdrowotnego,
-    - b) zgłoszenie do ubezpieczenia zdrowotnego członków rodziny,
-    - c) zmianę danych wykazanych w zgłoszeniach, o których mowa w lit. a i b,
-    - d) zgłoszenie wyrejestrowania z ubezpieczeń, o których mowa w lit. a i b;
-  - 2) zgłoszenie rejestracyjne lub aktualizacyjne, lub o zaprzestaniu wykonywania czynności podlegających opodatkowaniu podatkiem od towarów i usług, o których mowa w przepisach o podatku od towarów i usług.
-- 4. Zmiany danych wykazanych w zgłoszeniu do ubezpieczeń społecznych, o których mowa w art. 36 ust. 14 i ust. 14a ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, dokonuje się wyłącznie w sposób wskazany w przepisach tej ustawy.
-- 5. Wniosek o publikację informacji o spółce cywilnej jest przekazywany do CEIDG z wykorzystaniem formularza elektronicznego.
-- 6. Wzór wniosku o publikację informacji o spółce cywilnej jest publikowany na stronie internetowej CEIDG.
-- 7. Wnioskiem o publikację informacji o spółce cywilnej jest wniosek o:
-  - 1) rozpoczęcie publikacji informacji o spółce cywilnej;
-  - 2) zmianę publikacji informacji o spółce cywilnej;
-  - 3) publikację informacji o zawieszeniu wykonywania działalności spółki cywilnej;
-  - 4) publikację informacji o wznowieniu wykonywania działalności spółki cywilnej;
-  - 5) wykreślenie informacji o spółce cywilnej.
-- 8. Dołączone do wniosku o publikację informacji o spółce cywilnej żądania zgłoszenia i zmiany danych, o których mowa w ust. 3, stają się integralną częścią wniosku o publikację informacji o spółce cywilnej w CEIDG.
+- 1. **Publikacja informacji o spółce cywilnej następuje na wniosek o publikację informacji o spółce cywilnej, chyba że przepis szczególny przewiduje publikację informacji z urzędu.**
+- 2. **Integralną częścią wniosku o publikację informacji o spółce cywilnej jest żądanie:**
+  - 1) **wpisu lub zmiany wpisu do krajowego rejestru urzędowego podmiotów gospodarki narodowej (REGON);**
+  - 2) **zgłoszenia identyfikacyjnego lub aktualizacyjnego, o którym mowa w przepisach o zasadach ewidencji i identyfikacji podatników i płatników;**
+  - 3) **zgłoszenia płatnika składek albo jego zmiany w rozumieniu przepisów o systemie ubezpieczeń społecznych albo zgłoszenia oświadczenia o kontynuowaniu ubezpieczenia społecznego rolników w rozumieniu przepisów o ubezpieczeniu społecznym rolników.**
+- 3. **Do wniosku o publikację informacji o spółce cywilnej można dołączyć:**
+  - 1) **w przypadku spółki cywilnej będącej płatnikiem składek:**
+    - a) **zgłoszenie do ubezpieczeń społecznych i do ubezpieczenia zdrowotnego albo do ubezpieczenia zdrowotnego,**
+    - b) **zgłoszenie do ubezpieczenia zdrowotnego członków rodziny,**
+    - c) **zmianę danych wykazanych w zgłoszeniach, o których mowa w lit. a i b,**
+    - d) **zgłoszenie wyrejestrowania z ubezpieczeń, o których mowa w lit. a i b;**
+  - 2) **zgłoszenie rejestracyjne lub aktualizacyjne, lub o zaprzestaniu wykonywania czynności podlegających opodatkowaniu podatkiem od towarów i usług, o których mowa w przepisach o podatku od towarów i usług.**
+- 4. **Zmiany danych wykazanych w zgłoszeniu do ubezpieczeń społecznych, o których mowa w art. 36 ust. 14 i ust. 14a ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, dokonuje się wyłącznie w sposób wskazany w przepisach tej ustawy.**
+- 5. **Wniosek o publikację informacji o spółce cywilnej jest przekazywany do CEIDG z wykorzystaniem formularza elektronicznego.**
+- 6. **Wzór wniosku o publikację informacji o spółce cywilnej jest publikowany na stronie internetowej CEIDG.**
+- 7. **Wnioskiem o publikację informacji o spółce cywilnej jest wniosek o:**
+  - 1) **rozpoczęcie publikacji informacji o spółce cywilnej;**
+  - 2) **zmianę publikacji informacji o spółce cywilnej;**
+  - 3) **publikację informacji o zawieszeniu wykonywania działalności spółki cywilnej;**
+  - 4) **publikację informacji o wznowieniu wykonywania działalności spółki cywilnej;**
+  - 5) **wykreślenie informacji o spółce cywilnej.**
+- 8. **Dołączone do wniosku o publikację informacji o spółce cywilnej żądania zgłoszenia i zmiany danych, o których mowa w ust. 3, stają się integralną częścią wniosku o publikację informacji o spółce cywilnej w CEIDG.**
 
 **Art. 42c.**
 
-- 1. Do złożenia wniosku o publikację informacji o spółce cywilnej jest obowiązany wspólnik spółki cywilnej uprawniony do reprezentacji spółki.
-- 2. Do złożenia wniosku o publikację informacji o spółce cywilnej w imieniu wspólnika spółki cywilnej, o którym mowa w ust. 1, jest uprawniony przedstawiciel ustawowy, o którym mowa w art. 5 ust. 2 pkt 3, 7, 8 i 11, pełnomocnik lub prokurent, o których mowa w art. 38 ust. 1, o ile zakres ich umocowania wskazany w CEIDG przewiduje takie uprawnienie.
-- 3. Do wniosku, o którym mowa w art. 42b ust. 7 pkt 1, wspólnik spółki cywilnej uprawniony do reprezentacji spółki jest obowiązany dołączyć, w postaci elektronicznej, aktualną umowę lub uchwałę, o której mowa w art. 866 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, lub umowę spółki cywilnej, o ile została stwierdzona pismem.
-- 4. Do wniosków, o których mowa w art. 42b ust. 7 pkt 2–5, wspólnik spółki cywilnej uprawniony do reprezentacji spółki jest obowiązany dołączyć, w postaci elektronicznej, aktualną umowę lub uchwałę, o której mowa w art. 866 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, lub umowę spółki cywilnej, w przypadku zmiany tej umowy lub uchwały, lub umowy spółki cywilnej, o ile została stwierdzona pismem.
-- 5. W przypadku gdy umowa lub uchwała, o której mowa w art. 866 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, lub umowa spółki cywilnej, zostały sporządzone w postaci papierowej, do wniosku o publikację informacji o spółce cywilnej, w przypadkach, o których mowa w ust. 3 i 4, wspólnik spółki cywilnej uprawniony do reprezentacji spółki jest obowiązany dołączyć ich odwzorowanie cyfrowe.
-- 6. Wraz z wnioskiem o publikację informacji o spółce cywilnej wspólnik spółki cywilnej uprawniony do reprezentacji spółki jest obowiązany złożyć oświadczenie, że informacje, o których mowa w art. 42a ust. 2 pkt 3–5 i 7–10, są zgodne z:
-  - 1) umową lub uchwałą, o której mowa w art. 866 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny lub umową spółki cywilnej, o ile została stwierdzona pismem, lub
-  - 2) rzeczywistym stanem rzeczy, jeżeli umowa lub uchwała, o której mowa w art. 866 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, lub umowa spółki cywilnej nie zawierają tych informacji.
-- 7. Oświadczenie, o którym mowa w ust. 6, składa się pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia. Składający oświadczenie zawiera w nim klauzulę o treści: „Jestem świadomy
-odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu uprawnionego do odebrania oświadczenia o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
+- 1. **Do złożenia wniosku o publikację informacji o spółce cywilnej jest obowiązany wspólnik spółki cywilnej uprawniony do reprezentacji spółki.**
+- 2. **Do złożenia wniosku o publikację informacji o spółce cywilnej w imieniu wspólnika spółki cywilnej, o którym mowa w ust. 1, jest uprawniony przedstawiciel ustawowy, o którym mowa w art. 5 ust. 2 pkt 3, 7, 8 i 11, pełnomocnik lub prokurent, o których mowa w art. 38 ust. 1, o ile zakres ich umocowania wskazany w CEIDG przewiduje takie uprawnienie.**
+- 3. **Do wniosku, o którym mowa w art. 42b ust. 7 pkt 1, wspólnik spółki cywilnej uprawniony do reprezentacji spółki jest obowiązany dołączyć, w postaci elektronicznej, aktualną umowę lub uchwałę, o której mowa w art. 866 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, lub umowę spółki cywilnej, o ile została stwierdzona pismem.**
+- 4. **Do wniosków, o których mowa w art. 42b ust. 7 pkt 2–5, wspólnik spółki cywilnej uprawniony do reprezentacji spółki jest obowiązany dołączyć, w postaci elektronicznej, aktualną umowę lub uchwałę, o której mowa w art. 866 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, lub umowę spółki cywilnej, w przypadku zmiany tej umowy lub uchwały, lub umowy spółki cywilnej, o ile została stwierdzona pismem.**
+- 5. **W przypadku gdy umowa lub uchwała, o której mowa w art. 866 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, lub umowa spółki cywilnej, zostały sporządzone w postaci papierowej, do wniosku o publikację informacji o spółce cywilnej, w przypadkach, o których mowa w ust. 3 i 4, wspólnik spółki cywilnej uprawniony do reprezentacji spółki jest obowiązany dołączyć ich odwzorowanie cyfrowe.**
+- 6. **Wraz z wnioskiem o publikację informacji o spółce cywilnej wspólnik spółki cywilnej uprawniony do reprezentacji spółki jest obowiązany złożyć oświadczenie, że informacje, o których mowa w art. 42a ust. 2 pkt 3–5 i 7–10, są zgodne z:**
+  - 1) **umową lub uchwałą, o której mowa w art. 866 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny lub umową spółki cywilnej, o ile została stwierdzona pismem, lub**
+  - 2) **rzeczywistym stanem rzeczy, jeżeli umowa lub uchwała, o której mowa w art. 866 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, lub umowa spółki cywilnej nie zawierają tych informacji.**
+- 7. **Oświadczenie, o którym mowa w ust. 6, składa się pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia. Składający oświadczenie zawiera w nim klauzulę o treści: „Jestem świadomy
+odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu uprawnionego do odebrania oświadczenia o odpowiedzialności karnej za złożenie fałszywego oświadczenia.**
 
 **Art. 42d.**
 
-- 1. Zawarcie umowy spółki cywilnej może nastąpić z wykorzystaniem wzoru umowy udostępnionego w systemie teleinformatycznym CEIDG.
-- 2. Zawarcie umowy spółki cywilnej z wykorzystaniem wzoru umowy, o którym mowa w ust. 1, wymaga wypełnienia formularza umowy udostępnionego w systemie teleinformatycznym CEIDG i opatrzenia umowy przez wspólników kwalifikowanym podpisem elektronicznym umożliwiającym jednoznaczną identyfikację osoby podpisującej tą umowę, podpisem zaufanym albo podpisem osobistym, albo podpisuje się w inny sposób akceptowany przez system CEIDG, umożliwiający jednoznaczną identyfikację osoby podpisującej i czasu jej przesłania oraz zapewniający integralność danych w niej zawartych.
-- 3. Umowa spółki cywilnej, o której mowa w ust. 1, jest zawarta po wprowadzeniu do systemu teleinformatycznego CEIDG wszystkich danych koniecznych do jej zawarcia i z chwilą opatrzenia jej podpisami wspólników, o których mowa w ust. 2.
-- 4. Zawarcie umowy spółki cywilnej z wykorzystaniem wzoru umowy, o którym mowa w ust. 1, jest możliwe wyłącznie, jeżeli wszyscy wspólnicy spółki cywilnej są przedsiębiorcami wpisanymi do CEIDG.
-- 5. Do zmiany umowy spółki cywilnej oraz rozwiązania umowy spółki cywilnej przepisy ust. 1–3 stosuje się.
+- 1. **Zawarcie umowy spółki cywilnej może nastąpić z wykorzystaniem wzoru umowy udostępnionego w systemie teleinformatycznym CEIDG.**
+- 2. **Zawarcie umowy spółki cywilnej z wykorzystaniem wzoru umowy, o którym mowa w ust. 1, wymaga wypełnienia formularza umowy udostępnionego w systemie teleinformatycznym CEIDG i opatrzenia umowy przez wspólników kwalifikowanym podpisem elektronicznym umożliwiającym jednoznaczną identyfikację osoby podpisującej tą umowę, podpisem zaufanym albo podpisem osobistym, albo podpisuje się w inny sposób akceptowany przez system CEIDG, umożliwiający jednoznaczną identyfikację osoby podpisującej i czasu jej przesłania oraz zapewniający integralność danych w niej zawartych.**
+- 3. **Umowa spółki cywilnej, o której mowa w ust. 1, jest zawarta po wprowadzeniu do systemu teleinformatycznego CEIDG wszystkich danych koniecznych do jej zawarcia i z chwilą opatrzenia jej podpisami wspólników, o których mowa w ust. 2.**
+- 4. **Zawarcie umowy spółki cywilnej z wykorzystaniem wzoru umowy, o którym mowa w ust. 1, jest możliwe wyłącznie, jeżeli wszyscy wspólnicy spółki cywilnej są przedsiębiorcami wpisanymi do CEIDG.**
+- 5. **Do zmiany umowy spółki cywilnej oraz rozwiązania umowy spółki cywilnej przepisy ust. 1–3 stosuje się.**
 
 **Art. 42e.**
 
-- 1. Publikacja informacji o spółce cywilnej jest dokonywana w CEIDG, jeżeli wniosek o publikację informacji o spółce cywilnej jest poprawny.
-- 2. Wniosek o publikację informacji o spółce cywilnej jest niepoprawny, gdy:
-  - 1) nie zawiera danych niezbędnych do dokonania zgłoszenia identyfikacyjnego lub aktualizacyjnego, o którym mowa w przepisach o zasadach ewidencji i identyfikacji podatników i płatników, lub niezbędnych do uzyskania wpisu lub zmiany wpisu do krajowego rejestru urzędowego podmiotów gospodarki narodowej (REGON);
-  - 2) nie dołączono do niego aktualnej umowy lub uchwały, o której mowa w art. 866 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, lub umowy spółki cywilnej, o ile została stwierdzona pismem, z wyłączeniem przypadków, o których mowa w art. 42c ust. 4;
-  - 3) został złożony przez osobę nieuprawnioną;
-  - 4) jest niepodpisany;
-  - 5) nie dołączono do niego oświadczenia, o którym mowa w art. 42c ust. 6.
-- 3. W przypadku złożenia wniosku, o którym mowa w art. 42b ust. 7 pkt 1, dotyczącego spółki cywilnej, dla której właściwy naczelnik urzędu skarbowego nie przekazał do CEIDG informacji o nadanym numerze identyfikacji podatkowej (NIP), informacja o spółce cywilnej nie jest publikowana.
+- 1. **Publikacja informacji o spółce cywilnej jest dokonywana w CEIDG, jeżeli wniosek o publikację informacji o spółce cywilnej jest poprawny.**
+- 2. **Wniosek o publikację informacji o spółce cywilnej jest niepoprawny, gdy:**
+  - 1) **nie zawiera danych niezbędnych do dokonania zgłoszenia identyfikacyjnego lub aktualizacyjnego, o którym mowa w przepisach o zasadach ewidencji i identyfikacji podatników i płatników, lub niezbędnych do uzyskania wpisu lub zmiany wpisu do krajowego rejestru urzędowego podmiotów gospodarki narodowej (REGON);**
+  - 2) **nie dołączono do niego aktualnej umowy lub uchwały, o której mowa w art. 866 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, lub umowy spółki cywilnej, o ile została stwierdzona pismem, z wyłączeniem przypadków, o których mowa w art. 42c ust. 4;**
+  - 3) **został złożony przez osobę nieuprawnioną;**
+  - 4) **jest niepodpisany;**
+  - 5) **nie dołączono do niego oświadczenia, o którym mowa w art. 42c ust. 6.**
+- 3. **W przypadku złożenia wniosku, o którym mowa w art. 42b ust. 7 pkt 1, dotyczącego spółki cywilnej, dla której właściwy naczelnik urzędu skarbowego nie przekazał do CEIDG informacji o nadanym numerze identyfikacji podatkowej (NIP), informacja o spółce cywilnej nie jest publikowana.**
 
 **Art. 42f.**
 
-- 1. Wniosek o publikację informacji o spółce cywilnej składa się z wykorzystaniem formularza elektronicznego, o którym mowa w art. 42b ust. 5.
-- 2. System teleinformatyczny CEIDG przesyła na adres poczty elektronicznej wskazany w formularzu, o którym mowa w art. 42b ust. 5, urzędowe poświadczenie odbioru, o którym mowa w art. 3 pkt 20 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.
-- 3. Wniosek o publikację informacji o spółce cywilnej wraz z załącznikami, o których mowa w art. 42b ust. 3 lub art. 42c ust. 3 i 4, opatruje się kwalifikowanym podpisem elektronicznym umożliwiającym jednoznaczną identyfikację osoby składającej ten wniosek, podpisem zaufanym albo podpisem osobistym, albo podpisuje się w inny sposób akceptowany przez system CEIDG, umożliwiający jednoznaczną identyfikację osoby podpisującej i czasu jego przesłania oraz zapewniający integralność danych w nim zawartych.
-- 4. CEIDG weryfikuje poprawność wniosku o publikację informacji o spółce cywilnej w zakresie określonym w art. 42e ust. 2 pkt 2 i 3, o ile jest to możliwe, oraz w art. 42e ust. 2 pkt 4.
-- 5. Naczelnik właściwego urzędu skarbowego weryfikuje poprawność wniosku w zakresie danych niezbędnych do dokonania zgłoszenia identyfikacyjnego lub aktualizacyjnego, o którym mowa w przepisach o zasadach ewidencji i identyfikacji podatników i płatników oraz w zakresie określonym w art. 42e ust. 2 pkt 3, jeżeli weryfikacja przez CEIDG w tym zakresie nie była możliwa.
-- 6. Właściwy urząd statystyczny weryfikuje poprawność wniosku w zakresie danych niezbędnych do uzyskania wpisu lub zmiany wpisu do krajowego rejestru urzędowego podmiotów gospodarki narodowej (REGON).
-- 7. Jeżeli wniosek o publikację informacji o spółce cywilnej jest niepoprawny, system teleinformatyczny CEIDG informuje niezwłocznie składającego o niepoprawności tego wniosku.
-- 8. Jeżeli do wniosku o publikację informacji o spółce cywilnej załączono zgłoszenie, o którym mowa w art. 42b ust. 3 pkt 2, a właściwy naczelnik urzędu skarbowego zgodnie z art. 96 ust. 3f ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, z późn. zm.8)) przekazał informację o pozostawieniu tego zgłoszenia bez rozpatrzenia, system teleinformatyczny CEIDG, wraz z informacją, o której mowa w ust. 7, informuje niezwłocznie składającego o pozostawieniu tego zgłoszenia bez rozpatrzenia.
+- 1. **Wniosek o publikację informacji o spółce cywilnej składa się z wykorzystaniem formularza elektronicznego, o którym mowa w art. 42b ust. 5.**
+- 2. **System teleinformatyczny CEIDG przesyła na adres poczty elektronicznej wskazany w formularzu, o którym mowa w art. 42b ust. 5, urzędowe poświadczenie odbioru, o którym mowa w art. 3 pkt 20 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.**
+- 3. **Wniosek o publikację informacji o spółce cywilnej wraz z załącznikami, o których mowa w art. 42b ust. 3 lub art. 42c ust. 3 i 4, opatruje się kwalifikowanym podpisem elektronicznym umożliwiającym jednoznaczną identyfikację osoby składającej ten wniosek, podpisem zaufanym albo podpisem osobistym, albo podpisuje się w inny sposób akceptowany przez system CEIDG, umożliwiający jednoznaczną identyfikację osoby podpisującej i czasu jego przesłania oraz zapewniający integralność danych w nim zawartych.**
+- 4. **CEIDG weryfikuje poprawność wniosku o publikację informacji o spółce cywilnej w zakresie określonym w art. 42e ust. 2 pkt 2 i 3, o ile jest to możliwe, oraz w art. 42e ust. 2 pkt 4.**
+- 5. **Naczelnik właściwego urzędu skarbowego weryfikuje poprawność wniosku w zakresie danych niezbędnych do dokonania zgłoszenia identyfikacyjnego lub aktualizacyjnego, o którym mowa w przepisach o zasadach ewidencji i identyfikacji podatników i płatników oraz w zakresie określonym w art. 42e ust. 2 pkt 3, jeżeli weryfikacja przez CEIDG w tym zakresie nie była możliwa.**
+- 6. **Właściwy urząd statystyczny weryfikuje poprawność wniosku w zakresie danych niezbędnych do uzyskania wpisu lub zmiany wpisu do krajowego rejestru urzędowego podmiotów gospodarki narodowej (REGON).**
+- 7. **Jeżeli wniosek o publikację informacji o spółce cywilnej jest niepoprawny, system teleinformatyczny CEIDG informuje niezwłocznie składającego o niepoprawności tego wniosku.**
+- 8. **Jeżeli do wniosku o publikację informacji o spółce cywilnej załączono zgłoszenie, o którym mowa w art. 42b ust. 3 pkt 2, a właściwy naczelnik urzędu skarbowego zgodnie z art. 96 ust. 3f ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, z późn. zm.8)) przekazał informację o pozostawieniu tego zgłoszenia bez rozpatrzenia, system teleinformatyczny CEIDG, wraz z informacją, o której mowa w ust. 7, informuje niezwłocznie składającego o pozostawieniu tego zgłoszenia bez rozpatrzenia.**
 
 **Art. 42g.**
 
-- 1. W przypadku gdy wniosek o publikację informacji o spółce cywilnej jest poprawny w zakresie, o którym mowa w art. 42e ust. 2 pkt 2–4, CEIDG, za pośrednictwem systemu teleinformatycznego CEIDG lub innego systemu teleinformatycznego zintegrowanego z CEIDG, przesyła do właściwego naczelnika urzędu skarbowego odpowiednie dane zawarte we wniosku o publikację informacji o spółce cywilnej wraz z załącznikami, o których mowa w art. 42b ust. 3 lub art. 42c ust. 3 i 4, nie później niż w dniu roboczym następującym po dniu złożenia poprawnego wniosku.
-- 2. Po przekazaniu do CEIDG przez właściwego naczelnika urzędu skarbowego danych objętych wnioskiem o publikację informacji o spółce cywilnej i informacji o nadanym numerze identyfikacji podatkowej (NIP) spółki cywilnej, CEIDG, za pośrednictwem systemu teleinformatycznego CEIDG lub innego systemu teleinformatycznego zintegrowanego z CEIDG, przesyła dane objęte tym wnioskiem do Głównego Urzędu Statystycznego wraz z informacją o nadanym numerze identyfikacji podatkowej (NIP).
-- 3. W przypadku gdy właściwy naczelnik urzędu skarbowego zwróci do CEIDG dane objęte wnioskiem o publikację informacji o spółce cywilnej wraz z informacją o negatywnej weryfikacji danych, o której mowa w art. 8c ust. 2b pkt 2 ustawy z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników, CEIDG nie przesyła danych objętych wnioskiem do Głównego Urzędu Statystycznego oraz Zakładu Ubezpieczeń Społecznych albo Kasy Rolniczego Ubezpieczenia Społecznego. System teleinformatyczny CEIDG niezwłocznie informuje składającego, że wniosek nie został przekazany do Głównego Urzędu Statystycznego oraz Zakładu Ubezpieczeń Społecznych albo Kasy Rolniczego Ubezpieczenia Społecznego.
-- 4. W przypadku gdy wniosek o publikację informacji o spółce cywilnej jest poprawny w zakresie danych niezbędnych do uzyskania wpisu lub zmiany wpisu do krajowego rejestru urzędowego podmiotów gospodarki narodowej (REGON), Główny Urząd Statystyczny przekazuje informację zwrotną o numerze identyfikacyjnym REGON spółki cywilnej wraz z danymi objętymi tym wnioskiem za pośrednictwem systemu teleinformatycznego CEIDG lub innego systemu teleinformatycznego zintegrowanego z CEIDG do CEIDG, w terminie 3 dni roboczych od dnia przekazania wniosku przez CEIDG.
-- 5. Po uzyskaniu danych i informacji, o których mowa w ust. 4, CEIDG, za pośrednictwem systemu teleinformatycznego CEIDG lub innego systemu teleinformatycznego zintegrowanego z CEIDG, przesyła odpowiednie dane do Zakładu Ubezpieczeń Społecznych albo Kasy Rolniczego Ubezpieczenia Społecznego wraz z informacją o nadanym numerze identyfikacji podatkowej (NIP) oraz nadanym numerze identyfikacyjnym REGON.
-- 6. CEIDG publikuje informacje o spółce cywilnej nie później niż następnego dnia roboczego po dniu otrzymania danych i informacji, o których mowa w ust. 4.
+- 1. **W przypadku gdy wniosek o publikację informacji o spółce cywilnej jest poprawny w zakresie, o którym mowa w art. 42e ust. 2 pkt 2–4, CEIDG, za pośrednictwem systemu teleinformatycznego CEIDG lub innego systemu teleinformatycznego zintegrowanego z CEIDG, przesyła do właściwego naczelnika urzędu skarbowego odpowiednie dane zawarte we wniosku o publikację informacji o spółce cywilnej wraz z załącznikami, o których mowa w art. 42b ust. 3 lub art. 42c ust. 3 i 4, nie później niż w dniu roboczym następującym po dniu złożenia poprawnego wniosku.**
+- 2. **Po przekazaniu do CEIDG przez właściwego naczelnika urzędu skarbowego danych objętych wnioskiem o publikację informacji o spółce cywilnej i informacji o nadanym numerze identyfikacji podatkowej (NIP) spółki cywilnej, CEIDG, za pośrednictwem systemu teleinformatycznego CEIDG lub innego systemu teleinformatycznego zintegrowanego z CEIDG, przesyła dane objęte tym wnioskiem do Głównego Urzędu Statystycznego wraz z informacją o nadanym numerze identyfikacji podatkowej (NIP).**
+- 3. **W przypadku gdy właściwy naczelnik urzędu skarbowego zwróci do CEIDG dane objęte wnioskiem o publikację informacji o spółce cywilnej wraz z informacją o negatywnej weryfikacji danych, o której mowa w art. 8c ust. 2b pkt 2 ustawy z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników, CEIDG nie przesyła danych objętych wnioskiem do Głównego Urzędu Statystycznego oraz Zakładu Ubezpieczeń Społecznych albo Kasy Rolniczego Ubezpieczenia Społecznego. System teleinformatyczny CEIDG niezwłocznie informuje składającego, że wniosek nie został przekazany do Głównego Urzędu Statystycznego oraz Zakładu Ubezpieczeń Społecznych albo Kasy Rolniczego Ubezpieczenia Społecznego.**
+- 4. **W przypadku gdy wniosek o publikację informacji o spółce cywilnej jest poprawny w zakresie danych niezbędnych do uzyskania wpisu lub zmiany wpisu do krajowego rejestru urzędowego podmiotów gospodarki narodowej (REGON), Główny Urząd Statystyczny przekazuje informację zwrotną o numerze identyfikacyjnym REGON spółki cywilnej wraz z danymi objętymi tym wnioskiem za pośrednictwem systemu teleinformatycznego CEIDG lub innego systemu teleinformatycznego zintegrowanego z CEIDG do CEIDG, w terminie 3 dni roboczych od dnia przekazania wniosku przez CEIDG.**
+- 5. **Po uzyskaniu danych i informacji, o których mowa w ust. 4, CEIDG, za pośrednictwem systemu teleinformatycznego CEIDG lub innego systemu teleinformatycznego zintegrowanego z CEIDG, przesyła odpowiednie dane do Zakładu Ubezpieczeń Społecznych albo Kasy Rolniczego Ubezpieczenia Społecznego wraz z informacją o nadanym numerze identyfikacji podatkowej (NIP) oraz nadanym numerze identyfikacyjnym REGON.**
+- 6. **CEIDG publikuje informacje o spółce cywilnej nie później niż następnego dnia roboczego po dniu otrzymania danych i informacji, o których mowa w ust. 4.**
 
-**Art. 42h.** Wniosek o publikację informacji o spółce cywilnej, o którym mowa w art. 42b ust. 1, jest wolny od opłat.
+**Art. 42h.** **Wniosek o publikację informacji o spółce cywilnej, o którym mowa w art. 42b ust. 1, jest wolny od opłat.**
 
 **Art. 42i.**
 
-- 1. W przypadku zmiany składu osobowego spółki cywilnej, w wyniku której żaden ze wspólników spółki cywilnej nie jest przedsiębiorcą wpisanym do CEIDG, informacja o spółce cywilnej nie jest publikowana w CEIDG.
-- 2. CEIDG, za pośrednictwem systemu teleinformatycznego CEIDG lub innego systemu teleinformatycznego zintegrowanego z CEIDG, nie później niż następnego dnia roboczego od dnia zaprzestania publikowania informacji przesyła informację o braku publikacji informacji o spółce cywilnej w CEIDG do właściwego naczelnika urzędu skarbowego, Głównego Urzędu Statystycznego oraz Zakładu Ubezpieczeń Społecznych albo Kasy Rolniczego Ubezpieczenia Społecznego.
+- 1. **W przypadku zmiany składu osobowego spółki cywilnej, w wyniku której żaden ze wspólników spółki cywilnej nie jest przedsiębiorcą wpisanym do CEIDG, informacja o spółce cywilnej nie jest publikowana w CEIDG.**
+- 2. **CEIDG, za pośrednictwem systemu teleinformatycznego CEIDG lub innego systemu teleinformatycznego zintegrowanego z CEIDG, nie później niż następnego dnia roboczego od dnia zaprzestania publikowania informacji przesyła informację o braku publikacji informacji o spółce cywilnej w CEIDG do właściwego naczelnika urzędu skarbowego, Głównego Urzędu Statystycznego oraz Zakładu Ubezpieczeń Społecznych albo Kasy Rolniczego Ubezpieczenia Społecznego.**
 
 **Art. 42j.**
 
-- 1. W przypadku zmiany danych, o których mowa w art. 42a ust. 2, wspólnik spółki cywilnej uprawniony do reprezentacji spółki jest obowiązany do złożenia wniosku o zmianę publikacji informacji o spółce cywilnej w terminie 7 dni od dnia zmiany tych danych.
-- 2. Do złożenia wniosku, o którym mowa w ust. 1, jest obowiązany zarządca sukcesyjny wykonujący prawa spadkobierców wspólnika spółki cywilnej, na zasadach określonych w ustawie z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw.
-- 3. Zmiany danych zawartych w żądaniach i zgłoszeniach, o których mowa w art. 42b ust. 2 i 3, dokonuje się w terminach określonych w odrębnych przepisach.
+- 1. **W przypadku zmiany danych, o których mowa w art. 42a ust. 2, wspólnik spółki cywilnej uprawniony do reprezentacji spółki jest obowiązany do złożenia wniosku o zmianę publikacji informacji o spółce cywilnej w terminie 7 dni od dnia zmiany tych danych.**
+- 2. **Do złożenia wniosku, o którym mowa w ust. 1, jest obowiązany zarządca sukcesyjny wykonujący prawa spadkobierców wspólnika spółki cywilnej, na zasadach określonych w ustawie z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw.**
+- 3. **Zmiany danych zawartych w żądaniach i zgłoszeniach, o których mowa w art. 42b ust. 2 i 3, dokonuje się w terminach określonych w odrębnych przepisach.**
 
-**Art. 42k.** Do zmiany albo wykreślenia informacji o spółce cywilnej publikowanej w CEIDG przepisy art. 42d i art. 42f–42h stosuje się.
+**Art. 42k.** **Do zmiany albo wykreślenia informacji o spółce cywilnej publikowanej w CEIDG przepisy art. 42d i art. 42f–42h stosuje się.**
 
-**Art. 42l.** W przypadku spółki cywilnej, która spełnia warunki, o których mowa w art. 22 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, CEIDG umożliwia złożenie wniosku, o którym mowa w art. 42b ust. 7 pkt 3 i 4, na zasadach określonych w niniejszym rozdziale.
+**Art. 42l.** **W przypadku spółki cywilnej, która spełnia warunki, o których mowa w art. 22 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, CEIDG umożliwia złożenie wniosku, o którym mowa w art. 42b ust. 7 pkt 3 i 4, na zasadach określonych w niniejszym rozdziale.**
 
-**Art. 42m.** Zmianie z urzędu podlegają dane, o których mowa w art. 42a ust. 2:
+**Art. 42m.** **Zmianie z urzędu podlegają dane, o których mowa w art. 42a ust. 2:**
 
-- 1) pkt 8, jeżeli dane te zostały zmienione w rejestrze TERYT;
-- 2) pkt 9, jeżeli konieczność dokonania zmiany tych danych wynika ze zmian w standardach klasyfikacyjnych, o których mowa w art. 2 pkt 14 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799, z 2025 r. poz. 1792 oraz z 2026 r. poz. 507), o ile w danym przypadku jest to możliwe.
+- 1) **pkt 8, jeżeli dane te zostały zmienione w rejestrze TERYT;**
+- 2) **pkt 9, jeżeli konieczność dokonania zmiany tych danych wynika ze zmian w standardach klasyfikacyjnych, o których mowa w art. 2 pkt 14 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799, z 2025 r. poz. 1792 oraz z 2026 r. poz. 507), o ile w danym przypadku jest to możliwe.**
 
 **Art. 42n.**
 
-- 1. W przypadku niepoprawności danych, o których mowa w art. 42a ust. 2 pkt 1, naczelnik właściwego urzędu skarbowego dokonuje zmiany tych danych w CEIDG z urzędu.
-- 2. Zmiany, o której mowa w ust. 1, dokonuje się za pośrednictwem formularza dostępnego na stronie internetowej CEIDG lub za pośrednictwem innego systemu teleinformatycznego zintegrowanego z CEIDG.
+- 1. **W przypadku niepoprawności danych, o których mowa w art. 42a ust. 2 pkt 1, naczelnik właściwego urzędu skarbowego dokonuje zmiany tych danych w CEIDG z urzędu.**
+- 2. **Zmiany, o której mowa w ust. 1, dokonuje się za pośrednictwem formularza dostępnego na stronie internetowej CEIDG lub za pośrednictwem innego systemu teleinformatycznego zintegrowanego z CEIDG.**
 
-**Art. 42o.** Informację, o której mowa w art. 42a ust. 2 pkt 10, Centralna Informacja Krajowego Rejestru Sądowego zgłasza niezwłocznie do CEIDG za pośrednictwem systemu teleinformatycznego zintegrowanego z CEIDG.
+**Art. 42o.** **Informację, o której mowa w art. 42a ust. 2 pkt 10, Centralna Informacja Krajowego Rejestru Sądowego zgłasza niezwłocznie do CEIDG za pośrednictwem systemu teleinformatycznego zintegrowanego z CEIDG.**
 
-**Art. 42p.** Dane, o których mowa w art. 42m i art. 42n, oraz informacje objęte informacją o złożeniu wniosku, o którym mowa w art. 42b ust. 7 pkt 3 i 4, CEIDG, za pośrednictwem systemu teleinformatycznego CEIDG lub innego systemu teleinformatycznego zintegrowanego z CEIDG przekazuje drogą elektroniczną nie później niż następnego dnia roboczego po dniu ich zmiany w CEIDG odpowiednio do właściwego naczelnika urzędu skarbowego lub Głównego Urzędu Statystycznego, lub Zakładu Ubezpieczeń Społecznych albo do Kasy Rolniczego Ubezpieczenia Społecznego.
+**Art. 42p.** **Dane, o których mowa w art. 42m i art. 42n, oraz informacje objęte informacją o złożeniu wniosku, o którym mowa w art. 42b ust. 7 pkt 3 i 4, CEIDG, za pośrednictwem systemu teleinformatycznego CEIDG lub innego systemu teleinformatycznego zintegrowanego z CEIDG przekazuje drogą elektroniczną nie później niż następnego dnia roboczego po dniu ich zmiany w CEIDG odpowiednio do właściwego naczelnika urzędu skarbowego lub Głównego Urzędu Statystycznego, lub Zakładu Ubezpieczeń Społecznych albo do Kasy Rolniczego Ubezpieczenia Społecznego.**
 
-**Art. 42q.** Publikacji z urzędu w CEIDG podlegają informacje i dane, o których mowa w art. 42a ust. 2 pkt 1 i 2, oraz ich zmiany.
+**Art. 42q.** **Publikacji z urzędu w CEIDG podlegają informacje i dane, o których mowa w art. 42a ust. 2 pkt 1 i 2, oraz ich zmiany.**
 
-**Art. 42r.** CEIDG korzysta z informacji zawartych w rejestrach publicznych dostępnych w formie elektronicznej w zakresie danych objętych wnioskiem, o którym mowa w art. 42b ust. 1, w celu weryfikacji poprawności danych.
+**Art. 42r.** **CEIDG korzysta z informacji zawartych w rejestrach publicznych dostępnych w formie elektronicznej w zakresie danych objętych wnioskiem, o którym mowa w art. 42b ust. 1, w celu weryfikacji poprawności danych.**
 
-**Art. 42s.** Wykreślenie przedsiębiorcy z CEIDG nie oznacza braku publikacji oraz usunięcia informacji o spółce cywilnej, której wspólnikiem jest ten przedsiębiorca.
+**Art. 42s.** **Wykreślenie przedsiębiorcy z CEIDG nie oznacza braku publikacji oraz usunięcia informacji o spółce cywilnej, której wspólnikiem jest ten przedsiębiorca.**
 
 **Art. 42t.**
 
-- 1. Wniosek o publikację informacji o spółce cywilnej oraz umowa lub uchwała, o której mowa w art. 866 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, lub umowa spółki cywilnej, a także żądania, zgłoszenia oraz zmiany, o których mowa w art. 42b ust. 2 i 3, podlegają archiwizacji przez okres 10 lat od dnia zakończenia publikacji informacji o spółce cywilnej.
-- 2. Archiwizacji, o której mowa w ust. 1, dokonuje minister właściwy do spraw gospodarki. Przepisów o narodowym zasobie archiwalnym i archiwach nie stosuje się.
+- 1. **Wniosek o publikację informacji o spółce cywilnej oraz umowa lub uchwała, o której mowa w art. 866 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, lub umowa spółki cywilnej, a także żądania, zgłoszenia oraz zmiany, o których mowa w art. 42b ust. 2 i 3, podlegają archiwizacji przez okres 10 lat od dnia zakończenia publikacji informacji o spółce cywilnej.**
+- 2. **Archiwizacji, o której mowa w ust. 1, dokonuje minister właściwy do spraw gospodarki. Przepisów o narodowym zasobie archiwalnym i archiwach nie stosuje się.**
 
 **Art. 42u.**
 
-- 1. Zaświadczenia w zakresie danych, o których mowa w art. 42a ust. 2, mają postać dokumentu elektronicznego albo wydruku z systemu teleinformatycznego CEIDG.
-- 2. Wspólnik spółki cywilnej może zwrócić się do ministra właściwego do spraw gospodarki o potwierdzenie wydruku, o którym mowa w ust. 1, w zakresie danych, o których mowa w art. 42a ust. 2, celem poświadczenia przez apostille.
-- 3. Potwierdzenie, o którym mowa w ust. 2, nie podlega opłacie skarbowej.
-- 4. Do zaświadczeń, o których mowa w ust. 1, nie stosuje się przepisów działu VII ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.
-- 5. Organy administracji publicznej nie mogą domagać się od przedsiębiorców okazywania, przekazywania lub załączania do wniosków i innych przedkładanych przed nimi pism, zaświadczeń, o których mowa w ust. 1.>
+- 1. **Zaświadczenia w zakresie danych, o których mowa w art. 42a ust. 2, mają postać dokumentu elektronicznego albo wydruku z systemu teleinformatycznego CEIDG.**
+- 2. **Wspólnik spółki cywilnej może zwrócić się do ministra właściwego do spraw gospodarki o potwierdzenie wydruku, o którym mowa w ust. 1, w zakresie danych, o których mowa w art. 42a ust. 2, celem poświadczenia przez apostille.**
+- 3. **Potwierdzenie, o którym mowa w ust. 2, nie podlega opłacie skarbowej.**
+- 4. **Do zaświadczeń, o których mowa w ust. 1, nie stosuje się przepisów działu VII ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.**
+- 5. **Organy administracji publicznej nie mogą domagać się od przedsiębiorców okazywania, przekazywania lub załączania do wniosków i innych przedkładanych przed nimi pism, zaświadczeń, o których mowa w ust. 1.>**
 
 ### Rozdział 7 **Udostępnianie danych przez CEIDG**
 

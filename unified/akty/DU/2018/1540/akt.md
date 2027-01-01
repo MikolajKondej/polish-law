@@ -243,8 +243,7 @@ miesięcy stosowania tych dopłat.
 
 - 1. Miesięczna wysokość dopłaty jest równa 1/12 kwoty iloczynu
 średniego wskaźnika przeliczeniowego kosztu odtworzenia 1 m² powierzchni
-użytkowej budynków mieszkalnych obowiązującego w dniu złożenia wniosku o do-
-płaty w gminie, na terenie której położone jest mieszkanie, powierzchni normatywnej
+użytkowej budynków mieszkalnych obowiązującego w dniu złożenia wniosku o dopłaty w gminie, na terenie której położone jest mieszkanie, powierzchni normatywnej
 mieszkania oraz współczynnika dopłaty wynoszącego 1,8 %.
 - 2. Powierzchnia normatywna mieszkania, o której mowa w ust. 1, wynosi 20 m²
 w przypadku gospodarstw domowych jednoosobowych i ulega zwiększeniu

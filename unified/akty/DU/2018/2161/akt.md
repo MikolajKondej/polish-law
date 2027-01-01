@@ -774,7 +774,7 @@ dojazdowymi”;
 **Art. 36w.**
 
 - 1. Minister właściwy do spraw transportu dokonuje oceny wniosków o dofinansowanie, o których mowa w art. 36v ust. 1, na podstawie kryteriów ustalonych w zasadach naboru, biorąc pod uwagę w szczególności:
-  - 1) długość zniszczonych lub uszkodzonych dróg w wyniku powodzi we wrześniu 2024 r. lub osunięcia ziemi będącego jej skutkiem w stosunku do sieci dróg publicznych zarządzanych przez zarządcę drogi, który składa wniosek o do-finansowanie;
+  - 1) długość zniszczonych lub uszkodzonych dróg w wyniku powodzi we wrześniu 2024 r. lub osunięcia ziemi będącego jej skutkiem w stosunku do sieci dróg publicznych zarządzanych przez zarządcę drogi, który składa wniosek o dofinansowanie;
   - 2) liczbę mieszkańców danej jednostki samorządu terytorialnego;
   - 3) informację, czy wniosek o dofinansowanie obejmuje również zniszczony lub uszkodzony most w wyniku powodzi we wrześniu 2024 r. lub osunięcia ziemi będącego jej skutkiem;
   - 4) dane obliczone na podstawie odpowiednio art. 14 ust. 2 i 3 lub art. 16a ust. 2– 9 dla jednostki samorządu terytorialnego.
@@ -790,7 +790,7 @@ dojazdowymi”;
 - 5. Lista, o której mowa w ust. 1, w odniesieniu do zadań na niej umieszczonych, może ulec zmianie wyłącznie w przypadku:
   - 1) rezygnacji wnioskodawcy z udzielonego dofinansowania;
   - 2) zmniejszenia wysokości dofinansowania w wyniku przeprowadzonego postępowania o udzielenie zamówienia na realizację zadania objętego wnioskiem o dofinansowanie, o którym mowa w art. 36v ust. 1;
-  - 3) gdy umowa o dofinansowanie nie została zawarta w wyniku niespełnienia przez wnioskodawcę wymogów formalnych zawartych w informacji o naborze, które powinien spełnić wnioskodawca po zakończeniu naboru wniosków o do-finansowanie, a przed podpisaniem umowy o dofinansowanie, na podstawie art. 36v ust. 5.
+  - 3) gdy umowa o dofinansowanie nie została zawarta w wyniku niespełnienia przez wnioskodawcę wymogów formalnych zawartych w informacji o naborze, które powinien spełnić wnioskodawca po zakończeniu naboru wniosków o dofinansowanie, a przed podpisaniem umowy o dofinansowanie, na podstawie art. 36v ust. 5.
 
 **Art. 36x.** Do procedury udzielania dofinansowania zadań powodziowych ze środków Funduszu, w tym składania wniosków o dofinansowanie, o których mowa w art. 36v ust. 1, oraz sporządzania listy, o której mowa w art. 36w ust. 3, nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, z wyjątkiem przepisów dotyczących doręczeń i sposobu obliczania terminów.
 

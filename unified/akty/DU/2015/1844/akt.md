@@ -1070,7 +1070,7 @@ Komisji (UE) 2015/35”.
 - 1. Zawiadomienie, o którym mowa w art. 82 ust. 1, i załączane do niego dokumenty sporządza się w języku polskim lub tłumaczy na język polski. Tłumaczenie może być sporządzone wyłącznie przez tłumacza przysięgłego lub właściwego konsula Rzeczypospolitej Polskiej.
 - 2. Dokumenty urzędowe przed tłumaczeniem wymagają zalegalizowania przez konsula Rzeczypospolitej Polskiej. Obowiązku legalizacji nie stosuje się, jeżeli umowa międzynarodowa, której Rzeczpospolita Polska jest stroną, stanowi inaczej.
 
-**Art. 86.** W uzasadnionych przypadkach, w szczególności gdy prawo państwa właściwego nie przewiduje sporządzania wymaganych dokumentów, podmiot składający zawiadomienie, o którym mowa w art. 82 ust. 1, lub osoba, której spra-wa dotyczy, może, w miejsce tych dokumentów, złożyć oświadczenie zawierające wymagane informacje.
+**Art. 86.** W uzasadnionych przypadkach, w szczególności gdy prawo państwa właściwego nie przewiduje sporządzania wymaganych dokumentów, podmiot składający zawiadomienie, o którym mowa w art. 82 ust. 1, lub osoba, której sprawa dotyczy, może, w miejsce tych dokumentów, złożyć oświadczenie zawierające wymagane informacje.
 
 **Art. 87.**
 

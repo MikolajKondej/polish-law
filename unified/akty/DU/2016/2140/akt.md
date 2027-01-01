@@ -62,8 +62,7 @@ Ochrony Państwa w latach 2017–2020”, zwany dalej „Programem”.
   - 2) Ministra – w odniesieniu do kwot określonych w załącznikach nr 1–3 do ustawy, z uwzględnieniem zmian, o których mowa w pkt 1, oraz przepisów art. 171 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
 - 4. Minister o dokonaniu zmian, o których mowa w ust. 3 pkt 2, niezwłocznie informuje ministra właściwego do spraw finansów publicznych.
 - 5. Zmiany podziału kwot określonych w załącznikach nr 1–3 do ustawy, w zakresie wydatków poszczególnych wojewodów, wymagają również zgody ministra właściwego do spraw finansów publicznych.
-- 6. Zmiany podziału kwot, o których mowa w ust. 3, nie mogą zwiększać wydatków na przedsięwzięcia: „Wzmocnie-
-nie motywacyjnego systemu uposażeń funkcjonariuszy” oraz „Zwiększenie konkurencyjności wynagrodzeń pracowników
+- 6. Zmiany podziału kwot, o których mowa w ust. 3, nie mogą zwiększać wydatków na przedsięwzięcia: „Wzmocnienie motywacyjnego systemu uposażeń funkcjonariuszy” oraz „Zwiększenie konkurencyjności wynagrodzeń pracowników
 cywilnych”.
 
 **Art. 6.** Minister przedstawia Sejmowi Rzeczypospolitej Polskiej, w terminie do dnia 30 kwietnia danego roku, informację o realizacji Programu za rok poprzedni, a do dnia 31 maja 2021 r. informację końcową o realizacji Programu.

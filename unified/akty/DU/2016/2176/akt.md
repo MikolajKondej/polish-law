@@ -3,6 +3,7 @@ id: "DU/2016/2176"
 adres: "Dz.U. 2016 poz. 2176"
 tytul: "Ustawa z dnia 15 grudnia 2016 r. o ustanowieniu \"Programu modernizacji Służby Więziennej w latach 2017-2020\""
 status: "akt posiada tekst jednolity"
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 829."
 ---
 
 # Ustawa z dnia 15 grudnia 2016 r. o ustanowieniu "Programu modernizacji Służby Więziennej w latach 2017-2020"
@@ -27,7 +28,7 @@ status: "akt posiada tekst jednolity"
 - 2) zakup sprzętu i wyposażenia specjalnego;
 - 3) zakup i modernizację urządzeń zabezpieczenia techniczno-ochronnego oraz sprzętu ratowniczo-pożarniczego;
 - 4) termomodernizację obiektów budowlanych;
-- 5) zapewnienie bezpieczeństwa elektroenergetycznego penitencjarnych; Dz. U. z 2020 r. poz. 829. jednostek
+- 5) zapewnienie bezpieczeństwa elektroenergetycznego jednostek penitencjarnych;
 - 6) budowę nowych jednostek organizacyjnych Służby Więziennej oraz rozbudowę i poprawę infrastruktury budowlanej;
 - 7) zakup i wymianę taboru samochodowego;
 - 8) modernizację systemów informatycznych i systemów łączności;
@@ -74,32 +75,35 @@ status: "akt posiada tekst jednolity"
 
 **Art. 7.** Minister przedstawia Sejmowi Rzeczypospolitej Polskiej, w terminie do dnia 30 kwietnia danego roku, informację o realizacji Programu za rok poprzedni, a do dnia 31 maja 2021 r. – informację końcową o realizacji Programu.
 
-**Art. 8.** Ustawa wchodzi w życie z dniem 1 stycznia 2017 r. SZCZEGÓŁOWY PODZIAŁ KWOT PRZEZNACZONYCH NA REALIZACJĘ PROGRAMU NA POSZCZEGÓLNE PRZEDSIĘWZIĘCIA W SŁUŻBIE WIĘZIENNEJ W TYSIĄCACH ZŁOTYCH Lp. Wyszczególnienie 2017 r. 1 Zakup uzbrojenia 5 220 Zakup sprzętu i wyposażenia 2 193 2 specjalnego Zakup i modernizacja urządzeń 2 735 zabezpieczenia techniczno-3 -ochronnego oraz sprzętu ratowniczo-pożarniczego Termomodernizacja obiektów 10 000 4 budowlanych Zapewnienie bezpieczeństwa 5 223 5 energoelektrycznego jednostek penitencjarnych Poprawa stanu technicznego 42 442 6 infrastruktury budowlanej Zakup i wymiana taboru 14 800 7 samochodowego Modernizacja systemów 2 000 8 informatycznych i systemów łączności Modernizacja podmiotów 11 916 9 leczniczych dla osób pozbawionych wolności Zmiana systemu zatrudniania 9 600 10 personelu medycznego Wzmocnienie systemu 88 277 motywacyjnego uposażeń funkcjonariuszy, z tego 11 wzrost wielokrotności kwoty 83 883 bazowej wydatki relacjonowane 4 394 do uposażeń Wzrost konkurencyjności 6 162 wynagrodzeń pracowników cywilnych Służby Więziennej, 12 z tego wzrost wynagrodzeń 5 140 pochodne od wynagrodzeń 1 022 Razem 200 568 w tym Źródła finansowania: Budżet CZSW 80 568 Rezerwa celowa 120 000
+**Art. 8.** Ustawa wchodzi w życie z dniem 1 stycznia 2017 r.
 
-## Załącznik nr 1 2018 r.	2019 r.	2020 r.	RAZEM
-			2 820	2 016	2 016	12 072
-			2 193	2 193	2 193	8 772
-			6 775	5 425	5 615	20 550
-			32 985	33 444	40 221	116 650
-			1 666	365	200	7 454
-			173 343	159 016	139 525	514 326
-			14 060	7 780	11 800	48 440
-			22 800	8 000	7 100	39 900
-			30 065	8 014	6 000	55 995
-			9 600	9 600	9 600	38 400
-⁣3,1⁣			95 187	204 847	213 427	601 738
-		90 793	194 944	203 524	573 144
-		4 394	9 903	9 903	28 594
-⁣3,1⁣			6 686	14 571	15 242	42 661
-		5 576	12 151	12 710	35 577
-		1 110	2 420	2 532	7 084
-			398 180	455 271	452 939	1 506 958
-			123 832	140 885	238 269	583 554
-			274 348	314 386	214 670	923 404
-WZROST WSKAŹNIKA WIELOKROTNOŚCI KWOTY BAZOWEJ STANOWIĄCEJ
+## Załącznik nr 1 SZCZEGÓŁOWY PODZIAŁ KWOT PRZEZNACZONYCH NA REALIZACJĘ PROGRAMU
+NA POSZCZEGÓLNE PRZEDSIĘWZIĘCIA W SŁUŻBIE WIĘZIENNEJ W TYSIĄCACH ZŁOTYCH
+Lp.	Wyszczególnienie	2017 r.	2018 r.	2019 r.	2020 r.	RAZEM
+1	Zakup uzbrojenia	5 220	2 820	2 016	2 016	12 072
+2	Zakup sprzętu i wyposażenia specjalnego	2 193	2 193	2 193	2 193	8 772
+3	Zakup i modernizacja urządzeń zabezpieczenia techniczno-ochronnego oraz sprzętu ratowniczo-pożarniczego	2 735	6 775	5 425	5 615	20 550
+4	Termomodernizacja obiektów budowlanych	10 000	32 985	33 444	40 221	116 650
+5	Zapewnienie bezpieczeństwa energoelektrycznego jednostek penitencjarnych	5 223	1 666	365	200	7 454
+6	Poprawa stanu technicznego infrastruktury budowlanej	42 442	173 343	159 016	139 525	514 326
+7	Zakup i wymiana taboru samochodowego	14 800	14 060	7 780	11 800	48 440
+8	Modernizacja systemów informatycznych i systemów łączności	2 000	22 800	8 000	7 100	39 900
+9	Modernizacja podmiotów leczniczych dla osób pozbawionych wolności	11 916	30 065	8 014	6 000	55 995
+10	Zmiana systemu zatrudniania personelu medycznego	9 600	9 600	9 600	9 600	38 400
+⁣3,1⁣11	Wzmocnienie systemu motywacyjnego uposażeń funkcjonariuszy, z tego	88 277	95 187	204 847	213 427	601 738
+wzrost wielokrotności kwoty bazowej	83 883	90 793	194 944	203 524	573 144
+wydatki relacjonowane do uposażeń	4 394	4 394	9 903	9 903	28 594
+⁣3,1⁣12	Wzrost konkurencyjności wynagrodzeń pracowników cywilnych Służby Więziennej, z tego	6 162	6 686	14 571	15 242	42 661
+wzrost wynagrodzeń	5 140	5 576	12 151	12 710	35 577
+pochodne od wynagrodzeń	1 022	1 110	2 420	2 532	7 084
+	Razem	200 568	398 180	455 271	452 939	1 506 958
+	w tym					
+	Źródła finansowania:					
+	Budżet CZSW	80 568	123 832	140 885	238 269	583 554
+	Rezerwa celowa	120 000	274 348	314 386	214 670	923 404
+
+## Załącznik nr 2 WZROST WSKAŹNIKA WIELOKROTNOŚCI KWOTY BAZOWEJ STANOWIĄCEJ
 PRZECIĘTNE UPOSAŻENIE FUNKCJONARIUSZY SŁUŻBY WIĘZIENNEJ
 Data wzrostu wskaźnika	Wzrost wskaźnika wielokrotności kwoty bazowej w stosunku do roku poprzedniego
 1 stycznia 2017 r.	0,18
 1 stycznia 2019 r.	0,22
-
-## Załącznik nr 2
