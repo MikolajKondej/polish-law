@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-31T08:12:49+00:00",
+  "wygenerowano": "2027-01-01T13:00:24+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -205,7 +205,7 @@
       "md": "akty/DU/1991/31/akt.md",
       "json": "akty/DU/1991/31/akt.json",
       "jednostki": "akty/DU/1991/31/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/1991/335",
@@ -222,7 +222,7 @@
       "md": "akty/DU/1991/335/akt.md",
       "json": "akty/DU/1991/335/akt.json",
       "jednostki": "akty/DU/1991/335/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/1991/350",
@@ -324,7 +324,7 @@
       "md": "akty/DU/1991/464/akt.md",
       "json": "akty/DU/1991/464/akt.json",
       "jednostki": "akty/DU/1991/464/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/1991/493",
@@ -375,7 +375,7 @@
       "md": "akty/DU/1991/91/akt.md",
       "json": "akty/DU/1991/91/akt.json",
       "jednostki": "akty/DU/1991/91/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     }
   ]
 }
