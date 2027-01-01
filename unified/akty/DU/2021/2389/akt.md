@@ -284,7 +284,7 @@ fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie o odpowiedzialno
 - 2a. Minister właściwy do spraw transportu monitoruje wykorzystanie limitu wydatków, o którym mowa w ust. 1, w:
   - 1) 2022 r. – do kwoty 244,6 mln zł;
   - 2) 2023 r. – do kwoty 105,4 mln zł.
-- 3. W przypadku przekroczenia lub zagrożenia przekroczenia przyjętego na dany rok maksymalnego limitu wydatków wprowadza się mechanizm korygujący polegający na ograniczeniu wydatków przeznaczonych na finansowanie lub do-finansowanie kosztów organizacji Igrzysk lub przygotowanie i realizację przedsięwzięć.
+- 3. W przypadku przekroczenia lub zagrożenia przekroczenia przyjętego na dany rok maksymalnego limitu wydatków wprowadza się mechanizm korygujący polegający na ograniczeniu wydatków przeznaczonych na finansowanie lub dofinansowanie kosztów organizacji Igrzysk lub przygotowanie i realizację przedsięwzięć.
 - 4. Organem właściwym do wdrożenia mechanizmu korygującego, o którym mowa w ust. 3, jest w zakresie wydatków, o których mowa w:
   - 1) ust. 2 – minister właściwy do spraw kultury fizycznej;
   - 2) ust. 2a – minister właściwy do spraw transportu.

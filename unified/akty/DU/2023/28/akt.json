@@ -8,13 +8,13 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2022-11-04",
   "data_wejscia_w_zycie": "2023-03-01",
-  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 9.",
+  "data_ostatniej_zmiany": "2026-12-18T09:12:24",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 9, z 2026 r. poz. 1605.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20230028Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2023/28/text/U/D20230028Lj.pdf",
-    "sha256": "547f7b2af75b4033d48e2abd71fbecdbd89a2a24e446b3f3585ad0b2cfba1eba",
+    "sha256": "ecae2916a0e1e1b4bea7ce25a72f7719c68526c95e7a010b09afc2d14cc98f8b",
     "strony": 20,
     "jednostek": 236
   },
@@ -26,6 +26,8 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 9."
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 9, z 2026 r. poz. 1605.",
+    "Zmiana w ust. 3 w art. 23 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1605).",
+    "Zmiana w ust. 10 w art. 23 wejdzie w życie z dn. 1.01.2028 r. (Dz. U. z 2026 r. poz. 1605)."
   ]
 }

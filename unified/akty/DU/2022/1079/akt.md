@@ -3,7 +3,7 @@ id: "DU/2022/1079"
 adres: "Dz.U. 2022 poz. 1079"
 tytul: "Ustawa z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021-2027"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1733, 1844, z 2026 r. poz. 912."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1733, 1844, z 2026 r. poz. 912, 1605."
 ---
 
 # Ustawa z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021-2027
@@ -970,8 +970,8 @@ odpowiedzialności karnej za złożenie fałszywych oświadczeń”. Klauzula ta
   - 4) Centralny Rejestr Beneficjentów Rzeczywistych;
   - 5) centralny rejestr danych podatkowych;
   - 6) rejestr podmiotów wykluczonych z możliwości otrzymywania środków przeznaczonych na realizację programów finansowanych z udziałem środków europejskich;
-  - 7) system udostępniania danych o pomocy publicznej;
-  - 8) system harmonogramowania, rejestracji i monitorowania pomocy publicznej;
+  - 7) Centralny Rejestr Pomocy Publicznej;
+  - 8) (uchylony)
   - 9) Biuletyn Zamówień Publicznych;
   - 10) centralny rejestr ubezpieczonych;
   - 11) centralny rejestr płatników składek;

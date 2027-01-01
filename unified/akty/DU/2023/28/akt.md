@@ -3,7 +3,7 @@ id: "DU/2023/28"
 adres: "Dz.U. 2023 poz. 28"
 tytul: "Ustawa z dnia 4 listopada 2022 r. o kooperatywach mieszkaniowych oraz zasadach zbywania nieruchomości należących do gminnego zasobu nieruchomości w celu wsparcia realizacji inwestycji mieszkaniowych"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 9."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 9, z 2026 r. poz. 1605."
 ---
 
 # Ustawa z dnia 4 listopada 2022 r. o kooperatywach mieszkaniowych oraz zasadach zbywania nieruchomości należących do gminnego zasobu nieruchomości w celu wsparcia realizacji inwestycji mieszkaniowych
@@ -232,7 +232,10 @@ nieruchomości”, następuje w drodze sprzedaży w formie przetargu pisemnego o
   - 1) od dnia zakończenia inwestycji mieszkaniowej upłynęło co najmniej pięć lat;
   - 2) należności przypadające na właściciela tego lokalu albo budynku z tytułu rozłożenia ceny nieruchomości na raty były spłacane terminowo;
   - 3) uiścił różnicę między sumą spłaconych należności z tytułu rozłożenia ceny nieruchomości na raty przypadających na właściciela tego lokalu albo budynku a kwotą odpowiadającą 2/3 ceny tej nieruchomości przypadającej na właściciela tego lokalu albo budynku.
-- 3. Do wniosku o udzielenie bonifikaty, oprócz składanych w przypadku bonifikaty udzielanej jako pomoc de minimis zaświadczeń, oświadczenia oraz informacji, o których mowa w art. 37 ust. 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2023 r. poz. 702 oraz z 2024 r. poz. 1635), dołącza się:
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): zmiana w ust. 3 w art. 23*
+
+- 3. Do wniosku o udzielenie bonifikaty, oprócz składanych w przypadku bonifikaty udzielanej jako pomoc de minimis ~~[zaświadczeń, oświadczenia oraz]~~ informacji, o których mowa w art. 37 ust. 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2023 r. poz. 702 oraz z 2024 r. poz. 1635), dołącza się:
   - 1) oświadczenie właściciela lokalu mieszkalnego albo budynku mieszkalnego jednorodzinnego, o których mowa w ust. 1, o spełnieniu warunków udzielenia bonifikaty, o których mowa w ust. 5;
   - 2) kopię umowy określającej zasady współdziałania członków kooperatywy mieszkaniowej obowiązującej na dzień zakończenia inwestycji mieszkaniowej – w przypadku gdy lokal mieszkalny albo budynek mieszkalny jednorodzinny, o których mowa w ust. 1, był objęty inwestycją mieszkaniową realizowaną przez członków kooperatywy mieszkaniowej.
 - 4. W przypadku śmierci pierwszego właściciela lokalu mieszkalnego albo budynku mieszkalnego jednorodzinnego, o których mowa w ust. 1, z wnioskiem o udzielenie bonifikaty może wystąpić jego spadkobierca.
@@ -252,7 +255,10 @@ nieruchomości”, następuje w drodze sprzedaży w formie przetargu pisemnego o
 - 7. Warunku udzielenia bonifikaty, o którym mowa w ust. 5 pkt 5 lit. a, nie stosuje się w przypadku, gdy pierwszym właścicielem lokalu mieszkalnego albo budynku mieszkalnego jednorodzinnego, o których mowa w ust. 1, jest spółdzielnia mieszkaniowa, a nieruchomość gruntowa była wykorzystywana do zaspokajania potrzeb mieszkaniowych członków spółdzielni oraz osób z nimi zamieszkujących przez dostarczanie członkom lokali mieszkalnych lub budynków mieszkalnych jednorodzinnych, w których nie wyodrębniono lokalu, oraz zarządzanie tymi lokalami lub budynkami.
 - 8. Jeżeli w lokalu mieszkalnym albo budynku mieszkalnym jednorodzinnym, o których mowa w ust. 1, jest prowadzona działalność gospodarcza, bonifikata w zakresie przypadającym na ten lokal albo budynek mieszkalny jednorodzinny, o których mowa w ust. 1, jest udzielana jako pomoc de minimis na zasadach określonych w przepisach Unii Europejskiej obowiązujących w tym zakresie.
 - 9. (uchylony)
-- 10. W przypadku gdy bonifikata jest udzielana jako pomoc de minimis, do wniosku spółdzielni mieszkaniowej o udzielenie bonifikaty dołącza się zaświadczenia, oświadczenia oraz informacje, o których mowa w art. 37 ust. 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej, składane przez członków tej spółdzielni, którym przysługuje spółdzielcze lokatorskie prawo do lokalu mieszkalnego, w którym jest prowadzona działalność gospodarcza.
+
+*Zmiana od 1.01.2028 r. (Dz. U. 2026 poz. 1605): zmiana w ust. 10 w art. 23*
+
+- 10. W przypadku gdy bonifikata jest udzielana jako pomoc de minimis, do wniosku spółdzielni mieszkaniowej o udzielenie bonifikaty dołącza się ~~[zaświadczenia, oświadczenia oraz]~~ informacje, o których mowa w art. 37 ust. 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej, składane przez członków tej spółdzielni, którym przysługuje spółdzielcze lokatorskie prawo do lokalu mieszkalnego, w którym jest prowadzona działalność gospodarcza.
 - 11. Przed złożeniem wniosku o udzielenie bonifikaty spółdzielnia mieszkaniowa może zażądać od członka tej spółdzielni, któremu przysługuje spółdzielcze lokatorskie prawo do lokalu mieszkalnego, którego dotyczy wniosek, złożenia oświadczenia o prowadzeniu w tym lokalu działalności gospodarczej albo oświadczenia o nieprowadzeniu w tym lokalu takiej działalności.
 
 **Art. 24.** Oświadczenia, o których mowa w art. 13 ust. 3, art. 14 ust. 3 pkt 2 lit. a i b i pkt 3 lit. a i b oraz art. 23 ust. 3 pkt 1, składa się pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego

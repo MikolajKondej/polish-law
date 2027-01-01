@@ -8,13 +8,13 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2022-04-28",
   "data_wejscia_w_zycie": "2022-06-04",
-  "data_ostatniej_zmiany": "2026-12-03T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1733, 1844, z 2026 r. poz. 912.",
+  "data_ostatniej_zmiany": "2026-12-18T09:17:18",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1733, 1844, z 2026 r. poz. 912, 1605.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20221079Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2022/1079/text/U/D20221079Lj.pdf",
-    "sha256": "77863ed04aed86fc412c695ccb1a70780b6dc3e7ea3c12376f9c33c4d3b48488",
+    "sha256": "d7a28dc51d5bb65efdf1412fec2c1c25b3e2244cf10de8ad9d67a35c3f582e61",
     "strony": 72,
     "jednostek": 842
   },
@@ -78,6 +78,6 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1733, 1844, z 2026 r. poz. 912."
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1733, 1844, z 2026 r. poz. 912, 1605."
   ]
 }

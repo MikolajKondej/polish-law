@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-31T08:12:49+00:00",
+  "wygenerowano": "2027-01-01T16:06:00+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -28,9 +28,9 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2022,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1733, 1844, z 2026 r. poz. 912.",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1733, 1844, z 2026 r. poz. 912, 1605.",
       "jednostek": 842,
-      "sha256": "77863ed04aed86fc412c695ccb1a70780b6dc3e7ea3c12376f9c33c4d3b48488",
+      "sha256": "d7a28dc51d5bb65efdf1412fec2c1c25b3e2244cf10de8ad9d67a35c3f582e61",
       "katalog": "akty/DU/2022/1079",
       "md": "akty/DU/2022/1079/akt.md",
       "json": "akty/DU/2022/1079/akt.json",
@@ -171,7 +171,7 @@
       "md": "akty/DU/2022/1967/akt.md",
       "json": "akty/DU/2022/1967/akt.json",
       "jednostki": "akty/DU/2022/1967/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2022/2014",
@@ -443,7 +443,7 @@
       "md": "akty/DU/2022/583/akt.md",
       "json": "akty/DU/2022/583/akt.json",
       "jednostki": "akty/DU/2022/583/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2022/655",

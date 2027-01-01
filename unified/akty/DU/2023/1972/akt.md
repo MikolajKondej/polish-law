@@ -904,8 +904,7 @@ oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności 
 - 2. Osoby, o których mowa w ust. 1, wpisuje się do rejestru na wniosek, o którym mowa w art. 5 ust. 1, złożony nie później niż w okresie 6 miesięcy od dnia wejścia w życie niniejszej ustawy.
 
 **Art. 100.** Osoby, które uzyskały kwalifikacje do wykonywania zawodu opiekuna medycznego w toku kształcenia rozpoczętego przed dniem 1 września 2021 r. i zrealizowały „Program kursu kwalifikacyjnego dla opiekunów medycznych
-uzupełniającego w zakresie kwalifikacji MED.14 Świadczenie usług medyczno-
--pielęgnacyjnych i opiekuńczych osobie chorej i niesamodzielnej” opracowanego
+uzupełniającego w zakresie kwalifikacji MED.14 Świadczenie usług medyczno-pielęgnacyjnych i opiekuńczych osobie chorej i niesamodzielnej” opracowanego
 w ramach projektu „Rozwój kompetencji zawodowych i kwalifikacji opiekunów
 medycznych odpowiadających na potrzeby epidemiologiczno-demograficzne kraju”, uzyskują uprawnienia do wykonywania czynności zawodowych takie same jak osoby, które rozpoczęły kształcenie w zawodzie opiekun medyczny po dniu 31 sierpnia 2021 r. w szkole policealnej publicznej lub niepublicznej i uzyskały dyplom zawodowy w tym zawodzie.
 
