@@ -11,4 +11,4 @@ status: "akt posiada tekst jednolity"
 
 **Art. 1.** Akademia Katolicka w Warszawie otrzymuje dotacje i inne środki z budżetu państwa na zasadach określonych dla uczelni publicznych.
 
-**Art. 2.** Ustawa wchodzi w życie z dniem 1 października 2006 r. Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1033.
+**Art. 2.** Ustawa wchodzi w życie z dniem 1 października 2006 r. Dz. U. 2006 Nr 94 poz. 648 Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1033. USTAWA z dnia 5 kwietnia 2006 r.

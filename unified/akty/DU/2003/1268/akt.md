@@ -46,7 +46,7 @@ o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych”.~~
 **Art. 5.**
 
 - 1. **<Ustalenia całkowitej niezdolności do pracy dokonuje lekarz orzecznik Zakładu, zwany dalej „lekarzem orzecznikiem”, na zasadach i w trybie określonych w ustawie z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26), zwanej dalej „ustawą o emeryturach i rentach z Funduszu Ubezpieczeń
-Społecznych”, oraz w ustawie z dnia 13 października 1998 r. o systemie ubez- pieczeń społecznych (Dz. U. z 2026 r. poz. 199 i 252).**
+Społecznych”, oraz w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199 i 252).**
 - 2. **Ustalając całkowitą niezdolność do pracy, lekarz orzecznik, za zgodą osoby ubiegającej się o rentę socjalną lub jej przedstawiciela ustawowego, zgłoszoną niepóźniej niż w trakcie badania tej osoby, ustala niezdolność tej osoby do samodzielnej egzystencji, na zasadach i w trybie określonych w ustawie o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych oraz w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, w celu uzyskania świadczenia, o którym mowa w art. 1 ust. 1 ustawy z dnia 31 lipca 2019 r. o świadczeniu uzupełniającym dla osób niezdolnych do samodzielnej egzystencji (Dz. U. z 2024 r. poz. 1649, z 2025 r. poz. 1302 oraz z 2026 r. poz. 26), lub dodatku dopełniającego, o którym mowa w art. 6a.>**
 
 **Art. 6.**

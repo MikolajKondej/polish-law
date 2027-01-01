@@ -16,7 +16,7 @@
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2003/535/text/U/D20030535Lj.pdf",
     "sha256": "6004e6df174f2320c2bda0ac34353ec33740720442228c71fdbe46f885c7264a",
     "strony": 230,
-    "jednostek": 2466
+    "jednostek": 2468
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [

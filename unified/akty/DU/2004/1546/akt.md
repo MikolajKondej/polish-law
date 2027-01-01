@@ -3,7 +3,7 @@ id: "DU/2004/1546"
 adres: "Dz.U. 2004 nr 146 poz. 1546"
 tytul: "Ustawa z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 60, 176, 484, 644, 846, 1074, 1098, 1206."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1665."
 ---
 
 # Ustawa z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi
@@ -18,18 +18,18 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 60, 176, 484, 644,
 
 - 1. Ustawa określa również zasady działania podmiotów zarządzających alternatywnymi funduszami inwestycyjnymi mających siedzibę na terytorium Rzeczypospolitej Polskiej oraz zasady prowadzenia na terytorium Rzeczypospolitej Polskiej działalności przez podmioty zarządzające alternatywnymi funduszami inwestycyjnymi mające siedzibę w państwie członkowskim albo w państwie trzecim.
 - 2. Nie stanowi działalności zarządzania alternatywnymi funduszami inwestycyjnymi działalność:
-  - 1) zakładów ubezpieczeń prowadzona w zakresie uregulowanym przepisami ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (Dz. U. z 2025 r. poz. 1526), w szczególności zarządzanie ubezpieczeniowymi funduszami kapitałowymi;
+  - 1) zakładów ubezpieczeń prowadzona w zakresie uregulowanym przepisami ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (Dz. U. z 2025 r. poz. 1526 oraz z 2026 r. poz. 176, 644 i 846), w szczególności zarządzanie ubezpieczeniowymi funduszami kapitałowymi;
   - 2) Zakładu Ubezpieczeń Społecznych i Prezesa Kasy Rolniczego Ubezpieczenia Społecznego – w zakresie zarządzania funduszami tworzącymi lub wspierającymi system zabezpieczenia społecznego, oraz działalność innych jednostek sektora finansów publicznych prowadzona w zakresie uregulowanym odrębnymi przepisami;
-  - 3) funduszy emerytalnych i towarzystw emerytalnych prowadzona w zakresie uregulowanym przepisami ustawy z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych (Dz. U. z 2024 r. poz. 1113 oraz z 2025 r. poz. 1069, 1216 i 1425);
-  - 4) pracodawców prowadzących pracownicze programy emerytalne w zakresie uregulowanym przepisami ustawy z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych (Dz. U. z 2024 r. poz. 556 oraz z 2025 r. poz. 1216);
+  - 3) funduszy emerytalnych i towarzystw emerytalnych prowadzona w zakresie uregulowanym przepisami ustawy z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych (Dz. U. z 2026 r. poz. 1070 i 1098);
+  - 4) pracodawców prowadzących pracownicze programy emerytalne w zakresie uregulowanym przepisami ustawy z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych (Dz. U. z 2026 r. poz. 777);
   - 5) kościelnych osób prawnych oraz osób prawnych innych związków wyznaniowych w odniesieniu do działalności inwestycyjnej w ramach struktury organizacyjnej kościoła lub związku wyznaniowego;
   - 6) banków centralnych;
   - 7) Europejskiego Banku Centralnego, Europejskiego Banku Inwestycyjnego, Europejskiego Funduszu Inwestycyjnego, Banku Światowego, Międzynarodowego Funduszu Walutowego oraz innych instytucji międzynarodowych lub ponadnarodowych – jeżeli działalność zarządzania alternatywnymi funduszami inwestycyjnymi jest wykonywana w celu realizacji interesu publicznego;
   - 8) spółek holdingowych;
-  - 9) spółek kapitałowych w zakresie prowadzenia działalności jako podmioty emisyjne, o których mowa w art. 92a ust. 3 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, z późn. zm.);
+  - 9) spółek kapitałowych w zakresie prowadzenia działalności jako podmioty emisyjne, o których mowa w art. 92a ust. 3 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm.);
   - 10) Krajowego Depozytu Papierów Wartościowych Spółki Akcyjnej oraz spółki, której Krajowy Depozyt Papierów Wartościowych Spółka Akcyjna przekazał wykonywanie czynności z zakresu zadań, o których mowa w art. 48 ust. 2 ustawy o obrocie instrumentami finansowymi;
   - 11) izb rozliczeniowych, o których mowa w art. 68a ustawy o obrocie instrumentami finansowymi – w zakresie prowadzenia funduszy zabezpieczających płynność rozliczeń transakcji lub systemu gwarantującego prawidłowe wykonanie zobowiązań wynikających z transakcji;
-  - 12) giełdowych izb rozrachunkowych, o których mowa w art. 2 pkt 4 ustawy z dnia 26 października 2000 r. o giełdach towarowych (Dz. U. z 2025 r. poz. 1119) – w zakresie organizowania i zarządzania systemem gwarantującym prawidłowe wykonanie zobowiązań wynikających z transakcji;
+  - 12) giełdowych izb rozrachunkowych, o których mowa w art. 2 pkt 4 ustawy z dnia 26 października 2000 r. o giełdach towarowych (Dz. U. z 2025 r. poz. 1119 oraz z 2026 r. poz. 176, 516 i 1074) – w zakresie organizowania i zarządzania systemem gwarantującym prawidłowe wykonanie zobowiązań wynikających z transakcji;
   - 13) CCP – w zakresie prowadzenia funduszy na wypadek niewykonania zobowiązania, o których mowa w art. 42 rozporządzenia 648/2012;
   - 14) banków krajowych, spółdzielczych kas oszczędnościowo-kredytowych, firm inwestycyjnych i zakładów reasekuracji – prowadzona w zakresie uregulowanym odrębnymi przepisami.
 
@@ -37,9 +37,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 60, 176, 484, 644,
 
 - 1) (uchylony)
 - 1a) ustawie o obrocie instrumentami finansowymi – rozumie się przez to ustawę z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722, z późn. zm.);
-- 1b) ustawie o ofercie publicznej – rozumie się przez to ustawę z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2025 r. poz. 592);
-- 1c) ustawie o nadzorze nad rynkiem kapitałowym – rozumie się przez to ustawę z dnia 29 lipca 2005 r. o nadzorze nad rynkiem kapitałowym (Dz. U. z 2024 r. poz. 1161 i 1222 oraz z 2025 r. poz. 146 i 1069);
-- 2) ustawie o rachunkowości – rozumie się przez to ustawę z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, z późn. zm.);
+- 1b) ustawie o ofercie publicznej – rozumie się przez to ustawę z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2025 r. poz. 592 oraz z 2026 r. poz. 176, 644, 1034, 1074 i 1206);
+- 1c) ustawie o nadzorze nad rynkiem kapitałowym – rozumie się przez to ustawę z dnia 29 lipca 2005 r. o nadzorze nad rynkiem kapitałowym (Dz. U. z 2024 r. poz. 1161, z późn. zm.);
+- 2) ustawie o rachunkowości – rozumie się przez to ustawę z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2026 r. poz. 522, 640, 644 i 1206);
 - 2a) rozporządzeniu 584/2010 – rozumie się przez to rozporządzenie Komisji (UE) nr 584/2010 z dnia 1 lipca 2010 r. w sprawie wykonania dyrektywy Parlamentu Europejskiego i Rady 2009/65/WE w zakresie formatu i treści standardowego powiadomienia w formie pisemnej i zaświadczenia dotyczącego UCITS, wykorzystania łączności elektronicznej przez właściwe organy do celów powiadamiania oraz w zakresie procedur dotyczących kontroli na miejscu i dochodzeń oraz wymiany informacji między właściwymi organami (Dz. Urz. UE L 176 z 10.07.2010, str. 16);
 - 2aa) rozporządzeniu 648/2012 – rozumie się przez to rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 648/2012 z dnia 4 lipca 2012 r. w sprawie instrumentów pochodnych będących przedmiotem obrotu poza rynkiem regulowanym, kontrahentów centralnych i repozytoriów transakcji (Dz. Urz. UE L 201 z 27.07.2012, str. 1, z późn. zm.);
 - 2b) rozporządzeniu 231/2013 – rozumie się przez to rozporządzenie delegowane Komisji (UE) nr 231/2013 z dnia 19 grudnia 2012 r. uzupełniające dyrektywę Parlamentu Europejskiego i Rady 2011/61/UE w odniesieniu do zwolnień, ogólnych warunków dotyczących prowadzenia działalności, depozytariuszy, dźwigni finansowej, przejrzystości i nadzoru (Dz. Urz. UE L 83 z 22.03.2013, str. 1);
@@ -55,13 +55,13 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 60, 176, 484, 644,
 - 2l) rozporządzeniu 1286/2014 – rozumie się przez to rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1286/2014 z dnia 26 listopada 2014 r. w sprawie dokumentów zawierających kluczowe informacje, dotyczących detalicznych produktów zbiorowego inwestowania i ubezpieczeniowych produktów inwestycyjnych (PRIIP) (Dz. Urz. UE L 352 z 09.12.2014, str. 1, z późn. zm.);
 - 2m) rozporządzeniu 2022/2554 – rozumie się przez to rozporządzenie Parlamentu Europejskiego i Rady (UE) 2022/2554 z dnia 14 grudnia 2022 r. w sprawie operacyjnej odporności cyfrowej sektora finansowego i zmieniające rozporządzenia (WE) nr 1060/2009, (UE) nr 648/2012, (UE) nr 600/2014, (UE) nr 909/2014 oraz (UE) 2016/1011 (Dz. Urz. UE L 333 z 27.12.2022, str. 1, z późn. zm.);
 
-*Zmiana od 10.01.2028 r. (Dz. U. 2026 poz. 644): dodany pkt 2n i 2o w art. 2*
+*Dodany pkt 2n i wejdzie w życie z (Dz. U. z 2026 r.*
 
-- 2n) **<rozporządzeniu 2023/2859 – rozumie się przez to rozporządzenie Parlamentu Europejskiego i Rady (UE) 2023/2859 z dnia 13 grudnia 2023 r. w sprawie ustanowienia europejskiego pojedynczego punktu dostępu zapewniającego scentralizowany dostęp do publicznie dostępnych informacji mających znaczenie dla usług finansowych, rynków kapitałowych i zrównoważonego rozwoju (Dz. Urz. UE L 2023/2859 z 20.12.2023, z późn. zm.);**
+- 2n) **<rozporządzeniu 2023/2859 – rozumie się przez to rozporządzenie Parlamentu Europejskiego i Rady (UE) 2023/2859 z dnia 13 grudnia 2023 r.2o w art. 2 w sprawie ustanowienia europejskiego pojedynczego punktu dostępudn. 10.01.2028 r. zapewniającego scentralizowany dostęp do publicznie dostępnych poz. 644). informacji mających znaczenie dla usług finansowych, rynków kapitałowych i zrównoważonego rozwoju (Dz. Urz. UE L 2023/2859 z 20.12.2023, z późn. zm.);**
 
-*Zmiana od 10.01.2028 r. (Dz. U. 2026 poz. 644): dodany pkt 2n i 2o w art. 2*
+*Dodany pkt 2n i wejdzie w życie z (Dz. U. z 2026 r.*
 
-- 2o) **dyrektywie 2007/36/WE – rozumie się przez to dyrektywę 2007/36/WE Parlamentu Europejskiego i Rady z dnia 11 lipca 2007 r. w sprawie wykonywania niektórych praw akcjonariuszy spółek notowanych na rynku regulowanym (Dz. Urz. UE L 184 z 14.07.2007, str. 17, z późn. zm.);>**
+- 2o) **dyrektywie 2007/36/WE – rozumie się przez to dyrektywę 2007/36/WE Parlamentu Europejskiego i Rady z dnia 11 lipca 2007 r. w sprawie wykonywania niektórych praw akcjonariuszy spółek notowanych na rynku regulowanym (Dz. Urz. UE L 184 z 14.07.2007, str. 17, z późn. zm. );>**
 - 3) towarzystwie – rozumie się przez to towarzystwo funduszy inwestycyjnych spółka akcyjna;
 - 3a) zarządzającym ASI – rozumie się przez to zarządzającego alternatywną spółką inwestycyjną;
 - 4) Komisji – rozumie się przez to Komisję Nadzoru Finansowego;
@@ -123,8 +123,8 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 60, 176, 484, 644,
 - 20a) instrumentach pochodnych właściwych AFI – rozumie się przez to instrumenty finansowe, o których mowa w art. 2 ust. 1 pkt 2 lit. c–i ustawy o obrocie instrumentami finansowymi, będące przedmiotem umów zawieranych przez alternatywną spółkę inwestycyjną lub unijny AFI zarządzany przez towarzystwo lub zarządzającego ASI;
 - 21) instrumentach rynku pieniężnego – rozumie się przez to papiery wartościowe lub prawa majątkowe inkorporujące wyłącznie wierzytelności pieniężne:
   – oraz co do których istnieje podaż i popyt umożliwiające ich nabywanie i zbywanie w sposób ciągły na warunkach rynkowych, przy czym przejściowa utrata płynności przez papier wartościowy lub prawo majątkowe nie powoduje utraty przez ten papier lub prawo statusu instrumentu rynku pieniężnego;
-  - a) o terminie realizacji praw nie dłuższym niż 397 dni liczonym od dnia ich wystawienia lub od dnia ich nabycia lub
-  - b) które regularnie podlegają dostosowaniu do bieżących warunków panujących na rynku pieniężnym w okresach nie dłuższych niż 397 dni, lub
+  - a) o terminie realizacji praw niedłuższym niż 397 dni liczonym od dnia ich wystawienia lub od dnia ich nabycia lub
+  - b) które regularnie podlegają dostosowaniu do bieżących warunków panujących na rynku pieniężnym w okresach niedłuższych niż 397 dni, lub
   - c) których ryzyko inwestycyjne, w tym ryzyko kredytowe i ryzyko stopy procentowej, odpowiada ryzyku instrumentów finansowych, o których mowa w lit. a lub b
 - 21a) krótkiej sprzedaży – rozumie się przez to technikę inwestycyjną, która opiera się na założeniu osiągnięcia zysku w wyniku spadku cen określonych instrumentów finansowych od momentu realizacji zlecenia ich sprzedaży, jeżeli zostały one pożyczone w celu rozliczenia transakcji przez inwestora lub przez podmiot realizujący na rachunek inwestora zlecenie sprzedaży albo nabyte w tym celu przez jeden z tych podmiotów na podstawie umowy lub umów zobowiązujących zbywcę do dokonania w przyszłości odkupu od nabywcy takich samych instrumentów finansowych, do momentu wymagalności roszczenia o zwrot sprzedanych w ten sposób instrumentów finansowych, albo jeżeli zostały spełnione warunki, o których mowa odpowiednio w art. 12 lub art. 13 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 236/2012 z dnia 14 marca 2012 r. w sprawie krótkiej sprzedaży i wybranych aspektów dotyczących swapów ryzyka kredytowego (Dz. Urz. UE L 86 z 24.03.2012, str. 1);
 - 22) rynku zorganizowanym – rozumie się przez to wyodrębniony pod względem organizacyjnym i finansowym system obrotu działający regularnie i zapewniający jednakowe warunki zawierania transakcji oraz powszechny i równy dostęp do informacji o transakcjach, zgodnie z zasadami określonymi przez właściwe przepisy kraju, w którym obrót ten jest dokonywany, a w szczególności obrót zorganizowany, o którym mowa w ustawie o obrocie instrumentami finansowymi;
@@ -168,24 +168,24 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 60, 176, 484, 644,
 - 42b) dźwigni finansowej AFI – rozumie się przez to każdą metodę zwiększania ekspozycji AFI, w szczególności przez pożyczanie środków pieniężnych lub papierów wartościowych lub przez inwestycje w instrumenty pochodne lub prawa majątkowe, o których mowa w art. 145 ust. 1 pkt 6, albo instrumenty pochodne właściwe AFI;
 - 42c) sprawozdaniu rocznym AFI – rozumie się przez to sprawozdanie roczne alternatywnego funduszu inwestycyjnego;
 - 42d) kluczowych informacjach – rozumie się przez to dokument zawierający kluczowe informacje, o którym mowa w art. 1 rozporządzenia 1286/2014, który zawiera informacje dotyczące detalicznego produktu zbiorowego inwestowania, o którym mowa w art. 4 pkt 1 rozporządzenia 1286/2014;
-- 43) przedsiębiorcy – rozumie się przez to przedsiębiorcę, o którym mowa w ustawie z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480);
-- 44) przedsiębiorcy zagranicznym – rozumie się przez to przedsiębiorcę zagranicznego, o którym mowa w ustawie z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 89, 619 i 621);
+- 43) przedsiębiorcy – rozumie się przez to przedsiębiorcę, o którym mowa w ustawie z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507);
+- 44) przedsiębiorcy zagranicznym – rozumie się przez to przedsiębiorcę zagranicznego, o którym mowa w ustawie z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2026 r. poz. 1313);
 - 45) rejestrze zarządzających EuVECA – rozumie się przez to prowadzony przez Komisję, zgodnie z art. 14 rozporządzenia 345/2013, rejestr towarzystw i zarządzających ASI, uprawnionych do zarządzania alternatywnymi funduszami inwestycyjnymi posługującymi się nazwą „EuVECA”;
 - 46) rejestrze zarządzających EuSEF – rozumie się przez to prowadzony przez Komisję, zgodnie z art. 15 rozporządzenia 346/2013, rejestr towarzystw i zarządzających ASI, uprawnionych do zarządzania alternatywnymi funduszami inwestycyjnymi posługującymi się nazwą „EuSEF”;
 
-*Zmiana od 10.01.2028 r. (Dz. U. 2026 poz. 644): dodane pkt 47-50 w art. 2*
+*Dodane pkt 47– w życie z dn. U. z 2026 r. poz.*
 
-- 47) **<formacie umożliwiającym ekstrakcję danych – rozumie się przez to format otwarty w rozumieniu art. 2 pkt 6 ustawy z dnia 11 sierpnia 2021 r. o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego (Dz. U. z 2023 r. poz. 1524), który jest powszechnie stosowany lub wymagany prawem, umożliwia ekstrakcję danych przez maszynę i jest czytelny dla człowieka;**
+- 47) **<formacie umożliwiającym ekstrakcję danych – rozumie się przez to format otwarty w rozumieniu art. 2 pkt 6 ustawy z dnia 11 sierpnia 2021 r. o50 w art. 2 wejdą otwartych danych i ponownym wykorzystywaniu informacji sektora 10.01.2028 r. (Dz. publicznego (Dz. U. z 2023 r. poz. 1524), który jest powszechnie stosowany 644). lub wymagany prawem, umożliwia ekstrakcję danych przez maszynę i jest czytelny dla człowieka;**
 
-*Zmiana od 10.01.2028 r. (Dz. U. 2026 poz. 644): dodane pkt 47-50 w art. 2*
+*Dodane pkt 47– w życie z dn. U. z 2026 r. poz.*
 
 - 48) **formacie nadającym się do odczytu maszynowego – rozumie się przez to format przeznaczony do odczytu maszynowego w rozumieniu art. 2 pkt 7 ustawy z dnia 11 sierpnia 2021 r. o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego;**
 
-*Zmiana od 10.01.2028 r. (Dz. U. 2026 poz. 644): dodane pkt 47-50 w art. 2*
+*Dodane pkt 47– w życie z dn. U. z 2026 r. poz.*
 
 - 49) **metadanych – rozumie się przez to metadane w rozumieniu art. 2 pkt 7 rozporządzenia 2023/2859;**
 
-*Zmiana od 10.01.2028 r. (Dz. U. 2026 poz. 644): dodane pkt 47-50 w art. 2*
+*Dodane pkt 47– w życie z dn. U. z 2026 r. poz.*
 
 - 50) **europejskim pojedynczym punkcie dostępu – rozumie się przez to europejski pojedynczy punkt dostępu w rozumieniu art. 1 ust. 1 rozporządzenia 2023/2859.>**
 
@@ -293,7 +293,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 60, 176, 484, 644,
 
 **Art. 11.** W przypadku papierów wartościowych emitowanych za granicą pojęcie „papiery wartościowe” ma w ustawie takie znaczenie, jakie nadają mu przepisy państwa, w którym zostały wyemitowane, lub państwa, w którym emitent ma siedzibę.
 
-**Art. 12.** Do instrumentów pochodnych będących przedmiotem umów zawartych przez fundusz inwestycyjny lub alternatywną spółkę inwestycyjną nie stosuje się przepisów ustawy z dnia 19 listopada 2009 r. o grach hazardowych (Dz. U. z 2025 r. poz. 595) oraz art. 413 Kodeksu cywilnego.
+**Art. 12.** Do instrumentów pochodnych będących przedmiotem umów zawartych przez fundusz inwestycyjny lub alternatywną spółkę inwestycyjną nie stosuje się przepisów ustawy z dnia 19 listopada 2009 r. o grach hazardowych (Dz. U. z 2025 r. poz. 595 oraz z 2026 r. poz. 176, 1040 i 1206) oraz art. 413 Kodeksu cywilnego.
 
 **Art. 13.**
 
@@ -353,7 +353,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 60, 176, 484, 644,
 
 **Art. 15a.**
 
-- 1. Utworzenie specjalistycznego funduszu inwestycyjnego otwartego będącego funduszem zdefiniowanej daty, o którym mowa w art. 38 ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych (Dz. U. z 2024 r. poz. 427 oraz z 2025 r. poz. 1216), oraz specjalistycznego funduszu inwestycyjnego otwartego z wydzielonymi subfunduszami, w którym wszystkie subfundusze są subfunduszami zdefiniowanej daty, o których mowa w art. 39 tej ustawy, wymaga:
+- 1. Utworzenie specjalistycznego funduszu inwestycyjnego otwartego będącego funduszem zdefiniowanej daty, o którym mowa w art. 38 ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych (Dz. U. z 2026 r. poz. 192 i 989), oraz specjalistycznego funduszu inwestycyjnego otwartego z wydzielonymi subfunduszami, w którym wszystkie subfundusze są subfunduszami zdefiniowanej daty, o których mowa w art. 39 tej ustawy, wymaga:
   - 1) nadania funduszowi inwestycyjnemu statutu przez towarzystwo;
   - 2) zawarcia przez towarzystwo z depozytariuszem umowy o wykonywanie funkcji depozytariusza funduszu inwestycyjnego;
   - 3) wpisania funduszu inwestycyjnego do rejestru funduszy inwestycyjnych.
@@ -518,7 +518,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 60, 176, 484, 644,
   - 1a) z dniem ogłoszenia lub innym określonym przez zgromadzenie inwestorów – w przypadku zmiany statutu funduszu inwestycyjnego, który nie jest publicznym funduszem inwestycyjnym zamkniętym, na którą zgromadzenie inwestorów wyraziło zgodę;
   - 1b) w terminie 30 dni od dnia ogłoszenia o zmianie statutu – w przypadku zmiany statutu w zakresie, o którym mowa w art. 18 ust. 2 pkt 2 i 3b, w związku z przejęciem zarządzania funduszem inwestycyjnym albo przejęciem zarządzania funduszem inwestycyjnym i prowadzenia jego spraw;
   - 2) z dniem ogłoszenia – w pozostałych przypadkach.
-- 8a. Zmiana statutu funduszu inwestycyjnego, o której mowa w ust. 8 pkt 1, mająca bezpośredni związek ze zmianami statutu funduszu wymagającymi uzyskania zezwolenia Komisji, o których mowa w ust. 1 lub 2, może wejść w życie w terminie wejścia w życie zmian statutu wymagających uzyskania zezwolenia Komisji, nie krótszym jednak niż 3 miesiące od dnia jej ogłoszenia.
+- 8a. Zmiana statutu funduszu inwestycyjnego, o której mowa w ust. 8 pkt 1, mająca bezpośredni związek ze zmianami statutu funduszu wymagającymi uzyskania zezwolenia Komisji, o których mowa w ust. 1 lub 2, może wejść w życie w terminie wejścia w życie zmian statutu wymagających uzyskania zezwolenia Komisji, niekrótszym jednak niż 3 miesiące od dnia jej ogłoszenia.
 - 8b. W przypadku, o którym mowa w ust. 8a, ogłoszenie może być dokonanie z zastrzeżeniem, że warunkiem wejścia w życie zmian statutu, o których mowa w ust. 8 pkt 1, jest uzyskanie zezwolenia Komisji, o którym mowa w ust. 1 lub 2, z jednoczesnym wskazaniem, że wejście w życie tych zmian będzie zgodne z terminem wejścia w życie zmian wymagających uzyskania zezwolenia Komisji. W takim przypadku ogłoszenie dotyczące zmian wymagających uzyskania zezwolenia Komisji powinno zawierać informacje o wejściu w życie zmian, o których mowa w ust. 8 pkt 1.
 - 8c. W przypadku nieudzielenia przez Komisję zezwolenia na dokonanie zmian statutu powiązanych ze zmianami, o których mowa w ust. 8 pkt 1, fundusz niezwłocznie dokonuje ogłoszenia o tym fakcie wraz z podaniem informacji o nieziszczeniu się warunku wejścia w życie uprzednio ogłoszonych zmian.
 - 8d. W przypadku funduszu inwestycyjnego zamkniętego, który nie jest publicznym funduszem inwestycyjnym zamkniętym, termin, o którym mowa w ust. 8 pkt 1b, może zostać skrócony, o ile wszyscy uczestnicy takiego funduszu wyrazili na to zgodę w formie uchwały zgromadzenia inwestorów.
@@ -528,7 +528,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 60, 176, 484, 644,
 
 **Art. 26.**
 
-- 1. Przyjmowanie zapisów na jednostki uczestnictwa albo na certyfikaty inwestycyjne funduszu inwestycyjnego rozpoczyna się nie wcześniej niż w dniu następującym po dniu doręczenia zezwolenia na utworzenie funduszu, a w przypadku funduszu, o którym mowa w art. 15 ust. 1a – w terminie określonym w statucie funduszu. Termin przyjmowania zapisów nie może być dłuższy niż 2 miesiące.
+- 1. Przyjmowanie zapisów na jednostki uczestnictwa albo na certyfikaty inwestycyjne funduszu inwestycyjnego rozpoczyna się niewcześniej niż w dniu następującym po dniu doręczenia zezwolenia na utworzenie funduszu, a w przypadku funduszu, o którym mowa w art. 15 ust. 1a – w terminie określonym w statucie funduszu. Termin przyjmowania zapisów nie może być dłuższy niż 2 miesiące.
 - 2. Osoby zapisujące się na jednostki uczestnictwa albo na certyfikaty inwestycyjne dokonują wpłat do funduszu inwestycyjnego i otrzymują potwierdzenie wpłat w postaci elektronicznej pozwalającej na utrwalenie jego treści na trwałym nośniku informacji lub, na wniosek takiej osoby, w postaci papierowej.
 - 2a. W przypadku gdy fundusz inwestycyjny otwarty nie posiada danych wystarczających do przesłania osobie zapisującej się na jednostki uczestnictwa albo na certyfikaty inwestycyjne potwierdzenia, o którym mowa w ust. 2, w postaci elektronicznej pozwalającej na utrwalenie jego treści na trwałym nośniku informacji, przekazuje osobie zapisującej się na jednostki uczestnictwa albo na certyfikaty inwestycyjne potwierdzenie w postaci papierowej bez konieczności złożenia wniosku przez osobę zapisującą się na jednostki uczestnictwa albo na certyfikaty inwestycyjne.
 - 3. Zapis na jednostki uczestnictwa albo na certyfikaty inwestycyjne jest nieodwołalny i bezwarunkowy, jak również nie może być złożony z zastrzeżeniem terminu.
@@ -546,7 +546,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 60, 176, 484, 644,
 
 - 1. Wpłaty do funduszu inwestycyjnego są dokonywane na wydzielony rachunek bankowy lub rachunek papierów wartościowych towarzystwa prowadzony przez depozytariusza, z zastrzeżeniem ust. 2.
 - 2. W przypadku wpłat do funduszu inwestycyjnego, dokonywanych w innych niż zdematerializowane papierach wartościowych, udziałach w spółkach z ograniczoną odpowiedzialnością lub w prawach, o których mowa w art. 147 ust. 1 pkt 1 lit. a i b oraz pkt 2, osoba zapisująca się na certyfikaty inwestycyjne przenosi, w drodze umowy, zgodnie z odrębnymi przepisami, prawa z tych papierów, udziałów lub prawa, o których mowa w art. 147 ust. 1 pkt 1 lit. a i b oraz pkt 2, na towarzystwo oraz składa u depozytariusza kopię tej umowy, a w przypadku papierów wartościowych, także te papiery lub, jeżeli papiery wartościowe nie mają formy dokumentu, dokument potwierdzający ich posiadanie wydany na podstawie właściwych przepisów.
-- 2a. Dokonanie wpłaty w prawach, o których mowa w art. 147 ust. 1 pkt 1 lit. a i b oraz pkt 2, wymaga dokonania wyceny tych praw przez towarzystwo nie później niż miesiąc przed zawarciem z towarzystwem umowy, o której mowa w ust. 2, i nie później niż 2 miesiące przed terminem rozpoczęcia zapisów na certyfikaty inwestycyjne funduszu. Koszty związane z wyceną i zawarciem umowy, o której mowa w ust. 2, ponosi towarzystwo lub osoba zapisująca się na certyfikaty inwestycyjne, zależnie od postanowień prospektu emisyjnego albo warunków emisji.
+- 2a. Dokonanie wpłaty w prawach, o których mowa w art. 147 ust. 1 pkt 1 lit. a i b oraz pkt 2, wymaga dokonania wyceny tych praw przez towarzystwo niepóźniej niż miesiąc przed zawarciem z towarzystwem umowy, o której mowa w ust. 2, i niepóźniej niż 2 miesiące przed terminem rozpoczęcia zapisów na certyfikaty inwestycyjne funduszu. Koszty związane z wyceną i zawarciem umowy, o której mowa w ust. 2, ponosi towarzystwo lub osoba zapisująca się na certyfikaty inwestycyjne, zależnie od postanowień prospektu emisyjnego albo warunków emisji.
 - 3. Towarzystwo nie może rozporządzać, przed zarejestrowaniem funduszu inwestycyjnego, wpłatami do funduszu, pobranymi opłatami manipulacyjnymi ani kwotami z tytułu oprocentowania tych wpłat lub pożytkami, jakie wpłaty te przynoszą.
 - 4. Wpłaty, o których mowa w ust. 1–2a, nie mogą być przedmiotem egzekucji kierowanej przeciwko towarzystwu i nie wchodzą do masy upadłości towarzystwa oraz nie mogą być objęte postępowaniem restrukturyzacyjnym.
 
@@ -607,10 +607,7 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
   - 1) nie przyjmuje wpłat na nabycie jednostek uczestnictwa lub tytułów uczestnictwa, nie otrzymuje i nie przekazuje wypłat z tytułu ich odkupienia oraz nie przechowuje jednostek uczestnictwa, tytułów uczestnictwa ani środków pieniężnych osób nabywających lub umarzających jednostki uczestnictwa lub tytuły uczestnictwa za pośrednictwem tego podmiotu;
   - 2) nie wykonuje żadnych czynności, o których mowa w art. 69 ust. 2 ustawy o obrocie instrumentami finansowymi, poza czynnościami, o których mowa w ust. 2 i 2b;
   - 3) prowadzi działalność, o której mowa w ust. 2 i 2b, wyłącznie na terytorium Rzeczypospolitej Polskiej;
-
-*Zmiana od 11.01.2027 r. (Dz. U. 2026 poz. 1206): zmiana w pkt 4 w ust. 2a w art. 32*
-
-  - 4) przekazuje zlecenia nabycia lub odkupienia jednostek uczestnictwa lub tytułów uczestnictwa wyłącznie do funduszu inwestycyjnego, funduszu zagranicznego, funduszu inwestycyjnego otwartego z siedzibą w państwie należącym do EEA, firmy inwestycyjnej, banku, instytucji kredytowej, oddziału firmy inwestycyjnej posiadającej siedzibę w państwie członkowskim lub w państwie należącym do EEA, lub do ~~[oddziału banku zagranicznego]~~ **<oddziału z państwa trzeciego>**.
+  - 4) przekazuje zlecenia nabycia lub odkupienia jednostek uczestnictwa lub tytułów uczestnictwa wyłącznie do funduszu inwestycyjnego, funduszu zagranicznego, funduszu inwestycyjnego otwartego z siedzibą w państwie należącym do EEA, firmy inwestycyjnej, banku, instytucji kredytowej, oddziału firmy inwestycyjnej posiadającej siedzibę w państwie członkowskim lub w państwie należącym do EEA, lub do oddziału z państwa trzeciego.
 - 2b. Podmiot, o którym mowa w ust. 2, jest uprawniony także do świadczenia nieodpłatnego doradztwa inwestycyjnego w odniesieniu do jednostek uczestnictwa lub tytułów uczestnictwa instytucji wspólnego inwestowania, w zakresie których podmiot ten posiada zezwolenie na pośredniczenie w przyjmowaniu i przekazywaniu zleceń.
 - 2c. Podmiot, o którym mowa w ust. 2, podlega obowiązkowi uczestnictwa w systemie rekompensat, o którym mowa w ustawie o obrocie instrumentami finansowymi, w takim samym zakresie jak dom maklerski prowadzący działalność wyłącznie w zakresie przyjmowania i przekazywania zleceń nabycia lub zbycia instrumentów finansowych lub doradztwa inwestycyjnego. Przepisy ustawy o obrocie instrumentami finansowymi o obowiązkowym systemie rekompensat stosuje się odpowiednio.
 - 2d. Obowiązkowi, o którym mowa w ust. 2c, nie podlega podmiot, o którym mowa w ust. 2, który zawarł umowę ubezpieczenia od odpowiedzialności cywilnej związanej z prowadzeniem działalności, o której mowa w ust. 2 i 2b, z uwzględnieniem rozmiaru, profilu ryzyka i statusu prawnego podmiotu, zapewniającego równorzędną ochronę klientów tego podmiotu.
@@ -630,7 +627,7 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
   - 11) procedury zapobiegające ujawnieniu lub wykorzystaniu informacji stanowiących tajemnicę zawodową oraz procedury kontroli wewnętrznej;
   - 12) zasady przechowywania i archiwizowania dokumentów związanych z prowadzeniem zbywania i odkupywania jednostek uczestnictwa lub tytułów uczestnictwa;
   - 13) dane osobowe osób zarządzających podmiotem, o którym mowa w ust. 2, lub prowadzących sprawy tego podmiotu oraz osób nadzorujących działalność tego podmiotu, wraz z opisem ich kwalifikacji i doświadczeń zawodowych, oraz informacje z Krajowego Rejestru Karnego;
-  - 14) zaświadczenie o niezaleganiu w podatkach albo stwierdzające stan zaległości, wydane zgodnie z przepisami ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm.);
+  - 14) zaświadczenie o niezaleganiu w podatkach albo stwierdzające stan zaległości, wydane zgodnie z przepisami ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, z późn. zm.);
   - 15) kopię umowy o uczestnictwo w systemie rekompensat, zawartej pod warunkiem uzyskania zezwolenia, o którym mowa w ust. 2, z Krajowym Depozytem Papierów Wartościowych Spółką Akcyjną – w przypadku podmiotu, który podlega obowiązkowi uczestnictwa w systemie rekompensat, o którym mowa w ustawie o obrocie instrumentami finansowymi;
   - 16) kopię umowy ubezpieczenia od odpowiedzialności cywilnej związanej z prowadzeniem działalności, o której mowa w ust. 2 – w przypadku podmiotu, o którym mowa w ust. 2d.
 - 4a. Do oświadczenia, o którym mowa w ust. 4 pkt 1, przepis art. 29 ust. 7a stosuje się odpowiednio.
@@ -644,7 +641,7 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
   - 1) z chwilą ogłoszenia upadłości lub otwarcia likwidacji podmiotu;
   - 2) jeżeli podmiot, o którym mowa w ust. 2, przez 12 miesięcy od dnia wydania zezwolenia nie rozpocznie działalności, o której mowa w ust. 2.
 - 8. O ogłoszeniu upadłości lub otwarciu likwidacji podmiot lub jego likwidator niezwłocznie informuje Komisję.
-- 9. Podmiot, o którym mowa w ust. 2, informuje Komisję o zmianie danych, o których mowa w ust. 4 pkt 13, oraz o zmianie w dokumentach, o których mowa w ust. 4 pkt 1, 2, 3a, 5, 6 i 9, nie później niż w terminie 14 dni od dnia powzięcia wiadomości o takiej zmianie.
+- 9. Podmiot, o którym mowa w ust. 2, informuje Komisję o zmianie danych, o których mowa w ust. 4 pkt 13, oraz o zmianie w dokumentach, o których mowa w ust. 4 pkt 1, 2, 3a, 5, 6 i 9, niepóźniej niż w terminie 14 dni od dnia powzięcia wiadomości o takiej zmianie.
 - 9a. Podmiot, o którym mowa w ust. 2, jest obowiązany przekazywać Komisji, w terminie do dnia 15 lipca, dokumenty, o których mowa w ust. 4 pkt 3, przedstawiające jego sytuację finansową na dzień 31 grudnia poprzedniego roku oraz oświadczenie o łącznej wysokości przychodów osiągniętych w poprzednim roku kalendarzowym z tytułu pośredniczenia w zbywaniu i odkupywaniu jednostek uczestnictwa funduszy inwestycyjnych lub tytułów uczestnictwa funduszy zagranicznych oraz funduszy inwestycyjnych otwartych z siedzibą w państwach należących do EEA.
 - 10. W przypadku połączenia lub podziału podmiotu zezwolenie, o którym mowa w ust. 2, nie przechodzi na spółkę przejmującą lub spółkę nowo zawiązaną powstałą w związku z połączeniem lub podziałem tego podmiotu.
 
@@ -736,9 +733,7 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
 **Art. 35.**
 
 - 1. Oświadczenia woli składane w związku z nabywaniem lub żądaniem odkupienia przez fundusz inwestycyjny jednostek uczestnictwa, nabywaniem lub wykupem certyfikatów inwestycyjnych oraz inne oświadczenia woli związane z uczestnictwem w funduszu mogą być wyrażone w postaci elektronicznej z zachowaniem wymogów gwarantujących autentyczność i wiarygodność oświadczenia woli.
-- 2. Dokumenty związane z nabywaniem lub żądaniem odkupienia przez fundusz inwestycyjny jednostek uczestnictwa, nabywaniem lub wykupem certyfikatów inwestycyjnych oraz inne oświadczenia woli związane z uczestnictwem w funduszu mogą być sporządzane w formie dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717 oraz z 2025 r. poz. 1006, 1019, 1158 i
-  przechowywane i zabezpieczone.
-  - 1301) , jeżeli dokumenty te będą w sposób należyty utworzone, utrwalone,
+- 2. Dokumenty związane z nabywaniem lub żądaniem odkupienia przez fundusz inwestycyjny jednostek uczestnictwa, nabywaniem lub wykupem certyfikatów inwestycyjnych oraz inne oświadczenia woli związane z uczestnictwem w funduszu mogą być sporządzane w formie dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2026 r. poz. 1241), jeżeli dokumenty te będą w sposób należyty utworzone, utrwalone, przechowywane i zabezpieczone.
 - 3. Jeżeli ustawa zastrzega dla czynności prawnej formę pisemną, uznaje się, że czynność dokonana w formie, o której mowa w ust. 1, spełnia wymagania formy pisemnej także wtedy, gdy forma pisemna została zastrzeżona pod rygorem nieważności.
 - 4. Rada Ministrów może określić, w drodze rozporządzenia, zasady tworzenia, utrwalania, przechowywania i zabezpieczania, w tym przy zastosowaniu podpisu elektronicznego, dokumentów, o których mowa w ust. 2, z uwzględnieniem konieczności zapewnienia poufności i integralności przechowywanych dokumentów, w szczególności zabezpieczenia ich przed odczytaniem, modyfikowaniem lub usunięciem przez osoby nieupoważnione, a ponadto zasad zabezpieczenia urządzeń i systemów informatycznych przed utratą danych spowodowaną awarią lub zdarzeniem losowym.
 
@@ -797,7 +792,8 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
 **Art. 39.**
 
 - 1. Siedziba zarządu towarzystwa powinna znajdować się na terytorium Rzeczypospolitej Polskiej.
-- 2. W sprawach nieuregulowanych w ustawie do towarzystw stosuje się przepisy ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96), zwanej dalej „Kodeksem spółek handlowych”.
+- 2. W sprawach nieuregulowanych w ustawie do towarzystw stosuje się przepisy ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96 oraz z 2026 r. poz. 176, 187 i 644), zwanej dalej „Kodeksem spółek
+handlowych”.
 
 **Art. 40.** Jednoosobowym założycielem towarzystwa może być wyłącznie osoba prawna.
 
@@ -814,7 +810,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 3. Co najmniej dwóch członków zarządu, w tym prezes zarządu, oraz co najmniej połowa członków rady nadzorczej posiada wyższe wykształcenie lub prawo wykonywania zawodu doradcy inwestycyjnego, o którym mowa w art. 126 ust. 3 ustawy o obrocie instrumentami finansowymi.
 - 4. W skład zarządu i rady nadzorczej towarzystwa mogą wchodzić wyłącznie osoby posiadające nieposzlakowaną opinię w związku ze sprawowanymi funkcjami, wiedzę, kompetencje i doświadczenie niezbędne do skutecznego, prawidłowego i ostrożnego zarządzania towarzystwem, z uwzględnieniem zakresu, skali i złożoności prowadzonej działalności.
 - 5. Towarzystwo zapewnia utrzymywanie i doskonalenie przez członków organów towarzystwa wiedzy i kompetencji niezbędnych do należytego wykonywania powierzonych obowiązków.
-- 6. Co najmniej dwóch członków zarządu, w tym prezes zarządu oraz członek zarządu odpowiedzialny za nadzorowanie podejmowania decyzji inwestycyjnych dotyczących portfeli inwestycyjnych funduszy zarządzanych przez towarzystwo lub portfeli, w skład których wchodzi jeden lub większa liczba instrumentów finansowych, zarządzanych przez towarzystwo, legitymuje się stażem pracy nie krótszym niż 3 lata na kierowniczym lub samodzielnym stanowisku w instytucjach rynku finansowego lub pełnieniem przez ten okres funkcji w organach tych instytucji.
+- 6. Co najmniej dwóch członków zarządu, w tym prezes zarządu oraz członek zarządu odpowiedzialny za nadzorowanie podejmowania decyzji inwestycyjnych dotyczących portfeli inwestycyjnych funduszy zarządzanych przez towarzystwo lub portfeli, w skład których wchodzi jeden lub większa liczba instrumentów finansowych, zarządzanych przez towarzystwo, legitymuje się stażem pracy niekrótszym niż 3 lata na kierowniczym lub samodzielnym stanowisku w instytucjach rynku finansowego lub pełnieniem przez ten okres funkcji w organach tych instytucji.
 - 7. W skład zarządu lub rady nadzorczej towarzystwa nie mogą wchodzić osoby, które zostały skazane prawomocnym wyrokiem za przestępstwo umyślne lub przestępstwo skarbowe.
 
 **Art. 42a.**
@@ -928,7 +924,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
     - b) podmiot prowadzący działalność maklerską podlega nadzorowi właściwego organu nadzoru nad rynkiem kapitałowym w tym państwie i uzyskał zezwolenie tego organu równoważne zezwoleniu na zarządzanie portfelami, w skład których wchodzi jeden lub większa liczba instrumentów finansowych,
     - c) jest zapewniona, na zasadzie wzajemności, współpraca Komisji z tym organem nadzoru.
 - 2. W przypadku gdy towarzystwo zarządza funduszem inwestycyjnym, który lokuje aktywa w nieruchomości, może zawrzeć umowę, o której mowa w art. 45a ust. 1, w zakresie czynności związanych z:
-  - 1) zarządzaniem nieruchomościami wyłącznie z wyspecjalizowanym podmiotem, o którym mowa w przepisach działu V rozdziału 3 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2024 r. poz. 1145, 1222, 1717 i 1881 oraz z 2025 r. poz. 1077 i 1080), a w przypadku nieruchomości położonych poza granicami Rzeczypospolitej Polskiej również z wyspecjalizowanym podmiotem z siedzibą za granicą, o ile podmioty te lub osoby kierujące ich działalnością posiadają doświadczenie w zakresie zarządzania nieruchomościami;
+  - 1) zarządzaniem nieruchomościami wyłącznie z wyspecjalizowanym podmiotem, o którym mowa w przepisach działu V rozdziału 3 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399, 875 i 912), a w przypadku nieruchomości położonych poza granicami Rzeczypospolitej Polskiej również z wyspecjalizowanym podmiotem z siedzibą za granicą, o ile podmioty te lub osoby kierujące ich działalnością posiadają doświadczenie w zakresie zarządzania nieruchomościami;
   - 2) gospodarowaniem nieruchomościami, w szczególności realizacją procesów inwestycyjnych, wyłącznie z wyspecjalizowanym podmiotem, o ile podmiot ten lub osoby kierujące jego działalnością posiadają doświadczenie w zakresie gospodarowania nieruchomościami.
 - 2a. W przypadku gdy towarzystwo zarządza funduszem inwestycyjnym, o którym mowa w art. 183, może zawrzeć umowę, o której mowa w art. 45a ust. 1, w zakresie zarządzania całością lub częścią portfela inwestycyjnego obejmującego pulę wierzytelności lub wierzytelności, o których mowa w art. 183 ust. 1, wyłącznie z podmiotem, o którym mowa w art. 192.
 - 3. W przypadku gdy towarzystwo zarządza funduszem inwestycyjnym, o którym mowa w art. 196, może zawrzeć umowę, o której mowa w art. 45a ust. 1, w zakresie zarządzania portfelem inwestycyjnym funduszu lub jego częścią, z wyspecjalizowanym podmiotem innym niż podmioty, o których mowa w ust. 1, jeżeli podmiot ten podlega nadzorowi właściwego organu nadzoru nad rynkiem kapitałowym i posiada zezwolenie na zarządzanie portfelami, w skład których wchodzi jeden lub większa liczba instrumentów finansowych, z uwzględnieniem art. 78 rozporządzenia 231/2013.
@@ -967,7 +963,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
   - 4) z analizy wniosku i załączonych do niego dokumentów wynika, że podmiot, o którym mowa w art. 46 ust. 3a, może wykonywać powierzone przez towarzystwo czynności z naruszeniem przepisów prawa, zasad uczciwego obrotu lub w sposób nienależycie zabezpieczający interesy uczestników funduszu inwestycyjnego.
 - 3. Zgoda, o której mowa w ust. 1, wygasa z chwilą ogłoszenia upadłości, otwarcia likwidacji, połączenia lub podziału podmiotu, o którym mowa w art. 46 ust. 3a.
 - 4. O ogłoszeniu połączenia, podziału, upadłości lub otwarciu likwidacji podmiot lub jego likwidator niezwłocznie informuje Komisję.
-- 5. Podmiot, z którym towarzystwo zawarło umowę, o której mowa w art. 46 ust. 3a, jest obowiązany poinformować Komisję o zmianie danych, o których mowa w ust. 1 pkt 8 i 9, oraz o zmianie w dokumentach, o których mowa w ust. 1 pkt 1, 2 i 4–6, nie później niż w terminie 14 dni od dnia powzięcia o nich wiadomości.
+- 5. Podmiot, z którym towarzystwo zawarło umowę, o której mowa w art. 46 ust. 3a, jest obowiązany poinformować Komisję o zmianie danych, o których mowa w ust. 1 pkt 8 i 9, oraz o zmianie w dokumentach, o których mowa w ust. 1 pkt 1, 2 i 4–6, niepóźniej niż w terminie 14 dni od dnia powzięcia o nich wiadomości.
 
 **Art. 46b.**
 
@@ -999,7 +995,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
   - 4) z analizy wniosku i załączonych do niego dokumentów wynika, że podmiot, o którym mowa w art. 46b ust. 2, może wykonywać powierzone przez towarzystwo czynności z naruszeniem przepisów prawa, zasad uczciwego obrotu lub w sposób nienależycie zabezpieczający interesy uczestników funduszu inwestycyjnego.
 - 3. Zgoda, o której mowa w ust. 1, wygasa z chwilą ogłoszenia upadłości, otwarcia likwidacji, połączenia lub podziału podmiotu, o którym mowa w art. 46b ust. 2.
 - 4. O ogłoszeniu połączenia, podziału, upadłości lub otwarciu likwidacji podmiot lub jego likwidator niezwłocznie informuje Komisję.
-- 5. Podmiot, z którym towarzystwo zawarło umowę, o której mowa w art. 46b ust. 2, jest obowiązany poinformować Komisję o zmianie danych, o których mowa w ust. 1 pkt 8 i 9, oraz o zmianie w dokumentach, o których mowa w ust. 1 pkt 1, 2 i 4–6, nie później niż w terminie 14 dni od dnia powzięcia o nich wiadomości.
+- 5. Podmiot, z którym towarzystwo zawarło umowę, o której mowa w art. 46b ust. 2, jest obowiązany poinformować Komisję o zmianie danych, o których mowa w ust. 1 pkt 8 i 9, oraz o zmianie w dokumentach, o których mowa w ust. 1 pkt 1, 2 i 4–6, niepóźniej niż w terminie 14 dni od dnia powzięcia o nich wiadomości.
 
 **Art. 46d.**
 
@@ -1037,13 +1033,13 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 3. Informacja, o której mowa w ust. 1, może być również przekazywana wraz z rocznym sprawozdaniem finansowym, o którym mowa w art. 219 ust. 1, lub ze sprawozdaniem rocznym AFI, o którym mowa w art. 222d ust. 1.
 - 4. Przepisów ust. 1 i 3 nie stosuje się, jeżeli informacja, o której mowa w ust. 1, jest publicznie udostępniana przez towarzystwo.
 
-*Zmiana od 10.01.2030 r. (Dz. U. 2026 poz. 644): nowe brzmienie art. 46g*
+*Nowe brzmienie art. 46g wejdzie w życie z dn. U. z 2026 r. poz.*
 
 **Art. 46g.** ~~[Za opracowanie i publikację dokumentów, o których mowa w art. 46d ust. 1, 3 i 4 oraz art. 46f ust. 1, oraz za informacje zawarte w tych dokumentach są odpowiedzialni członkowie zarządu towarzystwa zarządzającego funduszem, o którym mowa w art. 46d ust. 1.]~~
 
 **Art. 46g.** **<Członkowie zarządu towarzystwa zarządzającego funduszem, o którym mowa w art. 46d ust. 1, są odpowiedzialni za:**
 
-- 1) **opracowanie, publikację i przekazanie Komisji dokumentów, o których mowa w art. 46d ust. 1, 3 i 4, oraz za informacje zawarte w tych dokumentach;**
+- 1) **opracowanie, publikację i przekazanie Komisji dokumentów, o których10.01.2030 r. (Dz. mowa w art. 46d ust. 1, 3 i 4, oraz za informacje zawarte w tych 644). dokumentach;**
 - 2) **opracowanie i publikację informacji, o której mowa w art. 46f ust. 1, oraz jej treść.>**
 
 **Art. 47.**
@@ -1164,8 +1160,8 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 **Art. 50.**
 
-- 1. Towarzystwo ma obowiązek utrzymywania kapitału własnego na poziomie nie niższym niż 25 % różnicy pomiędzy wartością kosztów ogółem a wartością zmiennych kosztów dystrybucji poniesionych w poprzednim roku obrotowym, wykazanych w sprawozdaniach przekazywanych Komisji na podstawie art. 225 ust. 1, a jeżeli towarzystwo nie prowadziło działalności lub prowadziło ją krócej niż rok – na poziomie nie niższym niż 25 % różnicy pomiędzy wartością kosztów ogółem a wartością zmiennych kosztów dystrybucji określonych w analizie ekonomiczno-finansowej, o której mowa w art. 58 ust. 1 pkt 3, z zastrzeżeniem ust. 2 i 3.
-- 2. Towarzystwo jest zobowiązane utrzymywać kapitały własne na poziomie nie niższym niż określony w art. 49.
+- 1. Towarzystwo ma obowiązek utrzymywania kapitału własnego na poziomie nieniższym niż 25 % różnicy pomiędzy wartością kosztów ogółem a wartością zmiennych kosztów dystrybucji poniesionych w poprzednim roku obrotowym, wykazanych w sprawozdaniach przekazywanych Komisji na podstawie art. 225 ust. 1, a jeżeli towarzystwo nie prowadziło działalności lub prowadziło ją krócej niż rok – na poziomie nieniższym niż 25 % różnicy pomiędzy wartością kosztów ogółem a wartością zmiennych kosztów dystrybucji określonych w analizie ekonomiczno-finansowej, o której mowa w art. 58 ust. 1 pkt 3, z zastrzeżeniem ust. 2 i 3.
+- 2. Towarzystwo jest zobowiązane utrzymywać kapitały własne na poziomie nieniższym niż określony w art. 49.
 - 3. Od chwili, gdy wartość aktywów funduszy inwestycyjnych oraz wartość aktywów zbiorczych portfeli papierów wartościowych zarządzanych przez towarzystwo przekroczy wyrażoną w złotych równowartość 250 000 000 euro na dzień wystąpienia zdarzenia, towarzystwo ma obowiązek niezwłocznie zwiększać poziom kapitału własnego o kwotę dodatkową, stanowiącą 0,02 % różnicy między sumą wartości aktywów zarządzanych przez towarzystwo funduszy inwestycyjnych oraz wartości aktywów zbiorczych portfeli papierów wartościowych a kwotą stanowiącą równowartość w złotych 250 000 000 euro.
 - 4. Towarzystwo nie ma obowiązku zwiększania poziomu kapitału własnego, o którym mowa w ust. 3, jeżeli suma kapitału początkowego towarzystwa i kwoty dodatkowej, o której mowa w ust. 3, przekroczy wyrażoną w złotych równowartość 10 000 000 euro.
 - 4a. Towarzystwo prowadzące działalność w zakresie zarządzania alternatywnymi funduszami inwestycyjnymi ma obowiązek, z uwzględnieniem art. 12–15 rozporządzenia 231/2013:
@@ -1184,7 +1180,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 - 1. Towarzystwo, które na podstawie umowy, o której mowa w art. 4 ust. 1a albo 1b, przekazało zarządzanie funduszem inwestycyjnym i prowadzenie jego spraw, może w odniesieniu do tego funduszu nie spełniać wymogów, o których mowa odpowiednio w art. 45 ust. 4, art. 45a ust. 3 i 4, art. 48 ust. 1, ust. 2b pkt 3 i 6–9 i ust. 2f–2g oraz art. 50 ust. 3 i 4a.
 - 2. Towarzystwo, które na podstawie umowy, o której mowa w art. 4 ust. 1a lub 1b, przekazało zarządzanie wszystkimi funduszami inwestycyjnymi i prowadzenie ich spraw i równocześnie nie zarządza funduszem zagranicznym, unijnym AFI ani zbiorczym portfelem papierów wartościowych oraz nie posiada zezwolenia Komisji na zarządzanie portfelami, w skład których wchodzi jeden lub większa liczba instrumentów finansowych, zezwolenia na doradztwo inwestycyjne albo zezwolenia na przyjmowanie i przekazywanie zleceń nabycia lub zbycia instrumentów finansowych, może nie spełniać wymogów, o których mowa w art. 42 ust. 3 i 6, art. 42b ust. 1, art. 45 ust. 4, art. 45a ust. 3 i 4, art. 47a, art. 48 ust. 1, 2b–2d, 2f i 2g, art. 49 ust. 1 oraz art. 50.
-- 3. W przypadku gdy spółce zarządzającej albo zarządzającemu z UE, którzy na podstawie umowy, o której mowa odpowiednio w art. 4 ust. 1a albo 1b, zarządzają funduszem inwestycyjnym i prowadzą jego sprawy, zostanie odebrane zezwolenie na wykonywanie działalności albo Komisja zakaże im wykonywania działalności w zakresie zarządzania tym funduszem inwestycyjnym i prowadzenia jego spraw, towarzystwo, o którym mowa w ust. 1 i 2, ma obowiązek niezwłocznie, nie później jednak niż w terminie 3 miesięcy od dnia wystąpienia tego zdarzenia, dostosować zasady wykonywania działalności do przepisów ustawy.
+- 3. W przypadku gdy spółce zarządzającej albo zarządzającemu z UE, którzy na podstawie umowy, o której mowa odpowiednio w art. 4 ust. 1a albo 1b, zarządzają funduszem inwestycyjnym i prowadzą jego sprawy, zostanie odebrane zezwolenie na wykonywanie działalności albo Komisja zakaże im wykonywania działalności w zakresie zarządzania tym funduszem inwestycyjnym i prowadzenia jego spraw, towarzystwo, o którym mowa w ust. 1 i 2, ma obowiązek niezwłocznie, niepóźniej jednak niż w terminie 3 miesięcy od dnia wystąpienia tego zdarzenia, dostosować zasady wykonywania działalności do przepisów ustawy.
 - 4. W okresie dostosowania, o którym mowa w ust. 3, fundusz inwestycyjny, którego organem jest towarzystwo, o którym mowa w ust. 2, jest reprezentowany przez depozytariusza. W tym czasie fundusz ten nie zbywa i nie odkupuje jednostek uczestnictwa ani nie emituje oraz nie wykupuje certyfikatów inwestycyjnych. W razie konieczności zarządzania portfelem inwestycyjnym funduszu lub jego częścią depozytariusz może zlecić wykonywanie tych czynności uprawnionym podmiotom zewnętrznym.
 - 4a. Jeżeli płynność aktywów funduszu inwestycyjnego otwartego albo specjalistycznego funduszu inwestycyjnego otwartego na to pozwala, fundusz może wznowić odkupywanie jednostek uczestnictwa. O dniu wznowienia odkupywania jednostek uczestnictwa depozytariusz informuje zgodnie z przyjętym w statucie funduszu inwestycyjnego sposobem udostępniania informacji o funduszu do publicznej wiadomości oraz na swojej stronie internetowej.
 - 4b. Jeżeli termin wykupu certyfikatów inwestycyjnych zgodnie ze statutem funduszu inwestycyjnego zamkniętego przypada w okresie, w którym fundusz jest reprezentowany przez depozytariusza, wykup może być przeprowadzony pod warunkiem, że płynność aktywów funduszu na to pozwala. O zamiarze wykupu oraz o wykupie certyfikatów inwestycyjnych depozytariusz informuje zgodnie z przyjętym w statucie funduszu inwestycyjnego sposobem udostępniania informacji o funduszu do publicznej wiadomości oraz na swojej stronie internetowej.
@@ -1201,13 +1197,13 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 1. Kapitał zakładowy towarzystwa może pochodzić wyłącznie ze źródeł udokumentowanych. Środki na pokrycie kapitału zakładowego lub na nabycie akcji nie mogą pochodzić z pożyczki lub kredytu.
 - 2. Osoby obejmujące lub nabywające akcje towarzystwa są obowiązane do udokumentowania źródeł pochodzenia kwot wpłacanych na pokrycie kapitału zakładowego towarzystwa lub tytułem zapłaty ceny nabycia oraz do złożenia zaświadczenia o niezaleganiu w podatkach albo stwierdzającego stan zaległości, o którym mowa w art. 32 ust. 4 pkt 14. W przypadku nierezydentów niepodlegających obowiązkowi podatkowemu na terytorium Rzeczypospolitej Polskiej odpowiednie zaświadczenie powinno być wydane przez właściwy organ kontroli skarbowej państwa miejsca zamieszkania lub siedziby tych osób.
 
-*Zmiana od 18.02.2027 r. (Dz. U. 2026 poz. 176): przepis uchylający art. 53*
+*Przepis uchylający art. 53 wejdzie w życie z dn.*
 
 **Art. 53.** ~~[Akcje towarzystwa mogą być wyłącznie imienne, chyba że są zdematerializowane.]~~
 
 **Art. 54.**
 
-- 1. Podmiot, który zamierza, bezpośrednio lub pośrednio, nabyć albo objąć akcje lub prawa z akcji towarzystwa w liczbie zapewniającej osiągnięcie albo przekroczenie odpowiednio 10 %, 20 %, jednej trzeciej, 50 % ogólnej liczby głosów na walnym zgromadzeniu lub udziału w kapitale zakładowym, jest obowiązany każdorazowo zawiadomić Komisję o zamiarze ich nabycia albo objęcia. Podmiot, który zamierza, bezpośrednio lub pośrednio, stać się podmiotem dominującym towarzystwa w sposób inny niż przez nabycie albo objęcie akcji lub praw z akcji towarzystwa w liczbie zapewniającej większość ogólnej liczby głosów na walnym zgromadzeniu, obowiązany jest każdorazowo zawiadomić o tym zamiarze Komisję.
+- 1. Podmiot, który zamierza, bezpośrednio lub pośrednio, nabyć albo 18.02.2027 r. (Dz. objąć akcje lub prawa z akcji towarzystwa w liczbie zapewniającej osiągnięcie alboU. z 2026 r. poz. przekroczenie odpowiednio 10 %, 20 %, jednej trzeciej, 50 % ogólnej liczby głosów na walnym zgromadzeniu lub udziału w kapitale zakładowym, jest obowiązany każdorazowo zawiadomić Komisję o zamiarze ich nabycia albo objęcia. Podmiot, który zamierza, bezpośrednio lub pośrednio, stać się podmiotem dominującym towarzystwa w sposób inny niż przez nabycie albo objęcie akcji lub praw z akcji towarzystwa w liczbie zapewniającej większość ogólnej liczby głosów na walnym zgromadzeniu, obowiązany jest każdorazowo zawiadomić o tym zamiarze Komisję.
 - 2. Za pośrednio stającego się podmiotem dominującym towarzystwa albo pośrednio nabywającego lub obejmującego akcje lub prawa z akcji towarzystwa uważa się podmiot dominujący w stosunku do podmiotu, który nabywa albo obejmuje akcje lub prawa z akcji towarzystwa bezpośrednio, jak również podmiot, który podejmuje działania powodujące, że stanie się on podmiotem dominującym w stosunku do podmiotu, który jest podmiotem dominującym towarzystwa albo posiada akcje lub prawa z akcji towarzystwa.
 - 3. W przypadku gdy podmiot, który zamierza:
   - 1) bezpośrednio nabyć albo objąć akcje lub prawa z akcji towarzystwa lub stać się podmiotem dominującym towarzystwa, jest podmiotem zależnym, zawiadomienie składa tylko ten podmiot łącznie z jego pierwotnym podmiotem dominującym;
@@ -1268,16 +1264,16 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 **Art. 54g.**
 
-- 1. Komisja niezwłocznie po otrzymaniu zawiadomienia, nie później jednak niż w terminie 2 dni roboczych, potwierdza w formie pisemnej jego otrzymanie.
+- 1. Komisja niezwłocznie po otrzymaniu zawiadomienia, niepóźniej jednak niż w terminie 2 dni roboczych, potwierdza w formie pisemnej jego otrzymanie.
 - 2. W przypadku stwierdzenia braków w zawiadomieniu lub gdy nie zostały załączone do niego wymagane informacje lub dokumenty, Komisja wzywa podmiot składający zawiadomienie do uzupełnienia tych braków w wyznaczonym terminie.
-- 3. Komisja niezwłocznie po otrzymaniu informacji lub dokumentów stanowiących uzupełnienie zawiadomienia, nie później jednak niż w terminie 2 dni roboczych, potwierdza w formie pisemnej ich otrzymanie.
+- 3. Komisja niezwłocznie po otrzymaniu informacji lub dokumentów stanowiących uzupełnienie zawiadomienia, niepóźniej jednak niż w terminie 2 dni roboczych, potwierdza w formie pisemnej ich otrzymanie.
 - 4. Komisja, wraz z potwierdzeniem otrzymania zawiadomienia i wszystkich wymaganych informacji i dokumentów, informuje podmiot składający zawiadomienie o dacie upływu terminu na doręczenie decyzji w przedmiocie sprzeciwu, o której mowa w art. 54h ust. 1.
 - 5. Komisja może, przed upływem 50. dnia roboczego terminu na doręczenie decyzji w przedmiocie sprzeciwu, pisemnie wezwać podmiot składający zawiadomienie do przekazania dodatkowych niezbędnych informacji lub dokumentów w terminie 20 dni roboczych od dnia otrzymania wezwania, a w przypadku gdy:
-  – w wyznaczonym terminie, nie krótszym niż 20 i nie dłuższym niż 30 dni roboczych od dnia otrzymania wezwania, wskazując zakres żądanych informacji lub dokumentów.
+  – w wyznaczonym terminie, niekrótszym niż 20 i niedłuższym niż 30 dni roboczych od dnia otrzymania wezwania, wskazując zakres żądanych informacji lub dokumentów.
   - 1) miejsce zamieszkania lub siedziba podmiotu składającego zawiadomienie znajduje się w państwie niebędącym państwem członkowskim lub nadzór nad nim sprawują władze nadzorcze państwa niebędącego państwem członkowskim lub
   - 2) podmiot składający zawiadomienie nie jest podmiotem podlegającym nadzorowi ubezpieczeniowemu, nadzorowi nad rynkiem kapitałowym lub nadzorowi bankowemu sprawowanemu przez władze nadzorcze państwa członkowskiego
-- 6. W przypadku wezwania, o którym mowa w ust. 5, następuje zawieszenie biegu terminu na doręczenie decyzji w przedmiocie sprzeciwu, od dnia wysłania wezwania do dnia otrzymania informacji lub dokumentów, nie dłużej jednak niż do upływu terminu na przekazanie informacji lub dokumentów.
-- 7. Komisja w formie pisemnej potwierdza otrzymanie informacji lub dokumentów, o których mowa w ust. 5, w terminie nie dłuższym niż 2 dni robocze od dnia ich otrzymania.
+- 6. W przypadku wezwania, o którym mowa w ust. 5, następuje zawieszenie biegu terminu na doręczenie decyzji w przedmiocie sprzeciwu, od dnia wysłania wezwania do dnia otrzymania informacji lub dokumentów, niedłużej jednak niż do upływu terminu na przekazanie informacji lub dokumentów.
+- 7. Komisja w formie pisemnej potwierdza otrzymanie informacji lub dokumentów, o których mowa w ust. 5, w terminie niedłuższym niż 2 dni robocze od dnia ich otrzymania.
 - 8. W przypadku kolejnych wezwań Komisji do przekazania dodatkowych informacji lub dokumentów nie stosuje się terminów przekazania informacji lub dokumentów, o których mowa w ust. 5. Wezwania te nie powodują zawieszenia biegu terminu na doręczenie decyzji w przedmiocie sprzeciwu.
 
 **Art. 54h.**
@@ -1299,8 +1295,8 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 **Art. 54i.**
 
-- 1. Komisja doręcza decyzję w przedmiocie sprzeciwu, o którym mowa w art. 54h ust. 1, w terminie 60 dni roboczych od dnia otrzymania zawiadomienia i wszystkich wymaganych informacji i dokumentów, nie później niż w terminie 2 dni roboczych od dnia jej wydania.
-- 2. Terminy przewidziane dla doręczenia decyzji kończącej postępowanie w przedmiocie zawiadomienia uważa się za zachowane, jeżeli przed ich upływem decyzja została nadana w placówce pocztowej operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2025 r. poz. 366, 820 i 1456) albo placówce podmiotu zajmującego się doręczaniem korespondencji na terenie Unii Europejskiej albo wysłana na adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2024 r. poz. 1045 i 1841).
+- 1. Komisja doręcza decyzję w przedmiocie sprzeciwu, o którym mowa w art. 54h ust. 1, w terminie 60 dni roboczych od dnia otrzymania zawiadomienia i wszystkich wymaganych informacji i dokumentów, niepóźniej niż w terminie 2 dni roboczych od dnia jej wydania.
+- 2. Terminy przewidziane dla doręczenia decyzji kończącej postępowanie w przedmiocie zawiadomienia uważa się za zachowane, jeżeli przed ich upływem decyzja została nadana w placówce pocztowej operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2026 r. poz. 558) albo placówce podmiotu zajmującego się doręczaniem korespondencji na terenie Unii Europejskiej albo wysłana na adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3 i 507).
 
 **Art. 54j.** Podmiot składający zawiadomienie, o którym mowa w art. 54 ust. 1, może zrealizować zamiar objęty zawiadomieniem, jeżeli Komisja nie doręczy decyzji w przedmiocie sprzeciwu w terminie 60 dni roboczych, o którym mowa w art. 54i ust. 1, albo jeżeli przed upływem tego terminu Komisja wyda decyzję o stwierdzeniu braku podstaw do zgłoszenia sprzeciwu.
 
@@ -1355,7 +1351,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 **Art. 57.**
 
-- 1. Podmiot, który zamierza zbyć bezpośrednio lub pośrednio akcje lub prawa z akcji towarzystwa ma obowiązek każdorazowo powiadomić o zamiarze ich zbycia Komisję, nie później niż na 14 dni przed planowanym zbyciem, jeżeli w wyniku zbycia:
+- 1. Podmiot, który zamierza zbyć bezpośrednio lub pośrednio akcje lub prawa z akcji towarzystwa ma obowiązek każdorazowo powiadomić o zamiarze ich zbycia Komisję, niepóźniej niż na 14 dni przed planowanym zbyciem, jeżeli w wyniku zbycia:
   - 1) jego udział w ogólnej liczbie głosów na walnym zgromadzeniu lub w kapitale zakładowym spadłby odpowiednio poniżej 10 %, 20 %, jednej trzeciej, 50 % lub
   - 2) towarzystwo przestałoby być jego podmiotem zależnym.
 - 2. Zamiar zbycia lub zbycie akcji lub praw z akcji towarzystwa przez podmiot zależny uważa się za zamiar ich zbycia lub zbycie przez podmiot dominujący.
@@ -1417,20 +1413,20 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 2. Załączane do wniosku spółki o uzyskanie zezwolenia na wykonywanie działalności przez towarzystwo informacje i dokumenty, o których mowa w art. 58 ust. 1 pkt 1–3a, 12 i 12a, powinny uwzględniać również zakres działalności objęty wnioskiem o uzyskanie zezwolenia na zarządzanie alternatywnymi funduszami inwestycyjnymi, a oświadczenie albo informacja, o których mowa w art. 58 ust. 1 pkt 20, powinny odnosić się również do powiązań z zarządzającym z UE.
 - 3. Wraz z wnioskiem o uzyskanie zezwolenia na zarządzanie alternatywnymi funduszami inwestycyjnymi spółka przekazuje:
   - 1) w przypadku gdy spółka zamierza zarządzać unijnym AFI lub alternatywnym funduszem inwestycyjnym z siedzibą w państwie należącym do EEA:
-    informacjami z Krajowego Rejestru Karnego;
     - a) statut lub inny dokument założycielski unijnego AFI lub funduszu,
     - b) umowę z depozytariuszem o wykonywanie funkcji depozytariusza unijnego AFI lub funduszu oraz odpowiednio informacje, o których mowa w art. 22 ust. 1 pkt 5 i 7,
     - c) informację dla klienta alternatywnego funduszu inwestycyjnego dotyczącą unijnego AFI lub funduszu, przy czym przepisy art. 222a ust. 5 i 6 stosuje się odpowiednio,
-    - d) dane osobowe osób zatrudnionych w towarzystwie lub podmiotach, o których mowa w art. 46 ust. 1–3a oraz w art. 46b, które mają istotny wpływ na działalność unijnego AFI lub funduszu, w tym w szczególności na decyzje inwestycyjne unijnego AFI lub funduszu, wraz z opisem ich kwalifikacji i doświadczeń zawodowych oraz
+    - d) dane osobowe osób zatrudnionych w towarzystwie lub podmiotach, o których mowa w art. 46 ust. 1–3a oraz w art. 46b, które mają istotny wpływ na działalność unijnego AFI lub funduszu, w tym w szczególności na decyzje inwestycyjne unijnego AFI lub funduszu, wraz z opisem ich kwalifikacji i doświadczeń zawodowych oraz informacjami z Krajowego Rejestru Karnego;
   - 2) w przypadku gdy spółka zamierza utworzyć fundusz inwestycyjny, o którym mowa w art. 15 ust. 1a – statut funduszu i warunki emisji oraz dane osobowe osób zatrudnionych w towarzystwie lub podmiotach, o których mowa w art. 46 ust. 1–3a oraz w art. 46b, które mają istotny wpływ na działalność funduszu, w tym w szczególności na decyzje inwestycyjne funduszu, wraz z opisem ich kwalifikacji i doświadczeń zawodowych oraz informacjami z Krajowego Rejestru Karnego.
 
 **Art. 58b.** Do wniosku spółki o uzyskanie zezwolenia na utworzenie funduszu inwestycyjnego składanego jednocześnie z wnioskiem o uzyskanie zezwolenia na wykonywanie działalności przez towarzystwo lub o uzyskanie zezwolenia na zarządzanie alternatywnymi funduszami inwestycyjnymi załącza się informacje i dokumenty wymienione w art. 22 ust. 1 pkt 1–12.
 
 **Art. 59.**
 
-*Zmiana od 18.02.2027 r. (Dz. U. 2026 poz. 176): zmiana w ust. 1 w art. 59*
+*Zmiana w ust. 1 w życie z dn. U. z 2026 r. poz. 176).*
 
-- 1. Przepisy art. 15 ust. 1 pkt 1 i 2, art. 31, art. 41–49 ~~[, art. 52 i art. 53]~~ **<i art. 52>** stosuje się odpowiednio do spółki akcyjnej ubiegającej się o uzyskanie zezwolenia na wykonywanie działalności przez towarzystwo lub zezwolenia na zarządzanie alternatywnymi funduszami inwestycyjnymi, z zastrzeżeniem ust. 2.
+- 1. ~~[Przepisy art. 15 ust. 1 pkt 1 i 2, art. 31, art. 41–49, art. 52 i art. 53 stosuje się odpowiednio do spółki akcyjnej ubiegającej się o uzyskanie zezwolenia na wykonywanie działalności przez towarzystwo lub zezwolenia na zarządzanie alternatywnymi funduszami inwestycyjnymi, z zastrzeżeniem ust. 2.]~~
+- 1. **<Przepisy art. 15 ust. 1 pkt 1 i 2, art. 31, art. 41–49 i art. 52 stosuje się odpowiednio do spółki akcyjnej ubiegającej się o uzyskanie zezwolenia naw art. 59 wejdzie wykonywanie działalności przez towarzystwo lub zezwolenia na zarządzanie18.02.2027 r. (Dz. alternatywnymi funduszami inwestycyjnymi, z zastrzeżeniem ust. 2.>**
 - 2. Przepisu art. 52 nie stosuje się do spółki ubiegającej się o uzyskanie zezwolenia na wykonywanie działalności przez towarzystwo, jeżeli przed dniem złożenia wniosku spółka ta wykonywała działalność w innej dziedzinie. W takim przypadku do wniosku należy załączyć zaświadczenia wydane zgodnie z przepisami ustawy, o której mowa w art. 32 ust. 4 pkt 14, o niezaleganiu w podatkach albo stwierdzające stan zaległości akcjonariuszy tej spółki.
 
 **Art. 59a.**
@@ -1538,7 +1534,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 2. Towarzystwo może wprowadzić zmiany wskazane w powiadomieniu, o którym mowa w ust. 1, jeżeli Komisja w terminie miesiąca od dnia otrzymania powiadomienia nie zgłosi sprzeciwu wobec wprowadzenia zmiany albo wobec jej zakresu.
 - 3. Komisja zgłasza sprzeciw, o którym mowa w ust. 2, w drodze decyzji, w przypadku gdy planowana zmiana byłaby sprzeczna z przepisami prawa, prowadziłaby do wykonywania przez towarzystwo działalności z naruszeniem zasad uczciwego obrotu, w sposób nienależycie zabezpieczający interes uczestników funduszu lub w sposób niezapewniający ostrożnego i stabilnego zarządzania przez towarzystwo alternatywnymi funduszami inwestycyjnymi.
 - 4. Decyzja, o której mowa w ust. 3, jest natychmiast wykonalna.
-- 5. W przypadkach uzasadnionych zakresem lub stopniem złożoności planowanej zmiany termin określony w ust. 2 może być przedłużony, jeżeli przed jego upływem Komisja powiadomi towarzystwo o przedłużeniu, nie więcej jednak niż o miesiąc.
+- 5. W przypadkach uzasadnionych zakresem lub stopniem złożoności planowanej zmiany termin określony w ust. 2 może być przedłużony, jeżeli przed jego upływem Komisja powiadomi towarzystwo o przedłużeniu, niewięcej jednak niż o miesiąc.
 - 6. Przepisów ust. 2–5 nie stosuje się do zmian związanych z zamiarem utworzenia przez towarzystwo specjalistycznego funduszu inwestycyjnego otwartego, funduszu inwestycyjnego zamkniętego innego niż fundusz, o którym mowa w art. 15 ust. 1a, albo subfunduszu takich funduszy. W takim przypadku:
   albo zmianę statutu.
   - 1) powiadomienie, o którym mowa w ust. 1, załącza się do wniosku towarzystwa o zezwolenie odpowiednio na utworzenie danego funduszu inwestycyjnego albo na zmianę statutu danego funduszu inwestycyjnego w zakresie dotyczącym utworzenia nowego subfunduszu;
@@ -1559,7 +1555,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 - 1. Towarzystwo nie może:
   - 1) nabywać lub obejmować udziałów, akcji albo innych papierów wartościowych, instrumentów pochodnych, w tym niewystandaryzowanych instrumentów pochodnych, jednostek uczestnictwa w funduszach inwestycyjnych lub tytułów uczestnictwa emitowanych przez instytucje wspólnego inwestowania mające siedzibę za granicą, ani być wspólnikiem w spółkach nieposiadających osobowości prawnej;
-  - 2) udzielać pożyczek, poręczeń i gwarancji, z wyjątkiem pożyczek z funduszu utworzonego na podstawie ustawy z dnia 4 marca 1994 r. o zakładowym funduszu świadczeń socjalnych (Dz. U. z 2024 r. poz. 288), z zastrzeżeniem ust. 4;
+  - 2) udzielać pożyczek, poręczeń i gwarancji, z wyjątkiem pożyczek z funduszu utworzonego na podstawie ustawy z dnia 4 marca 1994 r. o zakładowym funduszu świadczeń socjalnych (Dz. U. z 2024 r. poz. 288 oraz z 2026 r. poz. 25 i 1123), z zastrzeżeniem ust. 4;
   - 3) zaciągać pożyczek i kredytów, w tym także dokonywać emisji obligacji, w wysokości przekraczającej łącznie 10 % wartości kapitałów własnych, z zastrzeżeniem ust. 4.
 - 2. Przepisu ust. 1 pkt 1 nie stosuje się do:
   - 1) papierów wartościowych emitowanych przez Skarb Państwa lub Narodowy Bank Polski;
@@ -1634,7 +1630,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 6. Towarzystwo przejmujące zarządzanie funduszem, o którym mowa w ust. 1, wstępuje w prawa i obowiązki organu funduszu z chwilą wejścia w życie zmian statutu w zakresie, o którym mowa w art. 18 ust. 2 pkt 2.
 - 7. Zmiany statutu, o których mowa w ust. 5, wchodzą w życie z dniem ogłoszenia.
 - 8. W przypadku, o którym mowa w ust. 3, przepisów art. 68 ust. 1–4 nie stosuje się. Przepisy art. 68 ust. 5–7 stosuje się odpowiednio.
-- 9. Depozytariusz może pobierać wynagrodzenie za czynności, o których mowa w ust. 3, w wysokości nie wyższej niż określone w art. 49 ust. 1 ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych proporcjonalnie do okresu, w którym wykonywał te czynności.
+- 9. Depozytariusz może pobierać wynagrodzenie za czynności, o których mowa w ust. 3, w wysokości niewyższej niż określone w art. 49 ust. 1 ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych proporcjonalnie do okresu, w którym wykonywał te czynności.
 - 10. W przypadku gdy towarzystwo, o którym mowa w ust. 1, zarządzało funduszami zdefiniowanej daty, o których mowa w art. 38 ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych, lub funduszami, o których mowa w art. 39 tej ustawy, których depozytariuszami są różne podmioty, depozytariusze tych funduszy są obowiązani do wspólnego dokonania wyboru jednego towarzystwa wpisanego do ewidencji PPK, które przejmie zarządzanie tymi funduszami.
 
 **Art. 69.**
@@ -1721,13 +1717,13 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 3. Informacja, o której mowa w ust. 1, może być również przekazywana wraz ze sprawozdaniem rocznym AFI, o którym mowa w art. 222d ust. 2.
 - 4. Przepisów ust. 1 i 3 nie stosuje się, jeżeli informacja, o której mowa w ust. 1, jest publicznie udostępniana przez zarządzającego ASI.
 
-*Zmiana od 10.01.2030 r. (Dz. U. 2026 poz. 644): nowe brzmienie art. 70bd*
+*Nowe brzmienie w życie z dn. 10.01.2030 r. (Dz. U. z 2026 r. poz.*
 
 **Art. 70bd.** ~~[Za opracowanie i publikację dokumentów, o których mowa w art. 70ba ust. 1, 3 i 4 oraz art. 70bc ust. 1, oraz za informacje zawarte w tych dokumentach są odpowiedzialni członkowie zarządu zarządzającego ASI zarządzającego alternatywną spółką inwestycyjną, o której mowa w art. 70ba ust. 1.]~~
 
-**Art. 70bd.** **<Członkowie zarządu zarządzającego ASI zarządzającego alternatywną spółką inwestycyjną, o której mowa w art. 70ba ust. 1, są odpowiedzialni za:**
+**Art. 70bd.** **<Członkowie zarządu zarządzającego ASI zarządzającego alternatywną spółką inwestycyjną, o której mowa w art. 70ba ust. 1, sąart. 70bd wejdzie odpowiedzialni za:**
 
-- 1) **opracowanie, publikację i przekazanie Komisji dokumentów, o których mowa w art. 70ba ust. 1, 3 i 4, oraz informacje zawarte w tych dokumentach;**
+- 1) **opracowanie, publikację i przekazanie Komisji dokumentów, o których 644). mowa w art. 70ba ust. 1, 3 i 4, oraz informacje zawarte w tych dokumentach;**
 - 2) **opracowanie i publikację informacji, o której mowa w art. 70bc ust. 1, oraz jej treść.>**
 
 **Art. 70c.**
@@ -1748,7 +1744,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
   - 3) posiada nieposzlakowaną opinię w związku ze sprawowanymi funkcjami.
 - 3. Co najmniej dwóch członków zarządu zarządzającego ASI, w tym prezes zarządu, oprócz wymogów, o których mowa w ust. 2, musi spełniać następujące warunki:
   - 1) posiadać wyższe wykształcenie lub prawo wykonywania zawodu doradcy inwestycyjnego, o którym mowa w art. 126 ust. 3 ustawy o obrocie instrumentami finansowymi;
-  - 2) legitymować się stażem pracy nie krótszym niż 3 lata na kierowniczym lub samodzielnym stanowisku w instytucjach rynku finansowego lub innych podmiotach, prowadzących działalność w zakresie lokowania aktywów zgodnie z określoną polityką inwestycyjną lub w zakresie strategii inwestycyjnych stosowanych przez alternatywną spółkę inwestycyjną lub pełnieniem przez ten okres funkcji członka organu, komplementariusza lub wspólnika prowadzącego sprawy tych instytucji lub podmiotów.
+  - 2) legitymować się stażem pracy niekrótszym niż 3 lata na kierowniczym lub samodzielnym stanowisku w instytucjach rynku finansowego lub innych podmiotach, prowadzących działalność w zakresie lokowania aktywów zgodnie z określoną polityką inwestycyjną lub w zakresie strategii inwestycyjnych stosowanych przez alternatywną spółkę inwestycyjną lub pełnieniem przez ten okres funkcji członka organu, komplementariusza lub wspólnika prowadzącego sprawy tych instytucji lub podmiotów.
 - 4. W zarządzającym ASI ustanawia się radę nadzorczą.
 - 5. Członkiem rady nadzorczej może być osoba, która spełnia warunki określone w ust. 2. Co najmniej połowa członków rady nadzorczej musi spełniać dodatkowo warunek określony w ust. 3 pkt 1.
 - 6. O zmianach w składzie zarządu lub rady nadzorczej zarządzający ASI niezwłocznie powiadamia Komisję, dołączając w przypadku powołania nowego członka tych organów dane osobowe tej osoby wraz z opisem jej kwalifikacji i doświadczeń zawodowych oraz informację z Krajowego Rejestru Karnego. W przypadku zmian w składzie zarządu powiadomienia dokonuje przewodniczący rady nadzorczej lub inna osoba wskazana przez ten organ.
@@ -1780,10 +1776,10 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
   - 1) zarządzanie tą spółką przez zarządzającego ASI nie jest zgodne z przepisami prawa lub zachodzi uzasadnione podejrzenie, że nie będzie zgodne z przepisami prawa, lub
   - 2) zarządzający ASI narusza określone w przepisach prawa warunki dotyczące podjęcia i prowadzenia swojej działalności lub działalności alternatywnej spółki inwestycyjnej lub zachodzi uzasadnione podejrzenie takiego naruszenia.
 - 8. W terminie 20 dni roboczych od dnia otrzymania wszystkich dokumentów i informacji, o których mowa w ust. 5 i 6, Komisja wydaje decyzję, o której mowa w ust. 7, oraz informuje o jej wydaniu na swojej stronie internetowej, albo informuje o możliwości wprowadzenia alternatywnej spółki inwestycyjnej do obrotu.
-- 9. Zarządzający ASI może rozpocząć wprowadzanie alternatywnej spółki inwestycyjnej wskazanej w zawiadomieniu, o którym mowa w ust. 4, do obrotu na terytorium Rzeczypospolitej Polskiej nie wcześniej niż z dniem doręczenia mu informacji, o której mowa w ust. 8.
+- 9. Zarządzający ASI może rozpocząć wprowadzanie alternatywnej spółki inwestycyjnej wskazanej w zawiadomieniu, o którym mowa w ust. 4, do obrotu na terytorium Rzeczypospolitej Polskiej niewcześniej niż z dniem doręczenia mu informacji, o której mowa w ust. 8.
 - 10. Zarządzający ASI jest obowiązany informować Komisję o istotnych zmianach danych zawartych w zawiadomieniu, o którym mowa w ust. 4, i dołączonych do niego dokumentach:
   - 1) w przypadku zmian planowanych – co najmniej na miesiąc przed dokonaniem zmian;
-  - 2) w przypadku zmian nieplanowanych – niezwłocznie, nie później jednak niż w terminie 2 dni roboczych, po powzięciu wiadomości o ich wystąpieniu.
+  - 2) w przypadku zmian nieplanowanych – niezwłocznie, niepóźniej jednak niż w terminie 2 dni roboczych, po powzięciu wiadomości o ich wystąpieniu.
 - 11. Komisja bez zbędnej zwłoki informuje zarządzającego ASI, jeżeli wskutek wprowadzenia planowanej zmiany zarządzanie alternatywną spółką inwestycyjną nie będzie zgodne z przepisami prawa.
 - 12. W przypadku wprowadzenia zmiany, o której mowa w ust. 10 pkt 1, bez wymaganego zawiadomienia Komisji lub w przypadku gdy wskutek wprowadzonej zmiany zarządzanie alternatywną spółką inwestycyjną nie jest zgodne z przepisami prawa lub zarządzający ASI narusza przepisy prawa w pozostałym zakresie, Komisja może, bez względu na zastosowanie sankcji określonych w art. 229a ust. 1 i 3, zakazać dalszego wprowadzania tej spółki do obrotu.
 - 13. Przepisów ust. 5–12 nie stosuje się, w przypadku gdy wprowadzenie alternatywnej spółki inwestycyjnej do obrotu następuje w trybie oferty publicznej, wymagającym złożenia do Komisji prospektu emisyjnego lub memorandum informacyjnego.
@@ -1838,14 +1834,14 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
   - 4) z analizy wniosku i załączonych do niego dokumentów wynika, że podmiot, o którym mowa w ust. 6, może wykonywać powierzone przez zarządzającego ASI czynności z naruszeniem przepisów prawa, zasad uczciwego obrotu lub w sposób nienależycie zabezpieczający interesy inwestorów alternatywnej spółki inwestycyjnej.
 - 11. Zgoda, o której mowa w ust. 7 lub 9, wygasa z chwilą ogłoszenia upadłości, otwarcia likwidacji, połączenia lub podziału podmiotu, o którym mowa w ust. 6.
 - 12. O ogłoszeniu połączenia, podziału, upadłości lub otwarciu likwidacji podmiotu, o którym mowa w ust. 6, podmiot lub jego likwidator niezwłocznie informuje Komisję.
-- 13. Podmiot, o którym mowa w ust. 5 i 6, jest obowiązany poinformować Komisję o zmianie danych, o których mowa w ust. 7 pkt 8 i 9 lub w ust. 9 pkt 8 i 9, oraz o zmianie w dokumentach, o których mowa w ust. 7 pkt 1, 2 i 4–6 lub w ust. 9 pkt 1, 2 i 4–6, nie później niż w terminie 14 dni od dnia powzięcia o nich wiadomości.
+- 13. Podmiot, o którym mowa w ust. 5 i 6, jest obowiązany poinformować Komisję o zmianie danych, o których mowa w ust. 7 pkt 8 i 9 lub w ust. 9 pkt 8 i 9, oraz o zmianie w dokumentach, o których mowa w ust. 7 pkt 1, 2 i 4–6 lub w ust. 9 pkt 1, 2 i 4–6, niepóźniej niż w terminie 14 dni od dnia powzięcia o nich wiadomości.
 - 14. Przekazanie, o którym mowa w art. 45a ust. 4b, i dalsze przekazanie, o którym mowa w art. 45a ust. 4c, wykonywania czynności zarządzania portfelem inwestycyjnym alternatywnej spółki inwestycyjnej lub jego częścią lub ryzykiem alternatywnej spółki inwestycyjnej wymaga uzyskania przez zarządzającego ASI zgody Komisji.
 - 15. Zawarcie umowy, o której mowa w ust. 1, lub umowy, o której mowa w ust. 5 i 6, nie zwalnia zarządzającego ASI z odpowiedzialności wobec alternatywnej spółki inwestycyjnej i jej inwestorów.
 - 16. Za szkody spowodowane niewykonaniem lub nienależytym wykonaniem umowy, o której mowa w ust. 1, zarządzający ASI odpowiada wobec inwestorów alternatywnej spółki inwestycyjnej solidarnie z podmiotem, z którym zawarł umowę, a w przypadku przekazania lub dalszego przekazania wykonywania czynności związanych z działalnością prowadzoną przez zarządzającego ASI innemu podmiotowi – również z tym podmiotem, chyba że szkoda jest wynikiem okoliczności, za które podmioty te nie ponoszą odpowiedzialności.
 
 **Art. 70h.**
 
-- 1. Zarządzający ASI dokonuje wyceny aktywów alternatywnej spółki inwestycyjnej i ustala wartość aktywów netto oraz wartość aktywów netto przypadającą na prawo uczestnictwa, zgodnie z przepisami o rachunkowości, z częstotliwością określoną w regulacjach wewnętrznych ASI, nie rzadziej jednak niż raz w roku, a także w każdym dniu wprowadzania alternatywnej spółki inwestycyjnej do obrotu lub odkupywania praw uczestnictwa tej spółki oraz w przypadku istotnej zmiany wartości jej aktywów. Wycena aktywów alternatywnej spółki inwestycyjnej obejmuje jej aktywa w całości.
+- 1. Zarządzający ASI dokonuje wyceny aktywów alternatywnej spółki inwestycyjnej i ustala wartość aktywów netto oraz wartość aktywów netto przypadającą na prawo uczestnictwa, zgodnie z przepisami o rachunkowości, z częstotliwością określoną w regulacjach wewnętrznych ASI, nierzadziej jednak niż raz w roku, a także w każdym dniu wprowadzania alternatywnej spółki inwestycyjnej do obrotu lub odkupywania praw uczestnictwa tej spółki oraz w przypadku istotnej zmiany wartości jej aktywów. Wycena aktywów alternatywnej spółki inwestycyjnej obejmuje jej aktywa w całości.
 - 2. Zarządzający ASI opracowuje i wdraża zasady i procedury dokonywania wyceny aktywów alternatywnej spółki inwestycyjnej z uwzględnieniem art. 67–72 i art. 74 rozporządzenia 231/2013 oraz zapewnia informowanie inwestorów tej spółki o dokonanych wycenach zgodnie z regulacjami wewnętrznymi ASI.
 - 3. Czynności wyceny aktywów alternatywnej spółki inwestycyjnej przeprowadza:
   - 1) zarządzający ASI, pod warunkiem że zapewniona jest niezależność przeprowadzania wyceny od zarządzania portfelem inwestycyjnym oraz rzetelność jej przeprowadzania, a dodatkowo polityka wynagrodzeń ogranicza występowanie konfliktów interesów, w tym wywieranie wpływu na decyzje pracownika;
@@ -1879,7 +1875,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 - 1. Zarządzający ASI, na wniosek podmiotu innego niż określony w art. 2 pkt 13a lit. a–m oraz w zakresie określonym w takim wniosku, może traktować ten podmiot jak klienta profesjonalnego, pod warunkiem że podmiot ten posiada wiedzę i doświadczenie pozwalające na podejmowanie właściwych decyzji inwestycyjnych oraz właściwą ocenę ryzyka związanego z tymi decyzjami, a także spełnia warunek, o którym mowa w ust. 3. Przed uwzględnieniem wniosku zarządzający ASI ustala wiedzę tego podmiotu o zasadach traktowania klientów profesjonalnych w zakresie, którego wniosek dotyczy.
 - 2. Zarządzający ASI, na wniosek klienta profesjonalnego oraz w zakresie określonym w takim wniosku, może traktować go jak klienta detalicznego. Zarządzający ASI może traktować klienta profesjonalnego jak klienta detalicznego również pomimo braku takiego wniosku w przypadku alternatywnej spółki inwestycyjnej, która uzyskała zezwolenie, o którym mowa w art. 5 ust. 1 rozporządzenia 2015/760.
-- 3. Osoba fizyczna może być uznana za klienta profesjonalnego, jeżeli wartość jej wkładu do alternatywnej spółki inwestycyjnej będzie nie mniejsza niż równowartość w złotych kwoty 60 000 euro.
+- 3. Osoba fizyczna może być uznana za klienta profesjonalnego, jeżeli wartość jej wkładu do alternatywnej spółki inwestycyjnej będzie niemniejsza niż równowartość w złotych kwoty 60 000 euro.
 - 4. Środki na wniesienie przez osobę fizyczną wkładu lub udziału w przypadku, o którym mowa w ust. 3, nie mogą pochodzić z pożyczki, darowizny lub innej umowy o podobnym charakterze zawartej z alternatywną spółką inwestycyjną, zarządzającym ASI lub jednostką powiązaną z tymi podmiotami w rozumieniu przepisów ustawy o rachunkowości.
 - 5. Równowartość w złotych kwoty wyrażonej w euro, o której mowa w ust. 3, ustala się przy zastosowaniu średniego kursu euro ogłoszonego przez Narodowy Bank Polski na dzień wniesienia wkładu lub udziału.
 - 6. Czynność prawna mająca za przedmiot prawa uczestnictwa w alternatywnej spółce inwestycyjnej, prowadząca do przeniesienia tych praw lub uprawnień z nich wynikających na podmiot inny niż inwestor tej alternatywnej spółki inwestycyjnej oraz zarządzający ASI zarządzający tą alternatywną spółką inwestycyjną wymaga wyrażenia zgody w formie pisemnej przez zarządzającego ASI zarządzającego tą alternatywną spółką inwestycyjną. Zarządzający ASI odmawia wyrażenia zgody, jeżeli po dokonaniu weryfikacji podmiot, o którym mowa w zdaniu pierwszym, nie spełnia warunków pozwalających na jego uznanie za klienta profesjonalnego, z uwzględnieniem ust. 3 i 4. Czynność prawna dokonana bez wyrażenia zgody przez zarządzającego ASI jest nieważna.
@@ -1926,8 +1922,8 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 **Art. 70o.**
 
-- 1. Zarządzający ASI jest obowiązany do utrzymywania kapitału własnego na poziomie nie niższym niż 25 % różnicy pomiędzy wartością kosztów ogółem a wartością niektórych kosztów zmiennych poniesionych w poprzednim roku obrotowym, wykazanych w sprawozdaniach przekazywanych Komisji na podstawie art. 225 ust. 2a, a jeżeli zarządzający ASI nie prowadził działalności lub prowadził ją krócej niż rok – na poziomie nie niższym niż 25 % różnicy pomiędzy wartością kosztów ogółem a wartością niektórych kosztów zmiennych określonych w analizie ekonomiczno-finansowej, o której mowa w art. 70s ust. 3 pkt 7.
-- 2. Zarządzający ASI jest obowiązany do utrzymywania kapitału własnego na poziomie nie niższym niż określony w art. 70n ust. 1.
+- 1. Zarządzający ASI jest obowiązany do utrzymywania kapitału własnego na poziomie nieniższym niż 25 % różnicy pomiędzy wartością kosztów ogółem a wartością niektórych kosztów zmiennych poniesionych w poprzednim roku obrotowym, wykazanych w sprawozdaniach przekazywanych Komisji na podstawie art. 225 ust. 2a, a jeżeli zarządzający ASI nie prowadził działalności lub prowadził ją krócej niż rok – na poziomie nieniższym niż 25 % różnicy pomiędzy wartością kosztów ogółem a wartością niektórych kosztów zmiennych określonych w analizie ekonomiczno-finansowej, o której mowa w art. 70s ust. 3 pkt 7.
+- 2. Zarządzający ASI jest obowiązany do utrzymywania kapitału własnego na poziomie nieniższym niż określony w art. 70n ust. 1.
 - 3. Od chwili, gdy wartość aktywów zarządzanych alternatywnych spółek inwestycyjnych przekroczy wyrażoną w złotych równowartość 250 000 000 euro na dzień wystąpienia zdarzenia, zarządzający ASI jest obowiązany niezwłocznie zwiększyć poziom kapitału własnego o kwotę dodatkową stanowiącą 0,02 % różnicy między sumą wartości aktywów tych spółek a kwotą stanowiącą równowartość w złotych 250 000 000 euro.
 - 4. Zarządzający ASI nie ma obowiązku zwiększenia poziomu kapitału własnego, o którym mowa w ust. 3, jeżeli suma kapitału początkowego i kwoty dodatkowej, o których mowa w ust. 2 i 3, przekroczy wyrażoną w złotych równowartość 10 000 000 euro.
 - 5. Równowartość w złotych kwot wyrażonych w euro, o których mowa w ust. 3 i 4, ustala się przy zastosowaniu średniego kursu ogłoszonego przez Narodowy Bank Polski na ostatni dzień roboczy poprzedzający dzień wystąpienia zdarzenia.
@@ -1949,13 +1945,13 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 2. Środki na pokrycie kapitału zakładowego zewnętrznie zarządzającego ASI lub na nabycie akcji nie mogą pochodzić z pożyczki lub kredytu.
 - 3. Środki na pokrycie kapitału zakładowego wewnętrznie zarządzającego ASI, do wysokości określonej w art. 70o ust. 1, lub na nabycie akcji nie mogą pochodzić z pożyczki lub kredytu.
 
-*Zmiana od 18.02.2027 r. (Dz. U. 2026 poz. 176): przepis uchylający ust. 4 w art. 70q*
+*Przepis w art. 70q wejdzie w życie z dn. 18.02.2027 r. poz. 176).*
 
-- 4. ~~[Akcje zarządzającego ASI mogą być wyłącznie imienne, chyba że są zdematerializowane.]~~
+- 4. ~~[Akcje zarządzającego ASI mogą być wyłącznie imienne, chyba że są uchylający ust. 4 zdematerializowane.]~~
 
 **Art. 70r.**
 
-- 1. Zarządzający ASI zawiadamia Komisję o istotnych zmianach w strukturze akcjonariuszy.
+- 1. Zarządzający ASI zawiadamia Komisję o istotnych zmianach(Dz. U. z 2026 r. w strukturze akcjonariuszy.
 - 2. Zawiadomienie, o którym mowa w ust. 1, obejmuje wskazanie firmy (nazwy), siedziby i adresu albo danych osobowych podmiotu, którego udział w ogólnej liczbie głosów na walnym zgromadzeniu lub w kapitale zakładowym, w związku z nabyciem lub objęciem akcji, przekroczył odpowiednio 10 %, 33 % lub 50 % albo, w związku ze zbyciem akcji, spadł poniżej takiego progu.
 - 3. Jeżeli jest to uzasadnione potrzebą ostrożnego i stabilnego zarządzania zarządzającym ASI, z uwagi na ocenę sytuacji finansowej podmiotu, który uzyskał prawo wykonywania głosu na walnym zgromadzeniu na poziomach określonych w ust. 2, lub z uwagi na możliwy wpływ tego podmiotu na zarządzającego ASI, Komisja może, w drodze decyzji:
   - 1) nakazać zaprzestanie wywierania takiego wpływu, wskazując termin oraz warunki i zakres podjęcia stosownych czynności, lub
@@ -2046,7 +2042,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 2. Zarządzający ASI może wprowadzić zmiany wskazane w powiadomieniu, o którym mowa w ust. 1, jeżeli Komisja w terminie miesiąca od otrzymania powiadomienia nie zgłosi sprzeciwu wobec wprowadzenia zmiany albo wobec jej zakresu.
 - 3. Komisja zgłasza sprzeciw, o którym mowa w ust. 2, w drodze decyzji, w przypadku gdy planowana zmiana byłaby sprzeczna z przepisami prawa lub prowadziłaby do wykonywania przez zarządzającego ASI działalności z naruszeniem zasad uczciwego obrotu, w sposób nienależycie zabezpieczający interes inwestorów alternatywnej spółki inwestycyjnej lub w sposób niezapewniający ostrożnego i stabilnego zarządzania alternatywnymi spółkami inwestycyjnymi przez zarządzającego ASI.
 - 4. Decyzja, o której mowa w ust. 3, jest natychmiast wykonalna.
-- 5. W przypadkach uzasadnionych zakresem lub stopniem złożoności planowanej zmiany termin określony w ust. 2 może być przedłużony, jeżeli przed jego upływem Komisja powiadomi zarządzającego ASI o przedłużeniu, nie więcej jednak niż o miesiąc.
+- 5. W przypadkach uzasadnionych zakresem lub stopniem złożoności planowanej zmiany termin określony w ust. 2 może być przedłużony, jeżeli przed jego upływem Komisja powiadomi zarządzającego ASI o przedłużeniu, niewięcej jednak niż o miesiąc.
 
 **Art. 70w.**
 
@@ -2137,10 +2133,10 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
   - 1) ogłoszenia upadłości zarządzającego ASI lub otwarcia jego likwidacji;
   - 1a) wykreślenia zarządzającego ASI z rejestru przedsiębiorców Krajowego Rejestru Sądowego;
 
-*Zmiana od 11.02.2027 r. (Dz. U. 2026 poz. 1074): przepis uchylający pkt 1b w ust. 1 w art. 70zf*
+*Przepis w ust. 1 w art. życie z dn. U. z 2026 r. poz.*
 
-  - 1b) ~~[nieuiszczenia opłaty za wpis do rejestru zarządzających ASI, powiększonej o należne odsetki, w terminie 6 miesięcy od dnia doręczenia pisma informującego o wpisie do rejestru zarządzających ASI oraz wysokości związanej z tym opłaty;]~~
-  - 1c) nieuiszczenia rocznej opłaty na pokrycie kosztów nadzoru nad rynkiem kapitałowym, o której mowa w art. 236 ust. 2g, powiększonej o należne odsetki, w terminie 6 miesięcy od dnia powstania obowiązku uiszczenia tej opłaty;
+  - 1b) ~~[nieuiszczenia opłaty za wpis do rejestru zarządzających ASI, powiększonej o należne odsetki, w terminie 6 miesięcy od dnia doręczenia pisma informującegouchylający pkt 1b o wpisie do rejestru zarządzających ASI oraz wysokości związanej z tym opłaty;]~~ 70zf wejdzie w
+  - 1c) nieuiszczenia rocznej opłaty na pokrycie kosztów nadzoru nad rynkiem 11.02.2027 r. (Dz. kapitałowym, o której mowa w art. 236 ust. 2g, powiększonej o należne odsetki, 1074). w terminie 6 miesięcy od dnia powstania obowiązku uiszczenia tej opłaty;
   - 1d) nieprzekazania sprawozdania okresowego, o którym mowa w art. 222c ust. 1, uwzględniającego informacje określone w art. 222e ust. 1, w terminie 6 miesięcy od dnia upływu terminu na przekazanie tego sprawozdania;
   - 2) niewykonywania działalności zarządzania ASI przez okres kolejnych 12 miesięcy;
   - 3) wydania zgodnie z art. 70ze ust. 3 albo art. 229a ust. 2 ostatecznej decyzji o wykreśleniu zarządzającego ASI z rejestru zarządzających ASI;
@@ -2148,11 +2144,12 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
   - 5) poinformowania Komisji przez zarządzającego ASI o zaprzestaniu wykonywania działalności zarządzania alternatywnymi spółkami inwestycyjnymi w związku z niemającym charakteru tymczasowego przekroczeniem progu, o którym mowa w art. 70ze ust. 2.
 - 2. Na wniosek zarządzającego ASI, który nie zarządza żadną alternatywną spółką inwestycyjną, Komisja wykreśla go z rejestru zarządzających ASI przed upływem terminu określonego w ust. 1 pkt 2.
 
-*Zmiana od 11.02.2027 r. (Dz. U. 2026 poz. 1074): zmiana w ust. 3 w art. 70zf*
+*Zmiana od 11.02.2027 r.: zmiana w ust. 3*
 
-- 3. W przypadku wykreślenia zarządzającego ASI z rejestru zarządzających ASI zgodnie z ~~[ust. 1 pkt 1–3]~~ **<ust. 1 pkt 1, 1a lub 1c–3>** przepisy art. 70x ust. 3 i 4 oraz art. 70y stosuje się odpowiednio.
+- 3. ~~[W przypadku wykreślenia zarządzającego ASI z rejestru zarządzających ASI zgodnie z ust. 1 pkt 1–3 przepisy art. 70x ust. 3 i 4 oraz art. 70y stosuje się odpowiednio.]~~
+- 3. **<W przypadku wykreślenia zarządzającego ASI z rejestru zarządzających ASI zgodnie z ust. 1 pkt 1, 1a lub 1c–3 przepisy art. 70x ust. 3 i 4w art. 70zf oraz art. 70y stosuje się odpowiednio.>**
 
-**Art. 70zg.** Minister właściwy do spraw instytucji finansowych określi, w drodze rozporządzenia, sposób prowadzenia rejestru zarządzających ASI przez Komisję, w tym sposób dokonywania wpisów oraz tryb jego udostępniania, uwzględniając zapewnienie sprawności postępowania.
+**Art. 70zg.** Minister właściwy do spraw instytucji finansowych określi, w drodzepoz. 1074). rozporządzenia, sposób prowadzenia rejestru zarządzających ASI przez Komisję, w tym sposób dokonywania wpisów oraz tryb jego udostępniania, uwzględniając zapewnienie sprawności postępowania.
 
 ### Rozdział 4 **(uchylony)**
 
@@ -2180,7 +2177,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 **Art. 70zk.**
 
 - 1. Towarzystwo i zarządzający ASI każdorazowo zawiadamiają Komisję o osiągnięciu lub przekroczeniu przez zarządzany fundusz, który posiada, nabywa lub zbywa udziały lub akcje w spółce nienotowanej na rynku regulowanym, progu odpowiednio 10 %, 20 %, 30 %, 50 % lub 75 % głosów w ogólnej liczbie głosów w tej spółce oraz o obniżeniu udziału w ogólnej liczbie głosów poniżej tych progów.
-- 2. Zawiadomienie, o którym mowa w ust. 1, składa się niezwłocznie, nie później jednak niż w terminie 10 dni roboczych od dnia, w którym towarzystwo albo zarządzający ASI dowiedzieli się o zmianie udziału w ogólnej liczbie głosów.
+- 2. Zawiadomienie, o którym mowa w ust. 1, składa się niezwłocznie, niepóźniej jednak niż w terminie 10 dni roboczych od dnia, w którym towarzystwo albo zarządzający ASI dowiedzieli się o zmianie udziału w ogólnej liczbie głosów.
 
 **Art. 70zl.**
 
@@ -2270,8 +2267,8 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 1. Depozytariusz jest obowiązany do wytoczenia powództwa na rzecz uczestników funduszu przeciwko towarzystwu z tytułu szkody spowodowanej niewykonaniem lub nienależytym wykonaniem obowiązków w zakresie zarządzania funduszem i jego reprezentacji, a w przypadku gdy na podstawie umowy, o której mowa w art. 4 ust. 1a albo 1b, funduszem inwestycyjnym zarządza i prowadzi jego sprawy spółka zarządzająca albo zarządzający z UE – przeciwko tej spółce albo przeciwko temu zarządzającemu z UE z tytułu szkody spowodowanej niewykonaniem lub nienależytym wykonaniem obowiązków w zakresie zarządzania tym funduszem i prowadzenia jego spraw należącym odpowiednio do kompetencji spółki zarządzającej albo zarządzającego z UE zgodnie z art. 272c ust. 1 albo z art. 276e ust. 1.
 - 2. Depozytariusz wytacza powództwo, o którym mowa w ust. 1, na wniosek uczestnika funduszu.
 - 3. Depozytariusz może udzielić pełnomocnictwa procesowego adwokatowi lub radcy prawnemu.
-- 4. Z uwzględnieniem art. 98 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568, z późn. zm.), koszty procesu ponosi uczestnik funduszu, z wyjątkiem kosztów zastępstwa procesowego uczestnika, które w przypadku przegrania procesu ponosi depozytariusz.
-- 5. W przypadku gdy depozytariusz stwierdzi brak podstaw do wytoczenia powództwa, jest obowiązany zawiadomić o tym uczestnika, nie później niż w terminie trzech tygodni od dnia złożenia wniosku przez uczestnika.
+- 4. Z uwzględnieniem art. 98 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473, 830, 1003, 1046 i 1296), koszty procesu ponosi uczestnik funduszu, z wyjątkiem kosztów zastępstwa procesowego uczestnika, które w przypadku przegrania procesu ponosi depozytariusz.
+- 5. W przypadku gdy depozytariusz stwierdzi brak podstaw do wytoczenia powództwa, jest obowiązany zawiadomić o tym uczestnika, niepóźniej niż w terminie trzech tygodni od dnia złożenia wniosku przez uczestnika.
 - 6. Jeżeli z wnioskiem, o którym mowa w ust. 2, wystąpiło kilku uczestników funduszu inwestycyjnego, a szkoda każdego z uczestników spowodowana jest niewykonaniem lub nienależytym wykonaniem tych samych obowiązków towarzystwa, spółki zarządzającej albo zarządzającego z UE, i w ocenie depozytariusza zasadne jest wytoczenie powództwa także w imieniu innych uczestników funduszu, depozytariusz ogłasza zgodnie z określonym w statucie funduszu sposobem podawania informacji do publicznej wiadomości oraz na swojej stronie internetowej o zamiarze wytoczenia powództwa, o którym mowa w ust. 1, oraz o możliwości zgłaszania przez uczestników depozytariuszowi wniosków o wytoczenie takiego powództwa w terminie 2 miesięcy od dnia ogłoszenia.
 - 7. Depozytariusz może żądać od towarzystwa, a w przypadku gdy na podstawie umowy, o której mowa w art. 4 ust. 1a albo 1b, funduszem inwestycyjnym zarządza i prowadzi jego sprawy spółka zarządzająca albo zarządzający z UE – od spółki zarządzającej albo zarządzającego z UE, podmiotów, o których mowa w art. 45a lub art. 46, podmiotu, któremu zlecono prowadzenie ksiąg rachunkowych funduszu lub dokonywanie wyceny aktywów funduszu, biegłego rewidenta funduszu, agenta emisji prowadzącego zgodnie z art. 7a ustawy o obrocie instrumentami finansowymi ewidencję osób uprawnionych z certyfikatów inwestycyjnych oraz podmiotu prowadzącego rejestr uczestników albo ewidencję uczestników funduszu, albo rachunki papierów wartościowych albo rachunki zbiorcze, na których zapisywane są certyfikaty inwestycyjne, informacji niezbędnych do wytoczenia powództwa, o którym mowa w ust. 1.
 
@@ -2307,7 +2304,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 5. Depozytariusz może zwolnić się od odpowiedzialności, jeżeli wykaże, z uwzględnieniem art. 101 rozporządzenia 231/2013 – w przypadku specjalistycznego funduszu inwestycyjnego otwartego i funduszu inwestycyjnego zamkniętego, że utrata instrumentu finansowego lub aktywa funduszu nastąpiła z przyczyn od niego niezależnych.
 - 6. Uczestnicy funduszu mogą dochodzić roszczeń od depozytariusza bezpośrednio lub po udzieleniu towarzystwu pełnomocnictwa za jego pośrednictwem.
 
-**Art. 76.** Fundusz inwestycyjny lub depozytariusz mogą rozwiązać umowę o wykonywanie funkcji depozytariusza funduszu inwestycyjnego, za wypowiedzeniem, w terminie nie krótszym niż 6 miesięcy. O wypowiedzeniu umowy wypowiadający zawiadamia niezwłocznie Komisję.
+**Art. 76.** Fundusz inwestycyjny lub depozytariusz mogą rozwiązać umowę o wykonywanie funkcji depozytariusza funduszu inwestycyjnego, za wypowiedzeniem, w terminie niekrótszym niż 6 miesięcy. O wypowiedzeniu umowy wypowiadający zawiadamia niezwłocznie Komisję.
 
 **Art. 77.** Jeżeli depozytariusz nie wykonuje obowiązków określonych w umowie o wykonywanie funkcji depozytariusza funduszu inwestycyjnego albo wykonuje je nienależycie, fundusz inwestycyjny może rozwiązać umowę, za wypowiedzeniem, w terminie krótszym niż 6 miesięcy. O wypowiedzeniu umowy fundusz zawiadamia niezwłocznie Komisję.
 
@@ -2373,7 +2370,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 2. Depozytariusz wytacza powództwo, o którym mowa w ust. 1, na wniosek klienta detalicznego.
 - 3. Depozytariusz może udzielić pełnomocnictwa procesowego adwokatowi lub radcy prawnemu.
 - 4. Z uwzględnieniem art. 98 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, koszty procesu ponosi klient detaliczny, z wyjątkiem kosztów zastępstwa procesowego tego klienta, które w przypadku przegrania procesu ponosi depozytariusz.
-- 5. W przypadku gdy depozytariusz stwierdzi brak podstaw do wytoczenia powództwa, jest obowiązany zawiadomić o tym klienta detalicznego, nie później niż w terminie trzech tygodni od dnia złożenia wniosku przez tego klienta.
+- 5. W przypadku gdy depozytariusz stwierdzi brak podstaw do wytoczenia powództwa, jest obowiązany zawiadomić o tym klienta detalicznego, niepóźniej niż w terminie trzech tygodni od dnia złożenia wniosku przez tego klienta.
 - 6. Jeżeli z wnioskiem, o którym mowa w ust. 2, wystąpiło kilku klientów detalicznych alternatywnej spółki inwestycyjnej, o której mowa w ust. 1, a szkoda każdego z klientów detalicznych spowodowana jest niewykonaniem lub nienależytym wykonaniem tych samych obowiązków zarządzającego ASI albo zarządzającego z UE, i w ocenie depozytariusza zasadne jest wytoczenie powództwa także w imieniu innych klientów detalicznych tej alternatywnej spółki inwestycyjnej, depozytariusz ogłasza na swojej stronie internetowej informację o zamiarze wytoczenia powództwa, o którym mowa w ust. 1, oraz możliwości zgłaszania przez klientów detalicznych depozytariuszowi wniosków o wytoczenie takiego powództwa w terminie 2 miesięcy od dnia ogłoszenia.
 - 7. Depozytariusz może żądać od zarządzającego ASI lub zarządzającego z UE, podmiotów, o których mowa w art. 70g, podmiotu, któremu zlecono prowadzenie ksiąg rachunkowych alternatywnej spółki inwestycyjnej lub dokonywanie wyceny aktywów alternatywnej spółki inwestycyjnej oraz biegłego rewidenta alternatywnej spółki inwestycyjnej informacji niezbędnych do wytoczenia powództwa, o którym mowa w ust. 1.
 
@@ -2415,7 +2412,9 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
   - 3) wybór przedsiębiorcy lub przedsiębiorcy zagranicznego, któremu powierzył wykonywanie czynności, został dokonany przy zachowaniu należytej staranności;
   - 4) przedsiębiorca lub przedsiębiorca zagraniczny, któremu powierzył wykonywanie czynności, stale spełnia następujące warunki:
     - a) stosuje rozwiązania techniczne i organizacyjne niezbędne do prawidłowego wykonania umowy, proporcjonalne do charakteru aktywów, które zostały mu powierzone,
-    - b) jeżeli powierzono mu przechowywanie aktywów, o których mowa w art. 72b ust. 1 albo art. 81e ust. 1 – posiada zezwolenie na wykonywanie czynności, o których mowa w art. 69 ust. 4 pkt 1 ustawy o obrocie instrumentami finansowymi, a w przypadku przedsiębiorcy zagranicznego – posiada zezwolenie na wykonywanie czynności w zakresie przedmiotu umowy, udzielone przez właściwy organ nadzoru w państwie macierzystym, o ile jest ono wymagane, i podlega w tym zakresie nadzorowi tego organu,
+    - b) jeżeli powierzono mu przechowywanie aktywów, o których mowa w art. 72b ust. 1 albo art. 81e ust. 1 – posiada zezwolenie na wykonywanie czynności, o których mowa w art. 69 ust. 4 pkt 1 ustawy o obrocie instrumentami finansowymi, a w przypadku przedsiębiorcy zagranicznego
+      umowy, udzielone przez właściwy organ nadzoru w państwie macierzystym, o ile jest ono wymagane, i podlega w tym zakresie nadzorowi tego organu,
+      - – posiada zezwolenie na wykonywanie czynności w zakresie przedmiotu
     - c) przechowuje aktywa odpowiednio funduszu inwestycyjnego albo alternatywnej spółki inwestycyjnej odrębnie i w sposób umożliwiający niezwłoczną identyfikację danych aktywów jako aktywów danego funduszu albo spółki,
     - d) nie wykorzystuje aktywów funduszu inwestycyjnego albo alternatywnej spółki inwestycyjnej we własnym imieniu i na własny rachunek,
     - e) przestrzega zasad działania depozytariusza określonych w art. 9 ust. 2 i art. 10, a także odpowiednio w art. 72 ust. 4 i art. 72b ust. 1–4 oraz w art. 81c ust. 3 i art. 81e ust. 1–4;
@@ -2493,12 +2492,12 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 **Art. 84.**
 
-- 1. Fundusz inwestycyjny otwarty zbywa i odkupuje jednostki uczestnictwa z częstotliwością określoną w statucie funduszu, nie rzadziej jednak niż raz na 7 dni.
+- 1. Fundusz inwestycyjny otwarty zbywa i odkupuje jednostki uczestnictwa z częstotliwością określoną w statucie funduszu, nierzadziej jednak niż raz na 7 dni.
 - 2. Statut funduszu inwestycyjnego może określać wartość aktywów netto, po której przekroczeniu fundusz może zawiesić zbywanie jednostek uczestnictwa. W takim przypadku statut funduszu określi warunki wznowienia zbywania jednostek uczestnictwa.
 - 3. Fundusz inwestycyjny może zawiesić zbywanie jednostek uczestnictwa na 2 tygodnie, jeżeli nie można dokonać wiarygodnej wyceny istotnej części aktywów funduszu z przyczyn niezależnych od funduszu.
 - 4. W przypadku, o którym mowa w ust. 3, za zgodą i na warunkach określonych przez Komisję zbywanie jednostek uczestnictwa może zostać zawieszone na okres dłuższy niż 2 tygodnie, nieprzekraczający jednak 2 miesięcy.
 
-**Art. 85.** Z częstotliwością określoną w statucie, nie rzadziej jednak niż w każdym dniu zbywania lub odkupywania jednostek uczestnictwa, fundusz inwestycyjny otwarty dokonuje:
+**Art. 85.** Z częstotliwością określoną w statucie, nierzadziej jednak niż w każdym dniu zbywania lub odkupywania jednostek uczestnictwa, fundusz inwestycyjny otwarty dokonuje:
 
 - 1) wyceny aktywów funduszu;
 - 2) ustalenia wartości aktywów netto funduszu;
@@ -2639,8 +2638,8 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 - 1. Fundusz inwestycyjny otwarty, z zastrzeżeniem ust. 2, 4–7, art. 94 i 94a oraz art. 101, może lokować aktywa funduszu wyłącznie w:
   - 1) papiery wartościowe emitowane, poręczone lub gwarantowane przez Skarb Państwa lub Narodowy Bank Polski, papiery wartościowe i instrumenty rynku pieniężnego dopuszczone do obrotu na rynku regulowanym na terytorium Rzeczypospolitej Polskiej lub w państwie członkowskim, a także na rynku zorganizowanym niebędącym rynkiem regulowanym w Rzeczypospolitej Polskiej lub innym państwie członkowskim oraz na rynku zorganizowanym w państwie należącym do OECD innym niż Rzeczpospolita Polska i państwo członkowskie, pod warunkiem, że statut funduszu wskazuje ten rynek;
-  - 2) papiery wartościowe i instrumenty rynku pieniężnego będące przedmiotem oferty publicznej, jeżeli warunki emisji lub pierwszej oferty publicznej zakładają złożenie wniosku o dopuszczenie do obrotu, o którym mowa w pkt 1, oraz gdy dopuszczenie do tego obrotu jest zapewnione w okresie nie dłuższym niż rok od dnia, w którym po raz pierwszy nastąpi zaoferowanie tych papierów lub instrumentów, pod warunkiem że statut funduszu przewiduje dokonywanie takich lokat;
-  - 3) depozyty w bankach krajowych lub instytucjach kredytowych, o terminie zapadalności nie dłuższym niż rok, płatne na żądanie lub które można wycofać przed terminem zapadalności, z zastrzeżeniem ust. 3;
+  - 2) papiery wartościowe i instrumenty rynku pieniężnego będące przedmiotem oferty publicznej, jeżeli warunki emisji lub pierwszej oferty publicznej zakładają złożenie wniosku o dopuszczenie do obrotu, o którym mowa w pkt 1, oraz gdy dopuszczenie do tego obrotu jest zapewnione w okresie niedłuższym niż rok od dnia, w którym po raz pierwszy nastąpi zaoferowanie tych papierów lub instrumentów, pod warunkiem że statut funduszu przewiduje dokonywanie takich lokat;
+  - 3) depozyty w bankach krajowych lub instytucjach kredytowych, o terminie zapadalności niedłuższym niż rok, płatne na żądanie lub które można wycofać przed terminem zapadalności, z zastrzeżeniem ust. 3;
   - 4) instrumenty rynku pieniężnego inne niż określone w pkt 1 i 2, jeżeli instrumenty te lub ich emitent podlegają regulacjom mającym na celu ochronę inwestorów i oszczędności oraz są:
     - a) emitowane, poręczone lub gwarantowane przez Skarb Państwa, Narodowy Bank Polski, jednostkę samorządu terytorialnego, właściwe centralne, regionalne lub lokalne władze publiczne państwa członkowskiego, albo przez bank centralny państwa członkowskiego, Europejski Bank Centralny, Unię Europejską lub Europejski Bank Inwestycyjny, państwo inne niż państwo członkowskie, albo, w przypadku państwa federalnego, przez jednego z członków federacji, albo przez organizację międzynarodową, do której należy co najmniej jedno państwo członkowskie, lub
     - b) emitowane, poręczone lub gwarantowane przez podmiot podlegający nadzorowi właściwego organu nadzoru nad rynkiem finansowym, zgodnie z kryteriami określonymi prawem wspólnotowym, albo przez podmiot podlegający i stosujący się do zasad, które są co najmniej tak rygorystyczne, jak określone prawem wspólnotowym, lub
@@ -2750,7 +2749,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 **Art. 97.**
 
 - 1. Fundusz inwestycyjny otwarty, z zastrzeżeniem ust. 2–4, nie może lokować więcej niż 25 % wartości aktywów funduszu w:
-  - 1) listy zastawne wyemitowane przez jeden bank hipoteczny w rozumieniu ustawy z dnia 29 sierpnia 1997 r. o listach zastawnych i bankach hipotecznych (Dz. U. z 2023 r. poz. 110) lub
+  - 1) listy zastawne wyemitowane przez jeden bank hipoteczny w rozumieniu ustawy z dnia 29 sierpnia 1997 r. o listach zastawnych i bankach hipotecznych (Dz. U. z 2023 r. poz. 110 oraz z 2026 r. poz. 644) lub
   - 2) dłużne papiery wartościowe wyemitowane:
     - a) przed dniem 8 lipca 2022 r. przez jedną instytucję kredytową, która podlega szczególnemu nadzorowi publicznemu mającemu na celu ochronę posiadaczy tych papierów wartościowych, pod warunkiem że kwoty uzyskane z emisji tych papierów wartościowych są inwestowane przez emitenta w aktywa, które w całym okresie do dnia wykupu zapewniają spełnienie wszystkich świadczeń pieniężnych wynikających z tych papierów wartościowych oraz w przypadku niewypłacalności emitenta zapewniają pierwszeństwo w odzyskaniu wszystkich świadczeń pieniężnych wynikających z tych papierów wartościowych,
     - b) od dnia 8 lipca 2022 r. przez jedną instytucję kredytową zgodnie z przepisami państwa członkowskiego wdrażającymi dyrektywę Parlamentu Europejskiego i Rady (UE) 2019/2162 z dnia 27 listopada 2019 r. w sprawie emisji obligacji zabezpieczonych i nadzoru publicznego nad obligacjami zabezpieczonymi oraz zmieniającą dyrektywy 2009/65/WE i 2014/59/UE (Dz. Urz. UE L 328 z 18.12.2019, str. 29) i zabezpieczone aktywami stanowiącymi zabezpieczenie, w rozumieniu przepisów tej dyrektywy, względem których nabywcom tych papierów wartościowych bezpośrednio przysługuje pierwszeństwo w odzyskaniu świadczeń wynikających z tych papierów wartościowych.
@@ -2765,7 +2764,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 2. Fundusz może lokować do 20 % wartości aktywów łącznie w papiery wartościowe lub instrumenty rynku pieniężnego wyemitowane przez podmioty należące do grupy kapitałowej, o której mowa w ust. 1, jeżeli statut funduszu tak stanowi.
 - 3. W przypadku, o którym mowa w ust. 2, fundusz nie może lokować więcej niż 5 % wartości aktywów funduszu w papiery wartościowe lub instrumenty rynku pieniężnego wyemitowane przez jeden podmiot należący do grupy kapitałowej, o której mowa w ust. 1.
 - 4. Limit, o którym mowa w ust. 3, może być zwiększony do 10 % wartości aktywów funduszu, jeżeli statut funduszu tak stanowi.
-- 5. Łączna wartość lokat funduszu w papiery wartościowe i instrumenty rynku pieniężnego, w których fundusz ulokował ponad 5 % wartości aktywów funduszu, nie więcej jednak niż 10 %, wyemitowane przez podmioty należące do grupy kapitałowej, o której mowa w ust. 1, oraz inne podmioty, nie może przekroczyć 40 % wartości aktywów funduszu.
+- 5. Łączna wartość lokat funduszu w papiery wartościowe i instrumenty rynku pieniężnego, w których fundusz ulokował ponad 5 % wartości aktywów funduszu, niewięcej jednak niż 10 %, wyemitowane przez podmioty należące do grupy kapitałowej, o której mowa w ust. 1, oraz inne podmioty, nie może przekroczyć 40 % wartości aktywów funduszu.
 
 **Art. 99.**
 
@@ -2782,7 +2781,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 **Art. 101.**
 
 - 1. Fundusz inwestycyjny otwarty może nabywać:
-  – pod warunkiem że nie więcej niż 10 % wartości aktywów tych funduszy inwestycyjnych otwartych, funduszy portfelowych, o których mowa w art. 179 ust. 1, funduszy zagranicznych lub instytucji może być, zgodnie z ich statutem lub regulaminem, zainwestowana łącznie w jednostki uczestnictwa innych funduszy inwestycyjnych otwartych, certyfikaty inwestycyjne innych funduszy portfelowych, o których mowa w art. 179 ust. 1, oraz tytuły uczestnictwa innych funduszy zagranicznych i instytucji wspólnego inwestowania.
+  – pod warunkiem że niewięcej niż 10 % wartości aktywów tych funduszy inwestycyjnych otwartych, funduszy portfelowych, o których mowa w art. 179 ust. 1, funduszy zagranicznych lub instytucji może być, zgodnie z ich statutem lub regulaminem, zainwestowana łącznie w jednostki uczestnictwa innych funduszy inwestycyjnych otwartych, certyfikaty inwestycyjne innych funduszy portfelowych, o których mowa w art. 179 ust. 1, oraz tytuły uczestnictwa innych funduszy zagranicznych i instytucji wspólnego inwestowania.
   - 1) jednostki uczestnictwa innych funduszy inwestycyjnych otwartych mających siedzibę na terytorium Rzeczypospolitej Polskiej;
   - 1a) certyfikaty inwestycyjne emitowane przez fundusze portfelowe, o których mowa w art. 179 ust. 1, mające siedzibę na terytorium Rzeczypospolitej Polskiej;
   - 2) tytuły uczestnictwa emitowane przez fundusze zagraniczne;
@@ -2807,7 +2806,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 1a. Pożyczka, o której mowa w ust. 1, może zostać udzielona pod warunkiem, że:
   - 1) fundusz otrzyma zabezpieczenie w środkach pieniężnych, papierach wartościowych lub prawach majątkowych, w które fundusz może lokować zgodnie z polityką inwestycyjną określoną w statucie;
   - 2) wartość zabezpieczenia, wyceniona według metody przyjętej przez fundusz dla wyceny aktywów funduszu, będzie co najmniej równa wartości pożyczonych papierów wartościowych w każdym dniu wyceny aktywów funduszu do dnia zwrotu pożyczonych papierów wartościowych;
-  - 3) pożyczka zostanie udzielona na okres nie dłuższy niż 12 miesięcy;
+  - 3) pożyczka zostanie udzielona na okres niedłuższy niż 12 miesięcy;
   - 4) zabezpieczenie mogące być przedmiotem zapisu na rachunkach funduszu będzie ewidencjonowane na rachunkach funduszu, a zabezpieczenie niemogące być przedmiotem zapisu na rachunkach funduszu będzie udokumentowane przez złożenie u depozytariusza prowadzącego rejestr aktywów funduszu odpowiednich dokumentów potwierdzających ustanowienie zabezpieczenia; w przypadku pożyczek udzielanych w ramach systemu zabezpieczenia płynności rozliczeń zabezpieczenie będzie ewidencjonowane na zasadach określonych w regulaminie, o którym mowa w:
     - a) art. 50 ust. 1 ustawy o obrocie instrumentami finansowymi – w przypadku Krajowego Depozytu Papierów Wartościowych Spółka Akcyjna,
     - b) art. 48 ust. 15 ustawy o obrocie instrumentami finansowymi – w przypadku spółki, której Krajowy Depozyt Papierów Wartościowych Spółka Akcyjna przekazał wykonywanie czynności z zakresu zadań, o których mowa w art. 48 ust. 2 ustawy o obrocie instrumentami finansowymi,
@@ -2846,7 +2845,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
   - 4) nabywać papierów wartościowych lub zbywalnych praw majątkowych, reprezentujących prawa do metali szlachetnych.
 - 2. Fundusz inwestycyjny otwarty nie może:
   - 1) lokować aktywów funduszu w papiery wartościowe i wierzytelności towarzystwa będącego organem tego funduszu lub spółki zarządzającej, która zarządza tym funduszem i prowadzi jego sprawy, ich akcjonariuszy oraz podmiotów będących podmiotami dominującymi lub zależnymi w stosunku do tego towarzystwa lub spółki zarządzającej lub ich akcjonariuszy;
-  - 2) zawierać umów, których przedmiotem są papiery wartościowe i wierzytelności pieniężne, o terminie wymagalności nie dłuższym niż rok, z:
+  - 2) zawierać umów, których przedmiotem są papiery wartościowe i wierzytelności pieniężne, o terminie wymagalności niedłuższym niż rok, z:
     - a) członkami organów towarzystwa lub spółki zarządzającej,
     - b) osobami zatrudnionymi w towarzystwie lub spółce zarządzającej,
     - c) osobami wyznaczonymi przez depozytariusza do wykonywania obowiązków określonych w umowie o wykonywanie funkcji depozytariusza funduszu inwestycyjnego,
@@ -2876,7 +2875,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 - 1. W razie śmierci uczestnika funduszu inwestycyjnego otwartego, fundusz jest obowiązany na żądanie:
   - 1) osoby, która przedstawi rachunki stwierdzające wysokość poniesionych przez nią wydatków związanych z pogrzebem uczestnika – odkupić jednostki uczestnictwa uczestnika zapisane w rejestrze uczestników funduszu, do wartości nieprzekraczającej kosztów urządzenia pogrzebu zgodnie ze zwyczajami przyjętymi w danym środowisku, oraz wypłacić tej osobie kwotę uzyskaną z tego odkupienia;
-  - 2) osoby, którą uczestnik wskazał funduszowi w pisemnej dyspozycji – odkupić jednostki uczestnictwa uczestnika zapisane w rejestrze uczestników funduszu do wartości nie wyższej niż przypadające na ostatni miesiąc przed śmiercią uczestnika funduszu dwudziestokrotne przeciętne miesięczne wynagrodzenie w sektorze przedsiębiorstw bez wypłat nagród z zysku, ogłaszane przez Prezesa Głównego Urzędu Statystycznego, oraz nieprzekraczającej łącznej wartości jednostek uczestnictwa zapisanych w rejestrze uczestnika, oraz wypłacić tej osobie kwotę uzyskaną z tego odkupienia.
+  - 2) osoby, którą uczestnik wskazał funduszowi w pisemnej dyspozycji – odkupić jednostki uczestnictwa uczestnika zapisane w rejestrze uczestników funduszu do wartości niewyższej niż przypadające na ostatni miesiąc przed śmiercią uczestnika funduszu dwudziestokrotne przeciętne miesięczne wynagrodzenie w sektorze przedsiębiorstw bez wypłat nagród z zysku, ogłaszane przez Prezesa Głównego Urzędu Statystycznego, oraz nieprzekraczającej łącznej wartości jednostek uczestnictwa zapisanych w rejestrze uczestnika, oraz wypłacić tej osobie kwotę uzyskaną z tego odkupienia.
 - 2. Przepis ust. 1 nie dotyczy jednostek uczestnictwa zapisanych we wspólnym rejestrze uczestnika i innej osoby.
 - 3. Kwoty oraz jednostki uczestnictwa niewykupione przez fundusz, odpowiednio do wartości, o których mowa w ust. 1, nie wchodzą do spadku po uczestniku.
 - 4. Dyspozycja, o której mowa w ust. 1 pkt 2, może być w każdym czasie przez uczestnika zmieniona lub odwołana.
@@ -2898,10 +2897,10 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
   – fundusz może, przy dokonywaniu lokat aktywów, stosować zasady i ograniczenia inwestycyjne określone dla funduszu inwestycyjnego zamkniętego, jeżeli statut tak stanowi.
   - 1) osoby prawne,
   - 2) jednostki organizacyjne nieposiadające osobowości prawnej,
-  - 3) osoby fizyczne, które dokonają jednorazowej wpłaty do funduszu w wysokości nie mniejszej niż równowartość w złotych 40 000 euro, ustaloną przy zastosowaniu średniego kursu walut obcych ogłaszanego przez Narodowy Bank Polski
+  - 3) osoby fizyczne, które dokonają jednorazowej wpłaty do funduszu w wysokości niemniejszej niż równowartość w złotych 40 000 euro, ustaloną przy zastosowaniu średniego kursu walut obcych ogłaszanego przez Narodowy Bank Polski
 - 3a. Uczestnikami specjalistycznego funduszu inwestycyjnego otwartego, będącego funduszem zdefiniowanej daty, o którym mowa w art. 38 ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych, lub funduszu, o którym mowa w art. 39 tej ustawy, mogą być wyłącznie osoby fizyczne, w imieniu i na rzecz których została zawarta umowa o prowadzenie PPK, o której mowa w art. 14 tej ustawy.
 - 4. Specjalistyczny fundusz inwestycyjny otwarty może lokować aktywa funduszu w jednostki uczestnictwa innych funduszy inwestycyjnych otwartych, tytuły uczestnictwa emitowane przez fundusze zagraniczne lub tytuły uczestnictwa emitowane przez instytucje wspólnego inwestowania z siedzibą za granicą spełniające wymogi określone w art. 101 ust. 1 pkt 3, które zgodnie z ich statutem lub regulaminem inwestują powyżej 10 % aktywów w jednostki uczestnictwa innych funduszy inwestycyjnych otwartych oraz tytuły uczestnictwa funduszy zagranicznych i instytucji wspólnego inwestowania, jeżeli, zgodnie ze statutem funduszu, uczestnikami funduszu nie mogą być fundusze inwestycyjne otwarte, fundusze zagraniczne lub instytucje wspólnego inwestowania z siedzibą za granicą zarządzane przez towarzystwo zarządzające funduszem lub podmiot z grupy kapitałowej towarzystwa.
-- 5. Specjalistyczny fundusz inwestycyjny otwarty może lokować powyżej 20 % swoich aktywów, nie więcej jednak niż 50 % wartości aktywów, w jednostki uczestnictwa jednego funduszu inwestycyjnego otwartego lub tytuły uczestnictwa funduszu zagranicznego lub instytucji wspólnego inwestowania, o której mowa w art. 101 ust. 1, jeżeli statut funduszu to przewiduje i wskazuje ten fundusz lub instytucję wspólnego inwestowania.
+- 5. Specjalistyczny fundusz inwestycyjny otwarty może lokować powyżej 20 % swoich aktywów, niewięcej jednak niż 50 % wartości aktywów, w jednostki uczestnictwa jednego funduszu inwestycyjnego otwartego lub tytuły uczestnictwa funduszu zagranicznego lub instytucji wspólnego inwestowania, o której mowa w art. 101 ust. 1, jeżeli statut funduszu to przewiduje i wskazuje ten fundusz lub instytucję wspólnego inwestowania.
 - 6. Jeżeli statut tak stanowi, specjalistyczny fundusz inwestycyjny otwarty może lokować do 100 % swoich aktywów w jednostki uczestnictwa jednego funduszu inwestycyjnego otwartego lub tytuły uczestnictwa funduszu zagranicznego lub instytucji wspólnego inwestowania, o której mowa w art. 101 ust. 1, pod warunkiem że statut:
   - 1) wskazuje ten fundusz lub instytucję wspólnego inwestowania;
   - 2) określa, zgodnie z art. 20 ust. 1, zasady polityki inwestycyjnej tego funduszu lub instytucji wspólnego inwestowania;
@@ -2947,7 +2946,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 8. Uprawnienia i obowiązki wynikające z członkostwa w radzie inwestorów członek rady wykonuje osobiście, a w przypadku członków niebędących osobami fizycznymi – przez osoby uprawnione do jego reprezentacji.
 - 9. Każda jednostka uczestnictwa posiadana przez członka rady lub uczestników, którzy ustanowili przedstawiciela, o którym mowa w ust. 1, daje prawo do jednego głosu w radzie. Uchwały rady są podejmowane bezwzględną większością głosów oddanych.
 
-**Art. 116.** Statut specjalistycznego funduszu inwestycyjnego otwartego może zezwolić na dokonywanie wpłat zdematerializowanymi papierami wartościowymi, które uczestnicy nabyli na zasadach preferencyjnych lub nieodpłatnie, zgodnie z odrębnymi przepisami. W takim przypadku przepisu art. 38 ust. 3 ustawy z dnia 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników (Dz. U. z 2025 r. poz. 1478) nie stosuje się.
+**Art. 116.** Statut specjalistycznego funduszu inwestycyjnego otwartego może zezwolić na dokonywanie wpłat zdematerializowanymi papierami wartościowymi, które uczestnicy nabyli na zasadach preferencyjnych lub nieodpłatnie, zgodnie z odrębnymi przepisami. W takim przypadku przepisu art. 38 ust. 3 ustawy z dnia 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników (Dz. U. z 2026 r. poz. 809) nie stosuje się.
 
 **Art. 116a.**
 
@@ -3003,7 +3002,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 - 1. Fundusz inwestycyjny zamknięty emituje certyfikaty inwestycyjne.
 - 2. Certyfikaty inwestycyjne mogą być przedmiotem oferty publicznej lub dopuszczenia do obrotu na rynku regulowanym, lub wprowadzenia do alternatywnego systemu obrotu, jeżeli statut funduszu inwestycyjnego tak stanowi.
-- 3. Osoby fizyczne mogą nabywać certyfikaty inwestycyjne funduszu inwestycyjnego, o którym mowa w art. 15 ust. 1a, jeżeli wartość certyfikatu inwestycyjnego pierwszej emisji tego funduszu będzie nie mniejsza niż równowartość w złotych kwoty 40 000 euro.
+- 3. Osoby fizyczne mogą nabywać certyfikaty inwestycyjne funduszu inwestycyjnego, o którym mowa w art. 15 ust. 1a, jeżeli wartość certyfikatu inwestycyjnego pierwszej emisji tego funduszu będzie niemniejsza niż równowartość w złotych kwoty 40 000 euro.
 - 4. W przypadku gdy uczestnikami funduszu inwestycyjnego, o którym mowa w art. 15 ust. 1a, są osoby fizyczne, cena emisyjna drugiej lub następnych emisji certyfikatów inwestycyjnych nie może być niższa niż wartość aktywów netto funduszu przypadająca na certyfikat inwestycyjny według wyceny aktywów netto funduszu dokonanej na 7 dni przed dniem rozpoczęcia przyjmowania zapisów na certyfikaty kolejnej emisji. Przepisu art. 132 ust. 1 nie stosuje się.
 - 5. Fundusz inwestycyjny, o którym mowa w art. 15 ust. 1a, nie może przydzielić osobie fizycznej certyfikatów inwestycyjnych drugiej lub kolejnych emisji za wpłatę do funduszu na certyfikaty inwestycyjne tej emisji w wysokości mniejszej niż równowartość w złotych kwoty 40 000 euro.
 - 6. Równowartość w złotych kwoty wyrażonej w euro, o której mowa w ust. 3 i 5, ustala się przy zastosowaniu średniego kursu euro ogłoszonego przez Narodowy Bank Polski w dniu sporządzenia warunków emisji danej emisji certyfikatów.
@@ -3032,7 +3031,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
   - 9) wskazanie inicjatora przeniesienia ryzyka z wierzytelności oraz podstawowych warunków umów zawartych przez towarzystwo w związku z procesem przeniesienia ryzyka z wierzytelności – w przypadku standaryzowanego funduszu wierzytelności;
   - 10) oświadczenie firmy audytorskiej o zgodności metod i zasad wyceny aktywów funduszu opisanych w statucie z przepisami dotyczącymi rachunkowości funduszy inwestycyjnych, a także o zgodności i kompletności tych zasad z przyjętą przez fundusz polityką inwestycyjną;
   - 11) bilans i rachunek wyniku z operacji funduszu inwestycyjnego sporządzone w zakresie wskazanym w przepisach dotyczących rachunkowości funduszy inwestycyjnych, na dzień ostatniej wyceny aktywów funduszu;
-  - 12) opis portfela inwestycyjnego funduszu inwestycyjnego w zakresie nie mniejszym niż wskazany w przepisach dotyczących rachunkowości funduszy inwestycyjnych, sporządzony na dzień przypadający nie później niż 14 dni przed dniem złożenia wniosku;
+  - 12) opis portfela inwestycyjnego funduszu inwestycyjnego w zakresie niemniejszym niż wskazany w przepisach dotyczących rachunkowości funduszy inwestycyjnych, sporządzony na dzień przypadający niepóźniej niż 14 dni przed dniem złożenia wniosku;
   - 13) uchwałę zgromadzenia inwestorów albo rady inwestorów, w przypadku określonym w art. 140 ust. 4a, w przedmiocie wyrażenia zgody na dokonanie zmiany statutu funduszu inwestycyjnego, o której mowa w art. 117a ust. 1;
   - 14) informację, czy w funduszu inwestycyjnym miało miejsce niezatwierdzenie przez zgromadzenie inwestorów rocznego sprawozdania finansowego funduszu, wystąpienie przesłanki rozwiązania funduszu lub wszczęcie przed sądem, organem właściwym dla postępowania arbitrażowego lub organem administracji publicznej postępowania dotyczącego zobowiązań lub wierzytelności funduszu.
 - 1a. W przypadku gdy na podstawie umowy, o której mowa w art. 4 ust. 1b, funduszem zarządza i prowadzi jego sprawy zarządzający z UE, informacje określone w ust. 1 pkt 5 odnoszą się również do osób zatrudnionych u zarządzającego z UE, a dokumenty określone w ust. 1 pkt 8 i 9 odnoszą się również do umów zawartych przez zarządzającego z UE.
@@ -3094,11 +3093,11 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 4. Statut funduszu inwestycyjnego zamkniętego może przyznać certyfikatom imiennym różnych serii różne uprawnienia, w szczególności certyfikaty inwestycyjne poszczególnych serii mogą różnić się od siebie związanym z nimi sposobem lub wysokością pobieranych opłat obciążających aktywa funduszu, wysokością udziału w dochodach funduszu, wysokością udziału w aktywach netto funduszu w przypadku jego likwidacji.
 - 5. Certyfikaty inwestycyjne umarza się wyłącznie w przypadkach przewidzianych w ustawie.
 - 6. Certyfikat inwestycyjny daje na zgromadzeniu inwestorów prawo do jednego głosu, z zastrzeżeniem ust. 7.
-- 7. Statut funduszu może określać, że certyfikaty inwestycyjne imienne są uprzywilejowane w zakresie prawa głosu, z tym że jednemu certyfikatowi można przyznać nie więcej niż dwa głosy.
+- 7. Statut funduszu może określać, że certyfikaty inwestycyjne imienne są uprzywilejowane w zakresie prawa głosu, z tym że jednemu certyfikatowi można przyznać niewięcej niż dwa głosy.
 - 8. Zbycie certyfikatu inwestycyjnego imiennego statut funduszu może:
   - 1) uzależnić od zgody zgromadzenia inwestorów, oznaczając:
     - a) formę udzielenia zgody,
-    - b) termin do wskazania nabywcy w przypadku odmowy zgody, nie dłuższy jednak niż 2 miesiące od dnia zgłoszenia zamiaru zbycia,
+    - b) termin do wskazania nabywcy w przypadku odmowy zgody, niedłuższy jednak niż 2 miesiące od dnia zgłoszenia zamiaru zbycia,
     - c) cenę lub sposób jej określenia oraz termin zapłaty ceny albo
   - 2) w inny sposób ograniczyć, oznaczając termin oraz szczegółowy tryb i warunki stosowania takiego ograniczenia.
 - 9. (uchylony)
@@ -3156,7 +3155,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
   - 2) depozycie papierów wartościowych – w przypadku gdy są one zarejestrowane w ewidencji uczestników funduszu
 - 2. Jeżeli statut funduszu inwestycyjnego zamkniętego, który nie jest publicznym funduszem inwestycyjnym zamkniętym, nie przewiduje działania zgromadzenia inwestorów, towarzystwo jest obowiązane do dokonania zmiany statutu funduszu w zakresie dotyczącym wprowadzenia zgromadzenia inwestorów w celu wyrażenia zgody na zmianę systemu rejestracji certyfikatów inwestycyjnych.
 - 3. Zmiana statutu funduszu w zakresie, o którym mowa w art. 122a ust. 5, wchodzi w życie w terminie, który nie może być krótszy niż 14 dni od dnia ogłoszenia o zmianie statutu funduszu.
-- 4. Zgoda, o której mowa w ust. 1, jest udzielana, jeżeli głosy za zmianą systemu rejestracji certyfikatów inwestycyjnych oddali uczestnicy reprezentujący łącznie więcej niż połowę ogólnej liczby certyfikatów inwestycyjnych funduszu. Jeżeli w głosowaniu głosy oddali uczestnicy reprezentujący nie więcej niż połowę ogólnej liczby certyfikatów inwestycyjnych funduszu, towarzystwo może zwołać kolejne zgromadzenie inwestorów funduszu w celu wyrażenia zgody na zmianę systemu rejestracji certyfikatów inwestycyjnych. W przypadku gdy mimo dwukrotnie prawidłowo zwołanego zgromadzenia inwestorów głosy oddali uczestnicy reprezentujący nie więcej niż połowę ogólnej liczby certyfikatów inwestycyjnych funduszu, przyjmuje się, że zgoda, o której mowa w ust. 1, jest udzielana, jeżeli głosy za zmianą systemu rejestracji certyfikatów inwestycyjnych oddała więcej niż połowa uczestników obecnych lub reprezentowanych podczas każdego głosowania.
+- 4. Zgoda, o której mowa w ust. 1, jest udzielana, jeżeli głosy za zmianą systemu rejestracji certyfikatów inwestycyjnych oddali uczestnicy reprezentujący łącznie więcej niż połowę ogólnej liczby certyfikatów inwestycyjnych funduszu. Jeżeli w głosowaniu głosy oddali uczestnicy reprezentujący niewięcej niż połowę ogólnej liczby certyfikatów inwestycyjnych funduszu, towarzystwo może zwołać kolejne zgromadzenie inwestorów funduszu w celu wyrażenia zgody na zmianę systemu rejestracji certyfikatów inwestycyjnych. W przypadku gdy mimo dwukrotnie prawidłowo zwołanego zgromadzenia inwestorów głosy oddali uczestnicy reprezentujący niewięcej niż połowę ogólnej liczby certyfikatów inwestycyjnych funduszu, przyjmuje się, że zgoda, o której mowa w ust. 1, jest udzielana, jeżeli głosy za zmianą systemu rejestracji certyfikatów inwestycyjnych oddała więcej niż połowa uczestników obecnych lub reprezentowanych podczas każdego głosowania.
 
 **Art. 122d.**
 
@@ -3186,11 +3185,11 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 **Art. 123a.**
 
-- 1. Na żądanie funduszu inwestycyjnego zamkniętego lub towarzystwa funduszy inwestycyjnych podmioty prowadzące rachunki papierów wartościowych lub rachunki zbiorcze są obowiązane udostępnić temu funduszowi lub temu towarzystwu informacje umożliwiające identyfikację uczestników funduszu inwestycyjnego zamkniętego oraz liczby wyemitowanych przez niego certyfikatów inwestycyjnych, posiadanych przez każdego z tych uczestników, według stanu na wskazany w tym żądaniu dzień, przypadający nie wcześniej niż na dzień jego złożenia.
+- 1. Na żądanie funduszu inwestycyjnego zamkniętego lub towarzystwa funduszy inwestycyjnych podmioty prowadzące rachunki papierów wartościowych lub rachunki zbiorcze są obowiązane udostępnić temu funduszowi lub temu towarzystwu informacje umożliwiające identyfikację uczestników funduszu inwestycyjnego zamkniętego oraz liczby wyemitowanych przez niego certyfikatów inwestycyjnych, posiadanych przez każdego z tych uczestników, według stanu na wskazany w tym żądaniu dzień, przypadający niewcześniej niż na dzień jego złożenia.
 - 2. Fundusz inwestycyjny zamknięty lub towarzystwo funduszy inwestycyjnych może zebrać informacje, o których mowa w ust. 1, za pośrednictwem Krajowego Depozytu Papierów Wartościowych Spółki Akcyjnej. W takim przypadku fundusz inwestycyjny zamknięty lub towarzystwo funduszy inwestycyjnych składa żądanie, o którym mowa w ust. 1, do Krajowego Depozytu Papierów Wartościowych Spółki Akcyjnej, wskazując w nim Krajowy Depozyt Papierów Wartościowych Spółkę Akcyjną jako upoważnionego odbiorcę informacji, o których mowa w ust. 1, oraz dyspozycję jego dalszego przekazywania.
 - 3. Krajowy Depozyt Papierów Wartościowych Spółka Akcyjna niezwłocznie przekazuje żądanie, o którym mowa w ust. 1, uczestnikom prowadzącym rachunki papierów wartościowych lub rachunki zbiorcze.
 - 4. Jeżeli certyfikaty inwestycyjne, których dotyczy żądanie, o którym mowa w ust. 1, są rejestrowane na rachunku zbiorczym, podmiot prowadzący ten rachunek niezwłocznie przekazuje to żądanie posiadaczowi tego rachunku, chyba że żądanie to nie zawiera takiej dyspozycji.
-- 5. W przypadku, o którym mowa w ust. 2, nie później niż w piątym dniu roboczym następującym po dniu wskazanym w żądaniu, o którym mowa w ust. 1, Krajowy Depozyt Papierów Wartościowych Spółka Akcyjna udostępnia funduszowi inwestycyjnemu zamkniętemu lub towarzystwu funduszy inwestycyjnych, przy wykorzystaniu środków komunikacji elektronicznej, informacje, o których mowa w ust. 1, otrzymane od uczestników, a także sporządzone na podstawie zapisów na rachunkach papierów wartościowych prowadzonych przez Krajowy Depozyt Papierów Wartościowych Spółkę Akcyjną.
+- 5. W przypadku, o którym mowa w ust. 2, niepóźniej niż w piątym dniu roboczym następującym po dniu wskazanym w żądaniu, o którym mowa w ust. 1, Krajowy Depozyt Papierów Wartościowych Spółka Akcyjna udostępnia funduszowi inwestycyjnemu zamkniętemu lub towarzystwu funduszy inwestycyjnych, przy wykorzystaniu środków komunikacji elektronicznej, informacje, o których mowa w ust. 1, otrzymane od uczestników, a także sporządzone na podstawie zapisów na rachunkach papierów wartościowych prowadzonych przez Krajowy Depozyt Papierów Wartościowych Spółkę Akcyjną.
 - 6. Fundusz inwestycyjny zamknięty lub towarzystwo funduszy inwestycyjnych może żądać sprostowania niekompletnych lub nieprawidłowych informacji przekazanych w odpowiedzi na żądanie, o którym mowa w ust. 1. Przepisy ust. 1– 5 stosuje się odpowiednio.
 - 7. Przepisy ust. 2–5 w zakresie dotyczącym Krajowego Depozytu Papierów Wartościowych Spółki Akcyjnej stosuje się odpowiednio do spółki, której Krajowy Depozyt Papierów Wartościowych Spółka Akcyjna przekazał wykonywanie czynności z zakresu zadań, o których mowa w art. 48 ust. 1 pkt 1 ustawy o obrocie instrumentami finansowymi.
 
@@ -3245,10 +3244,10 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 - 1. Wpłaty na certyfikaty inwestycyjne drugiej i następnych emisji funduszu inwestycyjnego zamkniętego są dokonywane na wydzielony rachunek bankowy lub rachunek papierów wartościowych funduszu prowadzony przez depozytariusza, z zastrzeżeniem ust. 2.
 - 2. W przypadku wpłat do funduszu dokonywanych w innych niż zdematerializowane papierach wartościowych, udziałach w spółkach z ograniczoną odpowiedzialnością lub prawach, o których mowa w art. 147 ust. 1 pkt 1 lit. a i b oraz pkt 2, osoba zapisująca się na certyfikaty inwestycyjne przenosi, w drodze umowy, zgodnie z odrębnymi przepisami, prawa z tych papierów, udziałów lub prawa, o których mowa w art. 147 ust. 1 pkt 1 lit. a i b oraz pkt 2, na fundusz oraz składa u depozytariusza kopię tej umowy, a w przypadku papierów wartościowych – także te papiery, jeżeli papiery wartościowe nie mają formy dokumentu, dokument potwierdzający ich posiadanie wydany na podstawie właściwych przepisów.
-- 2a. Dokonanie wpłaty w prawach, o których mowa w art. 147 ust. 1 pkt 1 lit. a i b oraz pkt 2, wymaga dokonania wyceny tych praw przez fundusz nie później niż miesiąc przed zawarciem umowy, o której mowa w ust. 2, i nie później niż 2 miesiące przed terminem rozpoczęcia zapisów na certyfikaty inwestycyjne funduszu.
+- 2a. Dokonanie wpłaty w prawach, o których mowa w art. 147 ust. 1 pkt 1 lit. a i b oraz pkt 2, wymaga dokonania wyceny tych praw przez fundusz niepóźniej niż miesiąc przed zawarciem umowy, o której mowa w ust. 2, i niepóźniej niż 2 miesiące przed terminem rozpoczęcia zapisów na certyfikaty inwestycyjne funduszu.
 - 3. Do dnia przydziału certyfikatów inwestycyjnych, wpłaty, o których mowa w ust. 1 i 2, nie powiększają wartości aktywów funduszu.
 
-**Art. 131.** Fundusz inwestycyjny zamknięty dokonuje wyceny aktywów funduszu i ustala wartość aktywów netto oraz wartość aktywów netto przypadającą na certyfikat inwestycyjny z częstotliwością określoną w statucie, nie rzadziej jednak niż raz na 3 miesiące oraz na 7 dni przed rozpoczęciem przyjmowania zapisów na certyfikaty kolejnej emisji, a także w dniu wykupywania certyfikatów.
+**Art. 131.** Fundusz inwestycyjny zamknięty dokonuje wyceny aktywów funduszu i ustala wartość aktywów netto oraz wartość aktywów netto przypadającą na certyfikat inwestycyjny z częstotliwością określoną w statucie, nierzadziej jednak niż raz na 3 miesiące oraz na 7 dni przed rozpoczęciem przyjmowania zapisów na certyfikaty kolejnej emisji, a także w dniu wykupywania certyfikatów.
 
 **Art. 132.**
 
@@ -3281,15 +3280,15 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 **Art. 137.**
 
 - 1. Certyfikat inwestycyjny imienny funduszu inwestycyjnego zamkniętego może być wydany uczestnikowi, który nie opłacił w całości ceny emisyjnej certyfikatu, jeżeli statut funduszu tak stanowi.
-- 1a. W przypadku, o którym mowa w ust. 1, jeżeli uczestnikiem funduszu, w wyniku przydziału certyfikatów inwestycyjnych pierwszej emisji, zostanie osoba fizyczna, certyfikaty inwestycyjne pierwszej emisji mogą być przydzielone lub wydane uczestnikom, jeżeli każdy certyfikat inwestycyjny został opłacony przed jego wydaniem w wysokości nie mniejszej niż równowartość w złotych kwoty 40 000 euro. Równowartość w złotych kwoty wyrażonej w euro ustala się przy zastosowaniu średniego kursu euro ogłoszonego przez Narodowy Bank Polski w dniu sporządzenia warunków emisji.
-- 1b. W przypadku, o którym mowa w ust. 1, jeżeli uczestnikiem funduszu, w wyniku przydziału certyfikatów inwestycyjnych drugiej lub kolejnych emisji, zostanie osoba fizyczna, certyfikaty inwestycyjne takiej emisji mogą być przydzielone lub wydane osobie fizycznej, jeżeli dokonała ona wpłaty do funduszu na opłacenie tych certyfikatów inwestycyjnych danej emisji w wysokości nie mniejszej niż równowartość w złotych kwoty 40 000 euro. Równowartość w złotych kwoty wyrażonej w euro ustala się przy zastosowaniu średniego kursu euro ogłoszonego przez Narodowy Bank Polski w dniu sporządzenia warunków emisji.
+- 1a. W przypadku, o którym mowa w ust. 1, jeżeli uczestnikiem funduszu, w wyniku przydziału certyfikatów inwestycyjnych pierwszej emisji, zostanie osoba fizyczna, certyfikaty inwestycyjne pierwszej emisji mogą być przydzielone lub wydane uczestnikom, jeżeli każdy certyfikat inwestycyjny został opłacony przed jego wydaniem w wysokości niemniejszej niż równowartość w złotych kwoty 40 000 euro. Równowartość w złotych kwoty wyrażonej w euro ustala się przy zastosowaniu średniego kursu euro ogłoszonego przez Narodowy Bank Polski w dniu sporządzenia warunków emisji.
+- 1b. W przypadku, o którym mowa w ust. 1, jeżeli uczestnikiem funduszu, w wyniku przydziału certyfikatów inwestycyjnych drugiej lub kolejnych emisji, zostanie osoba fizyczna, certyfikaty inwestycyjne takiej emisji mogą być przydzielone lub wydane osobie fizycznej, jeżeli dokonała ona wpłaty do funduszu na opłacenie tych certyfikatów inwestycyjnych danej emisji w wysokości niemniejszej niż równowartość w złotych kwoty 40 000 euro. Równowartość w złotych kwoty wyrażonej w euro ustala się przy zastosowaniu średniego kursu euro ogłoszonego przez Narodowy Bank Polski w dniu sporządzenia warunków emisji.
 - 2. Do zarejestrowania funduszu inwestycyjnego zamkniętego wymagane jest zebranie wpłat do funduszu w wysokości określonej w statucie.
 - 3. Uczestnik funduszu jest obowiązany do całkowitego opłacenia certyfikatu inwestycyjnego, z wyjątkiem przypadku, w którym otwarcie likwidacji funduszu nastąpi przed dokonaniem wezwania, o którym mowa w ust. 5.
 - 4. Wpłaty na certyfikaty inwestycyjne nieopłacone w całości powinny być dokonywane równomiernie na wszystkie certyfikaty w terminach i w wysokości określonych w statucie funduszu lub uchwałach zgromadzenia inwestorów.
 - 5. Uczestnik jest obowiązany wnieść wpłatę na certyfikaty nieopłacone w całości po otrzymaniu od funduszu, listem poleconym, wezwania do dokonania wpłaty. Statut funduszu może określić inny sposób doręczenia wezwania, w tym przesłanki uznania niedoręczonego wezwania za doręczone, w przypadku niemożności doręczenia wezwania w sposób określony w statucie funduszu. Wezwanie powinno być dokonane na miesiąc przed terminem wpłaty, jeżeli statut nie określi innego terminu.
 - 6. Jeżeli uczestnik nie dokonał wpłaty w terminie, jest on obowiązany do zapłacenia odsetek ustawowych za opóźnienie lub odszkodowania, chyba że statut stanowi inaczej. Statut funduszu może określać wysokość odszkodowania lub sposób ustalenia wysokości odszkodowania.
-- 7. Jeżeli uczestnik w terminie określonym w statucie funduszu, nie dłuższym jednak niż 6 miesięcy, po upływie terminu płatności nie uiścił zaległej wpłaty wraz z odsetkami lub odszkodowaniem przewidzianym przez statut, fundusz inwestycyjny zamknięty umarza certyfikat inwestycyjny i zwraca uczestnikowi różnicę między wartością aktywów netto funduszu przypadającą na certyfikat inwestycyjny z dnia umorzenia certyfikatu a sumą należności funduszu z tytułu nieopłacenia w pełni certyfikatu, odsetek lub odszkodowania, w terminie określonym w statucie funduszu, nie dłuższym jednak niż rok od dnia umorzenia certyfikatu inwestycyjnego. Fundusz inwestycyjny zawiadamia uczestnika oraz jego prawnych poprzedników, którzy w okresie ostatnich pięciu lat byli wpisani do księgi certyfikatów inwestycyjnych, o umorzeniu certyfikatów inwestycyjnych wraz ze wskazaniem serii i numerów tych certyfikatów. Zawiadomienia należy wysyłać listami poleconymi na adresy wskazane w księdze certyfikatów inwestycyjnych.
-- 8. Po upływie terminu płatności uczestnik nie może wykonywać prawa głosu z nieopłaconych certyfikatów inwestycyjnych, chyba że w terminie określonym w statucie funduszu, nie dłuższym jednak niż 6 miesięcy po upływie terminu płatności, uiścił zaległą wpłatę wraz z odsetkami lub odszkodowaniem.
+- 7. Jeżeli uczestnik w terminie określonym w statucie funduszu, niedłuższym jednak niż 6 miesięcy, po upływie terminu płatności nie uiścił zaległej wpłaty wraz z odsetkami lub odszkodowaniem przewidzianym przez statut, fundusz inwestycyjny zamknięty umarza certyfikat inwestycyjny i zwraca uczestnikowi różnicę między wartością aktywów netto funduszu przypadającą na certyfikat inwestycyjny z dnia umorzenia certyfikatu a sumą należności funduszu z tytułu nieopłacenia w pełni certyfikatu, odsetek lub odszkodowania, w terminie określonym w statucie funduszu, niedłuższym jednak niż rok od dnia umorzenia certyfikatu inwestycyjnego. Fundusz inwestycyjny zawiadamia uczestnika oraz jego prawnych poprzedników, którzy w okresie ostatnich pięciu lat byli wpisani do księgi certyfikatów inwestycyjnych, o umorzeniu certyfikatów inwestycyjnych wraz ze wskazaniem serii i numerów tych certyfikatów. Zawiadomienia należy wysyłać listami poleconymi na adresy wskazane w księdze certyfikatów inwestycyjnych.
+- 8. Po upływie terminu płatności uczestnik nie może wykonywać prawa głosu z nieopłaconych certyfikatów inwestycyjnych, chyba że w terminie określonym w statucie funduszu, niedłuższym jednak niż 6 miesięcy po upływie terminu płatności, uiścił zaległą wpłatę wraz z odsetkami lub odszkodowaniem.
 
 **Art. 138.** Fundusz inwestycyjny zamknięty nie może nabywać certyfikatów inwestycyjnych, które wyemitował, z wyjątkiem wykupu certyfikatów inwestycyjnych, w przypadku określonym w art. 139.
 
@@ -3317,8 +3316,8 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 7. Statut funduszu, o którym mowa w art. 196:
   – może przewidywać, że w przypadku, o którym mowa w ust. 6, towarzystwo zarządzające tym funduszem, a w przypadku zawarcia umowy, o której mowa w art. 4 ust. 1b – również zarządzający z UE, będą uprawnieni do pobrania opłaty dodatkowej celem pokrycia kosztów organizacji funduszu i utraconych zysków, z tym że w przypadku uprawnienia obu tych podmiotów – proporcjonalnie do poniesionych kosztów organizacji funduszu i utraconych zysków przez każdy z tych podmiotów.
   - 1) niebędącego publicznym funduszem inwestycyjnym zamkniętym albo
-  - 2) będącego publicznym funduszem inwestycyjnym zamkniętym emitującym certyfikaty inwestycyjne o cenie emisyjnej jednego certyfikatu nie mniejszej niż równowartość w złotych kwoty 40 000 euro
-- 8. Jeżeli do dokonania czynności prawnej ustawa wymaga zgody rady inwestorów lub zgromadzenia inwestorów, czynność prawna dokonana bez wymaganej zgody jest nieważna. Zgoda może być wyrażona przed dokonaniem czynności prawnej albo po jej dokonaniu, nie później jednak niż w terminie 2 miesięcy od dnia dokonania czynności prawnej. Potwierdzenie wyrażone po dokonaniu czynności prawnej ma moc wsteczną od chwili dokonania czynności prawnej.
+  - 2) będącego publicznym funduszem inwestycyjnym zamkniętym emitującym certyfikaty inwestycyjne o cenie emisyjnej jednego certyfikatu niemniejszej niż równowartość w złotych kwoty 40 000 euro
+- 8. Jeżeli do dokonania czynności prawnej ustawa wymaga zgody rady inwestorów lub zgromadzenia inwestorów, czynność prawna dokonana bez wymaganej zgody jest nieważna. Zgoda może być wyrażona przed dokonaniem czynności prawnej albo po jej dokonaniu, niepóźniej jednak niż w terminie 2 miesięcy od dnia dokonania czynności prawnej. Potwierdzenie wyrażone po dokonaniu czynności prawnej ma moc wsteczną od chwili dokonania czynności prawnej.
 - 9. Czynność prawna dokonana bez zgody rady inwestorów lub zgromadzenia inwestorów, wymaganej wyłącznie przez statut funduszu inwestycyjnego zamkniętego, jest ważna, jednakże nie wyklucza to odpowiedzialności towarzystwa lub zarządzającego z UE z tytułu naruszenia statutu funduszu.
 
 **Art. 141.**
@@ -3330,8 +3329,8 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 4. Rada inwestorów zawiesza działalność w przypadku, gdy mniej niż trzech członków rady spełnia warunki, o których mowa w ust. 1.
 - 5. Rada inwestorów wznawia działalność, gdy co najmniej trzech uczestników spełni warunki, o których mowa w ust. 1.
 - 6. Uprawnienia i obowiązki wynikające z członkostwa w radzie inwestorów uczestnik wykonuje:
-  - 1) osobiście lub przez nie więcej niż jednego pełnomocnika – w przypadku uczestników będących osobami fizycznymi;
-  - 2) przez osoby uprawnione do reprezentacji uczestnika lub przez nie więcej niż jednego pełnomocnika – w przypadku uczestników niebędących osobami fizycznymi.
+  - 1) osobiście lub przez niewięcej niż jednego pełnomocnika – w przypadku uczestników będących osobami fizycznymi;
+  - 2) przez osoby uprawnione do reprezentacji uczestnika lub przez niewięcej niż jednego pełnomocnika – w przypadku uczestników niebędących osobami fizycznymi.
 
 **Art. 142.**
 
@@ -3368,7 +3367,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 2. Statut funduszu, o którym mowa w art. 196:
   – może przewidywać, że w przypadku, o którym mowa w ust. 1, towarzystwo zarządzające tym funduszem, a w przypadku zawarcia umowy, o której mowa w art. 4 ust. 1b – również zarządzający z UE, będą uprawnieni do pobrania opłaty dodatkowej celem pokrycia kosztów organizacji funduszu i utraconych zysków, przy czym w przypadku uprawnienia obu tych podmiotów – proporcjonalnie do poniesionych kosztów organizacji funduszu i utraconych zysków przez każdy z tych podmiotów.
   - 1) niebędącego publicznym funduszem inwestycyjnym zamkniętym albo
-  - 2) będącego publicznym funduszem inwestycyjnym zamkniętym emitującym certyfikaty inwestycyjne o cenie emisyjnej jednego certyfikatu nie mniejszej niż równowartość w złotych kwoty 40 000 euro
+  - 2) będącego publicznym funduszem inwestycyjnym zamkniętym emitującym certyfikaty inwestycyjne o cenie emisyjnej jednego certyfikatu niemniejszej niż równowartość w złotych kwoty 40 000 euro
 - 3. Zgromadzenie inwestorów wyraża zgodę na:
   - 1) zmianę depozytariusza;
   - 1a) przejęcie zarządzania funduszem inwestycyjnym zamkniętym przez inne towarzystwo;
@@ -3407,7 +3406,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 **Art. 146.**
 
-- 1. Fundusz inwestycyjny zamknięty może lokować nie więcej niż 50 % wartości swoich aktywów w jednostki uczestnictwa lub certyfikaty inwestycyjne jednego funduszu inwestycyjnego lub w tytuły uczestnictwa emitowane przez jedną instytucję wspólnego inwestowania, mającą siedzibę za granicą.
+- 1. Fundusz inwestycyjny zamknięty może lokować niewięcej niż 50 % wartości swoich aktywów w jednostki uczestnictwa lub certyfikaty inwestycyjne jednego funduszu inwestycyjnego lub w tytuły uczestnictwa emitowane przez jedną instytucję wspólnego inwestowania, mającą siedzibę za granicą.
 - 2. Jeżeli statut tak przewiduje, fundusz inwestycyjny zamknięty może lokować do 100 % swoich aktywów w jednostki uczestnictwa lub certyfikaty inwestycyjne jednego funduszu inwestycyjnego lub w tytuły uczestnictwa emitowane przez jedną instytucję wspólnego inwestowania, mającą siedzibę za granicą, pod warunkiem że statut:
   - 1) wskazuje ten fundusz lub instytucję wspólnego inwestowania;
   - 2) określa, zgodnie z art. 20 ust. 1, zasady polityki inwestycyjnej tego funduszu lub instytucji wspólnego inwestowania;
@@ -3424,7 +3423,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 7a. Przepisy ust. 4–7 stosuje się również do innych funduszy inwestycyjnych zarządzanych przez zarządzającego z UE, który zarządza funduszem inwestycyjnym zamkniętym, oraz do tego zarządzającego, a także do unijnych AFI zarządzanych przez towarzystwo albo zarządzającego z UE, którzy zarządzają funduszem inwestycyjnym zamkniętym.
 - 8. Fundusz inwestycyjny zamknięty, o którym mowa w ust. 2, jest obowiązany udostępniać roczne i półroczne sprawozdania finansowe dotyczące instytucji wspólnego inwestowania, których tytuły uczestnictwa są przedmiotem jego lokat:
   - 1) przy prowadzeniu zapisów na certyfikaty inwestycyjne funduszu;
-  - 2) niezwłocznie po ich sporządzeniu, nie później jednak niż w terminie podawania do publicznej wiadomości raportów okresowych zgodnie z przepisami ustawy o ofercie publicznej – w przypadku publicznego funduszu inwestycyjnego zamkniętego;
+  - 2) niezwłocznie po ich sporządzeniu, niepóźniej jednak niż w terminie podawania do publicznej wiadomości raportów okresowych zgodnie z przepisami ustawy o ofercie publicznej – w przypadku publicznego funduszu inwestycyjnego zamkniętego;
   - 3) na żądanie uczestnika – w przypadku funduszu inwestycyjnego zamkniętego, który nie jest publicznym funduszem inwestycyjnym zamkniętym.
 
 **Art. 147.**
@@ -3444,7 +3443,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 2. (uchylony)
 - 3. Fundusz inwestycyjny zamknięty, który lokuje aktywa w lokaty, o których mowa w art. 147 ust. 1 pkt 1 lit. a i b oraz pkt 2, jest obowiązany dostosować strukturę portfela inwestycyjnego do wymagań wynikających z zasad dywersyfikacji lokat, o których mowa w ustawie oraz statucie funduszu, w terminie 24 miesięcy od dnia rejestracji funduszu, z zastrzeżeniem art. 197 ust. 2.
 - 4. Fundusz nie może przeznaczyć więcej niż 25 % wartości aktywów funduszu łącznie na nabycie jednego z przedmiotów lokat, o których mowa w art. 147 ust. 1, oraz na inwestycje w ten przedmiot lokat.
-- 5. Przez inwestycje, o których mowa w ust. 4, rozumie się budowę lub remont w rozumieniu ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418, 1080, 1535 i 1673).
+- 5. Przez inwestycje, o których mowa w ust. 4, rozumie się budowę lub remont w rozumieniu ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605, 646, 1161 i 1347).
 
 **Art. 148a.** W przypadku gdy w skład lokat funduszu inwestycyjnego zamkniętego wchodzą papiery wartościowe wyemitowane w ramach sekurytyzacji, która przestała spełniać wymagania określone w rozporządzeniu 2017/2402, fundusz ten, w przypadku gdy jest to konieczne, podejmuje stosowne działania w najlepiej pojętym interesie uczestników funduszu inwestycyjnego.
 
@@ -3455,7 +3454,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 1. W przypadku określonym w art. 36a ust. 1 pkt 1 czynności wyceny aktywów funduszu określonych w art. 147 ust. 1 i 2 są dokonywane przez zespół co najmniej trzech osób, w skład którego wchodzą wyłącznie rzeczoznawcy majątkowi uprawnieni do szacowania nieruchomości na podstawie przepisów o gospodarce nieruchomościami, wybierani przez towarzystwo, a w przypadku zawarcia umowy, o której mowa w art. 4 ust. 1b – zarządzającego z UE.
 - 2. Szczegółowy tryb i warunki pracy zespołu, o którym mowa w ust. 1, określa statut funduszu.
 - 3. Wycena aktywów określonych w art. 147 ust. 1 i 2 jest dokonywana na jeden miesiąc przed zawarciem umowy kupna tych aktywów oraz po upływie 2 lat od dokonania poprzedniej wyceny, a także w każdym przypadku, w którym istnieje uzasadnione przypuszczenie, że nastąpiły okoliczności powodujące istotną zmianę ich wartości.
-- 4. Nie rzadziej niż raz na 6 miesięcy dokonuje się aktualizacji wartości aktywów określonych w art. 147 ust. 1 i 2 z uwzględnieniem zmian cen na rynku nieruchomości, odpowiednio do rodzaju tych aktywów.
+- 4. Nierzadziej niż raz na 6 miesięcy dokonuje się aktualizacji wartości aktywów określonych w art. 147 ust. 1 i 2 z uwzględnieniem zmian cen na rynku nieruchomości, odpowiednio do rodzaju tych aktywów.
 - 5. Do ustalenia wartości aktywów netto funduszu lub wartości aktywów netto przypadającej na certyfikat inwestycyjny przyjmuje się wartość aktywów określonych w art. 147 ust. 1 i 2 według ich ostatniej wyceny albo ostatniej aktualizacji, jeżeli taka aktualizacja była dokonana.
 
 **Art. 151.**
@@ -3478,8 +3477,8 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 **Art. 153.**
 
 - 1. Fundusz inwestycyjny zamknięty może, przy uwzględnieniu celu inwestycyjnego funduszu, udzielać:
-  - 1) pożyczek pieniężnych do wysokości nie wyższej niż 50 % wartości aktywów funduszu, z tym że wysokość pożyczki pieniężnej udzielonej jednemu podmiotowi nie może przekroczyć 20 % wartości aktywów funduszu;
-  - 2) poręczeń lub gwarancji do wysokości nie wyższej niż 50 % wartości aktywów funduszu, z tym że wysokość poręczenia lub gwarancji udzielanych za zobowiązania jednego podmiotu nie może przekroczyć 20 % wartości aktywów funduszu.
+  - 1) pożyczek pieniężnych do wysokości niewyższej niż 50 % wartości aktywów funduszu, z tym że wysokość pożyczki pieniężnej udzielonej jednemu podmiotowi nie może przekroczyć 20 % wartości aktywów funduszu;
+  - 2) poręczeń lub gwarancji do wysokości niewyższej niż 50 % wartości aktywów funduszu, z tym że wysokość poręczenia lub gwarancji udzielanych za zobowiązania jednego podmiotu nie może przekroczyć 20 % wartości aktywów funduszu.
 - 2. Pożyczkobiorca jest obowiązany umożliwić funduszowi podejmowanie czynności związanych z oceną sytuacji finansowej i gospodarczej pożyczkobiorcy oraz kontrolę wykorzystania i spłaty pożyczki.
 - 3. Statut funduszu powinien określać:
   - 1) kryteria, jakie powinien spełniać pożyczkobiorca, zasady spłaty pożyczki oraz wskazywać rodzaje i minimalną wysokość zabezpieczeń, jakich ustanowienia fundusz będzie wymagał – w przypadku udzielania przez fundusz pożyczek;
@@ -3677,7 +3676,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
   - 4) informację, że uczestnicy funduszu mają prawo zażądać, w terminie 30 dni przed datą, o której mowa w pkt 3, odkupienia posiadanych przez nich jednostek uczestnictwa funduszu bez ponoszenia opłat manipulacyjnych.
 - 2. Informacje, o których mowa w ust. 1, powinny zostać wysłane do uczestników funduszu najpóźniej na 21 dni przed rozpoczęciem biegu terminu 30 dni, o którym mowa w ust. 6.
 - 3. W przypadku gdy informacje, o których mowa w ust. 1, mają być przekazane wszystkim lub niektórym uczestnikom przy użyciu trwałego nośnika informacji innego niż papier, korzystanie z tej formy przekazania informacji jest dopuszczalne, o ile taki sposób przekazania informacji jest uzasadniony, a uczestnik, mając możliwość wyboru między przekazaniem informacji na papierze albo za pomocą innego trwałego nośnika informacji, wskazuje wyraźnie na tę drugą formę. Przekazywanie informacji drogą elektroniczną uznaje się za uzasadnione w przypadku posiadania przez uczestnika regularnego dostępu do Internetu; podanie przez uczestnika adresu poczty elektronicznej w związku z uczestnictwem w funduszu traktuje się jako posiadanie przez niego takiego dostępu.
-- 4. Fundusz inwestycyjny otwarty, który zamierza rozpocząć prowadzenie działalności jako fundusz powiązany, może nabywać jednostki uczestnictwa albo tytuły uczestnictwa funduszu podstawowego ponad limit, o którym mowa w art. 101 ust. 2 lub 3, nie wcześniej niż od dnia wskazanego zgodnie z ust. 1 pkt 3.
+- 4. Fundusz inwestycyjny otwarty, który zamierza rozpocząć prowadzenie działalności jako fundusz powiązany, może nabywać jednostki uczestnictwa albo tytuły uczestnictwa funduszu podstawowego ponad limit, o którym mowa w art. 101 ust. 2 lub 3, niewcześniej niż od dnia wskazanego zgodnie z ust. 1 pkt 3.
 - 5. W przypadku gdy fundusz inwestycyjny otwarty, który zamierza rozpocząć prowadzenie działalności jako fundusz powiązany, zbywa jednostki uczestnictwa na terytorium państwa członkowskiego, ma on obowiązek przekazać uczestnikom na terytorium tego państwa informacje, o których mowa w ust. 1, sporządzone w języku urzędowym lub w jednym z języków urzędowych tego państwa albo w innym języku dopuszczonym przez właściwy organ tego państwa albo przetłumaczone na ten język. Fundusz inwestycyjny otwarty jest obowiązany zapewnić, aby tłumaczenie dokładnie odpowiadało treści oryginalnych informacji.
 - 6. Fundusz inwestycyjny otwarty nie może pobierać od uczestników opłat manipulacyjnych z tytułu odkupienia jednostek uczestnictwa w okresie 30 dni przed planowaną datą rozpoczęcia prowadzenia działalności jako fundusz powiązany.
 
@@ -3711,7 +3710,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 6. Biegły rewident funduszu powiązanego jest obowiązany niezwłocznie powiadomić Komisję i fundusz powiązany o wszelkich nieprawidłowościach stwierdzonych w sprawozdaniu z badania lub przeglądu sprawozdania finansowego funduszu podstawowego oraz o ich wpływie na fundusz powiązany.
 - 7. Minister właściwy do spraw instytucji finansowych określi, w drodze rozporządzenia, niezbędny zakres treści umowy, o której mowa w ust. 1, mając na celu zapewnienie prowadzenia między firmami audytorskimi współpracy w sposób pozwalający na wykonywanie ich ustawowych obowiązków.
 
-**Art. 169g.** Fundusz powiązany nie więcej niż 15 % swoich aktywów może:
+**Art. 169g.** Fundusz powiązany niewięcej niż 15 % swoich aktywów może:
 
 - 1) utrzymywać na rachunkach bankowych na zasadach określonych w art. 109;
 - 2) lokować w instrumenty pochodne na zasadach określonych w art. 94, jeżeli służy to ograniczeniu ryzyka inwestycyjnego związanego ze zmianą okoliczności, o których mowa w art. 94 ust. 1a pkt 2.
@@ -3785,10 +3784,10 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
   - 3) datę, od której fundusz zacznie nabywać jednostki uczestnictwa lub tytuły uczestnictwa nowego funduszu podstawowego, a jeżeli fundusz posiada już takie jednostki uczestnictwa lub tytuły uczestnictwa – datę przekroczenia limitu, o którym mowa w art. 101 ust. 2 lub 3;
   - 4) informację, że uczestnicy funduszu mają prawo zażądać, w terminie 30 dni przed datą, o której mowa w pkt 3, odkupienia posiadanych przez nich jednostek uczestnictwa funduszu bez ponoszenia opłat manipulacyjnych.
 - 8. Do przekazywania informacji, o których mowa w ust. 7, stosuje się odpowiednio przepisy art. 169d ust. 2, 3 i 5.
-- 9. Fundusz powiązany może nabywać jednostki uczestnictwa albo tytuły uczestnictwa nowego funduszu podstawowego ponad limit, o którym mowa w art. 101 ust. 2 lub 3, nie wcześniej niż od dnia wskazanego zgodnie z ust. 7 pkt 3.
+- 9. Fundusz powiązany może nabywać jednostki uczestnictwa albo tytuły uczestnictwa nowego funduszu podstawowego ponad limit, o którym mowa w art. 101 ust. 2 lub 3, niewcześniej niż od dnia wskazanego zgodnie z ust. 7 pkt 3.
 - 10. Fundusz powiązany nie może pobierać od uczestników opłat manipulacyjnych z tytułu odkupienia jednostek uczestnictwa w okresie 30 dni przed datą, o której mowa w ust. 7 pkt 3.
 
-**Art. 169r.** Nie później niż w terminie 2 miesięcy od dnia otrzymania od funduszu podstawowego informacji o prawdopodobnym wystąpieniu przyczyny jego rozwiązania, a w przypadku gdy fundusz powiązany został poinformowany przez fundusz podstawowy wcześniej niż przed upływem 5 miesięcy przed dniem rozwiązania funduszu podstawowego – w terminie co najmniej 3 miesięcy przed tą datą, fundusz powiązany:
+**Art. 169r.** Niepóźniej niż w terminie 2 miesięcy od dnia otrzymania od funduszu podstawowego informacji o prawdopodobnym wystąpieniu przyczyny jego rozwiązania, a w przypadku gdy fundusz powiązany został poinformowany przez fundusz podstawowy wcześniej niż przed upływem 5 miesięcy przed dniem rozwiązania funduszu podstawowego – w terminie co najmniej 3 miesięcy przed tą datą, fundusz powiązany:
 
 - 1) przekazuje Komisji informację o prawdopodobnym wystąpieniu przyczyny jego rozwiązania na podstawie art. 246 ust. 1 pkt 9 albo
 - 2) występuje z wnioskiem o wydanie zezwolenia Komisji na dokonanie zmiany funduszu podstawowego, o którym mowa w art. 169p ust. 1, albo na zaprzestanie prowadzenia działalności jako fundusz powiązany, o którym mowa w art. 169s ust. 1.
@@ -3808,14 +3807,14 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 5. Komisja odmawia wydania zezwolenia, o którym mowa w ust. 1, w przypadku gdy:
   - 1) wniosek lub załączone do niego dokumenty nie są zgodne pod względem treści z przepisami prawa lub stanem faktycznym;
   - 2) zaprzestanie prowadzenia przez fundusz działalności jako fundusz powiązany jest sprzeczne z interesem uczestników tego funduszu.
-- 6. Wydając zezwolenie, o którym mowa w ust. 1, Komisja zatwierdza zmiany statutu funduszu inwestycyjnego; zmiany te wchodzą w życie z dniem ogłoszenia, nie wcześniej jednak niż z dniem wypłaty funduszowi kwot z tytułu likwidacji funduszu podstawowego.
+- 6. Wydając zezwolenie, o którym mowa w ust. 1, Komisja zatwierdza zmiany statutu funduszu inwestycyjnego; zmiany te wchodzą w życie z dniem ogłoszenia, niewcześniej jednak niż z dniem wypłaty funduszowi kwot z tytułu likwidacji funduszu podstawowego.
 - 7. Niezwłocznie po otrzymaniu zezwolenia, o którym mowa w ust. 1, fundusz powiązany obowiązany jest przekazać swoim uczestnikom na papierze lub innym trwałym nośniku informacji następujące informacje:
   - 1) oświadczenie, że fundusz uzyskał zezwolenie Komisji na zaprzestanie prowadzenia działalności jako fundusz powiązany;
   - 2) kluczowe informacje tego funduszu, a w przypadku uczestników będących inwestorami innymi niż inwestorzy indywidualni – kluczowe informacje dla inwestorów tego funduszu, jeżeli fundusz ten udostępnia kluczowe informacje dla inwestorów inwestorom innym niż inwestorzy indywidualni;
   - 3) datę obniżenia poziomu inwestycji w jednostki uczestnictwa lub tytuły uczestnictwa funduszu podstawowego poniżej limitu, o którym mowa w art. 101 ust. 2 lub 3;
   - 4) informację, że uczestnicy funduszu mają prawo zażądać, w terminie 30 dni przed datą, o której mowa w pkt 3, odkupienia posiadanych przez nich jednostek uczestnictwa funduszu bez ponoszenia opłat manipulacyjnych.
 - 8. Do przekazywania informacji, o których mowa w ust. 7, stosuje się odpowiednio przepisy art. 169d ust. 2, 3 i 5.
-- 9. Fundusz powiązany może obniżyć poziom inwestycji w jednostki uczestnictwa lub tytuły uczestnictwa funduszu podstawowego poniżej limitu, o którym mowa w art. 101 ust. 2 lub 3, nie wcześniej niż od dnia wskazanego zgodnie z ust. 7 pkt 3.
+- 9. Fundusz powiązany może obniżyć poziom inwestycji w jednostki uczestnictwa lub tytuły uczestnictwa funduszu podstawowego poniżej limitu, o którym mowa w art. 101 ust. 2 lub 3, niewcześniej niż od dnia wskazanego zgodnie z ust. 7 pkt 3.
 - 10. Fundusz powiązany nie może pobierać od uczestników opłat manipulacyjnych z tytułu odkupienia jednostek uczestnictwa w okresie 30 dni przed datą, o której mowa w ust. 7 pkt 3.
 
 **Art. 169t.**
@@ -3833,14 +3832,14 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 - 1. W przypadku połączenia funduszu podstawowego lub podziału funduszu zagranicznego będącego funduszem podstawowym, rozwiązaniu ulega fundusz powiązany.
 - 2. Połączenie funduszu inwestycyjnego otwartego będącego funduszem podstawowym może dojść do skutku wyłącznie pod warunkiem udostępnienia przez ten fundusz informacji, które fundusz podstawowy przekazuje uczestnikom w związku z połączeniem, wszystkim swoim uczestnikom, Komisji, a w przypadku gdy prowadzącym działalność polegającą na lokowaniu co najmniej 85 % aktywów funduszu w jednostki uczestnictwa łączącego się funduszu podstawowego jest fundusz zagraniczny – właściwym organom państwa macierzystego funduszu zagranicznego, w terminie co najmniej 60 dni przed planowanym dniem połączenia.
-- 3. Fundusz powiązany obowiązany jest przekazać Komisji informację o planowanym połączeniu funduszu podstawowego lub podziale funduszu zagranicznego będącego funduszem podstawowym nie później niż w terminie miesiąca od dnia jej uzyskania od funduszu podstawowego, a w przypadku gdy fundusz podstawowy przekazał funduszowi powiązanemu taką informację wcześniej niż na 4 miesiące przed planowanym dniem połączenia lub dokonania podziału – w terminie co najmniej 3 miesięcy przed tym dniem. O rozwiązaniu fundusz powiązany jest obowiązany niezwłocznie poinformować fundusz podstawowy.
+- 3. Fundusz powiązany obowiązany jest przekazać Komisji informację o planowanym połączeniu funduszu podstawowego lub podziale funduszu zagranicznego będącego funduszem podstawowym niepóźniej niż w terminie miesiąca od dnia jej uzyskania od funduszu podstawowego, a w przypadku gdy fundusz podstawowy przekazał funduszowi powiązanemu taką informację wcześniej niż na 4 miesiące przed planowanym dniem połączenia lub dokonania podziału – w terminie co najmniej 3 miesięcy przed tym dniem. O rozwiązaniu fundusz powiązany jest obowiązany niezwłocznie poinformować fundusz podstawowy.
 - 4. Fundusz powiązany nie ulega rozwiązaniu, mimo połączenia funduszu podstawowego lub podziału funduszu zagranicznego będącego funduszem podstawowym, w przypadku wydania przez Komisję zezwolenia na:
   - 1) prowadzenie działalności jako fundusz powiązany dotychczasowego funduszu podstawowego także po jego połączeniu lub jako fundusz powiązany funduszu zagranicznego będącego dotychczas funduszem podstawowym także po dokonaniu jego podziału;
   - 2) dokonanie zmiany funduszu podstawowego;
   - 3) zaprzestanie prowadzenia działalności jako fundusz powiązany.
 - 5. W przypadku gdy Komisja odmówiła wydania zezwolenia, o którym mowa w ust. 4 pkt 1, lub odmówiła wydania zezwolenia na dokonanie zmiany funduszu podstawowego na fundusz powstały w wyniku połączenia, fundusz podstawowy umożliwia funduszowi powiązanemu odkupienie lub umorzenie wszystkich jednostek uczestnictwa przed dojściem do skutku połączenia.
 - 6. W przypadku gdy właściwe organy państwa macierzystego funduszu zagranicznego prowadzącego działalność polegającą na lokowaniu co najmniej 85 % aktywów funduszu w jednostki uczestnictwa funduszu inwestycyjnego otwartego będącego funduszem podstawowym odmówiły wydania zezwolenia na prowadzenie tej działalności w odniesieniu do dotychczasowego funduszu podstawowego po jego połączeniu lub odmówiły wydania zezwolenia na zmianę funduszu podstawowego na fundusz inwestycyjny powstały w wyniku połączenia, fundusz inwestycyjny otwarty będący funduszem podstawowym umożliwia temu funduszowi zagranicznemu odkupienie wszystkich jednostek uczestnictwa przed dojściem do skutku połączenia.
-- 7. Wnioski o wydanie zezwoleń, o których mowa w ust. 4, powinny zostać złożone nie później niż w terminie miesiąca od dnia otrzymania przez fundusz powiązany od funduszu podstawowego informacji o planowanym połączeniu funduszu podstawowego lub podziale funduszu zagranicznego będącego funduszem podstawowym, a w przypadku gdy fundusz podstawowy przekazał funduszowi powiązanemu taką informację wcześniej niż na 4 miesiące przed proponowanym dniem połączenia lub podziału – w terminie co najmniej 3 miesięcy przed tym dniem.
+- 7. Wnioski o wydanie zezwoleń, o których mowa w ust. 4, powinny zostać złożone niepóźniej niż w terminie miesiąca od dnia otrzymania przez fundusz powiązany od funduszu podstawowego informacji o planowanym połączeniu funduszu podstawowego lub podziale funduszu zagranicznego będącego funduszem podstawowym, a w przypadku gdy fundusz podstawowy przekazał funduszowi powiązanemu taką informację wcześniej niż na 4 miesiące przed proponowanym dniem połączenia lub podziału – w terminie co najmniej 3 miesięcy przed tym dniem.
 
 **Art. 169w.**
 
@@ -3900,7 +3899,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 1. Wraz z wnioskiem o utworzenie funduszu podstawowego towarzystwo składa wniosek o utworzenie co najmniej dwóch funduszy powiązanych.
 - 2. Jeżeli Komisja nie udzieli zezwolenia na utworzenie funduszu podstawowego, nie udziela zezwolenia na utworzenie funduszy powiązanych.
 - 3. Do utworzenia funduszu podstawowego jest wymagane złożenie zapisów na jednostki uczestnictwa albo certyfikaty inwestycyjne przez fundusze powiązane.
-- 4. Przyjmowanie zapisów na jednostki uczestnictwa albo certyfikaty inwestycyjne funduszu podstawowego rozpoczyna się nie wcześniej niż w dniu następującym po dniu doręczenia postanowień sądu o wpisie funduszy powiązanych do rejestru funduszy inwestycyjnych. Termin przyjmowania zapisów nie może być dłuższy niż 7 dni.
+- 4. Przyjmowanie zapisów na jednostki uczestnictwa albo certyfikaty inwestycyjne funduszu podstawowego rozpoczyna się niewcześniej niż w dniu następującym po dniu doręczenia postanowień sądu o wpisie funduszy powiązanych do rejestru funduszy inwestycyjnych. Termin przyjmowania zapisów nie może być dłuższy niż 7 dni.
 - 5. W przypadku gdy funduszem podstawowym jest fundusz inwestycyjny zamknięty, do oferowania certyfikatów inwestycyjnych nie stosuje się przepisów ustawy o ofercie publicznej.
 - 6. Uprawnionymi do złożenia zapisu na jednostki uczestnictwa lub certyfikaty inwestycyjne funduszu podstawowego są wyłącznie fundusze powiązane, o których mowa w statucie funduszu podstawowego.
 - 7. Wpis wszystkich funduszy powiązanych z tym samym funduszem podstawowym do rejestru funduszy inwestycyjnych następuje jednocześnie.
@@ -3926,7 +3925,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 - 1. Fundusz inwestycyjny otwarty może być utworzony jako fundusz rynku pieniężnego pod warunkiem, że fundusz lokuje aktywa wyłącznie w:
   - 1) instrumenty rynku pieniężnego;
-  - 2) depozyty o terminie zapadalności nie dłuższym niż rok płatne na żądanie lub które można wycofać przed terminem zapadalności, w bankach krajowych, instytucjach kredytowych o wysokim stopniu bezpieczeństwa.
+  - 2) depozyty o terminie zapadalności niedłuższym niż rok płatne na żądanie lub które można wycofać przed terminem zapadalności, w bankach krajowych, instytucjach kredytowych o wysokim stopniu bezpieczeństwa.
 - 2. Maksymalny, ważony wartością lokat, średni termin do wykupu lokat wchodzących w skład portfela inwestycyjnego funduszu nie może być dłuższy niż 90 dni.
 - 3. Fundusz, o którym mowa w ust. 1, ma wyłączne prawo używania w nazwie oznaczenia „rynku pieniężnego”.
 - 4. Minister właściwy do spraw instytucji finansowych określi, w drodze rozporządzenia:
@@ -3958,7 +3957,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 5. W przypadku gdy specyfika opisywanych w prospekcie informacyjnym danych wymaga podania dodatkowych informacji, gwarantujących ich prawdziwy, rzetelny i kompletny obraz lub jeżeli dodatkowe informacje mają znaczący wpływ na ocenę certyfikatów będących przedmiotem ubiegania się o dopuszczenie do obrotu na rynku regulowanym lub wprowadzenie do alternatywnego systemu obrotu, fundusz portfelowy zamieszcza te informacje w tym prospekcie.
 - 6. Informacje zawarte w prospekcie informacyjnym są aktualizowane przez sporządzenie tekstu jednolitego co najmniej raz w roku, w terminie do dnia 31 maja roku następującego po zakończeniu roku obrotowego.
 - 7. Zmiany informacji objętych prospektem informacyjnym, które mogą mieć znaczący wpływ na zmianę oceny ryzyka inwestycyjnego funduszu portfelowego, dokonuje się niezwłocznie.
-- 8. Zmiany informacji objętych prospektem informacyjnym wynikających ze zmiany statutu funduszu dokonuje się niezwłocznie, nie później jednak niż w dniu wejścia w życie zmiany statutu. W takim przypadku tekst jednolity prospektu informacyjnego niezwłocznie zamieszcza się na stronie internetowej towarzystwa zarządzającego funduszem portfelowym.
+- 8. Zmiany informacji objętych prospektem informacyjnym wynikających ze zmiany statutu funduszu dokonuje się niezwłocznie, niepóźniej jednak niż w dniu wejścia w życie zmiany statutu. W takim przypadku tekst jednolity prospektu informacyjnego niezwłocznie zamieszcza się na stronie internetowej towarzystwa zarządzającego funduszem portfelowym.
 - 9. Informacje zawarte w prospekcie informacyjnym aktualizuje się niezwłocznie w przypadku:
   - 1) utworzenia nowego funduszu powiązanego;
   - 2) zmiany zasad przeprowadzania zapisów na certyfikaty inwestycyjne;
@@ -4021,7 +4020,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 - 1. Towarzystwo lub fundusz wierzytelności mogą zawrzeć z:
   – umowę poręczenia lub gwarancji wypłaty określonej kwoty pieniężnej na rzecz uczestników funduszu wierzytelności posiadających certyfikaty inwestycyjne danej serii w dniu otwarcia likwidacji funduszu albo subfunduszu.
-  - 1) bankiem krajowym lub instytucją kredytową, posiadającymi fundusze własne w wysokości nie mniejszej niż równowartość w złotych kwoty 10 000 000 euro, ustalonej przy zastosowaniu kursu średniego ogłaszanego przez Narodowy Bank Polski, lub
+  - 1) bankiem krajowym lub instytucją kredytową, posiadającymi fundusze własne w wysokości niemniejszej niż równowartość w złotych kwoty 10 000 000 euro, ustalonej przy zastosowaniu kursu średniego ogłaszanego przez Narodowy Bank Polski, lub
   - 2) podmiotem, którego zdolność do terminowej spłaty zaciągniętych zobowiązań jest oceniona na poziomie inwestycyjnym przez wyspecjalizowaną agencję ratingową, uznaną na międzynarodowym rynku kapitałowym
 - 2. Wykonanie zobowiązań wynikających z umowy, o której mowa w ust. 1, następuje na wniosek i za pośrednictwem likwidatora funduszu, a w przypadku likwidacji subfunduszu – na wniosek i za pośrednictwem depozytariusza.
 
@@ -4054,11 +4053,11 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 - 1. Niestandaryzowany fundusz wierzytelności może być utworzony jako fundusz z wydzielonymi subfunduszami.
 - 2. Do momentu utworzenia drugiego subfunduszu aktywa i zobowiązania subfunduszu stanowią aktywa i zobowiązania funduszu.
-- 3. Niestandaryzowany fundusz wierzytelności jest obowiązany lokować nie mniej niż 75 % wartości aktywów funduszu, a w przypadku niestandaryzowanego funduszu wierzytelności z wydzielonymi subfunduszami – nie mniej niż 75 % wartości aktywów każdego subfunduszu, w:
+- 3. Niestandaryzowany fundusz wierzytelności jest obowiązany lokować niemniej niż 75 % wartości aktywów funduszu, a w przypadku niestandaryzowanego funduszu wierzytelności z wydzielonymi subfunduszami – niemniej niż 75 % wartości aktywów każdego subfunduszu, w:
   - 1) określone wierzytelności;
   - 2) papiery wartościowe inkorporujące wierzytelności pieniężne;
   - 3) prawa do świadczeń z tytułu określonych wierzytelności.
-- 4. Lokaty, o których mowa w ust. 3 pkt 2, nie mogą stanowić więcej niż 25 % wartości aktywów netto funduszu, a w przypadku niestandaryzowanego funduszu wierzytelności z wydzielonymi subfunduszami nie więcej niż 25 % wartości aktywów netto każdego subfunduszu.
+- 4. Lokaty, o których mowa w ust. 3 pkt 2, nie mogą stanowić więcej niż 25 % wartości aktywów netto funduszu, a w przypadku niestandaryzowanego funduszu wierzytelności z wydzielonymi subfunduszami niewięcej niż 25 % wartości aktywów netto każdego subfunduszu.
 - 5. (uchylony)
 - 6. (uchylony)
 
@@ -4082,7 +4081,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 - 1. Fundusz wierzytelności może nabywać prawa własności rzeczy ruchomych wyłącznie w przypadku, gdy ich nabycie przez fundusz następuje:
   - 1) wraz z nabyciem wierzytelności, o których mowa w art. 183 ust. 1, których rzeczy te stanowią zabezpieczenie, lub
   - 2) w drodze realizacji zabezpieczeń nabytych wierzytelności, o których mowa w art. 183 ust. 1.
-- 2. Fundusz wierzytelności jest obowiązany zbyć rzeczy ruchome, których własność nabył w sposób, o którym mowa w ust. 1 pkt 2, w terminie nie dłuższym niż rok od dnia nabycia, uwzględniając należycie interes uczestników funduszu.
+- 2. Fundusz wierzytelności jest obowiązany zbyć rzeczy ruchome, których własność nabył w sposób, o którym mowa w ust. 1 pkt 2, w terminie niedłuższym niż rok od dnia nabycia, uwzględniając należycie interes uczestników funduszu.
 - 3. Rzeczy ruchome, których własność fundusz wierzytelności nabył w sposób, o którym mowa w ust. 1 pkt 2, nie mogą stanowić więcej niż 25 % aktywów funduszu.
 
 **Art. 189.**
@@ -4132,7 +4131,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
   - 3) wnioskodawca nie daje rękojmi na wykonywanie zarządzania wierzytelnościami, o których mowa w art. 183 ust. 1, zgodnie z zasadami uczciwego obrotu lub w sposób należycie zabezpieczający interesy uczestników funduszu wierzytelności.
 - 7. Zezwolenie wygasa z chwilą ogłoszenia upadłości lub otwarcia likwidacji podmiotu.
 - 8. O ogłoszeniu upadłości lub otwarciu likwidacji podmiot lub jego likwidator niezwłocznie informuje Komisję.
-- 9. Podmiot jest obowiązany poinformować Komisję o każdej zmianie danych, o których mowa w ust. 4 pkt 9, oraz o zmianie w dokumentach, o których mowa w ust. 4 pkt 1–3, 5 i 7, nie później niż w terminie 14 dni od powzięcia o nich wiadomości.
+- 9. Podmiot jest obowiązany poinformować Komisję o każdej zmianie danych, o których mowa w ust. 4 pkt 9, oraz o zmianie w dokumentach, o których mowa w ust. 4 pkt 1–3, 5 i 7, niepóźniej niż w terminie 14 dni od powzięcia o nich wiadomości.
 - 9a. Podmiot, o którym mowa w ust. 1, jest obowiązany przekazywać Komisji, w terminie do dnia 15 lipca, dokumenty, o których mowa w ust. 4 pkt 4, przedstawiające jego sytuację finansową na dzień 31 grudnia poprzedniego roku oraz oświadczenie o łącznej wysokości przychodów osiągniętych w poprzednim roku kalendarzowym z tytułu zarządzania wierzytelnościami, o których mowa w art. 183 ust. 1, funduszy wierzytelności.
 - 10. W przypadku połączenia lub podziału podmiotu innego niż bank krajowy zezwolenie, o którym mowa w ust. 1, nie przechodzi na spółkę przejmującą lub spółkę nowo zawiązaną powstałą w związku z połączeniem lub podziałem tego podmiotu.
 
@@ -4168,11 +4167,11 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 - 1. W przypadku, o którym mowa w art. 119 ust. 3, do czasu upływu terminu do zaoferowania certyfikatów inwestycyjnych wskazanego w statucie funduszu, do lokat funduszu nie stosuje się art. 145 ust. 3.
 - 2. W przypadku funduszu inwestycyjnego aktywów niepublicznych termin określony w art. 148 ust. 3 lub art. 157 ust. 3 wynosi 36 miesięcy.
-- 3. W przypadku, gdy do określonego w statucie funduszu aktywów niepublicznych dnia rozpoczęcia likwidacji funduszu pozostało nie więcej niż 36 miesięcy, do lokat funduszu art. 145 ust. 3 nie stosuje się.
+- 3. W przypadku, gdy do określonego w statucie funduszu aktywów niepublicznych dnia rozpoczęcia likwidacji funduszu pozostało niewięcej niż 36 miesięcy, do lokat funduszu art. 145 ust. 3 nie stosuje się.
 - 4. W przypadku, w którym wpłaty na poczet opłacenia certyfikatów inwestycyjnych funduszu aktywów niepublicznych pochodzą w całości albo w części ze środków:
   – do lokat funduszu przepisu art. 145 ust. 3 nie stosuje się.
   - 1) Unii Europejskiej, w tym w szczególności ze środków realizujących Politykę Spójności lub ze środków, o których mowa w art. 6 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2021/241 z dnia 12 lutego 2021 r. ustanawiającego Instrument na rzecz Odbudowy i Zwiększania Odporności (Dz. Urz. UE L 57 z 18.02.2021, str. 17, z późn. zm.), lub
-  - 2) o których mowa w art. 16a ust. 1 ustawy z dnia 4 lipca 2019 r. o systemie instytucji rozwoju (Dz. U. z 2024 r. poz. 923 oraz z 2025 r. poz. 352, 769 i 1216)
+  - 2) o których mowa w art. 16a ust. 1 ustawy z dnia 4 lipca 2019 r. o systemie instytucji rozwoju (Dz. U. z 2026 r. poz. 9 i 633)
 
 **Art. 198.**
 
@@ -4181,10 +4180,10 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
   - 1) warunki oraz tryb dokonywania wypłat przychodów na rzecz uczestników funduszu, w tym kategorie przychodów funduszu podlegających wypłacie, sposób ustalenia kwot przypadających na każdego uczestnika, terminy dokonywania wypłat i zasady ustalania uczestników uprawnionych do otrzymania wypłaty oraz
   - 2) rodzaje kosztów zaliczanych do kosztów działania funduszu związanych bezpośrednio z lokatami, rodzaje kosztów zaliczanych do kosztów działania funduszu oraz zasady ustalania wysokości takich kosztów przypadających na poszczególne lokaty.
 - 3. Fundusz aktywów niepublicznych, który wypłacił uczestnikom przychody ze zbycia lokat, jest obowiązany do dostosowania, w terminie 12 miesięcy od dnia wypłaty przychodów, stanu swoich aktywów do wymogów określonych w ustawie oraz statucie funduszu, uwzględniając należycie interes uczestników funduszu.
-- 4. Przepisu ust. 3 nie stosuje się, jeżeli do określonego w statucie funduszu dnia rozpoczęcia likwidacji funduszu pozostało nie więcej niż 36 miesięcy.
+- 4. Przepisu ust. 3 nie stosuje się, jeżeli do określonego w statucie funduszu dnia rozpoczęcia likwidacji funduszu pozostało niewięcej niż 36 miesięcy.
 - 5. Do lokat funduszu aktywów niepublicznych, który wypłacił uczestnikom przychody ze zbycia lokat, art. 145 ust. 3 nie stosuje się:
-  - 1) do dnia dostosowania stanu aktywów funduszu do wymogów ustawy oraz statutu funduszu, jednak nie później niż do upływu 12 miesięcy od dnia wypłaty przychodów, albo
-  - 2) gdy do określonego w statucie funduszu dnia rozpoczęcia likwidacji funduszu pozostało nie więcej niż 36 miesięcy.
+  - 1) do dnia dostosowania stanu aktywów funduszu do wymogów ustawy oraz statutu funduszu, jednak niepóźniej niż do upływu 12 miesięcy od dnia wypłaty przychodów, albo
+  - 2) gdy do określonego w statucie funduszu dnia rozpoczęcia likwidacji funduszu pozostało niewięcej niż 36 miesięcy.
 
 **Art. 199.**
 
@@ -4223,8 +4222,8 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
   - 1) dwa fundusze inwestycyjne otwarte albo dwa specjalistyczne fundusze inwestycyjne otwarte albo
   - 2) dwa subfundusze wydzielone w jednym lub dwóch funduszach inwestycyjnych otwartych z wydzielonymi subfunduszami, albo
   - 3) dwa subfundusze wydzielone w jednym lub dwóch specjalistycznych funduszach inwestycyjnych otwartych z wydzielonymi subfunduszami, albo
-  - 4) nie więcej niż jeden fundusz inwestycyjny otwarty oraz nie więcej niż jeden subfundusz wydzielony w funduszu inwestycyjnym otwartym z wydzielonymi subfunduszami, albo
-  - 5) nie więcej niż jeden specjalistyczny fundusz inwestycyjny otwarty oraz nie więcej niż jeden subfundusz wydzielony w specjalistycznym funduszu inwestycyjnym otwartym z wydzielonymi subfunduszami.
+  - 4) niewięcej niż jeden fundusz inwestycyjny otwarty oraz niewięcej niż jeden subfundusz wydzielony w funduszu inwestycyjnym otwartym z wydzielonymi subfunduszami, albo
+  - 5) niewięcej niż jeden specjalistyczny fundusz inwestycyjny otwarty oraz niewięcej niż jeden subfundusz wydzielony w specjalistycznym funduszu inwestycyjnym otwartym z wydzielonymi subfunduszami.
 - 4. W połączeniu wewnętrznym nie mogą brać udziału fundusze inwestycyjne otwarte albo specjalistyczne fundusze inwestycyjne otwarte, które zbywają jednostki uczestnictwa różniące się od siebie sposobem lub wysokością pobieranych opłat manipulacyjnych lub opłat obciążających aktywa funduszu, chyba że przed rozpoczęciem procedury połączenia wszystkie jednostki uczestnictwa, zarówno w funduszu przejmującym, jak i funduszu przejmowanym, zostaną zamienione na jednostki uczestnictwa tej samej kategorii.
 - 5. Fundusz inwestycyjny biorący udział w połączeniu wewnętrznym, o którym mowa w ust. 3 pkt 1, 4 lub 5, nie może być funduszem z wydzielonymi subfunduszami.
 
@@ -4306,7 +4305,7 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
   - 1) powództwo jest niedopuszczalne albo
   - 2) powództwo jest oczywiście bezzasadne, albo
   - 3) uzna, po rozpoznaniu wniosku na rozprawie, że interes uczestników funduszu przejmowanego uzasadnia przeprowadzenie połączenia bez zbędnej zwłoki.
-- 5. Sąd wydaje postanowienie, o którym mowa w ust. 3, niezwłocznie, jednak nie później niż w terminie 2 tygodni od dnia wpływu wniosku, a jeżeli sąd zadecyduje o rozpoznaniu wniosku na rozprawie – w terminie miesiąca.
+- 5. Sąd wydaje postanowienie, o którym mowa w ust. 3, niezwłocznie, jednak niepóźniej niż w terminie 2 tygodni od dnia wpływu wniosku, a jeżeli sąd zadecyduje o rozpoznaniu wniosku na rozprawie – w terminie miesiąca.
 - 6. Na postanowienie, o którym mowa w ust. 3, przysługuje zażalenie rozpatrywane w terminie 2 tygodni.
 
 **Art. 207.**
@@ -4470,8 +4469,8 @@ funduszy inwestycyjnych”. Jeżeli statut towarzystwa tak stanowi, towarzystwo 
 
 **Art. 208r.**
 
-- 1. W przypadku gdy planowany termin połączenia nie będzie mógł zostać zachowany z przyczyn niezależnych od funduszy biorących udział w połączeniu, termin, o którym mowa w art. 208o ust. 4 pkt 1, może zostać przez nie przedłużony, nie później jednak niż na 40 dni przed planowanym terminem połączenia, o czym towarzystwa będące organami funduszy biorących udział w połączeniu niezwłocznie informują Komisję oraz uczestników. Informacja zawiera wskazanie wyznaczonych na nowo terminów, o których mowa w art. 208o ust. 4. Uczestnicy są informowani w sposób określony dla zawiadomienia, o którym mowa w art. 208o ust. 1 pkt 1 i ust. 2.
-- 2. Termin, o którym mowa w art. 208o ust. 4 pkt 1, może zostać przedłużony nie więcej niż o 3 miesiące. Komisja może zgłosić sprzeciw wobec jego przedłużenia, jeżeli wyznaczone na nowo terminy zostały ustalone z naruszeniem przepisów ustawy.
+- 1. W przypadku gdy planowany termin połączenia nie będzie mógł zostać zachowany z przyczyn niezależnych od funduszy biorących udział w połączeniu, termin, o którym mowa w art. 208o ust. 4 pkt 1, może zostać przez nie przedłużony, niepóźniej jednak niż na 40 dni przed planowanym terminem połączenia, o czym towarzystwa będące organami funduszy biorących udział w połączeniu niezwłocznie informują Komisję oraz uczestników. Informacja zawiera wskazanie wyznaczonych na nowo terminów, o których mowa w art. 208o ust. 4. Uczestnicy są informowani w sposób określony dla zawiadomienia, o którym mowa w art. 208o ust. 1 pkt 1 i ust. 2.
+- 2. Termin, o którym mowa w art. 208o ust. 4 pkt 1, może zostać przedłużony niewięcej niż o 3 miesiące. Komisja może zgłosić sprzeciw wobec jego przedłużenia, jeżeli wyznaczone na nowo terminy zostały ustalone z naruszeniem przepisów ustawy.
 
 **Art. 208s.**
 
@@ -4790,9 +4789,9 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
   - 1) w przypadku, o którym mowa w ust. 2 pkt 1 – w funduszu przejmowanym i funduszu przejmującym;
   - 2) w przypadku, o którym mowa w ust. 2 pkt 2 – w funduszu przejmowanym.
 - 8. Zgoda, o której mowa w ust. 7, jest udzielana, jeżeli głosy za połączeniem oddali uczestnicy reprezentujący łącznie więcej niż połowę ogólnej liczby certyfikatów inwestycyjnych danego funduszu.
-- 9. Jeżeli w głosowaniu, o którym mowa w ust. 8, głosy oddali uczestnicy reprezentujący nie więcej niż połowę ogólnej liczby certyfikatów inwestycyjnych danego funduszu i nie wymaga to zmiany planu połączenia, towarzystwo może zwołać kolejne zgromadzenie inwestorów tego funduszu w celu uzyskania zgody zgromadzenia inwestorów na połączenie, co najmniej na 10 dni przed planowanym terminem ponownego zgromadzenia inwestorów. Zwołanie kolejnego zgromadzenia inwestorów wymaga przekazania przez towarzystwo zawiadomienia, o którym mowa w art. 208zzk ust. 1 pkt 1, zmienionego w zakresie, o którym mowa w art. 208zzk ust. 3. Do kolejnego zgromadzenia inwestorów stosuje się przepis art. 208zzk ust. 8.
+- 9. Jeżeli w głosowaniu, o którym mowa w ust. 8, głosy oddali uczestnicy reprezentujący niewięcej niż połowę ogólnej liczby certyfikatów inwestycyjnych danego funduszu i nie wymaga to zmiany planu połączenia, towarzystwo może zwołać kolejne zgromadzenie inwestorów tego funduszu w celu uzyskania zgody zgromadzenia inwestorów na połączenie, co najmniej na 10 dni przed planowanym terminem ponownego zgromadzenia inwestorów. Zwołanie kolejnego zgromadzenia inwestorów wymaga przekazania przez towarzystwo zawiadomienia, o którym mowa w art. 208zzk ust. 1 pkt 1, zmienionego w zakresie, o którym mowa w art. 208zzk ust. 3. Do kolejnego zgromadzenia inwestorów stosuje się przepis art. 208zzk ust. 8.
 - 10. Kolejnego zgromadzenia inwestorów w celu wyrażenia zgody zgromadzenia inwestorów na połączenie nie zwołuje się w przypadku, gdy uchwała zgromadzenia inwestorów innego z funduszy objętych planem połączenia nie uzyskała wymaganej większości, a w głosowaniu, o którym mowa w ust. 8, głosy oddali uczestnicy reprezentujący więcej niż połowę ogólnej liczby certyfikatów inwestycyjnych tego funduszu.
-- 11. W przypadku gdy pomimo dwukrotnie prawidłowo zwołanego zgromadzenia inwestorów w głosowaniu, o którym mowa w ust. 8, głosy oddali uczestnicy reprezentujący nie więcej niż połowę ogólnej liczby certyfikatów inwestycyjnych danego funduszu, zgoda, o której mowa w ust. 7, jest udzielana, jeżeli głosy za połączeniem oddała więcej niż połowa uczestników obecnych lub reprezentowanych podczas każdego głosowania.
+- 11. W przypadku gdy pomimo dwukrotnie prawidłowo zwołanego zgromadzenia inwestorów w głosowaniu, o którym mowa w ust. 8, głosy oddali uczestnicy reprezentujący niewięcej niż połowę ogólnej liczby certyfikatów inwestycyjnych danego funduszu, zgoda, o której mowa w ust. 7, jest udzielana, jeżeli głosy za połączeniem oddała więcej niż połowa uczestników obecnych lub reprezentowanych podczas każdego głosowania.
 
 **Art. 208zzj.**
 
@@ -4820,7 +4819,7 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
 
 **Art. 208zzk.**
 
-- 1. Nie później niż na 90 dni przed planowanym terminem połączenia towarzystwo:
+- 1. Niepóźniej niż na 90 dni przed planowanym terminem połączenia towarzystwo:
   - 1) zawiadamia, na papierze lub innym trwałym nośniku informacji, uczestników funduszu przejmowanego, a w przypadku połączenia, o którym mowa w art. 208zzi ust. 2 pkt 1, także uczestników funduszu przejmującego, o planowanym połączeniu;
   - 2) udostępnia uczestnikom funduszy biorących udział w połączeniu zbadany przez biegłego rewidenta plan połączenia oraz:
     - a) statuty funduszy biorących udział w połączeniu – w przypadku, o którym mowa w art. 208zzi ust. 2 pkt 1,
@@ -4835,9 +4834,9 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
   - 1) nie stosuje się warunków wykupywania certyfikatów inwestycyjnych, określonych w statucie funduszu;
   - 2) nie pobiera się opłat manipulacyjnych.
 - 5. Wykup certyfikatów inwestycyjnych, o którym mowa w ust. 3 pkt 1, następuje w dniu wyceny, o którym mowa w art. 208zzm ust. 3.
-- 6. Dzień, o którym mowa w ust. 3 pkt 1, do którego uczestnicy mają prawo żądać wykupu certyfikatów inwestycyjnych, należy wyznaczyć nie wcześniej niż 14. dnia po zgromadzeniu inwestorów, o którym mowa w art. 208zzi ust. 7, a w przypadku, o którym mowa w art. 208zzi ust. 9, nie wcześniej niż 10. dnia po zgromadzeniu inwestorów, o którym mowa w tym przepisie, i nie później niż w dniu poprzedzającym dzień wyceny, o którym mowa w art. 208zzm ust. 3.
+- 6. Dzień, o którym mowa w ust. 3 pkt 1, do którego uczestnicy mają prawo żądać wykupu certyfikatów inwestycyjnych, należy wyznaczyć niewcześniej niż 14. dnia po zgromadzeniu inwestorów, o którym mowa w art. 208zzi ust. 7, a w przypadku, o którym mowa w art. 208zzi ust. 9, niewcześniej niż 10. dnia po zgromadzeniu inwestorów, o którym mowa w tym przepisie, i niepóźniej niż w dniu poprzedzającym dzień wyceny, o którym mowa w art. 208zzm ust. 3.
 - 7. Jeżeli statut funduszu, o którym mowa w art. 15 ust. 1a, nie przewiduje działania zgromadzenia inwestorów, towarzystwo jest obowiązane do dokonania zmiany statutu funduszu w zakresie dotyczącym wprowadzenia zgromadzenia inwestorów w celu wyrażenia zgody na połączenie funduszy.
-- 8. Zgromadzenie inwestorów odbywa się nie wcześniej niż 60 dni przed planowanym terminem połączenia.
+- 8. Zgromadzenie inwestorów odbywa się niewcześniej niż 60 dni przed planowanym terminem połączenia.
 - 9. Niezwłocznie po podjęciu przez zgromadzenie inwestorów wszystkich funduszy objętych planem połączenia uchwały o wyrażeniu zgody na połączenie towarzystwo zgłasza do sądu rejestrowego planowane połączenie funduszy w celu wpisania do rejestru wzmianki o takiej uchwale. Zgłoszenie zawiera zaprotokołowaną przez notariusza uchwałę zgromadzenia inwestorów o wyrażeniu zgody na połączenie.
 - 10. Dniem połączenia jest:
   - 1) w przypadku połączenia, o którym mowa w art. 208zzi ust. 2 pkt 1 – dzień wykreślenia funduszu przejmowanego z rejestru funduszy inwestycyjnych;
@@ -4848,7 +4847,7 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
 
 **Art. 208zzl.**
 
-- 1. W przypadku gdy statut funduszu biorącego udział w połączeniu przewiduje wypłatę dochodów funduszu lub przychodów ze zbycia lokat funduszu, wypłata może nastąpić nie później niż w dniu poprzedzającym dzień wyceny, o którym mowa w art. 208zzm ust. 3.
+- 1. W przypadku gdy statut funduszu biorącego udział w połączeniu przewiduje wypłatę dochodów funduszu lub przychodów ze zbycia lokat funduszu, wypłata może nastąpić niepóźniej niż w dniu poprzedzającym dzień wyceny, o którym mowa w art. 208zzm ust. 3.
 - 2. Od dnia wyceny, o którym mowa w art. 208zzm ust. 3, do dnia połączenia fundusze biorące udział w połączeniu nie emitują certyfikatów inwestycyjnych ani nie przeprowadzają wykupów certyfikatów.
 
 **Art. 208zzm.**
@@ -5001,11 +5000,11 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
   - 4) wynik przeglądów realizacji polityki wynagrodzeń ze wskazaniem stwierdzonych nieprawidłowości;
   - 5) istotne zmiany w przyjętej polityce wynagrodzeń.
 
-*Zmiana od 10.01.2028 r. (Dz. U. 2026 poz. 644): nowe brzmienie ust. 2 w art. 219*
+*Zmiana od 10.01.2028 r.: ust. 2 w art. 219*
 
 - 2. ~~[Fundusz inwestycyjny otwarty oraz specjalistyczny fundusz inwestycyjny otwarty publikują półroczne sprawozdania finansowe, w tym połączone sprawozdania funduszy z wydzielonymi subfunduszami oraz sprawozdania jednostkowe subfunduszy w terminie 2 miesięcy od zakończenia pierwszego półrocza roku obrotowego.]~~
-- 2. **<Fundusz inwestycyjny otwarty oraz specjalistyczny fundusz inwestycyjny otwarty publikują:**
-  - 1) **prospekt informacyjny i kluczowe informacje lub kluczowe informacje dla inwestorów – niezwłocznie po ich sporządzeniu albo aktualizacji;**
+- 2. **<Fundusz inwestycyjny otwarty oraz specjalistyczny funduszNowe brzmienie inwestycyjny otwarty publikują:**
+  - 1) **prospekt informacyjny i kluczowe informacje lub kluczowe informacje dla (Dz. U. z 2026 r. inwestorów – niezwłocznie po ich sporządzeniu albo aktualizacji;**
   - 2) **roczne sprawozdania finansowe, w tym roczne połączone sprawozdania funduszy z wydzielonymi subfunduszami oraz roczne sprawozdania jednostkowe subfunduszy – niezwłocznie po ich zbadaniu przez biegłego rewidenta, niepóźniej jednak niż w terminie 4 miesięcy od zakończenia roku obrotowego;**
   - 3) **półroczne sprawozdania finansowe, w tym półroczne połączone sprawozdania funduszy z wydzielonymi subfunduszami oraz półroczne sprawozdania jednostkowe subfunduszy – niezwłocznie po dokonaniu ich przeglądu przez biegłego rewidenta, niepóźniej jednak niż w terminie 2 miesięcy od zakończenia pierwszego półrocza roku obrotowego.>**
 - 3. Publiczny fundusz inwestycyjny zamknięty, niebędący funduszem portfelowym, o którym mowa w art. 179 ust. 1, udostępnia do publicznej wiadomości lub wiadomości zainteresowanych inwestorów prospekt lub memorandum informacyjne w sposób określony przepisami rozporządzenia 2017/1129, aktów delegowanych i wykonawczych wydanych na jego podstawie lub ustawy o ofercie publicznej, jeżeli obowiązek ich sporządzenia wynika z przepisów tego rozporządzenia lub rozdziału 2 tej ustawy.
@@ -5076,16 +5075,16 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
 - 8. Sprawozdania finansowe są udostępniane w sposób określony w kluczowych informacjach dla inwestorów oraz prospekcie informacyjnym funduszu, jednakże na żądanie uczestnika funduszu są mu dostarczane na papierze.
 - 9. Fundusz inwestycyjny otwarty działający jako fundusz powiązany dodatkowo jest obowiązany udostępnić uczestnikowi funduszu bezpłatnie, na jego żądanie, prospekt informacyjny funduszu podstawowego oraz roczne i półroczne sprawozdania finansowe funduszu podstawowego.
 
-*Zmiana od 10.01.2028 r. (Dz. U. 2026 poz. 644): nowe brzmienie ust. 10 w art. 222*
+*Zmiana od 10.01.2028 r.: nowe brzmienie*
 
 - 10. ~~[Fundusz inwestycyjny otwarty przekazuje Komisji:~~
   - 1) ~~prospekty informacyjne i kluczowe informacje lub kluczowe informacje dla inwestorów – niezwłocznie po ich sporządzeniu;~~
   - 2) ~~roczne sprawozdania finansowe, a w przypadku funduszu z wydzielonymi subfunduszami roczne połączone sprawozdanie finansowe funduszu oraz roczne sprawozdania jednostkowe subfunduszy – niezwłocznie po ich zbadaniu przez biegłego rewidenta;~~
   - 3) ~~półroczne sprawozdania finansowe, a w przypadku funduszu z wydzielonymi subfunduszami półroczne połączone sprawozdanie finansowe funduszu oraz półroczne sprawozdania jednostkowe subfunduszy – niezwłocznie po dokonaniu ich przeglądu przez biegłego rewidenta.]~~
 - 10. **<Fundusz inwestycyjny otwarty przekazuje Komisji:**
-  **– równocześnie z ich opublikowaniem na stronach internetowych wskazanych w statucie funduszu.>**
-  - 1) **prospekty informacyjne i kluczowe informacje lub kluczowe informacje dla inwestorów oraz ich aktualizacje,**
-  - 2) **roczne sprawozdania finansowe, a w przypadku funduszu z wydzielonymi subfunduszami – roczne połączone sprawozdanie finansowe funduszu oraz roczne sprawozdania jednostkowe subfunduszy,**
+  **– równocześnie z ich opublikowaniem na stronach internetowych wskazanych w statucie funduszu.**
+  - 1) **prospekty informacyjne i kluczowe informacje lub kluczowe informacje dlaust. 10 w art. 222 inwestorów oraz ich aktualizacje,**
+  - 2) **roczne sprawozdania finansowe, a w przypadku funduszu z wydzielonymi poz. 644). subfunduszami – roczne połączone sprawozdanie finansowe funduszu oraz roczne sprawozdania jednostkowe subfunduszy,**
   - 3) **półroczne sprawozdania finansowe, a w przypadku funduszu z wydzielonymi subfunduszami – półroczne połączone sprawozdanie finansowe funduszu oraz półroczne sprawozdania jednostkowe subfunduszy**
 - 11. Fundusz inwestycyjny otwarty będący funduszem powiązanym przekazuje Komisji, poza dokumentami wskazanymi w ust. 10, niezwłocznie:
   - 1) prospekt informacyjny funduszu podstawowego, a także:
@@ -5125,7 +5124,7 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
   - 16) firmę (nazwę), siedzibę i adres prime brokera będącego kontrahentem funduszu, alternatywnej spółki inwestycyjnej albo unijnego AFI oraz podstawowe informacje o sposobie wykonywania świadczonych przez niego usług i zarządzania konfliktami interesów oraz o jego odpowiedzialności;
   - 17) wskazanie sposobu i terminu udostępniania informacji, o których mowa w art. 222b.
 - 3. W zakresie wskazanym w ust. 1 obowiązkowi udostępnienia podlegają również istotne zmiany informacji, o których mowa w ust. 2.
-- 4. Informację dla klienta alternatywnego funduszu inwestycyjnego dołącza się do propozycji objęcia certyfikatów inwestycyjnych albo nabycia lub objęcia praw uczestnictwa alternatywnej spółki inwestycyjnej albo unijnego AFI oraz udostępnia w miejscu ich zbywania nie później niż w dniu rozpoczęcia zbywania.
+- 4. Informację dla klienta alternatywnego funduszu inwestycyjnego dołącza się do propozycji objęcia certyfikatów inwestycyjnych albo nabycia lub objęcia praw uczestnictwa alternatywnej spółki inwestycyjnej albo unijnego AFI oraz udostępnia w miejscu ich zbywania niepóźniej niż w dniu rozpoczęcia zbywania.
 - 5. W przypadku gdy towarzystwo, zarządzający ASI prowadzący działalność na podstawie zezwolenia albo zarządzający z UE udostępnia:
   – obowiązek określony w ust. 1 obejmuje informacje, o których mowa w ust. 2, wyłącznie w zakresie, w jakim nie są one udostępniane w treści dokumentów, o których mowa w pkt 1–3.
   - 1) prospekt informacyjny lub warunki emisji funduszu inwestycyjnego,
@@ -5197,17 +5196,17 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
 - 1. Informacje i dokumenty, których przekazanie realizuje obowiązek informacyjny nałożony na towarzystwo, fundusz inwestycyjny, likwidatora funduszu inwestycyjnego, depozytariusza i zarządzającego ASI, są przekazywane Komisji w postaci elektronicznej za pomocą systemu teleinformatycznego udostępnionego przez Komisję, w formacie danych zgodnym z formatem danych systemu teleinformatycznego Komisji udostępnionym na jej stronie internetowej.
 - 2. System teleinformatyczny, o którym mowa w ust. 1, zapewnia możliwość przekazywania Komisji:
 
-*Zmiana od 10.01.2030 r. (Dz. U. 2026 poz. 644): pkt 1 i 2 w ust. 2 w art. 222f*
+*Brzmienie pkt 1 i 2 w ust. 2 w art. 222f wejdzie w 10.01.20230 r.*
 
   - 1) **<dokumentów, o których mowa w art. 46d ust. 1, 3 i 4, w formatach, o których mowa w art. 237c ust. 1;**
 
-*Zmiana od 10.01.2030 r. (Dz. U. 2026 poz. 644): pkt 1 i 2 w ust. 2 w art. 222f*
+*Brzmienie pkt 1 i 2 w ust. 2 w art. 222f wejdzie w 10.01.20230 r.*
 
-  - 2) **dokumentów, o których mowa w art. 70ba ust. 1, 3 i 4, w formatach, o których mowa w art. 237d ust. 1;>**
+  - 2) **dokumentów, o których mowa w art. 70ba ust. 1, 3 i 4, w formatach, życie z dn. o których mowa w art. 237d ust. 1;**
 
-*Zmiana od 10.01.2028 r. (Dz. U. 2026 poz. 644): pkt 3 w ust. 2 w art. 222f*
+*222f wejdzie w 10.01.2028 r.*
 
-  - 3) **<prospektu informacyjnego, kluczowych informacji dla inwestorów, ich aktualizacji oraz sprawozdań finansowych, o których mowa w art. 222 ust. 10 pkt 2 i 3, w formatach, o których mowa w art. 237e ust. 1.>**
+  - 3) **prospektu informacyjnego, kluczowych informacji dla inwestorów, ich Brzmienie pkt 3 aktualizacji oraz sprawozdań finansowych, o których mowaw ust. 2 w art. w art. 222 ust. 10 pkt 2 i 3, w formatach, o których mowa w art. 237eżycie z dn. ust. 1.>**
 
 **Art. 223.** Biegły rewident jest obowiązany, za pośrednictwem firmy audytorskiej:
 
@@ -5218,7 +5217,7 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
 
 **Art. 224.** Fundusz inwestycyjny ma obowiązek ogłaszać, w sposób określony w statucie, wartość aktywów netto na jednostkę uczestnictwa lub certyfikat inwestycyjny oraz cenę zbycia i odkupienia jednostek uczestnictwa, niezwłocznie po ich ustaleniu.
 
-**Art. 224a.** Nadzór Komisji w zakresie zgodności z prawem wykonywania działalności określonej w ustawie obejmuje zgodność tej działalności z przepisami ustawy i przepisami wydanymi na jej podstawie oraz z bezpośrednio stosowanymi przepisami prawa wspólnotowego regulującymi działalność w zakresie zbiorowego inwestowania oraz działalność zarządzania alternatywnymi funduszami inwestycyjnymi, a także z mającymi zastosowanie do tych działalności przepisami ustawy o ofercie publicznej, ustawy o obrocie instrumentami finansowymi, ustawy o rachunkowości, ustawy o nadzorze nad rynkiem kapitałowym, ustawy z dnia 20 kwietnia 2004 r. o indywidualnych kontach emerytalnych oraz indywidualnych kontach zabezpieczenia emerytalnego (Dz. U. z 2024 r. poz. 707 oraz z 2025 r. poz. 1216) oraz ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych.
+**Art. 224a.** Nadzór Komisji w zakresie zgodności z prawem wykonywania działalności określonej w ustawie obejmuje zgodność tej działalności z przepisami ustawy i przepisami wydanymi na jej podstawie oraz z bezpośrednio stosowanymi przepisami prawa wspólnotowego regulującymi działalność w zakresie zbiorowego inwestowania oraz działalność zarządzania alternatywnymi funduszami inwestycyjnymi, a także z mającymi zastosowanie do tych działalności przepisami ustawy o ofercie publicznej, ustawy o obrocie instrumentami finansowymi, ustawy o rachunkowości, ustawy o nadzorze nad rynkiem kapitałowym, ustawy z dnia 20 kwietnia 2004 r. o indywidualnych kontach emerytalnych oraz indywidualnych kontach zabezpieczenia emerytalnego (Dz. U. z 2026 r. poz. 91) oraz ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych.
 
 **Art. 225.**
 
@@ -5354,7 +5353,7 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
   - 4) zastosować łącznie sankcje, o których mowa w pkt 1 i 3 albo w pkt 2 i 3.
 - 1ca. W przypadku gdy specjalistyczny fundusz inwestycyjny otwarty, fundusz inwestycyjny zamknięty lub unijny AFI, którym zarządza towarzystwo, jest funduszem z wydzielonymi subfunduszami, ograniczenie zakresu wykonywanej działalności zarządzania alternatywnymi funduszami inwestycyjnymi, o którym mowa w ust. 1c pkt 1 lit. a lub b, może dotyczyć jednego lub kilku subfunduszy wydzielonych w tym funduszu inwestycyjnym lub unijnym AFI.
 - 1cb. Ograniczenie zakresu wykonywanej działalności zarządzania alternatywnymi funduszami inwestycyjnymi, o którym mowa w ust. 1c pkt 1 lit. a lub b, stosuje się także do specjalistycznego funduszu inwestycyjnego otwartego, który przy dokonywaniu lokat stosuje zasady i ograniczenia inwestycyjne funduszu inwestycyjnego zamkniętego, w tym utworzonego jako fundusz aktywów niepublicznych, lub do subfunduszu wydzielonego w specjalistycznym funduszu inwestycyjnym otwartym, który przy dokonywaniu lokat stosuje zasady i ograniczenia inwestycyjne funduszu inwestycyjnego zamkniętego.
-- 1cc. Ograniczenie zakresu wykonywanej działalności zarządzania alternatywnymi funduszami inwestycyjnymi, o którym mowa w ust. 1c pkt 1, jest bezterminowe. Na uzasadniony wniosek towarzystwa Komisja może uchylić decyzję w sprawie ograniczenia zakresu wykonywanej działalności zarządzania alternatywnymi funduszami inwestycyjnymi. Wniosek może zostać złożony nie wcześniej niż po upływie 2 lat od dnia wydania decyzji ograniczającej zakres wykonywanej działalności zarządzania alternatywnymi funduszami inwestycyjnymi.
+- 1cc. Ograniczenie zakresu wykonywanej działalności zarządzania alternatywnymi funduszami inwestycyjnymi, o którym mowa w ust. 1c pkt 1, jest bezterminowe. Na uzasadniony wniosek towarzystwa Komisja może uchylić decyzję w sprawie ograniczenia zakresu wykonywanej działalności zarządzania alternatywnymi funduszami inwestycyjnymi. Wniosek może zostać złożony niewcześniej niż po upływie 2 lat od dnia wydania decyzji ograniczającej zakres wykonywanej działalności zarządzania alternatywnymi funduszami inwestycyjnymi.
 - 1cd. Od dnia wydania decyzji ograniczającej zakres wykonywanej działalności zarządzania alternatywnymi funduszami inwestycyjnymi towarzystwo nie może:
   - 1) zarządzać alternatywnymi funduszami inwestycyjnymi, subfunduszami lub unijnymi AFI wskazanymi w decyzji;
   - 2) tworzyć określonych w decyzji rodzajów alternatywnych funduszy inwestycyjnych, typów alternatywnych funduszy inwestycyjnych lub subfunduszy;
@@ -5365,7 +5364,7 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
 - 1cg. Alternatywny fundusz inwestycyjny, o którym mowa w ust. 1cf, ulega rozwiązaniu, jeżeli w terminie 3 miesięcy od dnia wydania decyzji ograniczającej zakres wykonywanej działalności zarządzania alternatywnymi funduszami inwestycyjnymi inne towarzystwo nie przejmie zarządzania tym alternatywnym funduszem inwestycyjnym. Przepisy art. 68 ust. 3 i 4 stosuje się odpowiednio.
 - 1ch. Od dnia wydania decyzji ograniczającej zakres wykonywanej działalności zarządzania alternatywnymi funduszami inwestycyjnymi zarządzanie specjalistycznym funduszem inwestycyjnym otwartym, będącym funduszem zdefiniowanej daty, o którym mowa w art. 38 ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych, lub funduszem, o którym mowa w art. 39 tej ustawy, wskazanym w tej decyzji, przejmuje wyznaczona instytucja finansowa, o której mowa w rozdziale 9 tej ustawy. Przepisów art. 238a ust. 1, ust. 2 pkt 1 i 2 oraz ust. 3, 4, 6 i 7 nie stosuje się. Przepis art. 68a ust. 2 stosuje się odpowiednio.
 - 1ci. Jeżeli w dniu wydania decyzji ograniczającej zakres wykonywanej działalności zarządzania alternatywnymi funduszami inwestycyjnymi nie została wyznaczona, zgodnie z przepisami ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych, wyznaczona instytucja finansowa, o której mowa w rozdziale 9 tej ustawy, fundusz inwestycyjny, o którym mowa w ust. 1ch, jest reprezentowany i zarządzany przez depozytariusza funduszu. Przepisy art. 68a ust. 4– 10 stosuje się odpowiednio.
-- 1cj. W przypadku gdy ograniczenie zakresu wykonywanej działalności zarządzania alternatywnymi funduszami inwestycyjnymi, o którym mowa w ust. 1c pkt 1, dotyczy zarządzania jednym lub większą liczbą subfunduszy wydzielonych w funduszu z wydzielonymi subfunduszami, wskazanych w decyzji ograniczającej zakres wykonywanej działalności zarządzania alternatywnymi funduszami inwestycyjnymi, towarzystwo może reprezentować alternatywny fundusz inwestycyjny, w zakresie dotyczącym tego subfunduszu lub subfunduszy, do dnia połączenia subfunduszu z funduszem zarządzanym przez inne towarzystwo lub z subfunduszem wydzielonym w funduszu z wydzielonymi subfunduszami zarządzanym przez inne towarzystwo, nie dłużej jednak niż przez 6 miesięcy od dnia wydania decyzji.
+- 1cj. W przypadku gdy ograniczenie zakresu wykonywanej działalności zarządzania alternatywnymi funduszami inwestycyjnymi, o którym mowa w ust. 1c pkt 1, dotyczy zarządzania jednym lub większą liczbą subfunduszy wydzielonych w funduszu z wydzielonymi subfunduszami, wskazanych w decyzji ograniczającej zakres wykonywanej działalności zarządzania alternatywnymi funduszami inwestycyjnymi, towarzystwo może reprezentować alternatywny fundusz inwestycyjny, w zakresie dotyczącym tego subfunduszu lub subfunduszy, do dnia połączenia subfunduszu z funduszem zarządzanym przez inne towarzystwo lub z subfunduszem wydzielonym w funduszu z wydzielonymi subfunduszami zarządzanym przez inne towarzystwo, niedłużej jednak niż przez 6 miesięcy od dnia wydania decyzji.
 - 1ck. Subfundusz, o którym mowa w ust. 1cj, wskazany w decyzji ograniczającej zakres wykonywanej działalności zarządzania alternatywnymi funduszami inwestycyjnymi, podlega likwidacji, jeżeli w terminie 6 miesięcy od dnia wydania tej decyzji nie zostanie połączony z funduszem zarządzanym przez inne towarzystwo lub z subfunduszem wydzielonym w funduszu z wydzielonymi subfunduszami zarządzanym przez inne towarzystwo. W takim przypadku likwidatorem subfunduszu jest depozytariusz funduszu, w którym subfundusz jest wydzielony. Do połączenia subfunduszu z funduszem zarządzanym przez inne towarzystwo lub z subfunduszem wydzielonym w funduszu z wydzielonymi subfunduszami zarządzanym przez inne towarzystwo stosuje się odpowiednio przepisy działu VIIIA.
 - 1d. W przypadku gdy naruszenie, o którym mowa w ust. 1c, jest rażące, Komisja wydając decyzję, o której mowa w ust. 1c pkt 2, może również cofnąć towarzystwu zezwolenie na wykonywanie działalności określonej w art. 45 ust. 1.
 - 2. Komisja może nałożyć na towarzystwo sankcje, o których mowa w:
@@ -5481,7 +5480,7 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
 **Art. 230.**
 
 - 1. W uzasadnionych przypadkach Komisja może:
-  – wyznaczając termin na dokonanie tej zmiany, nie krótszy niż 14 dni.
+  – wyznaczając termin na dokonanie tej zmiany, niekrótszy niż 14 dni.
   - 1) nakazać towarzystwu zastąpienie albo odwołanie osób, o których mowa w art. 22 ust. 1 pkt 6, art. 58 ust. 1 pkt 4 i 4a oraz art. 58a ust. 3 pkt 1 lit. d i pkt 2,
   - 2) nakazać zarządzającemu ASI prowadzącemu działalność na podstawie zezwolenia zastąpienie albo odwołanie osób, o których mowa w art. 70s ust. 3 pkt 3 i 10,
   - 3) nakazać zarządzającemu ASI prowadzącemu działalność na podstawie wpisu do rejestru zarządzających ASI wpisanemu do rejestru zarządzających EuVECA zastąpienie albo odwołanie osób, o których mowa w art. 70zc ust. 2 pkt 3, oraz osób, o których mowa w art. 14 ust. 1 lit. a rozporządzenia 345/2013,
@@ -5545,52 +5544,52 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
 
 **Art. 236.**
 
-*Zmiana od 11.02.2027 r. (Dz. U. 2026 poz. 1074): nowe brzmienie ust. 1 w art. 236*
+*Zmiana od 11.02.2027 r.: nowe brzmienie art. 236*
 
-- 1. ~~[Udzielenie przez Komisję zezwolenia albo zgody, o których mowa w art. 46 ust. 3a, art. 46b ust. 2, art. 70g ust. 6, art. 80 ust. 1, art. 93 ust. 2 i 3, art. 208a ust. 1, art. 208i ust. 1 pkt 2 oraz art. 208zc ust. 2, podlega opłacie w wysokości nie większej niż równowartość w złotych 4500 euro.]~~
-- 1. **<Wniosek o udzielenie zezwolenia albo zgody, o której mowa w art. 42b ust. 1, art. 46 ust. 3a, art. 46b ust. 2, art. 70g ust. 6, art. 80 ust. 1, art. 93 ust. 2 i 3, art. 208a ust. 1, art. 208i ust. 1 pkt 2 oraz art. 208zc ust. 2, podlega opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro.>**
+- 1. ~~[Udzielenie przez Komisję zezwolenia albo zgody, o których mowa w art. 46 ust. 3a, art. 46b ust. 2, art. 70g ust. 6, art. 80 ust. 1, art. 93 ust. 2 i 3, art. 208a ust. 1, art. 208i ust. 1 pkt 2 oraz art. 208zc ust. 2, podlega opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro.]~~
+- 1. **<Wniosek o udzielenie zezwolenia albo zgody, o której mowa w art. 42b ust. 1, art. 46 ust. 3a, art. 46b ust. 2, art. 70g ust. 6, art. 80 ust. 1, art. 93 ust. 2 i 3,ust. 1 w art. 236 art. 208a ust. 1, art. 208i ust. 1 pkt 2 oraz art. 208zc ust. 2, podlega opłacie wdn. 11.02.2027 r. wysokości niewiększej niż równowartość w złotych 4500 euro.>**
 - 1a. W przypadku gdy zezwolenie na zarządzanie alternatywnymi funduszami inwestycyjnymi jest udzielane:
   - 1) towarzystwu – wysokość opłaty, o której mowa w ust. 1, nie może być większa niż równowartość w złotych 2000 euro;
 
-*Zmiana od 11.02.2027 r. (Dz. U. 2026 poz. 1074): nowe brzmienie pkt 2 w ust. 1a oraz dodany ust. 1aa w art. 236*
+*Zmiana od 11.02.2027 r.: nowe brzmienie art. 236*
 
-  - 2) ~~[spółce wraz z zezwoleniem na wykonywanie działalności przez towarzystwo – udzielenie obu tych zezwoleń podlega jednej opłacie w wysokości nie większej niż równowartość w złotych 4500 euro.]~~
-  - 2) **<spółce wraz z zezwoleniem na wykonywanie działalności przez towarzystwo – wniosek o udzielenie obu tych zezwoleń podlega jednej opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro.>**
+  - 2) ~~[spółce wraz z zezwoleniem na wykonywanie działalności przez towarzystwo – udzielenie obu tych zezwoleń podlega jednej opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro.]~~
+  - 2) **<spółce wraz z zezwoleniem na wykonywanie działalności przez towarzystwo – wniosek o udzielenie obu tych zezwoleń podlega jednej opłacie w wysokościpkt 2 w ust. 1 i niewiększej niż równowartość w złotych 4500 euro.>**
 
-*Zmiana od 11.02.2027 r. (Dz. U. 2026 poz. 1074): nowe brzmienie pkt 2 w ust. 1a oraz dodany ust. 1aa w art. 236*
+*Nowe brzmienie dodany ust. 1aa w art. 236 wejdą w życie z dn. U. z 2026 r. poz. 1074).*
 
-- 1aa. **<Złożenie zawiadomienia, o którym mowa w art. 54 ust. 1, podlega opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro.>**
+- 1aa. **<Złożenie zawiadomienia, o którym mowa w art. 54 ust. 1, podlega 11.02.2027 r. (Dz. opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro.>**
 
-*Zmiana od 11.02.2027 r. (Dz. U. 2026 poz. 1074): nowe brzmienia ust. 1b–2 w art. 236*
+*Zmiana od 11.02.2027 r.: nowe brzmienie art. 236*
 
-- 1b. ~~[Udzielenie przez Komisję zezwolenia na wykonywanie działalności przez zarządzającego ASI podlega opłacie w wysokości nie większej niż równowartość w złotych 4500 euro.]~~
-- 1b. **<Wniosek o udzielenie zezwolenia na wykonywanie działalności przez zarządzającego ASI podlega opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro.>**
+- 1b. ~~[Udzielenie przez Komisję zezwolenia na wykonywanie działalności przez zarządzającego ASI podlega opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro.]~~
+- 1b. **<Wniosek o udzielenie zezwolenia na wykonywanie działalności przez zarządzającego ASI podlega opłacie w wysokości niewiększej niż równowartośćust. 1b, 1c i 2 w w złotych 4500 euro. >**
 
-*Zmiana: nota nieodczytana*
+*Zmiana od 11.02.2027 r.: nowe brzmienie art. 236*
 
-- 1c. ~~[Wpis zarządzającego ASI do rejestru zarządzających ASI podlega opłacie w wysokości nie większej niż równowartość w złotych 2000 euro.]~~
+- 1c. ~~[Wpis zarządzającego ASI do rejestru zarządzających ASI podlega opłacie w U. z 2026 r. poz. wysokości niewiększej niż równowartość w złotych 2000 euro.]~~
 - 1c. **<Wniosek o wpis zarządzającego ASI do rejestru zarządzających ASI podlega opłacie w wysokości niewiększej niż równowartość w złotych 2000 euro.>**
 
-*Zmiana od 11.02.2027 r. (Dz. U. 2026 poz. 1074): nowe brzmienia ust. 1b–2 w art. 236*
+*Zmiana od 11.02.2027 r.: nowe brzmienie art. 236*
 
-- 2. ~~[Wpis do rejestru, o którym mowa w art. 263, odpowiednio funduszu zagranicznego lub funduszu inwestycyjnego otwartego z siedzibą w państwie należącym do EEA, podlega opłacie w wysokości nie większej niż równowartość w złotych 4500 euro. W przypadku funduszu z wydzielonymi subfunduszami takiej opłacie podlega również wpis do rejestru drugiego i każdego następnego subfunduszu.]~~
+- 2. ~~[Wpis do rejestru, o którym mowa w art. 263, odpowiednio funduszu zagranicznego lub funduszu inwestycyjnego otwartego z siedzibą w państwie należącym do EEA, podlega opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro. W przypadku funduszu z wydzielonymi subfunduszami takiej opłacie podlega również wpis do rejestru drugiego i każdego następnego subfunduszu.]~~
 - 2. **<Złożenie zawiadomienia, o którym mowa w art. 253 ust. 1, podlega opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro. W przypadku funduszu z wydzielonymi subfunduszami opłacie podlega również złożenie zawiadomienia dotyczącego drugiego i każdego następnego subfunduszu. Opłatę wnosi fundusz zagraniczny albo fundusz inwestycyjny otwarty z siedzibą w państwie należącym do EEA, którego dotyczy zawiadomienie.>**
-- 2a. Towarzystwo funduszy inwestycyjnych jest obowiązane do wnoszenia rocznej opłaty ustalanej na podstawie średniej rocznej sumy wartości aktywów funduszy inwestycyjnych, wartości aktywów zbiorczych portfeli papierów wartościowych oraz wartości portfeli, w skład których wchodzi jeden lub większa liczba instrumentów finansowych, zwanej dalej „średnią roczną sumą aktywów”, zarządzanych przez dane towarzystwo, w wysokości nie wyższej niż iloczyn średniej rocznej sumy wartości aktywów zarządzanych przez dane towarzystwo oraz stawki nieprzekraczającej 0,008 %, jednak nie mniej niż równowartość w złotych 750 euro. Średnią roczną sumę aktywów wylicza się na podstawie sumy wartości aktywów funduszy inwestycyjnych, wartości aktywów zbiorczych portfeli papierów wartościowych oraz wartości portfeli, w skład których wchodzi jeden lub większa liczba instrumentów finansowych, ustalanej na ostatni dzień każdego miesiąca danego roku kalendarzowego, na podstawie danych wykazywanych w sprawozdaniach przekazywanych Komisji na podstawie art. 225 ust. 1.
+- 2a. Towarzystwo funduszy inwestycyjnych jest obowiązane do wnoszenia rocznej opłaty ustalanej na podstawie średniej rocznej sumy wartości aktywów funduszy inwestycyjnych, wartości aktywów zbiorczych portfeli papierów wartościowych oraz wartości portfeli, w skład których wchodzi jeden lub większa liczba instrumentów finansowych, zwanej dalej „średnią roczną sumą aktywów”, zarządzanych przez dane towarzystwo, w wysokości niewyższej niż iloczyn średniej rocznej sumy wartości aktywów zarządzanych przez dane towarzystwo oraz stawki nieprzekraczającej 0,008 %, jednak niemniej niż równowartość w złotych 750 euro. Średnią roczną sumę aktywów wylicza się na podstawie sumy wartości aktywów funduszy inwestycyjnych, wartości aktywów zbiorczych portfeli papierów wartościowych oraz wartości portfeli, w skład których wchodzi jeden lub większa liczba instrumentów finansowych, ustalanej na ostatni dzień każdego miesiąca danego roku kalendarzowego, na podstawie danych wykazywanych w sprawozdaniach przekazywanych Komisji na podstawie art. 225 ust. 1.
 - 2b. Podmiot prowadzący rejestr uczestników funduszu inwestycyjnego, inny niż bank i dom maklerski, jest obowiązany do wnoszenia opłaty rocznej w wysokości równowartości w złotych 1500 euro.
 - 2c. Podmiot, o którym mowa w art. 32 ust. 2, jest obowiązany do wnoszenia opłaty rocznej w wysokości równowartości w złotych 500 euro.
 - 2d. Podmiot, o którym mowa w art. 192 ust. 1, jest obowiązany do wnoszenia opłaty rocznej w wysokości równowartości w złotych 1000 euro.
-- 2e. Wewnętrznie zarządzający ASI prowadzący działalność na podstawie zezwolenia jest obowiązany do wnoszenia rocznej opłaty ustalanej na podstawie średniej rocznej wartości aktywów, w wysokości nie wyższej niż iloczyn średniej rocznej wartości aktywów oraz stawki nieprzekraczającej 0,008 %, jednak nie mniej niż równowartość w złotych 750 euro. Średnią roczną wartość aktywów wylicza się na podstawie wartości aktywów ustalanej na ostatni dzień każdego miesiąca danego roku kalendarzowego, na podstawie danych wykazywanych w sprawozdaniach przekazywanych Komisji na podstawie art. 225 ust. 2a.
-- 2f. Zewnętrznie zarządzający ASI prowadzący działalność na podstawie zezwolenia jest obowiązany do wnoszenia rocznej opłaty ustalanej na podstawie średniej rocznej sumy wartości aktywów alternatywnych spółek inwestycyjnych oraz unijnych AFI, zarządzanych przez danego zarządzającego ASI, w wysokości nie wyższej niż iloczyn średniej rocznej sumy wartości tych aktywów oraz stawki nieprzekraczającej 0,008 %, jednak nie mniej niż równowartość w złotych 750 euro. Średnią roczną sumę wartości aktywów alternatywnych spółek inwestycyjnych oraz unijnych AFI wylicza się na podstawie sumy wartości aktywów alternatywnych spółek inwestycyjnych oraz unijnych AFI ustalanej na ostatni dzień każdego miesiąca danego roku kalendarzowego, na podstawie danych wykazywanych w sprawozdaniach przekazywanych Komisji na podstawie art. 225 ust. 2a.
+- 2e. Wewnętrznie zarządzający ASI prowadzący działalność na podstawie zezwolenia jest obowiązany do wnoszenia rocznej opłaty ustalanej na podstawie średniej rocznej wartości aktywów, w wysokości niewyższej niż iloczyn średniej rocznej wartości aktywów oraz stawki nieprzekraczającej 0,008 %, jednak niemniej niż równowartość w złotych 750 euro. Średnią roczną wartość aktywów wylicza się na podstawie wartości aktywów ustalanej na ostatni dzień każdego miesiąca danego roku kalendarzowego, na podstawie danych wykazywanych w sprawozdaniach przekazywanych Komisji na podstawie art. 225 ust. 2a.
+- 2f. Zewnętrznie zarządzający ASI prowadzący działalność na podstawie zezwolenia jest obowiązany do wnoszenia rocznej opłaty ustalanej na podstawie średniej rocznej sumy wartości aktywów alternatywnych spółek inwestycyjnych oraz unijnych AFI, zarządzanych przez danego zarządzającego ASI, w wysokości niewyższej niż iloczyn średniej rocznej sumy wartości tych aktywów oraz stawki nieprzekraczającej 0,008 %, jednak niemniej niż równowartość w złotych 750 euro. Średnią roczną sumę wartości aktywów alternatywnych spółek inwestycyjnych oraz unijnych AFI wylicza się na podstawie sumy wartości aktywów alternatywnych spółek inwestycyjnych oraz unijnych AFI ustalanej na ostatni dzień każdego miesiąca danego roku kalendarzowego, na podstawie danych wykazywanych w sprawozdaniach przekazywanych Komisji na podstawie art. 225 ust. 2a.
 - 2g. Zarządzający ASI prowadzący działalność na podstawie wpisu do rejestru zarządzających ASI jest obowiązany do wnoszenia opłaty rocznej w wysokości równowartości w złotych 750 euro.
 
-*Zmiana od 11.02.2027 r. (Dz. U. 2026 poz. 1074): nowe brzmienie ust. 2h w art. 236*
+*Zmiana od 11.02.2027 r.: nowe brzmienie art. 236*
 
-- 2h. ~~[Wpis unijnego AFI do rejestru, o którym mowa w art. 263r ust. 1, podlega opłacie w wysokości nie większej niż równowartość w złotych 2500 euro. W przypadku funduszu z wydzielonymi subfunduszami takiej opłacie podlega również wpis do rejestru drugiego i każdego następnego subfunduszu.]~~
-- 2h. **<Złożenie zawiadomienia, o którym mowa w art. 263b ust. 1 i art. 263c ust. 1, podlega opłacie w wysokości niewiększej niż równowartość w złotych 2500 euro. W przypadku funduszu z wydzielonymi subfunduszami opłacie podlega również złożenie zawiadomienia dotyczącego drugiego i każdego następnego subfunduszu. Opłatę wnosi unijny AFI, którego dotyczy zawiadomienie.>**
-- 2i. Fundusz zagraniczny oraz fundusz inwestycyjny otwarty z siedzibą w państwie należącym do EEA, wpisane do rejestru, o którym mowa w art. 263 ust. 1, są obowiązane do wnoszenia opłaty rocznej w wysokości nie większej niż równowartość w złotych 2000 euro. W przypadku gdy fundusz taki jest funduszem z wydzielonymi subfunduszami, opłata roczna jest zwiększana o nie więcej niż równowartość w złotych 200 euro za każdy subfundusz wydzielony w tym funduszu wpisany do rejestru, o którym mowa w art. 263 ust. 1, począwszy od drugiego subfunduszu.
-- 2j. Towarzystwo, zarządzający ASI, zarządzający z UE oraz osoba prawna, o której mowa w art. 263h ust. 1, wprowadzający do obrotu na terytorium Rzeczypospolitej Polskiej unijny AFI lub alternatywny fundusz inwestycyjny z siedzibą w państwie należącym do EEA, są obowiązani do wnoszenia opłaty rocznej w wysokości nie większej niż równowartość w złotych 2000 euro za każdy fundusz wpisany do rejestru, o którym mowa w art. 263r ust. 1. W przypadku gdy fundusz taki jest funduszem z wydzielonymi subfunduszami, opłata roczna jest zwiększana o nie więcej niż równowartość w złotych 500 euro za każdy subfundusz wydzielony w tym funduszu wpisany do rejestru, o którym mowa w art. 263r ust. 1, począwszy od drugiego subfunduszu.
+- 2h. ~~[Wpis unijnego AFI do rejestru, o którym mowa w art. 263r ust. 1, podlega opłacie w wysokości niewiększej niż równowartość w złotych 2500 euro. W przypadku funduszu z wydzielonymi subfunduszami takiej opłacie podlega również wpis do rejestru drugiego i każdego następnego subfunduszu.]~~
+- 2h. **<Złożenie zawiadomienia, o którym mowa w art. 263b ust. 1 i art. 263c ust. 1, podlega opłacie w wysokości niewiększej niż równowartość w złotych 2500ust. 2h w art. 236 euro. W przypadku funduszu z wydzielonymi subfunduszami opłacie podlegadn. 11.02.2027 r. również złożenie zawiadomienia dotyczącego drugiego i każdego następnego poz. 1074). subfunduszu. Opłatę wnosi unijny AFI, którego dotyczy zawiadomienie.>**
+- 2i. Fundusz zagraniczny oraz fundusz inwestycyjny otwarty z siedzibą w państwie należącym do EEA, wpisane do rejestru, o którym mowa w art. 263 ust. 1, są obowiązane do wnoszenia opłaty rocznej w wysokości niewiększej niż równowartość w złotych 2000 euro. W przypadku gdy fundusz taki jest funduszem z wydzielonymi subfunduszami, opłata roczna jest zwiększana o niewięcej niż równowartość w złotych 200 euro za każdy subfundusz wydzielony w tym funduszu wpisany do rejestru, o którym mowa w art. 263 ust. 1, począwszy od drugiego subfunduszu.
+- 2j. Towarzystwo, zarządzający ASI, zarządzający z UE oraz osoba prawna, o której mowa w art. 263h ust. 1, wprowadzający do obrotu na terytorium Rzeczypospolitej Polskiej unijny AFI lub alternatywny fundusz inwestycyjny art. 236 wejdzie z siedzibą w państwie należącym do EEA, są obowiązani do wnoszenia opłaty rocznej 11.02.2027 r. (Dz. w wysokości niewiększej niż równowartość w złotych 2000 euro za każdy funduszU. z 2026 r. poz. wpisany do rejestru, o którym mowa w art. 263r ust. 1. W przypadku gdy fundusz taki jest funduszem z wydzielonymi subfunduszami, opłata roczna jest zwiększana o niewięcej niż równowartość w złotych 500 euro za każdy subfundusz wydzielony w tym funduszu wpisany do rejestru, o którym mowa w art. 263r ust. 1, począwszy od drugiego subfunduszu.
 
-*Zmiana od 11.02.2027 r. (Dz. U. 2026 poz. 1074): dodany ust. 2k w art. 236*
+*Zmiana od 11.02.2027 r.: nowe brzmienie art. 236*
 
 - 2k. **<Do wniosków, o których mowa w ust. 1, ust. 1a pkt 2 oraz ust. 1b i 1c, a także zawiadomienia, o którym mowa w art. 54 ust. 1, dołącza się dokument potwierdzający wniesienie opłaty.>**
 - 3. Przeznaczenie i rozdysponowanie wpływów z opłat, o których mowa w ust. 1–2j, oraz ustalenie wysokości, naliczanie i uiszczanie tych opłat następuje na zasadach, w trybie i na warunkach określonych w art. 17 ustawy o nadzorze nad rynkiem kapitałowym.
@@ -5608,16 +5607,76 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
   - 3) na zasadach określonych w art. 20 ustawy o nadzorze nad rynkiem kapitałowym w ramach współpracy międzynarodowej z państwami trzecimi, a także w ramach współpracy z właściwymi organami państw członkowskich.
 - 4. Komisja odbiera zgłoszenia oraz przechowuje ich treść w sposób zapewniający należytą ochronę danych osobowych osoby dokonującej zgłoszenia oraz osoby, której zarzuca się naruszenie. W tym celu Komisja wskazuje na swojej stronie internetowej bezpieczne kanały komunikacji, za pośrednictwem których jest możliwe dokonywanie zgłoszeń naruszenia lub podejrzenia naruszenia przepisów ustawy, przyjmuje procedury określające odbieranie zgłoszeń oraz działania, jakie mogą być podejmowane przez Komisję w związku z przyjętym zgłoszeniem.
 
-**Art. 237b.** Towarzystwo, spółka zarządzająca, podmiot, o którym mowa w art. 32 ust. 2, przedsiębiorca, z którym zawarto umowę, o której mowa w art. 45a, oraz depozytariusz posiadają procedury anonimowego zgłaszania wskazanemu członkowi zarządu, a w szczególnych przypadkach – radzie nadzorczej, a w przypadku braku tych organów – wskazanemu komplementariuszowi lub wspólnikowi uprawnionemu do prowadzenia spraw spółki zgodnie z przepisami Kodeksu spółek handlowych naruszeń przepisów ustawy, jakich dopuścili się pracownicy tych podmiotów.
+**Art. 237b.** Towarzystwo, spółka zarządzająca, podmiot, o którym mowa w art. 32 ust. 2, przedsiębiorca, z którym zawarto umowę, o której mowa w art. 45a, oraz depozytariusz posiadają procedury anonimowego zgłaszania wskazanemu członkowi zarządu, a w szczególnych przypadkach – radzie nadzorczej, a w przypadku braku tych organów – wskazanemu komplementariuszowi lub wspólnikowi uprawnionemu do prowadzenia spraw spółki zgodnie z przepisami Kodeksu spółek handlowych naruszeń Dodany dział XA przepisów ustawy, jakich dopuścili się pracownicy tych podmiotów.
 
-## Dział XA **Udostępnianie informacji w europejskim pojedynczym punkcie dostępu <Art. 237c. 1. Towarzystwo równocześnie z publikacją dokumentów, o których mowa w art. 46d ust. 1, 3 i 4, przekazuje te dokumenty Komisji w formacie umożliwiającym ekstrakcję danych albo w formacie nadającym się do odczytu maszynowego, w przypadku gdy przekazanie informacji w takim formacie jest wymagane zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 14c ust. 4 dyrektywy 2007/36/WE. 2. Dokumenty, o których mowa w art. 46d ust. 1, 3 i 4, są opatrywane następującymi metadanymi:**
+*wejdzie w życie z dn. 10.01.2028 r. (Dz. U. z 2026 r. poz. 644).*
 
-- 1) firmą towarzystwa, którego dotyczą informacje;
-- 2) identyfikatorem podmiotu prawnego towarzystwa, którego dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-- 3) kategorią wielkości towarzystwa, którego dotyczą informacje, określoną zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-- 4) rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-- 5) wskazaniem, czy informacje zawierają dane osobowe;
-- 6) metadanymi określonymi w wykonawczych standardach technicznych wydanych na podstawie art. 14c ust. 4 dyrektywy 2007/36/WE. 3. Na potrzeby przekazania metadanej, o której mowa w ust. 2 pkt 2, towarzystwo występuje o nadanie mu identyfikatora podmiotu prawnego określonego w wykonawczych standardach technicznych wydanych na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile taki identyfikator nie został nadany. 4. Komisja udostępnia dokumenty, o których mowa w art. 46d ust. 1, 3 i 4, w europejskim pojedynczym punkcie dostępu. Art. 237d. 1. Zarządzający ASI równocześnie z publikacją dokumentów, o których mowa w art. 70ba ust. 1, 3 i 4, przekazuje te dokumenty Komisji w formacie umożliwiającym ekstrakcję danych albo w formacie nadającym się do odczytu maszynowego, w przypadku gdy przekazanie informacji w takim formacie jest wymagane zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 14c ust. 4 dyrektywy 2007/36/WE. 2. Dokumenty, o których mowa w art. 70ba ust. 1, 3 i 4, są opatrywane następującymi metadanymi: 1) firmą (nazwą) zarządzającego ASI, którego dotyczą informacje; 2) identyfikatorem podmiotu prawnego zarządzającego ASI, którego dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859; 3) kategorią wielkości zarządzającego ASI, którego dotyczą informacje, określoną zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859; 4) rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859; 5) wskazaniem, czy informacje zawierają dane osobowe; 6) metadanymi określonymi w wykonawczych standardach technicznych wydanych na podstawie art. 14c ust. 4 dyrektywy 2007/36/WE. 3. Na potrzeby przekazania metadanej, o której mowa w ust. 2 pkt 2, zarządzający ASI występuje o nadanie mu identyfikatora podmiotu prawnego określonego w wykonawczych standardach technicznych wydanych na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile taki identyfikator nie został nadany. 4. Komisja udostępnia dokumenty, o których mowa w art. 70ba ust. 1, 3 i 4, w europejskim pojedynczym punkcie dostępu.> <Art. 237e. 1. Prospekt informacyjny, kluczowe informacje dla inwestorów, ich aktualizacje oraz sprawozdania finansowe, o których mowa w art. 222 ust. 10 pkt 2 i 3, przekazuje się w formacie umożliwiającym ekstrakcję danych albo w formacie nadającym się do odczytu maszynowego, w przypadku gdy przekazanie informacji w takim formacie jest wymagane zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 82b ust. 6 dyrektywy Parlamentu Europejskiego i Rady 2009/65/WE z dnia 13 lipca 2009 r. w sprawie koordynacji przepisów ustawowych, wykonawczych i administracyjnych odnoszących się do przedsiębiorstw zbiorowego inwestowania w zbywalne papiery wartościowe (UCITS) (Dz. Urz. UE L 302 z 17.11.2009, str. 32, z późn. zm.). 2. Prospekt informacyjny, kluczowe informacje dla inwestorów, ich aktualizacje oraz sprawozdania finansowe, o których mowa w art. 222 ust. 10 pkt 2 i 3, są opatrywane następującymi metadanymi: 1) nazwą funduszu inwestycyjnego otwartego, którego dotyczą informacje; 2) identyfikatorem podmiotu prawnego funduszu inwestycyjnego otwartego, którego dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859; 3) kategorią wielkości funduszu inwestycyjnego otwartego, którego dotyczą informacje, określoną zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859; 4) rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859; 5) wskazaniem, czy informacje zawierają dane osobowe; 6) metadanymi określonymi w wykonawczych standardach technicznych wydanych na podstawie art. 82b ust. 6 dyrektywy Parlamentu Europejskiego i Rady 2009/65/WE z dnia 13 lipca 2009 r. w sprawie koordynacji przepisów ustawowych, wykonawczych i administracyjnych odnoszących się do przedsiębiorstw zbiorowego inwestowania w zbywalne papiery wartościowe (UCITS). 3. Na potrzeby przekazania metadanej, o której mowa w ust. 2 pkt 2, fundusz inwestycyjny otwarty występuje o nadanie mu identyfikatora podmiotu prawnego określonego w wykonawczych standardach technicznych wydanych na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile taki identyfikator nie został nadany. 4. Komisja udostępnia prospekty informacyjne, kluczowe informacje dla inwestorów, ich aktualizacje oraz sprawozdania finansowe, o których mowa w art. 222 ust. 10 pkt 2 i 3, w europejskim pojedynczym punkcie dostępu. Art. 237f. 1. Komisja udostępnia w europejskim pojedynczym punkcie dostępu: 1) informację o wydaniu zezwolenia na wykonywanie działalności przez towarzystwo, 2) informacje, o których mowa w art. 228 ust. 9 – w formacie umożliwiającym ekstrakcję danych. 2. Informacja, o której mowa w ust. 1 pkt 1, jest opatrywana następującymi metadanymi: 1) firmą towarzystwa, którego dotyczy informacja; 2) identyfikatorem podmiotu prawnego towarzystwa, którego dotyczy informacja, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile jest on znany Komisji; 3) rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859; 4) wskazaniem, czy informacja zawiera dane osobowe. 3. Informacje, o których mowa w art. 228 ust. 9, są opatrywane następującymi metadanymi: 1) nazwą funduszu inwestycyjnego otwartego, którego dotyczą informacje, w związku z działalnością którego została nałożona sankcja na towarzystwo; 2) identyfikatorem podmiotu prawnego funduszu inwestycyjnego otwartego, którego dotyczą informacje, w związku z działalnością którego została nałożona sankcja na towarzystwo, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile jest on znany Komisji; 3) rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859; 4) wskazaniem, czy informacje zawierają dane osobowe.> <Art. 237g. 1. Kwartalne informacje, o których mowa w art. 285a ust. 3, są przekazywane w formacie umożliwiającym ekstrakcję danych. 2. Informacje, o których mowa w art. 285a ust. 3, są opatrywane następującymi metadanymi: 1) firmą towarzystwa, którego dotyczą informacje, wraz z nazwami zarządzanych przez towarzystwo specjalistycznych funduszy inwestycyjnych otwartych, funduszy inwestycyjnych zamkniętych i unijnych AFI oraz firmą (nazwą) zarządzającego ASI wraz z firmami (nazwami) zarządzanych przez niego alternatywnych spółek inwestycyjnych i unijnych AFI; 2) identyfikatorem podmiotu prawnego towarzystwa, którego dotyczą informacje, wraz z identyfikatorami podmiotu prawnego zarządzanych przez towarzystwo specjalistycznych funduszy inwestycyjnych otwartych, funduszy inwestycyjnych zamkniętych i unijnych AFI oraz identyfikatorem podmiotu prawnego zarządzającego ASI wraz z identyfikatorami podmiotu prawnego zarządzanych przez niego alternatywnych spółek inwestycyjnych i unijnych AFI, określonymi zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile jest on znany Komisji; 3) rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859; 4) wskazaniem, czy informacje zawierają dane osobowe.>
+## Dział XA **<Udostępnianie informacji w europejskim pojedynczym punkcie dostępu**
+
+**Art. 237c.**
+
+- 1. **Towarzystwo równocześnie z publikacją dokumentów, o których mowa w art. 46d ust. 1, 3 i 4, przekazuje te dokumenty Komisji w formacie umożliwiającym ekstrakcję danych albo w formacie nadającym się do odczytu maszynowego, w przypadku gdy przekazanie informacji w takim formacie jest wymagane zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 14c ust. 4 dyrektywy 2007/36/WE.**
+- 2. **Dokumenty, o których mowa w art. 46d ust. 1, 3 i 4, są opatrywane następującymi metadanymi:**
+  - 1) **firmą towarzystwa, którego dotyczą informacje;**
+  - 2) **identyfikatorem podmiotu prawnego towarzystwa, którego dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 3) **kategorią wielkości towarzystwa, którego dotyczą informacje, określoną zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 4) **rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 5) **wskazaniem, czy informacje zawierają dane osobowe;**
+  - 6) **metadanymi określonymi w wykonawczych standardach technicznych wydanych na podstawie art. 14c ust. 4 dyrektywy 2007/36/WE.**
+- 3. **Na potrzeby przekazania metadanej, o której mowa w ust. 2 pkt 2, towarzystwo występuje o nadanie mu identyfikatora podmiotu prawnego określonego w wykonawczych standardach technicznych wydanych na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile taki identyfikator nie został nadany.**
+- 4. **Komisja udostępnia dokumenty, o których mowa w art. 46d ust. 1, 3 i 4, w europejskim pojedynczym punkcie dostępu.**
+
+**Art. 237d.**
+
+- 1. **Zarządzający ASI równocześnie z publikacją dokumentów, o których mowa w art. 70ba ust. 1, 3 i 4, przekazuje te dokumenty Komisji w formacie umożliwiającym ekstrakcję danych albo w formacie nadającym się do odczytu maszynowego, w przypadku gdy przekazanie informacji w takim formacie jest wymagane zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 14c ust. 4 dyrektywy 2007/36/WE.**
+- 2. **Dokumenty, o których mowa w art. 70ba ust. 1, 3 i 4, są opatrywane następującymi metadanymi:**
+  - 1) **firmą (nazwą) zarządzającego ASI, którego dotyczą informacje;**
+  - 2) **identyfikatorem podmiotu prawnego zarządzającego ASI, którego dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 3) **kategorią wielkości zarządzającego ASI, którego dotyczą informacje, określoną zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 4) **rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 5) **wskazaniem, czy informacje zawierają dane osobowe;**
+  - 6) **metadanymi określonymi w wykonawczych standardach technicznych wydanych na podstawie art. 14c ust. 4 dyrektywy 2007/36/WE.**
+- 3. **Na potrzeby przekazania metadanej, o której mowa w ust. 2 pkt 2, zarządzający ASI występuje o nadanie mu identyfikatora podmiotu prawnego określonego w wykonawczych standardach technicznych wydanych na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile taki identyfikator nie został nadany.**
+- 4. **Komisja udostępnia dokumenty, o których mowa w art. 70ba ust. 1, 3 i 4, w europejskim pojedynczym punkcie dostępu.**
+
+**Art. 237e.**
+
+- 1. **Prospekt informacyjny, kluczowe informacje dla inwestorów, ich aktualizacje oraz sprawozdania finansowe, o których mowa w art. 222 ust. 10 pkt 2 i 3, przekazuje się w formacie umożliwiającym ekstrakcję danych albo w formacie nadającym się do odczytu maszynowego, w przypadku gdy przekazanie informacji w takim formacie jest wymagane zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 82b ust. 6 dyrektywy Parlamentu Europejskiego i Rady 2009/65/WE z dnia 13 lipca 2009 r. w sprawie koordynacji przepisów ustawowych, wykonawczych i administracyjnych odnoszących się do przedsiębiorstw zbiorowego inwestowania w zbywalne papiery wartościowe (UCITS) (Dz. Urz. UE L 302 z 17.11.2009, str. 32, z późn. zm.).**
+- 2. **Prospekt informacyjny, kluczowe informacje dla inwestorów, ich aktualizacje oraz sprawozdania finansowe, o których mowa w art. 222 ust. 10 pkt 2 i 3, są opatrywane następującymi metadanymi:**
+  - 1) **nazwą funduszu inwestycyjnego otwartego, którego dotyczą informacje;**
+  - 2) **identyfikatorem podmiotu prawnego funduszu inwestycyjnego otwartego, którego dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 3) **kategorią wielkości funduszu inwestycyjnego otwartego, którego dotyczą informacje, określoną zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 4) **rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 5) **wskazaniem, czy informacje zawierają dane osobowe;**
+  - 6) **metadanymi określonymi w wykonawczych standardach technicznych wydanych na podstawie art. 82b ust. 6 dyrektywy Parlamentu Europejskiego i Rady 2009/65/WE z dnia 13 lipca 2009 r. w sprawie koordynacji przepisów ustawowych, wykonawczych i administracyjnych odnoszących się do przedsiębiorstw zbiorowego inwestowania w zbywalne papiery wartościowe (UCITS).**
+- 3. **Na potrzeby przekazania metadanej, o której mowa w ust. 2 pkt 2, fundusz inwestycyjny otwarty występuje o nadanie mu identyfikatora podmiotu prawnego określonego w wykonawczych standardach technicznych wydanych na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile taki identyfikator nie został nadany.**
+- 4. **Komisja udostępnia prospekty informacyjne, kluczowe informacje dla inwestorów, ich aktualizacje oraz sprawozdania finansowe, o których mowa w art. 222 ust. 10 pkt 2 i 3, w europejskim pojedynczym punkcie dostępu.**
+
+**Art. 237f.**
+
+- 1. **Komisja udostępnia w europejskim pojedynczym punkcie dostępu:**
+  **– w formacie umożliwiającym ekstrakcję danych.**
+  - 1) **informację o wydaniu zezwolenia na wykonywanie działalności przez towarzystwo,**
+  - 2) **informacje, o których mowa w art. 228 ust. 9**
+- 2. **Informacja, o której mowa w ust. 1 pkt 1, jest opatrywana następującymi metadanymi:**
+  - 1) **firmą towarzystwa, którego dotyczy informacja;**
+  - 2) **identyfikatorem podmiotu prawnego towarzystwa, którego dotyczy informacja, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile jest on znany Komisji;**
+  - 3) **rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 4) **wskazaniem, czy informacja zawiera dane osobowe.**
+- 3. **Informacje, o których mowa w art. 228 ust. 9, są opatrywane następującymi metadanymi:**
+  - 1) **nazwą funduszu inwestycyjnego otwartego, którego dotyczą informacje, w związku z działalnością którego została nałożona sankcja na towarzystwo;**
+  - 2) **identyfikatorem podmiotu prawnego funduszu inwestycyjnego otwartego, którego dotyczą informacje, w związku z działalnością którego została nałożona sankcja na towarzystwo, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile jest on znany Komisji;**
+  - 3) **rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 4) **wskazaniem, czy informacje zawierają dane osobowe.**
+
+**Art. 237g.**
+
+- 1. **Kwartalne informacje, o których mowa w art. 285a ust. 3, są przekazywane w formacie umożliwiającym ekstrakcję danych.**
+- 2. **Informacje, o których mowa w art. 285a ust. 3, są opatrywane następującymi metadanymi:**
+  - 1) **firmą towarzystwa, którego dotyczą informacje, wraz z nazwami zarządzanych przez towarzystwo specjalistycznych funduszy inwestycyjnych otwartych, funduszy inwestycyjnych zamkniętych i unijnych AFI oraz firmą (nazwą) zarządzającego ASI wraz z firmami (nazwami) zarządzanych przez niego alternatywnych spółek inwestycyjnych i unijnych AFI;**
+  - 2) **identyfikatorem podmiotu prawnego towarzystwa, którego dotyczą informacje, wraz z identyfikatorami podmiotu prawnego zarządzanych przez towarzystwo specjalistycznych funduszy inwestycyjnych otwartych, funduszy inwestycyjnych zamkniętych i unijnych AFI oraz identyfikatorem podmiotu prawnego zarządzającego ASI wraz z identyfikatorami podmiotu prawnego zarządzanych przez niego alternatywnych spółek inwestycyjnych i unijnych AFI, określonymi zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile jest on znany Komisji;**
+  - 3) **rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 4) **wskazaniem, czy informacje zawierają dane osobowe.**
 
 ## Dział XI **Przejęcie zarządzania funduszem inwestycyjnym i alternatywną spółką inwestycyjną oraz przekształcenie, rozwiązanie i likwidacja funduszu inwestycyjnego**
 
@@ -5832,9 +5891,9 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
   - 3) wskazanie firmy oraz siedziby i adresu agenta płatności funduszu zagranicznego na terytorium Rzeczypospolitej Polskiej – w przypadku jego ustanowienia przez fundusz zagraniczny;
   - 4) treść dodatkowej informacji dla inwestorów nabywających tytuły uczestnictwa na terytorium Rzeczypospolitej Polskiej;
 
-*Zmiana od 11.02.2027 r. (Dz. U. 2026 poz. 1074): przepis uchylający pkt 5 w ust. 3 w art. 253*
+*Przepis w ust. 3 w art. 253 wejdzie w życie z dn. 11.02.2027 r. (Dz. U. z 2026 r. poz. 1074).*
 
-  - 5) ~~[informacje niezbędne do wystawienia przez Komisję dokumentu potwierdzającego wniesienie przez fundusz zagraniczny opłaty za dokonanie wpisu do rejestru, o którym mowa w art. 263 ust. 1, lub przekazania przez Komisję informacji o opłatach na rzecz Komisji, jakim podlega fundusz zagraniczny.]~~
+  - 5) ~~[informacje niezbędne do wystawienia przez Komisję dokumentu potwierdzającego wniesienie przez fundusz zagraniczny opłaty za dokonanieuchylający pkt 5 wpisu do rejestru, o którym mowa w art. 263 ust. 1, lub przekazania przez Komisję informacji o opłatach na rzecz Komisji, jakim podlega fundusz zagraniczny.]~~
 - 4. Do zawiadomienia, o którym mowa w ust. 1, załącza się:
   - 1) regulamin funduszu zagranicznego;
   - 2) prospekt informacyjny funduszu zagranicznego;
@@ -5843,11 +5902,11 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
     - b) kluczowe informacje i kluczowe informacje dla inwestorów – w przypadku udostępniania przez fundusz zagraniczny kluczowych informacji dla inwestorów inwestorom innym niż inwestorzy indywidualni, albo
     - c) kluczowe informacje dla inwestorów – w przypadku zbywania przez fundusz zagraniczny tytułów uczestnictwa wyłącznie inwestorom innym niż inwestorzy indywidualni oraz udostępniania tym inwestorom kluczowych informacji dla inwestorów;
   - 4) ostatnie roczne i półroczne sprawozdanie finansowe funduszu zagranicznego, jeżeli zostały sporządzone;
-  - 5) zaświadczenie sporządzone przez właściwe organy państwa macierzystego funduszu zagranicznego stwierdzające, że fundusz zagraniczny działa zgodnie z prawem wspólnotowym regulującym zasady zbiorowego inwestowania w papiery wartościowe;
+  - 5) zaświadczenie sporządzone przez właściwe organy państwa macierzystego funduszu zagranicznego stwierdzające, że fundusz zagraniczny działa zgodnie Dodany pkt 6 w z prawem wspólnotowym regulującym zasady zbiorowego inwestowania w wejdzie w życie z papiery wartościowe;
 
-*Zmiana od 11.02.2027 r. (Dz. U. 2026 poz. 1074): dodany pkt 6 w ust. 4 w art. 253*
+*ust. 4 w art. 253 dn. 11.02.2027 r. (Dz. U. z 2026 r.*
 
-  - 6) **<dokument potwierdzający wniesienie przez fundusz zagraniczny opłaty, o której mowa w art. 236 ust. 2.>**
+  - 6) **<dokument potwierdzający wniesienie przez fundusz zagraniczny opłaty, opoz. 1074). której mowa w art. 236 ust. 2.>**
 - 5. Przez regulamin funduszu zagranicznego, o którym mowa w ust. 4 pkt 1, rozumie się również statut tego funduszu lub statut albo regulamin spółki, jeżeli fundusz utworzony jest w formie spółki.
 - 6. Zawiadomienie, o którym mowa w ust. 1, oraz dołączone do niego dokumenty powinny być sporządzone w języku polskim lub angielskim albo przetłumaczone na język polski lub angielski, z tym że treść dodatkowej informacji dla inwestorów, kluczowe informacje oraz kluczowe informacje dla inwestorów powinny zostać sporządzone w języku polskim lub przetłumaczone na język polski.
 - 7. Zawiadomienie, o którym mowa w ust. 1, oraz dołączone do niego dokumenty są przesyłane do Komisji w formie elektronicznej przez właściwe organy państwa macierzystego funduszu zagranicznego na adres poczty elektronicznej ustanowiony przez Komisję dla celów otrzymywania zawiadomień dotyczących funduszy zagranicznych od właściwych organów państwa macierzystego funduszu zagranicznego oraz prowadzenia korespondencji z właściwymi organami państw członkowskich w zakresie zawiadomień funduszy zagranicznych oraz prowadzonej przez fundusze zagraniczne działalności na terytorium Rzeczypospolitej Polskiej.
@@ -6093,15 +6152,15 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
   - 7) opis procedur ustanowionych w celu zapobiegania jego wprowadzaniu przez zarządzającego z UE lub podmioty działające na jego zlecenie do obrotu wśród klientów detalicznych;
   - 8) informacje, o których mowa w art. 222a ust. 2, w zakresie, w jakim nie są objęte informacjami, o których mowa w pkt 1–7 i w ust. 3 pkt 1;
 
-*Zmiana od 11.02.2027 r. (Dz. U. 2026 poz. 1074): przepis uchylający pkt 9 w ust. 2 w art. 263b*
+*Przepis w ust. 2 i dodany art. 263b wejdą w życie z dn. U. z 2026 r. poz. 1074).*
 
-  - 9) ~~[adres, na który Komisja ma przekazać informacje o opłatach na rzecz Komisji, jakim podlega unijny AFI, oraz informacje niezbędne do wystawienia przez Komisję dokumentu potwierdzającego wniesienie przez unijny AFI opłaty na rzecz Komisji;]~~
-  - 10) informacje na temat rozwiązań technicznych i organizacyjnych, o których mowa w art. 263a ust. 2a – w przypadku, o którym mowa w art. 263a ust. 1 pkt 2.
+  - 9) ~~[adres, na który Komisja ma przekazać informacje o opłatach na rzecz Komisji, jakim podlega unijny AFI, oraz informacje niezbędne do wystawienia przezuchylający pkt 9 Komisję dokumentu potwierdzającego wniesienie przez unijny AFI opłaty na pkt 3 w ust. 3 w rzecz Komisji;]~~
+  - 10) informacje na temat rozwiązań technicznych i organizacyjnych, o których mowa11.02.2027 r. (Dz. w art. 263a ust. 2a – w przypadku, o którym mowa w art. 263a ust. 1 pkt 2.
 - 3. Do zawiadomienia, o którym mowa w ust. 1, załącza się:
   - 1) regulacje wewnętrzne unijnego AFI;
   - 2) zaświadczenie wystawione przez właściwy organ nadzoru państwa macierzystego zarządzającego z UE stwierdzające, że zarządzający z UE jest uprawniony do zarządzania unijnymi AFI o określonej strategii inwestycyjnej;
 
-*Zmiana od 11.02.2027 r. (Dz. U. 2026 poz. 1074): dodany pkt 3 w ust. 3 w art. 263b*
+*Zmiana: nota nieodczytana*
 
   - 3) **<dokument potwierdzający wniesienie przez unijny AFI opłaty, o której mowa w art. 236 ust. 2h.>**
 - 4. Zawiadomienie, o którym mowa w ust. 1, oraz dołączane do niego dokumenty powinny być sporządzone w języku polskim lub angielskim albo przetłumaczone na język polski lub angielski.
@@ -6132,27 +6191,27 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
   - 5) opis procedur ustanowionych w celu zapobiegania jego wprowadzaniu przez towarzystwo albo zarządzającego ASI lub podmioty działające na ich zlecenie do obrotu wśród klientów detalicznych;
   - 6) informacje, o których mowa w art. 222a ust. 2, w zakresie, w jakim nie są objęte informacjami, o których mowa w pkt 1–5 i w ust. 3;
 
-*Zmiana od 11.02.2027 r. (Dz. U. 2026 poz. 1074): przepis uchylający pkt 7 w ust. 2 oraz nowe brzmienie ust. 3 w art. 263c*
+*Przepis w ust. 2 w art. życie z dn. 11.02.2027 r. (Dz. U. z 2026 r. poz.*
 
-  - 7) ~~[adres, na który Komisja ma przekazać informacje o opłatach na rzecz Komisji, jakim podlega unijny AFI, oraz informacje niezbędne do wystawienia przez Komisję dokumentu potwierdzającego wniesienie przez unijny AFI opłaty na rzecz Komisji;]~~
-  - 8) informacje na temat rozwiązań technicznych i organizacyjnych, o których mowa w art. 263a ust. 2a – w przypadku, o którym mowa w art. 263a ust. 1 pkt 2.
+  - 7) ~~[adres, na który Komisja ma przekazać informacje o opłatach na rzecz Komisji, jakim podlega unijny AFI, oraz informacje niezbędne do wystawienia przezuchylający pkt 7 Komisję dokumentu potwierdzającego wniesienie przez unijny AFI opłaty na263c wejdzie w rzecz Komisji;]~~
+  - 8) informacje na temat rozwiązań technicznych i organizacyjnych, o których mowa 1074). w art. 263a ust. 2a – w przypadku, o którym mowa w art. 263a ust. 1 pkt 2.
 
-*Zmiana od 11.02.2027 r. (Dz. U. 2026 poz. 1074): przepis uchylający pkt 7 w ust. 2 oraz nowe brzmienie ust. 3 w art. 263c*
+*Zmiana od 11.02.2027 r.: nowe brzmienie*
 
 - 3. ~~[Do zawiadomienia, o którym mowa w ust. 1, załącza się regulacje wewnętrzne unijnego AFI.]~~
-- 3. **<Do zawiadomienia, o którym mowa w ust. 1, załącza się regulacje wewnętrzne unijnego AFI oraz dokument potwierdzający wniesienie przez unijny AFI opłaty, o której mowa w art. 236 ust. 2h.>**
-- 4. Komisja może zgłosić, w drodze decyzji, sprzeciw wobec zamierzonego wprowadzania unijnego AFI do obrotu na terytorium Rzeczypospolitej Polskiej, jeżeli:
+- 3. **<Do zawiadomienia, o którym mowa w ust. 1, załącza się regulacje wewnętrzne unijnego AFI oraz dokument potwierdzający wniesienie przezust. 3 w art. 263c unijny AFI opłaty, o której mowa w art. 236 ust. 2h.>**
+- 4. Komisja może zgłosić, w drodze decyzji, sprzeciw wobec zamierzonego poz. 1074). wprowadzania unijnego AFI do obrotu na terytorium Rzeczypospolitej Polskiej, jeżeli:
   - 1) zarządzanie unijnym AFI przez towarzystwo albo zarządzającego ASI nie jest zgodne z przepisami prawa lub zachodzi uzasadnione podejrzenie, że nie będzie zgodne z przepisami prawa, lub
   - 2) towarzystwo albo zarządzający ASI narusza określone w przepisach prawa warunki dotyczące podjęcia i prowadzenia swojej działalności lub działalności unijnego AFI lub zachodzi uzasadnione podejrzenie takiego naruszenia.
 - 5. W terminie 20 dni roboczych od dnia otrzymania wszystkich dokumentów i informacji, o których mowa w ust. 2 i 3, Komisja wydaje decyzję, o której mowa w ust. 4, albo przekazuje towarzystwu lub zarządzającemu ASI informację o możliwości wprowadzenia unijnego AFI do obrotu na terytorium Rzeczypospolitej Polskiej.
 - 6. Informację, o której mowa w ust. 5, Komisja niezwłocznie przekazuje właściwemu organowi nadzoru unijnego AFI.
-- 7. Towarzystwo albo zarządzający ASI mogą rozpocząć wprowadzanie unijnego AFI wskazanego w zawiadomieniu, o którym mowa w ust. 1, do obrotu na terytorium Rzeczypospolitej Polskiej nie wcześniej niż z dniem doręczenia im informacji, o której mowa w ust. 5.
+- 7. Towarzystwo albo zarządzający ASI mogą rozpocząć wprowadzanie unijnego AFI wskazanego w zawiadomieniu, o którym mowa w ust. 1, do obrotu na terytorium Rzeczypospolitej Polskiej niewcześniej niż z dniem doręczenia im informacji, o której mowa w ust. 5.
 
 **Art. 263d.**
 
 - 1. Towarzystwo oraz zarządzający ASI są obowiązani informować Komisję o istotnych zmianach danych zawartych w zawiadomieniu, o którym mowa w art. 263c ust. 1, i dołączonych do niego dokumentach:
   - 1) w przypadku zmian planowanych – co najmniej na miesiąc przed dokonaniem zmian;
-  - 2) w przypadku zmian nieplanowanych – niezwłocznie, nie później jednak niż w terminie 2 dni roboczych po powzięciu wiadomości o ich wystąpieniu.
+  - 2) w przypadku zmian nieplanowanych – niezwłocznie, niepóźniej jednak niż w terminie 2 dni roboczych po powzięciu wiadomości o ich wystąpieniu.
 - 2. W terminie 15 dni roboczych od dnia otrzymania wszystkich dokumentów i informacji, o których mowa w ust. 1, Komisja informuje towarzystwo albo zarządzającego ASI, że wskutek wprowadzenia planowanej zmiany zarządzanie unijnym AFI przez towarzystwo albo zarządzającego ASI nie będzie zgodne z przepisami prawa.
 - 3. W przypadku wprowadzenia planowanej zmiany, o której mowa w ust. 1, bez wymaganego zawiadomienia Komisji lub w przypadku gdy wskutek wprowadzonej zmiany zarządzanie unijnym AFI nie jest zgodne z przepisami prawa, Komisja może zastosować sankcje, o których mowa w art. 228 ust. 1c i art. 229a ust. 1. W przypadku gdy wprowadzona zmiana dodatkowo istotnie narusza interesy inwestorów unijnego AFI, Komisja, bez względu na zastosowanie sankcji, o których mowa w art. 228 ust. 1c i art. 229a ust. 1, może zakazać dalszego wprowadzania unijnego AFI do obrotu na terytorium Rzeczypospolitej Polskiej.
 
@@ -6200,7 +6259,7 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
   - 2) w drodze decyzji, odmawia przekazania zawiadomienia właściwemu organowi nadzoru państwa goszczącego.
 - 6. W przypadku określonym w ust. 5 pkt 1 Komisja przekazuje w formie elektronicznej otrzymane zawiadomienie, o którym mowa w ust. 1, wraz z dołączonymi do niego dokumentami, organowi nadzoru państwa goszczącego, wskazanemu w tym zawiadomieniu, na wskazany przez ten organ adres poczty elektronicznej.
 - 7. Do przekazywanych właściwemu organowi nadzoru państwa goszczącego dokumentów Komisja załącza sporządzone w języku angielskim zaświadczenie stwierdzające, że towarzystwo albo zarządzający ASI są uprawnieni do zarządzania funduszem inwestycyjnym, alternatywną spółką inwestycyjną lub unijnym AFI o określonej strategii inwestycyjnej.
-- 8. Komisja niezwłocznie powiadamia towarzystwo albo zarządzającego ASI o przekazaniu zawiadomienia, o którym mowa w ust. 1, właściwemu organowi nadzoru państwa goszczącego. Towarzystwo albo zarządzający ASI może rozpocząć odpowiednio zbywanie jednostek uczestnictwa, proponowanie objęcia certyfikatów inwestycyjnych lub wprowadzanie do obrotu alternatywnej spółki inwestycyjnej lub unijnego AFI nie wcześniej niż z dniem otrzymania takiego powiadomienia.
+- 8. Komisja niezwłocznie powiadamia towarzystwo albo zarządzającego ASI o przekazaniu zawiadomienia, o którym mowa w ust. 1, właściwemu organowi nadzoru państwa goszczącego. Towarzystwo albo zarządzający ASI może rozpocząć odpowiednio zbywanie jednostek uczestnictwa, proponowanie objęcia certyfikatów inwestycyjnych lub wprowadzanie do obrotu alternatywnej spółki inwestycyjnej lub unijnego AFI niewcześniej niż z dniem otrzymania takiego powiadomienia.
 - 9. Informację o powiadomieniu, o którym mowa w ust. 8, Komisja niezwłocznie przekazuje organowi nadzoru nad unijnym AFI objętym zawiadomieniem, o którym mowa w ust. 1.
 - 10. Komisja odmawia przekazania zawiadomienia, o którym mowa w ust. 1, właściwemu organowi nadzoru państwa goszczącego, jeżeli:
   - 1) zarządzanie funduszem, alternatywną spółką inwestycyjną lub unijnym AFI objętymi zawiadomieniem przez towarzystwo albo zarządzającego ASI nie jest zgodne z przepisami prawa lub zachodzi uzasadnione podejrzenie, że nie będzie zgodne z przepisami prawa, lub
@@ -6210,7 +6269,7 @@ odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula 
 
 - 1. Towarzystwo i zarządzający ASI są obowiązani informować Komisję o istotnych zmianach danych zawartych w zawiadomieniu, o którym mowa w art. 263f ust. 1, i dołączonych do niego dokumentach:
   - 1) w przypadku zmian planowanych – co najmniej na miesiąc przed dokonaniem zmian;
-  - 2) w przypadku zmian nieplanowanych – niezwłocznie, nie później jednak niż w terminie 2 dni roboczych po powzięciu wiadomości o ich wystąpieniu.
+  - 2) w przypadku zmian nieplanowanych – niezwłocznie, niepóźniej jednak niż w terminie 2 dni roboczych po powzięciu wiadomości o ich wystąpieniu.
 - 2. Do przekazywania informacji, o których mowa w ust. 1, przepis art. 263f ust. 4 stosuje się odpowiednio.
 - 3. W terminie 15 dni roboczych od dnia otrzymania wszystkich informacji, o których mowa w ust. 1, Komisja informuje towarzystwo albo zarządzającego ASI, że wskutek wprowadzenia planowanej zmiany zarządzanie funduszem inwestycyjnym, alternatywną spółką inwestycyjną lub unijnym AFI przez towarzystwo albo zarządzającego ASI nie będzie zgodne z przepisami prawa lub w inny sposób będzie skutkować naruszeniem przez towarzystwo albo zarządzającego ASI przepisów prawa.
 - 3a. Informację przekazaną towarzystwu albo zarządzającemu ASI, o której mowa w ust. 3, Komisja przekazuje niezwłocznie właściwemu organowi nadzoru państwa członkowskiego wskazanego w zawiadomieniu, o którym mowa w art. 263f ust. 1, na wskazany przez ten organ adres poczty elektronicznej.
@@ -6283,7 +6342,7 @@ na terytorium Rzeczypospolitej Polskiej”.
 
 **Art. 263l.**
 
-- 1. Towarzystwo albo zarządzający ASI, nie później niż w terminie 2 tygodni od dnia rozpoczęcia wykonywania czynności poprzedzających wprowadzenie unijnego AFI do obrotu na terytorium Rzeczypospolitej Polskiej, zawiadamia Komisję, w formie pisemnej lub elektronicznej, o rozpoczęciu wykonywania tych czynności.
+- 1. Towarzystwo albo zarządzający ASI, niepóźniej niż w terminie 2 tygodni od dnia rozpoczęcia wykonywania czynności poprzedzających wprowadzenie unijnego AFI do obrotu na terytorium Rzeczypospolitej Polskiej, zawiadamia Komisję, w formie pisemnej lub elektronicznej, o rozpoczęciu wykonywania tych czynności.
 - 2. Zawiadomienie, o którym mowa w ust. 1, zawiera:
   - 1) wskazanie okresu, w którym są lub będą wykonywane czynności poprzedzające wprowadzenie unijnego AFI do obrotu na terytorium Rzeczypospolitej Polskiej;
   - 2) zwięzłą informację na temat czynności poprzedzających wprowadzenie unijnego AFI do obrotu na terytorium Rzeczypospolitej Polskiej, w tym dotyczącą polityki inwestycyjnej i strategii inwestycyjnej unijnego AFI;
@@ -6313,7 +6372,7 @@ na terytorium państwa członkowskiego”. Czynności poprzedzające wprowadzeni
 
 **Art. 263o.**
 
-- 1. Towarzystwo albo zarządzający ASI nie później niż w terminie 2 tygodni od dnia rozpoczęcia wykonywania czynności poprzedzających wprowadzenie funduszy alternatywnych do obrotu na terytorium państwa członkowskiego zawiadamia Komisję, w formie pisemnej lub elektronicznej, o rozpoczęciu wykonywania tych czynności.
+- 1. Towarzystwo albo zarządzający ASI niepóźniej niż w terminie 2 tygodni od dnia rozpoczęcia wykonywania czynności poprzedzających wprowadzenie funduszy alternatywnych do obrotu na terytorium państwa członkowskiego zawiadamia Komisję, w formie pisemnej lub elektronicznej, o rozpoczęciu wykonywania tych czynności.
 - 2. Zawiadomienie, o którym mowa w ust. 1, zawiera:
   - 1) wskazanie państwa członkowskiego, na którego terytorium są lub będą wykonywane czynności poprzedzające wprowadzenie funduszy alternatywnych do obrotu na terytorium państwa członkowskiego;
   - 2) wskazanie okresu, w którym są lub będą wykonywane czynności poprzedzające wprowadzenie funduszy alternatywnych do obrotu na terytorium państwa członkowskiego;
@@ -6391,7 +6450,7 @@ na terytorium państwa członkowskiego”. Czynności poprzedzające wprowadzeni
 - 10a. O każdym przypadku odmowy, o której mowa w ust. 6, w przypadku gdy oddział miał prowadzić działalność w zakresie zarządzania funduszami zagranicznymi, Komisja informuje Europejski Urząd Nadzoru Giełd i Papierów Wartościowych.
 - 10b. Przepisów ust. 9 i 10 nie stosuje się w przypadku gdy zmiany w zakresie określonym w ust. 3 pkt 2 i ust. 4 dotyczą działalności zarządzania unijnymi AFI. W takim przypadku towarzystwo jest obowiązane informować o istotnych zmianach Komisję:
   - 1) w przypadku zmian planowanych – co najmniej na miesiąc przed dokonaniem zmian;
-  - 2) w przypadku zmian nieplanowanych – niezwłocznie, nie później jednak niż w terminie 2 dni roboczych po powzięciu wiadomości o ich wystąpieniu.
+  - 2) w przypadku zmian nieplanowanych – niezwłocznie, niepóźniej jednak niż w terminie 2 dni roboczych po powzięciu wiadomości o ich wystąpieniu.
 - 10c. Komisja, w terminie 15 dni roboczych od dnia otrzymania wszystkich informacji, o których mowa w ust. 10b:
   - 1) przekazuje te informacje właściwemu organowi nadzoru państwa goszczącego albo
   - 2) informuje towarzystwo, że:
@@ -6424,7 +6483,7 @@ na terytorium państwa członkowskiego”. Czynności poprzedzające wprowadzeni
 - 7. Komisja niezwłocznie przekazuje informacje, o których mowa w ust. 6, właściwym organom państwa goszczącego.
 - 7a. Przepisów ust. 6 i 7 nie stosuje się, w przypadku gdy zmiany w zakresie, o którym mowa w ust. 2 pkt 2, dotyczą działalności zarządzania unijnymi AFI. W takim przypadku towarzystwo jest obowiązane informować o istotnych zmianach Komisję:
   - 1) w przypadku zmian planowanych – co najmniej na miesiąc przed dokonaniem zmian;
-  - 2) w przypadku zmian nieplanowanych – niezwłocznie, nie później jednak niż w terminie 2 dni roboczych po powzięciu wiadomości o ich wystąpieniu.
+  - 2) w przypadku zmian nieplanowanych – niezwłocznie, niepóźniej jednak niż w terminie 2 dni roboczych po powzięciu wiadomości o ich wystąpieniu.
 - 7b. Komisja, w terminie 15 dni roboczych od dnia otrzymania wszystkich informacji, o których mowa w ust. 7a:
   - 1) przekazuje te informacje właściwemu organowi nadzoru państwa goszczącego albo
   - 2) informuje towarzystwo, że wprowadzenie zmian może wpłynąć na prowadzenie działalności przez towarzystwo, w tym zarządzanie przez nie specjalistycznym funduszem inwestycyjnym otwartym, funduszem inwestycyjnym zamkniętym lub unijnym AFI, z naruszeniem przepisów prawa.
@@ -6496,7 +6555,7 @@ na terytorium państwa członkowskiego”. Czynności poprzedzające wprowadzeni
 - 10. Komisja odmawia przekazania właściwym organom nadzoru państwa goszczącego zawiadomienia, o którym mowa w ust. 2, jeżeli zarządzanie unijnym AFI przez zarządzającego ASI nie jest zgodne z przepisami prawa lub zachodzi uzasadnione podejrzenie, że nie będzie zgodne z przepisami prawa, lub zarządzający ASI narusza określone w przepisach prawa warunki dotyczące podjęcia i prowadzenia swojej działalności lub działalności unijnego AFI.
 - 11. Zarządzający ASI jest obowiązany informować Komisję o istotnych zmianach w zakresie, o którym mowa w ust. 3 pkt 2 i ust. 4:
   - 1) w przypadku zmian planowanych – co najmniej na miesiąc przed dokonaniem zmian;
-  - 2) w przypadku zmian nieplanowanych – niezwłocznie, nie później jednak niż w terminie 2 dni roboczych po powzięciu wiadomości o ich wystąpieniu.
+  - 2) w przypadku zmian nieplanowanych – niezwłocznie, niepóźniej jednak niż w terminie 2 dni roboczych po powzięciu wiadomości o ich wystąpieniu.
 - 12. Komisja, w terminie 15 dni roboczych od dnia otrzymania wszystkich informacji, o których mowa w ust. 11:
   - 1) przekazuje te informacje właściwemu organowi nadzoru państwa goszczącego albo
   - 2) informuje zarządzającego ASI, że wprowadzenie zmian może wpłynąć na prowadzenie działalności przez zarządzającego ASI, w tym zarządzanie przez niego unijnym AFI, z naruszeniem przepisów prawa.
@@ -6574,7 +6633,7 @@ na terytorium państwa członkowskiego”. Czynności poprzedzające wprowadzeni
 - 5. Spółka zarządzająca jest obowiązana wdrożyć i stosować wszelkie środki i procedury, które są niezbędne do zapewnienia spełniania wymogów, o których mowa w ust. 2 i 3.
 - 6. Do spółki zarządzającej prowadzącej na terytorium Rzeczypospolitej Polskiej działalność w formie oddziału lub w formie innej niż oddział w zakresie zarządzania funduszami inwestycyjnymi otwartymi i prowadzenia ich spraw stosuje się odpowiednio odnoszące się do towarzystwa przepisy art. 10, art. 33 ust. 1 i 2, art. 37 ust. 2, art. 48 ust. 2b pkt 2 i 5–9 oraz ust. 2c, oraz przepisy wydane na podstawie art. 48a.
 - 7. Spółka zarządzająca prowadząca działalność na terytorium Rzeczypospolitej Polskiej w formie innej niż oddział, która zarządza funduszem inwestycyjnym otwartym i prowadzi jego sprawy, jest obowiązana ustanowić na terytorium Rzeczypospolitej Polskiej pełnomocnika do doręczeń. W razie niedopełnienia tego obowiązku złożenie oświadczenia woli, dokumentu urzędowego lub pisma procesowego przez Komisję lub uczestnika funduszu inwestycyjnego towarzystwu, z którym spółka zarządzająca zawarła umowę, o której mowa w art. 4 ust. 1a, uznaje się za złożenie go spółce zarządzającej.
-- 8. Spółka zarządzająca, która zarządza funduszem inwestycyjnym otwartym i prowadzi jego sprawy, może pozostawać jedynym uczestnikiem tego funduszu nie dłużej niż przez 6 miesięcy.
+- 8. Spółka zarządzająca, która zarządza funduszem inwestycyjnym otwartym i prowadzi jego sprawy, może pozostawać jedynym uczestnikiem tego funduszu niedłużej niż przez 6 miesięcy.
 
 **Art. 272b.**
 
@@ -6614,7 +6673,7 @@ na terytorium państwa członkowskiego”. Czynności poprzedzające wprowadzeni
 - 4. Spółka zarządzająca, która zarządza funduszem inwestycyjnym otwartym i prowadzi jego sprawy, odpowiada wobec uczestników tego funduszu inwestycyjnego za wszelkie szkody spowodowane niewykonaniem lub nienależytym wykonaniem swoich obowiązków w zakresie zarządzania funduszem i prowadzenia jego spraw, chyba że niewykonanie lub nienależyte wykonanie obowiązków jest spowodowane okolicznościami, za które spółka zarządzająca odpowiedzialności nie ponosi.
 - 5. Za szkody z przyczyn, o których mowa w ust. 4, fundusz inwestycyjny nie ponosi odpowiedzialności.
 - 6. Powierzenie wykonywania niektórych obowiązków osobie trzeciej nie ogranicza odpowiedzialności spółki zarządzającej.
-- 7. Towarzystwo może rozwiązać umowę, o której mowa w art. 4 ust. 1a, za wypowiedzeniem, w terminie nie krótszym niż 3 miesiące.
+- 7. Towarzystwo może rozwiązać umowę, o której mowa w art. 4 ust. 1a, za wypowiedzeniem, w terminie niekrótszym niż 3 miesiące.
 
 **Art. 273.**
 
@@ -6694,7 +6753,7 @@ na terytorium państwa członkowskiego”. Czynności poprzedzające wprowadzeni
   - 2) zarządzania alternatywnymi spółkami inwestycyjnymi stosuje się odpowiednio odnoszące się do zarządzającego ASI przepisy art. 10 i art. 70l ust. 2 pkt 2 i 6–9.
 - 8. Zarządzający z UE prowadzący działalność na terytorium Rzeczypospolitej Polskiej w formie innej niż oddział, który zarządza specjalistycznym funduszem inwestycyjnym otwartym lub funduszem inwestycyjnym zamkniętym i prowadzi jego sprawy, jest obowiązany ustanowić na terytorium Rzeczypospolitej Polskiej pełnomocnika do doręczeń. W razie niedopełnienia tego obowiązku złożenie oświadczenia woli, dokumentu urzędowego lub pisma procesowego przez Komisję lub uczestnika funduszu inwestycyjnego towarzystwu, z którym zarządzający z UE zawarł umowę, o której mowa w art. 4 ust. 1b, uznaje się za złożenie go zarządzającemu z UE.
 - 9. W odniesieniu do zarządzającego z UE, który prowadzi na terytorium Rzeczypospolitej Polskiej działalność w formie oddziału, przepis art. 274 stosuje się odpowiednio.
-- 10. Zarządzający z UE, który zarządza specjalistycznym funduszem inwestycyjnym otwartym lub funduszem inwestycyjnym zamkniętym i prowadzi jego sprawy, może pozostawać jedynym uczestnikiem tego funduszu nie dłużej niż przez 6 miesięcy.
+- 10. Zarządzający z UE, który zarządza specjalistycznym funduszem inwestycyjnym otwartym lub funduszem inwestycyjnym zamkniętym i prowadzi jego sprawy, może pozostawać jedynym uczestnikiem tego funduszu niedłużej niż przez 6 miesięcy.
 
 **Art. 276d.**
 
@@ -6738,7 +6797,7 @@ na terytorium państwa członkowskiego”. Czynności poprzedzające wprowadzeni
 - 4. Zarządzający z UE, który zarządza funduszem specjalistycznym inwestycyjnym otwartym lub funduszem inwestycyjnym zamkniętym i prowadzi jego sprawy, odpowiada wobec uczestników tego funduszu za wszelkie szkody spowodowane niewykonaniem lub nienależytym wykonaniem swoich obowiązków w zakresie zarządzania funduszem i prowadzenia jego spraw, chyba że niewykonanie lub nienależyte wykonanie obowiązków jest spowodowane okolicznościami, za które zarządzający z UE odpowiedzialności nie ponosi.
 - 5. Za szkody z przyczyn, o których mowa w ust. 4, specjalistyczny fundusz inwestycyjny otwarty ani fundusz inwestycyjny zamknięty nie ponosi odpowiedzialności.
 - 6. Powierzenie wykonywania niektórych obowiązków osobie trzeciej nie ogranicza odpowiedzialności zarządzającego z UE.
-- 7. Towarzystwo może rozwiązać umowę, o której mowa w art. 4 ust. 1b, za wypowiedzeniem, w terminie nie krótszym niż 3 miesiące.
+- 7. Towarzystwo może rozwiązać umowę, o której mowa w art. 4 ust. 1b, za wypowiedzeniem, w terminie niekrótszym niż 3 miesiące.
 
 **Art. 276f.**
 
@@ -6815,32 +6874,32 @@ na terytorium państwa członkowskiego”. Czynności poprzedzające wprowadzeni
   - 1) sądu lub prokuratora, jeżeli są niezbędne w toczącym się postępowaniu karnym, a w postępowaniu cywilnym, jeżeli informacje nie dotyczą osób trzecich niebędących stroną postępowania;
   - 2) organu Krajowej Administracji Skarbowej:
     - a) w związku z toczącym się postępowaniem w sprawie o przestępstwo skarbowe lub o wykroczenie skarbowe, jeżeli są niezbędne w toczącym się postępowaniu, lub
-    - b) jeżeli jest to konieczne do skutecznego zapobieżenia przestępstwom lub przestępstwom skarbowym, ich wykrycia albo ustalenia ich sprawców i uzyskania dowodów ich popełnienia, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z przestępstwa lub przestępstwa skarbowego albo ich równowartości – w zakresie, o którym mowa w art. 127a ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131 i 1423);
+    - b) jeżeli jest to konieczne do skutecznego zapobieżenia przestępstwom lub przestępstwom skarbowym, ich wykrycia albo ustalenia ich sprawców i uzyskania dowodów ich popełnienia, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z przestępstwa lub przestępstwa skarbowego albo ich równowartości – w zakresie, o którym mowa w art. 127a ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131, z późn. zm.);
   - 2a) organu podatkowego lub organu Krajowej Administracji Skarbowej w związku z trwającymi czynnościami sprawdzającymi lub toczącą się kontrolą podatkową, kontrolą celno-skarbową lub postępowaniem podatkowym;
-  - 3) Prezesa Najwyższej Izby Kontroli lub upoważnionego przez niego kontrolera w zakresie danych dotyczących jednostki kontrolowanej, niezbędnych do ustalenia stanu faktycznego w prowadzonym postępowaniu kontrolnym dotyczącym tej jednostki określonym w ustawie z dnia 23 grudnia 1994 r. o Najwyższej Izbie Kontroli (Dz. U. z 2022 r. poz. 623);
+  - 3) Prezesa Najwyższej Izby Kontroli lub upoważnionego przez niego kontrolera w zakresie danych dotyczących jednostki kontrolowanej, niezbędnych do ustalenia stanu faktycznego w prowadzonym postępowaniu kontrolnym dotyczącym tej jednostki określonym w ustawie z dnia 23 grudnia 1994 r. o Najwyższej Izbie Kontroli (Dz. U. z 2022 r. poz. 623 oraz z 2026 r. poz. 26);
   - 4) (uchylony)
   - 5) (uchylony)
   - 6) (uchylony)
   - 7) biegłego rewidenta upoważnionego do badania sprawozdań finansowych lub atestacji sprawozdawczości zrównoważonego rozwoju podmiotu obowiązanego do zachowania tajemnicy zawodowej, jeżeli jest to niezbędne do celów tego badania lub atestacji sprawozdawczości zrównoważonego rozwoju, na podstawie zawartej z nim umowy;
   - 8) Agencji Bezpieczeństwa Wewnętrznego, Służby Kontrwywiadu Wojskowego, Agencji Wywiadu, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Policji, Żandarmerii Wojskowej, Straży Granicznej, Służby Więziennej, Służby Ochrony Państwa i ich upoważnionych pisemnie funkcjonariuszy lub żołnierzy w zakresie niezbędnym do przeprowadzenia postępowania sprawdzającego na podstawie przepisów o ochronie informacji niejawnych;
-  - 8a) Agencji Bezpieczeństwa Wewnętrznego, jeżeli jest to konieczne do skutecznego zapobieżenia popełnieniu przestępstwa, jego wykrycia albo ustalenia sprawców i uzyskania dowodów, na zasadach i w trybie określonych w art. 34a ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2025 r. poz. 902 i 1366);
-  - 8b) Centralnego Biura Antykorupcyjnego, jeżeli jest to konieczne do skutecznego zapobieżenia popełnieniu przestępstwa, jego wykrycia albo ustalenia sprawcy i uzyskania dowodów, lub weryfikacji prawdziwości oświadczenia albo deklaracji dotyczących konfliktu interesów, podlegających weryfikacji Centralnego Biura Antykorupcyjnego na podstawie przepisów odrębnych, na zasadach i w trybie określonych w art. 23 ustawy z dnia 9 czerwca 2006 r. o Centralnym Biurze Antykorupcyjnym (Dz. U. z 2025 r. poz. 712 i 718);
-  - 9) Policji, jeżeli jest to konieczne do skutecznego zapobieżenia popełnieniu przestępstwa, jego wykrycia albo ustalenia sprawców i uzyskania dowodów, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z przestępstwa albo ich równowartości, na zasadach i w trybie określonych w art. 20 ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2025 r. poz. 636, 718 i 1366);
-  - 9a) Straży Granicznej, jeżeli jest to konieczne do skutecznego zapobieżenia popełnieniu przestępstwa, jego wykrycia albo ustalenia sprawców i uzyskania dowodów, na zasadach i w trybie określonych w art. 10c ustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2025 r. poz. 914 i 1366);
-  - 9b) Żandarmerii Wojskowej, jeżeli jest to konieczne do skutecznego zapobieżenia popełnieniu przestępstwa, jego wykrycia albo ustalenia sprawców i uzyskania dowodów, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z przestępstwa albo ich równowartości, na zasadach i w trybie określonych w art. 40b ustawy z dnia 24 sierpnia 2001 r. o Żandarmerii Wojskowej i wojskowych organach porządkowych (Dz. U. z 2025 r. poz. 12 i 179);
+  - 8a) Agencji Bezpieczeństwa Wewnętrznego, jeżeli jest to konieczne do skutecznego zapobieżenia popełnieniu przestępstwa, jego wykrycia albo ustalenia sprawców i uzyskania dowodów, na zasadach i w trybie określonych w art. 34a ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2026 r. poz. 937, 1003, 1123 i 1281);
+  - 8b) Centralnego Biura Antykorupcyjnego, jeżeli jest to konieczne do skutecznego zapobieżenia popełnieniu przestępstwa, jego wykrycia albo ustalenia sprawcy i uzyskania dowodów, lub weryfikacji prawdziwości oświadczenia albo deklaracji dotyczących konfliktu interesów, podlegających weryfikacji Centralnego Biura Antykorupcyjnego na podstawie przepisów odrębnych, na zasadach i w trybie określonych w art. 23 ustawy z dnia 9 czerwca 2006 r. o Centralnym Biurze Antykorupcyjnym (Dz. U. z 2025 r. poz. 712 i 718 oraz z 2026 r. poz. 1123 i 1281);
+  - 9) Policji, jeżeli jest to konieczne do skutecznego zapobieżenia popełnieniu przestępstwa, jego wykrycia albo ustalenia sprawców i uzyskania dowodów, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z przestępstwa albo ich równowartości, na zasadach i w trybie określonych w art. 20 ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2025 r. poz. 636, z późn. zm.);
+  - 9a) Straży Granicznej, jeżeli jest to konieczne do skutecznego zapobieżenia popełnieniu przestępstwa, jego wykrycia albo ustalenia sprawców i uzyskania dowodów, na zasadach i w trybie określonych w art. 10c ustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2026 r. poz. 367, z późn. zm.);
+  - 9b) Żandarmerii Wojskowej, jeżeli jest to konieczne do skutecznego zapobieżenia popełnieniu przestępstwa, jego wykrycia albo ustalenia sprawców i uzyskania dowodów, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z przestępstwa albo ich równowartości, na zasadach i w trybie określonych w art. 40b ustawy z dnia 24 sierpnia 2001 r. o Żandarmerii Wojskowej i wojskowych organach porządkowych (Dz. U. z 2026 r. poz. 159, 815 i 1281);
   - 10) komornika sądowego w związku z toczącym się postępowaniem egzekucyjnym lub zabezpieczającym albo wykonywaniem postanowienia o zabezpieczeniu spadku lub ze sporządzaniem spisu inwentarza, jeżeli są niezbędne w tym postępowaniu;
   - 10a) administracyjnego organu egzekucyjnego oraz centralnego biura łącznikowego, o którym mowa w art. 9 ustawy z dnia 11 października 2013 r. o wzajemnej pomocy przy dochodzeniu podatków, należności celnych i innych należności pieniężnych (Dz. U. z 2023 r. poz. 2009), w zakresie wykonywania ich ustawowych zadań;
   - 11) jedynego uczestnika funduszu, jeżeli statut funduszu tak stanowi, przy czym w przypadku, gdy uczestnikiem funduszu są podmioty należące do tej samej grupy kapitałowej, dla celów niniejszego przepisu grupa ta jest traktowana jako jedyny uczestnik;
-  - 12) Prezesa Urzędu Ochrony Konkurencji i Konsumentów w związku z toczącym się postępowaniem przed Prezesem Urzędu Ochrony Konkurencji i Konsumentów prowadzonym na podstawie przepisów ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów (Dz. U. z 2024 r. poz. 1616 oraz z 2025 r. poz. 794), jeżeli są niezbędne w toczącym się postępowaniu;
+  - 12) Prezesa Urzędu Ochrony Konkurencji i Konsumentów w związku z toczącym się postępowaniem przed Prezesem Urzędu Ochrony Konkurencji i Konsumentów prowadzonym na podstawie przepisów ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów (Dz. U. z 2025 r. poz. 1714 oraz z 2026 r. poz. 1296), jeżeli są niezbędne w toczącym się postępowaniu;
   - 13) jedynego inwestora alternatywnej spółki inwestycyjnej, jeżeli regulacje wewnętrzne ASI tak stanowią, przy czym w przypadku, gdy wyłącznymi inwestorami alternatywnej spółki inwestycyjnej są podmioty należące do tej samej grupy kapitałowej, dla celów niniejszego przepisu grupa ta jest traktowana jako jedyny inwestor;
-  - 14) Polskiego Funduszu Rozwoju Spółki Akcyjnej, o którym mowa w art. 1 pkt 2 ustawy z dnia 4 lipca 2019 r. o systemie instytucji rozwoju (Dz. U. z 2024 r. poz. 923 oraz z 2025 r. poz. 352, 769 i 1216), lub Prezesa Głównego Urzędu Statystycznego, jeżeli są niezbędne do monitorowania i kontrolowania prawidłowości wydawania przez fundusz kapitałowy będący funduszem inwestycyjnym, alternatywną spółką inwestycyjną, zarządzającym ASI lub zarządzającym z państwa trzeciego środków pochodzących z finansowania udzielonego przez Polski Fundusz Rozwoju Spółkę Akcyjną lub Krajowy Fundusz Kapitałowy Spółkę Akcyjną;
-  - 15) Inspektora Nadzoru Wewnętrznego – jeżeli jest to konieczne do skutecznego zapobieżenia popełnieniu przestępstwa, jego wykrycia albo ustalenia sprawców i uzyskania dowodów, na zasadach i w trybie określonych w art. 11p ustawy z dnia 21 czerwca 1996 r. o szczególnych formach sprawowania nadzoru przez ministra właściwego do spraw wewnętrznych (Dz. U. z 2025 r. poz. 529);
+  - 14) Polskiego Funduszu Rozwoju Spółki Akcyjnej, o którym mowa w art. 1 pkt 2 ustawy z dnia 4 lipca 2019 r. o systemie instytucji rozwoju (Dz. U. z 2026 r. poz. 9 i 633), lub Prezesa Głównego Urzędu Statystycznego, jeżeli są niezbędne do monitorowania i kontrolowania prawidłowości wydawania przez fundusz kapitałowy będący funduszem inwestycyjnym, alternatywną spółką inwestycyjną, zarządzającym ASI lub zarządzającym z państwa trzeciego środków pochodzących z finansowania udzielonego przez Polski Fundusz Rozwoju Spółkę Akcyjną lub Krajowy Fundusz Kapitałowy Spółkę Akcyjną;
+  - 15) Inspektora Nadzoru Wewnętrznego – jeżeli jest to konieczne do skutecznego zapobieżenia popełnieniu przestępstwa, jego wykrycia albo ustalenia sprawców i uzyskania dowodów, na zasadach i w trybie określonych w art. 11p ustawy z dnia 21 czerwca 1996 r. o szczególnych formach sprawowania nadzoru przez ministra właściwego do spraw wewnętrznych (Dz. U. z 2025 r. poz. 529 oraz z 2026 r. poz. 1281);
   - 15a) (uchylony)
   - 16) Prezesa Urzędu Ochrony Danych Osobowych w związku z toczącym się postępowaniem przed tym organem, jeżeli jest to niezbędne w toczącym się postępowaniu;
   - 17) Rzecznika Finansowego, w zakresie niezbędnym do realizacji przez niego ustawowych zadań.
 - 2. Fundusz wierzytelności może ujawniać informacje dotyczące nabytych wierzytelności lub puli wierzytelności podmiotom, z którymi zawarł umowy, o których mowa w art. 191.
-- 3. Udostępnianie informacji gospodarczych przez fundusze inwestycyjne oraz alternatywne spółki inwestycyjne na zasadach i w trybie określonych w ustawie z dnia 9 kwietnia 2010 r. o udostępnianiu informacji gospodarczych i wymianie danych gospodarczych (Dz. U. z 2025 r. poz. 85) nie narusza obowiązku zachowania tajemnicy zawodowej.
-- 4. Udostępnianie informacji przez towarzystwo lub fundusze inwestycyjne oraz przez zarządzającego ASI lub alternatywne spółki inwestycyjne na zasadach i w trybie określonych w Umowie między Rządem Rzeczypospolitej Polskiej a Rządem Stanów Zjednoczonych Ameryki w sprawie poprawy wypełniania międzynarodowych obowiązków podatkowych oraz wdrożenia ustawodawstwa FATCA, oraz towarzyszących Uzgodnień Końcowych, podpisanych w Warszawie dnia 7 października 2014 r. (Dz. U. z 2015 r. poz. 1647 oraz z 2017 r. poz. 158), oraz ustawie z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami (Dz. U. z 2025 r. poz. 1379) nie narusza obowiązku zachowania tajemnicy zawodowej.
+- 3. Udostępnianie informacji gospodarczych przez fundusze inwestycyjne oraz alternatywne spółki inwestycyjne na zasadach i w trybie określonych w ustawie z dnia 9 kwietnia 2010 r. o udostępnianiu informacji gospodarczych i wymianie danych gospodarczych (Dz. U. z 2025 r. poz. 85 oraz z 2026 r. poz. 176) nie narusza obowiązku zachowania tajemnicy zawodowej.
+- 4. Udostępnianie informacji przez towarzystwo lub fundusze inwestycyjne oraz przez zarządzającego ASI lub alternatywne spółki inwestycyjne na zasadach i w trybie określonych w Umowie między Rządem Rzeczypospolitej Polskiej a Rządem Stanów Zjednoczonych Ameryki w sprawie poprawy wypełniania międzynarodowych obowiązków podatkowych oraz wdrożenia ustawodawstwa FATCA, oraz towarzyszących Uzgodnień Końcowych, podpisanych w Warszawie dnia 7 października 2014 r. (Dz. U. z 2015 r. poz. 1647 oraz z 2017 r. poz. 158), oraz ustawie z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami (Dz. U. z 2025 r. poz. 1379 oraz z 2026 r. poz. 347, 846 i 1206) nie narusza obowiązku zachowania tajemnicy zawodowej.
 - 4a. Nie narusza obowiązku zachowania tajemnicy zawodowej przekazywanie Szefowi Krajowej Administracji Skarbowej informacji na podstawie przepisów działu III rozdziału 11a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa w zakresie informacji o schematach podatkowych.
 - 5. Zachowuje się w tajemnicy informację o przekazaniu danych:
   - 1) Agencji Bezpieczeństwa Wewnętrznego – na zasadach i w trybie określonych w art. 34a ust. 3–9 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu;
@@ -6849,7 +6908,7 @@ na terytorium państwa członkowskiego”. Czynności poprzedzające wprowadzeni
   - 4) Straży Granicznej – na zasadach i w trybie określonych w art. 10c ust. 3–9 ustawy z dnia 12 października 1990 r. o Straży Granicznej;
   - 5) Żandarmerii Wojskowej – na zasadach i w trybie określonych w art. 40b ust. 2– 6 ustawy z dnia 24 sierpnia 2001 r. o Żandarmerii Wojskowej i wojskowych organach porządkowych;
   - 6) Inspektorowi Nadzoru Wewnętrznego – na zasadach i w trybie określonych w art. 11p ust. 2–10 ustawy z dnia 21 czerwca 1996 r. o szczególnych formach sprawowania nadzoru przez ministra właściwego do spraw wewnętrznych.
-- 6. Towarzystwo i fundusz inwestycyjny w przypadku wykonywania obowiązków w zakresie określonym w przepisach ustawy z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu (Dz. U. z 2025 r. poz. 644 i 1669) mogą przetwarzać i udostępniać informacje, w tym informacje stanowiące tajemnicę zawodową, instytucjom obowiązanym wchodzącym w skład grupy, o której mowa w art. 2 ust. 2 pkt 7 tej ustawy, do której należy towarzystwo.
+- 6. Towarzystwo i fundusz inwestycyjny w przypadku wykonywania obowiązków w zakresie określonym w przepisach ustawy z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu (Dz. U. z 2025 r. poz. 644 i 1669 oraz z 2026 r. poz. 875 i 1206) mogą przetwarzać i udostępniać informacje, w tym informacje stanowiące tajemnicę zawodową, instytucjom obowiązanym wchodzącym w skład grupy, o której mowa w art. 2 ust. 2 pkt 7 tej ustawy, do której należy towarzystwo.
 
 **Art. 282.**
 
@@ -6861,22 +6920,20 @@ na terytorium państwa członkowskiego”. Czynności poprzedzające wprowadzeni
   - 3) Generalnemu Inspektorowi Informacji Finansowej, Szefowi Agencji Bezpieczeństwa Wewnętrznego, Szefowi Krajowego Centrum Informacji Kryminalnych, organom podatkowym lub organom Krajowej Administracji Skarbowej – w zakresie, trybie i na warunkach określonych w odrębnych ustawach;
   - 3a) przez towarzystwo, zarządzającego ASI, spółkę zarządzającą lub zarządzającego z UE:
     – w wykonaniu obowiązków określonych tą ustawą;
-    - a) podmiotowi wiodącemu w rozumieniu art. 4 ust. 5 i 6 ustawy z dnia 15 kwietnia 2005 r. o nadzorze uzupełniającym nad instytucjami kredytowymi, zakładami ubezpieczeń, zakładami reasekuracji i firmami inwestycyjnymi wchodzącymi w skład konglomeratu finansowego (Dz. U. z 2020 r. poz. 1413), zwanej dalej „ustawą o nadzorze uzupełniającym”,
+    - a) podmiotowi wiodącemu w rozumieniu art. 4 ust. 5 i 6 ustawy z dnia 15 kwietnia 2005 r. o nadzorze uzupełniającym nad instytucjami kredytowymi, zakładami ubezpieczeń, zakładami reasekuracji i firmami inwestycyjnymi wchodzącymi w skład konglomeratu finansowego (Dz. U. z 2020 r. poz. 1413 oraz z 2026 r. poz. 644), zwanej dalej „ustawą
+o nadzorze uzupełniającym”,
     - b) koordynatorowi w rozumieniu art. 3 pkt 19 ustawy o nadzorze uzupełniającym,
     - c) koordynatorowi zagranicznemu w rozumieniu art. 3 pkt 20 ustawy o nadzorze uzupełniającym
   - 3b) przez towarzystwo, zarządzającego ASI, spółkę zarządzającą lub zarządzającego z UE – podmiotowi, o którym mowa w art. 58 ustawy z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu, obowiązanemu do zgłoszenia informacji o beneficjentach rzeczywistych do Centralnego Rejestru Beneficjentów Rzeczywistych, o którym mowa w art. 55 tej ustawy, i ich aktualizacji – w zakresie niezbędnym do dokonania zgłoszenia informacji i ich aktualizacji;
-  - 3c) Komisji – w zakresie niezbędnym do wykonywania zadania określonego w art. 4 ust. 1 pkt 3b ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (Dz. U. z 2025 r. poz. 640 i 1069);
-
-*Zmiana od 1.01.2027 r. (Dz. U. 2026 poz. 1098): dodany pkt 3d w ust. 3 w art. 282*
-
-  - 3d) **<przez fundusz inwestycyjny – koordynatorowi OKI w rozumieniu art. 2 ust. 1 pkt 10 ustawy z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych (Dz. U. poz. 1098), na zasadach określonych w art. 4 ust. 7 tej ustawy, informacji objętych tajemnicą zawodową, w celu wykonywania umowy parasolowej w rozumieniu art. 2 ust. 1 pkt 24 tej ustawy, oraz niezbędnych do wypełniania obowiązków określonych w tej ustawie;>**
+  - 3c) Komisji – w zakresie niezbędnym do wykonywania zadania określonego w art. 4 ust. 1 pkt 3b ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (Dz. U. z 2026 r. poz. 935, 1003, 1098 i 1206);
+  - 3d) przez fundusz inwestycyjny – koordynatorowi OKI w rozumieniu art. 2 ust. 1 pkt 10 ustawy z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych (Dz. U. poz. 1098), na zasadach określonych w art. 4 ust. 7 tej ustawy, informacji objętych tajemnicą zawodową, w celu wykonywania umowy parasolowej w rozumieniu art. 2 ust. 1 pkt 24 tej ustawy, oraz niezbędnych do wypełniania obowiązków określonych w tej ustawie;
   - 4) przez Komisję lub jej upoważnionego przedstawiciela:
     - a) do publicznej wiadomości w zakresie dotyczącym, z zastrzeżeniem lit. b, treści podjętych uchwał i wydanych decyzji, także w sprawach indywidualnych – jeżeli ze względu na interes uczestników funduszy inwestycyjnych lub zbiorczych portfeli papierów wartościowych albo inwestorów alternatywnych spółek inwestycyjnych Komisja uznała przekazanie takiej informacji za uzasadnione,
     - b) do publicznej wiadomości za pośrednictwem agencji informacyjnej, o której mowa w art. 58 ustawy o ofercie publicznej, o podejrzeniu popełnienia przestępstwa pozostającego w związku z działalnością funduszu inwestycyjnego lub alternatywnej spółki inwestycyjnej – w przypadku gdy wymaga tego ochrona inwestorów przed poniesieniem uszczerbku majątkowego na rynku instrumentów finansowych lub towarów giełdowych;
   - 5) w wykonaniu obowiązków informacyjnych, publikacyjnych, sprawozdawczych lub w ramach zasad dobrowolnego przekazywania informacji związanych ze zrównoważonym rozwojem w sektorze usług finansowych określonych w niniejszej ustawie lub przepisach wykonawczych wydanych na jej podstawie, ustawie o rachunkowości lub przepisach wykonawczych wydanych na podstawie tej ustawy lub w bezpośrednio stosowanych właściwych przedmiotowo przepisach prawa wspólnotowego, w szczególności w zakresie przewidzianym przepisami rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/2088 z dnia 27 listopada 2019 r. w sprawie ujawniania informacji związanych ze zrównoważonym rozwojem w sektorze usług finansowych (Dz. Urz. UE L 317 z 09.12.2019, str. 1, z późn. zm.) oraz przepisami rozporządzenia Parlamentu Europejskiego i Rady (UE) 2020/852 z dnia 18 czerwca 2020 r. w sprawie ustanowienia ram ułatwiających zrównoważone inwestycje, zmieniającego rozporządzenie (UE) 2019/2088 (Dz. Urz. UE L 198 z 22.06.2020, str. 13, z późn. zm.);
   - 6) przez podmioty, o których mowa w art. 72a ust. 7, niezbędnych do wytoczenia powództwa, o którym mowa w art. 72a ust. 1;
   - 7) przez podmioty, o których mowa w art. 81d ust. 7, niezbędnych do wytoczenia powództwa, o którym mowa w art. 81d ust. 1;
-  - 8) w przypadkach, o których mowa w art. 30 ust. 2, art. 32a i art. 33 ust. 2 ustawy o nadzorze nad rynkiem kapitałowym;
+  - 8) w przypadkach, o których mowa w art. 30 ust. 2, art. 32a i art. 33 ust. 2 ustawy o nadzorze nad rynkiem kapitałowym.
   - 9) (uchylony)
 - 3a. Nie narusza obowiązku zachowania tajemnicy zawodowej przekazanie przez towarzystwo, w przypadku wydania decyzji o cofnięciu zezwolenia na wykonywanie działalności przez towarzystwo lub wygaśnięcia takiego zezwolenia, lub cofnięcia zezwolenia na zarządzanie alternatywnymi funduszami inwestycyjnymi lub wygaśnięcia takiego zezwolenia, dokumentu lub nośnika informacji lub ich potwierdzonej za zgodność z oryginałem kopii, którego treść dotyczy więcej niż jednego funduszu inwestycyjnego, depozytariuszom uprawnionym do reprezentacji tych funduszy.
 - 3b. Nie narusza obowiązku zachowania tajemnicy zawodowej przekazanie przez depozytariusza uprawnionego do reprezentacji funduszu zgodnie z art. 68 ust. 1 lub 1c, w przypadku wydania decyzji o cofnięciu zezwolenia na wykonywanie działalności przez towarzystwo lub wygaśnięcia takiego zezwolenia, lub cofnięcia zezwolenia na zarządzanie alternatywnymi funduszami inwestycyjnymi lub wygaśnięcia takiego zezwolenia, dokumentu lub nośnika informacji lub ich potwierdzonej za zgodność z oryginałem kopii, którego treść dotyczy więcej niż jednego funduszu inwestycyjnego, towarzystwu przejmującemu zarządzanie tym funduszem na podstawie art. 68 ust. 2.
@@ -7058,14 +7115,14 @@ na terytorium państwa członkowskiego”. Czynności poprzedzające wprowadzeni
 
 **Art. 326.** (uchylony)
 
-**Art. 327.** Do czasu wydania przepisów wykonawczych na podstawie upoważnień zawartych w ustawie i zmienionych ustawą zachowują moc przepisy dotychczasowe, nie dłużej jednak niż przez 12 miesięcy od dnia wejścia w życie ustawy.
+**Art. 327.** Do czasu wydania przepisów wykonawczych na podstawie upoważnień zawartych w ustawie i zmienionych ustawą zachowują moc przepisy dotychczasowe, niedłużej jednak niż przez 12 miesięcy od dnia wejścia w życie ustawy.
 
 **Art. 328.** Jeżeli obowiązujące przepisy powołują się na przepisy ustawy uchylonej przepisem art. 330, albo odsyłają ogólnie do przepisów ustawy o funduszach inwestycyjnych, stosuje się w tym zakresie właściwe przepisy ustawy.
 
 **Art. 329.**
 
 - 1. Fundusze zagraniczne, które rozpoczęły działalność na terytorium Rzeczypospolitej Polskiej, zgodnie z art. 144a ust. 5 ustawy uchylonej przepisem art. 330, podlegają wpisowi do rejestru, o którym mowa w art. 263.
-- 2. Fundusze zagraniczne, o których mowa w ust. 1, oraz fundusze zagraniczne, w stosunku do których w dniu wejścia w życie ustawy nie upłynął termin, o którym mowa w art. 144a ust. 5 ustawy uchylonej przepisem art. 330, obowiązane są dostarczyć Komisji niezwłocznie, nie później jednak niż w terminie 14 dni od dnia ogłoszenia ustawy, informacje, o których mowa w art. 253 ust. 2 pkt 3, 6 i 7.
+- 2. Fundusze zagraniczne, o których mowa w ust. 1, oraz fundusze zagraniczne, w stosunku do których w dniu wejścia w życie ustawy nie upłynął termin, o którym mowa w art. 144a ust. 5 ustawy uchylonej przepisem art. 330, obowiązane są dostarczyć Komisji niezwłocznie, niepóźniej jednak niż w terminie 14 dni od dnia ogłoszenia ustawy, informacje, o których mowa w art. 253 ust. 2 pkt 3, 6 i 7.
 - 3. Fundusze zagraniczne, które złożyły zawiadomienie o zamiarze zbywania tytułów uczestnictwa na terytorium Rzeczypospolitej Polskiej przed dniem ogłoszenia ustawy, mogą rozpocząć zbywanie tytułów uczestnictwa w terminie określonym w art. 144a ust. 5 ustawy uchylonej przepisem art. 330.
 
 **Art. 330.** Traci moc ustawa z dnia 28 sierpnia 1997 r. o funduszach inwestycyjnych (Dz. U. z 2002 r. poz. 448 i 1178 oraz z 2003 r. poz. 1151).

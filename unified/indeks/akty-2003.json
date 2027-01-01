@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-31T08:12:49+00:00",
+  "wygenerowano": "2027-01-01T14:06:18+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -205,7 +205,7 @@
       "md": "akty/DU/2003/2255/akt.md",
       "json": "akty/DU/2003/2255/akt.json",
       "jednostki": "akty/DU/2003/2255/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2003/2273",
@@ -283,7 +283,7 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2003,
-      "stan_na": null,
+      "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2019 r. poz. 1371.",
       "jednostek": 26,
       "sha256": "a7f9bdca8a1abc46a82b12610def068ec212aa0ea3de3ef73c6944d32e0b44a4",
       "katalog": "akty/DU/2003/534",
@@ -301,7 +301,7 @@
       "w_mocy": "IN_FORCE",
       "rok": 2003,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 913, 1206.",
-      "jednostek": 2466,
+      "jednostek": 2468,
       "sha256": "6004e6df174f2320c2bda0ac34353ec33740720442228c71fdbe46f885c7264a",
       "katalog": "akty/DU/2003/535",
       "md": "akty/DU/2003/535/akt.md",
@@ -341,7 +341,7 @@
       "md": "akty/DU/2003/594/akt.md",
       "json": "akty/DU/2003/594/akt.json",
       "jednostki": "akty/DU/2003/594/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2003/598",
@@ -426,7 +426,7 @@
       "md": "akty/DU/2003/789/akt.md",
       "json": "akty/DU/2003/789/akt.json",
       "jednostki": "akty/DU/2003/789/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2003/844",

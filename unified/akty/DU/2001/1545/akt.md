@@ -28,7 +28,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1309, z 2026 r. po
 - § 1. Kodeks morski stosuje się do morskich statków handlowych.
 - § 2. Morskim statkiem handlowym jest statek przeznaczony lub używany do prowadzenia działalności gospodarczej, a w szczególności do: przewozu ładunku lub pasażerów, rybołówstwa morskiego lub pozyskiwania innych zasobów morza, holowania, ratownictwa morskiego, wydobywania mienia zatopionego w morzu, pozyskiwania zasobów mineralnych dna morza oraz zasobów znajdującego się pod nim wnętrza Ziemi.
 
-**Art. 4.** Do statków morskich używanych wyłącznie do celów naukowobadawczych stosuje się Kodeks morski z wyjątkiem przepisów o przewozie ładunku lub pasażerów oraz przepisów o awarii wspólnej.
+**Art. 4.** Do statków morskich używanych wyłącznie do celów naukowo-badawczych stosuje się Kodeks morski z wyjątkiem przepisów o przewozie ładunku lub pasażerów oraz przepisów o awarii wspólnej.
 
 **Art. 4a.** Do statków morskich używanych do celów sportowych lub rekreacyjnych, w tym morskich jachtów rekreacyjnych i komercyjnych w rozumieniu ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim (Dz. U. z 2022 r. poz. 515, 1604, 2185 i 2687 oraz z 2023 r. poz. 261), stosuje się Kodeks morski z wyjątkiem przepisów o przewozie ładunku lub pasażerów oraz przepisów o awarii wspólnej.
 

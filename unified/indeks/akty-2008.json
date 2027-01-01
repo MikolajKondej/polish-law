@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-31T08:12:49+00:00",
+  "wygenerowano": "2027-01-01T14:06:18+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -198,9 +198,9 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2008,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1675, z 2026 r. poz. 26, 791.",
-      "jednostek": 1075,
-      "sha256": "f07ffb82a77b6dc87f5bafa2647090c004324482d3aefeaf664c2061718bc7bf",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1675, z 2026 r. poz. 26, 791, 1618.",
+      "jednostek": 1076,
+      "sha256": "bfa24787be7bc1d42b11bba76b555a97147420b9ca58015806de03c871b9a494",
       "katalog": "akty/DU/2008/1570",
       "md": "akty/DU/2008/1570/akt.md",
       "json": "akty/DU/2008/1570/akt.json",
@@ -239,7 +239,7 @@
       "md": "akty/DU/2008/634/akt.md",
       "json": "akty/DU/2008/634/akt.json",
       "jednostki": "akty/DU/2008/634/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2008/730",

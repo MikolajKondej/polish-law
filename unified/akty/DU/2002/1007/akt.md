@@ -168,7 +168,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2022 r. poz. 2378."
   – jeżeli są przeznaczone do celów cywilnych.
   - 1) substancje i wyroby, które w toku procedury klasyfikacyjnej, o której mowa w załączniku A, zostały zaliczone do klasy 1 materiałów niebezpiecznych,
   - 2) materiały wybuchowe w stanie niewybuchowym ujęte w klasie 4.1 materiałów niebezpiecznych, wymienione w załączniku A, jeżeli przez wysuszenie lub przemycie mogą być im przywrócone właściwości wybuchowe,
-  - 3) przedmioty ratownicze ujęte w klasie 9 materiałów niebezpiecznych, wymienione w załączniku A, jeżeli zawierają materiały i przedmioty wybucho-we zaliczone do klasy 1 materiałów niebezpiecznych
+  - 3) przedmioty ratownicze ujęte w klasie 9 materiałów niebezpiecznych, wymienione w załączniku A, jeżeli zawierają materiały i przedmioty wybuchowe zaliczone do klasy 1 materiałów niebezpiecznych
 - 2. Materiał, co do którego istnieje uzasadnione przypuszczenie, że może mieć właściwości wybuchowe, lub wyrób wypełniony tym materiałem do czasu przeprowadzenia badań klasyfikacyjnych przez jednostki, o których mowa w ust. 3, uważa się za zaklasyfikowany wstępnie jako materiał wybuchowy.
 - 3. Klasyfikacji substancji lub wyrobu jako materiału wybuchowego przeznaczonego do użytku cywilnego oraz nadania mu kodu klasyfikacyjnego dokonują jednostki organizacyjne upoważnione przez ministra właściwego do spraw gospodarki, na podstawie art. 9 ust. 2 ustawy z dnia 19 sierpnia 2011 r. o przewozie towarów niebezpiecznych (Dz. U. z 2021 r. poz. 756 oraz z 2022 r. poz. 209), do prowadzenia badań, klasyfikacji oraz określania warunków dopuszczania do przewozu materiałów niebezpiecznych klas 1, 4.1 i 9, wymienionych w załączniku A.
 

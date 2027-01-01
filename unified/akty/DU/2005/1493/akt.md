@@ -294,8 +294,7 @@ Karty”. Skargę rozpatruje zespół interdyscyplinarny w trybie przepisów ust
 - 2. Członkowie zespołu interdyscyplinarnego oraz grup diagnostyczno-pomocowych są obowiązani do zachowania poufności wszelkich informacji i danych, które uzyskali przy realizacji zadań, o których mowa w art. 9b ust. 2 i 8. Obowiązek ten rozciąga się także na okres po ustaniu członkostwa w zespole interdyscyplinarnym oraz w grupach diagnostyczno-pomocowych.
 - 3. Przed przystąpieniem do wykonywania czynności, o których mowa w art. 9b ust. 2 i 8, członkowie zespołu interdyscyplinarnego oraz grup diagnostyczno-pomocowych składają organowi, o którym mowa w art. 9a ust. 2, oświadczenie o następującej treści: „Oświadczam, że zachowam poufność
 informacji i danych, które uzyskałem przy realizacji zadań związanych
-z przeciwdziałaniem przemocy domowej, oraz że znane mi są przepisy o odpo-
-wiedzialności karnej za udostępnienie danych osobowych lub umożliwienie do nich
+z przeciwdziałaniem przemocy domowej, oraz że znane mi są przepisy o odpowiedzialności karnej za udostępnienie danych osobowych lub umożliwienie do nich
 dostępu osobom nieuprawnionym.”.
 - 4. Poza przypadkami wskazanymi w ustawie do dokumentacji wytworzonej przy realizacji zadań, o których mowa w art. 9b, dostęp mają wyłącznie członkowie zespołu interdyscyplinarnego oraz grup diagnostyczno-pomocowych oraz osoby wskazane w ust. 1 pkt 1 i 3.
 - 5. Osoby, o których mowa w ust. 1 pkt 3, mają dostęp do dokumentacji, z wyłączeniem dostępu do dokumentacji zawierającej dane osób doznających przemocy domowej oraz osób zgłaszających podejrzenie stosowania przemocy domowej, których udostępnienie mogłoby spowodować zagrożenie życia, zdrowia lub bezpieczeństwa osób doznających przemocy domowej lub osób zgłaszających podejrzenie stosowania przemocy domowej, w szczególności z wyłączeniem dostępu do:

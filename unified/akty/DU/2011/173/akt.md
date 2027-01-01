@@ -46,7 +46,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1443."
 - 7) stwierdzenie rażącego naruszenia prawa na podstawie art. 141 § 2 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa;
 - 8) prawomocne stwierdzenie rażącego naruszenia prawa na podstawie art. 149 lub art. 154 § 2 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi;
 - 9) prawomocne stwierdzenie rażącego naruszenia prawa na podstawie art. 477¹⁴ § 3 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568 i 1841 oraz z 2025 r. poz. 620, 1172 i 1302);
-- 10) prawomocne stwierdzenie braku podstawy prawnej lub rażącego naruszenia prawa na podstawie art. 47931a § 3 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego;
+- 10) prawomocne stwierdzenie braku podstawy prawnej lub rażącego naruszenia prawa na podstawie art. 479³¹ᵃ § 3 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego;
 - 11) ostateczne stwierdzenie braku podstawy prawnej lub rażącego naruszenia prawa na podstawie art. 81 ust. 3 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów (Dz. U. z 2024 r. poz. 1616 oraz z 2025 r. poz. 794).
 
 ## Rozdział 3 **Postępowanie**

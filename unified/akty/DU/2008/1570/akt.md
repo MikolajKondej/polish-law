@@ -3,7 +3,7 @@ id: "DU/2008/1570"
 adres: "Dz.U. 2008 nr 234 poz. 1570"
 tytul: "Ustawa z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1675, z 2026 r. poz. 26, 791."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1675, z 2026 r. poz. 26, 791, 1618."
 ---
 
 # Ustawa z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi
@@ -958,6 +958,7 @@ za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie or
 - 3. Realizacja zadań z zakresu leczenia antyretrowirusowego, w celu zapewnienia równego dostępu wszystkim zakażonym HIV i chorym na AIDS do zgodnych z wytycznymi organizacji międzynarodowych metod profilaktyki AIDS, diagnostyki i leczenia antyretrowirusowego, jest prowadzona na podstawie programu polityki zdrowotnej ustalonego przez ministra właściwego do spraw zdrowia na podstawie przepisów ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych.
 - 4. Leczenie poekspozycyjne osób, które miały styczność z ludzkim wirusem niedoboru odporności (HIV), jest finansowane na zasadach określonych w art. 40 ust. 4 i 5.
 - 5. Profilaktyczne leczenie poekspozycyjne ze styczności z ludzkim wirusem niedoboru odporności (HIV), do której doszło w wyniku wypadku w trakcie wykonywania czynności zawodowych, jest finansowane przez pracodawcę albo zlecającego prace.
+- 6. Koszty świadczeń opieki zdrowotnej związanych przyczynowo z realizacją zadań, o których mowa w ust. 3, innych niż określone w ust. 4 i 5, udzielonych osobom nieposiadającym uprawnień z tytułu ubezpieczenia zdrowotnego są finansowane z budżetu państwa z części, której dysponentem jest minister właściwy do spraw zdrowia.
 
 ## Rozdział 7 **Działania administracji publicznej w zakresie zapobiegania i zwalczania zakażeń i chorób zakaźnych**
 

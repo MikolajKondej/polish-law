@@ -10,7 +10,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2020 r. poz. 1705."
 
 > **Uwaga.** Ten plik został wyeksportowany programem [polish-law-toolkit](https://github.com/MikolajKondej/polish-law-toolkit). Treść została przygotowana automatycznie automatycznie przez program z pliku PDF (tam, gdzie to skan, z rozpoznawaniem tekstu OCR) i może zawierać błędy. Tekst źródłowy: [https://api.sejm.gov.pl/eli/acts/DU/2001/1451/text/U/D20011451Lj.pdf](https://api.sejm.gov.pl/eli/acts/DU/2001/1451/text/U/D20011451Lj.pdf).
 
-- Preambuła z dnia 18 września 2001 r. Dążąc do umożliwienia kontynuacji tradycji fundacji „Zakłady Kórnickie” ustanowionej ustawą z dnia 30 lipca 1925 r., a powstałej z oddanego Narodowi Polskiemu majątku nieruchomego Jadwigi z Działyńskich Zamoyskiej i Władysława Zamoyskiego, stanowi się, co następuje:
+- Preambuła Dążąc do umożliwienia kontynuacji tradycji fundacji „Zakłady Kórnickie” ustanowionej ustawą z dnia 30 lipca 1925 r., a powstałej z oddanego Narodowi Polskiemu majątku nieruchomego Jadwigi z Działyńskich Zamoyskiej i Władysława Zamoyskiego, stanowi się, co następuje:
 
 **Art. 1.**
 

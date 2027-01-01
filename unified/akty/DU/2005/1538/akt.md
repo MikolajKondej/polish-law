@@ -4847,109 +4847,111 @@ inwestycyjny” podlegają ochronie prawnej.
 - 1. Krajowy Depozyt składa Komisji corocznie sprawozdanie z działalności systemu rekompensat za rok poprzedni, nie później niż w terminie 3 miesięcy od dnia kończącego poprzedni rok obrotowy.
 - 2. Sprawozdanie z działalności systemu rekompensat podlega zbadaniu przez firmę audytorską.
 
+*Zmiana od 10.01.2030 r. (Dz. U. 2026 poz. 644): dodany dział VA*
+
 ## Dział VA **<Udostępnianie informacji w europejskim pojedynczym punkcie dostępu**
 
 **Art. 146a.**
 
-- 1. Spółka prowadząca rynek regulowany równocześnie z podaniem do wiadomości publicznej informacji, o których mowa w art. 22 ust. 4 i 6, przekazuje te informacje Komisji w formacie umożliwiającym ekstrakcję danych albo w formacie nadającym się do odczytu maszynowego, w przypadku gdy przekazanie informacji w takim formacie jest wymagane zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 87a ust. 7 dyrektywy 2014/65/UE.
-- 2. Informacje, o których mowa w art. 22 ust. 4 i 6, są opatrywane następującymi metadanymi:
-  - 1) firmą spółki prowadzącej rynek regulowany, której dotyczą informacje;
-  - 2) identyfikatorem podmiotu prawnego spółki prowadzącej rynek regulowany, której dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 3) kategorią wielkości spółki prowadzącej rynek regulowany, której dotyczą informacje, określoną zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 4) rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 5) wskazaniem, czy informacje zawierają dane osobowe;
-  - 6) metadanymi określonymi w wykonawczych standardach technicznych wydanych na podstawie art. 87a ust. 7 dyrektywy 2014/65/UE.
-- 3. Na potrzeby przekazania metadanej, o której mowa w ust. 2 pkt 2, spółka prowadząca rynek regulowany występuje o nadanie identyfikatora podmiotu prawnego określonego zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile taki identyfikator nie został nadany.
-- 4. Komisja udostępnia informacje, o których mowa w art. 22 ust. 4 i 6, w europejskim pojedynczym punkcie dostępu.
+- 1. **Spółka prowadząca rynek regulowany równocześnie z podaniem do wiadomości publicznej informacji, o których mowa w art. 22 ust. 4 i 6, przekazuje te informacje Komisji w formacie umożliwiającym ekstrakcję danych albo w formacie nadającym się do odczytu maszynowego, w przypadku gdy przekazanie informacji w takim formacie jest wymagane zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 87a ust. 7 dyrektywy 2014/65/UE.**
+- 2. **Informacje, o których mowa w art. 22 ust. 4 i 6, są opatrywane następującymi metadanymi:**
+  - 1) **firmą spółki prowadzącej rynek regulowany, której dotyczą informacje;**
+  - 2) **identyfikatorem podmiotu prawnego spółki prowadzącej rynek regulowany, której dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 3) **kategorią wielkości spółki prowadzącej rynek regulowany, której dotyczą informacje, określoną zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 4) **rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 5) **wskazaniem, czy informacje zawierają dane osobowe;**
+  - 6) **metadanymi określonymi w wykonawczych standardach technicznych wydanych na podstawie art. 87a ust. 7 dyrektywy 2014/65/UE.**
+- 3. **Na potrzeby przekazania metadanej, o której mowa w ust. 2 pkt 2, spółka prowadząca rynek regulowany występuje o nadanie identyfikatora podmiotu prawnego określonego zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile taki identyfikator nie został nadany.**
+- 4. **Komisja udostępnia informacje, o których mowa w art. 22 ust. 4 i 6, w europejskim pojedynczym punkcie dostępu.**
 
 **Art. 146b.**
 
-- 1. Emitent instrumentów finansowych wprowadzonych do ASO MŚP równocześnie z podaniem do wiadomości publicznej dokumentów oraz sprawozdań finansowych, o których mowa w art. 78 ust. 2 lit. h rozporządzenia 2017/565, przekazuje je Komisji w formacie umożliwiającym ekstrakcję danych albo w formacie nadającym się do odczytu maszynowego, w przypadku gdy przekazanie informacji w takim formacie jest wymagane zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 87a ust. 7 dyrektywy 2014/65/UE.
-- 2. Dokumenty oraz sprawozdania finansowe, o których mowa w art. 78 ust. 2 lit. h rozporządzenia 2017/565, są opatrywane następującymi metadanymi:
-  - 1) nazwą (firmą) emitenta, którego dotyczą informacje;
-  - 2) identyfikatorem podmiotu prawnego emitenta, którego dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 3) kategorią wielkości emitenta, którego dotyczą informacje, określoną zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 4) rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 5) wskazaniem, czy informacje zawierają dane osobowe;
-  - 6) metadanymi określonymi w wykonawczych standardach technicznych wydanych na podstawie art. 87a ust. 7 dyrektywy 2014/65/UE.
-- 3. Na potrzeby przekazania metadanej, o której mowa w ust. 2 pkt 2, emitent występuje o nadanie mu identyfikatora podmiotu prawnego określonego zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile taki identyfikator nie został nadany.
-- 4. Komisja udostępnia dokumenty oraz sprawozdania finansowe, o których mowa w art. 78 ust. 2 lit. h rozporządzenia 2017/565, w europejskim pojedynczym punkcie dostępu.
+- 1. **Emitent instrumentów finansowych wprowadzonych do ASO MŚP równocześnie z podaniem do wiadomości publicznej dokumentów oraz sprawozdań finansowych, o których mowa w art. 78 ust. 2 lit. h rozporządzenia 2017/565, przekazuje je Komisji w formacie umożliwiającym ekstrakcję danych albo w formacie nadającym się do odczytu maszynowego, w przypadku gdy przekazanie informacji w takim formacie jest wymagane zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 87a ust. 7 dyrektywy 2014/65/UE.**
+- 2. **Dokumenty oraz sprawozdania finansowe, o których mowa w art. 78 ust. 2 lit. h rozporządzenia 2017/565, są opatrywane następującymi metadanymi:**
+  - 1) **nazwą (firmą) emitenta, którego dotyczą informacje;**
+  - 2) **identyfikatorem podmiotu prawnego emitenta, którego dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 3) **kategorią wielkości emitenta, którego dotyczą informacje, określoną zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 4) **rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 5) **wskazaniem, czy informacje zawierają dane osobowe;**
+  - 6) **metadanymi określonymi w wykonawczych standardach technicznych wydanych na podstawie art. 87a ust. 7 dyrektywy 2014/65/UE.**
+- 3. **Na potrzeby przekazania metadanej, o której mowa w ust. 2 pkt 2, emitent występuje o nadanie mu identyfikatora podmiotu prawnego określonego zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile taki identyfikator nie został nadany.**
+- 4. **Komisja udostępnia dokumenty oraz sprawozdania finansowe, o których mowa w art. 78 ust. 2 lit. h rozporządzenia 2017/565, w europejskim pojedynczym punkcie dostępu.**
 
 **Art. 146c.**
 
-- 1. Firma inwestycyjna, która świadczy usługi, o których mowa w art. 69 ust. 2 pkt 4, równocześnie z opublikowaniem dokumentów, o których mowa w art. 131o ust. 1, 3 i 4, przekazuje te dokumenty Komisji w formacie umożliwiającym ekstrakcję danych albo w formacie nadającym się do odczytu maszynowego, w przypadku gdy przekazanie informacji w takim formacie jest wymagane zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 14c ust. 4 dyrektywy 2007/36/WE Parlamentu Europejskiego i Rady z dnia 11 lipca 2007 r. w sprawie wykonywania niektórych praw akcjonariuszy spółek notowanych na rynku regulowanym (Dz. Urz. UE L 184 z 14.07.2007, str. 17, z późn. zm.).
-- 2. Dokumenty, o których mowa w art. 131o ust. 1, 3 i 4, są opatrywane następującymi metadanymi:
-  - 1) firmą (nazwą) firmy inwestycyjnej, której dotyczą informacje;
-  - 2) identyfikatorem podmiotu prawnego firmy inwestycyjnej, której dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 3) kategorią wielkości firmy inwestycyjnej, której dotyczą informacje, określoną zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 4) rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 5) wskazaniem, czy informacje zawierają dane osobowe;
-  - 6) metadanymi określonymi w wykonawczych standardach technicznych wydanych na podstawie art. 14c ust. 4 dyrektywy 2007/36/WE Parlamentu Europejskiego i Rady z dnia 11 lipca 2007 r. w sprawie wykonywania niektórych praw akcjonariuszy spółek notowanych na rynku regulowanym.
-- 3. Na potrzeby przekazania metadanej, o której mowa w ust. 2 pkt 2, firma inwestycyjna występuje o nadanie jej identyfikatora podmiotu prawnego określonego zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile taki identyfikator nie został nadany.
-- 4. Komisja udostępnia dokumenty, o których mowa w art. 131o ust. 1, 3 i 4, w europejskim pojedynczym punkcie dostępu.
+- 1. **Firma inwestycyjna, która świadczy usługi, o których mowa w art. 69 ust. 2 pkt 4, równocześnie z opublikowaniem dokumentów, o których mowa w art. 131o ust. 1, 3 i 4, przekazuje te dokumenty Komisji w formacie umożliwiającym ekstrakcję danych albo w formacie nadającym się do odczytu maszynowego, w przypadku gdy przekazanie informacji w takim formacie jest wymagane zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 14c ust. 4 dyrektywy 2007/36/WE Parlamentu Europejskiego i Rady z dnia 11 lipca 2007 r. w sprawie wykonywania niektórych praw akcjonariuszy spółek notowanych na rynku regulowanym (Dz. Urz. UE L 184 z 14.07.2007, str. 17, z późn. zm.).**
+- 2. **Dokumenty, o których mowa w art. 131o ust. 1, 3 i 4, są opatrywane następującymi metadanymi:**
+  - 1) **firmą (nazwą) firmy inwestycyjnej, której dotyczą informacje;**
+  - 2) **identyfikatorem podmiotu prawnego firmy inwestycyjnej, której dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 3) **kategorią wielkości firmy inwestycyjnej, której dotyczą informacje, określoną zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 4) **rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 5) **wskazaniem, czy informacje zawierają dane osobowe;**
+  - 6) **metadanymi określonymi w wykonawczych standardach technicznych wydanych na podstawie art. 14c ust. 4 dyrektywy 2007/36/WE Parlamentu Europejskiego i Rady z dnia 11 lipca 2007 r. w sprawie wykonywania niektórych praw akcjonariuszy spółek notowanych na rynku regulowanym.**
+- 3. **Na potrzeby przekazania metadanej, o której mowa w ust. 2 pkt 2, firma inwestycyjna występuje o nadanie jej identyfikatora podmiotu prawnego określonego zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile taki identyfikator nie został nadany.**
+- 4. **Komisja udostępnia dokumenty, o których mowa w art. 131o ust. 1, 3 i 4, w europejskim pojedynczym punkcie dostępu.**
 
 **Art. 146d.**
 
-- 1. Komisja udostępnia w europejskim pojedynczym punkcie dostępu, w formacie umożliwiającym ekstrakcję danych, informacje:
-  - 1) o przypadkach, o których mowa w art. 20 ust. 2, 3 i 3a oraz art. 78 ust. 3, 4 i 4b, podane przez nią do publicznej wiadomości;
-  - 2) o przypadkach, o których mowa w art. 20 ust. 4b i 7a, otrzymane od spółki prowadzącej rynek regulowany;
-  - 3) o przypadkach, o których mowa w art. 78 ust. 4a i 4c, otrzymane od firmy inwestycyjnej prowadzącej ASO lub OTF lub spółki prowadzącej rynek regulowany prowadzącej ASO lub OTF;
-  - 4) o których mowa w art. 176h ust. 1, przekazane przez Komisję do publicznej wiadomości.
-- 2. Informacje o przypadkach, o których mowa w art. 20 ust. 2, 3, 3a, 4b i 7a oraz art. 78 ust. 3 i 4–4c, są opatrywane następującymi metadanymi:
-  - 1) firmą spółki prowadzącej rynek regulowany, spółki prowadzącej rynek regulowany prowadzącej ASO lub OTF albo nazwą (firmą) firmy inwestycyjnej prowadzącej ASO lub OTF, których dotyczą informacje;
-  - 2) identyfikatorem podmiotu prawnego spółki prowadzącej rynek regulowany, spółki prowadzącej rynek regulowany prowadzącej ASO lub OTF albo firmy inwestycyjnej prowadzącej ASO lub OTF, których dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile jest on znany Komisji;
-  - 3) rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 4) wskazaniem, czy informacje zawierają dane osobowe.
-- 3. Informacje, o których mowa w art. 176h ust. 1, są opatrywane następującymi metadanymi:
-  - 1) imieniem i nazwiskiem osoby fizycznej lub firmą (nazwą) innego podmiotu, na które nałożona została sankcja;
-  - 2) identyfikatorem podmiotu prawnego podmiotu, na który nałożona została sankcja, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile jest on znany Komisji;
-  - 3) rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 4) wskazaniem, czy informacje zawierają dane osobowe.
+- 1. **Komisja udostępnia w europejskim pojedynczym punkcie dostępu, w formacie umożliwiającym ekstrakcję danych, informacje:**
+  - 1) **o przypadkach, o których mowa w art. 20 ust. 2, 3 i 3a oraz art. 78 ust. 3, 4 i 4b, podane przez nią do publicznej wiadomości;**
+  - 2) **o przypadkach, o których mowa w art. 20 ust. 4b i 7a, otrzymane od spółki prowadzącej rynek regulowany;**
+  - 3) **o przypadkach, o których mowa w art. 78 ust. 4a i 4c, otrzymane od firmy inwestycyjnej prowadzącej ASO lub OTF lub spółki prowadzącej rynek regulowany prowadzącej ASO lub OTF;**
+  - 4) **o których mowa w art. 176h ust. 1, przekazane przez Komisję do publicznej wiadomości.**
+- 2. **Informacje o przypadkach, o których mowa w art. 20 ust. 2, 3, 3a, 4b i 7a oraz art. 78 ust. 3 i 4–4c, są opatrywane następującymi metadanymi:**
+  - 1) **firmą spółki prowadzącej rynek regulowany, spółki prowadzącej rynek regulowany prowadzącej ASO lub OTF albo nazwą (firmą) firmy inwestycyjnej prowadzącej ASO lub OTF, których dotyczą informacje;**
+  - 2) **identyfikatorem podmiotu prawnego spółki prowadzącej rynek regulowany, spółki prowadzącej rynek regulowany prowadzącej ASO lub OTF albo firmy inwestycyjnej prowadzącej ASO lub OTF, których dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile jest on znany Komisji;**
+  - 3) **rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 4) **wskazaniem, czy informacje zawierają dane osobowe.**
+- 3. **Informacje, o których mowa w art. 176h ust. 1, są opatrywane następującymi metadanymi:**
+  - 1) **imieniem i nazwiskiem osoby fizycznej lub firmą (nazwą) innego podmiotu, na które nałożona została sankcja;**
+  - 2) **identyfikatorem podmiotu prawnego podmiotu, na który nałożona została sankcja, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile jest on znany Komisji;**
+  - 3) **rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 4) **wskazaniem, czy informacje zawierają dane osobowe.**
 
 **Art. 146e.**
 
-- 1. Informacje, o których mowa w art. 17 ust. 4 zdanie pierwsze, art. 84 ust. 4 i art. 96 ust. 4 w zakresie informacji o wydaniu zezwolenia na prowadzenie przez firmę inwestycyjną ASO lub OTF, są przekazywane Europejskiemu Urzędowi Nadzoru Giełd i Papierów Wartościowych w formacie umożliwiającym ekstrakcję danych.
-- 2. Cotygodniowe sprawozdania, o których mowa w art. 32f ust. 1 pkt 1, są przekazywane Europejskiemu Urzędowi Nadzoru Giełd i Papierów Wartościowych w formacie umożliwiającym ekstrakcję danych.
-- 3. Informacje, o których mowa w art. 17 ust. 4 zdanie pierwsze, art. 84 ust. 4 i art. 96 ust. 4 w zakresie informacji o wydaniu zezwolenia na prowadzenie przez firmę inwestycyjną ASO lub OTF, oraz cotygodniowe sprawozdania, o których mowa w art. 32f ust. 1 pkt 1, są opatrywane następującymi metadanymi:
-  - 1) firmą spółki prowadzącej rynek regulowany albo nazwą (firmą) firmy inwestycyjnej, których dotyczą informacje;
-  - 2) identyfikatorem podmiotu prawnego spółki prowadzącej rynek regulowany albo firmy inwestycyjnej, których dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile jest on znany Komisji;
-  - 3) rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 4) wskazaniem, czy informacje zawierają dane osobowe.
+- 1. **Informacje, o których mowa w art. 17 ust. 4 zdanie pierwsze, art. 84 ust. 4 i art. 96 ust. 4 w zakresie informacji o wydaniu zezwolenia na prowadzenie przez firmę inwestycyjną ASO lub OTF, są przekazywane Europejskiemu Urzędowi Nadzoru Giełd i Papierów Wartościowych w formacie umożliwiającym ekstrakcję danych.**
+- 2. **Cotygodniowe sprawozdania, o których mowa w art. 32f ust. 1 pkt 1, są przekazywane Europejskiemu Urzędowi Nadzoru Giełd i Papierów Wartościowych w formacie umożliwiającym ekstrakcję danych.**
+- 3. **Informacje, o których mowa w art. 17 ust. 4 zdanie pierwsze, art. 84 ust. 4 i art. 96 ust. 4 w zakresie informacji o wydaniu zezwolenia na prowadzenie przez firmę inwestycyjną ASO lub OTF, oraz cotygodniowe sprawozdania, o których mowa w art. 32f ust. 1 pkt 1, są opatrywane następującymi metadanymi:**
+  - 1) **firmą spółki prowadzącej rynek regulowany albo nazwą (firmą) firmy inwestycyjnej, których dotyczą informacje;**
+  - 2) **identyfikatorem podmiotu prawnego spółki prowadzącej rynek regulowany albo firmy inwestycyjnej, których dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile jest on znany Komisji;**
+  - 3) **rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 4) **wskazaniem, czy informacje zawierają dane osobowe.**
 
 **Art. 146f.**
 
-- 1. Komisja udostępnia w europejskim pojedynczym punkcie dostępu informacje zawarte w rejestrze, o którym mowa w art. 79 ust. 8, w formacie umożliwiającym ekstrakcję danych.
-- 2. Informacje zawarte w rejestrze, o którym mowa w art. 79 ust. 8, udostępniane przez Komisję w europejskim pojedynczym punkcie dostępu są opatrywane następującymi metadanymi:
-  - 1) imieniem i nazwiskiem agenta firmy inwestycyjnej – w przypadku osoby fizycznej albo firmą (nazwą) agenta firmy inwestycyjnej – w przypadku osoby prawnej albo jednostki organizacyjnej nieposiadającej osobowości prawnej, których dotyczą informacje;
-  - 2) identyfikatorem podmiotu prawnego agenta firmy inwestycyjnej, którego dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile jest on znany Komisji;
-  - 3) rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 4) wskazaniem, czy informacje zawierają dane osobowe.
+- 1. **Komisja udostępnia w europejskim pojedynczym punkcie dostępu informacje zawarte w rejestrze, o którym mowa w art. 79 ust. 8, w formacie umożliwiającym ekstrakcję danych.**
+- 2. **Informacje zawarte w rejestrze, o którym mowa w art. 79 ust. 8, udostępniane przez Komisję w europejskim pojedynczym punkcie dostępu są opatrywane następującymi metadanymi:**
+  - 1) **imieniem i nazwiskiem agenta firmy inwestycyjnej – w przypadku osoby fizycznej albo firmą (nazwą) agenta firmy inwestycyjnej – w przypadku osoby prawnej albo jednostki organizacyjnej nieposiadającej osobowości prawnej, których dotyczą informacje;**
+  - 2) **identyfikatorem podmiotu prawnego agenta firmy inwestycyjnej, którego dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile jest on znany Komisji;**
+  - 3) **rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 4) **wskazaniem, czy informacje zawierają dane osobowe.**
 
 **Art. 146g.**
 
-- 1. Dom maklerski, o którym mowa w art. 110a ust. 1 pkt 4, mały dom maklerski, o którym mowa w art. 110a ust. 1 pkt 9b, i podmiot dominujący, o którym mowa w art. 110a ust. 1 pkt 10, równocześnie z ogłoszeniem informacji i dokumentów, o których mowa w art. 110w ust. 6 pkt 1 i ust. 7, przekazują te informacje i dokumenty Komisji w formacie umożliwiającym ekstrakcję danych albo w formacie nadającym się do odczytu maszynowego, w przypadku gdy przekazanie informacji i dokumentów w takim formacie jest wymagane zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 44a ust. 5 dyrektywy Parlamentu Europejskiego i Rady (UE) 2019/2034 z dnia 27 listopada 2019 r. w sprawie nadzoru ostrożnościowego nad firmami inwestycyjnymi oraz zmieniającej dyrektywy 2002/87/WE, 2009/65/WE, 2011/61/UE, 2013/36/UE, 2014/59/UE i 2014/65/UE.
-- 2. Informacje i dokumenty, o których mowa w art. 110w ust. 6 pkt 1 i ust. 7, są opatrywane następującymi metadanymi:
-  - 1) nazwą (firmą) domu maklerskiego, o którym mowa w art. 110a ust. 1 pkt 4, albo małego domu maklerskiego, o którym mowa w art. 110a ust. 1 pkt 9b, albo imieniem i nazwiskiem podmiotu dominującego, o którym mowa w art. 110a ust. 1 pkt 10 – w przypadku osoby fizycznej albo nazwą (firmą) podmiotu dominującego, o którym mowa w art. 110a ust. 1 pkt 10 – w przypadku osoby prawnej albo jednostki organizacyjnej nieposiadającej osobowości prawnej, których dotyczą informacje;
-  - 2) identyfikatorem podmiotu prawnego domu maklerskiego, o którym mowa w art. 110a ust. 1 pkt 4, małego domu maklerskiego, o którym mowa w art. 110a ust. 1 pkt 9b, albo podmiotu dominującego, o którym mowa w art. 110a ust. 1 pkt 10, których dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 3) kategorią wielkości domu maklerskiego, o którym mowa w art. 110a ust. 1 pkt 4, małego domu maklerskiego, o którym mowa w art. 110a ust. 1 pkt 9b, albo podmiotu dominującego, o którym mowa w art. 110a ust. 1 pkt 10, których dotyczą informacje, określoną zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 4) rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 5) wskazaniem, czy informacje zawierają dane osobowe;
-  - 6) metadanymi określonymi w wykonawczych standardach technicznych wydanych na podstawie art. 44a ust. 5 dyrektywy Parlamentu Europejskiego i Rady (UE) 2019/2034 z dnia 27 listopada 2019 r. w sprawie nadzoru ostrożnościowego nad firmami inwestycyjnymi oraz zmieniającej dyrektywy 2002/87/WE, 2009/65/WE, 2011/61/UE, 2013/36/UE, 2014/59/UE i 2014/65/UE.
-- 3. Na potrzeby przekazania metadanej, o której mowa w ust. 2 pkt 2, dom maklerski, o którym mowa w art. 110a ust. 1 pkt 4, mały dom maklerski, o którym mowa w art. 110a ust. 1 pkt 9b, albo podmiot dominujący, o którym mowa w art. 110a ust. 1 pkt 10, występują o nadanie im identyfikatora podmiotu prawnego określonego w wykonawczych standardach technicznych wydanych na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile taki identyfikator nie został nadany.
-- 4. Komisja udostępnia informacje i dokumenty, o których mowa w art. 110w ust. 6 pkt 1 i ust. 7, w europejskim pojedynczym punkcie dostępu.
+- 1. **Dom maklerski, o którym mowa w art. 110a ust. 1 pkt 4, mały dom maklerski, o którym mowa w art. 110a ust. 1 pkt 9b, i podmiot dominujący, o którym mowa w art. 110a ust. 1 pkt 10, równocześnie z ogłoszeniem informacji i dokumentów, o których mowa w art. 110w ust. 6 pkt 1 i ust. 7, przekazują te informacje i dokumenty Komisji w formacie umożliwiającym ekstrakcję danych albo w formacie nadającym się do odczytu maszynowego, w przypadku gdy przekazanie informacji i dokumentów w takim formacie jest wymagane zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 44a ust. 5 dyrektywy Parlamentu Europejskiego i Rady (UE) 2019/2034 z dnia 27 listopada 2019 r. w sprawie nadzoru ostrożnościowego nad firmami inwestycyjnymi oraz zmieniającej dyrektywy 2002/87/WE, 2009/65/WE, 2011/61/UE, 2013/36/UE, 2014/59/UE i 2014/65/UE.**
+- 2. **Informacje i dokumenty, o których mowa w art. 110w ust. 6 pkt 1 i ust. 7, są opatrywane następującymi metadanymi:**
+  - 1) **nazwą (firmą) domu maklerskiego, o którym mowa w art. 110a ust. 1 pkt 4, albo małego domu maklerskiego, o którym mowa w art. 110a ust. 1 pkt 9b, albo imieniem i nazwiskiem podmiotu dominującego, o którym mowa w art. 110a ust. 1 pkt 10 – w przypadku osoby fizycznej albo nazwą (firmą) podmiotu dominującego, o którym mowa w art. 110a ust. 1 pkt 10 – w przypadku osoby prawnej albo jednostki organizacyjnej nieposiadającej osobowości prawnej, których dotyczą informacje;**
+  - 2) **identyfikatorem podmiotu prawnego domu maklerskiego, o którym mowa w art. 110a ust. 1 pkt 4, małego domu maklerskiego, o którym mowa w art. 110a ust. 1 pkt 9b, albo podmiotu dominującego, o którym mowa w art. 110a ust. 1 pkt 10, których dotyczą informacje, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 3) **kategorią wielkości domu maklerskiego, o którym mowa w art. 110a ust. 1 pkt 4, małego domu maklerskiego, o którym mowa w art. 110a ust. 1 pkt 9b, albo podmiotu dominującego, o którym mowa w art. 110a ust. 1 pkt 10, których dotyczą informacje, określoną zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 4) **rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 5) **wskazaniem, czy informacje zawierają dane osobowe;**
+  - 6) **metadanymi określonymi w wykonawczych standardach technicznych wydanych na podstawie art. 44a ust. 5 dyrektywy Parlamentu Europejskiego i Rady (UE) 2019/2034 z dnia 27 listopada 2019 r. w sprawie nadzoru ostrożnościowego nad firmami inwestycyjnymi oraz zmieniającej dyrektywy 2002/87/WE, 2009/65/WE, 2011/61/UE, 2013/36/UE, 2014/59/UE i 2014/65/UE.**
+- 3. **Na potrzeby przekazania metadanej, o której mowa w ust. 2 pkt 2, dom maklerski, o którym mowa w art. 110a ust. 1 pkt 4, mały dom maklerski, o którym mowa w art. 110a ust. 1 pkt 9b, albo podmiot dominujący, o którym mowa w art. 110a ust. 1 pkt 10, występują o nadanie im identyfikatora podmiotu prawnego określonego w wykonawczych standardach technicznych wydanych na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile taki identyfikator nie został nadany.**
+- 4. **Komisja udostępnia informacje i dokumenty, o których mowa w art. 110w ust. 6 pkt 1 i ust. 7, w europejskim pojedynczym punkcie dostępu.**
 
 **Art. 146h.**
 
-- 1. Dom maklerski, o którym mowa w art. 110zi ust. 1 pkt 4, równocześnie z podaniem do publicznej wiadomości informacji, o której mowa w art. 110zy, przekazuje tę informację Komisji w formacie umożliwiającym ekstrakcję danych albo w formacie nadającym się do odczytu maszynowego, w przypadku gdy przekazanie informacji w takim formacie jest wymagane zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 128a ust. 6 dyrektywy Parlamentu Europejskiego i Rady 2014/59/UE z dnia 15 maja 2014 r. ustanawiającej ramy na potrzeby prowadzenia działań naprawczych oraz restrukturyzacji i uporządkowanej likwidacji w odniesieniu do instytucji kredytowych i firm inwestycyjnych oraz zmieniającej dyrektywę Rady 82/891/EWG i dyrektywy Parlamentu Europejskiego i Rady 2001/24/WE, 2002/47/WE, 2004/25/WE, 2005/56/WE, 2007/36/WE, 2011/35/UE, 2012/30/UE i 2013/36/EU oraz rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1093/2010 i (UE) nr 648/2012 (Dz. Urz. UE L 173 z 12.06.2014, str. 190, z późn. zm.).
-- 2. Informacja, o której mowa w art. 110zy, jest opatrywana następującymi metadanymi:
-  - 1) nazwą (firmą) domu maklerskiego, o którym mowa w art. 110zi ust. 1 pkt 4, którego dotyczy informacja;
-  - 2) identyfikatorem podmiotu prawnego domu maklerskiego, o którym mowa w art. 110zi ust. 1 pkt 4, którego dotyczy informacja, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 3) kategorią wielkości domu maklerskiego, o którym mowa w art. 110zi ust. 1 pkt 4, którego dotyczy informacja, określoną zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 4) rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
-  - 5) wskazaniem, czy informacja zawiera dane osobowe;
-  - 6) metadanymi określonymi w wykonawczych standardach technicznych wydanych na podstawie art. 128a ust. 6 dyrektywy Parlamentu Europejskiego i Rady 2014/59/UE z dnia 15 maja 2014 r. ustanawiającej ramy na potrzeby prowadzenia działań naprawczych oraz restrukturyzacji i uporządkowanej likwidacji w odniesieniu do instytucji kredytowych i firm inwestycyjnych oraz zmieniającej dyrektywę Rady 82/891/EWG i dyrektywy Parlamentu Europejskiego i Rady 2001/24/WE, 2002/47/WE, 2004/25/WE, 2005/56/WE, 2007/36/WE, 2011/35/UE, 2012/30/UE i 2013/36/EU oraz rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1093/2010 i (UE) nr 648/2012.
-- 3. Na potrzeby przekazania metadanej, o której mowa w ust. 2 pkt 2, dom maklerski, o którym mowa w art. 110zi ust. 1 pkt 4, występuje o nadanie mu identyfikatora podmiotu prawnego określonego w wykonawczych standardach technicznych wydanych na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile taki identyfikator nie został nadany.
-- 4. Komisja udostępnia informację, o której mowa w art. 110zy, w europejskim pojedynczym punkcie dostępu.>
+- 1. **Dom maklerski, o którym mowa w art. 110zi ust. 1 pkt 4, równocześnie z podaniem do publicznej wiadomości informacji, o której mowa w art. 110zy, przekazuje tę informację Komisji w formacie umożliwiającym ekstrakcję danych albo w formacie nadającym się do odczytu maszynowego, w przypadku gdy przekazanie informacji w takim formacie jest wymagane zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 128a ust. 6 dyrektywy Parlamentu Europejskiego i Rady 2014/59/UE z dnia 15 maja 2014 r. ustanawiającej ramy na potrzeby prowadzenia działań naprawczych oraz restrukturyzacji i uporządkowanej likwidacji w odniesieniu do instytucji kredytowych i firm inwestycyjnych oraz zmieniającej dyrektywę Rady 82/891/EWG i dyrektywy Parlamentu Europejskiego i Rady 2001/24/WE, 2002/47/WE, 2004/25/WE, 2005/56/WE, 2007/36/WE, 2011/35/UE, 2012/30/UE i 2013/36/EU oraz rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1093/2010 i (UE) nr 648/2012 (Dz. Urz. UE L 173 z 12.06.2014, str. 190, z późn. zm.).**
+- 2. **Informacja, o której mowa w art. 110zy, jest opatrywana następującymi metadanymi:**
+  - 1) **nazwą (firmą) domu maklerskiego, o którym mowa w art. 110zi ust. 1 pkt 4, którego dotyczy informacja;**
+  - 2) **identyfikatorem podmiotu prawnego domu maklerskiego, o którym mowa w art. 110zi ust. 1 pkt 4, którego dotyczy informacja, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 3) **kategorią wielkości domu maklerskiego, o którym mowa w art. 110zi ust. 1 pkt 4, którego dotyczy informacja, określoną zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 4) **rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;**
+  - 5) **wskazaniem, czy informacja zawiera dane osobowe;**
+  - 6) **metadanymi określonymi w wykonawczych standardach technicznych wydanych na podstawie art. 128a ust. 6 dyrektywy Parlamentu Europejskiego i Rady 2014/59/UE z dnia 15 maja 2014 r. ustanawiającej ramy na potrzeby prowadzenia działań naprawczych oraz restrukturyzacji i uporządkowanej likwidacji w odniesieniu do instytucji kredytowych i firm inwestycyjnych oraz zmieniającej dyrektywę Rady 82/891/EWG i dyrektywy Parlamentu Europejskiego i Rady 2001/24/WE, 2002/47/WE, 2004/25/WE, 2005/56/WE, 2007/36/WE, 2011/35/UE, 2012/30/UE i 2013/36/EU oraz rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1093/2010 i (UE) nr 648/2012.**
+- 3. **Na potrzeby przekazania metadanej, o której mowa w ust. 2 pkt 2, dom maklerski, o którym mowa w art. 110zi ust. 1 pkt 4, występuje o nadanie mu identyfikatora podmiotu prawnego określonego w wykonawczych standardach technicznych wydanych na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile taki identyfikator nie został nadany.**
+- 4. **Komisja udostępnia informację, o której mowa w art. 110zy, w europejskim pojedynczym punkcie dostępu.>**
 
 ## Dział VI **Dostęp do informacji o szczególnym charakterze**
 

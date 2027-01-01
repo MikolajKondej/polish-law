@@ -1255,7 +1255,11 @@ handlowych”, w których co najmniej jednym wspólnikiem odpowiadającym za zob
 - 4. Do doręczeń dokonywanych przez syndyka do wierzycieli, o których mowa w art. 216aa ust. 1, stosuje się odpowiednio przepisy art. 131–139 i art. 140–142 Kodeksu postępowania cywilnego.
 - 5. Po obwieszczeniu postanowienia o ogłoszeniu upadłości banki, w których upadły ma rachunki bankowe, sejfy lub skrytki, oraz spółdzielcze kasy oszczędnościowo-kredytowe, które prowadzą rachunki upadłego, są obowiązane zawiadomić o tym syndyka.
 
-**Art. 179.** Syndyk jest obowiązany podejmować działania z należytą starannością, w sposób umożliwiający optymalne wykorzystanie majątku upadłego w celu zaspokojenia wierzycieli w jak najwyższym stopniu, w szczególności przez minimalizację kosztów postępowania. (Rozdział 3 – uchylony) (Rozdział 4 – uchylony)
+**Art. 179.** Syndyk jest obowiązany podejmować działania z należytą starannością, w sposób umożliwiający optymalne wykorzystanie majątku upadłego w celu zaspokojenia wierzycieli w jak najwyższym stopniu, w szczególności przez minimalizację kosztów postępowania.
+
+##### Rozdział 3 **(Rozdział 3 – uchylony)**
+
+##### Rozdział 4 **(Rozdział 4 – uchylony)**
 
 #### Dział III **Uczestnicy postępowania**
 
@@ -2561,7 +2565,7 @@ handlowych”, w których co najmniej jednym wspólnikiem odpowiadającym za zob
 **Art. 410.** Po wszczęciu wtórnego postępowania upadłościowego:
 
 - 1) zarząd majątkiem upadłego położonym w Rzeczypospolitej Polskiej wykonywany dotychczas przez zarządcę zagranicznego lub dłużnika, któremu pozostawiono zarząd własny majątkiem, przejmuje syndyk ustanowiony we wtórnym postępowaniu upadłościowym;
-- 2) syndyk wstępuje do postępowań sądowych, egzekucyjnych, administracyjnych, sądowoadministracyjnych oraz przed sądami polubownymi, prowadzonych przez zarządcę zagranicznego lub dłużnika, któremu pozostawiono zarząd włas-ny majątkiem.
+- 2) syndyk wstępuje do postępowań sądowych, egzekucyjnych, administracyjnych, sądowoadministracyjnych oraz przed sądami polubownymi, prowadzonych przez zarządcę zagranicznego lub dłużnika, któremu pozostawiono zarząd własny majątkiem.
 
 **Art. 410a.**
 
@@ -3024,7 +3028,7 @@ inwestycyjnej” oraz „domu maklerskim” – rozumie się przez to instytucje
 **Art. 457.**
 
 - 1. Wezwanie do zgłaszania wierzytelności przez wierzycieli mających miejsce zamieszkania, miejsce zwykłego pobytu albo siedzibę w państwie członkowskim Unii Europejskiej lub państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym zawiera nagłówek o treści: „Wezwanie do zgłaszania wierzytelności.
-Termin zgłoszenia”, sporządzony we wszystkich językach urzędowych Unii Euro- pejskiej oraz języku norweskim i języku islandzkim. Wezwanie wskazuje termin zgłoszenia wierzytelności, skutki jego uchybienia, zawiera informację, czy wierzyciele posiadający wierzytelności uprzywilejowane lub zabezpieczone rzeczowo muszą dokonać zgłoszenia wierzytelności, a także określa obowiązek załączenia dowodów stwierdzających istnienie wierzytelności.
+Termin zgłoszenia”, sporządzony we wszystkich językach urzędowych Unii Europejskiej oraz języku norweskim i języku islandzkim. Wezwanie wskazuje termin zgłoszenia wierzytelności, skutki jego uchybienia, zawiera informację, czy wierzyciele posiadający wierzytelności uprzywilejowane lub zabezpieczone rzeczowo muszą dokonać zgłoszenia wierzytelności, a także określa obowiązek załączenia dowodów stwierdzających istnienie wierzytelności.
 - 1a. Do wezwania do zgłaszania wierzytelności, o którym mowa w ust. 1, przepisy art. 176 ust. 1 i 1a stosuje się odpowiednio.
 - 2. Wierzyciel mający miejsce zamieszkania, miejsce zwykłego pobytu albo siedzibę w państwie członkowskim Unii Europejskiej lub państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym może zgłosić wierzytelność w języku urzędowym lub jednym z języków urzędowych państwa, w którym ma miejsce zamieszkania, miejsce zwykłego pobytu albo siedzibę, jednakże co najmniej nagłówek „Zgłoszenie wierzytelności” wyraża się w języku polskim. Sąd może zażądać uwierzytelnionego tłumaczenia zgłoszenia na język polski.
 

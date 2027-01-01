@@ -188,7 +188,7 @@ Stali S.A.”, powstałej w wyniku połączenia hut, o którym mowa w art. 22 us
 - 1. Minister właściwy do spraw Skarbu Państwa może dokonać połączenia z PHS S.A. przedsiębiorstwa państwowego lub jednostki badawczo-rozwojowej, prowadzących działalność w zakresie hutnictwa żelaza i stali, za ich zgodą i zgodą PHS S.A.
 - 2. Przed połączeniem z PHS S.A.:
   - 1) przedsiębiorstwo państwowe podlega komercjalizacji na zasadach określonych w ustawie, o której mowa w art. 4 ust. 5 pkt 1;
-  - 2) jednostka badawczo-rozwojowa podlega komercjalizacji na zasadach określonych w ustawie z dnia 25 lipca 1985 r. o jednostkach badawczorozwojowych (Dz. U. z 2008 r. poz. 993 oraz z 2009 r. poz. 1323).
+  - 2) jednostka badawczo-rozwojowa podlega komercjalizacji na zasadach określonych w ustawie z dnia 25 lipca 1985 r. o jednostkach badawczo-rozwojowych (Dz. U. z 2008 r. poz. 993 oraz z 2009 r. poz. 1323).
 - 3. Przepisy art. 23 ust. 2 stosuje się odpowiednio do uprawnień pracowników przedsiębiorstwa państwowego oraz jednostki badawczo-rozwojowej do nieodpłatnego nabycia akcji podmiotu powstałego w wyniku komercjalizacji tego przedsiębiorstwa oraz tej jednostki.
 
 **Art. 26.** Do restrukturyzacji hut stosuje się przepisy Kodeksu spółek handlowych.

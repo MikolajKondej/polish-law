@@ -179,7 +179,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 180."
 
 ## Rozdział 3 **Postępowanie w sprawach kompatybilności elektromagnetycznej**
 
-**Art. 20.** Organem właściwym w sprawach kompatybilności elektro- magnetycznej jest Prezes Urzędu Komunikacji Elektronicznej, zwany dalej „Prezesem
+**Art. 20.** Organem właściwym w sprawach kompatybilności elektromagnetycznej jest Prezes Urzędu Komunikacji Elektronicznej, zwany dalej „Prezesem
 UKE”, z zastrzeżeniem przepisów odrębnych regulujących uprawnienia innych organów.
 
 **Art. 21.**

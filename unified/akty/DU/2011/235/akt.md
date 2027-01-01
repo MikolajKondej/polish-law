@@ -1369,8 +1369,7 @@ w żłobku”, jest obowiązany do zwrotu tego świadczenia. Przepisy art. 52 us
 
 **Art. 50.**
 
-- 1. Nianią jest osoba fizyczna sprawująca opiekę nad dziećmi na podstawie umowy o świadczenie usług, do której zgodnie z przepisami Kodeksu cywilnego stosuje się przepisy dotyczące zlecenia, zwanej dalej „umową uaktyw-
-niającą”.
+- 1. Nianią jest osoba fizyczna sprawująca opiekę nad dziećmi na podstawie umowy o świadczenie usług, do której zgodnie z przepisami Kodeksu cywilnego stosuje się przepisy dotyczące zlecenia, zwanej dalej „umową uaktywniającą”.
 - 1a. Nianią nie może być osoba, która:
   - 1) została skazana prawomocnym wyrokiem za przestępstwo umyślne;
   - 2) figuruje w bazie danych Rejestru Sprawców Przestępstw na Tle Seksualnym z dostępem ograniczonym lub w bazie danych Rejestru osób, w stosunku do których Państwowa Komisja do spraw przeciwdziałania wykorzystaniu seksualnemu małoletnich poniżej lat 15 wydała postanowienie o wpisie w Rejestrze.

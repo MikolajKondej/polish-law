@@ -8,7 +8,7 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2001-09-06",
   "data_wejscia_w_zycie": "2002-01-01",
-  "data_ostatniej_zmiany": "2026-10-19T00:00:00",
+  "data_ostatniej_zmiany": "2026-12-15T00:00:00",
   "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1490, 1676, 1795, 1843, z 2026 r. poz. 875, 982.",
   "tekst": {
     "rodzaj": "ujednolicony",
@@ -16,7 +16,7 @@
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2001/1371/text/U/D20011371Lj.pdf",
     "sha256": "e6615db1c472bf244d4007c50da188dac6aa6f975408fcfab021862007795591",
     "strony": 216,
-    "jednostek": 2436
+    "jednostek": 2440
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [

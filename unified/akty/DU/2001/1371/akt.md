@@ -1395,19 +1395,30 @@ komisją egzaminacyjną”, w ramach egzaminu potwierdzającego kwalifikacje w z
 - 1. Kierownik ośrodka szkolenia lub dyrektor branżowego centrum umiejętności prowadzącego szkolenie, o którym mowa w art. 39aa ust. 1a, wydaje osobie, która ukończyła wymagane zajęcia w ramach szkolenia okresowego, świadectwo kwalifikacji zawodowej potwierdzające ukończenie szkolenia okresowego.
 - 1a. Wydanie świadectwa kwalifikacji zawodowej następuje przez wprowadzenie informacji o jego wydaniu do centralnej ewidencji kierowców niezwłocznie po ukończeniu przez osobę wymaganych zajęć w ramach szkolenia okresowego.
 - 2. Kierownik ośrodka szkolenia jest obowiązany:
-  - 1) przedstawić wojewodzie właściwemu ze względu na miejsce prowadzenia ośrodka szkolenia, najpóźniej w następnym dniu roboczym po dniu rozpoczęcia kursu, informację o terminie, czasie i miejscu, w których będą prowadzone zajęcia, wraz z listą uczestników kursu kwalifikacyjnego lub szkolenia okresowego; 1) przesłać wojewodzie, przez przekazanie do centralnej ewidencji kierowców, informację o terminie, czasie i miejscu rozpoczęcia pierwszych zajęć w ramach kursu kwalifikacyjnego lub szkolenia okresowego lub informację o terminie, czasie i miejscu rozpoczęcia modułu szkolenia okresowego oraz informację o prowadzeniu szkolenia w formie nauczania na odległość z wykorzystaniem technik komputerowych i Internetu, w zakresie i na zasadach określonych w art. 100ac ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym;
+
+*Zmiana: nota nieodczytana*
+
+  - 1) ~~przedstawić wojewodzie właściwemu ze względu na miejsce prowadzenia ośrodka szkolenia, najpóźniej w następnym dniu roboczym po dniu rozpoczęcia kursu, informację o terminie, czasie i miejscu, w których będą prowadzone zajęcia, wraz z listą uczestników kursu kwalifikacyjnego lub szkolenia okresowego;~~
+  - 1) **przesłać wojewodzie, przez przekazanie do centralnej ewidencji kierowców, informację o terminie, czasie i miejscu rozpoczęcia pierwszych zajęć w ramach kursu kwalifikacyjnego lub szkolenia okresowego lub informację o terminie, czasie i miejscu rozpoczęcia modułu szkolenia okresowego oraz informację o prowadzeniu szkolenia w formie nauczania na odległość z wykorzystaniem technik komputerowych i Internetu, w zakresie i na zasadach określonych w art. 100ac ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym;**
   - 2) prowadzić dokumentację odpowiednio kursu kwalifikacyjnego oraz szkolenia okresowego;
-  - 3) przekazywać wojewodzie, o którym mowa w pkt 1, w terminie 14 dni od dnia zakończenia szkolenia okresowego i wydania świadectwa kwalifikacji zawodowej potwierdzającego jego ukończenie, następujące dane osób, które ukończyły kurs:
-    dane dotyczące osób, które ukończyły kurs kwalifikacyjny, szkolenie okresowe lub moduł szkolenia okresowego, w zakresie i na zasadach określonych w art. 100ac ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym.
+
+*Zmiana: nota nieodczytana*
+
+  - 3) ~~przekazywać wojewodzie, o którym mowa w pkt 1, w terminie 14 dni od dnia zakończenia szkolenia okresowego i wydania świadectwa kwalifikacji zawodowej potwierdzającego jego ukończenie, następujące dane osób, które ukończyły kurs:~~
     - a) imię i nazwisko,
     - b) datę i miejsce urodzenia,
     - c) numer PESEL, a w przypadku osoby nieposiadającej numeru PESEL – serię, numer i nazwę dokumentu potwierdzającego tożsamość oraz nazwę państwa, które wydało ten dokument,
     - d) adres zamieszkania,
     - e) zakres ukończonego szkolenia,
     - f) datę rozpoczęcia i zakończenia szkolenia,
-    - g) numer wydanego świadectwa kwalifikacji zawodowej lub numer zaświadczenia potwierdzającego ukończenie jednego z modułów szkolenia, o którym mowa w art. 39d ust. 3 pkt 2. 3) przesłać wojewodzie, przez przekazanie do centralnej ewidencji kierowców,
+    - g) numer wydanego świadectwa kwalifikacji zawodowej lub numer zaświadczenia potwierdzającego ukończenie jednego z modułów szkolenia, o którym mowa w art. 39d ust. 3 pkt 2.
+  - 3) **przesłać wojewodzie, przez przekazanie do centralnej ewidencji kierowców, dane dotyczące osób, które ukończyły kurs kwalifikacyjny, szkolenie okresowe lub moduł szkolenia okresowego, w zakresie i na zasadach określonych w art. 100ac ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym.**
 - 2a. W momencie wykonywania czynności, o której mowa w ust. 2 pkt 1, następuje automatyczne wygenerowanie numeru kursu kwalifikacyjnego lub szkolenia okresowego w systemie teleinformatycznym obsługującym centralną ewidencję kierowców.
-- 3. Kierownik ośrodka szkolenia, o którym mowa w ust. 1, przekazuje do centralnej ewidencji kierowców, w zakresie i na zasadach określonych w art. 100ac ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, dane osób, którym wydał świadectwo. 3. (uchylony)
+
+*Zmiana: nota nieodczytana*
+
+- 3. ~~Kierownik ośrodka szkolenia, o którym mowa w ust. 1, przekazuje do centralnej ewidencji kierowców, w zakresie i na zasadach określonych w art. 100ac ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, dane osób, którym wydał świadectwo.~~
+- 3. **(uchylony)**
 - 4. (uchylony)
 
 **Art. 39f.**
@@ -1443,7 +1454,11 @@ komisją egzaminacyjną”, w ramach egzaminu potwierdzającego kwalifikacje w z
     - e) pojazdy samochodowe odpowiednie do zakresu prowadzonego szkolenia,
     - f) szczegółowy program szkolenia wraz z planem jego wykonania oraz metodami nauczania;
   - 4) nie był, jako osoba fizyczna lub członek organu osoby prawnej, prawomocnie skazany za przestępstwo popełnione w celu osiągnięcia korzyści majątkowych lub przestępstwo przeciwko wiarygodności dokumentów.
-- 3. Organem prowadzącym rejestr przedsiębiorców prowadzących ośrodek szkolenia jest wojewoda właściwy ze względu na miejsce wykonywania działalności objętej wpisem. 3. Organem prowadzącym rejestr przedsiębiorców prowadzących ośrodek szkolenia jest wojewoda właściwy ze względu na miejsce wykonywania działalności objętej wpisem. Rejestr jest prowadzony w systemie teleinformatycznym obsługującym centralną ewidencję kierowców.
+
+*Zmiana: nota nieodczytana*
+
+- 3. ~~Organem prowadzącym rejestr przedsiębiorców prowadzących ośrodek szkolenia jest wojewoda właściwy ze względu na miejsce wykonywania działalności objętej wpisem.~~
+- 3. **Organem prowadzącym rejestr przedsiębiorców prowadzących ośrodek szkolenia jest wojewoda właściwy ze względu na miejsce wykonywania działalności objętej wpisem. Rejestr jest prowadzony w systemie teleinformatycznym obsługującym centralną ewidencję kierowców.**
 - 3a. Wojewoda prostuje z urzędu wpis do rejestru przedsiębiorców prowadzących ośrodek szkolenia zawierający oczywiste błędy lub niezgodności ze stanem faktycznym.
 - 3b. W przypadku zmiany danych wpisanych do rejestru przedsiębiorca jest obowiązany złożyć wniosek o zmianę wpisu w rejestrze w terminie 14 dni od dnia, w którym nastąpiła zmiana tych danych.
 - 4. Wpis do rejestru przedsiębiorców prowadzących ośrodek szkolenia dokonywany jest na wniosek przedsiębiorcy zawierający następujące dane:
@@ -1724,8 +1739,7 @@ pracy”.
   - 1) którego właścicielem lub współwłaścicielem w części większej niż połowa udziałów we współwłasności jest jednostka samorządu terytorialnego oraz
   - 2) który jest zlokalizowany w mieście powyżej 50 000 mieszkańców, oraz z którego rocznie odjeżdża powyżej 500 000 pasażerów
 - 2. Jednostka, o której mowa w ust. 1 pkt 1, jest obowiązana corocznie do dnia 31 marca przeprowadzić analizę dotyczącą spełniania przez dworzec, którego jest właścicielem lub współwłaścicielem w części większej niż połowa udziałów we współwłasności, kryteriów określonych w ust. 1 pkt 2. Wyniki analizy przekazuje się niezwłocznie wojewodzie.
-- 3. Jednostka, o której mowa w ust. 1 pkt 1, w terminie roku następującym po roku, w którym dworzec, którego jest właścicielem lub współwłaścicielem w części większej niż połowa udziałów we współwłasności, spełnił kryteria określone w ust. 1 pkt 2, jest obowiązana dostosować dworzec do udzielania pomocy osobom niepełnosprawnym i osobom o ograniczonej sprawności ruchowej w zakresie określonym w załączniku I lit. a do rozporządzenia nr 181/2011, zwaną dalej „udzie-
-laniem pomocy”.
+- 3. Jednostka, o której mowa w ust. 1 pkt 1, w terminie roku następującym po roku, w którym dworzec, którego jest właścicielem lub współwłaścicielem w części większej niż połowa udziałów we współwłasności, spełnił kryteria określone w ust. 1 pkt 2, jest obowiązana dostosować dworzec do udzielania pomocy osobom niepełnosprawnym i osobom o ograniczonej sprawności ruchowej w zakresie określonym w załączniku I lit. a do rozporządzenia nr 181/2011, zwaną dalej „udzielaniem pomocy”.
 - 4. Jednostka, o której mowa w ust. 1 pkt 1, po dostosowaniu dworca do udzielania pomocy jest obowiązana niezwłocznie wystąpić do ministra właściwego do spraw transportu, za pośrednictwem wojewody, z wnioskiem o wyznaczenie tego dworca jako dworca, w którym jest udzielana pomoc.
 - 5. Do wniosku, o którym mowa w ust. 4, dołącza się dokumenty potwierdzające dostosowanie dworca do udzielania pomocy.
 

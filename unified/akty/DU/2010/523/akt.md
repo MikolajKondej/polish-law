@@ -1859,7 +1859,7 @@ z dbałością o dobre imię służby.”. Ślubowanie może być złożone z do
 **Art. 74a.**
 
 - 1. Minister Sprawiedliwości może oddelegować funkcjonariusza, za jego zgodą, do wykonywania zadań służbowych w Ministerstwie Sprawiedliwości na wskazanym stanowisku służbowym na czas określony niedłuższy niż 2 lata albo na czas nieokreślony.
-- 2. Funkcjonariusz oddelegowany na czas nieokreślony może być odwołany z oddelegowania przez Ministra Sprawiedliwości albo ustąpić z tego oddelegowania, z co najmniej miesięcznym wyprzedzeniem. W pozostałych przypadkach od-delegowania odwołanie lub ustąpienie funkcjonariusza następuje bez zachowania okresu wyprzedzenia.
+- 2. Funkcjonariusz oddelegowany na czas nieokreślony może być odwołany z oddelegowania przez Ministra Sprawiedliwości albo ustąpić z tego oddelegowania, z co najmniej miesięcznym wyprzedzeniem. W pozostałych przypadkach oddelegowania odwołanie lub ustąpienie funkcjonariusza następuje bez zachowania okresu wyprzedzenia.
 - 3. W okresie oddelegowania:
   – wymaga zgody Ministra Sprawiedliwości.
   - 1) przeniesienie funkcjonariusza na niższe stanowisko służbowe, o którym mowa w art. 85 ust. 2,

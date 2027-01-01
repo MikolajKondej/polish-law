@@ -852,8 +852,7 @@ oświadczam, że:
 1) dane zawarte w informacji są kompletne i zgodne z prawdą;
 2) znane mi są i spełniam obowiązki wynikające z prowadzenia działalności
 gospodarczej w zakresie zapewnienia usługi ładowania określone
-w ustawie z dnia 11 stycznia 2018 r. o elektromobilności i paliwach alter-
-natywnych;
+w ustawie z dnia 11 stycznia 2018 r. o elektromobilności i paliwach alternatywnych;
 3) ilość energii elektrycznej z odnawialnych źródeł energii objęta umową,
 której dotyczy informacja, nie jest przedmiotem innej umowy, której
 skutkiem byłoby zaliczenie tej samej energii na poczet realizacji
@@ -1062,8 +1061,7 @@ w paliwach, paliwach lotniczych i paliwach żeglugowych na terytorium
 Rzeczypospolitej Polskiej lub zużywanych przez ten podmiot na potrzeby własne na
 tym terytorium lub energii elektrycznej z odnawialnych źródeł energii dostarczanej do
 pojazdów drogowych lub kolejowych na terytorium Rzeczypospolitej Polskiej, w tym
-objętej umową, o której mowa w art. 21c ust. 1, w ogólnej ilości paliw ciekłych i bio-
-paliw ciekłych, stosowanych w transporcie drogowym i kolejowym, rozporządzanych
+objętej umową, o której mowa w art. 21c ust. 1, w ogólnej ilości paliw ciekłych i biopaliw ciekłych, stosowanych w transporcie drogowym i kolejowym, rozporządzanych
 przez dokonanie jakiejkolwiek czynności prawnej lub faktycznej skutkującej trwałym
 wyzbyciem się tych paliw ciekłych lub biopaliw ciekłych, na terytorium
 Rzeczypospolitej Polskiej lub zużywanych przez ten podmiot w danym roku
@@ -1102,8 +1100,7 @@ nr 1 do ustawy zaliczanych na poczet minimalnego udziału uznaje się za równą
 2-krotności ich wartości energetycznej;
 4) biokomponentów, innych paliw odnawialnych, ciekłych paliw węglowych
 pochodzących z recyklingu i gazowych paliw węglowych pochodzących
-z recyklingu zawartych w paliwach lotniczych i w paliwach żeglugowych za-
-liczanych na poczet minimalnego udziału uznaje się za równą 1,2-krotności ich
+z recyklingu zawartych w paliwach lotniczych i w paliwach żeglugowych zaliczanych na poczet minimalnego udziału uznaje się za równą 1,2-krotności ich
 wartości energetycznej.
 2a. Mnożnika, o którym mowa w ust. 2 pkt 3, nie stosuje się do biokomponentów
 wytworzonych z naturalnych surowców spożywczych, które w wyniku zamierzonego
@@ -1177,8 +1174,7 @@ i paliwach żeglugowych na terytorium Rzeczypospolitej Polskiej przez podmiot
 realizujący Narodowy Cel Wskaźnikowy lub zużywanych przez ten podmiot na
 potrzeby własne na tym terytorium nie może być w danym roku kalendarzowym
 większy niż 7 % w ogólnej ilości paliw ciekłych i biopaliw ciekłych, stosowanych
-w transporcie drogowym lub kolejowym, rozporządzanych przez dokonanie jakiejkol-
-wiek czynności prawnej lub faktycznej skutkującej trwałym wyzbyciem się tych paliw
+w transporcie drogowym lub kolejowym, rozporządzanych przez dokonanie jakiejkolwiek czynności prawnej lub faktycznej skutkującej trwałym wyzbyciem się tych paliw
 ciekłych i biopaliw ciekłych, na terytorium Rzeczypospolitej Polskiej przez podmiot
 realizujący Narodowy Cel Wskaźnikowy lub zużywanych przez ten podmiot na
 potrzeby własne na tym terytorium.
@@ -1345,8 +1341,7 @@ ciekłych oraz ich wykorzystania, pochodzące ze środków publicznych, w tym ze
 środków funduszy Unii Europejskiej, może zostać udzielone podmiotowi
 ubiegającemu się o przyznanie wsparcia finansowego, pod warunkiem że
 biokomponenty i biopaliwa ciekłe, które będą objęte wsparciem, spełniają kryteria
-zrównoważonego rozwoju określone w art. 28ba–28bcb i art. 28bcc ust. 1 oraz kryte-
-rium ograniczenia emisji gazów cieplarnianych określone w art. 28b.
+zrównoważonego rozwoju określone w art. 28ba–28bcb i art. 28bcc ust. 1 oraz kryterium ograniczenia emisji gazów cieplarnianych określone w art. 28b.
 4. (uchylony)
 5. Ciekłe paliwa węglowe pochodzące z recyklingu i gazowe paliwa węglowe
 pochodzące z recyklingu mogą być zaliczone podmiotowi realizującemu Narodowy
@@ -1521,11 +1516,9 @@ i Rady (UE) 2018/2001 (Dz. Urz. UE L 320 z 14.12.2022, str. 4) oraz
 28 września 1991 r. o lasach (Dz. U. z 2025 r. poz. 567).
 Art. 28bcc. 1. Biokomponenty, biopłyny w rozumieniu art. 2 pkt 4 ustawy
 z dnia 20 lutego 2015 r. o odnawialnych źródłach energii i paliwa z biomasy
-w rozumieniu art. 2 pkt 26c tej ustawy spełniają kryterium niskiego ryzyka spowo-
-dowania pośredniej zmiany użytkowania gruntów, jeżeli w stosunku do biomasy
+w rozumieniu art. 2 pkt 26c tej ustawy spełniają kryterium niskiego ryzyka spowodowania pośredniej zmiany użytkowania gruntów, jeżeli w stosunku do biomasy
 wykorzystywanej do ich wytworzenia nie zaobserwowano znaczącej ekspansji
-obszaru produkcji na tereny zasobne w pierwiastek węgla, o której mowa w art. 3 roz-
-porządzenia delegowanego Komisji (UE) 2019/807 z dnia 13 marca 2019 r.
+obszaru produkcji na tereny zasobne w pierwiastek węgla, o której mowa w art. 3 rozporządzenia delegowanego Komisji (UE) 2019/807 z dnia 13 marca 2019 r.
 uzupełniającego dyrektywę Parlamentu Europejskiego i Rady (UE) 2018/2001
 w odniesieniu do określenia surowców o wysokim ryzyku spowodowania pośredniej
 zmiany użytkowania gruntów, w przypadku których zaobserwowano znaczącą
@@ -1664,8 +1657,7 @@ biokomponentów, które zostały wytworzone poza terytorium Rzeczypospolitej
 Polskiej – na podstawie dokumentów, o których mowa w art. 28c ust. 2.
 Art. 28g. Wskazana w świadectwie ilość biokomponentów zawartych
 w paliwach rozporządzonych przez dokonanie jakiejkolwiek czynności prawnej lub
-faktycznej skutkującej trwałym wyzbyciem się tych paliw na terytorium Rzeczy-
-pospolitej Polskiej lub zużytych na potrzeby własne, które mają być zaliczone do
+faktycznej skutkującej trwałym wyzbyciem się tych paliw na terytorium Rzeczypospolitej Polskiej lub zużytych na potrzeby własne, które mają być zaliczone do
 realizacji Narodowego Celu Wskaźnikowego, nie może być większa niż ilość
 biokomponentów wskazana w poświadczeniach lub w dokumentach, o których mowa
 w art. 28c ust. 2, posiadanych przez podmiot wystawiający świadectwo.
@@ -1959,8 +1951,7 @@ korzystanie z uznanego systemu certyfikacji;
 <4a) informację o uzyskaniu akredytacji oraz zakresie tej akredytacji;>
 5) wskazanie członków zarządu albo osób uprawnionych do reprezentowania –
 w przypadku jednostki certyfikującej będącej odpowiednio osobą prawną lub
-jednostką organizacyjną niebędącą osobą prawną, której odrębna ustawa przy-
-znaje zdolność prawną;
+jednostką organizacyjną niebędącą osobą prawną, której odrębna ustawa przyznaje zdolność prawną;
 6) oświadczenie, że w chwili składania wniosku o wpis do rejestru jednostek
 certyfikujących wnioskodawca nie zalega z uiszczeniem podatków, opłat lub
 składek na ubezpieczenie społeczne.
@@ -1972,8 +1963,7 @@ certyfikujących dołącza:
 są kompletne i zgodne z prawdą;
 2) znane mi są warunki wykonywania działalności gospodarczej, o której
 mowa w art. 28q ust. 1, określone w ustawie z dnia 25 sierpnia 2006 r.
-o biokomponentach i biopaliwach ciekłych oraz spełniam warunki, o któ-
-rych mowa w art. 28r ust. 1 pkt 1 i 3 oraz ust. 2 tej ustawy.”;
+o biokomponentach i biopaliwach ciekłych oraz spełniam warunki, o których mowa w art. 28r ust. 1 pkt 1 i 3 oraz ust. 2 tej ustawy.”;
 2) oświadczenie o niekaralności osoby, a w przypadku osoby prawnej lub jednostki
 organizacyjnej niebędącej osobą prawną, której odrębna ustawa przyznaje
 zdolność prawną – odpowiednio oświadczenia członków zarządu albo osób
@@ -2164,8 +2154,7 @@ określone w art. 28b – w przypadku biopaliw lotniczych;
 w art. 28b¹ – w przypadku syntetycznych paliw lotniczych;
 3) spełnia kryterium ograniczenia emisji gazów cieplarnianych określone
 w art. 28b² – w przypadku pochodzących z recyklingu węglowych paliw
-lotniczych w rozumieniu art. 3 pkt 9 rozporządzenia 2023/2405 będących ciek-
-łymi paliwami węglowymi pochodzącymi z recyklingu lub gazowymi paliwami
+lotniczych w rozumieniu art. 3 pkt 9 rozporządzenia 2023/2405 będących ciekłymi paliwami węglowymi pochodzącymi z recyklingu lub gazowymi paliwami
 węglowymi pochodzącymi z recyklingu.
 Art. 28yd. Dokumentami potwierdzającymi spełnienie kryteriów, o których
 mowa w art. 28yc, są:
@@ -2305,8 +2294,7 @@ wytworzenia biomasy, spełniających kryteria zrównoważonego rozwoju,
 wykorzystanych do produkcji importowanych lub nabytych
 wewnątrzwspólnotowo biokomponentów;
 5) kraju wytworzenia biomasy innej niż wytworzona z surowców rolniczych,
-wykorzystanej do produkcji importowanych lub nabytych wewnątrz-
-wspólnotowo biokomponentów.
+wykorzystanej do produkcji importowanych lub nabytych wewnątrzwspólnotowo biokomponentów.
 1c. (uchylony)
 2. (uchylony)
 2a. (uchylony)
@@ -2363,8 +2351,7 @@ zakończeniu kwartału przekazuje Prezesowi Urzędu Regulacji Energetyki,
 sporządzone według kodów CN, na podstawie danych z systemów Krajowej
 Administracji Skarbowej prowadzonych na podstawie odrębnych przepisów,
 sprawozdanie kwartalne zawierające informacje o ilościach i rodzajach paliw ciekłych
-i biopaliw ciekłych importowanych oraz sprowadzonych w ramach nabycia wewnątrz-
-wspólnotowego przez poszczególne podmioty wraz z danymi identyfikacyjnymi tych
+i biopaliw ciekłych importowanych oraz sprowadzonych w ramach nabycia wewnątrzwspólnotowego przez poszczególne podmioty wraz z danymi identyfikacyjnymi tych
 podmiotów obejmującymi: oznaczenie firmy podmiotu, adres jego siedziby lub imię
 i nazwisko i adres zamieszkania, numer PESEL lub numer identyfikacji podatkowej
 (NIP) podmiotu.
@@ -2525,8 +2512,7 @@ w ust. 3 pkt 3;
 elektrycznej i przekazywanie danych pomiarowych z tego systemu do systemu
 zarządzania stacji ładowania w czasie zbliżonym do rzeczywistego, o którym
 mowa w art. 3 ust. 1 pkt 4 lit. b ustawy z dnia 11 stycznia 2018 r.
-o elektromobilności i paliwach alternatywnych, lub wskazań układu pomiarowo-
--rozliczeniowego dostarczającego energię do urządzenia zasilania
+o elektromobilności i paliwach alternatywnych, lub wskazań układu pomiarowo-rozliczeniowego dostarczającego energię do urządzenia zasilania
 elektrotrakcyjnego.
 6. Minister właściwy do spraw klimatu określi, w drodze rozporządzenia, wzór
 sprawozdania kwartalnego, o którym mowa w ust. 3, mając na względzie zakres
@@ -2697,8 +2683,7 @@ obowiązku, o którym mowa w art. 23 ust. 1;
 7a) (uchylony)
 8) nie złożył w terminie Dyrektorowi Generalnemu Krajowego Ośrodka Wsparcia
 Rolnictwa sprawozdania kwartalnego, o którym mowa w art. 30 ust. 1, 1b lub 2b,
-lub oświadczenia, o którym mowa w art. 30 ust. 2e, lub podał w tym sprawo-
-zdaniu lub oświadczeniu nieprawdziwe dane;
+lub oświadczenia, o którym mowa w art. 30 ust. 2e, lub podał w tym sprawozdaniu lub oświadczeniu nieprawdziwe dane;
 8a) nie złożył w terminie Prezesowi Urzędu Regulacji Energetyki sprawozdania
 rocznego, o którym mowa w art. 30b ust. 1, lub podał w tym sprawozdaniu
 nieprawdziwe dane;
@@ -2770,8 +2755,7 @@ zaliczane do realizacji Narodowego Celu Wskaźnikowego.
 2) dostawców poszczególnych rodzajów biokomponentów, ze wskazaniem:
 a) ich nazwy, adresu oraz kraju wykonywania działalności, a w przypadku gdy
 dostawcą nie jest podmiot, który wytworzył biokomponent, również nazwy,
-adresu oraz kraju pochodzenia podmiotu, który wytworzył dany bio-
-komponent,
+adresu oraz kraju pochodzenia podmiotu, który wytworzył dany biokomponent,
 b) nazwy uznanego systemu certyfikacji, w ramach którego dostawca wystawił
 dokument potwierdzający spełnienie kryteriów zrównoważonego rozwoju
 dla biokomponentu, wraz z numerem tego dokumentu, a w przypadku gdy
@@ -3175,8 +3159,7 @@ zawartych w paliwach, paliwach lotniczych i paliwach
 żeglugowych stosowanych we wszystkich rodzajach transportu,
 rozporządzonych przez dokonanie jakiejkolwiek czynności
 prawnej lub faktycznej skutkującej trwałym wyzbyciem się tych
-innych paliw odnawialnych, ciekłych paliw węglowych po-
-chodzących z recyklingu, gazowych paliw węglowych
+innych paliw odnawialnych, ciekłych paliw węglowych pochodzących z recyklingu, gazowych paliw węglowych
 pochodzących z recyklingu i biokomponentów zawartych
 w paliwach, paliwach lotniczych i paliwach żeglugowych na
 terytorium Rzeczypospolitej Polskiej lub zużytych przez podmiot

@@ -3,6 +3,7 @@ id: "DU/2003/534"
 adres: "Dz.U. 2003 nr 60 poz. 534"
 tytul: "Ustawa z dnia 27 lutego 2003 r. o utworzeniu Wojskowej Akademii Technicznej im. Jarosława Dąbrowskiego"
 status: "akt posiada tekst jednolity"
+stan_na: "Opracowano na podstawie t.j. Dz. U. z 2019 r. poz. 1371."
 ---
 
 # Ustawa z dnia 27 lutego 2003 r. o utworzeniu Wojskowej Akademii Technicznej im. Jarosława Dąbrowskiego
@@ -31,7 +32,7 @@ status: "akt posiada tekst jednolity"
 
 **Art. 4.**
 
-- 1. Mienie obejmujące własność i inne prawa majątkowe WAT staje się mieniem Akademii. U. z 2019 r. poz. 1371.
+- 1. Mienie obejmujące własność i inne prawa majątkowe WAT staje się mieniem Akademii.
 - 2. Akademia przejmuje prawa i zobowiązania WAT.
 
 **Art. 5.**

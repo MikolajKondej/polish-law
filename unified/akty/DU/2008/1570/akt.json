@@ -8,15 +8,15 @@
   "w_mocy": "IN_FORCE",
   "data_ogloszenia": "2008-12-05",
   "data_wejscia_w_zycie": "2009-01-01",
-  "data_ostatniej_zmiany": "2026-12-02T00:00:00",
-  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1675, z 2026 r. poz. 26, 791.",
+  "data_ostatniej_zmiany": "2026-12-09T10:12:27",
+  "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1675, z 2026 r. poz. 26, 791, 1618.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20081570Lj.pdf",
     "zrodlo": "https://api.sejm.gov.pl/eli/acts/DU/2008/1570/text/U/D20081570Lj.pdf",
-    "sha256": "f07ffb82a77b6dc87f5bafa2647090c004324482d3aefeaf664c2061718bc7bf",
-    "strony": 89,
-    "jednostek": 1075
+    "sha256": "bfa24787be7bc1d42b11bba76b555a97147420b9ca58015806de03c871b9a494",
+    "strony": 86,
+    "jednostek": 1076
   },
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy.",
   "przypisy": [
@@ -46,7 +46,7 @@
     }
   ],
   "noty_na_marginesie": [
-    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1675, z 2026 r. poz. 26, 791.",
+    "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1675, z 2026 r. poz. 26, 791, 1618.",
     "Nowe brzmienie ust. 3b w art. 47 wejdzie w życie z dn. 1.01.2027 r. (Dz. U. z 2026 r. poz. 26)."
   ]
 }

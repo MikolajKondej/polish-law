@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-31T08:12:49+00:00",
+  "wygenerowano": "2027-01-01T14:06:18+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -86,7 +86,7 @@
       "md": "akty/DU/2006/1121/akt.md",
       "json": "akty/DU/2006/1121/akt.json",
       "jednostki": "akty/DU/2006/1121/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2006/1199",
@@ -267,7 +267,7 @@
       "w_mocy": "IN_FORCE",
       "rok": 2006,
       "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1519.",
-      "jednostek": 488,
+      "jednostek": 495,
       "sha256": "530ae0906ab3c5401f132726552c2b3fa7f855130df4cbcf0c20370bb4b7a096",
       "katalog": "akty/DU/2006/1592",
       "md": "akty/DU/2006/1592/akt.md",
@@ -283,14 +283,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2006,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1395, 1556.",
-      "jednostek": 115,
+      "stan_na": "Zmiana w pkt 17 wejdzie w życie z dn. 11.01.2027 r. (Dz. U. z 2026 r. poz. 1206).",
+      "jednostek": 119,
       "sha256": "e49adbb9cd929122a2b5e26c89149218b32aa725862958243a56ca34a1f23dc1",
       "katalog": "akty/DU/2006/1635",
       "md": "akty/DU/2006/1635/akt.md",
       "json": "akty/DU/2006/1635/akt.json",
       "jednostki": "akty/DU/2006/1635/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2006/1658",
@@ -307,7 +307,7 @@
       "md": "akty/DU/2006/1658/akt.md",
       "json": "akty/DU/2006/1658/akt.json",
       "jednostki": "akty/DU/2006/1658/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2006/1700",
@@ -426,7 +426,7 @@
       "md": "akty/DU/2006/61/akt.md",
       "json": "akty/DU/2006/61/akt.json",
       "jednostki": "akty/DU/2006/61/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2006/648",

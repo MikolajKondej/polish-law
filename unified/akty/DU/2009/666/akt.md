@@ -3,7 +3,7 @@ id: "DU/2009/666"
 adres: "Dz.U. 2009 nr 79 poz. 666"
 tytul: "Ustawa z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach"
 status: "akt posiada tekst jednolity"
-stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 809, z 2026 r. poz. 1605."
+stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 809, z 2026 r. poz. 1605, 1754."
 ---
 
 # Ustawa z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach
@@ -73,9 +73,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 809, z 2026 r. poz
 - 3) bateria przenośna, akumulator przenośny – baterię i akumulator, w tym ogniwo guzikowe lub zestaw, które są szczelnie zamknięte i mogą być przenoszone w ręku oraz nie stanowią baterii przemysłowej i akumulatora przemysłowego albo baterii samochodowej i akumulatora samochodowego, w szczególności określone w załączniku nr 2 do ustawy;
 - 4) bateria samochodowa, akumulator samochodowy – baterię i akumulator, które są używane do rozruszników, oświetlenia lub inicjowania zapłonu w pojazdach;
 - 5) decyzje związane z gospodarką odpadami – decyzje, o których mowa w art. 41 ustawy z dnia 14 grudnia 2012 r. o odpadach oraz w art. 181 ust. 1 pkt 1 i 4 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647);
-- 5a) eksport – wywóz baterii lub akumulatorów z terytorium kraju na terytorium państwa niebędącego państwem członkowskim Unii Europejskiej lub państwem członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stroną umowy o Europejskim Obszarze Gospodarczym w celu wyprowadzenia z terytorium kraju;
+- 5a) eksport – wywóz baterii lub akumulatorów z terytorium kraju na terytorium państwa niebędącego państwem członkowskim Unii Europejskiej lub państwem członkowskim Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – stroną umowy o Europejskim Obszarze Gospodarczym w celu wyprowadzenia z terytorium kraju;
 - 6) elektronarzędzie bezprzewodowe – podręczny sprzęt zasilany baterią lub akumulatorem, który jest przeznaczony do wykorzystania w działalności serwisowej, budowlanej lub ogrodniczej, w tym narzędzia przeznaczone do toczenia, frezowania, szlifowania, rozdrabniania, piłowania, ścinania, wiercenia, przebijania otworów, wykrawania, kucia, nitowania, skręcania, polerowania lub podobnej obróbki drewna, metalu i innych materiałów, a także do koszenia, cięcia i innych prac;
-- 7) import – przywóz baterii lub akumulatorów z terytorium państwa niebędącego państwem członkowskim Unii Europejskiej lub państwem członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stroną umowy o Europejskim Obszarze Gospodarczym w celu wprowadzenia do obrotu na terytorium kraju;
+- 7) import – przywóz baterii lub akumulatorów z terytorium państwa niebędącego państwem członkowskim Unii Europejskiej lub państwem członkowskim Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – stroną umowy o Europejskim Obszarze Gospodarczym w celu wprowadzenia do obrotu na terytorium kraju;
 - 8) marszałek województwa – odpowiednio:
   - a) w przypadku wprowadzającego baterie lub akumulatory – marszałka województwa właściwego ze względu na siedzibę lub miejsce zamieszkania wprowadzającego baterie lub akumulatory, a w przypadku braku siedziby lub miejsca zamieszkania na terytorium kraju – Marszałka Województwa Mazowieckiego,
   - b) w przypadku zbierającego zużyte baterie lub zużyte akumulatory, prowadzącego zakład przetwarzania zużytych baterii lub zużytych akumulatorów lub prowadzącego recykling zużytych baterii lub zużytych akumulatorów – marszałka województwa właściwego ze względu na miejsce prowadzenia działalności w zakresie zbierania, przetwarzania lub recyklingu zużytych baterii lub zużytych akumulatorów;
@@ -91,14 +91,15 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 809, z 2026 r. poz
 - 17) terytorium kraju – terytorium Rzeczypospolitej Polskiej;
 - 18) urząd marszałkowski – odpowiednio:
   - a) w przypadku wprowadzającego baterie lub akumulatory – urząd marszałkowski właściwy ze względu na siedzibę lub miejsce zamieszkania wprowadzającego baterie lub akumulatory, a w przypadku braku siedziby lub miejsca zamieszkania na terytorium kraju – Urząd Marszałkowski Województwa Mazowieckiego,
-  - b) w przypadku zbierającego zużyte baterie lub zużyte akumulatory lub prowadzącego zakład przetwarzania zużytych baterii lub zużytych akumulatorów – urząd marszałkowski właściwy ze względu na miejsce prowadzenia działalności w zakresie zbierania lub przetwarzania zużytych baterii lub zużytych akumulatorów;
+  - b) w przypadku zbierającego zużyte baterie lub zużyte akumulatory lub prowadzącego zakład przetwarzania zużytych baterii lub zużytych akumulatorów – urząd marszałkowski właściwy ze względu na miejsce prowadzenia działalności w zakresie zbierania lub przetwarzania zużytych baterii lub zużytych akumulatorów,
+  - c) w przypadku autoryzowanego przedstawiciela, o którym mowa w art. 28a ust. 1 i 2 – urząd marszałkowski właściwy ze względu na miejsce zamieszkania albo siedzibę autoryzowanego przedstawiciela;
 - 19) użytkownik końcowy – podmiot wykorzystujący energię elektryczną z baterii lub akumulatorów;
-- 20) wewnątrzwspólnotowa dostawa – wywóz baterii lub akumulatorów z terytorium kraju na terytorium innego niż Rzeczpospolita Polska państwa członkowskiego Unii Europejskiej lub państwa członkowskiego Europejskiego Porozumienia o Wolnym Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym;
-- 21) wewnątrzwspólnotowe nabycie – przywóz baterii lub akumulatorów z terytorium innego niż Rzeczpospolita Polska państwa członkowskiego Unii Europejskiej lub państwa członkowskiego Europejskiego Porozumienia o Wolnym Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym w celu wprowadzenia do obrotu na terytorium kraju;
+- 20) wewnątrzwspólnotowa dostawa – wywóz baterii lub akumulatorów z terytorium kraju na terytorium innego niż Rzeczpospolita Polska państwa członkowskiego Unii Europejskiej lub państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym;
+- 21) wewnątrzwspólnotowe nabycie – przywóz baterii lub akumulatorów z terytorium innego niż Rzeczpospolita Polska państwa członkowskiego Unii Europejskiej lub państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym w celu wprowadzenia do obrotu na terytorium kraju;
 - 22) wprowadzający baterie lub akumulatory – przedsiębiorcę, który wykonuje działalność gospodarczą w zakresie wprowadzania do obrotu baterii lub akumulatorów, w tym zamontowanych w sprzęcie lub pojazdach, po raz pierwszy na terytorium kraju; za wprowadzającego baterie lub akumulatory uważa się także przedsiębiorcę:
   - a) dokonującego importu lub wewnątrzwspólnotowego nabycia baterii lub akumulatorów na potrzeby wykonywanej działalności gospodarczej,
   - b) który zlecił wytworzenie baterii lub akumulatorów i którego oznaczenie zostało umieszczone na bateriach lub akumulatorach;
-- 23) wprowadzanie do obrotu – odpłatne albo nieodpłatne udostępnienie na terytorium państwa członkowskiego Unii Europejskiej lub państwa członkowskiego Europejskiego Porozumienia o Wolnym Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym w celu używania lub dystrybucji;
+- 23) wprowadzanie do obrotu – odpłatne albo nieodpłatne udostępnienie na terytorium państwa członkowskiego Unii Europejskiej lub państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym w celu używania lub dystrybucji;
 - 24) zbierający zużyte baterie lub zużyte akumulatory:
   - a) podmiot prowadzący punkt zbierania odpadów, posiadający zezwolenie na prowadzenie działalności w zakresie zbierania odpadów w postaci zużytych baterii lub zużytych akumulatorów,
   - b) gminną jednostkę organizacyjną prowadzącą działalność w zakresie odbierania odpadów komunalnych,
@@ -227,6 +228,26 @@ nr 493/2012”, na zasadach i w trybie określonych w tym rozporządzeniu.
 - 4. Wykonywanie obowiązków wprowadzającego baterie lub akumulatory za pośrednictwem podmiotu pośredniczącego odbywa się na podstawie umowy zawartej w formie pisemnej pod rygorem nieważności.
 - 5. Wprowadzający baterie lub akumulatory oraz podmiot pośredniczący są obowiązani przechowywać umowy, o których mowa w ust. 4, przez okres 5 lat, licząc od końca roku kalendarzowego, w którym umowa przestała obowiązywać.
 
+**Art. 28a.**
+
+- 1. Wprowadzający baterie lub akumulatory mający miejsce zamieszkania albo siedzibę na terytorium państwa członkowskiego Unii Europejskiej innego niż Rzeczpospolita Polska, Konfederacji Szwajcarskiej lub na terytorium państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym ma prawo do wyznaczenia autoryzowanego przedstawiciela odpowiedzialnego za wykonywanie na terytorium kraju obowiązków określonych ustawą dla wprowadzającego baterie lub akumulatory w odniesieniu do baterii i akumulatorów pochodzących od tego wprowadzającego baterie lub akumulatory.
+- 2. Wprowadzający baterie lub akumulatory mający miejsce zamieszkania albo siedzibę na terytorium państwa innego niż Rzeczpospolita Polska, który sprzedaje te baterie lub akumulatory na terytorium kraju za pomocą środków porozumiewania się na odległość bezpośrednio użytkownikowi końcowemu, jest obowiązany do wyznaczenia autoryzowanego przedstawiciela odpowiedzialnego za wykonywanie na terytorium kraju obowiązków określonych ustawą dla wprowadzającego baterie lub akumulatory w odniesieniu do baterii lub akumulatorów pochodzących od tego wprowadzającego baterie lub akumulatory.
+- 3. Autoryzowanym przedstawicielem może być osoba fizyczna, jednostka organizacyjna nieposiadająca osobowości prawnej albo osoba prawna mające miejsce zamieszkania albo siedzibę na terytorium kraju, w tym podmiot pośredniczący.
+- 4. Autoryzowany przedstawiciel jest wyznaczany w drodze umowy zawartej w formie pisemnej pod rygorem nieważności.
+- 5. Autoryzowany przedstawiciel jest obowiązany przechowywać umowę, o której mowa w ust. 4, przez 5 lat, licząc od końca roku kalendarzowego, w którym umowa przestała obowiązywać.
+- 6. Do autoryzowanego przedstawiciela stosuje się przepisy ustawy dotyczące wprowadzającego baterie lub akumulatory.
+- 7. W przypadku wyznaczenia autoryzowanego przedstawiciela przez wprowadzającego baterie lub akumulatory wprowadzający ten działa wyłącznie za pośrednictwem tego autoryzowanego przedstawiciela.
+- 8. Autoryzowany przedstawiciel działa w imieniu i na rzecz wprowadzającego baterie lub akumulatory, ponosząc odpowiedzialność za wykonywanie obowiązków określonych ustawą dla wprowadzającego baterie lub akumulatory.
+
+**Art. 28b.**
+
+- 1. Wprowadzający baterie lub akumulatory, który wprowadza do obrotu baterie lub akumulatory pochodzące od wprowadzającego mającego miejsce zamieszkania albo siedzibę na terytorium państwa innego niż Rzeczpospolita Polska, nie jest obowiązany do wykonywania obowiązków nałożonych na niego ustawą, o ile:
+  - 1) autoryzowany przedstawiciel wprowadzającego baterie lub akumulatory, o którym mowa w art. 28a ust. 1, jest wpisany do rejestru, o którym mowa w ustawie z dnia 14 grudnia 2012 r. o odpadach;
+  - 2) przekazał autoryzowanemu przedstawicielowi, o którym mowa w art. 28a ust. 1, wszelkie dane niezbędne do wykonywania przez niego obowiązków w odniesieniu do baterii lub akumulatorów wprowadzonych do obrotu przez tego wprowadzającego baterie lub akumulatory, w szczególności informacje o rodzaju i masie baterii lub akumulatorów wprowadzonych do obrotu w danym oraz w poprzednim roku kalendarzowym wraz z informacjami o rodzaju i masie baterii lub akumulatorów pochodzących od wprowadzającego baterie lub akumulatory, o którym mowa w art. 28a ust. 1, który wyznaczył tego autoryzowanego przedstawiciela.
+- 2. W przypadku nieprzekazania autoryzowanemu przedstawicielowi, o którym mowa w art. 28a ust. 1, danych, o których mowa w ust. 1 pkt 2, wprowadzający baterie lub akumulatory, o którym mowa w ust. 1, jest obowiązany do wykonywania obowiązków nałożonych na niego ustawą w odniesieniu do rodzaju i masy baterii lub akumulatorów, które wprowadził do obrotu w danym roku kalendarzowym, o których nie poinformował autoryzowanego przedstawiciela.
+- 3. Autoryzowany przedstawiciel, o którym mowa w art. 28a ust. 1, prowadzi wykaz wprowadzających baterie lub akumulatory, którzy korzystają z uprawnienia, o którym mowa w ust. 1.
+- 4. Wprowadzający baterie lub akumulatory, który korzysta z uprawnienia, o którym mowa w ust. 1, jest obowiązany do umieszczania na fakturach i innych dokumentach sporządzanych w związku z wprowadzaniem do obrotu baterii lub akumulatorów pochodzących od wprowadzającego baterie lub akumulatory mającego miejsce zamieszkania albo siedzibę na terytorium państwa innego niż Rzeczpospolita Polska, który wyznaczył autoryzowanego przedstawiciela, o którym mowa w art. 28a ust. 1, numeru rejestrowego, o którym mowa w art. 54 ust. 1 ustawy z dnia 14 grudnia 2012 r. o odpadach, tego przedstawiciela.
+
 **Art. 29.** Wprowadzający baterie lub akumulatory może wprowadzać do obrotu tylko baterie i akumulatory oznakowane w sposób, o którym mowa w art. 9.
 
 **Art. 30.** Wprowadzający baterie lub akumulatory jest obowiązany do umieszczania numeru rejestrowego na dokumentach związanych z obrotem bateriami i akumulatorami.
@@ -234,7 +255,7 @@ nr 493/2012”, na zasadach i w trybie określonych w tym rozporządzeniu.
 **Art. 31.**
 
 - 1. W przypadku zgłoszenia przez użytkownika końcowego potrzeby odbioru zużytych baterii samochodowych, zużytych akumulatorów samochodowych, zużytych baterii przemysłowych lub zużytych akumulatorów przemysłowych, z wyjątkiem baterii kwasowo-ołowiowych i akumulatorów kwasowo-ołowiowych, wprowadzający baterie lub akumulatory, który wprowadził je do obrotu, jest obowiązany do odebrania od użytkownika końcowego, w terminie 30 dni od dnia zgłoszenia, tych baterii i akumulatorów, w ilości nie większej niż ilość przekazana temu użytkownikowi końcowemu, i przekazania ich do przetwarzania i recyklingu.
-- 2. Wprowadzający baterie samochodowe kwasowo-ołowiowe, akumulatory samochodowe kwasowo-ołowiowe, baterie przemysłowe kwasowo-ołowiowe lub akumulatory przemysłowe kwasowo-ołowiowe jest obowiązany do odebrania na włas-ny koszt zużytych baterii samochodowych kwasowo-ołowiowych, zużytych akumulatorów samochodowych kwasowo-ołowiowych, zużytych baterii przemysłowych kwasowo-ołowiowych i zużytych akumulatorów przemysłowych kwasowo-ołowiowych od użytkownika końcowego, sprzedawcy detalicznego oraz sprzedawcy hurtowego i przekazania ich do przetwarzania i recyklingu.
+- 2. Wprowadzający baterie samochodowe kwasowo-ołowiowe, akumulatory samochodowe kwasowo-ołowiowe, baterie przemysłowe kwasowo-ołowiowe lub akumulatory przemysłowe kwasowo-ołowiowe jest obowiązany do odebrania na własny koszt zużytych baterii samochodowych kwasowo-ołowiowych, zużytych akumulatorów samochodowych kwasowo-ołowiowych, zużytych baterii przemysłowych kwasowo-ołowiowych i zużytych akumulatorów przemysłowych kwasowo-ołowiowych od użytkownika końcowego, sprzedawcy detalicznego oraz sprzedawcy hurtowego i przekazania ich do przetwarzania i recyklingu.
 - 3. Wprowadzający baterie samochodowe kwasowo-ołowiowe, akumulatory samochodowe kwasowo-ołowiowe, baterie przemysłowe kwasowo-ołowiowe lub akumulatory przemysłowe kwasowo-ołowiowe jest obowiązany do dołączenia do nich informacji o warunkach i trybie ich zwrotu oraz o zorganizowanych dla nich punktach zbierania.
 
 **Art. 32.**
@@ -694,6 +715,8 @@ nr 493/2012”, na zasadach i w trybie określonych w tym rozporządzeniu.
 **Art. 99a.** Kto, wbrew przepisowi art. 15 ust. 3, nie przedkłada marszałkowi województwa sprawozdań o osiągniętym poziomie wydajności recyklingu, o których mowa w art. 3 ust. 4 rozporządzenia Komisji (UE) nr 493/2012, lub nie przedkłada ich terminowo, podlega karze pieniężnej w wysokości od 500 zł do 2000 zł.
 
 **Art. 99b.** Podmiot pośredniczący, który nie posiada wdrożonego systemu zarządzania środowiskowego, o którym mowa w art. 28 ust. 3, podlega karze pieniężnej w wysokości 20 000 zł.
+
+**Art. 99ba.** Kto wbrew przepisowi art. 28a ust. 2 nie wyznacza autoryzowanego przedstawiciela, podlega karze pieniężnej w wysokości od 10 000 zł do 500 000 zł.
 
 **Art. 99c.** Kto, wbrew przepisowi art. 63 ust. 2, nie zapewnia co najmniej przekazania frakcji zawierających ołów i jego związki oraz frakcji tworzyw sztucznych do instalacji prowadzących recykling ołowiu i jego związków lub recykling tworzyw sztucznych spełniających wymagania określone w przepisach wydanych na podstawie art. 63 ust. 7, podlega karze pieniężnej w wysokości od 10 000 zł do 1 000 000 zł.
 

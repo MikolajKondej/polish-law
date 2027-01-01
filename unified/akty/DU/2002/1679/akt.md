@@ -128,7 +128,7 @@ Polski”;
     - b) o utworzeniu rodziny zastępczej zawodowej lub rodzinnego domu dziecka,
     - c) w przedmiocie prowadzenia rodzinnego domu dziecka,
     - d) w przedmiocie pełnienia funkcji rodziny pomocowej,
-    - e) w przedmiocie pełnienia funkcji dyrektora placówki opiekuńczowychowawczej typu rodzinnego,
+    - e) w przedmiocie pełnienia funkcji dyrektora placówki opiekuńczo-wychowawczej typu rodzinnego,
     - f) w przedmiocie pełnienia funkcji wychowawcy wyznaczonego do pomocy w kierowaniu placówką opiekuńczo-wychowawczą typu rodzinnego, w przypadku gdy w tej placówce nie ma zatrudnionego dyrektora
   - 4) umów dotyczących usług polegających na sprawowaniu opieki nad grupą osób lub osobami podczas wypoczynków lub wycieczek – jeżeli ze względu na charakter sprawowanej opieki usługi są świadczone nieprzerwanie przez okres dłuższy niż 1 doba;
   - 5) umów dotyczących usług opieki domowej nad osobą niepełnosprawną, przewlekle chorą lub w podeszłym wieku, gdy w związku z ich wykonywaniem osoba świadcząca usługi zamieszkuje wspólnie z podopiecznym w jego mieszkaniu lub domu, a ze względu na charakter sprawowanej opieki usługi są świadczone jednej osobie lub wspólnie zamieszkującej rodzinie nieprzerwanie przez okres dłuższy niż jedna doba, z wyjątkiem przypadku świadczenia usług we wszelkich placówkach świadczących całodobowe usługi dla osób niepełnosprawnych, przewlekle chorych lub w podeszłym wieku.

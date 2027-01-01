@@ -86,7 +86,7 @@ status: "akt posiada tekst jednolity"
 - 3. W przypadku gdy niewykonanie lub nienależyte wykonanie obowiązków, o których mowa w art. 3 ust. 1 oraz art. 4 ust. 1, 3 i 4, dotyczy stosunków finansowych pomiędzy przedsiębiorcą albo przedsiębiorcą publicznym a określonym organem publicznym innym niż organ nadzorujący, przed wydaniem decyzji, o której mowa w ust. 2, organ nadzorujący zwraca się do tego organu publicznego o zajęcie stanowiska, zawiadamiając o tym przedsiębiorcę.
 - 4. Organ nadzorujący przekazuje kopię decyzji, o której mowa w ust. 2, wraz z uzasadnieniem organowi publicznemu, o którym mowa w ust. 3.
 - 5. Organ nadzorujący informuje właściwy organ wyższego stopnia nad organem publicznym, o którym mowa w ust. 3, o stwierdzonej nieprawidłowości w zakresie stosunków finansowych pomiędzy przedsiębiorcą publicznym a organem publicznym.
-- 6. W przypadku niewykonania decyzji, o której mowa w ust. 2, w wyznaczonym terminie, stosuje się przepisy o po-stępowaniu egzekucyjnym w administracji dotyczące obowiązków o charakterze niepieniężnym.
+- 6. W przypadku niewykonania decyzji, o której mowa w ust. 2, w wyznaczonym terminie, stosuje się przepisy o postępowaniu egzekucyjnym w administracji dotyczące obowiązków o charakterze niepieniężnym.
 
 **Art. 7.** Przepisów art. 3–6 nie stosuje się do stosunków finansowych pomiędzy organami publicznymi a:
 
@@ -119,7 +119,7 @@ status: "akt posiada tekst jednolity"
 
 - 1. Organ publiczny, który udzielił praw specjalnych, praw wyłącznych lub powierzył realizację usług w ogólnym interesie gospodarczym związaną z dokonywaniem przysporzenia ze środków publicznych, dokonuje weryfikacji i oceny działalności przedsiębiorcy w zakresie, o którym mowa w art. 8 ust. 1 i art. 9 ust. 1 i 3.
 - 2. W razie stwierdzenia, że przedsiębiorca korzystający z praw specjalnych, praw wyłącznych lub realizujący usługi w ogólnym interesie gospodarczym, który w związku z realizacją tych usług uzyskuje przysporzenie ze środków publicznych, nie wykonuje lub nienależycie wykonuje obowiązki, o których mowa w art. 8 ust. 1 i art. 9 ust. 1 i 3, organ publiczny może, w drodze decyzji, zobowiązać tego przedsiębiorcę do podjęcia, w wyznaczonym terminie, określonych działań niezbędnych do wykonania lub należytego wykonania tych obowiązków.
-- 3. W przypadku niewykonania decyzji, o której mowa w ust. 2, w wyznaczonym terminie, stosuje się przepisy o po-stępowaniu egzekucyjnym w administracji dotyczące obowiązków o charakterze niepieniężnym.
+- 3. W przypadku niewykonania decyzji, o której mowa w ust. 2, w wyznaczonym terminie, stosuje się przepisy o postępowaniu egzekucyjnym w administracji dotyczące obowiązków o charakterze niepieniężnym.
 
 **Art. 12.** Przepisy art. 8, 9 i 11 stosuje się odpowiednio w przypadku powierzenia przedsiębiorcom realizacji określonych zadań, innych niż świadczenie usług w ogólnym interesie gospodarczym, związanej z dokonywaniem przysporzenia ze środków publicznych – jeżeli prowadzą również inny rodzaj działalności gospodarczej niż działalność, której dotyczą powierzone zadania.
 
@@ -138,7 +138,7 @@ status: "akt posiada tekst jednolity"
 
 **Art. 16.** Dokumenty, materiały i informacje uzyskane na podstawie:
 
-- 1) art. 4 ust. 1, 3 i 4 oraz art. 5 – organ nadzorujący przechowuje przez pięć lat od zakończenia roku obrotowego, w którym nastąpiło dokonanie przysporzenia ze środków publicznych na rzecz przedsiębiorcy publicznego, a jeżeli rzeczywiste wykorzystanie przez przedsiębiorcę publicznego przysporzenia ze środków publicznych ma miejsce również w następ-nych latach obrotowych – od zakończenia roku obrotowego, w którym nastąpiło wykorzystanie uzyskanego przysporzenia;
+- 1) art. 4 ust. 1, 3 i 4 oraz art. 5 – organ nadzorujący przechowuje przez pięć lat od zakończenia roku obrotowego, w którym nastąpiło dokonanie przysporzenia ze środków publicznych na rzecz przedsiębiorcy publicznego, a jeżeli rzeczywiste wykorzystanie przez przedsiębiorcę publicznego przysporzenia ze środków publicznych ma miejsce również w następnych latach obrotowych – od zakończenia roku obrotowego, w którym nastąpiło wykorzystanie uzyskanego przysporzenia;
 - 2) art. 9 ust. 1 i 3 – organ publiczny, który udzielił praw specjalnych, praw wyłącznych lub powierzył realizację usług w ogólnym interesie gospodarczym albo innych zadań, przechowuje przez pięć lat od zakończenia roku obrotowego, którego te dokumenty, materiały i informacje dotyczą.
 
 **Art. 17.** W przypadku przedsiębiorcy publicznego działającego w sektorze przetwórstwa przemysłowego, który w ostatnim roku obrotowym uzyskał przychody ze sprzedaży produktów, towarów i materiałów w wysokości stanowiącej równowartość co najmniej 250 mln euro, organ nadzorujący, w zakresie swojej właściwości, przekazuje Komisji Europejskiej:

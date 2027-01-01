@@ -856,7 +856,7 @@ tajne”.
     - c) dowódca i żołnierze warty wewnętrznej jednostki wojskowej,
     - d) dowódca i żołnierze pododdziału alarmowego jednostki wojskowej,
     - e) dyżurny parku sprzętu technicznego.
-- 2. Wojskowymi organami porządkowymi są również dowódcy i żołnierze patroli, konwojów i asyst wyznaczonych przez dowódców (komendantów) garnizonów lub dowódców jednostek wojskowych, a także dowódcy i żołnierze pod-oddziałów regulacji ruchu jednostek wojskowych.
+- 2. Wojskowymi organami porządkowymi są również dowódcy i żołnierze patroli, konwojów i asyst wyznaczonych przez dowódców (komendantów) garnizonów lub dowódców jednostek wojskowych, a także dowódcy i żołnierze pododdziałów regulacji ruchu jednostek wojskowych.
 - 3. Wojskowymi organami porządkowymi są również dowódcy jednostek pływających Marynarki Wojennej i żołnierze pełniący służbę ochronną na tych jednostkach.
 
 **Art. 46.**

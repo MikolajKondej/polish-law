@@ -11,4 +11,4 @@ status: "akt posiada tekst jednolity"
 
 **Art. 1.** Papieski Wydział Teologiczny we Wrocławiu otrzymuje dotacje i inne środki z budżetu państwa na zasadach określonych dla uczelni publicznych.
 
-**Art. 2.** Ustawa wchodzi w życie z dniem 1 października 2006 r. Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 899.
+**Art. 2.** Ustawa wchodzi w życie z dniem 1 października 2006 r. Dz. U. 2006 Nr 94 poz. 649 USTAWA Opracowano na podstawie: t.j. z dnia 5 kwietnia 2006 r. Dz. U. z 2024 r. poz. 899. państwa

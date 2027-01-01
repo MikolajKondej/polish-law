@@ -9,7 +9,7 @@
   "data_ogloszenia": "2003-02-27",
   "data_wejscia_w_zycie": "2003-04-24",
   "data_ostatniej_zmiany": "2024-03-15T09:53:28",
-  "stan_na": null,
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2019 r. poz. 1371.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20030534Lj.pdf",
@@ -33,5 +33,7 @@
       "tekst": "Ustawa została ogłoszona w dniu 9 kwietnia 2003 r."
     }
   ],
-  "noty_na_marginesie": []
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2019 r. poz. 1371."
+  ]
 }

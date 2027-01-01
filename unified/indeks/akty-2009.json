@@ -1,6 +1,6 @@
 {
   "schemat": 1,
-  "wygenerowano": "2026-12-31T08:12:49+00:00",
+  "wygenerowano": "2027-01-01T14:06:18+00:00",
   "uwaga": "Tekst ujednolicony bez mocy urzędowej; wiążący jest tekst ogłoszony w dzienniku urzędowym. Eksport powstał z odczytu pliku PDF i może zawierać błędy. Wersje to kolejne teksty ujednolicone opublikowane przez źródło, w kolejności, w jakiej program je zobaczył; różnice liczone są między sąsiednimi tekstami i nie są wykładnią prawa.",
   "akty": [
     {
@@ -86,7 +86,7 @@
       "md": "akty/DU/2009/1240/akt.md",
       "json": "akty/DU/2009/1240/akt.json",
       "jednostki": "akty/DU/2009/1240/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2009/1277",
@@ -283,14 +283,14 @@
       "status": "akt posiada tekst jednolity",
       "w_mocy": "IN_FORCE",
       "rok": 2009,
-      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 809, z 2026 r. poz. 1605.",
-      "jednostek": 543,
-      "sha256": "bc371896194fc7af1422a3c7d4a4804fdc1907dd0e3bd6946aeb3bfb0ae952d5",
+      "stan_na": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 809, z 2026 r. poz. 1605, 1754.",
+      "jednostek": 561,
+      "sha256": "05942b723a10cdd9b19ad493bd305fe8d40b8f1fdb0ebb1b4159e32347645346",
       "katalog": "akty/DU/2009/666",
       "md": "akty/DU/2009/666/akt.md",
       "json": "akty/DU/2009/666/akt.json",
       "jednostki": "akty/DU/2009/666/jednostki.jsonl",
-      "wersji": 2
+      "wersji": 1
     },
     {
       "id": "DU/2009/700",

@@ -9,7 +9,7 @@
   "data_ogloszenia": "2001-07-06",
   "data_wejscia_w_zycie": "2001-09-11",
   "data_ostatniej_zmiany": "2024-03-15T09:59:54",
-  "stan_na": null,
+  "stan_na": "Opracowano na podstawie t.j. Dz. U. z 2018 r. poz. 1235.",
   "tekst": {
     "rodzaj": "ujednolicony",
     "plik": "D20011051Lj.pdf",
@@ -33,5 +33,7 @@
       "tekst": "Ustawa została ogłoszona w dniu 11 września 2001 r."
     }
   ],
-  "noty_na_marginesie": []
+  "noty_na_marginesie": [
+    "Opracowano na podstawie t.j. Dz. U. z 2018 r. poz. 1235."
+  ]
 }

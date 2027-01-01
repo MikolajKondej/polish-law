@@ -909,7 +909,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 334, 1907, z 2025 
 - § 1. Każdy, kto spełnia warunki do objęcia stanowiska sędziego sądu powszechnego, o którym mowa w art. 55 § 2, może zgłosić swoją kandydaturę na jedno stanowisko sędziowskie w terminie czternastu dni od dnia obwieszczenia, o którym mowa w art. 20a § 4.
 - § 1a. Osoba, która zgłosiła swoją kandydaturę na wolne stanowisko sędziowskie w sądzie powszechnym nie może, do czasu zakończenia postępowania w sprawie powołania do pełnienia urzędu na stanowisku sędziowskim w sądzie powszechnym, zgłosić swej kandydatury na wolne stanowisko sędziowskie w Sądzie Najwyższym, Naczelnym Sądzie Administracyjnym ani wojewódzkim sądzie administracyjnym. Zgłoszenie kandydatury na wolne stanowisko sędziowskie w tych sądach powoduje zakończenie postępowania w sprawie powołania do pełnienia urzędu na stanowisku sędziowskim w sądzie powszechnym.
 - § 1b. Osoba, która zgłosiła swoją kandydaturę na wolne stanowisko sędziowskie w Sądzie Najwyższym, Naczelnym Sądzie Administracyjnym albo wojewódzkim sądzie administracyjnym, nie może, do czasu zakończenia postępowania w sprawie powołania do pełnienia urzędu na stanowisku sędziowskim w tym sądzie, zgłosić swej kandydatury na wolne stanowisko sędziowskie w sądzie powszechnym.
-- § 2. Zgłoszenia kandydatury na wolne stanowisko sędziowskie oraz innych czynności w toku postępowania w sprawie powołania do pełnienia urzędu na stanowisku sędziowskim kandydat dokonuje za pośrednictwem systemu teleinfor- matycznego obsługującego to postępowanie, zwanego dalej „systemem
+- § 2. Zgłoszenia kandydatury na wolne stanowisko sędziowskie oraz innych czynności w toku postępowania w sprawie powołania do pełnienia urzędu na stanowisku sędziowskim kandydat dokonuje za pośrednictwem systemu teleinformatycznego obsługującego to postępowanie, zwanego dalej „systemem
 teleinformatycznym”, dostępnego na stronie internetowej Krajowej Rady Sądownictwa.
 - § 3. Czynności w toku postępowania w sprawie powołania do pełnienia urzędu na stanowisku sędziowskim dokonane przez kandydata bez zachowania formy przewidzianej ustawą nie wywołują skutków prawnych, jakie ustawa wiąże z ich dokonaniem.
 - § 4. System teleinformatyczny prowadzi Minister Sprawiedliwości. Administratorami danych osobowych w systemie teleinformatycznym są: Minister Sprawiedliwości, prezesi właściwych sądów oraz Krajowa Rada Sądownictwa, każde w zakresie zadań wykonywanych w postępowaniu w sprawie powołania do pełnienia urzędu na stanowisku sędziowskim.
@@ -2072,7 +2072,7 @@ dopomóż Bóg”.
 
 **Art. 127.** Rozstrzygnięcia zapadające w toku postępowania dyscyplinarnego wymagają z urzędu uzasadnienia na piśmie i doręczenia ich stronom. Wyroki oraz postanowienia i zarządzenia zamykające drogę do wydania wyroku doręcza się także Krajowej Radzie Sądownictwa i Ministrowi Sprawiedliwości.
 
-**Art. 128.** W sprawach nieuregulowanych w niniejszym rozdziale stosuje się odpowiednio przepisy części ogólnej Kodeksu karnego oraz przepisy Kodeksu postępowania karnego, z wyłączeniem art. 344a i art. 396a, z uwzględnieniem odręb-ności wynikających z charakteru postępowania dyscyplinarnego.
+**Art. 128.** W sprawach nieuregulowanych w niniejszym rozdziale stosuje się odpowiednio przepisy części ogólnej Kodeksu karnego oraz przepisy Kodeksu postępowania karnego, z wyłączeniem art. 344a i art. 396a, z uwzględnieniem odrębności wynikających z charakteru postępowania dyscyplinarnego.
 
 **Art. 129.**
 
@@ -2378,7 +2378,7 @@ i uczciwości oraz dochować tajemnicy prawnie chronionej.”; składający ślu
 - § 1a. Do wpisu na listę stałych mediatorów stosuje się przepisy działu II rozdziału 14 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2023 r. poz. 775 i 803).
 - § 1b. Sprawę wpisu na listę stałych mediatorów uznaje się za załatwioną milcząco w sposób w całości uwzględniający żądanie strony występującej z wnioskiem o wpis na listę stałych mediatorów, jeżeli w terminie 14 dni od dnia doręczenia wniosku prezes sądu okręgowego nie wyda decyzji albo postanowienia, o których mowa w art. 122a § 2 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.
 - § 2. Do wniosku o wpis na listę stałych mediatorów dołącza się oświadczenia lub dokumenty potwierdzające spełnianie warunków, o których mowa w art. 157a pkt 1– 5.
-- § 3. Oświadczenie potwierdzające spełnianie warunku, o którym mowa w art. 157a pkt 5, osoba ubiegająca się o wpis składa pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia. Osoba ubiegająca się o wpis jest obo- wiązana do zawarcia w nich klauzuli o następującej treści: „Jestem świadomy
+- § 3. Oświadczenie potwierdzające spełnianie warunku, o którym mowa w art. 157a pkt 5, osoba ubiegająca się o wpis składa pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia. Osoba ubiegająca się o wpis jest obowiązana do zawarcia w nich klauzuli o następującej treści: „Jestem świadomy
 odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
 - § 4. Stały mediator jest obowiązany posiadać konto w portalu informacyjnym.
 

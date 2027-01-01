@@ -71,7 +71,7 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2012 r. poz. 1460."
   - 1) opracowanie i rozprowadzenie wśród mieszkańców powiatu szczegółowych informacji o czynnościach niezbędnych do ustalenia danych, o których mowa w ust. 1 pkt 1;
   - 2) rozpowszechnianie informacji, określonych w pkt 1, w miejscach publicznych na terenie powiatu;
   - 3) zamieszczenie w lokalnej prasie, radiu i telewizji oraz na stronach internetowych starostwa powiatowego informacji określonych w pkt 1;
-  - 4) utworzenie na terenie powiatu co najmniej jednego punktu informacyjnokonsultacyjnego, dostępnego dla mieszkańców w godzinach pracy starostwa powiatowego, udzielającego szczegółowych informacji i wyjaśnień problematyki prawnej i geodezyjnej, w zakresie czynności, o których mowa w ust. 1 pkt 2.
+  - 4) utworzenie na terenie powiatu co najmniej jednego punktu informacyjno-konsultacyjnego, dostępnego dla mieszkańców w godzinach pracy starostwa powiatowego, udzielającego szczegółowych informacji i wyjaśnień problematyki prawnej i geodezyjnej, w zakresie czynności, o których mowa w ust. 1 pkt 2.
 - 3. W celu zapewnienia skuteczności działań, o których mowa w ust. 1 i 2, starostowie mogą zawierać porozumienia z wójtami gmin oraz burmistrzami i prezydentami miast z obszaru powiatu.
 - 4. Minister właściwy do spraw administracji publicznej w porozumieniu z Ministrem Sprawiedliwości określi, w drodze rozporządzenia, szczegółowy zakres informacji, o której mowa w ust. 2 pkt 1, mając na względzie potrzebę podania treści w sposób zrozumiały oraz dostosowany do aktualnego stanu prawa.
 

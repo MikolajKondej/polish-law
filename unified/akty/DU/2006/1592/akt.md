@@ -10,7 +10,9 @@ stan_na: "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1519."
 
 > **Uwaga.** Ten plik został wyeksportowany programem [polish-law-toolkit](https://github.com/MikolajKondej/polish-law-toolkit). Treść została przygotowana automatycznie automatycznie przez program z pliku PDF (tam, gdzie to skan, z rozpoznawaniem tekstu OCR) i może zawierać błędy. Tekst źródłowy: [https://api.sejm.gov.pl/eli/acts/DU/2006/1592/text/U/D20061592Lj.pdf](https://api.sejm.gov.pl/eli/acts/DU/2006/1592/text/U/D20061592Lj.pdf).
 
-- Preambuła z dnia 18 października 2006 r. Stwierdzamy, że praca albo służba w organach bezpieczeństwa państwa komunistycznego, lub pomoc udzielana tym organom przez osobowe źródło informacji, polegające na zwalczaniu opozycji demokratycznej, związków zawodowych, stowarzyszeń, kościołów i związków wyznaniowych, łamaniu prawa do wolności słowa i zgromadzeń, gwałceniu prawa do życia, wolności, własności i bezpieczeństwa obywateli, była trwale związana z łamaniem praw człowieka i obywatela na rzecz komunistycznego ustroju totalitarnego. Mając na względzie powyższe, a także konieczność zapewnienia obsady funkcji, stanowisk i zawodów wymagających zaufania publicznego przez osoby, które swoim dotychczasowym postępowaniem dają i dawały w przeszłości gwarancje uczciwości, szlachetności, poczucia odpowiedzialności za własne słowa i czyny, odwagi cywilnej i prawości, oraz ze względu na konstytucyjne gwarancje zapewniające obywatelom prawo do informacji o osobach pełniących takie funkcje, zajmujących takie stanowiska i wykonujących takie zawody, stanowi się, co następuje: Rozdział 1
+- Preambuła Stwierdzamy, że praca albo służba w organach bezpieczeństwa państwa komunistycznego, lub pomoc udzielana tym organom przez osobowe źródło informacji, polegające na zwalczaniu opozycji demokratycznej, związków zawodowych, stowarzyszeń, kościołów i związków wyznaniowych, łamaniu prawa do wolności słowa i zgromadzeń, gwałceniu prawa do życia, wolności, własności i bezpieczeństwa obywateli, była trwale związana z łamaniem praw człowieka i obywatela na rzecz komunistycznego ustroju totalitarnego. Mając na względzie powyższe, a także konieczność zapewnienia obsady funkcji, stanowisk i zawodów wymagających zaufania publicznego przez osoby, które swoim dotychczasowym postępowaniem dają i dawały w przeszłości gwarancje uczciwości, szlachetności, poczucia odpowiedzialności za własne słowa i czyny, odwagi cywilnej i prawości, oraz ze względu na konstytucyjne gwarancje zapewniające obywatelom prawo do informacji o osobach pełniących takie funkcje, zajmujących takie stanowiska i wykonujących takie zawody, stanowi się, co następuje:
+
+## Rozdział 1 **Przepisy ogólne**
 
 **Art. 1.** Ustawa określa zasady i tryb ujawniania informacji o dokumentach organów bezpieczeństwa państwa oraz treści tych dokumentów, znajdujących się w archiwum Instytutu Pamięci Narodowej – Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu, zwanego dalej „Instytutem Pamięci
 Narodowej”, tryb składania oraz oceny zgodności z prawdą oświadczeń dotyczących pracy lub służby w organach bezpieczeństwa państwa lub współpracy z tymi organami w okresie od dnia 22 lipca 1944 r. do dnia 31 lipca 1990 r.
@@ -159,7 +161,9 @@ Agencji Prasowej – Spółka Akcyjna”, dyrektor oddziału, dyrektor biura, re
 
 **Art. 5.** (uchylony)
 
-**Art. 6.** (uchylony) Rozdział 2 Oświadczenia i rejestr oświadczeń
+**Art. 6.** (uchylony)
+
+## Rozdział 2 **Oświadczenia i rejestr oświadczeń**
 
 **Art. 7.**
 
@@ -310,7 +314,9 @@ lustracyjnym”, mają osoby, o których mowa w art. 4, urodzone przed dniem 1 s
 
 **Art. 15.** (uchylony)
 
-**Art. 16.** (uchylony) Rozdział 3 Postępowanie lustracyjne
+**Art. 16.** (uchylony)
+
+## Rozdział 3 **Postępowanie lustracyjne**
 
 **Art. 17.** W sprawach zgodności z prawdą oświadczeń lustracyjnych orzeka, w składzie 3 sędziów, sąd okręgowy właściwy ze względu na miejsce zamieszkania osoby składającej oświadczenie lustracyjne.
 
@@ -396,7 +402,9 @@ lustracyjnym”, mają osoby, o których mowa w art. 4, urodzone przed dniem 1 s
 
 **Art. 21h.** (uchylony)
 
-**Art. 21i.** Prawomocne orzeczenie sądu stwierdzające fakt złożenia przez osobę lustrowaną niezgodnego z prawdą oświadczenia lustracyjnego prezes sądu niezwłocznie przesyła do Państwowej Komisji Wyborczej w celu ujęcia danych tej osoby w wykazie, o którym mowa w art. 160 § 1 pkt 2a ustawy z dnia 5 stycznia 2011 r. – Kodeks wyborczy. Rozdział 4 Dostęp do informacji zawartych w dokumentach organów bezpieczeństwa państwa dotyczących niektórych osób pełniących funkcje publiczne
+**Art. 21i.** Prawomocne orzeczenie sądu stwierdzające fakt złożenia przez osobę lustrowaną niezgodnego z prawdą oświadczenia lustracyjnego prezes sądu niezwłocznie przesyła do Państwowej Komisji Wyborczej w celu ujęcia danych tej osoby w wykazie, o którym mowa w art. 160 § 1 pkt 2a ustawy z dnia 5 stycznia 2011 r. – Kodeks wyborczy.
+
+## Rozdział 4 **Dostęp do informacji zawartych w dokumentach organów bezpieczeństwa państwa dotyczących niektórych osób pełniących funkcje publiczne**
 
 **Art. 22.**
 
@@ -480,7 +488,9 @@ lustracyjnym”, mają osoby, o których mowa w art. 4, urodzone przed dniem 1 s
 - 1. Na decyzje wydane przez organ odwoławczy stronie służy skarga do wojewódzkiego sądu administracyjnego.
 - 2. W postępowaniu przed sądami administracyjnymi prowadzonym na skutek wniesienia skargi, o której mowa w ust. 1, stosuje się przepisy ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2024 r. poz. 935 i 1685 oraz z 2025 r. poz. 769), z tym że:
   - 1) przekazanie akt i odpowiedzi na skargę następuje w terminie 14 dni od dnia otrzymania skargi;
-  - 2) skargę rozpatruje się w terminie 30 dni od dnia otrzymania akt wraz z odpowiedzią na skargę. Rozdział 5 Przepisy karne
+  - 2) skargę rozpatruje się w terminie 30 dni od dnia otrzymania akt wraz z odpowiedzią na skargę.
+
+## Rozdział 5 **Przepisy karne**
 
 **Art. 29.**
 
@@ -493,9 +503,13 @@ lustracyjnym”, mają osoby, o których mowa w art. 4, urodzone przed dniem 1 s
 **Art. 29a.**
 
 - 1. Kto posiadając bez tytułu prawnego dokumenty organów bezpieczeństwa państwa, w rozumieniu art. 3, nie wydaje ich Prezesowi Instytutu Pamięci Narodowej, podlega karze pozbawienia wolności od 3 miesięcy do lat 5.
-- 2. Jeżeli dokumenty, o których mowa w ust. 1, zostały wytworzone przez sprawcę lub przy jego udziale w ramach czynności wykonywanych w związku z jego pracą lub służbą w organach bezpieczeństwa państwa, sprawca podlega karze pozbawienia wolności od 6 miesięcy do lat 8. Rozdział 6 Zmiany w przepisach obowiązujących
+- 2. Jeżeli dokumenty, o których mowa w ust. 1, zostały wytworzone przez sprawcę lub przy jego udziale w ramach czynności wykonywanych w związku z jego pracą lub służbą w organach bezpieczeństwa państwa, sprawca podlega karze pozbawienia wolności od 6 miesięcy do lat 8.
 
-**Art. 30–55.** (pominięte) Rozdział 7 Przepisy przejściowe i końcowe
+## Rozdział 6 **Zmiany w przepisach obowiązujących**
+
+**Art. 30–55.** (pominięte)
+
+## Rozdział 7 **Przepisy przejściowe i końcowe**
 
 **Art. 56.**
 
